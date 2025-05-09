@@ -1,0 +1,68 @@
+# Pertandingan Cahaya di Layar Kaca
+
+Di Kota Kunang-Kuningan, sebuah permukiman pesisir yang terkenal karena obsesi gandanya terhadap ikan teri asin dan kompetisi *e-sport* ultra-niche, hiduplah seorang pemuda bernama Budi Warsono. Budi bukanlah atlet *e-sport* biasa; alih-alih memainkan gim tembak-menembak populer atau strategi fantasi megah, Budi adalah maestro tak terbantahkan dalam "Manajemen Koloni Plankton Cahaya v.7.3," sebuah simulator yang luar biasa rumit dan, sejujurnya, agak membosankan bagi siapa pun yang tidak memiliki ketertarikan khusus pada dinamika populasi mikroorganisme laut berpendar. Komputernya, sebuah rakitan antik yang dijuluki "Si Kenthir," mulai menunjukkan tanda-tanda kelelahan, terutama saat mencoba merender efek pendaran plankton yang semakin realistis di pembaruan terbaru.
+
+## Kegelisahan Pra-Turnamen dan Bisikan Jamur Ajaib
+
+Kabar datang seperti sambaran petir di siang bolong (meskipun di Kota Kunang-Kuningan, petir sering kali terlihat seperti ubur-ubur raksasa yang tersengat listrik): Turnamen tahunan "Piala Plankton Gemilang" akan segera digelar. Tahun ini, aturannya diperbarui. Semua peserta wajib menggunakan patch terbaru, v.7.4b, yang memperkenalkan "Mesin Pendar Realistis Ultra++," sebuah fitur yang menjanjikan simulasi bioluminesensi plankton yang begitu nyata hingga pemain bisa merasakan sengatan virtual jika koloni mereka terlalu padat. Bagi Budi, ini adalah bencana. Si Kenthir kemungkinan besar akan meleleh menjadi genangan plastik dan silikon jika dipaksa menjalankan patch tersebut.
+
+Di warung kopi lokal, tempat para nelayan dan *gamer* bertukar gosip tentang harga ikan dan *lag* server, Budi mendengar bisikan tentang sebuah legenda urban. Bukan tentang harta karun bajak laut atau putri duyung penggemar dangdut koplo, melainkan tentang "Jamur Kilau Abadi." Konon, jamur mistis ini, yang tumbuh hanya di sudut-sudut paling lembap dan terlupakan di hutan bakau sekitar kota, memiliki kemampuan untuk menyatu dengan perangkat elektronik dan meningkatkan kinerjanya secara eksponensial melalui proses bio-integrasi kuantum yang tidak seorang pun benar-benar pahami, tetapi semua orang anggap keren.
+
+"Caranya mudah," kata Pak Sobirin, seorang pensiunan penjaga mercusuar yang kini menghabiskan waktunya merajut penutup *keyboard* dari benang rumput laut. "Kau cukup letakkan jamur itu di atas *processor*mu, lalu senandungkan nada *loading screen* gim kesukaanmu dengan nada dasar Do=G Mayor, tapi sedikit fals di bagian akhir. Harus tulus dari hati."
+
+Budi, yang tingkat keputusasaannya mulai melampaui tingkat skeptisismenya, mencatat instruksi absurd itu di balik struk pembelian kerupuk udang. Di kamarnya yang remang-remang, hanya diterangi oleh cahaya monitor Si Kenthir yang berkedip-kedip dan sebuah lampu darurat tua di sudut ruangan – lampu unik bertenaga stoples berisi kunang-kunang hasil tangkapan masa kecilnya yang entah bagaimana masih berfungsi – Budi menatap komputernya. Ia tahu apa yang harus dilakukan. Perburuan Jamur Kilau Abadi dimulai.
+
+## Ekspedisi ke Lembah Lembap Penuh Teka-Teki
+
+Mencari Jamur Kilau Abadi bukanlah perkara mudah. Informasi tentang lokasinya sangat samar dan seringkali kontradiktif. Pak Lurah setempat, seorang pria berkumis tebal yang percaya bahwa semua masalah teknologi dapat diselesaikan dengan upacara adat dan sedikit minyak kelapa murni, mengklaim jamur itu hanya akan muncul jika dimainkan musik gamelan Slendro yang diputar terbalik, tepat pada saat bulan purnama sejajar dengan antena parabola tetangga. "Dan jangan lupa sesajennya," tambah Pak Lurah serius, "keripik kentang rasa barbekyu dan minuman soda rasa sarsaparila. Jamurnya agak pemilih."
+
+Budi memutuskan untuk mengabaikan nasihat Pak Lurah, terutama bagian sesajen, karena ia baru saja menghabiskan uang jajannya untuk membeli kabel USB baru yang diklaim anti-kusut (spoiler: tetap kusut). Ia kemudian berkonsultasi dengan Ibu Susi, rival abadinya di kancah "Manajemen Koloni Plankton Cahaya." Ibu Susi adalah seorang teknokrat tulen yang memandang rendah metode-metode mistis. Sistem komputernya, "Ratu Lautan," menggunakan sistem pendingin cair *custom* yang dialiri oleh udang hias hasil rekayasa genetika yang berpendar biru kehijauan saat suhu CPU meningkat.
+
+"Jamur? Omong kosong!" cibir Ibu Susi sambil memoles *casing* komputernya yang berkilauan. "Kalau mau performa, pakai teknologi, Nak. Aku baru saja meng-upgrade RAM-ku dengan modul memori yang diekstrak dari otak ikan buntal. Latensinya hampir nol, meski efek sampingnya komputernya jadi sedikit pemarah kalau kalah."
+
+Meskipun meremehkan ide Budi, Ibu Susi tanpa sengaja memberikan petunjuk. Ia menyebut tentang peta maritim tua milik kakek buyutnya, seorang nelayan eksentrik yang percaya bahwa pola migrasi ikan teri berhubungan dengan fluktuasi pasar saham global. Di peta itu, ada catatan samar tentang "cahaya aneh di rawa hitam," tempat yang kini dikenal sebagai hutan bakau paling angker di pinggiran Kota Kunang-Kuningan.
+
+Berbekal peta yang lebih mirip coretan anak TK itu, sebotol air minum, dan tekad bulat (serta sedikit rasa takut pada kepiting bakau), Budi memulai ekspedisinya. Hutan bakau itu ternyata lebih aneh dari yang dibayangkan. Akar-akar pohon meliuk seperti tentakel cumi-cumi raksasa, lumpurnya berbau seperti kaus kaki basah yang difermentasi, dan suara-suara aneh terdengar dari kedalaman rawa. Ia bahkan sempat melihat sekelompok ikan gelodok (mudskipper) yang tampak sedang melakukan rapat serikat pekerja, lengkap dengan notulen yang ditulis di atas daun nipah. Budi memutuskan untuk tidak mengganggu.
+
+Di tengah rawa, ia bertemu sosok misterius yang hanya dikenal sebagai "Sang Pemandu Cahaya." Sosok ini tidak pernah berbicara, hanya berkomunikasi melalui pola kedipan dari segerombolan kunang-kunang yang selalu mengikutinya. Butuh waktu hampir satu jam bagi Budi untuk menerjemahkan pesan kedipan itu, yang ternyata adalah koordinat GPS yang sangat presisi, namun ditulis dalam format Heksadesimal Terbalik Bahasa Sansekerta Kuno. Untungnya, Budi pernah iseng mengikuti kursus online tentang hal itu.
+
+## Penemuan, Instalasi, dan Aroma Ozon Biologis
+
+Koordinat itu membawa Budi ke sebuah gua kecil tersembunyi di balik tirai akar bakau yang lebat. Udara di dalamnya terasa dingin dan berbau seperti ozon bercampur tanah basah. Dan di sana, di tengah gua, tumbuhlah Jamur Kilau Abadi. Bentuknya aneh, seperti kombinasi antara kembang kol, lampu disko tahun 70-an, dan sesuatu yang mungkin ditemukan di dasar Palung Mariana. Jamur itu memancarkan cahaya hijau lembut yang berdenyut-denyut secara ritmis.
+
+Namun, ada penjaganya. Bukan naga atau monster mitologi, melainkan ikan-ikan gelodok yang tadi Budi lihat. Mereka kini berbaris rapi, membentuk formasi pertahanan di sekitar jamur, masing-masing membawa sebutir kerikil kecil di mulutnya, tampak siap melemparkannya kapan saja. Negosiasi tampak mustahil. Budi mencoba menawarkan kerupuk udang sisa di kantongnya, tapi mereka hanya menatapnya dengan mata melotot khas ikan gelodok.
+
+Teringat nasihat Pak Sobirin, Budi mengambil napas dalam-dalam. Ia mulai menyenandungkan nada *loading screen* "Manajemen Koloni Plankton Cahaya v.7.3." Suaranya agak sumbang, tapi penuh perasaan. Ajaibnya, ikan-ikan gelodok itu tampak terhipnotis. Mereka perlahan menurunkan kerikil mereka dan mulai bergoyang pelan mengikuti irama. Memanfaatkan kesempatan itu, Budi dengan hati-hati mengambil jamur tersebut. Rasanya kenyal dan sedikit hangat.
+
+Kembali ke kamarnya, dengan hati berdebar, Budi membuka *casing* Si Kenthir. Debu beterbangan seperti badai pasir mini. Dengan tangan gemetar, ia meletakkan Jamur Kilau Abadi tepat di atas *heat sink* prosesornya, seperti yang diinstruksikan. Kemudian, ia menyenandungkan lagi nada *loading screen* itu, kali ini dengan sengaja membuatnya sedikit fals di bagian akhir.
+
+Ada bunyi "klik" lembut, diikuti desisan pelan. Jamur itu mulai berpendar lebih terang, menyatu dengan permukaan logam di bawahnya. Kabel-kabel di dalam *casing* mulai berdenyut dengan cahaya hijau redup. Komputer Si Kenthir menyala dengan suara *booting* yang anehnya terdengar lebih merdu dari biasanya. Dan ketika Budi menjalankan *benchmark* grafis, hasilnya sungguh di luar dugaan. Angkanya melonjak drastis. Si Kenthir, yang kini lebih mirip instalasi seni bioluminesen daripada komputer, siap untuk Piala Plankton Gemilang. Lampu darurat kunang-kunang di sudut ruangan berkedip sejenak, seolah memberi restu.
+
+## Final Penuh Pendaran dan Kejutan Kunang-Kunang
+
+Hari turnamen tiba. Atmosfer di balai kota, tempat acara digelar, terasa tegang sekaligus meriah. Layar-layar besar menampilkan visualisasi koloni plankton virtual yang berpendar indah. Para penonton, campuran antara nelayan, ibu-ibu rumah tangga, dan penggemar *e-sport* garis keras, bersorak-sorai. Di panggung, Budi duduk di depan Si Kenthir yang kini memancarkan aura hijau misterius. Di sebelahnya, Ibu Susi dengan Ratu Lautannya yang dingin dan biru.
+
+Pertandingan final berlangsung sengit. Budi dan Ibu Susi saling adu strategi dalam mengelola koloni plankton mereka. Simulasi bioluminesensi v.7.4b memang luar biasa. Layar Budi menampilkan triliunan titik cahaya virtual yang bergerak dinamis, merespons setiap perintahnya dengan pendaran yang memukau. Jamur Kilau Abadi bekerja tanpa cela, menjaga Si Kenthir tetap dingin dan responsif meski menjalankan simulasi terberatnya.
+
+Namun, di detik-detik terakhir, saat Budi hanya perlu satu klik untuk memicu "Ledakan Supernova Planktonik," manuver pamungkas yang akan memberinya kemenangan, bencana terjadi. Seluruh lampu di balai kota berkedip liar, lalu padam. Layar-layar raksasa menjadi hitam. Terdengar teriakan kaget dari penonton. Rupanya, beban kolektif dari semua komputer peserta yang menjalankan simulasi bioluminesensi ultra-realistis telah membuat gardu listrik utama kota kelebihan beban.
+
+Komputer Ibu Susi langsung mati. Tapi Si Kenthir, berkat Jamur Kilau Abadi, masih menyala, meskipun layarnya meredup drastis dan jamur itu sendiri mulai berkedip tak menentu. Dalam kegelapan total, Budi panik. Ia tidak bisa melihat *mouse* atau *keyboard*-nya. Kemenangan sudah di depan mata, tapi terhalang oleh kegelapan harfiah.
+
+Tiba-tiba, secercah cahaya lembut menerangi area sekitar mejanya. Itu berasal dari sudut ruangan pribadinya, tempat lampu darurat kunang-kunang miliknya berada. Entah bagaimana, panitia meminjamnya sebagai "pencahayaan cadangan artistik." Cahaya lembut dari stoples kunang-kunang itu cukup bagi Budi untuk melihat posisi *mouse*-nya. Bahkan, sepertinya ada percikan bio-elektrik kecil dari stoples itu yang menyambar *port* USB Si Kenthir, memberikan dorongan energi mikro sesaat. Dengan satu klik terakhir yang mantap, Budi mengaktifkan Ledakan Supernova Planktonik.
+
+Layar Si Kenthir kembali menyala terang sesaat, menampilkan kemenangan gemilang Budi, sebelum akhirnya ikut padam seiring matinya Jamur Kilau Abadi yang kehabisan "jus biologis"-nya. Balai kota hening sejenak, lalu meledak dalam sorak-sorai (yang diterangi oleh senter ponsel).
+
+## Setelah Cahaya Padam: Trofi, Konfiskasi, dan Alga Digital
+
+Budi Warsono dinobatkan sebagai juara Piala Plankton Gemilang. Trofinya bukanlah piala emas atau cek raksasa, melainkan sertifikat berbingkai kulit kerang yang menyatakan dia sebagai "Master Cahaya Digital Kota Kunang-Kuningan" dan voucher seumur hidup untuk pakan plankton virtual kualitas premium. Jamur Kilau Abadi, yang kini tampak layu dan kusam, segera menarik perhatian Pak Lurah.
+
+"Ini artefak penting, Nak Budi," kata Pak Lurah sambil mencoba mengambil jamur itu. "Harus diamankan di kantor kelurahan untuk penelitian lebih lanjut. Saya curiga ini bisa meningkatkan kualitas suara *speaker* mesin karaoke saya."
+
+Budi, dengan bantuan beberapa nelayan yang terkesan dengan kemenangannya, berhasil mempertahankan jamurnya, berargumen bahwa jamur itu terikat secara spiritual dengan Si Kenthir. Ibu Susi, meskipun kalah, menghampiri Budi. "Oke, jamurmu lumayan," akunya enggan. "Tapi udang pendinginku tetap lebih efisien secara termodinamika."
+
+Kehidupan Budi kembali normal, atau senormal mungkin di Kota Kunang-Kuningan. Si Kenthir, setelah "diisi ulang" dengan menempatkan jamur di dekat tumpukan kompos selama seminggu, kembali berfungsi, meskipun cahayanya kini lebih redup. Budi menemukan bahwa jamur itu membutuhkan perawatan khusus: ia harus mengunduh file "paket nutrisi alga digital" dari forum-forum internet yang agak meragukan dan "memberi makan" jamur itu melalui *port* USB khusus. Kadang-kadang, jika Budi lupa memberinya makan, komputernya akan mengeluarkan suara seperti perut keroncongan.
+
+Kota Kunang-Kuningan terus melanjutkan kehidupannya yang absurd, perpaduan aneh antara tradisi pesisir, teknologi digital, dan fenomena bioluminesensi alam (dan buatan). Budi tetap menjadi master "Manajemen Koloni Plankton Cahaya," sesekali bertanya-tanya apakah ikan-ikan gelodok di hutan bakau sudah berhasil membentuk serikat pekerja mereka dan apa saja tuntutan mereka. Mungkin tunjangan lumpur atau jam kerja yang lebih fleksibel saat air pasang. Siapa tahu? Di kota ini, segalanya mungkin terjadi, selama ada cukup cahaya, baik dari layar maupun dari makhluk hidup.
+
+---
+**Illustration:** "A dimly lit room where an old, dusty computer tower sits on a desk. A strange, glowing green mushroom resembling a cauliflower-disco ball hybrid is fused onto the computer's processor heat sink. Cables inside the computer case glow faintly green. In the background, barely visible in the gloom, is a large glass jar filled with glowing fireflies, casting a soft, eerie light on the scene. The computer screen shows a complex simulation of glowing blue plankton."

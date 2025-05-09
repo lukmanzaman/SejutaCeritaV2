@@ -1,0 +1,112 @@
+# Penderitaan Luksurius Seujung Lidah
+
+Pringgodani Sastrodirjo, seorang pria yang namanya terdengar jauh lebih megah daripada saldo rekening banknya atau pilihan dasinya yang cenderung berwarna tanah lembap, menjalani hidupnya di antara tumpukan faktur dan aroma samar mesin fotokopi yang terlalu banyak bekerja. Sebagai akuntan junior di firma akuntansi "Utang Jaya Selamanya", puncak kegembiraan Pringgodani biasanya adalah menemukan ketidaksesuaian senilai tujuh belas rupiah dalam laporan neraca bulanan klien pabrik kancing. Namun, di relung jiwanya yang paling tersembunyi, di balik kacamata berbingkai tebal yang sering melorot, bersemayam sebuah ambisi yang membara: mencicipi kemewahan sejati. Bukan jenis kemewahan yang diiklankan di majalah—mobil sport yang tidak praktis, jam tangan yang bisa membeli sebuah pulau kecil—tetapi kemewahan yang lebih subtil, lebih... pedih.
+
+Secara kebetulan yang hanya bisa dijelaskan oleh takdir atau kesalahan pengiriman pos, Pringgodani suatu hari menerima majalah yang salah alamat. Bukan "Akuntansi Hari Ini" yang ditunggu-tunggunya, melainkan "Caviar & Capsaicin: Jurnal Kemewahan Gastro-Algik". Di sanalah, di antara artikel tentang sendok sup berlapis iridium dan bantal sutra yang diisi bulu burung dodo kloningan, Pringgodani menemukan pencerahan. Ternyata, di lingkaran sosial tertentu yang begitu eksklusif hingga keberadaannya nyaris bersifat teoretis, simbol status tertinggi, puncak kemewahan absolut, bukanlah berlian atau kapal pesiar, melainkan sambal. Bukan sembarang sambal, tentu saja, tetapi sambal dengan tingkat kepedasan yang begitu ekstrem, begitu transendental, hingga mampu menginduksi pengalaman mendekati kematian ringan dan apresiasi mendalam terhadap sistem irigasi pribadi.
+
+"Kriteria barang mewah sejati," tulis seorang kontributor bernama—dan Pringgodani bersumpah dia tidak salah baca—Baron Von Guttenschmerz, "bukanlah kelangkaan materialnya, melainkan kelangkaan kemampuan untuk menahannya tanpa kehilangan martabat, kesadaran, atau lapisan mukosa esofagus."
+
+Sebuah percikan menyala dalam diri Pringgodani. Ini dia! Jalan menuju kemewahan yang tidak memerlukan warisan tak terduga atau kemenangan lotere yang secara statistik mustahil. Yang dia butuhkan hanyalah sambal yang benar-benar, sungguh-sungguh, secara astronomis menyakitkan.
+
+## Warisan yang Menggigit di Loteng Berdebu
+
+Pencarian Pringgodani dimulai di tempat yang paling tidak glamor: loteng rumah peninggalan kakek buyutnya, seorang pria eksentrik yang konon menghabiskan masa tuanya mencoba mengajari burung beo peliharaannya tabel perkalian dan meracik ramuan aneh. Di antara tumpukan koran menguning yang melaporkan pendaratan di bulan (yang oleh kakek buyutnya dianggap sebagai tipuan yang melibatkan banyak keju dan aktor kerdil), Pringgodani menemukan sebuah peti kayu kecil berukir naga bersin. Di dalamnya, terbungkus kain beludru kumal, terdapat buku catatan bersampul kulit yang retak-retak dan selembar kertas perkamen yang tampak penting.
+
+Buku catatan itu berisi resep-resep yang meragukan: "Sup Penghilang Ingatan Jangka Pendek", "Tumis Kecoa untuk Kejernihan Pikiran", dan "Salep Anti Gravitasi (Efek Samping: Sedikit Mengambang)". Namun, di lembar perkamen itulah Pringgodani menemukan harta karunnya: sebuah resep bertuliskan "Sambal Kiamat Niskala" dengan tinta yang tampak terbuat dari arang dan penyesalan.
+
+Bahan-bahannya terdengar seperti inventaris toko penyihir yang sedang obral: Cabai Hantu Tujuh Neraka (hanya tumbuh di lereng Gunung Merapi Meletus-Letus pada malam bulan purnama kembar), Cuka dari Air Mata Buaya yang Menyesal, Garam dari Lautan yang Terlupakan (diduga terletak di dimensi saku di belakang lemari es), dan—ini yang paling aneh—"Sejumput Debu Filateli Membara".
+
+Pringgodani mengerutkan kening. Debu filateli? Dia ingat kakek buyutnya juga seorang kolektor perangko yang obsesif. Dia menemukan album perangko tua di peti yang sama. Salah satu halamannya didedikasikan untuk seri "Flora Berbahaya Dunia", menampilkan perangko bergambar Venus Flytrap yang tampak lapar, Kaktus Peluk Pembunuh, dan—ya ampun—sebuah perangko kecil bergambar cabai merah menyala dengan latar belakang gunung berapi. Perangko "Cabai Hantu Tujuh Neraka, Republik Otonom Api Abadi". Di sudut perangko itu, hampir tak terlihat, ada noda bubuk halus berwarna oranye kecokelatan. Mungkinkah ini "Debu Filateli Membara"? Tampaknya terlalu absurd untuk jadi kenyataan, yang dalam logika dunia baru Pringgodani, justru membuatnya sangat mungkin benar. Detail ini, betapapun kecilnya, tersimpan di benaknya, seperti remah roti di saku jas yang baru dicuci kering.
+
+## Ekspedisi ke Puncak Marmut Berpijar
+
+Mendapatkan bahan-bahan lain terbukti menjadi tantangan tersendiri. Cuka Air Mata Buaya yang Menyesal berhasil dia dapatkan melalui barter daring yang rumit melibatkan tiga buah stapler antik dan sebuah janji untuk tidak pernah bertanya bagaimana cuka itu dipanen. Garam dari Lautan yang Terlupakan secara mengejutkan tersedia di sebuah toko makanan kesehatan hipster di pusat kota, dijual dengan harga setara gaji Pringgodani selama dua minggu, dikemas dalam toples kaca mungil dengan label "Garam Nirvana Purba - Mungkin Mengandung Jejak Waktu yang Hilang".
+
+Namun, Cabai Hantu Tujuh Neraka adalah masalah lain. Gunung Merapi Meletus-Letus, menurut peta daring yang meragukan dan beberapa blog perjalanan petualangan ekstrem, terletak di sebuah kepulauan kecil yang tidak terdaftar di sebagian besar peta dunia. Dan yang lebih penting, lerengnya dijaga ketat. Bukan oleh tentara atau penjaga keamanan swasta, tetapi oleh koloni marmut gunung yang sangat teritorial dan, menurut satu sumber anonim yang sangat tidak dapat diandalkan, "dipersenjatai secara minimalis dengan replika senjata api era Perang Dingin".
+
+Pringgodani, berbekal ransel berisi makanan ringan kedaluwarsa, kompas yang jarumnya terus menunjuk ke arah toko donat terdekat, dan album perangko kakek buyutnya (untuk berjaga-jaga), memulai ekspedisi paling absurd dalam hidupnya. Perjalanan itu melibatkan menumpang kapal kargo pengangkut karet gelang bekas, berdebat dengan seekor kakatua yang bersikeras bahwa Pringgodani berutang padanya uang sewa, dan akhirnya mendaki lereng gunung berapi aktif yang udaranya berbau belerang dan ambisi yang gagal.
+
+Dan benar saja, di dekat puncak, di antara kepulan asap vulkanik dan bebatuan obsidian yang tajam, Pringgodani berhadapan dengan mereka. Sekelompok marmut gempal mengenakan rompi anti peluru mini yang terbuat dari kulit kacang, memegang senapan serbu mainan dengan ekspresi serius yang menggelikan. Pemimpin mereka, seekor marmut dengan bekas luka di moncongnya dan topi baret miring, melangkah maju sambil mencicitkan sesuatu yang terdengar seperti tuntutan diplomatik.
+
+"Permisi," kata Pringgodani, merasa konyol luar biasa. "Saya hanya perlu... beberapa cabai. Untuk tujuan... kemewahan pribadi."
+
+Negosiasi berlangsung alot. Marmut-marmut itu ternyata adalah negosiator ulung, menuntut imbalan berupa pasokan kacang macadamia panggang madu seumur hidup, hak eksklusif atas semua remah biskuit yang jatuh di lereng gunung, dan pengakuan kedaulatan mereka atas zona radius lima meter di sekitar koloni mereka. Pringgodani, setelah perdebatan sengit mengenai definisi "seumur hidup" untuk marmut (yang ternyata, secara mengejutkan, cukup panjang), akhirnya setuju. Sebagai gantinya, dia diizinkan memetik tepat tujuh buah Cabai Hantu Tujuh Neraka, yang tampak bersinar redup dengan cahaya internal yang mengganggu.
+
+## Pertemuan dengan Lingkaran Dalam Capsaicin
+
+Kembali ke peradaban (atau setidaknya, versi peradaban yang melibatkan kemacetan lalu lintas dan tagihan kartu kredit), Pringgodani, dengan bahan-bahan legendaris di tangannya, memutuskan untuk mencoba masuk ke lingkaran elite sambal mewah. Dia mengirim email ke alamat yang tertera di majalah "Caviar & Capsaicin", menyatakan niatnya untuk berpartisipasi dalam "Kompetisi Tahunan Sensasi Tertinggi", acara paling bergengsi di kalender sosial para pencinta pedas ekstrem.
+
+Secara mengejutkan, dia menerima balasan. Bukan dari Baron Von Guttenschmerz sendiri, tetapi dari asistennya, seorang wanita bernama Helga Umlaut, yang komunikasinya singkat, efisien, dan sedikit mengancam. Pringgodani diundang ke sebuah pertemuan pra-kompetisi di kediaman Baron.
+
+Kediaman Baron Von Guttenschmerz bukanlah rumah, melainkan sebuah monumen untuk ekses yang berhubungan dengan cabai. Dindingnya dilapisi mozaik yang menggambarkan sejarah sambal dari zaman Aztec hingga era molekuler. Air mancur di tamannya tidak menyemprotkan air, melainkan ekstrak capsaicin ringan (dengan papan peringatan "Dilarang Berenang atau Menyelam"). Bahkan gagang pintunya berbentuk seperti cabai Carolina Reaper berlapis emas.
+
+Di dalam, Pringgodani bertemu dengan para anggota lingkaran dalam. Ada Anastasia Glitterbomb, seorang sosialita dengan rambut sewarna matahari terbenam buatan dan tawa yang bisa memecahkan kaca anti peluru. Dia memandang Pringgodani dari atas ke bawah seolah-olah dia adalah noda yang tidak diinginkan pada karpet Persia miliknya.
+
+"Oh, lihat, Helga," cibir Anastasia, menyesap sesuatu yang tampak seperti smoothie paprika dari gelas kristal. "Mereka membiarkan rakyat jelata masuk sekarang? Standar benar-benar menurun."
+
+Dan tentu saja, ada Baron Von Guttenschmerz sendiri. Seorang pria jangkung kurus dengan cambang yang dipelintir rapi, monokel bertengger di satu mata, dan aura kebosanan aristokrat yang begitu kental hingga hampir bisa dirasakan. Dia mengamati Pringgodani dengan minat seorang ahli entomologi yang menemukan spesies kumbang baru yang agak mengecewakan.
+
+"Ah, Tuan Sastrodirjo," kata Baron, suaranya halus seperti sutra tetapi dingin seperti es kering. "Saya dengar Anda memiliki ambisi... pedas. Menarik. Kebanyakan orang puas dengan sensasi ringan dari jalapeño atau, Tuhan melarang, saus tomat." Dia bergidik sedikit.
+
+Baron selalu terlihat memegang sebotol air mineral merek 'Eau de Roche Profonde' yang tampak biasa saja, dengan label biru sederhana. Dia sering menyesapnya, terutama setelah mencicipi sesuatu yang pedas, sambil kadang-kadang mengeluh bahwa airnya 'kurang memiliki kedalaman mineral yang dijanjikan'. Pringgodani, terlalu sibuk merasa terintimidasi, tidak terlalu memperhatikan botol atau keluhan Baron yang berulang kali.
+
+Pertemuan itu diisi dengan percakapan tentang "profil rasa rasa sakit", "tekstur penderitaan", dan perdebatan sengit mengenai apakah sambal yang dibuat dengan cabai yang ditanam secara hidroponik memiliki "jiwa" yang sama dengan yang tumbuh liar di lereng gunung berapi yang dijaga marmut. Pringgodani kebanyakan hanya mengangguk dan mencoba untuk tidak menumpahkan minuman sambal ringan yang disajikan dalam gelas brendi.
+
+## Ritual Dapur Nyi Blorong Api
+
+Kompetisi tinggal seminggu lagi. Pringgodani tahu dia tidak bisa hanya mencampur bahan-bahannya dalam mangkuk. Resep kakek buyutnya samar-samar menyebutkan proses "penyelarasan kosmik" dan "pengadukan berlawanan arah jarum jam selama tiga siklus bulan". Merasa putus asa, Pringgodani mencari bantuan dari satu-satunya sumber yang mungkin memahami kegilaan ini: Nyi Blorong Api.
+
+Nyi Blorong Api adalah legenda urban di kalangan pencinta makanan ekstrem. Konon, dia adalah seorang wanita tua yang tinggal di gubuk terpencil di tepi rawa-rawa yang dipenuhi kunang-kunang halusinogenik. Dia tidak pernah berbicara, hanya berkomunikasi melalui serangkaian desisan, ketukan ritmis pada wajan besinya, dan tatapan mata yang seolah bisa melihat langsung ke dalam jiwa seseorang dan menilai kadar kolesterolnya.
+
+Pringgodani menemukannya persis seperti yang dideskripsikan. Gubuknya berbau rempah-rempah eksotis, ozon, dan sedikit keputusasaan. Nyi Blorong Api, seorang wanita kecil keriput dengan rambut seputih salju yang disanggul ketat, duduk bersila di depan tungku tanah liat yang apinya menari-nari dengan warna biru dan hijau yang tidak wajar.
+
+Tanpa mengucapkan sepatah kata pun, Pringgodani menunjukkan resep perkamen dan bahan-bahannya. Nyi Blorong Api memeriksanya dengan saksama, mengendus Cabai Hantu Tujuh Neraka dengan ekspresi yang tak terbaca, dan mencicipi sejumput Garam dari Lautan yang Terlupakan. Kemudian, dia mengangguk pelan dan memberi isyarat agar Pringgodani mengikutinya ke dapur belakang, yang lebih mirip laboratorium alkemis daripada tempat memasak.
+
+Proses pembuatan "Sambal Kiamat Niskala" adalah sebuah ritual. Nyi Blorong Api bergerak dengan keanggunan seorang penari balet yang sedang melakukan operasi otak. Dia menghaluskan cabai menggunakan lumpang dan alu yang terbuat dari batu meteorit, mengukur cuka dengan pipet kaca yang berukir simbol-simbol aneh, dan menambahkan garam sejumput demi sejumput sambil bersenandung nada monofonik yang membuat bulu kuduk Pringgodani berdiri.
+
+Ketika tiba saatnya menambahkan "Debu Filateli Membara", Pringgodani dengan hati-hati mengeluarkan album perangkonya. Dia menunjuk ke noda bubuk oranye di perangko cabai itu. Nyi Blorong Api memeriksanya, lalu mengambil penjepit perak kecil dan dengan hati-hati mengikis sedikit bubuk itu—hanya beberapa butir—ke dalam ramuan sambal yang bergolak perlahan di wajan besi. Kemudian, dia mengambil perangko itu sendiri, menatapnya sejenak, lalu dengan gerakan tak terduga, melemparkannya ke dalam api tungku, di mana perangko itu terbakar dengan kilatan hijau singkat. Pringgodani tersentak, tetapi Nyi Blorong Api hanya menatapnya dengan tajam, seolah berkata, "Beberapa hal lebih baik dibiarkan terbakar."
+
+Pengadukan berlawanan arah jarum jam ternyata benar-benar dilakukan, diiringi ketukan ritmis Nyi Blorong Api pada tepi wajan. Proses itu berlangsung selama berjam-jam, di bawah cahaya bulan yang menyelinap masuk melalui celah atap. Hasil akhirnya adalah stoples kecil berisi sambal berwarna merah gelap yang nyaris hitam, memancarkan panas yang terasa bahkan tanpa menyentuhnya, dan aroma yang kompleks—pedas, tentu saja, tetapi juga sedikit berasap, dengan nada dasar yang aneh, hampir metalik.
+
+## Kompetisi Tahunan Sensasi Tertinggi
+
+Hari kompetisi tiba. Diadakan di sebuah ballroom hotel mewah yang didekorasi dengan patung es berbentuk cabai raksasa dan tirai beludru berwarna paprika, suasananya tegang dan penuh antisipasi. Para kontestan—sekumpulan individu eksentrik yang tampak seperti campuran antara bangsawan Eropa yang bosan dan ilmuwan gila—berdiri di belakang meja pameran kecil, masing-masing dengan kreasi sambal mereka yang mengerikan.
+
+Juri duduk di meja panjang di depan panggung. Selain Baron Von Guttenschmerz yang tampak angkuh seperti biasa, ada Dr. Phileas Foton, seorang fisikawan kuantum yang membawa alat aneh yang disebutnya "Spektrometer Resonansi Penderitaan", dan Lady Seraphina Verse, seorang penyair pemenang penghargaan yang bertugas mendeskripsikan pengalaman rasa dalam bentuk haiku atau soneta, tergantung pada tingkat keparahannya.
+
+Kompetisi berlangsung lambat dan menyiksa. Para juri mencicipi setiap sambal dengan sendok obsidian kecil, diikuti dengan ritual pembersihan langit-langit mulut menggunakan air mineral 'Eau de Roche Profonde' (yang lagi-lagi dikeluhkan Baron karena 'karakter mineralnya yang datar') dan biskuit tawar yang konon terbuat dari debu bintang.
+
+Reaksi mereka bervariasi. Beberapa sambal hanya menghasilkan dengusan menghina dari Baron dan pembacaan puisi yang sopan dari Lady Seraphina ("Oh, lada lembut menyapa lidah / Seperti sapa mentari pagi / Kurang sengat, kurang menggigit."). Yang lain menyebabkan Dr. Foton mencatat pembacaan tinggi pada spektrometernya ("Fluktuasi kuantum signifikan terdeteksi! Ada kemungkinan pergeseran realitas minor!") dan membuat Lady Seraphina terengah-engah sambil menggubah soneta tentang api neraka dan penyesalan abadi.
+
+Sambal Anastasia Glitterbomb, yang disebut "Ledakan Berlian Habanero", membuat Baron mengangkat alis sedikit—pujian tertinggi darinya—tetapi Dr. Foton mengeluh tentang "interferensi frekuensi rendah yang tidak elegan".
+
+Akhirnya, giliran Pringgodani. Dengan tangan sedikit gemetar, dia menyajikan stoples kecil berisi "Sambal Kiamat Niskala". Keheningan menyelimuti ballroom saat para juri mengambil porsi seujung sendok.
+
+Baron Von Guttenschmerz adalah yang pertama mencicipi. Matanya melebar di balik monokelnya. Dia tidak mengatakan apa-apa, tetapi setetes air mata—air mata sungguhan—mengalir perlahan di pipinya. Dia meraih botol 'Eau de Roche Profonde'-nya, tetapi tangannya sedikit gemetar. Sendok obsidiannya jatuh ke meja dengan dentingan pelan, tepat di samping botol airnya.
+
+Dr. Phileas Foton mencicipi berikutnya. Spektrometernya langsung menggila, mengeluarkan suara sirene melengking dan mencetak grafik yang tampak seperti detak jantung alam semesta yang sedang mengalami serangan panik. "Tak terukur! Skalanya rusak! Ini... ini melampaui Diagram Scoville-Higgs! Ini adalah Singularitas Kepedasan!" serunya, sebelum matanya berputar ke belakang dan dia terkulai lemas di kursinya.
+
+Lady Seraphina Verse, setelah jeda yang menegangkan, hanya bisa membisikkan satu kata dengan suara serak: "Niskala." Lalu, dia mulai tertawa, tawa yang semakin keras dan histeris, hingga akhirnya dia berdiri di atas meja, merobek puisinya, dan mengumumkan bahwa dia akan meninggalkan sastra untuk bergabung dengan sirkus sebagai penelan api.
+
+## Misteri Air Mineral dan Akhir yang Ambigu
+
+Kehebohan terjadi. Anastasia Glitterbomb menjerit tidak percaya. Beberapa penonton pingsan. Yang lain mulai berhalusinasi ringan, mengklaim bisa melihat warna musik jazz yang dimainkan lembut di latar belakang.
+
+Di tengah kekacauan itu, Pringgodani melihat sesuatu. Saat Baron Von Guttenschmerz mencoba menenangkan diri dengan meneguk air mineralnya, tangannya yang gemetar membuat botol itu sedikit miring. Sinar lampu gantung mengenai labelnya pada sudut tertentu, dan Pringgodani melihat sesuatu yang tidak dia perhatikan sebelumnya. Di bawah tulisan 'Eau de Roche Profonde', tercetak dengan huruf sangat kecil, hampir tak terlihat, adalah kalimat: *"Peringatan: Dapat menetralkan efek capsaicin tingkat ekstrem. Efek samping: Kehilangan kemampuan merasakan sukacita secara permanen."* Air mineral itu bukanlah pembersih langit-langit mulut biasa. Itu adalah penawar rahasia Baron! Dan keluhannya tentang 'karakter mineral yang datar' mungkin adalah caranya mengalihkan perhatian dari fakta bahwa dia sebenarnya tidak merasakan kepedasan sehebat yang lain. Semua ini tersembunyi di depan mata.
+
+Dan kemudian, Pringgodani teringat detail lain: sendok Baron yang jatuh. Dia melirik ke meja juri. Sendok obsidian itu tergeletak di sana. Di gagangnya, yang selalu dia pikir hanyalah ukiran dekoratif, kini tampak jelas: serangkaian simbol kecil yang mirip dengan yang ada di pipet Nyi Blorong Api, dan—Pringgodani menahan napas—simbol yang sama persis dengan yang ada di sudut perangko cabai kakek buyutnya yang sekarang sudah menjadi abu.
+
+Baron Von Guttenschmerz, setelah berhasil menenangkan diri (berkat air ajaibnya), bangkit berdiri. "Tuan Sastrodirjo," katanya, suaranya sedikit tegang. "Anda... Anda telah menciptakan sesuatu yang... melampaui kemewahan. Ini adalah sesuatu yang lain. Sesuatu yang... berbahaya."
+
+Apa yang terjadi selanjutnya agak kabur. Pringgodani dinyatakan sebagai pemenang, tetapi tidak ada perayaan. Para juri yang tersisa (Baron) dan penonton tampak terguncang, menatap stoples kecil sambal itu dengan campuran kekaguman dan ketakutan. Anastasia Glitterbomb menatap Pringgodani dengan kebencian murni.
+
+Pringgodani meninggalkan ballroom dengan piala berbentuk cabai emas (yang ternyata cukup berat) dan perasaan aneh yang menggelisahkan. Dia telah mencapai puncak dunia kemewahan absurd ini, tetapi rasanya hampa. Dia telah menggunakan resep kakek buyutnya, termasuk "Debu Filateli Membara" yang misterius dari perangko itu. Perangko yang dibakar Nyi Blorong Api. Perangko dengan simbol yang sama di sendok Baron. Apa sebenarnya yang telah dia ciptakan? Apakah itu benar-benar hanya sambal? Atau apakah resep itu, seperti ramuan kakek buyutnya yang lain, memiliki tujuan yang berbeda, lebih aneh?
+
+Ketika dia sampai di rumah, di apartemennya yang sederhana yang kini terasa asing, dia meletakkan piala itu di sebelah tumpukan laporan akuntansi. Dia membuka stoples "Sambal Kiamat Niskala". Aromanya memenuhi ruangan, kuat dan membingungkan. Dia mengambil tusuk gigi, mencelupkannya sedikit, dan ragu-ragu.
+
+Apakah dia akan mencicipinya sendiri? Mengalami "Singularitas Kepedasan" yang membuat fisikawan pingsan dan penyair ingin bergabung dengan sirkus? Apakah ini kemewahan sejati yang dia cari? Ataukah ini hanya langkah terakhir menuju jenis penderitaan yang berbeda, yang tidak ada hubungannya dengan Scoville tetapi lebih pada jiwa? Apakah rahasia sebenarnya terletak pada sambal itu, atau pada air mineral Baron, atau pada simbol di sendok dan perangko yang terbakar itu? Mungkin Nyi Blorong Api tahu, tapi dia tidak akan pernah bicara.
+
+Pringgodani Sastrodirjo, sang akuntan yang kini menjadi raja sambal tanpa mahkota, menatap tusuk gigi berlapis cairan merah gelap itu. Masa depannya terasa sangat pedas, dan sangat, sangat tidak pasti. Dia tidak tahu apakah harus tertawa atau menangis, jadi dia hanya duduk di sana, di tengah aroma kiamat dan faktur yang belum diproses, bertanya-tanya apakah marmut di gunung berapi itu sudah menerima kiriman kacang macadamia mereka.
+
+---
+**Illustration:** "A ridiculously opulent ballroom decorated with giant chili pepper ice sculptures. At the judges' table, chaos reigns: one judge, a physicist in a lab coat, lies slumped unconscious next to a sparking, smoking scientific device labeled 'Penderitaan-O-Meter'. Another judge, a poet in dramatic robes, stands atop the table hysterically laughing and tearing up scrolls of parchment. The central judge, Baron Von Guttenschmerz, looking pale despite his monocle and aristocratic air, clutches a bottle of 'Eau de Roche Profonde' mineral water, its tiny warning label subtly visible. His fallen obsidian spoon lies nearby, revealing strange symbols etched on its handle. In the foreground, Pringgodani Sastrodirjo, a bewildered accountant in an ill-fitting suit, holds a small, almost black jar of chili paste, looking utterly confused amidst the pandemonium. Anastasia Glitterbomb glares daggers at him from the sidelines."

@@ -1,0 +1,54 @@
+# Insiden Lobak dan Hidrolika Kleptokratik
+
+## Kegelisahan Filatelis di Tepi Selokan
+
+Pramudya Lengket, seorang pria yang namanya terdengar seperti deskripsi pekerjaannya jika ia memilih berkarir di pabrik lem, adalah seorang filatelis. Bukan sembarang filatelis, melainkan seorang filatelis yang meyakini bahwa perangko bukan sekadar secarik kertas bergambar dengan perekat di belakangnya. Baginya, setiap perangko adalah jendela menuju jiwa sebuah bangsa, atau setidaknya jiwa petugas pos yang sedang bosan saat mendesainnya. Koleksi kebanggaannya, yang disimpan dalam album berlapis beludru sintetis anti-jamur (klaim produsen yang belum teruji secara independen), adalah seri langka "Sayuran Berfilsafat dari Pelosok Negeri". Primadonanya adalah "Lobak Merenung dari Lembah Bawang", sebuah perangko yang menampilkan umbi lobak dengan ekspresi kontemplatif yang mengalahkan para pemikir Yunani kuno.
+
+Ironisnya, surga filatelis Pramudya terletak persis di sebelah neraka pribadinya: Kanal Irigasi Utama Kelurahan Tirta-Rekat. Kelurahan yang namanya secara harfiah berarti "Desa Air Lengket" ini memang memiliki obsesi ganda terhadap air dan benda-benda yang menempel. Kanal beton masif itu mengular di belakang rumahnya, membawa air (dan sesekali sampah plastik tak dikenal) dari Waduk Gemblung menuju sawah-sawah hipotetis yang lebih sering muncul dalam proposal anggaran daripada di dunia nyata. Bagi Pramudya, kanal itu adalah monster basah yang selalu mengancam integritas perekat perangko-perangko kesayangannya. Embun pagi saja sudah cukup membuatnya berkeringat dingin dan memeriksa tingkat kelembapan di ruang koleksinya dengan higrometer buatan sendiri dari rambut neneknya dan sebatang lidi.
+
+"Kelembapan ideal untuk perekat perangko seri 'Fauna Endemik Salah Cetak' adalah 47.8 persen," gumamnya pada suatu pagi, sambil mengelap embun dari jendela yang menghadap kanal. "Hari ini sudah 49.2 persen! Bencana!"
+
+## Departemen Pengairan dan Kelekatan Universal
+
+Penanggung jawab utama atas Kanal Irigasi Utama dan, secara tidak langsung, tingkat kecemasan Pramudya adalah Dewi Siram. Kepala Departemen Pengairan dan Kelekatan Universal Kelurahan Tirta-Rekat ini adalah wanita enerjik yang percaya bahwa solusi semua masalah dunia – mulai dari perubahan iklim hingga susahnya mencari jodoh – terletak pada sistem irigasi yang efisien dan daya rekat perangko yang optimal.
+
+"Pak Pramudya, tenang saja!" seru Dewi suatu hari ketika Pramudya mengajukan keluhan resmi ke-87 tentang potensi rembesan kanal. Dewi sedang sibuk menguji prototipe terbaru "Sprinkler Presisi Filatelis" yang diklaim bisa menyiram tanaman bonsai tanpa membasahi perangko di pot sebelahnya. "Sistem Kanal Tirta-Rekat dirancang dengan teknologi Jerman… atau setidaknya teknisi yang pernah *liburan* ke Jerman. Anti bocor, anti rembes, anti segala bentuk kebasahan tak terencana!"
+
+Pramudya tidak yakin. Terakhir kali ia percaya pada klaim "anti", ia membeli panci anti lengket yang akhirnya menyatu secara molekuler dengan telur mata sapinya.
+
+Sementara itu, figur lain yang sering terlihat di sekitar kanal adalah Pak Gembos. Seorang pensiunan tukang ledeng yang kini menjabat sebagai Konsultan Hidrolika Independen di bawah bendera perusahaannya sendiri, "Solusi Saluran Sentosa". Metode Pak Gembos agak eksentrik. Ia sering terlihat mondar-mandir di tepi kanal sambil memegang batang kayu bercabang (dowsing rod?), sesekali melakukan gerakan yang mirip tarian interpretatif tentang penderitaan pipa tersumbat, dan membawa tas perkakas yang isinya lebih banyak botol minyak angin daripada kunci pas. Satu alat yang selalu dibawanya, tergantung di ikat pinggang kulit imitasi ularnya, adalah sebuah kunci inggris berwarna putih kusam yang tampak aneh. Jika diamati lebih dekat, benda itu terlihat seperti terbuat dari… tapioka yang dipadatkan? Pramudya pernah bertanya, dan Pak Gembos hanya menjawab, "Ini? Oh, ini Kunci Tapioka™ edisi terbatas. Lebih ramah lingkungan dan bisa terurai hayati jika terjatuh ke dalam sistem." Pramudya memutuskan untuk tidak bertanya lebih lanjut.
+
+## Perburuan Perangko Bencana
+
+Suatu hari, dunia filateli Tirta-Rekat diguncang berita besar. Sebuah seri perangko baru yang sangat langka, "Bencana Basah Bersejarah", akan dilelang di kantor pos kelurahan. Seri ini menampilkan ilustrasi dramatis tentang insiden-insiden terkait air yang terkenal, seperti "Banjir Bandang Pabrik Teh Celup" dan "Tsunami Kecil di Kolam Ikan Lele Pak RT". Yang paling diburu adalah "Geiser Dahsyat Grobogan 1978", sebuah perangko yang konon dicetak hanya tiga lembar karena mesin cetaknya korsleting terkena percikan air dari pendingin ruangan yang bocor.
+
+Hati Pramudya berdebar. Geiser Grobogan! Itu adalah legenda di kalangan kolektor perangko bencana. Ia harus memilikinya. Ini akan melengkapi koleksi "Sayuran Berfilsafat"-nya dengan sempurna, menunjukkan dualitas eksistensi: ketenangan lobak dan kekacauan air. Ia mulai menyusun strategi, menghitung dana darurat (yang biasanya dialokasikan untuk membeli dehumidifier cadangan), dan memata-matai kolektor saingannya, seorang wanita paruh baya bernama Ibu Lintah Darat yang terkenal suka menawar harga perangko dengan agresif sambil mengunyah permen karet rasa terasi.
+
+Fokus Pramudya kini sepenuhnya tercurah pada perburuan perangko Geiser Grobogan. Ia menghabiskan hari-harinya meneliti sejarah lelang, berlatih teknik penawaran bisu, dan bahkan mencoba menghipnotis kucing tetangga agar tidak melintas di depan kantor pos pada hari-H (upaya ini gagal total dan hanya menghasilkan cakaran di hidung). Kegelisahannya tentang kanal irigasi untuk sementara terlupakan, teralihkan oleh prospek kemenangan filatelis. Ini adalah pengalihan fokus klasik, seperti pesulap yang mengayunkan saputangan warna-warni untuk menyembunyikan seekor gajah yang sedang mencuri dompet penonton.
+
+## Hidrolika Tapioka Beraksi
+
+Sementara Pramudya sibuk dengan dunianya yang berukuran beberapa sentimeter persegi, Pak Gembos terlihat semakin sering beraktivitas di dekat sebuah persimpangan kanal yang krusial, tak jauh dari pusat kelurahan. Ia terlihat bergumam pada pipa-pipa, melakukan gerakan tariannya yang semakin ekspresif, dan sesekali mengencangkan atau melonggarkan sesuatu dengan Kunci Tapioka™ kesayangannya. Wajahnya menunjukkan kepuasan seorang seniman yang sedang menyelesaikan mahakaryanya, atau mungkin hanya kekenyangan setelah makan siang nasi bungkus.
+
+Pada hari lelang perangko "Bencana Basah Bersejarah", sesuatu yang aneh terjadi. Pagi itu, langit cerah tanpa awan. Namun, tiba-tiba, air di Kanal Irigasi Utama mulai beriak aneh. Bukan riak biasa, melainkan riak yang mengalir… ke arah yang salah. Air yang seharusnya mengalir dari Waduk Gemblung menuju sawah-sawah nun jauh di sana, kini berbalik arah dengan kecepatan mengkhawatirkan, menuju pusat kelurahan.
+
+Dalam hitungan menit, alun-alun Tirta-Rekat mulai tergenang. Air meluap dari kanal, mengalir deras di jalanan, menciptakan pemandangan Venesia versi lokal yang lebih membingungkan dan mungkin sedikit berbau lumpur. Orang-orang panik. Penjual cilok terapung di gerobaknya. Patung pahlawan lokal "Pejuang Selokan Mampet" kini terendam hingga sebatas pinggang.
+
+Namun, ada satu anomali. Di tengah kekacauan basah itu, sebuah area berbentuk lingkaran sempurna di sekitar Kantor Pos Kelurahan Tirta-Rekat tetap kering kerontang. Seolah-olah ada medan gaya tak terlihat yang menolak air mendekat. Di dalam lingkaran kering itulah Pramudya Lengket berdiri, sedikit bingung tapi bertekad bulat, siap mengikuti lelang. Para pesaingnya, termasuk Ibu Lintah Darat, terjebak di seberang "lautan" alun-alun, berteriak-teriak frustrasi.
+
+Lelang dimulai. Dengan hanya Pramudya sebagai penawar serius yang hadir secara fisik (beberapa mencoba menawar via telepon, tapi sinyal terganggu oleh "interferensi hidrolik", menurut petugas pos), ia berhasil memenangkan perangko "Geiser Dahsyat Grobogan 1978" dengan harga pembukaan. Ironisnya, ketakutannya yang terbesar – air – justru menjadi sekutu tak terduganya.
+
+## Dalang di Balik Genangan
+
+Di sudut alun-alun yang mulai surut, Pak Gembos berdiri sambil menyeka Kunci Tapioka™-nya dengan lap bermotif bunga matahari. Senyum tipis tersungging di bibirnya.
+
+"Sebuah demonstrasi kecil tentang pentingnya pemeliharaan saluran," katanya kepada Dewi Siram yang tampak syok namun berusaha terlihat tenang. "Sepertinya ada sedikit anomali tekanan balik akibat… fluktuasi medan magnet bumi yang mempengaruhi viskositas air. Untungnya, saya kebetulan berada di dekat katup pengendali utama."
+
+Dewi, yang tidak mengerti sepatah kata pun tentang medan magnet dan viskositas tapi perlu menyelamatkan muka departemennya, mengangguk cepat. "Ah, ya! Tentu saja! Fluktuasi! Ini pasti… ya… sebuah 'Pembilasan Sistem Tak Terjadwal' yang sangat… efisien! Pak Gembos, keahlian Anda sungguh tak ternilai!"
+
+Tak lama kemudian, "Solusi Saluran Sentosa" milik Pak Gembos mendapatkan kontrak eksklusif bernilai besar untuk "memperbaiki" sistem irigasi Kelurahan Tirta-Rekat menggunakan teknologi "penyegelan hidrolik berbasis bio-polimer tapioka" yang dipatenkannya. Kebetulan sekali, permintaan untuk album perangko tahan air buatannya juga meroket setelah insiden tersebut. Kunci Tapioka™ itu, ternyata, bukan sekadar alat ramah lingkungan. Itu adalah instrumen presisi untuk memanipulasi katup rahasia di sistem kanal, katup yang hanya diketahui oleh sang desainer asli (yang kebetulan adalah kakek Pak Gembos, seorang insinyur eksentrik yang percaya saluran air bisa digunakan untuk mengirim pesan rahasia). Pak Gembos, sang dalang yang tampak lugu, telah memainkan bidaknya dengan sempurna.
+
+Pramudya Lengket, di rumahnya yang kini dijaga oleh tanggul mini darurat dari tumpukan ensiklopedia lama, menatap perangko Geiser Grobogan dan Lobak Merenung berdampingan. Ia masih tidak mengerti sepenuhnya apa yang terjadi. Tapi entah kenapa, ia merasa ada hubungan kosmik antara lobak yang diam dan air yang mengamuk. Mungkin, pikirnya, kunci kebahagiaan filatelis sejati bukanlah kelembapan yang stabil, melainkan kemampuan untuk mengapung saat banjir datang. Dan mungkin, sedikit perekat tahan air tidak ada salahnya.
+
+---
+**Illustration:** "An absurd scene in an Indonesian village square flooded by an irrigation canal flowing backward. In the middle, a perfectly dry circle surrounds the post office. Inside the circle, a nervous man in glasses (Pramudya) holds a tiny stamp triumphantly. Outside the circle, other people are stuck in the floodwater, looking frustrated, including a middle-aged woman chewing gum angrily (Ibu Lintah Darat). In the background, an old man (Pak Gembos) wearing a fake snakeskin belt with a bizarre white wrench made of tapioca hanging from it, smiles slyly near a large canal pipe. The style should be humorous, slightly cartoonish, with a Douglas Adams-esque feel of chaotic normalcy."

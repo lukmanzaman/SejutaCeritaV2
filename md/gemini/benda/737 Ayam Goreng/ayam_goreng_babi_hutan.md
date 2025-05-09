@@ -1,0 +1,106 @@
+# Elegi Minyak Jelantah dan Akar Wangi
+
+Kwartolo Pingit percaya pada dua hal dalam hidupnya yang penuh tikungan tak terduga: satu, bahwa kesempurnaan ayam goreng adalah puncak peradaban manusia, dan dua, bahwa Chef Gugun Glamor adalah titisan iblis kuliner yang dikirim khusus untuk mencuri mahakaryanya tersebut. Kepercayaan kedua ini, harus diakui, sedikit lebih bergoyang fondasinya dibandingkan yang pertama, terutama karena Kwartolo sendiri belum benar-benar mencapai kesempurnaan yang ia agung-agungkan. Ayam gorengnya di warung "Kriuk Kwartolo", yang terjepit di antara toko reparasi jam weker antik dan agen perjalanan wisata ziarah, memang enak. Cukup enak untuk membuat orang rela mengantre lima menit di jam makan siang. Tapi *sempurna*? Kwartolo merasa kesempurnaan itu selalu selangkah lagi, tersembunyi di balik komposisi tepung panir yang tepat, suhu minyak yang mistis, atau mungkin, durasi perendaman bumbu yang hanya bisa diungkapkan melalui wangsit tengah malam.
+
+Paranoid adalah kata yang terlalu lemah untuk menggambarkan kondisi Kwartolo terhadap Chef Gugun. Gugun, dengan rambut jambulnya yang menentang gravitasi dan kacamata hitam yang dikenakannya bahkan di dalam ruangan remang-remang, membuka restoran "Garing Gemilang" tepat di seberang jalan. Restoran itu berkilauan, minimalis, dan menyajikan ayam goreng di atas piring berbentuk geometris aneh dengan percikan saus artistik yang harganya setara dengan biaya sewa bulanan Kwartolo. Kwartolo yakin seyakin-yakinnya bahwa Gugun mengincarnya. Setiap kali Gugun terlihat melirik ke arah warungnya, Kwartolo langsung membungkuk di balik etalase, berpura-pura mengelap noda tak kasat mata di kaca. Noda sesungguhnya justru ada di celemeknya, sebuah bercak coklat kehijauan misterius di dekat saku bawah yang selalu ia coba bersihkan dengan sia-sia menggunakan campuran sabun colek dan air perasan jeruk nipis, sebuah ritual harian yang sama pentingnya dengan mengganti minyak jelantah. Celemek itu sendiri adalah pusaka warisan kakek buyutnya, seorang kolektor perangko yang gagal. Selain itu, Kwartolo juga memiliki koleksi sendok sup perak peninggalan nenek buyutnya (seorang peramal cuaca amatir), yang dipajangnya di rak reyot di belakang kasir, entah untuk apa.
+
+Sementara Kwartolo sibuk dengan drama persaingannya, di pinggiran kota, di hamparan hijau yang dikenal sebagai Hutan Gerumbul, Bambang Sudiro sedang menjalankan misinya. Bambang adalah seorang pensiunan pegawai Bagian Arsip dan Dokumentasi Entitas Tak Berwujud (sebuah departemen yang keberadaannya sendiri sering diperdebatkan) yang kini mengabdikan masa purnabaktinya untuk melacak dan mendata populasi babi hutan. Metodenya, seperti yang bisa diduga dari latar belakangnya, melibatkan birokrasi yang rumit. Setiap kali menemukan jejak, kotoran, atau bahkan hanya sehelai bulu yang *diduga* milik babi hutan, Bambang akan mengisi Formulir BH-07/Rev.IIIa (Laporan Temuan Spesimen Suidae Potensial), lengkap dengan lampiran sketsa jejak kaki berskala, sampel tanah dari lokasi temuan (dimasukkan ke dalam kantong plastik berlabel), dan pengukuran tingkat kelembaban udara menggunakan higrometer tua yang ia modifikasi dengan antena radio bekas.
+
+"Populasi mereka meningkat signifikan," gumam Bambang pada dirinya sendiri suatu sore, sambil berjongkok memeriksa jejak aneh di tanah lembap dekat pagar belakang warung "Kriuk Kwartolo". Jejak itu besar, tak diragukan lagi milik babi hutan dewasa. Tapi ada yang janggal. Pola tekanannya... hampir seperti... seperti pemakainya mengenakan sepatu bot kerja ukuran 45 yang solnya sudah agak tipis di bagian tumit. "Aneh," catatnya di kolom "Observasi Tambahan" pada formulirnya. "Jejak menunjukkan kemungkinan penggunaan alas kaki artifisial, atau babi hutan ini mengalami kelainan postur berjalan yang sangat spesifik."
+
+## Operasi Mata-Mata Amatir dan Formulir yang Hilang
+
+Obsesi Kwartolo terhadap Gugun mencapai tingkat baru yang mengkhawatirkan. Dia yakin Gugun mengirim mata-mata. Pelanggan baru yang bertanya terlalu banyak tentang jenis tepungnya? Mata-mata. Kurir paket yang salah alamat? Pengalih perhatian. Kucing liar yang tidur di bawah mejanya? Agen intelijen berkaki empat. Puncaknya adalah ketika Kwartolo memutuskan untuk melakukan serangan balasan.
+
+Operasi pertamanya melibatkan penyamaran. Menggunakan pot terakota besar dan beberapa ranting palsu yang dicurinya dari dekorasi lobi bank sebelah, Kwartolo mencoba menyamar sebagai tanaman hias di trotoar depan "Garing Gemilang". Rencananya adalah menguping percakapan pelanggan yang keluar-masuk. Sayangnya, penyamarannya kurang meyakinkan. Seorang anak kecil menunjuknya sambil berteriak, "Lihat, Bu! Om-om pohon!" dan seorang petugas kebersihan kota hampir menyiramnya karena mengira dia adalah bagian dari program penghijauan liar. Operasi itu berakhir prematur ketika Kwartolo bersin akibat alergi serbuk sari plastik dari ranting palsunya.
+
+Upaya kedua lebih canggih, setidaknya dalam konsep. Kwartolo mencoba menyadap saluran telepon "Garing Gemilang" menggunakan dua kaleng susu kental manis bekas yang dihubungkan dengan benang kasur terpanjang yang bisa ia temukan. Dia menghabiskan satu jam di gang belakang yang bau, menempelkan satu kaleng ke dinding restoran Gugun, sementara telinganya terpaku pada kaleng lainnya. Hasilnya? Dia hanya mendengar suara dengungan samar dari unit pendingin udara restoran dan percakapan dua ekor tikus yang sedang berdebat tentang kualitas remah roti di selokan.
+
+Semua kekacauan ini, tentu saja, tidak luput dari perhatian narator kita, seorang penjual koran paruh baya bernama Pak Sastro yang mangkal tak jauh dari kedua warung tersebut. Pak Sastro memiliki kecenderungan untuk mengisi kekosongan informasi dengan imajinasinya sendiri, yang seringkali lebih berwarna daripada kenyataan. "Si Kwartolo itu," katanya kepada pelanggan setianya, Bu Retno sang penjual jamu gendong, "Sudah pasti dia itu agen rahasia yang menyamar jadi tukang ayam goreng. Sedang mengintai sindikat pemalsu saus sambal internasional yang bermarkas di restorannya si Gugun!" Bu Retno hanya mengangguk sopan, terlalu sibuk mengaduk kunyit asam untuk mempertanyakan logika Pak Sastro. Bagi narator kita, persaingan Kwartolo-Gugun adalah drama spionase tingkat tinggi yang terjadi di depan matanya.
+
+Sementara itu, Bambang Sudiro semakin frustrasi. Laporan BH-07/Rev.IIIa miliknya tentang jejak babi hutan bersepatu bot tampaknya lenyap ditelan bumi setelah diserahkan ke Kantor Dinas Kehutanan Lokal. Kantor itu, jika bisa disebut demikian, lebih mirip gudang arsip yang dihuni oleh satu jiwa, Pak Joko Letargi. Pak Joko adalah pria paruh baya dengan kecepatan metabolisme seekor kungkang di hari Minggu yang mendung. Antusiasme terbesarnya dalam hidup adalah mengoleksi dan mengklasifikasikan berbagai jenis lumut yang tumbuh di dokumen-dokumen tua.
+
+"Formulir BH-07?" tanya Pak Joko dengan nada datar ketika Bambang datang untuk menanyakan status laporannya. Matanya menatap kosong ke arah tumpukan kertas setinggi pinggang di mejanya. "Oh, yang itu. Sepertinya saya letakkan di bawah tumpukan Laporan Serangan Ngengat pada Arsip Periode Pra-Kolonial, atau mungkin terselip di antara Panduan Identifikasi Jamur Pelapuk Kayu Jilid Empat." Dia menghela napas panjang. "Atau jangan-jangan terbawa angin saat saya membuka jendela kemarin untuk mengamati *Bryum argenteum* yang tumbuh subur di talang air?"
+
+Bambang menahan keinginan untuk mencabut higrometernya dan menggunakannya untuk tujuan yang tidak ilmiah. "Pak Joko," katanya dengan sabar, "Ini penting. Ada indikasi aktivitas anomali babi hutan di dekat pemukiman. Jejaknya tidak wajar."
+
+Pak Joko mengambil kaca pembesar dan mulai mengamati selembar kertas di atas tumpukannya. "Anomali, ya? Seperti lumut *Schistostega pennata* ini yang tiba-tiba berpendar dalam gelap? Fascinating." Dia sama sekali tidak mendengarkan Bambang.
+
+Bambang menyerah. Birokrasi, bahkan dalam skala mikro seperti ini, adalah tembok yang tak tertembus. Dia harus mengambil tindakan sendiri. Selain jejak aneh itu, ada hal lain yang mengganggunya. Setiap kali dia melewati belakang warung Kwartolo dalam perjalanannya ke Hutan Gerumbul, dia mencium aroma yang aneh. Campuran antara minyak jelantah panas, rempah-rempah gurih, dan... aroma tanah hutan yang basah serta getah pinus? Dan tumpukan tulang ayam di tong sampah Kwartolo – jumlahnya konsisten banyak, tapi jenis tulangnya selalu sama, tulang paha dan dada dari ayam berukuran besar. Bukan tulang sayap atau ceker yang biasanya juga melimpah di warung ayam goreng. Sesuatu yang sangat ganjil sedang terjadi di "Kriuk Kwartolo", dan Bambang bertekad untuk mencari tahu apa itu. Fokus narator kita, Pak Sastro, tentu saja masih terpaku pada 'operasi intelijen' Kwartolo yang gagal total.
+
+## Misteri Celemek Bernoda dan Sendok Sup Perak
+
+Malam itu, dibekali senter, formulir BH-08/Investigasi Lanjutan (yang ia buat sendiri karena tidak ada formulir resmi untuk kasus ini), dan tekad seorang pensiunan yang bosan, Bambang Sudiro memulai misi pengintaiannya. Udara malam terasa sejuk, membawa aroma campuran knalpot dari jalan raya dan wangi bunga melati dari halaman rumah seseorang. Dia menyelinap ke gang sempit di belakang "Kriuk Kwartolo", bergerak sepelan mungkin agar tidak menimbulkan suara.
+
+Warung Kwartolo sudah tutup, gelap dan sunyi. Hanya lampu neon kecil di atas papan nama yang masih menyala redup, memancarkan cahaya kehijauan yang membuat bayangan tampak menari-nari. Bambang bersembunyi di balik tumpukan peti kayu kosong, jantungnya berdebar sedikit lebih kencang dari biasanya – sensasi yang sudah lama tidak ia rasakan sejak insiden salah pengarsipan dokumen penting tentang populasi hantu di gedung parlemen dulu.
+
+Tiba-tiba, pintu belakang warung berderit terbuka. Sesosok bayangan besar muncul dari kegelapan. Bambang menahan napas. Sosok itu bergerak dengan langkah berat namun hati-hati menuju tong sampah besar di sudut gang. Cahaya lampu neon yang redup menyinari sosok itu, dan Bambang hampir tersedak formulirnya sendiri.
+
+Sosok itu... berbulu lebat, berwarna coklat gelap, dengan moncong panjang dan taring kecil yang menyembul. Tak salah lagi, itu seekor babi hutan. Babi hutan yang sangat besar. Tapi yang membuat Bambang tercengang adalah apa yang dikenakan babi hutan itu. Melingkari tubuhnya yang gempal adalah sebuah celemek kotor – celemek Kwartolo, lengkap dengan noda coklat kehijauan misterius yang familiar itu!
+
+Dan bukan hanya itu. Babi hutan itu tidak mengobrak-abrik sampah seperti hewan liar pada umumnya. Dengan cekatan yang mengejutkan, ia mengambil sesuatu dari saku celemeknya. Di bawah cahaya redup, Bambang bisa melihat kilatan perak. Itu adalah salah satu sendok sup antik dari koleksi Kwartolo! Dengan menggunakan sendok itu, si babi hutan mulai *memilah* tulang-tulang ayam di dalam tong sampah dengan fokus seorang ahli bedah. Ia mengangkat satu tulang paha, memeriksanya dengan saksama, lalu dengan ujung sendok, ia mencongkel sesuatu dari dalamnya – mungkin sumsum – sebelum memasukkannya ke dalam mulutnya dengan bunyi *kres* yang memuaskan. Tulang yang sudah 'bersih' diletakkannya dengan rapi di tumpukan terpisah.
+
+Bambang terpaku. Otaknya yang terbiasa dengan logika formulir dan klasifikasi arsip berusaha keras memproses pemandangan surealis di depannya. Babi hutan. Memakai celemek. Makan sumsum tulang ayam goreng. Menggunakan sendok sup perak antik. Ini jauh melampaui kolom "Observasi Tambahan" manapun yang pernah ia isi.
+
+Saat itulah pintu belakang warung berderit lagi. Kwartolo muncul, membawa sekantong plastik hitam besar. Dia tampak lelah tapi puas.
+
+"Boris, kau sudah di sini?" sapa Kwartolo pada si babi hutan. "Maaf agak telat, tadi ada pelanggan terakhir yang cerewetnya minta ampun soal tingkat kekrispian kulit."
+
+Si babi hutan, Boris, mendengus pelan sebagai jawaban, tidak mengalihkan perhatian dari tugasnya memilah tulang.
+
+"Ini jatahmu untuk besok," kata Kwartolo, meletakkan kantong plastik itu di dekat Boris. "Ayam kampung liar dari Lereng Utara. Spesial. Kata kurirku, bulunya lebih mengkilap dari biasanya."
+
+Boris mendongak sejenak, mengendus kantong itu, lalu mengangguk puas sebelum kembali ke tulang-tulangnya.
+
+Dari tempat persembunyiannya, rahang Bambang terjatuh. Jadi... *ini* rahasianya? Bukan resep tepung panir mistis atau suhu minyak ajaib. Rahasia Kwartolo adalah *pemasoknya*. Seekor babi hutan cerdas bernama Boris yang entah bagaimana bisa menemukan ayam kampung liar terbaik di Hutan Gerumbul, jenis ayam yang dagingnya jauh lebih gurih dan bertekstur daripada ayam broiler pucat yang digunakan Gugun Glamor.
+
+Dan imbalannya? Sisa tulang ayam goreng (khusus bagian paha dan dada yang kaya sumsum) dan hak eksklusif untuk meminjam celemek serta sendok sup antik Kwartolo saat 'bertugas' memilah makan malamnya. Noda di celemek itu! Bukan saus, bukan oli, tapi getah pinus dari Hutan Gerumbul yang menempel saat Boris menyelinap masuk dan keluar hutan! Dan koleksi sendok sup itu? Alat makan pribadi Boris!
+
+Persaingan sengit dengan Gugun Glamor yang selama ini menyita perhatian semua orang (terutama narator kita, Pak Sastro) hanyalah asap dan cermin. Pengalih perhatian yang sempurna untuk menutupi operasi paling aneh dalam sejarah kuliner kaki lima. Bambang akhirnya menyadari bahwa jejak sepatu bot itu mungkin berasal dari Kwartolo sendiri saat mengantarkan 'upah' untuk Boris di tepi hutan. Detail-detail kecil yang selama ini tampak tak berhubungan – aroma aneh, jenis tulang yang spesifik, celemek bernoda, sendok sup – kini menyatu membentuk gambaran yang absurd namun (dalam konteks ini) sangat logis.
+
+## Konfrontasi di Gang Belakang dan Diplomasi Babi Hutan
+
+"Kwartolo!" Suara Bambang, serak karena terkejut dan bersembunyi terlalu lama di balik peti bau, memecah kesunyian malam.
+
+Kwartolo dan Boris sama-sama terlonjak kaget. Kwartolo memutar badan, matanya melotot melihat Bambang muncul dari balik peti. Boris menjatuhkan sendok supnya dengan bunyi denting perak yang nyaring di atas aspal.
+
+"Bambang Sudiro? Apa yang kau lakukan di sini?" tanya Kwartolo, berusaha terlihat tenang tapi gagal total. Tangannya secara refleks menyembunyikan kantong plastik berisi ayam di belakang punggungnya.
+
+"Saya yang seharusnya bertanya!" balas Bambang, melangkah maju sambil mengacungkan Formulir BH-08-nya seperti sebuah pedang birokrasi. "Seekor *Sus scrofa* mengenakan apron dapur dan menggunakan peralatan makan perak abad ke-19 untuk mengonsumsi sisa produk unggas olahan? Ini... ini tidak ada dalam buku panduan!"
+
+Boris mendengus tidak senang, merasa privasinya dilanggar. Ia mengambil kembali sendok supnya dan mengacungkannya ke arah Bambang dengan gaya mengancam, seolah menantang duel.
+
+"Tenang, Boris," kata Kwartolo menenangkan. Lalu pada Bambang, "Dengar, Pak Bambang, ini tidak seperti yang terlihat. Maksud saya, ya, ini memang seperti yang terlihat, tapi ada penjelasan logisnya. Semacam."
+
+"Penjelasan logis untuk babi hutan gourmet?" dengus Bambang skeptis. "Saya sudah melihat banyak hal aneh di Bagian Arsip Entitas Tak Berwujud, tapi ini..."
+
+Saat itulah, dari ujung gang, muncul sosok lain. Dengan rambut jambulnya yang berkilauan bahkan di bawah cahaya neon redup dan kacamata hitam bertengger di hidung, Chef Gugun Glamor melangkah masuk. Dia rupanya mengikuti Kwartolo, curiga Kwartolo sedang melakukan transaksi rahasia untuk mendapatkan 'bahan super' yang membuat ayam gorengnya begitu populer (Gugun masih belum bisa menerima bahwa itu mungkin hanya karena Kwartolo tidak pelit bumbu).
+
+"Aha! Tertangkap basah kau, Kwartolo!" seru Gugun penuh kemenangan. Matanya menyapu pemandangan aneh di depannya: Kwartolo yang panik, Bambang yang memegang formulir, dan seekor babi hutan besar bercelemek yang memegang sendok sup. Ekspresi kemenangan Gugun perlahan berubah menjadi kebingungan total. "... Sedang apa ini? Pertemuan klub pecinta kuliner eksotis?"
+
+"Bukan urusanmu, Gugun!" bentak Kwartolo.
+
+"Tentu saja urusanku! Aku tahu kau menyembunyikan sesuatu! Resep rahasia? Pemasok ilegal? Atau... kau sekarang menggunakan... *daging* itu?" Gugun menunjuk Boris dengan jari gemetar, wajahnya pucat pasi membayangkan skandal kuliner terburuk.
+
+Boris, merasa tersinggung karena dituduh sebagai bahan makanan, mendengus keras dan menghentakkan kakinya. Celemeknya berkibar dramatis.
+
+Kekacauan itu mencapai puncaknya ketika sosok keempat muncul dengan langkah pelan dan gontai. Pak Joko Letargi dari Dinas Kehutanan. Dia memegang selembar kertas – Formulir BH-07/Rev.IIIa milik Bambang yang akhirnya ditemukan.
+
+"Pak Bambang," kata Pak Joko dengan nada monoton, "Saya menemukan laporan Anda. Terselip di dalam ensiklopedia lumut kerak Arktik. Ngomong-ngomong soal anomali... babi hutan yang Anda laporkan itu... apakah dia yang ini?" Pak Joko menunjuk Boris dengan dagunya, matanya tiba-tiba bersinar sedikit lebih terang dari biasanya. "Dan... apakah itu *Hypnum cupressiforme* yang tumbuh di celemeknya? Spesimen yang menarik!"
+
+Situasi berubah menjadi komedi absurd. Kwartolo mencoba menjelaskan perjanjian bisnisnya dengan Boris. Bambang mencoba menjelaskan pelanggaran prosedur dan potensi zoonosis (penyakit hewan ke manusia) sambil mengutip pasal-pasal yang relevan dari peraturan kehutanan yang mungkin tidak ada. Gugun masih bingung antara mencuri resep, melaporkan Kwartolo ke dinas kesehatan, atau justru menawarkan kontrak *endorsement* pada Boris ("Bayangkan! Babi Hutan Gourmet, ikon kuliner baru!"). Boris hanya mendengus sesekali, sepertinya lebih tertarik pada sisa sumsum di tulang terakhirnya. Dan Pak Joko? Dia mengeluarkan kaca pembesarnya dan mendekati Boris, bukan untuk menginspeksi si babi, tapi untuk mengamati lebih dekat bercak hijau di celemeknya.
+
+"Luar biasa," gumam Pak Joko. "Teksturnya, warnanya... ini bisa jadi subspesies baru lumut epizoik!"
+
+Akhirnya, setelah serangkaian argumen melingkar, tuduhan yang tidak nyambung, dan penjelasan yang semakin tidak masuk akal, sebuah kesepakatan aneh tercapai. Bambang, melihat potensi untuk studi jangka panjang yang 'unik' (dan mungkin bosan dengan masa pensiunnya), setuju untuk tidak melaporkan Kwartolo dan Boris, dengan syarat ia ditunjuk sebagai 'Konsultan Manajemen Risiko dan Logistik Interspesies' untuk operasi tersebut. Tugasnya termasuk memastikan Boris mencuci sendoknya setelah digunakan dan mengisi formulir baru (BH-09/Laporan Konsumsi Sumsum Harian).
+
+Gugun, setelah menyadari bahwa rahasia Kwartolo bukanlah resep tapi seekor babi pencari ayam, merasa sedikit kecewa tapi juga terinspirasi. Dia memutuskan untuk mencoba konsep serupa, mungkin dengan hewan yang lebih 'glamor'. Beberapa minggu kemudian, "Garing Gemilang" meluncurkan menu spesial "Ayam Tangkapan Musang Liar", yang dengan cepat gagal total karena musang-musang yang disewanya lebih tertarik mencuri dompet pelanggan daripada mencari ayam.
+
+Pak Joko mendapatkan sampel lumut dari celemek Boris (setelah negosiasi alot yang melibatkan janji pasokan tulang ceker tambahan untuk Boris) dan kembali ke kantornya, bahagia karena memiliki materi baru untuk diklasifikasikan.
+
+Dan Kwartolo? Dia bisa sedikit bernapas lega. Rahasianya aman, meskipun sekarang melibatkan lebih banyak birokrasi daripada yang pernah ia bayangkan. Warungnya tetap ramai, ayam gorengnya tetap enak (meskipun belum *sempurna*), dan celemeknya tetap memiliki noda getah pinus misterius, kini dengan sedikit tambahan goresan dari kaca pembesar Pak Joko.
+
+Narator kita, Pak Sastro, tentu saja, punya versi sendiri tentang malam itu. "Sudah kubilang!" serunya keesokan paginya pada Bu Retno. "Itu adalah negosiasi pertukaran sandera antara agen rahasia Kwartolo dan sindikat Gugun! Babi hutan itu adalah kurir pembawa mikrofilm, pensiunan itu negosiator PBB, dan petugas kehutanan itu ahli penjinak bom lumut! Seru sekali!" Bu Retno hanya tersenyum sambil menyerahkan segelas beras kencur, berpikir bahwa dunia memang tempat yang jauh lebih aneh daripada yang terlihat di permukaan koran Pak Sastro. Atau mungkin, hanya imajinasi Pak Sastro saja yang sedikit terlalu subur. Siapa yang tahu pasti? Mungkin hanya Boris yang tahu cerita sebenarnya, tapi dia terlalu sibuk menikmati sumsum tulang ayam berikutnya.
+
+---
+**Illustration:** "A highly detailed, slightly grimy back alley scene at night, lit by a single flickering green neon sign from 'Kriuk Kwartolo' stall. In the center, a very large, intelligent-looking wild boar (Boris) wearing a stained chef's apron proudly holds up a gleaming antique silver soup spoon. Facing him, a bewildered, nerdy-looking retired bureaucrat (Bambang) clutches a stack of official-looking forms. Next to the boar, the stall owner (Kwartolo), looking stressed, tries to shove a black plastic bag behind his back. Peeking around the corner is a flamboyant celebrity chef (Gugun) with gravity-defying hair and sunglasses, looking utterly confused. Nearby, a lethargic park ranger (Joko) ignores everyone, intently examining a green smudge on the boar's apron with a magnifying glass. Absurdist humor style, Indonesian urban setting, clutter of bins and crates around them."

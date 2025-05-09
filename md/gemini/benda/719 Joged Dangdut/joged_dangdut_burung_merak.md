@@ -1,0 +1,80 @@
+# Elegi Ekor Elektromagnetik di Sukamaju Mundur
+
+Di sudut terpencil peradaban, terjepit di antara perkebunan karet yang enggan menghasilkan dan sungai yang arusnya lebih suka berputar-putar daripada mengalir ke laut, berdirilah Desa Sukamaju Mundur. Nama yang kontradiktif ini, konon diberikan oleh seorang petugas sensus yang kebingungan dan sedikit mabuk tuak aren, secara akurat mencerminkan kondisi desa: maju dalam hal antusiasme pada hal-hal ganjil, mundur dalam hampir semua aspek lainnya. Puncak keganjilan tahunan mereka adalah perhelatan akbar nan membingungkan: Kontes Goyang Merak Merdeka, sebuah ajang di mana bukan manusia, melainkan burung merak jantan pilihan, diadu kelincahannya menggoyangkan ekor mengikuti irama dangdut koplo paling mutakhir. Tradisi ini, yang asal-usulnya hilang ditelan kabut sejarah dan argumen sengit antar sesepuh desa, dianggap lebih penting daripada pemilihan kepala desa atau panen raya.
+
+## Babak Pertama: Kegelisahan Pujiono dan Misteri Sehelai Bulu Hijau Neon
+
+Pujiono menggaruk kepalanya yang tidak gatal, sebuah kebiasaan yang muncul setiap kali ia memandang Slamet, merak jantan andalannya. Slamet bukan merak biasa. Tentu, ia memiliki ekor megah dengan corak mata-mata surgawi yang standar, paruh yang cukup runcing untuk mematuk biji jagung maupun kesabaran Pujiono, dan sepasang kaki jenjang yang tampak canggung saat tidak digunakan untuk… yah, bergoyang. Keunikan Slamet terletak pada dua hal: pertama, apresiasinya yang sangat spesifik terhadap musik dangdut. Ia hanya akan menggerakkan satu otot pun jika mendengar alunan syahdu nan menyayat hati dari lagu "Cilok Penghancur Jiwa" yang dibawakan oleh Orkes Melayu Merana Selalu. Lagu lain? Slamet akan mematung seperti karya seni instalasi yang gagal.
+
+Keunikan kedua, dan ini yang sering membuat Pujiono terjaga di malam hari sambil bertanya-tanya pada cicak di langit-langit, adalah sekelompok kecil bulu di pangkal ekornya yang berwarna hijau. Bukan hijau merak biasa yang elegan, melainkan hijau *ngejreng* yang hampir menyerupai stabilo highlighter. Detail ini sering diabaikan orang, dianggap sebagai mutasi genetik minor atau mungkin akibat Slamet pernah tak sengaja duduk di atas cat basah. Namun, bagi Pujiono, warna itu menyimpan semacam aura misterius yang tak terjelaskan.
+
+Kegelisahan Pujiono bukan tanpa alasan. Kontes Goyang Merak Merdeka tinggal menghitung hari. Kemenangan bukan sekadar soal gengsi; ini soal hidup dan mati warung kopi reyot peninggalan kakek buyutnya. Sebuah entitas korporat dengan nama muluk, PT Angkasa Golf Sentosa, tiba-tiba muncul dengan rencana membangun lapangan golf mini bertema pendaratan di bulan, tepat di lokasi warung kopi Pujiono berdiri. Satu-satunya harapan Pujiono adalah memenangkan hadiah utama kontes – sejumlah uang yang cukup untuk menyewa pengacara paling lihai (atau setidaknya yang paling murah dan banyak bicara) di kecamatan sebelah, dan mungkin cukup untuk membeli pasokan kopi baru.
+
+Masalahnya, pesaing terberat Pujiono adalah Bu Broto, janda kaya raya pemilik salon "Cetar Membahana" sekaligus juara bertahan kontes selama lima tahun berturut-turut. Meraknya, Jatmiko, adalah antitesis dari Slamet. Jatmiko adalah merak glamor, bulunya selalu mengkilap sempurna (dirumorkan menggunakan semir sepatu impor), dan ia bisa bergoyang mengikuti irama apa saja, mulai dari dangdut pantura hingga remix lagu anak-anak. Bu Broto dikenal tak segan menggunakan cara-cara… kreatif. Tahun lalu, merak unggulan Pak RT tiba-tiba mengalami demam panggung akut setelah diduga memakan kerupuk yang ditaburi bubuk gatal. Pelakunya tak pernah terungkap, tapi tatapan penuh kemenangan Bu Broto saat itu cukup menjadi bukti tak langsung.
+
+"Slamet," Pujiono bergumam pada meraknya yang sedang asyik mematuki bayangannya sendiri di ember bekas cat. "Nasib warung kopi kita ada di ujung ekormu. Lebih tepatnya, di kemampuanmu bergoyang mengikuti lagu tentang tragedi percintaan dan cilok itu."
+
+Slamet hanya berkedip, lalu kembali mematuki ember, seolah mempertimbangkan apakah bayangannya itu cukup lezat untuk dijadikan camilan sore. Di kejauhan, terdengar sayup-sayup suara uji coba sound system dari balai desa, memainkan potongan lagu dangdut acak yang membuat Slamet sama sekali tidak terkesan.
+
+## Babak Kedua: Latihan Intensif dan Sabotase Halus
+
+Hari-hari menjelang kontes adalah parade keputusasaan dan kreativitas paksa bagi Pujiono. Ia mencoba segalanya. Memutarkan koleksi kaset dangdut lawas milik bapaknya? Slamet hanya menatap kosong. Memainkan lagu dangdut remix terbaru dari ponselnya? Slamet malah mencoba mematuk layar ponsel. Bahkan menyanyikan sendiri lagu "Goyang Dombret" dengan nada sumbang pun tak membuahkan hasil. Slamet hanya akan beraksi jika "Cilok Penghancur Jiwa" mengalun.
+
+"Ini tidak masuk akal," keluh Pujiono pada Pak Lurah Bejo, yang kebetulan mampir ke warung kopinya untuk menikmati segelas kopi pahit dan mengeluhkan tagihan listrik balai desa. "Bagaimana bisa seekor merak punya selera musik sesempit ini? Apa trauma masa lalunya melibatkan pedagang cilok yang menolak memberinya diskon?"
+
+Pak Lurah Bejo, seorang pria bijaksana yang kebijaksanaannya sering tertutup oleh kegemarannya pada tebak-tebakan garing, menyesap kopinya. "Pujiono, dunia ini penuh misteri. Mungkin saja leluhur Slamet pernah menjadi backing vokal Orkes Melayu Merana Selalu. Atau mungkin," Pak Lurah merendahkan suaranya, "ada hubungannya dengan hilangnya Piala Bergilir tahun lalu."
+
+Piala Bergilir Goyang Merak Merdeka, sebuah trofi berbentuk merak emas (yang menurut gosip sebenarnya hanya kuningan disepuh) dengan pose sedang bergoyang patah-patah, lenyap secara misterius setelah kemenangan Jatmiko tahun sebelumnya. Bu Broto bersikeras piala itu dicuri oleh oknum tidak bertanggung jawab yang iri dengan kemenangannya. Tapi banyak warga desa berbisik, menduga Bu Broto sendiri yang menyembunyikannya agar tidak perlu diperebutkan lagi.
+
+Sementara Pujiono sibuk mencari cara mendapatkan rekaman berkualitas tinggi dari "Cilok Penghancur Jiwa" (kaset lamanya sudah keriting dimakan usia dan rayap), Bu Broto tidak tinggal diam. Suatu pagi, Pujiono menemukan tumpukan kecil bubuk berkilauan di dekat tempat makan Slamet. Curiga, ia membawa sampel bubuk itu ke Profesor Al Kindi, satu-satunya penduduk desa dengan gelar akademis (meskipun gelar Doktorandus Ilmu Perpustakaan Terapan dari universitas yang diragukan akreditasinya).
+
+Profesor Al Kindi, seorang pria eksentrik berkacamata tebal yang laboratoriumnya adalah gudang belakang rumahnya yang penuh tabung reaksi bekas dan tumpukan buku teori konspirasi, menganalisis bubuk itu dengan alat pembesar dan hidungnya. "Hmm, menarik," gumamnya. "Ini campuran serbuk glitter kosmetik murah dan… lada putih kualitas rendah. Dosis rendah tidak berbahaya, tapi cukup untuk membuat unggas bersin-bersin hebat selama beberapa jam. Sabotase klasik ala kontes kecantikan tingkat kecamatan."
+
+Pujiono menghela napas. Bu Broto benar-benar tidak main-main. Ia memperketat penjagaan di sekitar kandang Slamet, bahkan memasang beberapa kaleng bekas yang diikat tali sebagai alarm darurat. Latihan pun dilanjutkan dengan lebih intensif, kini dengan fokus utama memastikan Slamet bisa mendengar "Cilok Penghancur Jiwa" dengan jelas di tengah riuh rendah penonton dan sound system kontes nanti. Pujiono bahkan mulai menghafal lirik lagu itu, berharap bisa menyanyikannya jika terjadi masalah teknis, meskipun ia sadar suaranya lebih mirip bunyi pintu berderit daripada penyanyi dangdut profesional.
+
+## Babak Ketiga: Panggung Goyang Merak Merdeka
+
+Hari kontes tiba dengan langit cerah yang tidak biasa dan tingkat kelembapan yang cukup untuk membuat rambut paling lurus pun mengembang seperti permen kapas. Balai desa disulap menjadi arena megah – atau setidaknya, semegah yang bisa dicapai dengan anggaran terbatas dan sumbangan bambu dari warga. Panggung kayu reyot dihiasi pita warna-warni dan lampu kelap-kelip sisa perayaan tujuh belasan tahun lalu. Juri duduk di meja kehormatan: Pak Lurah Bejo (mewakili pemerintah desa), Nyi Ronggeng (mantan primadona penari ronggeng yang kini membuka warung pecel), dan seekor kucing oranye gembul bernama Oyen (dipercaya memiliki indra keenam untuk menilai keindahan goyangan unggas).
+
+Kontes dimulai dengan penampilan beberapa merak debutan yang tampak gugup atau malah terlalu agresif, mencoba mematuk MC. Lalu muncullah Jatmiko, merak andalan Bu Broto. Dengan bulu yang berkilauan di bawah sorot lampu sewaan, Jatmiko meluncur ke atas panggung diiringi musik dangdut house remix terbaru. Gerakannya presisi, ekornya mengembang dan berputar seperti mesin cuci otomatis yang sedang membilas selimut tebal. Penonton bersorak, Bu Broto tersenyum penuh kemenangan dari pinggir panggung, sesekali mengipasi dirinya dengan kipas bulu (yang mencurigakan mirip bulu ekor merak).
+
+"Hebat, tapi terlalu… teknis," bisik Profesor Al Kindi yang duduk di sebelah Pujiono, sambil mengutak-atik perangkat aneh penuh kabel dan antena kecil yang disebutnya 'Merakoustik Sonar'. "Tidak ada jiwa, tidak ada penghayatan derita ditinggal kekasih demi semangkuk cilok."
+
+Akhirnya, giliran Pujiono dan Slamet. Dengan hati berdebar, Pujiono membawa Slamet ke tengah panggung. Ia memberikan kode kepada operator sound system – seorang remaja tanggung yang lebih tertarik memainkan game di ponselnya. Hening sejenak. Lalu, alunan musik intro "Cilok Penghancur Jiwa" yang khas, dengan suara suling yang meliuk-liuk sedih, mulai terdengar.
+
+Awalnya, Slamet hanya diam. Penonton mulai berbisik. Bu Broto tersenyum sinis. Pujiono hampir putus asa. Namun, saat vokal sengau sang penyanyi mulai meratap tentang pengkhianatan di gerobak cilok, sesuatu terjadi. Slamet mengangkat kepalanya. Ekornya mulai bergetar pelan. Lalu, dengan gerakan yang awalnya canggung namun perlahan menjadi luwes dan penuh perasaan, Slamet mulai bergoyang.
+
+Bukan goyangan teknis Jatmiko. Ini adalah goyangan yang unik, kadang patah-patah seperti robot kehabisan oli, kadang mengalir lembut seperti daun tertiup angin, kadang menghentak energik seolah sedang mengusir kenangan pahit. Ekornya mengembang penuh, dan anehnya, kelompok bulu hijau neon di pangkalnya tampak berpendar lebih terang di bawah lampu panggung. Penonton terhipnotis. Bahkan Oyen, si kucing juri, terbangun dari tidurnya dan menatap Slamet dengan penuh minat.
+
+## Babak Keempat: Frekuensi Aneh dan Tamu Tak Diundang
+
+Saat Slamet mencapai puncak goyangannya, mengiringi bagian reffrain lagu yang paling menyayat hati ("Oh, abang cilok, mengapa kau tega… bumbumu pedas, cintamu berdusta…"), Profesor Al Kindi tiba-tiba melompat dari kursinya. Jarum di Merakoustik Sonar-nya bergerak liar.
+
+"Frekuensi aneh! Resonansi sub-harmonik!" serunya, cukup keras untuk didengar beberapa orang di dekatnya, meskipun sebagian besar penonton terlalu terpesona oleh tarian Slamet. "Ini tidak mungkin berasal dari pita suara merak biasa!"
+
+Di sudut lain kerumunan, dua pria berjas rapi yang tampak tidak pada tempatnya di tengah kemeriahan desa – perwakilan PT Angkasa Golf Sentosa – terlihat semakin gelisah. Salah satunya mengeluarkan walkie-talkie dan berbicara dengan suara rendah namun panik. "Sinyal… sinyalnya terganggu! Satelit mini Zargonia-7 kehilangan lock! Ulangi, Zargonia-7 offline!"
+
+Tidak ada yang memperhatikan mereka, kecuali mungkin Pak Lurah Bejo yang matanya menyipit curiga. Semua mata tertuju pada Slamet, yang kini mengakhiri goyangannya dengan pose dramatis, kepala tertunduk seolah meratapi nasib tragis sang tokoh dalam lagu. Tepuk tangan membahana. Bahkan Bu Broto tampak sedikit terkejut, meskipun cepat-cepat memasang kembali ekspresi angkuhnya.
+
+Sebelum juri sempat berunding, terjadi kekacauan kecil. Kedua pria berjas tadi tiba-tiba mencoba menerobos kerumunan menuju panggung, namun dihadang oleh barisan ibu-ibu PKK yang sigap membentuk barikade manusia, mengira mereka adalah debt collector yang menyasar salah satu warga. Di tengah kebingungan itu, Profesor Al Kindi, dengan semangat ilmuwan yang menemukan penemuan besar, naik ke panggung dan merebut mikrofon MC.
+
+"Warga Sukamaju Mundur!" suaranya bergema melalui sound system yang sedikit kresek-kresek. "Kita baru saja menyaksikan fenomena luar biasa! Goyangan Merak Slamet, pada frekuensi spesifik yang dipicu oleh melodi unik 'Cilok Penghancur Jiwa', dan diperkuat oleh resonansi anomali dari bulu hijaunya yang berpendar itu…" Ia menunjuk ke arah Slamet, yang kini sibuk membersihkan bulunya seolah tak terjadi apa-apa. "...telah menghasilkan gelombang sonik terfokus yang mampu… mengganggu sistem navigasi satelit berdaya rendah!"
+
+Hening. Penonton mencoba mencerna informasi itu. Satelit? Resonansi? Cilok?
+
+Profesor Al Kindi melanjutkan, menunjuk ke arah dua pria berjas yang kini berusaha kabur tapi terhalang kerumunan. "Dan saya punya teori kuat! PT Angkasa Golf Sentosa tidak pernah berniat membangun lapangan golf! Mereka membutuhkan lahan itu untuk stasiun pengendali darat rahasia bagi konstelasi satelit mata-mata mini mereka! Dan goyangan Slamet baru saja menggagalkan operasi mereka!"
+
+Tiba-tiba, hilangnya Piala Bergilir tahun lalu menjadi masuk akal. Pak Lurah Bejo angkat bicara, "Tunggu dulu! Piala itu… Saya ingat Pak Carik pernah bilang bahannya bukan kuningan biasa, tapi campuran logam aneh dari meteorit yang jatuh di sawah Mbah Karto puluhan tahun lalu! Mungkin logam itu… bisa memblokir sinyal aneh ini?"
+
+Teori liar itu terdengar masuk akal di tengah absurditas situasi. Kedua pria berjas itu, menyadari permainan mereka terbongkar, akhirnya berhasil meloloskan diri dan menghilang di kegelapan malam, meninggalkan aroma kepanikan dan parfum mahal.
+
+## Babak Kelima: Kemenangan Ambigu dan Masa Depan Sukamaju Mundur
+
+PT Angkasa Golf Sentosa tak pernah terdengar kabarnya lagi. Ancaman penggusuran warung kopi Pujiono lenyap begitu saja. Pujiono dan Slamet dinyatakan sebagai pemenang Kontes Goyang Merak Merdeka secara aklamasi (meskipun tanpa piala, yang keberadaannya tetap menjadi misteri – apakah benar dicuri karena logamnya, atau Bu Broto tetap menyembunyikannya di bawah tempat tidurnya?). Pujiono menjadi pahlawan desa, warung kopinya mendadak ramai dikunjungi turis penasaran yang ingin melihat "Merak Penyelamat Desa".
+
+Namun, di tengah euforia kemenangan, beberapa pertanyaan menggantung di udara Sukamaju Mundur yang kini sedikit lebih terkenal. Apakah Slamet benar-benar hanya merak biasa dengan selera musik yang aneh dan mutasi bulu yang unik? Atau ia adalah semacam senjata biologis sonik alami yang tidak disengaja? Profesor Al Kindi menghabiskan hari-harinya mencoba mereplikasi efek goyangan Slamet menggunakan ayam kalkun dan rekaman qasidah, sejauh ini tanpa hasil yang berarti selain membuat ayam kalkunnya pusing.
+
+Pujiono sendiri tidak terlalu memikirkannya. Baginya, Slamet tetaplah Slamet, merak kesayangannya yang kini bisa makan jagung kualitas terbaik sepuasnya. Meskipun kadang-kadang, saat malam sunyi dan hanya terdengar suara jangkrik serta dengkuran Pak Lurah dari seberang jalan, Pujiono memandang Slamet yang tertidur pulas, dan bertanya-tanya. Terutama ketika ia melihat sekelompok bulu hijau neon itu tampak berkedip samar dalam gelap, seolah menyimpan rahasia frekuensi alam semesta yang hanya bisa diungkap melalui ratapan dangdut tentang cilok dan patah hati. Masa depan Sukamaju Mundur mungkin selamat, tapi jelas tidak akan pernah membosankan.
+
+---
+**Illustration:** "A brightly colored peacock, Slamet, with a few distinct glowing neon green feathers at its tail base, performing an absurdly emotional dangdut dance on a rickety wooden stage decorated with cheap colorful ribbons. Beside the stage, an eccentric professor, Professor Al Kindi, stares intently at a bizarre handheld device with antennas (the Merakoustik Sonar) showing frantic readings. In the background, confused villagers watch in awe, while a glamorous woman, Bu Broto, looks on with a mixture of shock and annoyance. A fat orange cat, Oyen, sits on the judges' table, looking surprisingly intrigued by the peacock's dance. The overall mood is chaotic, humorous, and vibrantly absurd Indonesian village fair."

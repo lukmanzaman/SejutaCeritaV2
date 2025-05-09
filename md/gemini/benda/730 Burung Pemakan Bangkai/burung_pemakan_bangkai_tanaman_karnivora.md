@@ -1,0 +1,86 @@
+# Insiden Harmonisasi Karnivora di Glimmergulch
+
+Di kota Glimmergulch, sebuah tempat yang keberadaannya lebih merupakan hasil dari kesalahan pemetaan kartografi daripada perencanaan urban yang disengaja, kebanggaan warga tidak terletak pada monumen bersejarah atau tim olahraga lokal yang medioker. Kebanggaan Glimmergulch terletak pada dua pilar ekologisnya yang agak tidak biasa: Kondor Berjambul Metalik, seekor burung pemakan bangkai dengan selera yang sangat spesifik dan bulu kepala yang berkilauan seperti baja tahan karat yang baru dipoles, dan Tanaman Venus Flytrap Raksasa Bermelodi, sebuah flora karnivora yang hanya akan memangsa serangga (atau kadang-kadang, tukang pos yang terlalu penasaran) setelah menyanyikan aria opera yang menyayat hati. Setiap tahun, puncak kebanggaan ini diwujudkan dalam "Festival Harmoni Fauna & Flora Karnivora Tahunan", sebuah acara yang namanya terdengar jauh lebih damai daripada kenyataannya.
+
+## Babak Pertama: Surat Tugas yang Keliru dan Kepanikan yang Tepat
+
+Quibble Stint bukanlah orang yang menyukai kejutan, terutama kejutan yang melibatkan makhluk hidup yang memiliki paruh cukup kuat untuk membuka kaleng biskuit atau daun yang bisa menjepit jari hingga membutuhkan bantuan tiga petugas pemadam kebakaran dan selai kacang. Quibble adalah seorang pegawai arsip rendahan di Balai Kota Glimmergulch, Divisi Kesalahan Administratif Minor dan Penempatan Koma yang Keliru. Dunianya adalah dunia map manila berwarna krem pudar, debu berusia puluhan tahun, dan katalogisasi sistematis dari ketidakbecusan birokrasi. Hidupnya, sejujurnya, cukup membosankan, dan dia menyukainya seperti itu.
+
+Semua berubah pada suatu Selasa pagi yang cerah dan penuh potensi untuk pengarsipan yang memuaskan. Sebuah memo internal, dicetak di atas kertas berwarna magenta yang menyilaukan (warna yang biasanya disediakan untuk pemberitahuan pemotongan anggaran atau invasi jamur lendir antardimensi), mendarat di mejanya dengan bunyi *plop* yang tidak menyenangkan. Memo itu, yang ditandatangani dengan gaya flamboyan khas Mayor Guffaw, menunjuk Quibble Stint sebagai Ketua Juri Kehormatan untuk Festival Harmoni Fauna & Flora Karnivora Tahunan yang akan datang. Tugasnya: menilai dan memberikan "Piala Kecukupan Pencernaan" kepada pasangan peserta yang paling menunjukkan "harmoni interspesies yang menginspirasi."
+
+Quibble membaca memo itu tiga kali. Pertama dengan ketidakpercayaan. Kedua dengan kepanikan yang mulai merayap naik dari perutnya seperti segelas soda yang terlalu dikocok. Ketiga dengan keputusasaan murni. Pasti ada kesalahan. Nama belakangnya sering salah eja menjadi "Splint" atau "Squint" atau bahkan, pada satu kesempatan yang sangat memalukan, "Squid". Mungkin memo itu ditujukan untuk Quentin Slint, kepala departemen pengendalian hama eksotis yang memang memiliki ketertarikan tidak sehat pada segala sesuatu yang menggigit atau menyengat.
+
+Namun, setelah pemeriksaan silang yang panik dengan daftar staf terbaru (dokumen yang dia sendiri arsipkan minggu lalu dengan label "Personil Aktif, Mungkin"), tidak ada Quentin Slint. Hanya ada Quibble Stint. Satu-satunya Stint di seluruh struktur birokrasi Glimmergulch. Kesalahan itu, tampaknya, adalah miliknya untuk diemban.
+
+"Harmoni interspesies?" gumam Quibble pada tumpukan formulir permintaan penjepit kertas rangkap tiga. "Satu-satunya harmoni yang saya kenal adalah antara staples nomor 10 dan kertas ukuran A4. Dan bahkan itu kadang-kadang macet."
+
+Pikirannya melayang ke festival tahun lalu, yang secara tidak sengaja dia saksikan dari jendela kantor arsipnya. Dia samar-samar ingat seekor kondor raksasa mencoba mencuri topi seorang wanita tua sementara tanaman flytrap di sebelahnya menyanyikan sesuatu yang terdengar seperti lagu patah hati tentang lalat rumah yang lolos. Harmoni bukanlah kata pertama yang muncul di benaknya. Kata pertama lebih dekat ke "kekacauan yang bisa diasuransikan".
+
+## Babak Kedua: Kandidat Eksentrik dan Tuntutan yang Lebih Eksentrik
+
+Hari penjurian pendahuluan tiba lebih cepat daripada yang diinginkan Quibble. Dia mendapati dirinya berdiri di tengah Lapangan Kota Glimmergulch, sebuah area berumput yang lebih banyak menampilkan lubang misterius daripada rumput, terjepit di antara dua kontestan paling terkenal festival itu. Di sebelah kirinya berdiri Agnes Periwinkle, seorang wanita bertubuh kecil dengan tatapan mata setajam paruh kondornya, Gustav. Gustav, Kondor Berjambul Metalik yang legendaris, bertengger dengan angkuh di atas tempat bertengger portabel berlapis beludru, jambul metaliknya berkilauan di bawah sinar matahari Glimmergulch yang secara aneh berwarna kuning telur.
+
+"Tuan Juri," kata Agnes Periwinkle, suaranya serak seperti amplas halus. "Gustav hanya akan menunjukkan potensi harmonisnya jika kondisi terpenuhi. Dia membutuhkan ketenangan, suasana yang menghargai keagungannya, dan sandwich kalkun asap tiga lapis dengan acar bit fermentasi ganda, disajikan pada suhu kamar persis."
+
+Quibble mencatat dengan gugup di buku catatannya. "Sandwich... kalkun... acar bit... suhu kamar..." Dia melirik Gustav, yang balas menatapnya dengan ekspresi yang menyiratkan bahwa Quibble mungkin adalah kandidat acar bit berikutnya.
+
+Di sebelah kanannya menjulang Bartholomew Quill, seorang pria jangkung kurus dengan kacamata setebal dasar botol soda dan kecintaan yang jelas pada pupuk kompos beraroma kuat. Di sampingnya, dalam pot keramik seukuran bak mandi bayi, duduklah Brunhilde, Venus Flytrap Raksasa Bermelodi miliknya. Daun-daun hijau raksasanya yang bergerigi tampak tertutup rapat, tetapi Quibble bisa merasakan semacam getaran antisipasi bermelodi darinya.
+
+"Yang Terhormat Ketua Juri," Bartholomew Quill memulai, suaranya beresonansi seperti cello yang dimainkan di dalam sumur. "Brunhilde adalah seorang seniman sejati. Dia tidak bisa dipaksa. Untuk membuka kelopaknya dan berbagi resonansi harmonisnya dengan... *burung itu*," dia melirik Gustav dengan jijik, "dia membutuhkan inspirasi musikal yang tepat. Secara spesifik, Simfoni No. 5 karya Beethoven, dimainkan terbalik, dengan tempo *largo ma non troppo*, dan solo klarinet digantikan oleh suara sendawa terkontrol."
+
+Quibble menghentikan pencatatannya. "Dimainkan... terbalik? Dengan sendawa?"
+
+"Tentu saja," kata Bartholomew, tampak tersinggung karena Quibble mempertanyakan permintaan artistik yang begitu jelas. "Bagaimana lagi Anda mengharapkan keharmonisan sejati bisa mekar?"
+
+Quibble menatap dari Gustav ke Brunhilde, lalu kembali lagi. Satu makhluk membutuhkan sandwich gourmet yang mustahil, yang lain membutuhkan resital musik avant-garde yang melibatkan fungsi tubuh. Konsep "harmoni" tampak semakin jauh, seperti bintang neutron yang mencoba berpasangan dansa dengan puding beras. Tugasnya bukan hanya menilai harmoni; tugasnya adalah menjadi semacam manajer panggung interspesies yang sangat tidak kompeten untuk primadona bersayap dan diva berduri.
+
+"Baiklah," kata Quibble, mencoba terdengar lebih percaya diri daripada yang dia rasakan (yang berarti dia hanya berhasil terdengar sedikit kurang panik). "Mari kita... coba ciptakan suasana yang kondusif."
+
+## Babak Ketiga: Sabotase Acar dan Mars Pemakaman yang Hilang
+
+Beberapa hari berikutnya adalah kabut kebingungan, keputusasaan ringan, dan aroma samar acar bit yang difermentasi ganda. Quibble mendapati dirinya berlari bolak-balik antara Agnes dan Bartholomew, mencoba menengahi tuntutan mereka yang semakin aneh. Upayanya untuk menemukan acar bit yang tepat membawanya ke sudut-sudut paling gelap di pasar Glimmergulch, di mana ia harus bernegosiasi dengan pedagang yang menjual "sayuran berpengalaman" dan keju yang bisa berjalan sendiri. Upayanya untuk mengatur pertunjukan musik terbalik dengan sendawa melibatkan serangkaian audisi yang sangat canggung dengan pemain tuba lokal dan seorang pria yang mengklaim bisa menyanyikan alfabet dengan perutnya (dia hanya sampai 'G' sebelum menyerah).
+
+Sementara itu, suasana di antara kedua kubu semakin tegang. Suatu pagi, toples acar bit fermentasi ganda milik Agnes ditemukan kosong, hanya menyisakan catatan samar berbunyi "Bit Lebih Baik Pergi". Keesokan harinya, salinan satu-satunya partitur Simfoni No. 5 terbalik milik Bartholomew (yang dengan susah payah dia transkripsikan sendiri) hilang, digantikan oleh gambar kasar seekor kondor yang sedang menertawakan klarinet.
+
+"Sabotase!" pekik Agnes, matanya menyipit ke arah Bartholomew. "Burung pemakan bangkai saya mungkin memiliki selera tinggi, tetapi dia tidak akan pernah mencuri musik! Itu pasti ulah tanaman Anda yang tidak berbudaya!"
+
+"Omong kosong!" balas Bartholomew, mengelus daun Brunhilde yang tertutup rapat dengan protektif. "Brunhilde mungkin seorang diva, tapi dia memiliki integritas artistik! Ini jelas pekerjaan burung Anda yang iri dengan bakat musik kami yang superior!"
+
+Quibble terjebak di tengah-tengah. Dia sekarang bukan hanya juri dan manajer panggung, tetapi juga detektif paruh waktu yang menyelidiki kejahatan kecil yang melibatkan bumbu dan lembaran musik yang aneh. Dia mulai mencurigai semua orang: Agnes, Bartholomew, Gustav (yang tampak sangat puas diri setelah insiden acar), Brunhilde (yang mengeluarkan dengungan rendah yang mencurigakan), bahkan Mayor Guffaw (yang terlihat terlalu menikmati kekacauan itu). Dia menghabiskan berjam-jam memeriksa alibi (Agnes sedang memoles jambul Gustav; Bartholomew sedang memberikan ceramah pada Brunhilde tentang pentingnya fotosintesis yang tepat), mencari petunjuk (jejak kaki berlumpur dekat pot Brunhilde, sehelai bulu metalik dekat tempat penyimpanan acar), dan umumnya merasa benar-benar tidak pada tempatnya.
+
+Fokusnya pada persaingan dan sabotase ini begitu kuat sehingga dia hampir tidak memperhatikan detail-detail kecil lainnya. Seperti fakta bahwa Gustav tampak sedikit lebih lesu dari biasanya, bahkan setelah acar bit pengganti (meskipun tidak difermentasi ganda) ditemukan. Atau bahwa nyanyian samar Brunhilde (yang kadang-kadang bisa didengarnya saat angin bertiup ke arah yang benar) terdengar agak datar dan kurang bersemangat. Dia juga mengabaikan laporan aneh dari Departemen Sanitasi tentang penurunan drastis pasokan "Limbah Lezat Pilihan" – campuran rahasia sisa makanan gourmet dan bahan-bahan aneh lainnya yang secara khusus diimpor untuk memberi makan fauna dan flora karnivora unik Glimmergulch. Semuanya tampak seperti detail latar belakang yang tidak penting dibandingkan dengan drama sabotase yang sedang berlangsung.
+
+## Babak Keempat: Kekurangan Pasokan Antardimensi dan Aliansi Tak Terduga
+
+Drama mencapai puncaknya pada hari penjurian final. Lapangan kota dipenuhi penonton yang bersemangat, siap menyaksikan bentrokan (atau harmoni, tergantung optimisme Anda) antara kondor dan flytrap. Mayor Guffaw berdiri di podium darurat, siap memberikan pidato panjang lebar tentang keunikan Glimmergulch. Agnes berdiri tegak, memegang sandwich kalkun (dengan acar bit standar, kompromi yang menyakitkan). Bartholomew memegang garpu tala, siap memberikan nada pertama untuk mars pemakaman terbalik (dia berhasil menemukan salinan cadangan di bawah tumpukan kompos).
+
+Quibble berdiri di antara mereka, buku catatannya siap, merasa seperti wasit dalam pertandingan gulat antara keset kamar mandi dan kaktus. Dia siap untuk apa saja – kecuali apa yang terjadi selanjutnya.
+
+Tepat ketika Mayor Guffaw membuka mulutnya, suara mendengung aneh memenuhi udara, diikuti oleh kilatan cahaya ungu dan bunyi *pop* yang keras. Di tengah lapangan, sebuah portal kecil berputar-putar terbuka, dan sesosok makhluk kecil berseragam kurir berwarna perak jatuh terjerembab ke tanah. Makhluk itu tampak seperti persilangan antara tupai dan antena parabola, membawa tas besar bertuliskan "Pengiriman Ekspres Lintas-Realitas - Hati-hati, Isi Mungkin Menggeliat".
+
+Sebelum ada yang bisa bereaksi, baik Gustav maupun Brunhilde bergerak serempak. Gustav, melupakan sandwichnya, meluncur dari tempat bertenggernya dengan kecepatan mengejutkan, paruhnya terbuka. Brunhilde, mengabaikan garpu tala Bartholomew, membuka daun raksasanya dengan *jepretan* keras, mengeluarkan nada tinggi yang lebih mirip sirene serangan udara daripada opera.
+
+Tupai kurir itu menjerit (suara yang mirip klakson sepeda yang dilindas truk) dan mencoba melarikan diri, tetapi terlambat. Paruh Gustav menjepit salah satu ujung tas pengiriman, sementara daun Brunhilde menjepit ujung lainnya. Terjadi tarik-menarik singkat yang melibatkan banyak pekikan bernada tinggi (dari tupai) dan geraman rendah (dari Gustav) serta dengungan mengancam (dari Brunhilde). Akhirnya, dengan tarikan terakhir, tas itu robek, menumpahkan isinya: bukan Limbah Lezat Pilihan yang biasa, tetapi tumpukan besar kaus kaki bergaris berwarna neon dan sesuatu yang tampak seperti keju biru berjamur yang menyala dalam gelap.
+
+"Itu dia!" seru seorang petugas dari Departemen Sanitasi yang kebetulan hadir. "Itu sebabnya pasokan kita kacau! Pengirim pengganti yang tidak kompeten!"
+
+Ternyata, perusahaan pengiriman antardimensi reguler yang memasok makanan khusus Gustav dan Brunhilde sedang mengalami "perselisihan perburuhan kecil yang melibatkan gravitasi buatan dan hak cuti di lubang hitam", dan telah mengalihdayakan pengiriman ke layanan kurir yang lebih murah (dan jelas kurang dapat diandalkan) ini. Kelangkaan makanan aneh inilah yang membuat Gustav dan Brunhilde rewel dan tidak harmonis selama ini, bukan persaingan atau sabotase. Insiden acar dan partitur musik yang hilang? Itu hanyalah kebetulan aneh atau, kemungkinan besar, ulah tupai kurir yang sama yang mencoba menutupi kesalahannya sebelumnya.
+
+## Babak Kelima: Piala, Ambigu, dan Tunas Misterius
+
+Di tengah kebingungan dan aroma kaus kaki neon yang menyengat, Quibble Stint menemukan dirinya harus membuat keputusan. Di satu sisi, Gustav dan Brunhilde jelas tidak menunjukkan harmoni konvensional. Di sisi lain, mereka baru saja berkolaborasi dengan sangat efektif (meskipun bermotivasi rasa lapar) untuk mengungkap akar masalah yang mempengaruhi seluruh festival.
+
+"Yah," kata Quibble, menutup buku catatannya dengan bunyi *klik* yang tegas. "Mereka... bekerja sama. Untuk mendapatkan makanan. Itu adalah bentuk harmoni, bukan? Harmoni perut?"
+
+Mayor Guffaw, yang selalu mencari narasi positif, langsung menyambarnya. "Tentu saja! Harmoni pragmatis! Contoh cemerlang kerja sama interspesies dalam menghadapi krisis logistik lintas-realitas! Brilian, Stint, brilian!"
+
+Maka, dengan sedikit upacara yang canggung dan banyak kebingungan dari penonton, Piala Kecukupan Pencernaan diberikan bersama kepada Gustav dan Brunhilde. Tupai kurir itu, setelah meminta maaf sebesar-besarnya (dalam serangkaian bunyi klik dan siulan yang diterjemahkan oleh petugas sanitasi sebagai "Saya sangat menyesal, bisakah saya mendapatkan kaus kaki saya kembali?"), juga diberi plakat partisipasi kecil sebagai isyarat niat baik (dan untuk mencegahnya menuntut kota karena trauma terkait tanaman karnivora).
+
+Agnes dan Bartholomew, meskipun sedikit bingung dengan pergantian peristiwa, tampak cukup puas karena tidak ada yang secara resmi dinyatakan kalah. Gustav mendapatkan beberapa kaus kaki neon untuk dikunyah (yang ternyata sangat dia nikmati), dan Brunhilde menutup daunnya dengan puas, mengeluarkan dengungan rendah yang sekarang terdengar agak... kenyang.
+
+Cerita bisa saja berakhir di sana, dengan Quibble kembali ke arsipnya yang damai, membawa kisah aneh untuk diceritakan kepada map-map manila. Namun, saat kerumunan bubar dan Quibble hendak menyelinap pergi, dia melihat sesuatu yang aneh. Gustav dan Brunhilde, yang sekarang ditempatkan bersebelahan lagi, tampak saling bertukar pandang. Bukan pandangan permusuhan, tapi sesuatu yang lain, sesuatu yang sulit dibaca. Dan kemudian, Quibble melihatnya – atau dia pikir dia melihatnya. Di punggung Gustav, di antara bulu-bulu metaliknya, tampak ada tonjolan hijau kecil. Tonjolan yang sangat mirip tunas Venus Flytrap mini.
+
+Quibble mengedipkan matanya. Pasti hanya ilusi optik, atau mungkin efek samping dari menghirup terlalu banyak aroma acar bit dan kaus kaki neon antardimensi. Dia berbalik untuk pergi, memutuskan bahwa beberapa hal lebih baik dibiarkan tidak dipertanyakan di Glimmergulch. Apakah harmoni sejati telah tercapai, atau sesuatu yang jauh lebih aneh baru saja dimulai? Dan apakah dia benar-benar akan dipromosikan menjadi Kepala Departemen Harmonisasi Karnivora Interspesies? Quibble hanya berharap formulir untuk itu tidak dicetak di atas kertas magenta.
+
+---
+**Illustration:** "A highly detailed, absurd scene in Glimmergulch town square. In the center, a metallic-crested condor (Gustav) and a giant Venus Flytrap with musical notes hovering around it (Brunhilde) are engaged in a tug-of-war over a large, torn silver courier bag with a panicked squirrel-like alien courier in uniform tangled in it. Neon striped socks and glowing blue cheese spill from the bag. A small, bewildered man in a drab suit (Quibble Stint) stands nearby taking notes nervously, while a pompous mayor (Mayor Guffaw) beams in the background. The overall style should be whimsical and slightly chaotic, like a bizarre storybook illustration."

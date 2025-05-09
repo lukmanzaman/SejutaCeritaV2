@@ -1,0 +1,129 @@
+# Balada Unggas dan Probabilitas Polihedral
+
+Kota Suramadu, sebuah tempat yang namanya terdengar seperti kombinasi antara kesuraman pagi hari Senin dan madu yang agak lengket, memiliki satu klaim ketenaran yang agak meragukan: Festival Ayam Goreng Tahunan. Ini bukanlah acara yang akan membuat peta kuliner dunia bergetar, tapi bagi warga Suramadu, ini adalah peristiwa kosmik, setara dengan pendaratan di bulan atau penemuan kembali kaus kaki yang hilang di mesin cuci. Dan di pusat pusaran berminyak ini, berdirilah dua pilar komunitas ayam goreng lokal: Pak Sobirin dan Bu Laksmi.
+
+Pak Sobirin, seorang mantan akuntan yang menemukan panggilannya di antara wajan panas dan rempah-rempah setelah pensiun dini (dipicu oleh insiden traumatis yang melibatkan salah hitung pajak penghasilan dan seekor burung dara yang bersarang di kalkulatornya), mendekati ayam goreng dengan ketelitian seorang ahli bedah saraf yang sedang menyusun laporan pengeluaran. Baginya, ayam goreng bukanlah seni, melainkan sains eksakta. Resepnya, yang terus disempurnakan dalam sebuah buku catatan bersampul kulit imitasi dengan judul "Proyek Unggas: Menuju Krispi Optimal", penuh dengan diagram alir, rumus suhu minyak, dan analisis vektor penyerapan bumbu.
+
+Metodenya melibatkan pengukuran bahan dengan akurasi hingga tiga desimal, penggunaan termometer laser untuk memantau suhu minyak dengan ketepatan sub-atomik, dan yang paling penting, konsultasi rutin dengan koleksi dadunya. Ya, dadu. Pak Sobirin percaya bahwa elemen acak tertentu, yang hanya bisa ditentukan oleh lemparan dadu polihedral yang dipilih secara cermat, adalah kunci menuju kesempurnaan ayam goreng. Dadu enam sisi untuk jumlah jumputan garam, dadu dua belas sisi untuk durasi marinasi dalam menit, dan dadu empat sisi (yang bentuknya seperti piramida kecil menyebalkan yang selalu sulit diambil) untuk menentukan sisi ayam mana yang harus digoreng terlebih dahulu.
+
+Di antara arsenal probabilitasnya, ada satu dadu yang paling ia hargai: sebuah dadu enam sisi berwarna ungu lavender kusam, dengan titik-titik putih pudar. Dadu ini tidak digunakan untuk resep, melainkan untuk keputusan hidup yang lebih... fundamental. "Haruskah saya memakai kemeja biru atau hijau hari ini?" *Lempar dadu ungu.* "Apakah sudah waktunya menyiram tanaman kaktus?" *Lempar dadu ungu.* "Haruskah aku menghadapi Bu Laksmi hari ini atau pura-pura tidak melihatnya?" *Lempar dadu ungu, lalu lempar lagi untuk hasil terbaik dari tiga lemparan.* Dadu ungu itu adalah kompas moralnya, batu penjurunya, dan kadang-kadang, penyebab utama mengapa ia sering terlambat membayar tagihan listrik.
+
+Narator cerita ini, kalau boleh jujur (dan saya, Rekso, si pengantar surat, selalu berusaha jujur, kecuali ketika ditanya apakah paket penting itu benar-benar akan sampai hari ini padahal saya tahu persis truknya mogok di dekat pabrik tahu busuk), merasa perlu menambahkan bahwa obsesi Pak Sobirin pada dadu mungkin sedikit... berlebihan. Tapi siapa saya untuk menghakimi? Saya sendiri punya ritual pra-pengantaran surat yang melibatkan menyanyikan lagu kebangsaan secara terbalik sambil berdiri dengan satu kaki. Setiap orang punya keanehannya masing-masing di Suramadu.
+
+## Rivalitas Renyah dan Bisikan Leluhur (yang Agak Mirip Iklan Deterjen)
+
+Di sudut lain ring ayam goreng Suramadu, berdiri Bu Laksmi. Jika Pak Sobirin adalah presisi dingin ala Jerman, Bu Laksmi adalah gairah membara ala telenovela Amerika Latin yang disulih suara dengan buruk. Ayam gorengnya, menurut klaimnya sendiri yang sering disiarkan melalui megafon kecil yang selalu dibawanya, bukanlah sekadar makanan, melainkan "persembahan jiwa" yang resepnya didapatkan melalui "komunikasi transendental" dengan arwah leluhurnya.
+
+"Leluhur buyut ke-tujuh saya, Nyi Ronggeng Krispi," Bu Laksmi akan menjelaskan kepada siapa saja yang cukup malang untuk berada dalam jangkauan megafonnya, "datang dalam mimpi saya semalam. Beliau berbisik, 'Cucuku Laksmi, tambahkan sejumput... *kelembutan*... dan jangan lupa, pakai minyak merek 'Jaya Abadi', diskon 15% di toko kelontong Pak Mahmud minggu ini!'"
+
+Metode memasak Bu Laksmi adalah antitesis dari Pak Sobirin. Tidak ada timbangan, tidak ada termometer, hanya "perasaan", "intuisi", dan banyak sekali drama. Dapurnya adalah medan pertempuran yang kacau balau, dihiasi dengan dupa beraroma serai (yang katanya menenangkan ayam sebelum... yah, sebelum tidak tenang lagi), jimat-jimat keberuntungan yang tergantung di gagang panci, dan potret besar Nyi Ronggeng Krispi yang tatapannya tampak menghakimi kualitas tepung panir siapa pun.
+
+Persaingan antara Pak Sobirin dan Bu Laksmi adalah legenda lokal. Mereka pernah terlibat dalam "Perang Saus Sambal Hebat" tahun 1998 (yang berakhir dengan gencatan senjata setelah keduanya secara tidak sengaja menciptakan saus yang rasanya persis seperti ban dalam bekas), "Insiden Tepung Terbang" tahun 2005 (yang menyebabkan walikota harus dievakuasi karena reaksi alergi terhadap awan tepung terigu), dan "Skandal Marinasi Semalam Suntuk" tahun 2012 (detailnya terlalu rumit dan melibatkan seekor kucing tetangga yang sangat kebingungan).
+
+Menjelang Festival Ayam Goreng tahun ini, ketegangan terasa lebih kental dari adonan tepung Bu Laksmi. Pak Sobirin mengunci diri di laboratorium ayamnya, hanya keluar untuk membeli persediaan soda kue dalam jumlah industri dan melempar dadu ungunya di taman kota untuk menentukan pola angin optimal bagi penyebaran aroma ayam gorengnya. Bu Laksmi, di sisi lain, mengadakan serangkaian ritual malam hari yang melibatkan nyanyian Gregorian (versi dangdut koplo) dan konsultasi intensif dengan papan Ouija yang huruf-hurufnya terbuat dari kulit ayam kering.
+
+Sementara itu, saya, Rekso, sibuk mencoba mengantarkan tumpukan surat tagihan, katalog diskon pupuk kompos, dan satu paket berbentuk aneh yang ditujukan ke alamat "Rumah dengan Gerbang Hijau Goyah dan Anjing yang Menyalak dengan Aksen Daerah". Deskripsi yang, sejujurnya, cocok untuk separuh rumah di Suramadu. Pekerjaan ini membutuhkan tingkat deduksi Sherlock Holmes dan kesabaran seorang biksu Zen yang sedang terjebak macet.
+
+## Insiden Dadu dan Unggas Berwarna Tak Lazim
+
+Seminggu sebelum festival, bencana melanda. Pak Sobirin, pucat pasi seperti ayam yang baru direbus, berlari keluar rumahnya sambil mengacak-acak rambutnya yang sudah jarang. "Hilang! Resepnya hilang!" teriaknya kepada siapa saja yang mau (atau tidak mau) mendengar. Buku catatan bersampul kulit imitasi "Proyek Unggas" miliknya raib dari meja kerjanya. Satu-satunya yang tersisa adalah remah-remah misterius yang tampak seperti... keripik kentang rasa barbekyu?
+
+Di saat yang hampir bersamaan, jeritan melengking terdengar dari kediaman Bu Laksmi. Tetangga yang penasaran menemukan Bu Laksmi sedang menatap nampan berisi ayam yang baru dimarinasi dengan ekspresi horor murni. Ayam-ayam itu, yang seharusnya berwarna kuning pucat menggoda, kini memancarkan rona biru kehijauan yang tidak sehat, seperti warna kaus kaki lama yang terlupakan di dasar keranjang cucian. "Sabotase!" raung Bu Laksmi, megafonnya bergetar karena amarah. "Ini pasti ulah si akuntan pensiunan itu! Dia iri dengan koneksi spiritualku!"
+
+Kabar kedua insiden ini menyebar lebih cepat dari gosip terbaru tentang perselingkuhan Pak Lurah dengan mesin fotokopi kantornya. Kota Suramadu gempar. Festival terancam batal? Atau lebih buruk lagi, dimenangkan oleh kontestan dari luar kota yang menggunakan ayam beku dan bumbu instan? Kengerian itu tak terbayangkan.
+
+Di tengah kekacauan ini, sebuah desas-desus baru mulai beredar, menyebar dari warung kopi ke toko kelontong, dibisikkan di antara antrian pembayaran pajak PBB. Rumor tentang "Dadu Keberuntungan". Konon, ada sebuah dadu magis yang, jika dilemparkan dengan benar pada malam sebelum festival, akan menjamin kemenangan mutlak bagi pemiliknya. Deskripsinya samar-samar: ada yang bilang berwarna emas berkilauan, yang lain bersumpah warnanya seperti senja di pantai Anyer, dan satu orang (yang dikenal suka berhalusinasi setelah makan jengkol terlalu banyak) mengklaim dadu itu bisa berbicara dalam bahasa Sansekerta Kuno.
+
+Tentu saja, rumor ini hanya menambah bahan bakar ke dalam api persaingan Sobirin-Laksmi. Pak Sobirin mulai menatap dadu ungu lavendernya dengan curiga, seolah-olah benda itu menyembunyikan potensi magis yang belum ia sadari. Bu Laksmi menggandakan ritualnya, kini mencoba memanggil arwah penjudi legendaris untuk meminta petunjuk tentang lokasi Dadu Keberuntungan.
+
+Dan saya? Saya baru saja berhasil menemukan "Rumah dengan Gerbang Hijau Goyah dan Anjing yang Menyalak dengan Aksen Daerah" (ternyata anjingnya memang menggonggong "Guk! Guk! *Logat Medok*"), hanya untuk menemukan bahwa paket berbentuk aneh itu berisi satu set lengkap miniatur perabotan rumah boneka bergaya Victoria. Entah siapa yang memesannya, dan mengapa dikirim ke alamat yang begitu ambigu, adalah misteri lain yang akan saya tambahkan ke dalam daftar panjang keanehan Suramadu yang saya catat dalam buku harian pengantar surat saya. Kadang saya berpikir, mungkin pekerjaan ini membuat saya sedikit... tidak sinkron dengan realitas. Atau mungkin Suramadu yang memang sedikit keluar jalur. Sulit dibedakan akhir-akhir ini.
+
+## Kedatangan Inspektur Kodok dan Investigasi yang Membingungkan
+
+Ketika situasi mengancam berubah dari komedi absurd menjadi potensi kerusuhan massal (terutama jika pasokan ayam goreng terganggu), pihak berwenang akhirnya memutuskan untuk bertindak. Atau lebih tepatnya, satu-satunya perwakilan otoritas lokal yang sedang tidak sibuk, Inspektur Kodok, ditugaskan untuk "melihat-lihat situasinya".
+
+Nama asli Inspektur Kodok telah lama hilang ditelan waktu dan birokrasi yang tidak efisien. Ia mendapat julukannya karena suaranya yang serak dan bergetar, mirip kodok yang sedang mencoba menyanyikan lagu opera setelah terlalu banyak minum air comberan. Inspektur Kodok adalah perwujudan dari ketidakpedulian birokrasi. Kejahatan yang sebenarnya baginya bukanlah pencurian resep atau sabotase ayam, melainkan gangguan terhadap rutinitas paginya: secangkir kopi panas (yang selalu terlalu pahit atau terlalu enc) dan teka-teki silang di koran lokal (yang petunjuknya seringkali lebih membingungkan daripada kasus yang ditanganinya).
+
+Kedatangannya di TKP (Tempat Kejadian Penggorengan) pertama, rumah Pak Sobirin, disambut dengan rentetan teori konspirasi dari sang pemilik rumah. "Ini pasti Bu Laksmi, Inspektur!" seru Pak Sobirin, sambil mondar-mandir gelisah dan sesekali melempar dadu ungunya ke udara (hasilnya: 4, yang menurut interpretasinya berarti 'waspada terhadap wanita bergaun bunga-bunga'). "Dia iri dengan metodologi ilmiah saya! Dia tahu saya hampir mencapai rasio emas antara kerenyahan kulit dan kelembaban daging!"
+
+Inspektur Kodok mendengarkan dengan separuh perhatian, matanya lebih fokus pada noda kopi di dasinya. "Jadi, buku resep Anda hilang," katanya dengan suara seraknya yang khas. "Apakah Anda sudah mencoba mencarinya di tempat yang paling jelas? Seperti, di bawah tumpukan kertas lain? Atau mungkin terselip di antara bantal sofa?"
+
+"Inspektur, ini bukan kunci mobil yang hilang!" balas Pak Sobirin, tersinggung. "Ini adalah magnum opus saya! Karya agung kuliner! Dan satu-satunya petunjuk adalah remah-remah keripik kentang barbekyu ini!"
+
+Inspektur Kodok mengambil sepotong remah dengan pinset (yang biasanya ia gunakan untuk mencabut uban dari hidungnya). "Hmm, barbekyu," gumamnya. "Apakah Anda punya musuh di industri saus barbekyu?"
+
+Investigasi di rumah Bu Laksmi tidak kalah membingungkan. Bu Laksmi, dengan dramatis, menunjukkan nampan berisi ayam berwarna biru kehijauan. "Lihat, Inspektur! Bukti kejahatan yang keji! Ayam-ayam suci ini telah dinodai oleh tangan-tangan jahat yang tidak menghargai seni spiritual memasak!"
+
+"Biru kehijauan," gumam Inspektur Kodok, menggaruk dagunya. "Apakah Anda baru-baru ini mengganti merek deterjen Anda, Bu? Kadang-kadang residu kimia..."
+
+"Deterjen?!" pekik Bu Laksmi, megafonnya hampir meledak. "Ini adalah serangan terhadap warisan leluhur saya! Nyi Ronggeng Krispi pasti sedang menangis di alam baka!"
+
+Di tengah wawancara yang semakin absurd ini, saya, Rekso, muncul lagi. Kali ini saya mencoba mengantarkan surat panggilan sidang tilang untuk seseorang bernama "Bapak Berkumis Melintang yang Sering Duduk di Beranda Sambil Membaca Koran Terbalik". Lagi-lagi, deskripsi yang sangat membantu. Secara tidak sengaja, saya menjatuhkan setumpuk surat lain di depan Inspektur Kodok. Di antaranya ada sebuah kartu pos anonim yang ditujukan kepada Pak Sobirin, hanya berisi gambar dadu enam sisi dan tulisan "Angka keberuntunganmu adalah 3".
+
+Inspektur Kodok memungut kartu pos itu. "Menarik," gumamnya. "Mungkin ini ada hubungannya dengan rumor Dadu Keberuntungan itu." Dia memasukkan kartu pos itu ke dalam sakunya, di sebelah bungkus permen mint yang sudah kedaluwarsa.
+
+Sementara itu, saya menyadari bahwa alamat di surat tilang itu sebenarnya cocok dengan deskripsi Inspektur Kodok sendiri. Tapi saya memutuskan untuk tidak mengatakannya. Kadang-kadang, lebih baik membiarkan misteri kecil tetap menjadi misteri. Terutama jika itu berarti saya tidak perlu berurusan dengan formulir pengembalian surat yang rumitnya minta ampun. Narator, dalam hal ini saya, kadang harus memilih pertempurannya. Dan pertempuran melawan birokrasi pos adalah pertempuran yang jarang dimenangkan.
+
+## Pasar Gelap Dadu dan Legenda Ungu Lavender
+
+Ternyata, rumor Dadu Keberuntungan bukan sekadar isapan jempol belaka, setidaknya tidak sepenuhnya. Suramadu, di balik fasadnya yang mengantuk dan terobsesi ayam goreng, memiliki dunia bawah tanah kecil yang berputar di sekitar... dadu. Bukan perjudian ilegal skala besar, melainkan pasar khusus untuk kolektor dadu antik, langka, dan aneh. Ada dadu yang terbuat dari tulang dinosaurus (diragukan keasliannya), dadu yang bersinar dalam gelap (berguna saat mati lampu), dan bahkan dadu yang diklaim pernah dimiliki oleh Gajah Mada (klaim yang sangat, sangat diragukan).
+
+Inspektur Kodok, setelah mendapat petunjuk samar dari kartu pos dan wawancara singkat dengan beberapa informan lokal (yang lebih tertarik membahas kualitas tahu gejrot daripada kejahatan), mulai menyadari bahwa kasus ini mungkin lebih dari sekadar persaingan koki. Fokusnya mulai bergeser, meskipun dengan enggan, dari ayam ke polihedral.
+
+Dan di sinilah dadu ungu lavender milik Pak Sobirin menjadi sorotan. Menurut legenda pasar gelap dadu Suramadu (yang diceritakan dari mulut ke mulut di kedai kopi remang-remang), dadu itu bukanlah dadu biasa. Itu adalah "Intan Probabilitas Suramadu", atau kadang disebut "Batu Pengocok Nasib Lavender". Konon, dadu itu dibuat oleh seorang ahli nujum eksentrik berabad-abad yang lalu, yang bosan meramal nasib dengan kartu tarot dan memutuskan untuk mencoba sesuatu yang lebih... geometris. Dadu itu dikatakan memiliki kemampuan untuk sedikit membelokkan hukum kemungkinan, tidak cukup untuk memenangkan lotre, tapi cukup untuk memastikan Anda selalu mendapatkan tempat parkir yang bagus atau menemukan diskon tak terduga untuk sabun cuci piring.
+
+Tentu saja, kemungkinan besar legenda ini adalah omong kosong yang dibuat-buat untuk menaikkan harga dadu antik. Tapi di Suramadu, batas antara fakta dan fiksi seringkali setipis kulit ayam goreng yang sempurna. Pak Sobirin sendiri tidak menyadari "status legendaris" dadu kesayangannya; baginya, itu hanyalah alat bantu pengambilan keputusan pribadi yang dapat diandalkan.
+
+Namun, ada pihak lain yang tampaknya mempercayai legenda itu. Serangkaian kejadian aneh mulai terjadi di sekitar Pak Sobirin. Seseorang mencoba menukar dadu ungunya dengan dadu emas palsu yang mencolok saat ia sedang lengah di pasar. Bayangan misterius terlihat mengintai di dekat jendela dapurnya pada malam hari (meskipun mungkin itu hanya kucing tetangga yang sama yang terlibat dalam skandal marinasi 2012). Sebuah catatan ancaman samar, ditulis dengan potongan huruf dari majalah masakan, ditemukan terselip di bawah wiper mobilnya: "Serahkan Ungu atau Ayammu Gosong."
+
+Pak Sobirin, yang sudah stres karena resepnya hilang, kini dilanda paranoia tambahan. Dia mulai membawa dadu ungunya di dalam kantong beludru kecil yang dikalungkan di lehernya, menatap curiga pada setiap orang asing (dan sebagian besar orang yang dikenalnya juga).
+
+Inspektur Kodok, meskipun sekarang lebih tertarik pada aspek dadu kasus ini, masih kesulitan menghubungkan titik-titik. Apakah hilangnya resep, ayam biru, dan intrik dadu ungu ini saling terkait? Ataukah ini hanyalah serangkaian kebetulan absurd yang kebetulan terjadi bersamaan di kota yang memang pada dasarnya absurd? Jawabannya, seperti kebanyakan hal di Suramadu, mungkin keduanya.
+
+Dan saya? Saya baru saja menerima paket mendesak lainnya, kali ini ditujukan kepada "Wanita Paruh Baya dengan Hobi Menyulam Gambar Kucing Marah". Setelah investigasi singkat (dan beberapa percakapan canggung), saya menemukan penerima yang tepat. Isi paketnya? Satu kilogram glitter warna pelangi dan instruksi untuk "Proyek Seni Kejutan". Saya mulai curiga ada semacam pola di sini, sebuah jaringan tak terlihat dari keanehan yang menghubungkan seluruh kota. Atau mungkin saya hanya butuh liburan.
+
+## Kekacauan di Festival Ayam Goreng Tahunan
+
+Hari Festival Ayam Goreng Tahunan Suramadu akhirnya tiba. Udara dipenuhi aroma minyak panas, rempah-rempah, dan kepanikan yang nyaris tak terkendali. Panggung utama didirikan di alun-alun kota, dihiasi dengan spanduk bertuliskan "Selamat Datang di Surga Unggas Goreng!" (yang entah bagaimana berhasil salah cetak menjadi "Selamat Datang di Surga Unggas Gonggong!").
+
+Pak Sobirin, tanpa resep andalannya, terpaksa mengandalkan ingatan dan lemparan dadu ungunya yang panik untuk setiap langkah. "Berapa lama menggoreng batch ini?" *Lempar dadu: 6.* "Enam menit? Atau enam puluh detik?" Kepanikan meningkat. Keringat bercucuran di dahinya, bercampur dengan percikan minyak panas.
+
+Bu Laksmi, di sisi lain, tampil dengan kekuatan penuh. Meskipun ayamnya masih memiliki sedikit semburat biru kehijauan (yang sekarang ia klaim sebagai "efek aura spiritual"), ia memasak dengan semangat kesurupan, meneriakkan mantra-mantra ke wajannya dan sesekali menyiram ayamnya dengan air yang katanya telah "diberkati oleh tujuh dukun". Megafonnya menyiarkan komentar langsung tentang keunggulan metodenya dibandingkan "pendekatan mekanistik tanpa jiwa" rivalnya.
+
+Juri festival, terdiri dari Walikota (yang tampak lebih tertarik pada sampel gratis), Kepala Dinas Pariwisata (yang terus-menerus memeriksa ponselnya), dan seorang kritikus makanan lokal legendaris bernama Pak Gandrung (yang dikenal memiliki standar setinggi Gunung Himalaya dan lidah setajam silet), duduk dengan ekspresi bosan di meja kehormatan.
+
+Kekacauan dimulai secara halus. Pertama, sistem suara mulai mengeluarkan suara-suara aneh – campuran antara dengungan rendah, suara bebek terjepit, dan potongan-potongan acak dari siaran radio dangdut lama. Kemudian, salah satu stan peserta (bukan Sobirin atau Laksmi) mengalami insiden "saus meledak" yang spektakuler, menyelimuti sebagian penonton dalam lapisan lengket saus kacang pedas.
+
+Di tengah hiruk-pikuk itu, sosok misterius berjubah gelap (yang kemudian diketahui adalah remaja lokal yang mencoba menjual dadu bajakan) mencoba menyelinap ke stan Pak Sobirin untuk merebut dadu ungu. Terjadilah pergulatan singkat yang kikuk, berakhir ketika Pak Sobirin secara tidak sengaja menyenggol tuas besar bertanda "JANGAN DISENTUH KECUALI DARURAT BANJIR KUAH KARI".
+
+Ternyata, itu adalah sistem pemadam kebakaran darurat yang sangat spesifik, dipasang oleh seorang insinyur kota yang terlalu antusias beberapa tahun sebelumnya. Dengan suara mendesis yang mengerikan, nosel raksasa di atas alun-alun menyemburkan hujan kuah kari hangat ke seluruh area festival. Penonton menjerit (beberapa karena kaget, beberapa karena senang mendapat kuah gratis), ayam goreng menjadi basah dan lembek, dan juri festival kini berlumuran saus kuning beraroma jintan.
+
+Inspektur Kodok, yang sedang mencoba mengisi teka-teki silang di sudut yang tenang, terpaksa turun tangan. "Tenang! Tenang semua!" teriaknya dengan suara seraknya yang nyaris tak terdengar di tengah kekacauan. "Ikuti prosedur evakuasi kari standar!" (Tidak ada yang tahu apa prosedur itu). Usahanya untuk mengatur massa hanya menambah kebingungan, karena ia secara tidak sengaja mengarahkan orang-orang ke arah stan saus meledak yang baru saja dibersihkan.
+
+Di puncak kekacauan, saat semua orang basah kuyup oleh kari dan kebingungan, dadu ungu lavender Pak Sobirin terlepas dari kalungnya. Dadu itu memantul beberapa kali di lantai yang licin, berputar-putar seperti penari balet mabuk, sebelum akhirnya berhenti tepat di depan kaki Pak Gandrung, si kritikus makanan. Angka yang muncul di sisi atas adalah... angka 3.
+
+Pak Gandrung, yang basah kuyup dan kesal, menatap dadu itu, lalu menatap Pak Sobirin yang tampak putus asa, lalu menatap ayam goreng Pak Sobirin yang kini tampak menyedihkan (tapi entah bagaimana, karena siraman kari, mengeluarkan aroma yang cukup menarik).
+
+Pada saat yang sama, saya, Rekso, tiba di alun-alun, membawa trofi juara festival (yang secara keliru dikirim ke kantor pos dengan instruksi "Antar ke Pemenang"). Karena kebingungan dan lantai yang licin, saya terpeleset, dan trofi emas berbentuk ayam jago raksasa itu terbang melintasi udara sebelum mendarat dengan bunyi gedebuk di meja stan Pak Sobirin.
+
+## Resolusi Rasa Kari dan Kebenaran yang Remeh
+
+Dalam keheningan pasca-badai kari, semua mata tertuju pada Pak Gandrung. Sang kritikus, dengan wibawa yang hanya bisa dimiliki oleh seseorang yang baru saja mandi kuah kari, mengambil dadu ungu itu. Dia melihat angka 3. Dia melihat trofi yang mendarat di stan Pak Sobirin. Dia teringat kartu pos anonim berisi angka 3 yang sempat dilihatnya di saku Inspektur Kodok (yang entah bagaimana kartu pos itu jatuh saat Inspektur mencoba menghindari semprotan kari).
+
+"Takdir telah berbicara!" umum Pak Gandrung dengan suara menggelegar (yang mengejutkan semua orang, termasuk dirinya sendiri). "Melalui serangkaian tanda kosmik – dadu penentu, kartu pos misterius, dan pendaratan trofi yang ajaib – jelas bahwa pemenangnya adalah... Pak Sobirin!"
+
+Pak Sobirin ternganga. Bu Laksmi hampir menelan megafonnya karena kaget. Inspektur Kodok hanya mengangkat bahu dan kembali ke teka-teki silangnya (petunjuk: "Cairan kuning pedas, empat huruf". Jawabannya jelas sekarang).
+
+Belakangan terungkap bahwa:
+*   Resep Pak Sobirin tidak dicuri. Resep itu digunakan oleh keponakannya yang masih kecil sebagai alas untuk menggambar monster luar angkasa, dan kemudian secara tidak sengaja digunakan oleh Bu Laksmi (yang memungutnya di jalan karena mengira itu kertas pembungkus spesial) sebagai alas sangkar burung beo kesayangannya yang bernama "Kolonel Sanders". Remah-remah keripik kentang barbekyu berasal dari si keponakan.
+*   Ayam biru kehijauan Bu Laksmi disebabkan oleh reaksi kimia tak terduga antara bumbu marinasi rahasianya (yang mengandung ekstrak bunga telang untuk "vibrasi spiritual") dan panci aluminium baru yang belum dicuci bersih dari lapisan pelindung pabriknya. Bukan sabotase, hanya kecerobohan higienis.
+*   "Dadu Keberuntungan" adalah rumor yang sengaja disebarkan oleh Mang Ujang, penjual keripik kentang keliling, untuk menciptakan kehebohan dan meningkatkan penjualan keripik kentang rasa ayam edisi terbatasnya.
+*   Pihak ketiga yang mengincar dadu ungu lavender Pak Sobirin ternyata adalah seorang kolektor dadu eksentrik dari kota sebelah bernama Profesor Pringgodigdo, yang mendapat informasi salah tentang lokasi "Intan Probabilitas Suramadu". Dia mengira Pak Sobirin adalah penjaga kuil rahasia, bukan pensiunan akuntan. Kartu pos angka 3 dan sosok berjubah gelap adalah bagian dari usahanya yang kikuk untuk "menguji" Pak Sobirin.
+*   Kartu pos angka 3 itu sendiri sebenarnya salah alamat – ditujukan untuk Pak Sobri, seorang penjual nomor togel, bukan Pak Sobirin. Saya, Rekso, yang salah memasukkannya ke kotak surat Pak Sobirin. Ups.
+
+Kehidupan di Suramadu perlahan kembali ke ritme normalnya yang aneh. Pak Sobirin, meskipun menang secara teknis, merasa sedikit hampa dan mulai merencanakan resep baru yang melibatkan dadu 20-sisi dan algoritma pembelajaran mesin. Bu Laksmi mengklaim kemenangan moral dan spiritual, menyatakan bahwa aura birunya adalah tanda "evolusi kuliner berikutnya". Inspektur Kodok berhasil menyelesaikan teka-teki silangnya.
+
+Dan saya, Rekso, mendapat teguran resmi karena salah mengantar trofi dan kartu pos, tapi setidaknya saya berhasil mengantarkan paket glitter itu tepat waktu. Besok adalah hari baru, penuh dengan alamat ambigu, paket aneh, dan kemungkinan tak terbatas yang mungkin atau mungkin tidak ditentukan oleh lemparan dadu ungu lavender yang kini disimpan dengan lebih hati-hati oleh Pak Sobirin. Mungkin memang benar, seperti yang kadang saya renungkan sambil menyortir surat, bahwa alam semesta ini hanyalah serangkaian kebetulan yang dibalut saus kari, dan hal terbaik yang bisa kita lakukan adalah tertawa dan memastikan ayam goreng kita cukup renyah.
+
+---
+**Illustration:** "An extremely chaotic town square festival scene. Torrential curry sauce rains down from large nozzles overhead, drenching panicked attendees and food stalls. In the center, a flustered, balding man (Pak Sobirin) in an apron stares wide-eyed as a large, golden rooster trophy crash-lands onto his stall. Nearby, a flamboyant woman (Bu Laksmi) shouts into a megaphone, oblivious to the blue-green tinge of her fried chicken. A weary-looking detective in a curry-stained trench coat (Inspector Kodok) tries to direct traffic with a crossword puzzle. A small, purple lavender die with the number 3 facing up lies conspicuously on the curry-slicked ground near a renowned food critic's feet. Absurdist, humorous, detailed, vibrant colors despite the curry rain."

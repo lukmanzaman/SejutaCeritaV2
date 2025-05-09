@@ -1,0 +1,120 @@
+# Kilatan Klorofil dan Kegaduhan Kosmik Lokal
+
+Adalah sebuah fakta yang sering diabaikan, namun tetap merupakan fakta, bahwa sebagian besar penemuan ilmiah terbesar dalam sejarah terjadi bukan karena perencanaan matang atau pendanaan besar, melainkan karena seseorang secara tidak sengaja menumpahkan sesuatu ke sesuatu yang lain, atau lupa mematikan kompor, atau, dalam kasus Dr. Purnomo Klinting, mencoba mengisi daya ponselnya menggunakan kentang dan seikat bayam saat badai petir.
+
+Dr. Klinting bukanlah ilmuwan dalam artian tradisional. Gelar doktornya berasal dari universitas online yang kini situsnya hanya menampilkan gambar GIF seekor tupai menari dan pesan "Segera Kembali (Mungkin)". Namun, kurangnya kredensial formal ia gantikan dengan antusiasme yang meluap-luap dan keyakinan teguh pada teori-teori yang akan membuat fisikawan kuantum paling liberal sekalipun mengerutkan dahi dan diam-diam memeriksa ulang hukum termodinamika. Garasi rumahnya, yang ia sebut sebagai "Laboratorium Fenomena Interkonektivitas Hortikultura-Atmosferik", lebih mirip tempat peristirahatan terakhir bagi barang elektronik bekas dan wadah selai kosong. Kabel-kabel menjalar seperti tanaman rambat yang kebingungan, menghubungkan pemanggang roti tua ke osiloskop rusak, yang entah bagaimana terhubung ke pot berisi tanaman lidah mertua yang tampak sangat stres. Di tengah kekacauan terorganisir ini, Dr. Klinting sendiri sering terlihat mondar-mandir, kepalanya dilindungi oleh sebuah topi yang terbuat dari beberapa lapis aluminium foil – sebuah perangkat, yang menurutnya, vital untuk memblokir "gangguan psiko-statis" dari tetangga dan "sinyal pengendali pikiran berbasis iklan" yang dipancarkan oleh menara televisi lokal. Topi ini, berkilauan redup di bawah cahaya lampu neon yang berkedip-kedip, tampak sama pentingnya bagi identitasnya seperti kacamata tebal yang selalu melorot di hidungnya.
+
+Tetangganya, Ibu Juminten, adalah antitesis dari Dr. Klinting. Seorang wanita pragmatis yang kakinya menjejak kuat di bumi – atau lebih tepatnya, di tanah subur kebun belakang rumahnya. Ibu Juminten adalah pemasok utama bayam, kangkung, dan sesekali terong ungu berkualitas prima untuk pasar lokal. Kebunnya adalah oase keteraturan di tengah dunia yang semakin aneh, sebuah simfoni hijau yang terawat rapi. Namun, bahkan Ibu Juminten pun punya sedikit keeksentrikan. Rahasia kesuburan tanahnya adalah pupuk kompos hasil fermentasi resep turun-temurun yang melibatkan, antara lain, kulit pisang, ampas kopi, potongan koran bekas (hanya halaman opini politik), dan satu bahan rahasia yang baunya, menurut deskripsi paling sopan yang pernah tercatat, mirip campuran kaos kaki atlet yang terlupakan di dasar tas olahraga selama musim hujan dan keju basi yang dibiarkan berfermentasi di bawah sinar matahari tropis. Efektivitasnya tak terbantahkan, meskipun aromanya sering menjadi topik perdebatan sengit di rapat RT.
+
+Narator cerita ini, yaitu saya, harus mengakui adanya potensi bias. Saya cenderung lebih bersimpati pada kekacauan kreatif Dr. Klinting daripada pragmatisme berbau tajam Ibu Juminten. Namun, saya akan berusaha menyajikan fakta (atau setidaknya, versi fakta yang paling menghibur) seobjektif mungkin, meskipun objektivitas adalah konsep yang licin, terutama ketika melibatkan petir dan sayuran berdaun.
+
+## Badai yang Mengubah Segalanya (Secara Sayur-Mayur)
+
+Suatu sore, langit memutuskan untuk menggelar pertunjukan drama kolosal. Awan-awan berkumpul seperti penagih utang yang marah, menggelap dari abu-abu muram menjadi ungu kehitaman yang mengancam. Angin mulai bersiul melalui celah jendela, membawa aroma tanah basah dan firasat akan datangnya sesuatu yang... basah dan berisik. Dan kemudian, petir mulai menyambar, diikuti gemuruh guntur yang cukup keras untuk membuat gigi palsu di meja nakas bergetar simpatik.
+
+Bagi kebanyakan orang, ini adalah sinyal untuk masuk ke dalam rumah, menyeduh teh hangat, dan berpura-pura tidak mendengar suara atap yang bocor. Tapi bagi Dr. Purnomo Klinting, ini adalah panggilan tugas. "Eureka!" serunya pada seekor cicak yang kebetulan lewat di dinding garasinya (cicak itu tidak membalas). "Ini kesempatannya! Ion-ion atmosferik sedang dalam kondisi prima!"
+
+Dengan kecepatan yang mengejutkan bagi pria yang sarapannya seringkali terdiri dari biskuit basi dan kopi instan dingin, Dr. Klinting menyeret keluar perangkat terbarunya: sebuah antena TV tua yang dimodifikasi dengan lilitan kawat tembaga dan, sebagai titik fokus utamanya, seikat bayam segar yang baru dibelinya pagi itu dari – ironisnya – Ibu Juminten. Teorinya, yang ia kembangkan setelah salah membaca label pada kemasan sereal sarapan serat tinggi, adalah bahwa struktur molekul klorofil memiliki "resonansi harmonik" dengan pelepasan muatan listrik di atmosfer. Dengan kata lain, ia mencoba menangkap petir menggunakan bayam.
+
+Sementara itu, di sebelah rumah, Ibu Juminten sedang mengalami kepanikan yang lebih konvensional. Hujan deras mulai turun, disertai butiran es seukuran kelereng yang mengancam panen bayam primanya. Dengan bersenjatakan payung bergambar bunga matahari yang sudah pudar dan tekad baja seorang pedagang sayur yang menghadapi potensi kerugian, ia berlari ke kebun belakang, mencoba melindungi tanamannya yang berharga dengan terpal plastik tipis.
+
+Dan pada saat itulah terjadi. Sebuah kilatan cahaya yang membutakan, lebih terang dari seribu lampu sorot stadion, menyambar sangat dekat. Begitu dekatnya hingga udara terasa bergetar dan berbau seperti ozon dan... sedikit seperti bayam panggang? Sambaran itu mengenai pohon mangga tua di perbatasan antara kedua halaman, namun energi sekundernya melompat, sebagian mengenai antena bayam Dr. Klinting yang berderak panik, dan sebagian lagi menyapu kebun Ibu Juminten yang basah kuyup. Ada kilatan sekunder berwarna hijau zamrud yang aneh, hampir tidak nyata, yang menerangi seluruh lingkungan selama sepersekian detik sebelum kegelapan dan suara hujan kembali mengambil alih.
+
+Dr. Klinting, yang topinya sedikit berasap, terbatuk-batuk tetapi matanya berbinar. "Berhasil! Aku merasakannya! Transfer energi telah terjadi!"
+
+Ibu Juminten, basah kuyup dan sedikit terguncang, hanya bisa menatap nanar ke arah kebunnya yang kini diselimuti kabut tipis beraroma aneh. Sesuatu terasa berbeda. Sangat berbeda.
+
+## Konsekuensi Klorofilistik
+
+Keesokan paginya, matahari terbit di langit yang telah dicuci bersih, memantulkan cahayanya pada dunia yang tampak segar dan baru. Kecuali kebun bayam Ibu Juminten. Itu tidak hanya segar; itu *hiper-segar*.
+
+Bayam-bayam itu tumbuh dengan kecepatan yang mengkhawatirkan. Daun-daunnya lebih besar, lebih hijau pekat, dan memiliki kilauan halus yang tidak wajar, seolah-olah baru saja dipoles oleh peri kebun yang terlalu bersemangat. Beberapa batang tampak sedikit... berdenyut. Ya, berdenyut. Pelan, tapi jelas terlihat jika Anda menatap cukup lama (dan berani menahan baunya yang kini bercampur dengan aroma ozon samar).
+
+Dr. Klinting, tentu saja, adalah orang pertama yang menyadarinya (setelah ia selesai mencoba merekonstruksi data dari osiloskopnya yang kini hanya menampilkan pola gelombang yang menyerupai tanda tangan dokter yang terburu-buru). Dengan topi aluminium foil bertengger gagah di kepalanya, ia melompati pagar rendah (hampir tersandung pot terakota kosong) dan mendarat di tengah kebun Ibu Juminten dengan seruan kemenangan.
+
+"Lihat! Aku bilang apa! Ini dia, Juminten! Bayam Supercharged! Revolusi agrikultural ada di depan mata kita! Energi bersih, nutrisi tinggi, dan mungkin, *mungkin*, bisa digunakan untuk menyetrika baju!"
+
+Ibu Juminten, yang sedang mencoba menghitung potensi keuntungan dari panen yang tampak melimpah secara supernatural ini, menatap Dr. Klinting dengan campuran antara kekesalan dan kecurigaan. "Supercharged? Purnomo, bayam saya kelihatan aneh. Berkilau dan berdenyut? Itu tidak normal. Pelanggan saya mau bayam, bukan lampu disko sayuran."
+
+"Ah, ketidakpahaman massa!" Dr. Klinting mengibaskan tangannya. "Ini adalah lompatan kuantum dalam evolusi hortikultura! Mereka hanya belum siap menerima masa depan yang berdaun hijau dan sedikit berlistrik ini!"
+
+Namun, kekhawatiran Ibu Juminten segera terbukti. Pelanggan pertama yang membeli bayam "baru" itu kembali beberapa jam kemudian, mengeluh bahwa tumis bayamnya membuat seluruh keluarganya terjaga semalaman, membersihkan rumah dengan energi manik, dan anjing mereka tiba-tiba bisa menghitung perkalian sederhana. Pelanggan lain melaporkan melihat percikan api kecil saat mencuci bayam di bawah air mengalir. Pasar mulai berbisik tentang "bayam ajaib" atau "bayam kesetrum" dari lapak Ibu Juminten.
+
+Berita tentang fenomena aneh ini akhirnya sampai ke telinga otoritas lokal, dalam wujud Bapak Sugondo, Ketua RT setempat. Pak RT Sugondo adalah perwujudan birokrasi dalam skala mikro. Seorang pria yang hidupnya diatur oleh formulir, stempel, dan peraturan yang seringkali ia sendiri tidak pahami sepenuhnya. Mottonya adalah "Jika tidak ada formulirnya, masalah itu tidak ada". Kedatangannya di lokasi kejadian ditandai dengan langkah hati-hati dan tatapan bingung pada kebun bayam yang berkilauan.
+
+"Selamat siang, Ibu Juminten, Dr. Klinting," sapanya, memegang sebuah map berisi formulir keluhan warga. "Saya menerima laporan... eh... mengenai 'aktivitas sayuran yang tidak biasa'. Bisa dijelaskan?"
+
+Apa yang terjadi selanjutnya adalah simfoni kekacauan verbal. Dr. Klinting meluncurkan penjelasan berapi-api tentang resonansi ionik, medan bio-elektrik, dan potensi bayam sebagai sumber energi terbarukan, menggunakan istilah-istilah seperti "fluktuasi klorofilik kuantum" dan "transmisi energi nirkabel berbasis fotosintesis". Ibu Juminten menyela dengan keluhan praktis tentang pelanggan yang ketakutan, reputasi dagangnya yang terancam, dan fakta bahwa kucingnya, seekor makhluk berbulu oranye bernama Oyen (bukan Schrödinger, narator mohon maaf atas kesalahan sebelumnya, ini jelas menunjukkan betapa tidak dapat diandalkannya ingatan narator), menolak mendekati kebun belakang sejak insiden petir.
+
+Pak RT Sugondo hanya bisa mengerjap-ngerjap, mencoba menemukan kolom yang tepat pada formulirnya. "'Aktivitas sayuran tidak biasa'... Kategori ini tidak ada. Apakah ini termasuk 'gangguan ketertiban umum', 'kerusakan properti', atau mungkin... 'lain-lain'?" Ia mengetuk-ngetukkan pulpennya ke dagu. "Mungkin saya klasifikasikan sebagai 'Lain-lain: Potensi Bahaya Sengatan Listrik dari Produk Agrikultural'."
+
+Narator, yang mengamati dari balik tirai jendela (secara metaforis, tentu saja), merasa geli sekaligus kasihan. Pak RT, yang otaknya tampaknya beroperasi pada kecepatan unduh modem dial-up tahun 90-an, jelas berada di luar zona nyamannya. Kebingungannya adalah pemandangan yang menyedihkan sekaligus lucu, seperti melihat penguin mencoba mengisi formulir pajak.
+
+## Eskalasi Elektrik dan Pupuk Ajaib
+
+Hari-hari berikutnya, keanehan bayam tidak mereda, malah meningkat. Daun-daunnya kini secara aktif mengikuti pergerakan matahari melintasi langit dengan kecepatan yang sedikit meresahkan. Beberapa warga melaporkan mendengar suara dengungan rendah dari arah kebun Ibu Juminten pada malam hari. Oyen si kucing oranye ditemukan bertengger di atap rumah, menolak turun, hanya mendesis jika ada yang mencoba mendekat dengan seikat bayam.
+
+Dr. Klinting, bukannya khawatir, malah semakin bersemangat. Ia mencoba membangun "alat komunikasi interspesies" menggunakan radio AM/FM rusak, beberapa sendok garpu perak (yang dipinjamnya tanpa izin dari laci dapur Ibu Juminten), dan sebuah saringan teh. Ketika diaktifkan, alat itu hanya mengeluarkan suara statis yang aneh, diselingi bunyi "krek" dan sesekali suara mirip desahan kecewa. "Mereka mencoba berkomunikasi!" klaim Dr. Klinting. "Kita hanya perlu menemukan frekuensi yang tepat! Mungkin mereka lebih suka gelombang pendek?"
+
+Ibu Juminten, di sisi lain, mencapai titik putus asa. Bayamnya semakin aneh, dan pelanggannya semakin langka. Dalam upaya terakhir yang didorong oleh kepanikan dan ingatan samar tentang nasihat nenek buyutnya ("Jika tanamanmu bertingkah aneh, beri dia makan yang lebih *kuat*," begitu kira-kira nasihatnya), ia memutuskan untuk menggunakan pupuk kompos super-bau andalannya. Logikanya, mungkin sesuatu yang begitu membumi dan organik bisa menetralisir efek listrik aneh ini.
+
+Ia menyebarkan beberapa sekop penuh pupuk beraroma menusuk itu di sekitar akar bayam-bayam yang berdenyut. Hasilnya sama sekali tidak terduga. Bukannya mereda, kilauan hijau bayam malah semakin intens. Denyutannya menjadi lebih cepat, lebih teratur. Suara dengungan rendah yang samar kini terdengar lebih jelas, hampir seperti... senandung?
+
+"Purnomo!" seru Ibu Juminten, setengah panik setengah takjub. "Lihat ini! Pupuk saya malah membuatnya lebih kuat!"
+
+Dr. Klinting mendekat, mengendus udara dengan hati-hati (sambil menahan napas). "Menarik! Sangat menarik! Kompos Anda pasti memiliki konduktivitas bio-organik yang unik! Mungkin ada mikroorganisme khusus yang bereaksi dengan residu energi petir! Kita harus menganalisisnya!" Ia mulai mencolek sedikit kompos dengan ujung jarinya, mengabaikan bau menyengat yang membuat matanya berair. Sesuatu yang kecil dan berkilauan samar di antara materi organik gelap itu menarik perhatiannya sejenak, tapi ia terlalu fokus pada implikasi ilmiah yang lebih besar (dan absurd). Detail kecil itu, tersembunyi di depan mata di tengah tumpukan kompos berbau tajam, terlupakan begitu saja.
+
+Sementara itu, Pak RT Sugondo kembali dengan membawa formulir baru, kali ini berjudul "Laporan Investigasi Lanjutan: Anomali Flora dengan Potensi Disrupsi Harmonitas Lingkungan". Formulir ini lebih tebal dan memiliki lebih banyak kolom yang membingungkan.
+
+## Puncak Kekacauan di Festival Kompleks
+
+Seolah takdir gemar pada ironi (atau setidaknya komedi situasi), Festival Tahunan Kompleks Perumahan Griya Asri Permai Sejahtera III sudah di depan mata. Acara puncaknya, seperti biasa, adalah Lomba "Sayuran Terbesar dan Terunik". Hadiah utamanya tahun ini adalah sebuah blender multifungsi canggih dengan 12 kecepatan dan tombol khusus untuk membuat *smoothie* alpukat.
+
+Bagi Dr. Klinting, ini adalah panggung yang sempurna. Kesempatan untuk memamerkan "Bayam Supercharged" kepada dunia (atau setidaknya kepada warga kompleks) dan membuktikan kejeniusannya. Ia memilih spesimen bayam terbaiknya, yang kini telah tumbuh seukuran semak azalea kecil, daunnya berkilauan seperti ribuan mata zamrud, dan batangnya berdenyut dengan energi yang nyaris kasat mata.
+
+Bagi Ibu Juminten, ini adalah dilema. Di satu sisi, ia masih ngeri dengan sifat bayamnya yang tidak wajar. Di sisi lain, bayangan blender multifungsi baru itu begitu menggoda. Akhirnya, pragmatisme (dan keinginan untuk membuat jus mangga tanpa harus mengguncang blender lamanya yang rewel) menang. Ia setuju untuk ikut lomba, meskipun dengan hati berdebar.
+
+Hari festival tiba. Panggung sederhana didirikan di lapangan voli kompleks, dihiasi balon-balon dan umbul-umbul warna-warni. Meja panjang disiapkan untuk memamerkan hasil panen para peserta: ada labu raksasa yang bentuknya mirip wajah Pak RT, terong ungu yang panjangnya hampir satu meter, dan tomat-tomat montok yang tampak siap meledak.
+
+Dan kemudian, Dr. Klinting tiba, mendorong gerobak yang membawa Bayam Supercharged-nya. Orang-orang berkerumun, berbisik-bisik dan menunjuk. Bayam itu memang pemandangan yang luar biasa – besar, berkilauan, dan jelas-jelas berdenyut.
+
+"Para hadirin, warga Griya Asri Permai Sejahtera III yang terhormat!" seru Dr. Klinting, naik ke panggung dengan percaya diri, topi aluminium foilnya memantulkan cahaya matahari sore. "Hari ini, Anda akan menyaksikan revolusi! Bukan sekadar sayuran, tapi sumber energi masa depan!"
+
+Untuk mendemonstrasikan klaimnya, ia mengeluarkan kabel panjang dari sakunya dan dengan hati-hati menyambungkan salah satu ujungnya ke batang bayam utama, dan ujung lainnya ke soket lampu hias panggung.
+
+Apa yang terjadi selanjutnya akan diceritakan turun-temurun dalam legenda kompleks perumahan itu.
+
+Begitu sambungan dibuat, lampu-lampu hias di panggung mulai berkedip liar, lalu meledak satu per satu dalam hujan percikan api. Sistem pengeras suara mengeluarkan suara lengkingan bernada tinggi yang mengerikan, diikuti serangkaian bunyi "bzzzt" dan "pok!" yang mengingatkan pada popcorn yang dimasak dengan tegangan tinggi. Bayam Supercharged itu sendiri mulai bergetar hebat, kilauan hijaunya menjadi menyilaukan, dan percikan-percikan listrik kecil berwarna hijau mulai melompat-lompat di antara daun-daunnya.
+
+Penonton menjerit dan mundur. Ibu Juminten menutupi wajahnya dengan kedua tangan. Pak RT Sugondo, dengan refleks birokrat yang terlatih, mencoba menenangkan situasi dengan membacakan pasal 7 ayat 3b dari buku peraturan lomba tentang "Ukuran Maksimal Sayuran yang Diizinkan", suaranya nyaris tak terdengar di tengah kekacauan.
+
+Dan di puncak kekacauan itu, Oyen si kucing oranye, yang entah bagaimana berhasil menyelinap ke atas panggung, melompat dengan anggun ke atas Bayam Supercharged yang sedang menggila itu. Anehnya, ia tampak sama sekali tidak terpengaruh oleh listrik yang menari-nari di sekelilingnya. Ia hanya duduk di sana, di tengah badai mini berwarna hijau, menjilati cakarnya dengan tenang seolah-olah sedang berjemur di tempat paling nyaman di dunia.
+
+## Terungkapnya Sirkuit Absurd
+
+Kekacauan itu mungkin akan berlangsung lebih lama jika bukan karena tindakan refleks Dr. Klinting. Melihat Oyen si kucing bertengger santai di atas mahakaryanya yang sedang korsleting, dan tiba-tiba teringat pada topi aluminium foilnya yang terasa sedikit longgar, ia maju untuk menyelamatkan keduanya (prioritasnya mungkin sedikit bias ke arah topi).
+
+Saat ia meraih ke arah Oyen (dan topinya), tangannya secara tidak sengaja menyenggol tumpukan kecil kompos yang terbawa di akar bayam raksasa itu saat dipindahkan. Sesuatu yang kecil dan berkilau – serpihan logam kusam yang sebelumnya ia abaikan – jatuh dari gumpalan kompos itu dan memutuskan kontak tipis antara akar bayam dan tanah di bawahnya yang kebetulan lembab karena tumpahan es teh.
+
+Seketika, efeknya luar biasa. Percikan listrik mereda. Kilauan menyilaukan memudar menjadi cahaya hijau lembut. Denyutan melambat hingga nyaris tak terlihat. Bayam Supercharged itu seolah menghela napas lega (jika bayam bisa menghela napas) dan mulai sedikit menyusut, kembali ke ukuran yang hanya "sangat besar" alih-alih "ukuran monster film B". Lampu panggung berhenti meledak. Suara dari speaker berubah dari lengkingan maut menjadi dengungan statis biasa. Oyen menguap, meregangkan tubuh, dan melompat turun dari bayam seolah tidak terjadi apa-apa.
+
+Di tengah keheningan yang tiba-tiba canggung itu, semua mata tertuju pada Dr. Klinting, Ibu Juminten, dan serpihan logam kecil yang kini tergeletak di lantai panggung.
+
+Narator, dengan kemampuan retrospektifnya yang kadang berguna (dan kadang menyesatkan), kini dapat merangkai potongan-potongan puzzle yang absurd ini. Ternyata, keajaiban (atau kekacauan) bayam ini bukanlah hasil dari satu faktor tunggal, melainkan perpaduan sempurna dari tiga elemen yang sangat tidak mungkin:
+
+1.  **Energi Petir:** Sambaran petir awal memang memberikan muatan energi awal yang tidak biasa pada bayam dan tanah di sekitarnya.
+2.  **Pupuk Kompos Konduktif:** Pupuk kompos super Ibu Juminten, seperti yang dicurigai samar-samar oleh Dr. Klinting, memang memiliki sifat unik. Resep nenek buyutnya, yang diturunkan melalui catatan tulisan tangan yang sulit dibaca, ternyata secara tidak sengaja merekomendasikan penambahan "bubuk bintang jatuh" untuk "kekuatan ekstra". Nenek buyutnya, seorang wanita eksentrik lainnya dalam garis keturunan itu, rupanya menemukan meteorit kecil di kebun belakang bertahun-tahun yang lalu dan, karena menganggapnya sebagai batu biasa yang berkilauan, menumbuknya dan menambahkannya ke dalam resep kompos. Serbuk logam langka dari meteorit inilah (tersembunyi di depan mata di dalam kompos bau itu) yang memberikan konduktivitas tak terduga dan bereaksi hebat dengan energi petir.
+3.  **Topi Aluminium Foil sebagai Fokus:** Dan bagian paling absurd dari semuanya: topi aluminium foil Dr. Klinting. Saat badai petir terjadi, ia sempat melepas topinya sejenak untuk mengelap keringat di dahinya tepat saat petir menyambar. Angin kencang menerbangkan topi itu dan secara kebetulan mendarat di atas tumpukan kompos Ibu Juminten yang baru saja disebar, tepat di dekat antena bayamnya. Topi itu, dengan bentuk paraboliknya yang tidak disengaja, bertindak sebagai fokus rudimenter, mengumpulkan dan mengarahkan sisa-sisa energi atmosferik dari badai ke arah kompos yang sudah diperkaya logam meteorik dan kebun bayam yang basah. Menciptakan semacam "sirkuit bio-elektro-kosmik" darurat yang sangat tidak stabil. Ketika Dr. Klinting mengambil kembali topinya beberapa saat kemudian, "sirkuit" utama terputus, tetapi efek residunya tetap ada di dalam bayam dan tanah yang diperkaya kompos, diperkuat lagi ketika Ibu Juminten menambahkan lebih banyak kompos "konduktif". Insiden di panggung hanyalah pelepasan energi terakhir yang terpicu oleh sambungan ke listrik rumah.
+
+Tentu saja, penjelasan ini tidak pernah sepenuhnya diungkapkan atau dipahami oleh para karakter itu sendiri. Mereka hanya tahu bahwa ketika serpihan logam kecil itu dipisahkan dari bayam, keanehan mereda.
+
+Lomba Sayuran Terbesar dan Terunik dibatalkan karena alasan "force majeure sayuran". Dr. Klinting, meskipun didiskualifikasi karena "membahayakan properti dan berpotensi menyebabkan sengatan listrik massal", tetap merasa telah membuktikan teorinya (meskipun ia tidak yakin teori yang mana). Ibu Juminten merasa lega luar biasa bayamnya kembali (relatif) normal, meskipun impiannya tentang blender multifungsi menguap bersama asap dari lampu panggung yang meledak. Ia memutuskan untuk sedikit memodifikasi resep komposnya, menghilangkan bagian "bubuk bintang jatuh".
+
+Pak RT Sugondo berhasil menyelesaikan laporannya setebal 50 halaman, yang menyimpulkan bahwa "terjadi insiden yang melibatkan sayuran, listrik, dan elemen tak terduga lainnya, yang memerlukan studi lebih lanjut oleh komite khusus yang belum dibentuk". Laporan itu kemudian hilang di arsip kelurahan.
+
+Kehidupan di Kompleks Perumahan Griya Asri Permai Sejahtera III perlahan kembali normal, meskipun sedikit lebih waspada terhadap badai petir dan sayuran yang tampak terlalu bersemangat. Dr. Klinting sudah mulai merencanakan eksperimen berikutnya, kali ini melibatkan pengaruh aurora borealis pada pertumbuhan kangkung hidroponik (ia berencana menggunakan lampu disko dan generator van de Graaff kecil). Ibu Juminten kembali menjual bayamnya, yang kini memiliki sedikit reputasi "mistis", membuatnya laku keras di kalangan pencari sensasi kuliner (dengan harga sedikit lebih mahal, tentu saja).
+
+Dan Oyen si kucing oranye? Ia sering terlihat tidur siang di tempat bekas Bayam Supercharged itu berdiri, mungkin menyerap sisa-sisa energi kosmik yang samar, atau mungkin hanya karena tempat itu sekarang mendapat sinar matahari sore yang sempurna. Siapa yang tahu pasti apa yang ada di pikiran seekor kucing? Terutama kucing yang pernah berjemur di atas bayam berlistrik. Narator sendiri memilih untuk tidak berspekulasi lebih jauh, karena berspekulasi tentang kucing seringkali berakhir pada jalan buntu yang membingungkan.
+
+---
+**Illustration:** "An absurdly large, vibrant green spinach bush, the size of a small car, faintly glowing and emitting tiny green sparks on a makeshift stage at a chaotic Indonesian suburban neighbourhood festival. Decorative lights above the stage are exploding. A bewildered local official in a slightly-too-small uniform frantically consults a thick, dusty rulebook. Atop the giant spinach, an orange tabby cat sits nonchalantly, grooming itself, completely unfazed by the electrical chaos. Beside the stage, a frantic home scientist type wearing a tinfoil hat gestures wildly with cables, while a pragmatic market woman in an apron facepalms in exasperation. Funny, cartoonish, detailed style."

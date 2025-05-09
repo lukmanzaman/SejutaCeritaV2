@@ -1,0 +1,68 @@
+# Orbit Artefak Debu Rumah Tangga
+
+## Koleksi yang Meragukan
+
+Klemensia Papilon adalah seorang wanita dengan selera yang, bisa dibilang, sangat spesifik. Bukan lukisan master agung atau patung perunggu klasik yang menghiasi rak-rak apartemennya yang penuh sesak. Tidak, Klemensia adalah seorang kolektor entusias dari apa yang ia sebut sebagai "Artefak Masa Depan Tingkat Rendah"—benda-benda yang pernah menjanjikan revolusi teknologi, namun kini berakhir sebagai debu peradaban, seringkali dengan fungsi asli yang hilang ditelan karat kosmik atau pembaruan perangkat lunak yang gagal total.
+
+Koleksinya beragam sekaligus membingungkan. Ada sebuah "Komunikator Sub-Eter Universal" yang kini hanya bisa menangkap siaran radio AM dari stasiun lokal yang memutar lagu-lagu nostalgia tahun 1970-an, itupun dengan kualitas suara seperti kaleng kerupuk diguncang-guncang. Ada pula "Generator Medan Pelindung Pribadi Mark II" yang, setelah insiden kecil melibatkan seekor hamster dan arus listrik tak terduga, kini berfungsi optimal sebagai pengering rambut dengan setelan suhu tunggal: "Neraka Miniatur".
+
+Akuisisi terbarunya, yang didapatkannya dari seorang pedagang antarplanet bernama Zorp Glibnork (yang reputasinya sedikit tercoreng setelah menjual "Mesin Waktu Saku" yang ternyata hanyalah kalkulator dengan angka-angka yang bisa mundur), adalah sebuah "Pembengkok Realitas Saku". Menurut brosur digital yang sudah pudar, alat ini seharusnya bisa memanipulasi probabilitas lokal dalam radius satu meter—membuat roti bakar selalu jatuh dengan sisi bermentega ke atas, atau menjamin tempat parkir kosong tepat di depan toko saat hujan deras. Sayangnya, versi yang didapat Klemensia mengalami apa yang Zorp sebut sebagai "sedikit ketidakstabilan temporal pasca-pengiriman". Dalam bahasa awam, alat itu rusak parah.
+
+Bentuknya aneh, seperti persilangan antara landak laut logam dan teko penyiram tanaman yang menyerah pada hidup. Permukaannya dipenuhi tonjolan dan lekukan acak, dengan satu lampu indikator kecil yang berkedip merah dengan ritme yang tampaknya tidak mengikuti pola apa pun, kadang cepat, kadang lambat, kadang tidak berkedip sama sekali selama berjam-jam, membuat orang bertanya-tanya apakah ia masih berfungsi atau hanya sedang merenungkan pilihan hidupnya. Karena sudah tidak bisa membengkokkan realitas (setidaknya tidak sesuai keinginan), Klemensia memutuskan fungsi terbaiknya adalah sebagai penahan pintu kamar mandi. Penahan pintu yang sangat mahal dan berpotensi berbahaya, tapi setidaknya terlihat canggih. Ada sebuah tombol kecil berwarna ungu di sisinya, tersembunyi di balik salah satu tonjolan, yang tampaknya tidak melakukan apa-apa saat ditekan. Klemensia menganggapnya sebagai fitur desain yang gagal. Ah, betapa salahnya dia nanti.
+
+## Keanehan yang Mulai Mengganggu
+
+Kehidupan dengan penahan pintu baru berjalan normal selama beberapa hari. Pintu kamar mandi tertahan dengan baik, tidak lagi membanting tertiup angin dari jendela dapur yang selalu lupa ditutup Klemensia. Namun, perlahan tapi pasti, hal-hal aneh mulai terjadi. Bukan jenis keanehan spektakuler yang melibatkan ledakan atau portal ke dimensi lain (itu biasanya terjadi pada hari Kamis ketiga setiap bulan, terkait dengan "Penyedot Debu Otonom"-nya yang punya masalah manajemen kemarahan). Ini adalah keanehan kecil, halus, dan sangat mengganggu.
+
+Pertama, kaus kakinya. Klemensia adalah orang yang sangat terorganisir soal kaus kaki. Pasangan kiri selalu di laci kiri, pasangan kanan di laci kanan, diurutkan berdasarkan warna dan tingkat kelenturan karet. Tiba-tiba, kaus kaki kirinya mulai menghilang dari laci dan muncul di tempat-tempat paling tidak terduga: satu ditemukan meringkuk di dalam teko teh porselen warisan neneknya, satu lagi terjepit di antara halaman 42 dan 43 buku panduan "Merakit Perangkat Kiamat Skala Kecil untuk Pemula", dan yang paling aneh, satu lagi ditemukan tersangkut di antena radio "Komunikator Sub-Eter Universal", seolah-olah mencoba mengirimkan pesan SOS ke galaksi kaus kaki yang hilang.
+
+Kemudian, ada Pak Gembul, kucing tetangga sebelah yang biasanya hanya tertarik pada tidur, makan, dan menatap dinding dengan intensitas seorang filsuf yang sedang mempertimbangkan makna kekosongan. Suatu sore, saat Klemensia sedang menyiram tanaman kaktusnya yang diberi nama 'Duri', Pak Gembul melompat ke pagar balkon dan, dengan suara serak yang mengejutkan, mendeklamasikan: "...di mana bayang-bayang memanjang dalam diam, dan debu emas menari di jendela senja..." Itu adalah bait kedua dari puisi obskur abad ke-19 yang Klemensia yakin tidak pernah didengar Pak Gembul sebelumnya. Setelah menyampaikan puisinya, Pak Gembul kembali menjilati bulunya seolah tidak terjadi apa-apa, meninggalkan Klemensia dengan kaktus yang setengah disiram dan perasaan tidak nyaman yang samar.
+
+Narator cerita ini (yaitu saya, yang mencoba tetap objektif meskipun tergoda oleh kemilau logam "Pembengkok Realitas Saku" yang rusak itu) awalnya mengira ini hanyalah kebetulan belaka. Klemensia memang sedikit pelupa soal kaus kaki, dan mungkin Pak Gembul tidak sengaja menelan buku puisi saat tidak ada yang melihat. Namun, ketika keran dapurnya mulai mengeluarkan jus jeruk nipis selama tiga detik setiap kali dinyalakan tepat pukul 14:07, kecurigaan mulai mengarah pada penahan pintu baru yang misterius itu.
+
+## Konsultasi dengan Teknisi Eksentrik
+
+Merasa bahwa situasinya mulai melampaui batas toleransi kewarasan sehari-hari, Klemensia memutuskan untuk memanggil bantuan profesional. Pilihannya jatuh pada Gurt Vandelklok, seorang pria tambun dengan kacamata tebal dan kecintaan yang tidak sehat pada segala sesuatu yang berbau listrik statis. Gurt mengiklankan dirinya sebagai "Teknisi Spesialis Perangkat Sub-Optimal", yang berarti dia biasanya dipanggil untuk memperbaiki barang-barang yang sudah tidak ada harapan, seringkali dengan hasil yang lebih buruk dari sebelumnya, tetapi setidaknya menarik untuk diceritakan. Spesialisasinya, anehnya, adalah pemanggang roti antar dimensi, meskipun sebagian besar kliennya melaporkan bahwa setelah 'diperbaiki' oleh Gurt, pemanggang roti mereka malah mulai menyanyikan lagu kebangsaan Botswana atau menolak memanggang apa pun selain keju jenis Gruyère.
+
+Gurt tiba dengan membawa kotak peralatan yang lebih mirip tumpukan suku cadang acak yang disatukan dengan selotip dan doa. "Jadi, Nona Papilon," katanya sambil mengamati apartemen Klemensia dengan tatapan seorang arkeolog menemukan peradaban yang hilang, "gangguan realitas minor, katamu? Menarik, menarik."
+
+Matanya langsung tertuju bukan pada "Pembengkok Realitas Saku" yang menjadi tersangka utama, melainkan pada pajangan lain di sudut ruangan: sebuah patung flamingo plastik berwarna merah muda menyala yang dulunya adalah "Penyaring Pikiran Negatif". Alat ini seharusnya menyerap gelombang otak pesimis dan mengubahnya menjadi nada menenangkan, tapi setelah korsleting akibat tumpahan soda limun, ia kini lebih sering berfungsi sebagai asbak darurat.
+
+"Aha!" seru Gurt, mengabaikan keluhan Klemensia tentang kaus kaki nomaden dan kucing puitis. "Saya kenal model ini! Penyaring Pikiran Negatif PX-7! Terkenal tidak stabil jika terpapar gula tingkat tinggi. Saya berani bertaruh, flamingo inilah biang keroknya!"
+
+Ini adalah contoh klasik dari apa yang dalam manual teknisi disebut "Misdirection Diagnostik"—menyalahkan perangkat yang paling mencolok atau paling mudah dipahami (atau dalam kasus Gurt, yang paling ia kenal), sambil mengabaikan tersangka sebenarnya yang mungkin lebih kompleks atau kurang menarik secara visual. Klemensia mencoba menjelaskan bahwa masalah baru dimulai setelah kedatangan penahan pintu, tapi Gurt sudah sibuk membongkar flamingo itu dengan obeng sonik yang mengeluarkan bunyi seperti bebek terjepit.
+
+"Jangan khawatir, Nona Papilon," gumam Gurt sambil menarik keluar kabel berwarna pelangi dari leher flamingo. "Saya akan 'menyetel ulang matriks kesadarannya'. Mungkin perlu sedikit kalibrasi ulang pada osilator positronic-nya."
+
+Sementara Gurt sibuk 'memperbaiki' flamingo yang tidak bersalah, efek dari "Pembengkok Realitas Saku" semakin menjadi-jadi. Sebuah pot berisi tanaman anggrek tiba-tiba melayang sekitar lima sentimeter di atas meja kopi, berputar pelan seolah sedang menari waltz. Buku-buku di rak mulai berjatuhan ke atas, menempel di langit-langit. Dan yang paling mengkhawatirkan, gravitasi di area sekitar penahan pintu itu terasa sedikit... licin. Klemensia hampir terpeleset beberapa kali pada udara kosong.
+
+## Selasa Sendok Garpu
+
+"Sudah hampir selesai!" seru Gurt dengan penuh kemenangan, meskipun flamingo itu kini mengeluarkan asap hijau tipis dan bau seperti kaus kaki basah terbakar. "Tinggal menghubungkan kembali fluktuator kuantumnya ke..."
+
+Tepat pada saat itu, Klemensia, dalam kepanikan karena melihat vas bunganya mulai mencoba melakukan breakdance di udara, tidak sengaja menyenggol "Pembengkok Realitas Saku" dengan sikunya. Sialnya (atau mungkin untungnya?), sikunya menekan tombol kecil berwarna ungu yang selama ini tersembunyi dan dianggap tidak berguna.
+
+Ada bunyi *'bloop'* lembut, seperti gelembung sabun meletus di bawah air. Lampu indikator merah yang tadinya berkedip tak menentu kini berubah menjadi hijau stabil. Pot anggrek jatuh kembali ke meja dengan bunyi 'gedebuk' pelan. Buku-buku di langit-langit berjatuhan ke lantai. Gravitasi kembali normal. Pak Gembul di balkon tiba-tiba berhenti menatap cakrawala dan mulai mengejar ekornya sendiri.
+
+Klemensia dan Gurt saling pandang, bingung. "Apa... apa yang terjadi?" tanya Klemensia.
+
+Gurt, dengan cepat menyembunyikan obeng soniknya di belakang punggung, berkata, "Tentu saja perbaikan saya pada flamingo berhasil! Sinkronisasi ulang matriks kesadarannya pasti menetralisir anomali temporal!" Ia tampak sangat bangga pada dirinya sendiri, mengabaikan fakta bahwa flamingo itu kini sedikit meleleh di bagian paruhnya.
+
+Namun, Klemensia tahu itu bukan karena flamingo. Itu pasti tombol ungu sialan itu. Ia memeriksanya lagi. Tidak ada label, tidak ada instruksi. Hanya tombol ungu kecil di sisi alat pembengkok realitas yang rusak.
+
+Kehidupan kembali normal. Kaus kakinya tetap di laci. Keran hanya mengeluarkan air. Pak Gembul kembali menjadi kucing biasa yang membosankan. Semuanya tampak beres. Sampai hari Selasa berikutnya tiba.
+
+Tepat pukul 10:00 pagi, saat Klemensia hendak menyendok sereal sarapannya, sendok di tangannya tiba-tiba berubah bentuk. Bagian cekungnya memipih dan ujungnya terbelah menjadi empat garpu tajam. Ia terkejut, menjatuhkannya. Ia berlari ke laci peralatan makan. Semua sendok—sendok teh, sendok makan, sendok sup—telah berubah menjadi garpu. Ia memeriksa jam. Pukul 10:00.
+
+Kepanikan mulai merayapinya lagi, tapi kemudian ia teringat tombol ungu itu. Ia menunggu. Tujuh belas menit kemudian, tepat pukul 10:17, semua garpu hasil transformasi itu kembali berubah menjadi sendok seperti semula, seolah tidak terjadi apa-apa.
+
+Klemensia mencoba lagi minggu depannya. Hasilnya sama. Setiap Selasa, pukul 10:00 hingga 10:17, semua sendok di apartemennya menjadi garpu. "Pembengkok Realitas Saku" itu, dalam kerusakannya, telah menemukan fungsi baru yang sangat spesifik dan sangat tidak berguna: menjadi pengatur jadwal makan sereal yang sedikit merepotkan. Tombol ungu itu rupanya mengaktifkan "Mode Pajangan Statis Maksimal", yang bukannya menghentikan efeknya, malah menguncinya pada satu manifestasi tunggal yang terjadwal.
+
+Klemensia merenung sejenak. Awalnya ia kesal, tapi kemudian senyum kecil muncul di wajahnya. Ini aneh. Ini tidak praktis. Ini benar-benar tidak berguna. Dengan kata lain, ini adalah tambahan yang sempurna untuk koleksi "Artefak Masa Depan Tingkat Rendah"-nya.
+
+Ia mengambil "Pembengkok Realitas Saku" dari tugasnya sebagai penahan pintu dan meletakkannya di rak pajangan utama, di sebelah "Komunikator Sub-Eter" yang masih menyiarkan lagu cinta tahun 70-an. Ia bahkan membuat plakat kecil dari karton dan menempelkannya di bawah artefak baru itu: "Pembengkok Realitas Saku (Model Rusak). Fungsi: Transformasi Sendok Temporer (Setiap Selasa, 10:00-10:17). Penjual: Zorp Glibnork (Tidak Direkomendasikan)."
+
+Gurt Vandelklok, tentu saja, tetap yakin bahwa perbaikannya pada flamingo itulah yang menyelamatkan hari, meskipun flamingo itu kini secara permanen sedikit miring ke kiri dan kadang-kadang mengeluarkan bisikan pelan tentang resep kue keju. Tapi Klemensia tahu yang sebenarnya. Dan setiap Selasa pagi, sambil menunggu garpunya kembali menjadi sendok, ia akan menatap pajangan barunya dan berpikir bahwa terkadang, kerusakan bisa menjadi bentuk seni tersendiri. Setidaknya, itu membuatnya punya cerita menarik untuk diceritakan pada siapa saja yang cukup berani bertanya tentang koleksinya. Narator cerita ini pun harus mengakui, penahan pintu itu ternyata jauh lebih menarik dari perkiraan awal.
+
+---
+**Illustration:** "A quirky, cluttered apartment interior in the style of absurdist retro-futurism. In the center, a woman (Klemensia Papilon) looks bewildered as all the spoons in her kitchen drawer have transformed into forks. Nearby, a chubby technician (Gurt Vandelklok) proudly gestures towards a slightly melted pink plastic flamingo statue sitting on a shelf, ignoring the floating flower pot and books stuck to the ceiling behind him. A strange metallic sea urchin/watering can hybrid device sits prominently on another shelf with a small purple button glowing faintly. The overall mood is comedic chaos."

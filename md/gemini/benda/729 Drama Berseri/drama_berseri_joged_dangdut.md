@@ -1,0 +1,90 @@
+# Panggung Bergetar Jiwa Meronta
+
+Pak Broto menghela napas panjang, napas yang sarat akan beban artistik dan logistik yang hanya bisa dipahami oleh individu-individu terpilih yang pernah mencoba menyelenggarakan Lomba Goyang Meriah tingkat Rukun Tetangga dengan ambisi setara produksi Broadway, namun dengan anggaran seadanya yang lebih cocok untuk membeli tiga karung kerupuk udang kualitas medium. Sebagai Ketua Panitia merangkap Sutradara Kehidupan Tidak Resmi RT 07 Kelurahan Mekar Asri Jaya Sentosa (nama kelurahan yang panjangnya berbanding terbalik dengan luas wilayahnya), Pak Broto merasa pundaknya memikul ekspektasi warga yang membumbung tinggi, setinggi antena radio ilegal yang, tanpa sepengetahuannya, baru saja dipasang Pak Hardiman di belakang panggung.
+
+"Ini bukan sekadar lomba joged," gumam Pak Broto pada cermin retak di toilet balai warga yang merangkap ruang ganti artis dadakan. "Ini adalah... sebuah *narasi*. Sebuah epopeya tentang semangat, persaingan, pengkhianatan, dan mungkin sedikit keseleo engkel. Ini adalah drama berseri yang ditulis oleh takdir dan dikoreografi oleh semangat dangdut!" Cermin itu, yang tampaknya lebih tertarik memantulkan bercak lumut di sudut langit-langit, tidak memberikan respons. Pak Broto menganggapnya sebagai persetujuan diam-diam.
+
+Acara puncak Lomba Goyang Meriah RT 07 akan segera dimulai. Panggung kayu sederhana, yang disewa dari penyedia jasa tenda langganan Pak RT (yang juga merangkap sebagai penjual obat kuat keliling), telah dihias dengan pita kertas warna-warni sisa perayaan tujuh belasan tiga tahun lalu dan beberapa balon yang tingkat kekempesannya bervariasi secara misterius. Di udara, aroma campuran antara parfum melati murahan, asap sate ayam dari pedagang kaki lima di seberang jalan, dan sedikit bau sangit dari sound system Pak Hardiman menciptakan atmosfer yang unik dan, terus terang saja, agak memusingkan.
+
+## Para Bintang dan Debu Panggung
+
+Fokus utama malam ini, setidaknya menurut selebaran promosi yang ditulis tangan oleh Pak Broto dengan spidol permanen di belakang kalender bekas, tertuju pada dua primadona lokal: Mawar Melingkar dan Juwita Menggoda. Nama panggung mereka, yang dipilih setelah melalui proses brainstorming intens melibatkan majalah gosip lawas dan kamus sansekerta pinjaman dari perpustakaan kelurahan, sudah cukup menjelaskan persona masing-masing.
+
+Mawar Melingkar, sang pendatang baru, adalah perwujudan harapan dan kepolosan yang membingungkan. Gerakan andalannya, "Goyang Kincir Angin Patah Hati," adalah kombinasi putaran cepat yang elegan dan hentakan kaki ritmis yang, sayangnya, memiliki kecenderungan tak terduga untuk melonggarkan sekrup panggung dan membuat penonton di barisan depan refleks menutupi minuman mereka. Mawar tampil dengan gaun sequin berwarna pelangi yang dijahit ibunya sendiri, dilengkapi sepasang sepatu bot emas berkilauan yang haknya, jika diperhatikan dengan saksama (sesuatu yang jarang dilakukan orang di tengah hingar bingar dangdut), tampak sedikit goyah, seperti keyakinan politisi pada janji kampanyenya.
+
+Di sudut lain panggung, Juwita Menggoda, juara bertahan dua tahun berturut-turut, memancarkan aura antagonis sinetron yang kental. Dengan tatapan setajam silet cukur dan senyum semanis sirup obat batuk kadaluwarsa, Juwita terkenal dengan "Goyang Senggol Maut"-nya. Gerakan ini, yang melibatkan senggolan pinggul yang tampak tidak sengaja namun memiliki presisi seorang ahli bedah saraf, telah sukses membuat tiga pesaingnya di tahun-tahun sebelumnya mengalami cedera ringan hingga menengah, mulai dari keseleo jempol kaki hingga trauma psikologis ringan terhadap kontak fisik di keramaian. Kostum Juwita malam ini adalah gaun ketat berwarna merah menyala dengan belahan samping yang, menurut standar Ibu Leni (salah satu juri), sudah memasuki zona 'agak mengkhawatirkan'.
+
+Pak Broto, dari posisinya di samping MC yang tampak gugup (seorang pemuda bernama Dodo yang lebih terbiasa mengumumkan pemenang lomba makan kerupuk), mengamati kedua bintangnya dengan tatapan seorang maestro. "Lihatlah ketegangan itu," bisiknya pada Dodo, yang sebenarnya sedang panik karena kehilangan kartu contekan berisi nama-nama sponsor (toko kelontong Pak RT dan jasa fotokopi Bu Ida). "Ini adalah *rivalitas*! Ini adalah *bahan bakar* drama! Catat itu, Do!" Dodo hanya mengangguk kosong, otaknya masih sibuk mencoba mengingat apakah sponsor ketiga adalah 'Bengkel Las Barokah' atau 'Salon Kecantikan Berkah'.
+
+## Juri, Misteri, dan Kipas Ungu Neon
+
+Dewan juri malam ini adalah perpaduan eklektik antara keahlian yang dipertanyakan dan agenda tersembunyi. Di tengah duduk Bunda Ratu Legenda, seorang mantan biduanita dangdut era Pantura membara tahun 80-an yang kariernya meredup seiring populernya VCD bajakan. Beliau selalu membawa aksesori wajibnya: sebuah **kipas lipat besar berwarna ungu neon** yang digunakannya untuk mengipasi diri, menunjuk-nunjuk, atau sekadar menambah efek dramatis pada komentar-komentarnya. Kipas itu berkilauan di bawah sorotan lampu panggung seadanya, sebuah detail mencolok yang tampak tak berarti, seperti tombol 'unsubscribe' pada email marketing.
+
+Di sebelah kanannya, ada Pak Hardiman, pemilik rental sound system 'Halilintar Audio' yang dipaksa menjadi juri karena Pak RT berhutang sewa genset padanya. Pak Hardiman sama sekali tidak peduli pada kelenturan pinggang atau ekspresi wajah. Fokusnya hanya satu: kualitas suara. Sepanjang acara, ia lebih sering terlihat mengernyit sambil mendekatkan telinga ke speaker atau menggerutu tentang 'interferensi frekuensi aneh' yang membuat suara penyanyi terdengar seperti robot kesurupan.
+
+Di sebelah kiri Bunda Ratu, duduk Ibu Leni, istri Ketua RW sekaligus ketua organisasi PKK setempat. Kriterianya sederhana: kesopanan, keanggunan (versi PKK), dan tingkat 'kewajaran' kostum. Setiap goyangan yang dianggapnya terlalu 'berani' akan langsung mendapat coretan merah di buku catatannya, disertai desahan halus kekecewaan moral.
+
+"Baiklah, para hadirin yang bergoyang!" seru Dodo si MC, akhirnya menemukan secarik kertas lain yang sepertinya berisi daftar belanjaan ibunya, namun ia membacanya dengan penuh percaya diri. "Mari kita sambut penampilan pertama dari... uh... Bapak Sudarmono dengan Goyang Patah-Patah Semangat Baja!"
+
+Penampilan demi penampilan berlalu dalam kabut asap panggung dan antusiasme penonton yang kadang salah alamat. Ada Bapak Sudarmono yang bergoyang kaku dengan kostum Superman sewaan yang kekecilan, grup ibu-ibu arisan 'Melati Bersinar' yang gerakannya sinkron tapi selalu salah hitungan ketukan, dan seorang remaja bernama Bejo yang mencoba menggabungkan breakdance dengan cengkok dangdut koplo, menghasilkan sesuatu yang lebih mirip orang kejang setelah tersengat listrik.
+
+Pak Broto, dalam narasinya yang berjalan di kepalanya sendiri, melihat semua ini sebagai *build-up* yang sempurna menuju konflik utama. "Lihat bagaimana para figuran ini membangun panggung untuk pertarungan Mawar dan Juwita," pikirnya, mengabaikan fakta bahwa Bapak Sudarmono hampir terjungkal karena jubah Supermannya tersangkut mikrofon.
+
+## Sabotase Beraroma Bedak Glitter
+
+Babak penyisihan memanas. Mawar Melingkar tampil memukau dengan "Goyang Kincir Angin Patah Hati"-nya. Penonton bersorak, beberapa bahkan ikut berputar hingga pusing. Namun, di akhir penampilannya, salah satu putaran Mawar yang terlalu energik membuat backdrop bergambar pemandangan gunung dan sawah (yang dipinjam dari sanggar tari anak-anak) bergoyang hebat, nyaris menimpa Pak Hardiman yang sedang sibuk menyetel equalizer. "Hampir saja!" komentar Pak Broto dalam hati, "Sentuhan bahaya yang brilian!"
+
+Giliran Juwita Menggoda. Dengan senyum liciknya, ia meluncur ke panggung. "Goyang Senggol Maut" dimulai. Saat ia bergerak mendekati area sound system, pinggulnya 'tak sengaja' menyenggol salah satu kabel utama. Musik berhenti mendadak. Hening sesaat, hanya terdengar suara jangkrik dan keluhan Pak Hardiman. "Kabelnya! Siapa yang menaruh kabel di jalur goyang?!" teriak Pak Hardiman, wajahnya merah padam. Juwita hanya mengangkat bahu dengan gaya polos yang dibuat-buat. Musik kembali menyala setelah beberapa saat, tapi Pak Hardiman sudah mencatat insiden itu dalam daftar 'Dosa-Dosa Terhadap Audio'.
+
+Pak Broto, sang narator yang bias, sama sekali tidak melihat ini sebagai sabotase. "Ah, momen hening yang dramatis!" catatnya dalam benaknya. "Juwita tahu cara bermain dengan ekspektasi penonton! Dia membangun ketegangan! Fokusnya jelas pada persaingan membara antara dia dan Mawar!" Ia benar-benar mengabaikan tatapan membunuh Pak Hardiman ke arah Juwita.
+
+Keesokan harinya, sebelum babak semifinal, drama sesungguhnya dimulai di luar panggung. Mawar menemukan sepatu bot emas kesayangannya di ruang ganti (yang sebenarnya adalah gudang penyimpanan sapu dan alat pel balai warga). Salah satu haknya tampak retak, seperti ada bekas gergaji halus di pangkalnya. "Ini pasti ulah Juwita!" pekik Mawar pada sahabatnya, Lilis, yang sedang sibuk memperbaiki sequin gaunnya yang lepas.
+
+Tak lama kemudian, Juwita mengamuk. Bedak glitter edisi terbatasnya, yang konon diimpor langsung dari pasar malam Cikampek dan menjadi sumber kilaunya di panggung, hilang dari tas riasnya. "Mawar! Dasar pencuri bedak! Kau iri dengan kilauku, kan?!" tuduh Juwita saat berpapasan dengan Mawar di dekat gerobak es doger. Adu mulut pun tak terhindarkan, penuh dengan metafora dangdut dan ancaman terselubung yang melibatkan kerusakan properti panggung lebih lanjut.
+
+Pak Broto, yang kebetulan lewat sambil membawa daftar tugas panitia (yang isinya kebanyakan hanya 'mencari sponsor tambahan' dan 'memastikan kopi cukup'), menyaksikan pertengkaran itu dengan mata berbinar. "Ini dia! Konflik yang sesungguhnya! Intrik! Pengkhianatan!" gumamnya. Ia merasa perlu melakukan investigasi.
+
+Investigasi ala Pak Broto melibatkan wawancara mendalam dengan seekor kucing belang tiga yang sering tidur di bawah panggung ("Menurutmu, siapa pelakunya, Pus? Apakah ada konspirasi dari RT sebelah? Kedipan matamu itu mencurigakan!"), bertanya pada tukang parkir apakah ia melihat seseorang membawa gergaji kecil ("Gergaji? Nggak, Pak. Tapi tadi ada yang bawa linggis, katanya mau benerin got," jawab tukang parkir, tidak membantu sama sekali), dan memeriksa tempat kejadian perkara (gudang sapu dan area sekitar gerobak es doger) dengan kaca pembesar mainan milik cucunya. Kesimpulannya: "Ini jelas konspirasi tingkat tinggi. Mungkin melibatkan agen rahasia yang menyamar sebagai pedagang siomay. Tujuannya? Menggagalkan Lomba Goyang Meriah RT 07 dan mencuri resep rahasia goyangan Mawar!" Narasi di kepalanya semakin liar dan semakin jauh dari kenyataan.
+
+## Menuju Klimaks yang Menggetarkan (Secara Literal)
+
+Suasana menjelang babak final begitu tegang hingga bisa dirasakan getarannya, atau mungkin itu hanya efek dari sound system Pak Hardiman yang frekuensinya semakin aneh. Penonton terbelah menjadi dua kubu fanatik. Kubu Mawar membawa spanduk bertuliskan "Mawar Melingkar: Goyanganmu Menginspirasi Cicilanku!" sementara kubu Juwita tak mau kalah dengan "Juwita Menggoda: Senggol Hatiku, Jangan Senggol Motorku!".
+
+Pak Broto semakin larut dalam fantasinya sebagai sutradara. Ia mulai memberi arahan kepada peserta di belakang panggung. "Mawar, nanti tatap Juwita dengan penuh luka tapi juga harapan! Juwita, berikan senyum sinis terbaikmu saat Mawar hampir terpeleset! Ini penting untuk *character arc*!" Para peserta hanya mengangguk bingung, lebih fokus pada pemanasan otot pinggang.
+
+Di meja juri, Bunda Ratu Legenda tampak semakin gelisah. Kipas ungu neonnya dikipas-kipaskan dengan kecepatan yang mengkhawatirkan, hampir seperti baling-baling helikopter mini. Pak Hardiman terus mengutak-atik mixer, sesekali memukul perangkatnya dengan frustrasi sambil bergumam tentang "sinyal keroncong sialan dari alam antah berantah". Ibu Leni terlihat semakin pucat, mungkin karena level 'kewajaran' kostum finalis yang semakin menipis.
+
+"Dan inilah saat yang kita tunggu-tunggu!" seru Dodo, yang kali ini berhasil membaca nama finalis dengan benar (setelah diberi contekan super besar oleh Pak Broto). "Pertarungan terakhir antara Mawar Melingkar dan Juwita Menggoda!"
+
+Mawar tampil pertama. Dengan sepatu bot emas yang haknya kini diperkuat plester kain motif bunga-bunga (solusi darurat dari Lilis), ia membawakan "Goyang Kincir Angin Patah Hati" versi klimaks. Putarannya lebih cepat, hentakannya lebih kuat. Panggung berderit, beberapa penonton refleks mundur.
+
+Kemudian giliran Juwita. Dengan aura membara, ia meluncurkan "Goyang Senggol Maut" terganasnya. Targetnya jelas: Mawar, yang berdiri di sisi lain panggung, mencoba mengatur napas. Juwita bergerak melintasi panggung, pinggulnya siap menyenggol dengan kekuatan penuh.
+
+Saat itulah terjadi. Bunda Ratu Legenda, dalam puncak kegelisahannya, mengibaskan kipas ungu neonnya dengan sangat kuat. Entah karena engselnya yang longgar atau karena hukum fisika absurd yang berlaku malam itu, kipas itu terlepas dari genggamannya, melayang anggun di udara seperti UFO murahan, dan—PLAK!—menyasar tepat ke antena radio darurat yang menjulang di sudut belakang panggung. Antena yang diam-diam dipasang Pak Hardiman.
+
+Terjadi percikan api spektakuler. Antena itu, yang ternyata adalah pemancar radio ilegal Pak Hardiman untuk menyiarkan koleksi musik keroncong lawasnya ke beberapa pendengar setia (dirinya sendiri dan mungkin beberapa kelelawar bingung), mengalami korsleting hebat akibat gangguan mendadak dari kipas manja tersebut.
+
+Panggung berguncang. Lampu-lampu kelap-kelip seperti diskotek kesurupan. Sound system mengeluarkan suara paling aneh dalam sejarah permusikan RT 07: campuran distorsi antara beat dangdut koplo Mawar, melodi senggolan Juwita, dan lengkingan biola dari lagu keroncong favorit Pak Hardiman, "Bengawan Solo Versi Merana".
+
+"LUAR BIASA!" teriak Pak Broto, matanya berbinar-binar melihat kekacauan itu. Ia benar-benar mengira ini adalah bagian dari pertunjukan, efek spesial kejutan yang (tidak pernah) ia pesan. "EFEK DRAMATIS YANG SEMPURNA! INILAH KLIMAKS YANG SESUNGGUHNYA! APIK! APIK!"
+
+## Goyang Konslet dan Juara Bersama
+
+Kekacauan total terjadi. Penonton panik, sebagian mencoba lari, sebagian lagi malah merekam dengan ponsel sambil tertawa. Pak Hardiman berlari ke arah antena berasap, panik mencoba mencabut kabel-kabel ilegalnya sebelum ketahuan Pak RT. Bunda Ratu Legenda memilih momen ini untuk pingsan secara dramatis (atau mungkin memang pingsan betulan karena syok kipas kesayangannya menjadi biang kerok). Ibu Leni menutup buku catatannya dengan tegas, memberikan nilai nol untuk semua finalis dengan alasan "situasi tidak kondusif untuk penilaian akhlak bergoyang".
+
+Di tengah kekacauan itu, Mawar dan Juwita, yang tadinya siap saling sikut, justru secara refleks mulai bergoyang bersama. Bukan goyang persaingan, tapi goyang aneh untuk menenangkan penonton yang panik, mengikuti irama kacau balau dari sound system yang sekarat. Gerakan mereka tidak sinkron, kadang saling bertabrakan, tapi entah bagaimana malah terlihat lucu dan berhasil mengalihkan perhatian penonton dari potensi bahaya sengatan listrik. Lahirlah sebuah gerakan baru yang spontan: "Goyang Konslet Bersama".
+
+Pak Broto, masih dalam delusi kesutradaraannya, naik ke panggung yang bergetar. Dengan mikrofon yang kadang menyala kadang mati (mengeluarkan suara 'kzzzt... solo... kzzzt... goyang...'), ia mengumumkan keputusannya.
+
+"Para hadirin sekalian! Mengingat... *intensitas dramatis*... yang luar biasa malam ini," katanya, sambil menunjuk ke arah Pak Hardiman yang sedang bergulat dengan kabel kusut dan Bunda Ratu yang tergeletak anggun. "Dan penampilan duet dadakan yang... *inovatif*... dari kedua primadona kita! Maka, dengan berat hati dan bangga, saya nyatakan... SEMUA PESERTA MALAM INI ADALAH JUARA BERSAMA!"
+
+Tepuk tangan terdengar ragu-ragu, bercampur dengan suara sirene mobil pemadam kebakaran yang entah dipanggil siapa (kemungkinan besar oleh Ibu Leni yang overthinking).
+
+"Hadiahnya," lanjut Pak Broto, mengeluarkan selembar kertas lecek dari sakunya, "adalah... voucher diskon 10 persen untuk pembelian panci anti lengket di Toko Kelontong Barokah Jaya milik Pak RT! Selamat untuk semua!"
+
+Malam itu berakhir dengan cara yang paling absurd. Pak Hardiman berhasil menyembunyikan bukti pemancar ilegalnya tepat sebelum petugas datang. Bunda Ratu siuman tepat waktu untuk ikut foto bersama (meski tanpa kipas ungu neonnya yang kini menjadi artefak hangus di dekat antena). Mawar dan Juwita, entah bagaimana, mengakhiri malam dengan berbagi es doger, mungkin karena sama-sama lelah oleh drama yang tidak mereka ciptakan sepenuhnya.
+
+Pak Broto, dalam laporan pertanggungjawaban (yang lebih mirip sinopsis sinetron), menyatakan Lomba Goyang Meriah RT 07 sukses besar dan akan dikenang sepanjang masa. Ia hanya sedikit heran mengapa di akhir acara terdengar sayup-sayup lagu keroncong dari speaker yang rusak. Tapi itu tak masalah. Ia sudah punya ide untuk tahun depan: "Lomba Goyang Meriah RT 07 Season 2: Pembalasan Dendam Kipas Ungu Neon". Narasi harus terus berlanjut.
+
+---
+**Illustration:** "An absurdly chaotic Indonesian neighborhood dangdut dance competition stage. The cheap stage is shaking violently, lights flickering erratically. In the center, two female dancers in flashy, slightly mismatched costumes (one rainbow sequin, one tight red) are awkwardly but comically dancing together amidst the chaos. One judge, an old lady in dramatic makeup, has fainted theatrically. Another judge, a grumpy man, is frantically wrestling with smoking, sparking illegal radio antenna equipment tangled with a large, burnt neon purple folding fan. The narrator, a middle-aged man in a batik shirt, stands amidst the chaos beaming proudly, microphone sparking, believing it's all part of the show. The backdrop painting of mountains is tilted precariously. Audience members look panicked but also amused, some filming with phones. Style: chaotic, humorous, slightly surreal cartoonish realism."

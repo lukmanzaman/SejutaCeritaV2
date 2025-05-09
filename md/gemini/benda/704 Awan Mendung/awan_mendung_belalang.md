@@ -1,0 +1,108 @@
+# Ketika Kumulus Berbisik pada Antena
+
+Kelurahan Sendu Semilir bukanlah tempat yang sengaja Anda kunjungi. Biasanya, orang-orang berakhir di sana karena salah belok di persimpangan jalan tol yang rambu-rambunya dirancang oleh komite yang terdiri dari orang-orang yang lebih tertarik pada estetika font daripada kegunaan arah, atau karena ban mobil mereka secara misterius memutuskan untuk mengadopsi bentuk geometris yang lebih menarik daripada lingkaran standar tepat di depan gapura selamat datang kelurahan yang terbuat dari drum minyak bekas dan impian yang pupus. Tempat ini memiliki aura kesenduan yang begitu kental, bahkan burung-burung gereja di sana cenderung bersiul dalam nada minor dan berjalan kaki daripada terbang, seolah-olah gravitasi lokal memiliki preferensi pribadi terhadap makhluk yang tampak murung.
+
+Namun, pada suatu Selasa pagi yang lembapnya terasa seperti handuk basah yang dilupakan di dasar keranjang cucian selama seminggu, sesuatu yang lebih aneh dari biasanya mulai terjadi di langit Kelurahan Sendu Semilir. Awan-awan yang biasanya hanya sekumpulan kapas kelabu pemalas yang tidak punya tujuan hidup yang jelas, mulai berkumpul dengan intensitas yang mengganggu. Bukan sekadar mendung biasa yang menjanjikan hujan atau sekadar hari yang suram. Tidak. Awan-awan ini… berbeda.
+
+Mereka menggumpal menjadi formasi tunggal yang masif, membentang dari ujung barat alun-alun kota (yang lebih mirip lapangan berumput liar tempat kambing-kambing lokal mengadakan rapat internal) hingga ke ujung timur, tempat pabrik pengalengan acar mentimun terakhir di provinsi itu berdiri dengan gagah namun sepi. Warna awan itu sendiri merupakan subjek perdebatan sengit di warung kopi Mbok Wartini: sebagian mengatakan ungu terong busuk, yang lain bersikeras hijau lumut basi, sementara minoritas vokal (terdiri dari Pak RT yang buta warna parsial) mengklaim warnanya oranye terang seperti senja di planet Mars yang sedang diskon. Yang lebih aneh lagi, bentuknya konsisten. Tidak peduli dari sudut mana Anda melihatnya, gumpalan atmosferik raksasa itu selalu tampak seperti siluet seekor tapir bongsor yang sedang asyik merajut syal, dengan jarum rajut raksasa yang terbuat dari kilat beku. Dan baunya… oh, baunya. Samar, tapi tak salah lagi: aroma roti bakar yang sedikit gosong, melayang-layang malas di udara.
+
+## Profesor dan Resonator Anehnya
+
+Di sebuah rumah mungil yang catnya mengelupas seperti kulit terbakar matahari di ujung jalan buntu bernama Gang Buntu Harapan Semu, Profesor Albinus Kutilang sedang mengamati fenomena langit ini dengan intensitas yang biasanya hanya diperuntukkan bagi filatelis yang menemukan prangko langka atau kucing yang melihat titik laser. Profesor Kutilang, seorang pria kurus dengan kacamata setebal dasar botol soda dan rambut yang berdiri menantang gravitasi seolah-olah baru saja berjabat tangan dengan stopkontak, adalah ahli meteorologi otodidak (setelah karir resminya berakhir prematur karena insiden kecil melibatkan balon cuaca, tiga ekor angsa, dan tuduhan 'penyalahgunaan data atmosfer untuk tujuan meramal nomor lotre').
+
+"Luar biasa... sungguh luar biasa," gumamnya pada dirinya sendiri, atau mungkin pada koleksi kaktusnya yang ia beri nama berdasarkan nama-nama filsuf eksistensialis abad ke-19 (meskipun ia bersumpah tidak pernah membaca karya mereka, hanya suka nama-namanya). Matanya terpaku pada alat aneh di tangannya: sebuah higrometer antik yang telah ia 'tingkatkan' dengan menambahkan antena radio mobil bekas, beberapa sendok garpu yang dibengkokkan secara artistik, dan kumparan kawat tembaga yang diambil dari pemanggang roti yang sudah pensiun. Ia menyebutnya "Higro-fonik Resonator Omega-7", sebuah nama yang menurutnya terdengar ilmiah dan mengesankan, meskipun tidak ada seorang pun di kelurahan itu yang tahu apa artinya, termasuk Profesor Kutilang sendiri.
+
+"Frekuensi resonansinya hampir stabil," lanjutnya, memutar-mutar salah satu sendok garpu dengan hati-hati. Jarum higrometer bergetar hebat, bukan karena kelembapan udara (yang memang luar biasa tinggi hari itu, cukup untuk membuat lumut tumbuh di alis mata Anda jika berdiri diam terlalu lama), tetapi karena getaran aneh yang tampaknya berasal dari awan tapir merajut di atas sana. "Tapir itu... ia mencoba mengatakan sesuatu."
+
+Narator cerita ini merasa perlu menambahkan sedikit konteks di sini. Profesor Kutilang memiliki sejarah panjang dalam mengaitkan fenomena cuaca dengan komunikasi cerdas. Ia pernah mengklaim bahwa pola embun pagi di jendela dapurnya adalah pesan dari peradaban kuno yang hilang (ternyata itu hanya jejak siput yang mabuk embun), dan bahwa suara guntur adalah kode Morse yang mengungkapkan resep rahasia acar bawang terbaik (yang setelah diterjemahkan ternyata hanya bunyi "DUARRR" yang sangat keras). Jadi, keyakinannya bahwa awan berbentuk tapir sedang mencoba berkomunikasi mungkin perlu ditanggapi dengan kadar skeptisisme yang sehat, atau setidaknya sebutir garam, lebih baik lagi sebutir garam Himalaya berwarna pink yang sedang tren itu.
+
+Namun, Profesor Kutilang tidak terpengaruh oleh keraguan imajiner (atau nyata, jika ada tetangga yang kebetulan mendengar gumamannya). Ia sibuk menyesuaikan kumparan kawat tembaga di Higro-fonik Resonator-nya. "Jika aku bisa menangkap pola gelombang subtilnya... mungkin aku bisa menguraikan pesan rajutan kosmik ini!" serunya, matanya berbinar liar. Di sakunya, sebuah benda kecil berkilauan tertimpa cahaya redup yang menembus jendela: sebuah jepit rambut tua berbentuk capung perak kusam, hadiah dari bibi jauhnya yang eksentrik yang percaya bahwa capung adalah mata-mata dari dimensi peri. Benda itu tampak tidak pada tempatnya di saku seorang ilmuwan gadungan, tapi Profesor Kutilang selalu membawanya untuk keberuntungan, atau mungkin karena ia lupa mengeluarkannya dari saku celana sejak tiga tahun lalu.
+
+## Serangga Wijaya dan Simfoni Kaki Enam
+
+Sementara Profesor Kutilang sibuk dengan awan dan resonatornya, di sisi lain kelurahan, tepatnya di alun-alun yang lebih mirip padang rumput liar itu, keanehan lain sedang berlangsung. Belalang-belalang, yang biasanya hanya makhluk hijau atau coklat membosankan yang hobinya melompat tanpa tujuan dan mengunyah daun secara monoton, mulai menunjukkan perilaku yang, bahkan untuk standar Kelurahan Sendu Semilir, terbilang ganjil.
+
+Ratusan, mungkin ribuan, belalang berkumpul di tengah alun-alun. Mereka tidak melompat-lompat liar seperti biasanya. Sebaliknya, mereka bergerak dengan presisi yang mengerikan, membentuk pola-pola geometris yang rumit: segitiga sama kaki, jajaran genjang, bahkan sesekali mencoba membentuk fraktal Mandelbrot (meskipun upaya terakhir ini biasanya berakhir kacau karena beberapa belalang lupa urutan langkahnya). Dan mereka mengeluarkan suara. Bukan sekadar bunyi 'krik-krik' malam hari yang biasa. Ini adalah serangkaian bunyi klik ritmis yang kompleks, terdengar seperti seseorang mencoba mengirim pesan kode Morse menggunakan mesin ketik rusak.
+
+Satu-satunya orang yang tampak tidak terganggu, malah justru antusias, oleh fenomena entomologis ini adalah Serangga Wijaya. Nama aslinya adalah Sugeng, seorang pria berperawakan kecil dengan kumis melintang yang selalu tampak sedikit bergetar karena semangat, dan kacamata bulat yang bertengger di ujung hidungnya. Namun, ia bersikeras dipanggil "Serangga Wijaya", nama yang ia adopsi setelah mengalami apa yang ia sebut sebagai "pencerahan orthopteran" saat terjebak di lift selama enam jam bersama seekor belalang sembah yang sangat pendiam.
+
+Serangga Wijaya, seorang entomolog amatir fanatik (yang koleksi belalang awetannya memenuhi dua kamar di rumah kontrakannya dan sering ia ajak bicara tentang politik lokal), berdiri di tepi alun-alun, memegang jaring serangga raksasa di satu tangan dan buku catatan kumal di tangan lain. Matanya berbinar-binar melihat formasi belalang itu.
+
+"Luar biasa! Sinkronisitas kolektif yang belum pernah terjadi sebelumnya!" serunya kepada siapa saja yang mau (atau tidak mau) mendengar, yang dalam hal ini adalah seekor anjing kampung kurus yang sedang menggaruk-garuk kutu dengan tatapan bosan. "Mereka berkomunikasi! Mereka berevolusi di depan mata kita! Ini adalah lompatan kuantum dalam kesadaran serangga!"
+
+Teori Serangga Wijaya, yang ia kembangkan selama bertahun-tahun melalui observasi intensif (dan mungkin sedikit terlalu banyak minum kopi tubruk), adalah bahwa belalang adalah makhluk paling cerdas di planet ini, dan sedang menunggu momen yang tepat untuk mengungkapkan potensi penuh mereka dan mengambil alih peradaban (dengan cara yang damai dan efisien, tentu saja, mungkin melalui pengelolaan sumber daya yang lebih baik dan sistem penjadwalan lompatan yang optimal). Awan aneh di atas kepala tampaknya hanya memperkuat keyakinannya.
+
+"Awan itu!" katanya, menunjuk ke langit dengan jaring serangganya. "Itu bukan awan biasa! Itu adalah katalisator kosmik! Medan energi bio-resonansi yang memicu potensi laten dalam DNA orthopteran!" Ia mulai mencatat dengan panik di buku catatannya, sesekali berhenti untuk mencoba menirukan bunyi klik ritmis para belalang, yang sayangnya lebih terdengar seperti orang tersedak kerupuk. Ada satu detail yang sedikit mengganggunya, meskipun ia berusaha mengabaikannya: beberapa belalang di barisan depan tampaknya memiliki semburat warna ungu terang di ujung antena mereka, warna yang secara irasional membuatnya merinding.
+
+Narator harus mengakui, antara teori awan berkomunikasi Profesor Kutilang dan teori belalang super cerdas Serangga Wijaya, sulit untuk menentukan mana yang lebih mendekati ranah fantasi murni. Namun, di Kelurahan Sendu Semilir, garis antara kenyataan dan absurditas seringkali setipis kertas tisu yang sudah dipakai.
+
+## Rapat Darurat dan Kepanikan Birokrasi
+
+Berita tentang awan tapir merajut dan belalang penari geometris tak pelak sampai ke telinga pihak berwenang, dalam hal ini diwakili oleh Bupati Tejo Sumantri. Bupati Tejo adalah tipe pemimpin yang lebih menguasai seni rapat daripada seni memerintah. Kantornya di balai desa (sebuah bangunan aneh yang dirancang oleh arsitek yang alergi garis lurus, sehingga semua dindingnya melengkung dan tidak ada sudut 90 derajat di seluruh gedung) selalu penuh dengan tumpukan map berwarna pastel dan aroma samar kopi basi.
+
+Mendengar laporan dari stafnya (yang sebagian besar informasinya berasal dari desas-desus di warung Mbok Wartini), Bupati Tejo segera melakukan apa yang paling ia kuasai: mengadakan rapat darurat. Undangan segera disebar ke seluruh kepala dinas, tokoh masyarakat (termasuk Profesor Kutilang dan Serangga Wijaya, meskipun dengan sedikit enggan), dan siapa saja yang kebetulan sedang berada di dekat mesin fotokopi saat undangan dicetak.
+
+Ruang rapat utama balai desa, sebuah ruangan berbentuk oval aneh yang membuat semua orang merasa sedikit pusing, segera penuh sesak. Udara terasa pengap, bercampur aroma kopi instan, kertas HVS, dan sedikit kepanikan terpendam. Bupati Tejo duduk di ujung meja melengkung, wajahnya serius, meskipun matanya sesekali melirik ke arah nampan berisi biskuit kelapa yang disediakan.
+
+"Baiklah, hadirin sekalian," Bupati Tejo memulai dengan nada datar yang ia latih khusus untuk rapat-rapat penting. "Kita berkumpul hari ini untuk membahas... eh... situasi atmosferik dan entomologis yang tidak biasa yang sedang berkembang di wilayah yurisdiksi kita."
+
+Profesor Kutilang segera mengangkat tangannya, Higro-fonik Resonator-nya hampir menyikut Kepala Dinas Kebersihan di sebelahnya. "Bapak Bupati! Ini bukan sekadar 'situasi tidak biasa'! Ini adalah kontak pertama! Awan itu mencoba berkomunikasi! Saya hampir berhasil menguraikan pesannya!"
+
+"Omong kosong!" sela Serangga Wijaya dari seberang meja, melambaikan buku catatannya. "Fokusnya salah! Ini semua tentang para Orthoptera! Mereka sedang mengalami transendensi kesadaran kolektif! Kita harus memfasilitasi, bukan mengganggu!"
+
+"Transen... apa?" tanya Kepala Dinas Pendidikan, tampak bingung. "Apakah itu ada di kurikulum baru?"
+
+Bupati Tejo mengetuk-ngetukkan pulpennya ke meja. "Tenang, tenang, Bapak-bapak. Mari kita bahas ini secara sistematis dan prosedural." Ia berdehem. "Pertama, kita perlu membentuk tim."
+
+Seluruh ruangan mengangguk setuju. Di Kelurahan Sendu Semilir, membentuk tim adalah solusi standar untuk segala masalah, mulai dari jalan berlubang hingga invasi alien imajiner.
+
+"Saya usulkan," lanjut Bupati, "pembentukan 'Tim Satuan Tugas Koordinasi Respons Fenomena Atmosferik dan Aktivitas Serangga Non-Standar', atau disingkat TSTKRFASAANS."
+
+Hening sejenak saat semua orang mencoba memproses akronim tersebut.
+
+"Terlalu panjang, Pak," celetuk Mbok Wartini, yang entah bagaimana berhasil menyelinap masuk ke rapat dan kini duduk di pojok sambil mengupas bawang. "Gimana kalau 'Tim Awan Belalang Aneh', disingkat ABA?"
+
+Bupati Tejo tampak berpikir sejenak. "Hmm, kurang birokratis. Bagaimana kalau 'Gugus Tugas Penanganan Isu Cuaca Eksentrik dan Perilaku Fauna Melompat', disingkat GTPICEDPFM?"
+
+Perdebatan sengit tentang nama tim berlangsung selama empat puluh lima menit berikutnya, diselingi interupsi tentang siapa yang akan menjadi ketua, wakil ketua, sekretaris, bendahara (meskipun belum ada anggaran), dan seksi konsumsi (yang ini paling banyak peminatnya). Sementara itu, di luar jendela, awan tapir merajut tampak semakin jelas, dan bau roti bakar gosong semakin kuat. Belalang-belalang di alun-alun kini telah beralih dari pola geometris ke mencoba membangun miniatur Menara Eiffel dari ranting kering dan tutup botol limun.
+
+Narator, yang mulai bosan dengan perdebatan akronim ini, lebih tertarik pada kualitas biskuit kelapa di meja Bupati. Tampaknya agak terlalu kering, mungkin sisa dari rapat minggu lalu tentang regulasi baru untuk tinggi maksimal antena televisi. Sungguh ironis, mengingat fokus Profesor Kutilang pada antena Higro-fonik Resonator-nya.
+
+Akhirnya, setelah perdebatan panjang dan dua nampan biskuit habis, diputuskan untuk membentuk tiga tim terpisah: Tim Investigasi Awan (diketuai Profesor Kutilang), Tim Observasi Belalang (diketuai Serangga Wijaya), dan Tim Dokumentasi dan Pelaporan (diketuai oleh staf ahli Bupati yang terkenal pandai membuat laporan yang tidak mengatakan apa-apa dengan sangat indah). Keputusan konkret tentang apa yang harus dilakukan? Tidak ada. Tapi setidaknya, sudah ada timnya. Birokrasi telah berjalan sebagaimana mestinya.
+
+## Frekuensi Tapir dan Antena Capung
+
+Malam itu, Kelurahan Sendu Semilir diselimuti suasana yang lebih aneh dari biasanya. Awan tapir merajut kini berpendar dengan cahaya ungu kehijauan lembut, menerangi lanskap dengan cara yang surealis. Bau roti bakar gosong begitu kuat hingga beberapa warga melaporkan roti tawar di dapur mereka tiba-tiba menjadi gosong tanpa dipanggang. Belalang-belalang di alun-alun, entah bagaimana, berhasil menyelesaikan miniatur Menara Eiffel mereka (meskipun agak miring ke kiri) dan kini mengeluarkan bunyi klik ritmis yang semakin cepat dan kompleks.
+
+Profesor Kutilang berdiri di atap rumahnya yang reyot, Higro-fonik Resonator Omega-7 terangkat tinggi ke arah awan berpendar. Ia telah menghabiskan sore itu 'mengkalibrasi' alatnya berdasarkan 'pola rajutan' yang ia amati. "Ini dia," gumamnya, memutar salah satu sendok garpu dengan jari gemetar. "Frekuensi Tapir Alfa... harusnya ini bisa menangkap sinyalnya!"
+
+Di alun-alun, Serangga Wijaya juga sedang beraksi. Dengan jaring serangga di satu tangan dan senter di tangan lain, ia mencoba 'memimpin' paduan suara klik belalang. "Ikuti tempo saya, wahai para pelopor kesadaran!" serunya, melambai-lambaikan jaringnya seperti konduktor orkestra gila. "Klik-klik-KROK! Klik-klik-KROK! Bukan begitu! Nadanya kurang minor!" Para belalang mengabaikannya dan terus mengklik dengan ritme mereka sendiri, yang kini, jika didengarkan dengan seksama, terdengar mencurigakan seperti lagu tema sinetron populer tahun 90-an.
+
+Di Balai Desa, Bupati Tejo sedang menyusun draf awal laporan Tim Dokumentasi dan Pelaporan, yang isinya sejauh ini adalah: "Telah terjadi fenomena. Tim telah dibentuk. Perkembangan lebih lanjut akan dilaporkan kemudian. Ketersediaan biskuit kelapa perlu ditingkatkan."
+
+Kembali ke atap rumah Profesor Kutilang. Higro-fonik Resonator mulai bergetar hebat di tangannya saat ia memutar kenop terakhir. Jarumnya menari-nari liar. Suara statis lembut mulai terdengar dari speaker kecil yang ia pasang di dekat kumparan tembaga. "Berhasil! Aku menangkap sesuatu!" serunya penuh kemenangan.
+
+Tepat pada saat itu, karena terlalu bersemangat, ia sedikit tersandung genteng yang longgar. Tubuhnya oleng. Dari sakunya, jepit rambut capung perak kusam itu meluncur keluar. Dalam gerakan lambat yang dramatis (setidaknya dalam benak Profesor Kutilang, atau mungkin hanya imajinasi narator yang berlebihan), jepit rambut itu jatuh dan ujung logamnya menyentuh antena radio mobil bekas yang menonjol dari Higro-fonik Resonator.
+
+Seketika, terjadi ledakan cahaya lembut berwarna pelangi dari alat itu. Suara statis berubah menjadi serangkaian nada merdu yang aneh, seperti lonceng angin yang dimainkan oleh alien yang sedang belajar musik. Awan tapir merajut di atas kepala berdenyut sekali dengan cahaya terang, lalu perlahan mulai memudar, bentuknya kembali menjadi gumpalan awan kelabu biasa yang membosankan. Bau roti bakar gosong lenyap seketika, digantikan oleh aroma hujan yang segar.
+
+Di alun-alun, para belalang tiba-tiba berhenti mengklik. Mereka tampak bingung sejenak, melihat sekeliling seolah baru bangun tidur, lalu serempak melompat ke segala arah, kembali ke kehidupan normal mereka sebagai pengunyah daun tanpa tujuan. Miniatur Menara Eiffel dari ranting dan tutup botol ambruk tanpa suara.
+
+Dan dari langit yang kini mulai menurunkan gerimis lembut, bukannya air hujan biasa, malah turun hujan… brosur-brosur wisata. Brosur berwarna-warni yang mengkilap, menampilkan gambar pantai berpasir ungu, gunung kristal melayang, dan makhluk-makhluk aneh tersenyum ramah. Judulnya tertulis dalam bahasa yang tidak dikenal, tetapi ada tulisan kecil di bagian bawah dalam Bahasa Indonesia: "Diskon Awal Musim! Kunjungi Gugus Bintang Xanadu-7! Agen Perjalanan Antargalaksi Tepercaya Anda Sejak Zaman Batu."
+
+## Epilog yang Sama Sekali Tidak Memuaskan
+
+Keesokan paginya, Kelurahan Sendu Semilir kembali normal. Atau setidaknya, senormal mungkin untuk tempat itu. Awan kelabu biasa menggantung malas di langit. Belalang-belalang kembali sibuk mengunyah rumput di alun-alun. Satu-satunya sisa dari kejadian semalam adalah tumpukan brosur wisata antargalaksi yang berserakan di mana-mana, yang dengan cepat dikumpulkan oleh anak-anak untuk dijadikan bahan kerajinan tangan atau oleh orang dewasa untuk bungkus gorengan.
+
+Profesor Albinus Kutilang yakin bahwa Higro-fonik Resonator-nya, yang secara ajaib tidak rusak oleh ledakan cahaya, telah berhasil 'menenangkan' awan komunikatif itu, meskipun ia tidak bisa menjelaskan mengapa hasilnya adalah hujan brosur. Ia kini sedang mencoba memodifikasi alatnya untuk bisa memesan paket liburan ke Xanadu-7. Jepit rambut capungnya kembali ia simpan di saku, kini dengan sedikit rasa hormat baru.
+
+Serangga Wijaya, di sisi lain, bersikeras bahwa 'paduan suara' belalangnyalah yang mencapai puncak evolusi kesadaran, dan hujan brosur itu adalah semacam 'hadiah perpisahan' dari entitas kosmik sebelum para belalang memutuskan untuk kembali ke kehidupan sederhana demi menjaga keseimbangan alam (atau mungkin karena mereka bosan). Ia kini sedang menulis makalah ilmiah tentang potensi pariwisata sebagai katalisator evolusi serangga.
+
+Bupati Tejo Sumantri membubarkan ketiga tim sebelumnya dan segera membentuk tim baru: "Tim Khusus Investigasi Material Promosi Non-Bumi dan Implikasinya Terhadap Pendapatan Asli Daerah", disingkat TKIMPNBIDPAD. Rapat pertamanya dijadwalkan minggu depan, dengan janji ketersediaan biskuit kelapa yang lebih melimpah.
+
+Mbok Wartini, tentu saja, punya teorinya sendiri. Menurutnya, awan tapir dan belalang menari itu hanyalah pengalihan isu yang diciptakan oleh agen perjalanan antargalaksi untuk menyebarkan brosur mereka secara viral tanpa harus membayar pajak iklan. "Dasar alien licik," gumamnya sambil menggoreng bakwan. "Selalu cari cara buat nggak bayar pajak."
+
+Dan narator? Yah, narator hanya bisa mengangkat bahu secara metaforis. Apakah awan itu benar-benar berkomunikasi? Apakah belalang itu hampir berevolusi? Apakah jepit rambut capung itu artefak ajaib? Atau apakah itu semua hanya serangkaian kebetulan absurd yang terjadi di tempat yang memang sudah absurd? Siapa yang tahu? Mungkin hanya tapir kosmik itu yang tahu jawabannya, dan dia mungkin terlalu sibuk merajut syal berikutnya untuk peduli. Atau mungkin, hanya mungkin, salah satu belalang yang sekarang melompat riang di rumput alun-alun itu baru saja mengedipkan sebelah matanya ke arah narator. Tapi itu mungkin hanya imajinasi, atau efek samping terlalu banyak mencium bau brosur Xanadu-7.
+
+---
+**Illustration:** "An absurdly complex contraption made from an antique hygrometer, bent forks, copper coils from a toaster, and a car radio antenna, held by a skinny, wild-haired professor on a rooftop at night. The device is emitting a soft rainbow light towards a fading, bizarrely shaped cloud resembling a giant tapir knitting. Below, on a town square, thousands of grasshoppers are abandoning intricate geometric formations and a miniature Eiffel Tower made of twigs and bottle caps, leaping chaotically as glossy, colorful alien tourism brochures rain down from the sky. The overall style is whimsical, slightly gloomy, and surreal."

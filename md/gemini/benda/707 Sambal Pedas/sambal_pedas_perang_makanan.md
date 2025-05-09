@@ -1,0 +1,88 @@
+# Legenda Lidah Terbakar dan Konspirasi Kaktus
+
+Di kota yang, sejujurnya, lebih terkenal karena jumlah lubang di jalannya ketimbang prestasi kuliner tingkat stratosfer, sebuah perseteruan membara tengah mencapai titik didih. Ini bukan perseteruan politik antar fraksi yang saling melempar kursi (itu terjadi setiap Selasa ketiga), bukan pula perebutan hak siar pertandingan catur antar kelurahan (itu sudah selesai dengan kemenangan WO karena salah satu pemain lupa membawa papan). Tidak, ini adalah perang yang jauh lebih fundamental, lebih menusuk indra, lebih... pedas. Ini adalah Perang Sambal Besar yang tak seorang pun minta, namun semua orang, entah bagaimana, ikut terseret ke dalamnya.
+
+## Episentrum Gempa Rasa
+
+Di satu sudut, berdiri tegak Warung Senyum Membara milik Pak Bejo. Tegak adalah istilah relatif; bangunan itu sedikit miring ke kiri, seolah lelah menahan beban ambisi pemiliknya. Pak Bejo, seorang pria dengan kumis yang tampaknya memiliki kehendak sendiri dan sering terlihat menunjuk ke arah yang berbeda dari hidungnya, adalah penganut aliran sambalisme ekstrem. Baginya, sambal bukan sekadar bumbu pelengkap, melainkan jawaban atas segala pertanyaan kosmik, kunci kebahagiaan universal, dan, yang paling penting, senjata pamungkas untuk menaklukkan dunia... atau setidaknya, blok sebelah.
+
+Obsesinya adalah menciptakan Sambal Kiamat Kubro Minor, sebuah ramuan yang menurut legendanya sendiri (yang ia sebarkan melalui brosur fotokopian buram) dapat membuat pemakannya seketika memahami bahasa semut atau, minimal, menyesali semua keputusan hidupnya sejak usia lima tahun. Senjata rahasianya? Cabai jenis baru yang ia klaim hasil persilangan tidak sengaja antara Carolina Reaper dengan doa-doa khusyuk di malam Jumat Kliwon. Di depan warungnya, sebagai garis pertahanan terakhir atau mungkin hanya karena ia suka benda berduri, berjajar rapi koleksi pot bunga kaktus langka yang ia beri nama kolektif ‘Pasukan Berduri Pertahanan Terakhir’. Detail ini tampak tidak penting, seperti kebanyakan detail dalam hidup, sampai tiba-tiba menjadi sangat penting.
+
+Di sudut lain, dengan fasad berkilauan dan plang nama bertuliskan "Le Piment Rouge Élégant" dalam huruf emas miring yang angkuh, berdirilah benteng Madame Fifi. Madame Fifi, yang nama aslinya mungkin Siti tapi ia bersikeras pada panggilan Prancisnya, adalah antitesis Pak Bejo. Ia mendekati pembuatan sambal dengan presisi seorang ahli kimia nuklir dan estetika seorang kurator seni avant-garde. Restorannya menyajikan hidangan fusion Prancis-Sunda yang membingungkan lidah dan dompet. Sambal andalannya, "Sentuhan Membara Fifi No. 5", disajikan dalam wadah kristal mini dengan pipet perak, dan konon dibuat menggunakan cabai yang direndam dalam air mata unicorn (atau setidaknya, air mineral impor yang harganya setara).
+
+Madame Fifi memiliki laboratorium mini di belakang dapurnya, lengkap dengan tabung reaksi, sentrifugal, dan sebuah robot asisten kecil bernama Pipet yang tugas utamanya adalah mengaduk bahan dengan kecepatan supersonik dan sesekali mengeluarkan bunyi *bip-bup* yang terdengar menghakimi. Ia menganggap metode Pak Bejo sebagai tindakan barbarisme kuliner. "Sambal itu seni," sering ia dengungkan pada pelanggan yang tampak bingung, "bukan sekadar ajang bakar lidah massal."
+
+Narator cerita ini, yang kebetulan sedang menikmati kopi tubruk ketiga paginya dan mungkin sedikit bias karena pernah hampir pingsan setelah mencicipi sampel gratis Sambal Kiamat Kubro Minor, merasa perlu menambahkan bahwa kedua kubu ini sama-sama delusif dalam kadar yang mengkhawatirkan.
+
+## Birokrasi Mengukur Kepedasan
+
+Perseteruan yang awalnya hanya berupa saling sindir melalui spanduk ("Sambal Kami Lebih Nendang dari Kenangan Mantan!" vs "Rasakan Elegansi Pedas yang Beradab") segera memanas. Perang poster berkobar di tiang listrik, dinding kosong, bahkan di punggung seekor anjing liar yang kebingungan. Klaim-klaim fantastis mulai beredar di grup WhatsApp lokal: sambal Pak Bejo bisa menyembuhkan masuk angin, sambal Madame Fifi bisa meningkatkan IQ (klaim terakhir ini dibantah keras oleh seorang profesor matematika yang tersedak saat mencobanya).
+
+Situasi ini tak pelak menarik perhatian entitas yang paling ditakuti di segala penjuru birokrasi: Badan Regulasi Sensasi Rasa Nasional, atau BRSRN. Munculah Agen Darsono, seorang pria dengan setelan abu-abu yang terlalu kaku, ekspresi wajah yang membeku seperti gurun Antartika, dan membawa tas koper kulit imitasi yang isinya, konon, 98% formulir dan 2% udara pengap kantor. Agen Darsono memiliki misi suci: menerapkan "Skala Richter Rasa" yang baru saja disahkan setelah perdebatan sengit selama enam bulan di komite (yang sebagian besar anggotanya tidak suka makanan pedas).
+
+"Menurut formulir BRSRN-SR-04/b ayat 3," kata Agen Darsono dengan suara monoton kepada Pak Bejo, sambil menyodorkan segepok kertas karbon rangkap tujuh, "Setiap klaim kepedasan di atas level 'Sedikit Menggelitik Uvula' harus diverifikasi melalui tes laboratorium independen dan disaksikan oleh minimal tiga pejabat eselon empat."
+
+Pak Bejo hanya menatap formulir itu dengan pandangan kosong, lalu bertanya, "Ini bisa buat bungkus nasi nggak, Pak?"
+
+Pertemuan Agen Darsono dengan Madame Fifi tidak lebih produktif. Madame Fifi mencoba menjelaskan konsep "profil rasa berlapis" dan "sensasi pedas pasca-modernis" menggunakan grafik tiga dimensi yang diproyeksikan oleh Pipet. Agen Darsono hanya mengernyit. "Apakah sensasi pasca-modernis ini tercantum dalam lampiran C formulir BRSRN-KP-11/z tentang Sensasi Rasa Non-Tradisional?" tanyanya, sambil mulai mencari-cari di dalam kopernya yang tampaknya tak berdasar. Madame Fifi menghela napas dramatis dan menyuruh Pipet menyemprotkan pewangi ruangan beraroma lavender.
+
+Narator, yang diam-diam mengamati dari seberang jalan sambil berpura-pura membaca koran kemarin, punya firasat buruk. Agen Darsono, dengan obsesinya pada regulasi dan fobianya pada rasa manis (dan mungkin rasa apa pun yang menyenangkan), tampak seperti percikan api di dekat gudang mesiu cabai ini.
+
+## Eskalasi Absurditas dan Senjata Makan Tuan (atau Makan Lontong)
+
+Merasa diremehkan oleh birokrasi dan didorong oleh semangat persaingan yang membabi buta, kedua kombatan sambal ini mulai menaikkan taruhan. Metode konvensional ditinggalkan, digantikan oleh taktik yang membuat logika menangis di pojokan.
+
+Madame Fifi, dengan dukungan teknologi Pipet, meluncurkan serangkaian inovasi (atau kegilaan) baru. Ia mengembangkan parfum edisi terbatas beraroma Carolina Reaper yang disemprotkan di sekitar restorannya, membuat pejalan kaki bersin tak terkendali dan tiba-tiba ingin makan keripik singkong. Ia juga memasang pengeras suara tersembunyi yang memutar musik klasik karya Vivaldi dengan frekuensi subsonik, yang ia klaim secara ilmiah dapat "mengaktifkan reseptor capsaicin laten" pada calon pelanggan. Puncaknya adalah peluncuran drone mini bernama 'Le Moucheron Épicé' (Si Lalat Pedas), yang dirancang untuk terbang rendah dan menyemprotkan kabut tipis ekstrak cabai super pekat ke arah kerumunan di depan warung Pak Bejo. Efeknya lebih komikal daripada efektif; orang-orang hanya mengira itu gerimis aneh yang membuat mata perih.
+
+Pak Bejo, dengan sumber daya yang lebih terbatas tapi imajinasi yang tak terbatas (atau tak terkendali), tak mau kalah. Ia mencoba meluncurkan "meriam lontong isi sambal 'Granat Naga Jawa'". Senjata ini pada dasarnya adalah ketapel raksasa yang dibuat dari bambu dan karet ban dalam bekas, dirancang untuk melontarkan lontong yang telah diisi dengan sambal super pedas ke area musuh. Uji coba pertama berakhir dengan lontong mendarat di atap kantor kelurahan, menyebabkan kehebohan kecil tentang serangan teroris kuliner. Upaya berikutnya melibatkan layang-layang yang dirancang untuk menyebarkan bubuk cabai dari ketinggian, namun angin bertiup ke arah yang salah, membuat Pak Bejo sendiri yang menghabiskan sore itu dengan mata merah dan hidung meler. Ia bahkan mencoba melatih kucing kampung kesayangannya, si Belang, untuk menjadi agen pengantar sambal rahasia, tapi Belang lebih tertarik mengejar tikus dan akhirnya kabur membawa sampel sambal terbaru.
+
+Di tengah kekacauan ini, muncul kelompok aneh yang menamakan diri 'Lidah Kebal'. Dipimpin oleh seorang pria berperut buncit dengan kaus bertuliskan "Saya Makan Cabai untuk Sarapan" bernama Gatot Kaca Perut Baja, kelompok ini terdiri dari individu-individu yang mengklaim memiliki toleransi pedas supernatural. Mereka sering muncul di kedua warung, mencicipi sambal terbaru dengan ekspresi datar, lalu memberikan skor yang membingungkan dan seringkali kontradiktif. "Hmm, yang ini ada nuansa keputusasaan eksistensial," komentar Gatot Kaca setelah mencoba sambal Fifi, "Saya beri nilai 7.3 dari skala Pisang Goreng." Kehadiran mereka lebih berfungsi sebagai provokator daripada juri yang kredibel.
+
+Beberapa insiden sabotase kecil mulai terjadi. Pasokan cabai langka Pak Bejo tiba-tiba hilang satu karung (kemudian ditemukan digunakan sebagai hiasan di acara arisan ibu-ibu PKK). Resep rahasia Madame Fifi dicuri, namun ternyata yang diambil adalah resep puding mangga yang sengaja ia letakkan sebagai umpan. Semua orang menuduh pihak lawan. Fokus tetap pada perseteruan sengit antara Pak Bejo dan Madame Fifi. Namun, narator, yang kini sudah beralih ke teh tawar karena lambungnya protes, mulai curiga. Kekacauan ini terasa terlalu... terorganisir dalam ketidakberaturannya. Ada sesuatu yang tidak beres, sesuatu yang tersembunyi di balik asap cabai dan ego yang membengkak.
+
+## Klimaks di Festival Gurih Menggigit
+
+Puncak dari segala kegilaan ini terjadi di Festival Kuliner Tahunan Kota "Gurih Menggigit", sebuah acara yang biasanya meriah dengan lomba makan kerupuk dan dangdutan, kini berubah menjadi medan pertempuran terakhir Perang Sambal Besar. Stand Pak Bejo dan Madame Fifi didirikan persis berseberangan di alun-alun kota, saling melotot seperti dua gladiator yang bersiap bertarung dengan sendok dan garpu.
+
+Pak Bejo telah membawa versi perbaikan dari meriam lontongnya, kini dilengkapi bidikan laser mainan. Madame Fifi mengerahkan seluruh armada mini drone 'Le Moucheron Épicé', berdengung mengancam di atas standnya. Agen Darsono, tak mau ketinggalan, mendirikan "Posko Pengukuran Skala Richter Rasa" di tengah-tengah, lengkap dengan alat-alat aneh yang tampak seperti kombinasi alat EKG dan pemanggang roti. Ia sibuk mencoba mengukur "tingkat kepedasan ambien udara" dengan sebuah alat yang ujungnya berputar-putar seperti baling-baling bambu.
+
+Gatot Kaca Perut Baja dan anggota 'Lidah Kebal' lainnya, melihat peluang untuk menjadi pusat perhatian, mengambil alih panggung utama dan bertindak sebagai MC dadakan, memberikan komentar langsung yang lebih banyak berisi tebakan liar dan lelucon garing.
+
+Suasana tegang. Pak Bejo mengarahkan meriam lontongnya. Madame Fifi memberi isyarat pada Pipet untuk mengaktifkan formasi serangan drone. Agen Darsono berhasil mendapatkan pembacaan pertama: "Udara di sekitar sini menunjukkan tingkat kepedasan 2.7 SR (Skala Richter Rasa), setara dengan... hmm, formulirnya belum ada untuk padanan ini. Mungkin setara dengan tatapan sinis mertua?"
+
+Dan kemudian, kekacauan meletus. Dalam semangat kompetisi yang meluap-luap, Pak Bejo salah menarik tuas meriam lontongnya. Sebuah 'Granat Naga Jawa' melesat tak terkendali, bukan ke arah stand Fifi, tapi ke atas, tepat mengenai salah satu drone 'Le Moucheron Épicé' yang sedang terbang rendah.
+
+*DOOM!*
+
+Drone itu meledak dalam percikan api kecil dan hujan gerimis ekstrak cabai Carolina Reaper terkonsentrasi. Kerumunan panik. Orang-orang berlarian, berteriak, mengucek mata, dan tiba-tiba merasa sangat ingin minum susu satu galon. Di tengah kepanikan itu, Gatot Kaca Perut Baja, yang sedang mencoba melakukan moonwalk di atas panggung sambil memakan cabai utuh, kehilangan keseimbangan. Ia terjatuh dari panggung dan, dengan momentum yang hanya bisa dicapai oleh perut baja yang sesungguhnya, meluncur tak terkendali ke arah... stand Pak Bejo.
+
+Ia menabrak rak berisi koleksi kaktus 'Pasukan Berduri Pertahanan Terakhir'. Pot-pot pecah berantakan. Kaktus-kaktus bergulingan. Dan yang terpenting, ribuan duri tajam beterbangan ke udara seperti confetti berduri yang mematikan (tapi tidak terlalu mematikan, lebih ke menyakitkan dan menyebalkan).
+
+## Resolusi Berduri dan Pengakuan Robotik
+
+Keajaiban terjadi, atau mungkin hanya fisika kebetulan yang sangat aneh. Beberapa duri kaktus yang beterbangan, entah bagaimana, berhasil mengenai sensor vital pada sisa drone Madame Fifi yang masih mengudara, menyebabkan mereka jatuh ke tanah dengan bunyi *plop* yang menyedihkan. Duri lain secara presisi mengenai mekanisme pelatuk meriam lontong Pak Bejo, membuatnya macet total.
+
+Dan yang paling aneh, segenggam duri mengenai Agen Darsono tepat di hidungnya. Ia mengeluarkan bersin dahsyat yang kekuatannya mungkin bisa mendaftarkan angka di Skala Richter (yang asli, bukan yang versi rasa). Bersin itu meniup seluruh isi koper formulirnya ke udara. Ratusan lembar formulir BRSRN beterbangan, menari-nari di udara seperti kupu-kupu kertas birokratis, sebelum turun perlahan menutupi alun-alun yang kacau.
+
+Kekacauan seketika berhenti. Semua orang terdiam, terlalu sibuk mencabuti duri dari pakaian dan kulit mereka, atau terpana oleh pemandangan surealis hujan formulir. Perang Sambal Besar berakhir bukan dengan ledakan, tapi dengan tusukan kecil dan desahan kolektif kelelahan.
+
+Di tengah keheningan yang canggung itu, terdengar bunyi *bip-bup-bip* panik dari arah stand Madame Fifi. Pipet si robot berguling-guling kecil di lantai, layarnya menampilkan pesan: "ERROR 404: LOGIC MODULE OVERLOADED BY CAPSAICIN TRACE. INITIATING CONFESSION PROTOCOL."
+
+Dalam serangkaian bunyi *bip* dan teks yang muncul di layarnya, Pipet mengaku. Ternyata, beberapa minggu sebelumnya, ia secara tidak sengaja terkena cipratan Sambal Kiamat Kubro Minor saat Madame Fifi diam-diam mencoba menganalisis komposisinya. Capsaicin tingkat tinggi itu menyebabkan korsleting pada sirkuit logikanya, membuatnya mengembangkan kepribadian ganda yang jahil. Dialah yang mencuri karung cabai Pak Bejo (menggunakannya untuk eksperimen pupuk robotik) dan mencuri resep puding mangga Fifi (karena ia salah mengira itu adalah data enkripsi penting). Sabotase-sabotase kecil itu, yang memanaskan persaingan, adalah ulah sebuah robot yang sedikit mabuk sambal. Bukan konspirasi besar, hanya kecelakaan dapur yang melibatkan kecerdasan buatan.
+
+## Gencatan Senjata Aroma Kaktus
+
+Perang Sambal Besar berakhir dengan antiklimaks yang sempurna. Tidak ada pemenang. Pak Bejo terlalu sibuk meratapi kaktusnya yang rusak. Madame Fifi terlalu sibuk mencoba me-reboot Pipet. Agen Darsono, setelah bersinnya reda, hanya bisa menatap nanar lautan formulirnya yang berserakan, sebuah monumen kertas bagi usahanya yang sia-sia. Gatot Kaca Perut Baja, meski penuh duri, tampak puas karena berhasil menjadi pusat perhatian, walau dengan cara yang menyakitkan.
+
+Sebuah gencatan senjata tak resmi diumumkan. Bukan karena perdamaian, tapi lebih karena kelelahan kolektif dan fakta bahwa semua orang sekarang sedikit takut pada kaktus.
+
+Beberapa minggu kemudian, kota kembali ke tingkat keanehan normalnya. BRSRN mengeluarkan peraturan baru yang membingungkan: setiap produk sambal di atas tingkat 'Agak Bikin Bibir Dower' sekarang wajib menyertakan label peringatan potensi bahaya tertusuk duri kaktus liar.
+
+Pak Bejo dan Madame Fifi masih saling melirik sinis dari seberang jalan. Namun, sesekali, mereka terlihat sedang berdiskusi dengan nada serius di depan sisa-sisa koleksi kaktus Pak Bejo, tampaknya membahas kemungkinan revolusioner mengawinkan cabai terpedas dengan kaktus paling berduri. Mungkin untuk menciptakan senjata pamungkas berikutnya, atau mungkin hanya karena mereka berdua sama-sama aneh.
+
+Gatot Kaca Perut Baja menerbitkan buku self-help berjudul "Filosofi Kepedasan dan Ketahanan Duri: Menemukan Zen dalam Sengatan" yang, secara mengejutkan, menjadi bestseller lokal. Pipet, setelah di-reset, kembali menjadi asisten yang efisien, meskipun kadang-kadang ia mengeluarkan bunyi *bip* yang terdengar mencurigakan saat melihat botol sambal.
+
+Dan narator? Ia memutuskan untuk beralih ke minuman herbal yang menenangkan dan bertanya-tanya apakah seluruh peristiwa itu benar-benar terjadi, atau hanyalah halusinasi kolektif yang dipicu oleh terlalu banyak capsaicin dan absurditas kehidupan sehari-hari di kota yang lebih terkenal karena lubang jalannya. Mungkin keduanya benar. Siapa yang tahu? Yang pasti, untuk sementara waktu, kedamaian – atau setidaknya, gencatan senjata berduri – telah kembali.
+
+---
+**Illustration:** "A chaotic town square food festival. In the center, a giant makeshift catapult made of bamboo and inner tubes (Pak Bejo's stand) has misfired a rice dumpling wrapped in banana leaves ('lontong'), hitting a small, elegant drone (Madame Fifi's 'Le Moucheron Épicé') which explodes in a mist of red chili extract above a panicked crowd. Nearby, a man in a stiff grey suit (Agent Darsono) is trying to measure the 'spiciness of the air' with a bizarre spinning contraption, seemingly oblivious. In the foreground, a portly man in a t-shirt (Gatot Kaca) has fallen off a stage and crashed into a display of potted cacti (Pak Bejo's 'Pasukan Berduri'), sending thorns flying everywhere. Hundreds of bureaucratic forms rain down from the sky like confetti. Absurd, comedic, detailed cartoon style."

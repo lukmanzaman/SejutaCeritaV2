@@ -1,0 +1,58 @@
+# Album Sonata Kaus Kaki Bergaris
+
+## Penemuan di Sudut Paling Berdebu
+
+Reginald Piffle menjalani hidup yang, jika digambarkan dalam grafik, akan menyerupai garis datar sempurna yang digambar oleh seseorang dengan penggaris yang sangat lurus dan tingkat antusiasme yang mendekati nol. Pekerjaannya sebagai Asisten Kurator Junior untuk Barang-Barang Yang Mungkin-Pernah-Penting di Arsip Kota Grimsburg adalah puncak dari ambisinya yang, sejujurnya, tidak pernah benar-benar mendaki cukup tinggi untuk bisa disebut 'puncak'. Suatu Selasa sore yang sama datarnya dengan grafik hidupnya, saat sedang mengkatalog ulang tumpukan benda sitaan dari kasus "Perselisihan Kepemilikan Hamster Antar Tetangga tahun 1978" (kasus yang terkenal karena penggunaan wortel sebagai senjata), tangannya menyentuh sesuatu yang aneh.
+
+Terselip di antara sangkar hamster berkarat dan koleksi perangko bergambar varietas kubis yang tidak populer, terdapat sebuah album foto bersampul kulit imitasi berwarna *beige* yang membosankan. Tidak ada judul, tidak ada tanda pengenal, hanya aura samar keputusasaan dan bau kapur barus yang samar. Reginald, yang standarnya untuk 'menarik' telah terkikis oleh tahun-tahun berurusan dengan dokumen pajak properti era Victoria, merasa sedikit tertarik.
+
+Dibawanya album itu ke mejanya yang reyot. Isinya ternyata lebih membosankan dari sampulnya. Halaman demi halaman menampilkan foto hitam putih orang-orang tak dikenal yang melakukan aktivitas sehari-hari dengan intensitas yang membingungkan. Seorang pria paruh baya menjemur sepasang kaus kaki bergaris dengan konsentrasi seorang ahli bedah saraf. Seorang wanita tua mengaduk secangkir teh seolah sedang mencoba memecahkan kode Enigma. Seorang anak kecil menatap dinding kosong dengan tatapan yang biasanya hanya ditemukan pada filsuf yang merenungkan sifat realitas atau kucing yang baru saja menjatuhkan vas bunga mahal. Tidak ada senyum, tidak ada pose, hanya... keberadaan yang datar.
+
+"Sungguh koleksi yang luar biasa medioker," gumam Reginald pada dirinya sendiri, sebuah pujian tertinggi dalam leksikon pribadinya. Dia memutuskan untuk membawa pulang album itu, dengan alasan resmi "untuk studi lebih lanjut mengenai teknik fotografi amatir pertengahan abad ke-20 yang kurang dihargai," tetapi alasan sebenarnya adalah karena tidak ada hal lain yang lebih menarik untuk dilakukan malam itu selain menghitung ulang jumlah staples di stapler mejanya.
+
+## Instrumen Warisan dan Keributan Sonik
+
+Di loteng rumahnya yang sempit, di bawah tumpukan majalah *Merajut untuk Pemula* warisan bibinya dan sebuah boneka manekin yang kehilangan satu lengan dan seluruh martabatnya, terbaring sebuah peti kayu tua. Di dalamnya, terbungkus kain beludru yang sudah lapuk, adalah Terompet Perang Dunia Pertama milik Kakek Buyut Algernon Piffle. Kakek Buyut Algernon, menurut legenda keluarga yang meragukan, pernah mencoba menggunakan terompet ini untuk memanggil bala bantuan saat tersesat di kebun belakang rumahnya sendiri, sebuah upaya yang hanya berhasil menarik perhatian seekor kucing tetangga yang sangat kesal.
+
+Terompet itu sendiri adalah benda yang menyedihkan. Kuningannya kusam, katup-katupnya lengket, dan yang paling menonjol adalah sebuah penyok besar dan tidak artistik di bagian corong lebarnya (*bell*). Konon, penyok ini adalah hasil dari pertemuan dramatis Kakek Buyut Algernon dengan seekor tupai yang sangat agresif yang mencoba mencuri pai apel dari jendela dapur. Terompet itu, dalam kepanikan, digunakan sebagai alat pemukul darurat, dengan hasil yang lebih merusak bagi terompet daripada tupai.
+
+Malam itu, sambil membolak-balik album foto *beige* yang membosankan, sebuah ide gila (atau setidaknya, sedikit miring) muncul di benak Reginald. Bagaimana jika... bagaimana jika ada hubungan antara album foto aneh ini dan terompet warisan yang sama anehnya? Logikanya sama sekali tidak ada, yang justru membuatnya semakin menarik bagi Reginald.
+
+Dengan susah payah, dia meniup terompet itu. Suara yang keluar bukanlah nada musik, melainkan lebih mirip gabungan antara klakson truk sekarat, teriakan angsa yang terjepit pintu, dan erangan pipa ledeng yang tersumbat. Itu adalah suara yang bisa membuat susu langsung basi dan merontokkan plesteran dinding.
+
+Namun, sesuatu yang aneh terjadi. Saat gelombang suara mengerikan itu mengenai album foto yang terbuka di halaman pria penjemur kaus kaki, Reginald bersumpah melihat sesuatu bergerak. Kaus kaki bergaris di jemuran itu... apakah warnanya sedikit berubah? Menjadi lebih... ungu? Dia mencoba lagi, kali ini meniup dengan lebih keras, menghasilkan suara yang membuat gelas air di mejanya bergetar hebat dan mungkin menyebabkan gempa mikro di negara tetangga. Kali ini, pria di foto itu tampak mengenakan topi bowler kecil yang sebelumnya tidak ada di sana.
+
+"Menarik," bisik Reginald, matanya berbinar dengan kegembiraan yang belum pernah dia rasakan sejak menemukan kesalahan ketik di formulir sensus tahun 1952. "Sangat, sangat menarik."
+
+## Keluhan Tetangga dan Konsultasi Ahli
+
+Kegembiraan Reginald, sayangnya, berbanding terbalik dengan tingkat toleransi tetangga sebelahnya, Seraphina Quibble. Seraphina adalah tipe wanita yang bisa mendengar seekor semut bersin di tiga blok jauhnya dan segera menulis surat keluhan resmi kepada dewan kota, lengkap dengan diagram dan analisis frekuensi suara. Suara terompet Reginald, yang dia deskripsikan dalam laporannya sebagai "serangan sonik biadab yang jelas-jelas dirancang untuk mengganggu kedamaian fauna nokturnal dan merusak fondasi rumah saya," adalah hal terakhir yang bisa dia toleransi.
+
+"Piffle!" teriaknya dari balik pagar keesokan paginya, wajahnya memerah karena marah (atau mungkin karena terlalu banyak selai bit). "Saya tahu itu Anda! Semalam saya melihat hal-hal aneh terjadi di jendela Anda! Ada kilatan cahaya ungu dan seorang pria di dalam bingkai foto Anda tiba-tiba memakai topi! Jangan pikir saya tidak tahu apa yang Anda lakukan! Ini pasti ada hubungannya dengan sekte pemuja kaus kaki itu lagi!"
+
+Reginald, yang tidak tahu menahu tentang sekte pemuja kaus kaki (meskipun dia mencatat ide itu untuk referensi di masa mendatang), mencoba menjelaskan tentang album dan terompet. Penjelasan ini hanya membuat Seraphina semakin yakin bahwa Reginald sedang membangun semacam "mesin kekacauan berbasis kuningan" atau, lebih buruk lagi, "portal menuju dimensi di mana semua orang dipaksa mendengarkan musik yang buruk." Dia bersumpah akan melaporkannya ke Otoritas Kebisingan Paranormal, sebuah lembaga yang keberadaannya sangat diragukan tetapi terdengar cukup mengancam.
+
+Merasa terpojok dan sedikit khawatir tentang kemungkinan inspeksi dari petugas berjas aneh yang membawa alat pengukur desibel spektral, Reginald memutuskan untuk mencari bantuan ahli. Pilihannya jatuh pada Profesor Armitage Shankly, seorang pria yang mengklaim sebagai "pakar terkemuka dalam fenomena anomali domestik minor dan interaksi tak terduga antara perabotan rumah tangga dan partikel subatomik."
+
+Kantor Profesor Shankly lebih mirip gudang barang bekas yang mengalami ledakan daripada ruang kerja seorang akademisi. Dia mendengarkan cerita Reginald dengan penuh perhatian, sesekali menyela untuk berkomentar tentang pola menarik yang dibentuk oleh tumpahan teh di kemeja Reginald atau teori pribadinya tentang mengapa remah biskuit selalu cenderung berkumpul di sudut-sudut ruangan yang paling sulit dijangkau.
+
+"Ah, ya," kata Profesor Shankly akhirnya, mengabaikan album foto yang disodorkan Reginald dan malah menatap lekat-lekat pada terompet penyok itu. "Resonansi simpatetik material fotografi terhadap frekuensi sonik tertentu, jelas sekali. Terutama jika dimodulasi oleh... hmm... niat bawah sadar peniup instrumen kuningan yang, katakanlah, memiliki hubungan yang *unik* dengan konsep nada." Dia kemudian meluncurkan penjelasan selama dua puluh menit tentang mekanika kuantum debu, efek kupu-kupu pada jadwal bus, dan kemungkinan bahwa sendok garpu sebenarnya adalah bentuk kehidupan berbasis silikon yang berkomunikasi melalui getaran saat diletakkan di mesin pencuci piring.
+
+Reginald pulang dengan kepala lebih pusing dari sebelumnya dan satu-satunya kesimpulan yang jelas adalah bahwa Profesor Shankly mungkin lebih anomali daripada fenomena yang seharusnya dia pelajari. Namun, kata-kata "frekuensi sonik tertentu" dan "instrumen kuningan" terus berdengung di benaknya. Dan penyok di terompet itu... Shankly terus menatapnya. Apakah ada hubungannya?
+
+## Sonata Terakhir dan Foto yang Berbicara
+
+Malam itu, didorong oleh keputusasaan dan secangkir teh basi yang sangat kuat, Reginald memutuskan untuk mencoba satu hal lagi. Dia teringat sebuah lagu pengantar tidur sederhana yang sering dinyanyikan ibunya, sebuah melodi yang anehnya selalu membuatnya merasa sedikit... melayang. Dia mencoba meniru nada itu dengan terompetnya.
+
+Alih-alih suara mengerikan yang biasa, kali ini terompet mengeluarkan serangkaian bunyi *plonks*, *wheezes*, dan *ker-thunks* yang anehnya terdengar hampir... musikal? Mungkin tidak, tapi setidaknya berbeda. Saat dia memainkan bagian nada yang agak melengking, penyok di corong terompet itu tampak bergetar dengan cara yang aneh.
+
+Dan kemudian terjadilah. Album foto di depannya tiba-tiba terbalik dengan sendirinya ke halaman terakhir, halaman yang sebelumnya kosong melompong. Dengan suara *plop* yang lembut, sebuah foto baru muncul di sana.
+
+Foto itu berwarna, tidak seperti yang lain. Dan di tengahnya berdiri Reginald Piffle sendiri, memegang terompet dengan ekspresi kebingungan total di wajahnya. Di sekelilingnya, semua orang dari foto-foto sebelumnya – pria penjemur kaus kaki (sekarang dengan kaus kaki berwarna pelangi), wanita pengaduk teh (memegang tongkat konduktor mini), anak penatap dinding (memainkan harmonika mainan) – kini tampak hidup, masing-masing memegang instrumen musik miniatur yang aneh. Mereka semua menatap Reginald, seolah menunggu aba-aba untuk memulai konser yang paling sumbang dan tidak terduga dalam sejarah fotografi. Terompet di tangan Reginald dalam foto itu bersinar dengan cahaya *beige* yang redup.
+
+Reginald di dunia nyata menjatuhkan terompetnya dengan kaget. Dia menatap album, lalu ke tangannya, lalu kembali ke album. Apakah dia baru saja... terfoto? Atau... sesuatu yang lain?
+
+Di rumah sebelah, Seraphina Quibble sedang mengintip dari balik tirai jendelanya. Dia kemudian akan bersumpah kepada siapa saja yang mau (dan tidak mau) mendengarkan bahwa dia melihat Reginald Piffle menyusut seperti balon kempis dan tersedot ke dalam album foto itu dengan suara *slurp* yang aneh, sementara seekor kucing belang tiga di atap rumah Reginald memainkan melodi perpisahan yang menyayat hati dengan *kazoo*. Tentu saja, tidak ada yang percaya padanya. Tapi album foto itu, bersama dengan Reginald Piffle, tidak pernah terlihat lagi di Arsip Kota Grimsburg. Hanya terompet penyok yang tertinggal di lantai loteng, seolah menunggu pemain berikutnya yang cukup bernasib sial untuk mencoba memainkannya.
+
+---
+**Illustration:** "A slightly confused man, Reginald Piffle, finds himself trapped inside a photograph within an old beige photo album. He's holding a dented brass trumpet that glows faintly. Around him, the black-and-white figures from other photos (a man with rainbow socks, an old lady with a conductor's baton, a child with a toy harmonica) have come to life in colour, holding miniature instruments and looking expectantly at him. The style is absurd and slightly surreal, reminiscent of quirky British humour cartoons."

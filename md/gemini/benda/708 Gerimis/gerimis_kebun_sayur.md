@@ -1,0 +1,94 @@
+# Ketika Lobak Memilih Bel Canto
+
+## Selasa yang Lembap dan Sedikit Mencurigakan
+
+Konon, menurut kalender dinding bergambar kucing bersepeda roda satu yang tergantung miring di dapur Pak Brangkali Rumputlaut, hari itu adalah Selasa. Namun, perlu dicatat bahwa kalender tersebut terkenal optimis dan seringkali salah beberapa hari, bahkan pernah menampilkan bulan Februari dengan 32 tanggal karena kesalahan cetak yang heroik. Narator Anda saat ini—yang kebetulan memiliki akses ke catatan cuaca yang agak basah dan sulit dibaca—lebih cenderung percaya bahwa itu adalah hari yang berada di antara Rabu dan sebuah konsep samar tentang "kemarin lusa", diwarnai oleh gerimis yang turun dengan antusiasme seseorang yang baru saja menemukan tombol "semprot" universal.
+
+Pak Brangkali Rumputlaut adalah seorang pria yang hidupnya didedikasikan untuk keteraturan yang nyaris mustahil. Ia melipat celana dalamnya menjadi origami angsa, menyusun koleksi tutup botol limunnya berdasarkan abjad rasa, dan pernah mencoba mengajukan gugatan terhadap awan kumulus karena formasi yang dianggapnya "tidak estetis". Ironisnya, properti kebanggaannya, sepetak tanah yang ia sebut sebagai "Kebun Sayur Teladan Harapan Bangsa", lebih mirip lokasi syuting film bencana pasca-apokaliptik yang dibintangi oleh sayuran yang terlalu banyak minum kopi. Gulma tumbuh dengan semangat pemberontakan, tomat-tomat tampak saling berbisik konspirasi, dan sebuah labu siam telah memulai ekspansi imperialistik ke halaman tetangga dengan kecepatan yang mengkhawatirkan.
+
+Gerimis yang turun hari itu bukanlah gerimis biasa yang sopan dan sekadar membasahi. Gerimis ini memiliki *karakter*. Setiap tetes terasa sedikit terlalu berat, sedikit terlalu dingin, dan mengeluarkan bunyi "plink" yang samar-samar terdengar seperti seseorang menjatuhkan koin euro ke dalam mangkuk puding tapioka dari ketinggian sedang. Pak Brangkali, yang sedang mencoba meyakinkan sekelompok bawang prei untuk tumbuh dalam formasi barisan yang rapi menggunakan peluit anjing (sebuah metode yang, sejauh ini, hanya berhasil membuat anjing tetangga melolong sedih), merasakan firasat buruk yang menggelitik ujung hidungnya. Firasat buruk ini biasanya muncul tepat sebelum tagihan pajak datang atau ketika keponakannya yang berbakat menciptakan "seni" dari saus tomat di sofanya.
+
+Di sudut kebun, bersandar dengan gaya lesu seorang filsuf yang menyerah pada dunia, berdiri sebuah artefak peninggalan zaman keemasan irigasi rumahan yang gagal: Penyiram Kebun Model 'Neptunus Genit' 7B. Benda ini terbuat dari plastik keras berwarna ungu neon yang begitu mencolok hingga burung-burung sering mencoba mematuknya, mungkin mengira itu adalah buah eksotis yang sangat beracun. Warisan dari paman buyutnya yang karirnya berfluktuasi antara penjual ensiklopedia pintu ke pintu dan penjinak hamster sirkus, penyiram ini lebih terkenal karena kemampuannya untuk tersedak, menyemburkan air ke arah yang paling tidak diharapkan, atau sekadar mengeluarkan suara mengerang yang menyedihkan. Pak Brangkali menyimpannya lebih karena rasa bersalah sentimental daripada fungsi praktisnya. Ia sama sekali tidak tahu bahwa benda ungu mencolok ini sedang menunggu momennya untuk bersinar, atau setidaknya, untuk *melakukan sesuatu* yang signifikan selain menjadi tempat laba-laba membangun kondominium mewah.
+
+## Aria dari Bedengan Akar
+
+Ketenangan relatif—jika kekacauan terorganisir bisa disebut tenang—pecah sekitar pukul sebelas lewat tujuh belas menit (menurut jam tangan Pak Brangkali yang selalu lima menit lebih cepat untuk memberinya ilusi kontrol atas waktu). Sumber keributan itu berasal dari bedengan lobak, tempat barisan umbi-umbian berwarna merah muda pucat biasanya menghabiskan hari-hari mereka dengan kontemplasi tenang tentang kehidupan di bawah tanah.
+
+Awalnya hanya gumaman rendah, seperti dengungan lemari es tua yang sedang mempertimbangkan untuk pensiun. Lalu, gumaman itu naik menjadi semacam nyanyian monoton yang goyah. Dan kemudian, tanpa peringatan atau pemanasan vokal yang memadai, salah satu lobak—yang sedikit lebih gemuk dan tampak lebih percaya diri daripada rekan-rekannya—membuka apa yang secara anatomis tidak mungkin disebut mulut, dan mulai menyanyikan aria opera.
+
+Bukan sembarang aria, pikiran Anda. Itu adalah "Nessun Dorma" dari Turandot karya Puccini. Dinyanyikan dengan vibrato yang bergetar hebat dan nada tinggi yang sesekali meleset dengan spektakuler, namun dengan semangat dan keyakinan penuh yang biasanya hanya dimiliki oleh penyanyi tenor terkenal atau orang yang sangat yakin mereka bisa terbang setelah minum tiga gelas limun berkarbonasi tinggi.
+
+Pak Brangkali membeku, peluit anjingnya jatuh dari mulutnya yang menganga. Bawang prei, yang tampaknya terganggu dari meditasi formasi barisan mereka, mulai bergoyang tidak nyaman. Seekor cacing tanah yang sedang melintas buru-buru menggali kembali ke dalam tanah dengan ekspresi yang bisa diartikan sebagai "Saya tidak melihat apa-apa."
+
+"Apa... apa itu tadi?" bisik Pak Brangkali pada dirinya sendiri, atau mungkin pada sekop di dekatnya yang tampak sama bingungnya.
+
+Lobak itu, mengabaikan keheningan yang terkejut, mengambil napas dalam (entah bagaimana caranya) dan meluncur ke bagian *crescendo*. Nada tingginya memecah kesunyian lembap, memantul dari daun-daun kale yang basah dan membuat beberapa biji selada prematur gemetar ketakutan.
+
+Tepat pada saat itulah Bu Mencret Polkadot, tetangga sebelah yang hidup dalam kondisi kewaspadaan konspirasi permanen, muncul di balik pagar pembatas yang sebagian besar terdiri dari harapan dan beberapa bilah kayu lapuk. Rambutnya ditata dalam gaya yang menentang gravitasi dan akal sehat, dan matanya bersinar dengan semangat seorang detektif yang baru saja menemukan petunjuk penting di dasar kotak sereal.
+
+"Brangkali!" serunya, suaranya nyaring menembus gerimis dan opera lobak. "Saya tahu! Ini dia! Gelombang sonik subliminal! Mereka melakukannya lagi!"
+
+Pak Brangkali menoleh, wajahnya pucat pasi. "Gelombang... apa, Bu Mencret?"
+
+"Gelombang sonik subliminal!" ulang Bu Mencret, menunjuk ke langit dengan jari gemetar yang dihiasi cincin plastik besar berbentuk flamingo. "Dipancarkan dari menara seluler palsu yang menyamar sebagai pohon pinus di ujung jalan! Mereka mencoba mengendalikan pikiran sayuran kita! Pertama lobak bernyanyi opera, selanjutnya apa? Timun menuntut upah minimum? Brokoli membentuk serikat pekerja?"
+
+Pak Brangkali menatap lobak yang kini sedang membawakan bagian akhir aria dengan penuh perasaan, daun hijaunya bergoyang mengikuti irama imajiner. Kemudian ia menatap Bu Mencret, yang kini sedang menjelaskan teorinya tentang bagaimana frekuensi tersebut secara khusus dirancang untuk memanipulasi kandungan air dalam umbi-umbian akar. Narator Anda, sejujurnya, mulai berpikir bahwa mungkin teori Bu Mencret tidak sepenuhnya salah, meskipun penjelasan yang melibatkan alien kadal dari dimensi ketujuh yang berkomunikasi melalui siaran radio AM klasik terasa sedikit lebih menarik.
+
+## Simfoni Kekacauan dan Konsultasi Kompos
+
+Berita tentang lobak penyanyi menyebar lebih cepat daripada jamur di musim hujan atau gosip di kantor kelurahan. Dalam beberapa jam, kebun Pak Brangkali menjadi pusat perhatian lokal yang tidak diinginkan. Orang-orang mulai berkumpul di luar pagar, beberapa membawa ponsel untuk merekam fenomena aneh itu, yang lain membawa payung dan termos berisi kopi hangat, seolah-olah ini adalah konser terbuka yang sangat aneh.
+
+Pak Brangkali, yang biasanya akan panik melihat kerumunan sekecil ini (ia pernah pingsan saat antri membeli perangko), kini terlalu sibuk mencoba mengatasi krisis vokal di bedengan lobaknya. Ia mencoba berbagai pendekatan. Pertama, ia mencoba bernegosiasi dengan lobak itu, menjelaskan dengan sabar bahwa opera, meskipun merupakan bentuk seni yang mulia, tidak benar-benar cocok dengan suasana kebun sayur yang tenang. Lobak itu menanggapinya dengan membawakan "La Donna è Mobile" dengan semangat yang lebih membara.
+
+Selanjutnya, ia mencoba memutarkan musik pop terbaru dari ponselnya, berharap bisa menandingi selera musik lobak itu. Hasilnya adalah duet yang mengerikan antara penyanyi pop remaja dan lobak bariton yang membuat beberapa penonton di luar pagar menutup telinga mereka kesakitan. Seekor kucing liar yang biasanya tidur siang di bawah pohon jambu melarikan diri dengan kecepatan supersonik.
+
+Sementara Pak Brangkali dan sebagian besar pengamat terhipnotis oleh drama lobak—ini adalah pengalihan fokus yang sempurna, jika Anda bertanya kepada saya, meskipun saya tidak yakin siapa yang mengaturnya—sesuatu yang lain sedang terjadi di bagian kebun yang lebih teduh dan basah. Di antara barisan kol yang rimbun dan berdaun lebar, terjadi komunikasi yang senyap namun intens. Daun-daun mereka yang besar berdesir bukan hanya karena angin atau gerimis, tetapi karena pertukaran ide yang kompleks dan, terus terang saja, agak menyeramkan. Jika seseorang cukup dekat (dan cukup berani untuk mengabaikan potensi serangan gas metana kolektif), mereka mungkin akan mendengar bisikan-bisikan seperti: "Fase satu hampir selesai... distraksi bekerja sempurna... pupuk kompos global akan menjadi milik kita..."
+
+Narator Anda, yang memiliki pendengaran yang sangat baik (warisan dari nenek buyut yang bisa mendengar semut bersin dari tiga desa jauhnya), menangkap beberapa percakapan ini. Tentu saja, saya bisa saja salah mengartikan desiran daun sebagai rencana kudeta sayuran global. Bisa jadi mereka hanya sedang mendiskusikan resep acar kol terbaik atau mengeluhkan harga pupuk kandang akhir-akhir ini. Tapi firasat saya mengatakan ada sesuatu yang lebih besar sedang terjadi. Sesuatu yang melibatkan ambisi, strategi, dan mungkin sedikit fotosintesis jahat.
+
+Bu Mencret, sementara itu, telah mengembangkan teorinya lebih lanjut. "Ini bukan hanya gelombang sonik, Brangkali!" serunya, setelah melakukan "penelitian" intensif yang melibatkan mendengarkan suara statis di radio gelombang pendek dan membaca brosur pariwisata dari tahun 1987. "Ini kombinasi! Gelombang sonik, chemtrails berbentuk brokoli mini, DAN konspirasi perusahaan pupuk yang ingin memonopoli pasar dengan membuat sayuran kita terlalu sibuk bernyanyi untuk tumbuh dengan benar!"
+
+Pak Brangkali hanya bisa mengerang. Kepalanya terasa seperti dipenuhi kapas basah dan paduan suara lobak. Ia melirik ke arah Penyiram Kebun 'Neptunus Genit' 7B yang berwarna ungu neon. Untuk sesaat, ia mempertimbangkan untuk menggunakannya—bukan untuk menyiram, tentu saja, karena itu hampir tidak mungkin—tetapi mungkin sebagai senjata tumpul untuk mengakhiri penderitaan sonik ini. Atau mungkin, pikirnya dengan putus asa, warna ungunya yang mengerikan bisa cukup untuk membuat lobak itu kehilangan konsentrasi. Itu adalah pemikiran yang konyol, tentu saja. Tapi di tengah gerimis yang aneh, opera lobak, dan teori konspirasi Bu Mencret, konyol tampaknya menjadi norma baru.
+
+Di tengah kekacauan, Gagas si Siput, seorang filsuf eksistensial berkecangkang yang telah lama mendambakan selada romaine paling renyah di ujung kebun, melihat peluang emas. Dengan semua perhatian tertuju pada lobak penyanyi, tidak ada yang memperhatikan pergerakannya yang lambat namun pasti melintasi medan perang berlumpur menuju tanah impiannya. "Carpe diem," gumam Gagas pada dirinya sendiri, meninggalkan jejak lendir yang berkilauan di belakangnya. "Atau lebih tepatnya, carpe lactucam."
+
+## Intervensi Ungu dan Bisikan Kol yang Terganggu
+
+Keputusasaan adalah motivator yang kuat, setara dengan kafein dosis tinggi atau ancaman kunjungan dari petugas pajak. Pak Brangkali, didorong oleh simfoni lobak yang kini mencoba nada tinggi dari "Queen of the Night" (dengan hasil yang bisa digambarkan sebagai bencana sonik), akhirnya mengambil keputusan drastis. Ia menyeret Penyiram Kebun 'Neptunus Genit' 7B dari sudutnya. Benda itu mengerang protes, seolah-olah dibangunkan dari tidur panjang yang nyaman.
+
+"Baiklah, kau benda ungu menyebalkan," gumam Pak Brangkali, "Mari kita lihat apa yang bisa kau lakukan." Ia menyambungkan selang dengan susah payah (selalu ada masalah dengan ulirnya) dan membuka keran air.
+
+Penyiram itu tersedak, terbatuk, lalu mulai mengeluarkan suara seperti kucing tersedak bola rambut raksasa. Air menyemprot ke segala arah *kecuali* ke arah lobak. Satu semburan kuat mengenai topi Bu Mencret, membuatnya berputar seperti piring terbang mini. Semburan lain membasahi sekelompok penonton yang terlalu dekat, menyebabkan jeritan kaget dan beberapa komentar pedas tentang manajemen kerumunan.
+
+Namun, bukan airnya yang menjadi kunci. Itu adalah suara yang dihasilkan oleh penyiram yang sedang sekarat itu. Suara mengerang, mendesis, dan sesekali berderit dengan nada tinggi yang menusuk telinga. Itu adalah frekuensi yang tampaknya berada di luar jangkauan pendengaran manusia normal (atau setidaknya, manusia yang tidak menghabiskan terlalu banyak waktu mendengarkan radio statis seperti Bu Mencret).
+
+Dan terjadilah keajaiban kecil yang absurd. Lobak penyanyi itu tiba-tiba berhenti di tengah nada tinggi yang ambisius. Ia tampak... bingung. Daun-daunnya terkulai sedikit. Kemudian, ia mengeluarkan suara "plop" kecil yang tidak elegan dan kembali diam, tampak sama terkejutnya dengan semua orang. Keheningan yang tiba-tiba terasa begitu berat hingga Anda bisa memotongnya dengan pisau mentega tumpul.
+
+Kerumunan di luar pagar terdiam, lalu perlahan mulai bertepuk tangan, meskipun tidak ada yang yakin apa yang baru saja terjadi atau mengapa tepuk tangan adalah respons yang tepat. Bu Mencret, sambil merapikan topinya yang basah, bergumam, "Frekuensi penangkal! Tentu saja! Mereka tidak memperhitungkan teknologi irigasi era disko!"
+
+Namun, sementara perhatian semua orang (lagi-lagi) tertuju pada akhir mendadak karir opera lobak, efek sebenarnya dari suara penyiram ungu itu terjadi di tempat lain. Di antara barisan kol, terjadi kepanikan senyap. Suara mengerang dari 'Neptunus Genit' 7B, secara kebetulan yang murni kosmik atau mungkin karena hukum fisika aneh yang hanya berlaku untuk sayuran berdaun lebar, ternyata merupakan frekuensi yang sama persis dengan yang mereka gunakan untuk komunikasi kolektif telepati mereka.
+
+Bayangkan mencoba mengatur kudeta global melalui konferensi telepon yang tiba-tiba dipenuhi suara statis yang memekakkan telinga dan sesekali suara kucing tersedak. Rencana mereka berantakan. Koordinasi gagal. Pemimpin kol, sebuah spesimen besar bernama Kolonel Krop (nama yang, menurut narator Anda, kurang imajinatif tapi cukup mengintimidasi), mulai mengeluarkan spora stres dalam jumlah besar.
+
+"Gagal! Komunikasi terputus!" desis salah satu letnan kol, daunnya bergetar hebat. "Penyiram ungu itu... itu adalah senjata sonik rahasia!"
+
+"Mundur! Mundur sementara!" perintah Kolonel Krop, suaranya (yang hanya bisa didengar oleh kol lain dan mungkin beberapa jenis jamur yang sangat sensitif) penuh kepanikan. "Kita akan berkumpul kembali di tumpukan kompos B dan menyusun ulang strategi!"
+
+Dan sama misteriusnya dengan dimulainya, bisikan-bisikan di antara kol berhenti. Daun-daun mereka kembali diam, hanya bergoyang lembut oleh angin gerimis yang mulai mereda. Rencana pengambilalihan pupuk kompos dunia ditunda, setidaknya untuk saat ini.
+
+## Ketenangan yang Meragukan dan Akhir yang Lembap
+
+Gerimis akhirnya berhenti, meninggalkan kebun dalam keadaan basah, berlumpur, dan sedikit trauma. Kerumunan penonton perlahan bubar, membawa pulang cerita aneh tentang lobak penyanyi dan penyiram ungu ajaib, cerita yang pasti akan menjadi legenda urban lokal dalam beberapa hari. Bu Mencret memberikan ceramah terakhir tentang pentingnya topi berlapis timah foil sebelum kembali ke pos pengamatannya di balik pagar.
+
+Pak Brangkali menatap kebunnya. Lobak itu kini diam seribu bahasa, tampak sedikit malu, seolah baru sadar telah melakukan sesuatu yang sangat memalukan di depan umum. Kol-kol berdiri tegak dan tampak tidak bersalah, seolah ide tentang kudeta sayuran global adalah hal paling absurd di dunia. Penyiram 'Neptunus Genit' 7B kembali bersandar di sudutnya, tampak lelah namun puas, seperti pahlawan tanpa tanda jasa yang baru saja menyelamatkan dunia (atau setidaknya, menyelamatkan Pak Brangkali dari sakit kepala yang lebih parah).
+
+Apakah masalahnya benar-benar selesai? Narator Anda, yang cenderung skeptis dan sedikit paranoid (mungkin karena terlalu banyak mengonsumsi teh kamomil basi), memiliki keraguan. Apakah lobak itu benar-benar sembuh dari ambisi operanya, atau hanya sedang mempersiapkan repertoar baru? Apakah kol-kol itu benar-benar menyerah, atau hanya sedang menunggu momen yang tepat untuk meluncurkan Rencana B (yang mungkin melibatkan wortel yang bisa menembakkan laser atau aliansi strategis dengan pasukan siput Gagas)?
+
+Dan bagaimana dengan penyiram ungu itu? Apakah suaranya benar-benar mengganggu komunikasi kol, atau itu hanya kebetulan belaka? Mungkinkah warna ungunya yang memicu reaksi psikologis pada lobak? Atau, kemungkinan yang paling meresahkan, mungkinkah penyiram itu sendiri memiliki kesadaran dan agendanya sendiri, diam-diam memanipulasi peristiwa untuk tujuan yang hanya diketahui oleh plastik neon dan mekanisme internalnya yang berkarat?
+
+Pak Brangkali, terlalu lelah untuk memikirkan kemungkinan-kemungkinan ini, hanya mengangkat bahu. Ia mengambil sekopnya. Masih ada bawang prei yang harus dibujuk untuk berbaris rapi, dan labu siam imperialis yang perlu diberi peringatan keras. Untuk saat ini, setidaknya, kebunnya kembali tenang. Atau setidaknya, setenang kebun yang baru saja menjadi tuan rumah konser opera lobak dan nyaris menjadi pusat kudeta kol global.
+
+Di ujung kebun, Gagas si Siput akhirnya mencapai selada romaine idamannya. Ia mengambil gigitan pertama yang penuh kemenangan. Rasanya persis seperti yang ia bayangkan: renyah, segar, dan sedikit basah oleh gerimis sisa. Terkadang, di tengah kekacauan absurd, ada juga kemenangan-kemenangan kecil yang manis. Atau, dalam kasus ini, sedikit pahit dan berair. Dan saya, narator Anda yang rendah hati (dan mungkin sedikit bias), akan membiarkan Anda merenungkan makna semua ini. Atau mungkin tidak ada makna sama sekali. Siapa tahu? Yang pasti, berkebun tidak pernah membosankan di sekitar sini.
+
+---
+**Illustration:** "A chaotic vegetable garden scene during a light rain. In the center, a flustered middle-aged man (Pak Brangkali) holds a ridiculously bright neon purple garden sprinkler that's sputtering water erratically. A single, slightly plump radish in the foreground looks stunned and silent after presumably singing opera. Nearby, a woman with wild hair and a flamingo ring (Bu Mencret) points accusingly at the sky. In the background, rows of large cabbages have subtly menacing expressions, whispering amongst themselves, while a snail slowly munches on a lettuce leaf nearby. Absurdist humor style, detailed, slightly surreal."

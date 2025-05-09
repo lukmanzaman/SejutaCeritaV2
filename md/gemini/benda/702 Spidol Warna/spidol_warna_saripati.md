@@ -1,0 +1,56 @@
+# Perkara Lavender dan Entitas Hambar
+
+## Obsesi Ungu yang Membawa Petaka
+
+Barnaby Kleptomaniak Warna bukanlah pencuri warna dalam artian harfiah, meskipun tetangganya sering curiga setiap kali pot bunga petunia mereka kehilangan sedikit kecerahannya setelah Barnaby lewat sambil bergumam tentang "spektrum yang kurang optimal". Obsesinya adalah menemukan warna Ungu Lavender yang *sempurna*. Bukan ungu kebiruan, bukan magenta pucat, apalagi—semesta melarang—warna *terong*. Hanya ungu lavender murni, warna yang menangkap senja di ladang Provence tepat setelah hujan gerimis sambil dibisiki resep *crème brûlée* oleh filsuf Prancis yang sedikit mabuk anggur. Sebuah standar yang, terus terang saja, agak sulit dicapai dengan cat air merek "Ceria Anak Bangsa".
+
+Setelah kegagalan ke-472 mencampur akrilik (yang berakhir dengan warna lumpur depresi), Barnaby menyerah pada teknologi modern dan berkelana ke satu-satunya tempat di kota yang mungkin menyimpan solusi: Toko Kelontong Antik "Khazanah Huruf Hari Ini" milik Pak Herman. Pak Herman punya aturan aneh: dia hanya menjual barang yang huruf awalnya sama dengan huruf awal nama hari itu. Hari itu Selasa. "Syukurlah bukan Rabu," gumam Barnaby, membayangkan hanya bisa membeli Roti, Raket, atau Radio rusak.
+
+Di antara tumpukan Serbet sulam, Sikat sepatu usang, dan Senter tanpa baterai, Barnaby menemukannya. Satu set spidol tua dalam kotak logam berkarat, dengan tulisan pudar "Spektra Prima: Warnai Jiwa Anda!". Yang menarik perhatiannya adalah satu spidol berlabel "Lavender Langka". Warnanya tampak... *benar*. Tidak terlalu biru, tidak terlalu merah, ada semacam kedalaman puitis yang bisu. Harganya? "Tiga Senggolan Siku dan Sebungkus Sukro," kata Pak Herman tanpa mengalihkan pandangan dari teka-teki silang tentang Sinonim Sedih. Barnaby, yang kebetulan membawa sebungkus sukro sisa camilan semalam dan cukup ahli dalam menyenggol siku secara taktis saat berdesakan di angkot, segera melakukan transaksi. Spidol itu terasa sedikit hangat di tangannya, hampir seperti menggenggam seekor hamster yang gugup.
+
+## Eksperimen Saripati yang Serampangan
+
+Kembali di apartemennya yang penuh noda cat warna-warni (yang oleh pemilik apartemen disebut "deposit kerusakan permanen"), Barnaby tak sabar mencoba spidol barunya. Di atas secarik kertas putih bersih, dia menarik garis. Warnanya... sempurna! Persis seperti senja Provence yang dibisiki resep *crème brûlée*. Ada aura ketenangan halus yang memancar dari garis ungu itu.
+
+"Luar biasa!" seru Barnaby. Saking gembiranya, tangannya menyenggol pot tanaman lavendernya yang merana di ambang jendela. Ujung spidol secara tidak sengaja menyentuh daun layu tanaman itu. Anehnya, tanaman itu mendadak tegak, daunnya mengilap sehat, bahkan mengeluarkan aroma lavender yang semerbak, seolah baru saja disuntik semangat hidup oleh motivator tanaman paling antusias sedunia. Tapi spidolnya... spidolnya kini terasa sedikit... *lelah*. Dan ketika Barnaby mengendusnya, baunya bukan lagi tinta kimia, melainkan aroma samar ketenangan palsu dan kepasrahan eksistensial ringan.
+
+"Hmm," gumam Barnaby, naluri ilmuwan gilanya yang terpendam mulai berdenyut. Dia mengambil sepotong roti tawar sisa sarapan. *Zrett!* Dia menggoreskan spidol ungu itu di atasnya. Roti itu tidak berubah warna, tapi spidolnya kini memancarkan aura kehambaran yang pekat. Jika kehambaran punya rasa, mungkin rasanya seperti air putih suhu ruangan yang sudah didiamkan tiga hari.
+
+Selanjutnya, targetnya adalah Schrödinger, kucing oren gemuk kesayangannya yang sedang tidur pulas di atas tumpukan tagihan yang belum dibayar. Dengan hati-hati, Barnaby menyentuhkan ujung spidol ke bulu oranye lembut itu. Schrödinger menggeliat malas, menguap lebar, lalu kembali tidur dengan posisi yang lebih tidak ergonomis. Tapi spidolnya! Spidol itu kini terasa berat, memancarkan gelombang kemalasan akut yang membuat Barnaby seketika ingin berbaring di lantai dan merenungkan makna debu di bawah sofa.
+
+"Ini bukan spidol biasa," bisik Barnaby dengan mata terbelalak. "Ini... ini penyerap saripati!" Dia baru saja menemukan artefak yang bisa mengekstrak esensi fundamental dari apa pun yang disentuhnya. Potensi kekacauannya sungguh tak terbatas dan, sejujurnya, sangat menarik. Dia sudah membayangkan menyerap saripati keberuntungan dari tapal kuda tetangga, atau saripati kecerdasan dari kamus tebal (meskipun dia curiga itu hanya akan membuat spidolnya penuh kata-kata sulit dan definisi membosankan).
+
+## Kedatangan Birokrasi Spektrum
+
+Tepat ketika Barnaby sedang merenungkan apakah mungkin menyerap saripati "humor receh" dari acara lawak di televisi, bel pintunya berbunyi dengan nada mendesak yang biasanya hanya dimiliki oleh petugas penagih utang atau misionaris yang sangat gigih. Di depan pintu berdiri seorang wanita berpakaian seragam abu-abu kusam yang tampak menyerap semua cahaya dan keceriaan di lorong apartemen. Dia membawa map tebal dan ekspresi wajah yang menunjukkan bahwa senyum adalah konsep asing yang tidak tercakup dalam anggaran departemennya.
+
+"Barnaby Kleptomaniak Warna?" tanyanya dengan suara datar yang bisa membekukan kopi panas. "Saya Agnez Mozaik dari Biro Urusan Penyalahgunaan Spektrum Warna dan Esensi Tak Berwujud, Divisi Penanganan Anomali Saripati Tingkat Rendah hingga Menengah. Kami mendeteksi fluktuasi esensial minor di lokasi ini. Apakah Anda baru-baru ini berinteraksi dengan alat tulis yang menunjukkan properti penyerapan ontologis non-standar?"
+
+Barnaby hanya bisa melongo. "Err... maksud Anda spidol ungu saya?"
+
+Agnez menghela napas panjang, seolah kesabaran adalah sumber daya terbatas yang kuotanya hampir habis. "Spidol 'Spektra Prima', nomor seri artefak AX-7 Lambda-Ungu. Ya, yang itu. Menurut catatan kami—dan tolong tanda tangani Formulir Pengakuan Interaksi Artefak 3B rangkap tiga ini—spidol tersebut adalah prototipe gagal dari Proyek Saripati Universal abad ke-18. Tujuannya adalah menciptakan alat untuk mengekstrak esensi murni, tapi hasilnya tidak stabil. Spidol itu menyerap saripati secara acak dan cenderung bocor jika terlalu penuh atau terpapar emosi kuat."
+
+"Bocor?" tanya Barnaby, jantungnya berdebar lebih kencang dari mesin jahit yang kesurupan. Dia melirik spidol ungu yang tergeletak di meja. Spidol itu tampak sedikit menggembung dan berdenyut pelan.
+
+"Ya, bocor," sahut Agnez, mengeluarkan alat aneh yang tampak seperti persilangan antara termometer digital dan pengocok telur. "Dan saripati yang bocor bisa bercampur, menciptakan fenomena esensial gabungan yang... merepotkan. Menurut pembacaan awal saya, spidol Anda sekarang mengandung residu Ketenangan Tanaman Artifisial, Kehambaran Roti Tawar Generik, dan—oh, ini menarik—Kemalasan Felin Domestik Intensitas Tinggi."
+
+Tiba-tiba, Schrödinger melompat dari tumpukan tagihan. Matanya bersinar dengan ambisi yang tak pernah terlihat sebelumnya pada seekor kucing. Dia berjalan tegak dengan dua kaki belakangnya, merapikan kumisnya, dan mulai menyusun rencana bisnis untuk startup pengantar makanan ikan tuna berbasis langganan. Jelas, saripati kemalasannya telah sepenuhnya terserap oleh spidol itu.
+
+## Kekacauan Esensial dan Formulir Z-7b
+
+"Ini buruk," kata Agnez datar, mengamati Schrödinger yang sedang membuat *pitch deck* imajiner di udara. "Ketidakstabilan esensial meningkat. Spidolnya akan meledak secara metaforis, melepaskan gabungan saripati yang... yah, bayangkan sebuah ruangan yang terasa sangat hambar, sangat malas, namun juga dipenuhi ketenangan palsu yang mencekik. Tidak kondusif untuk produktivitas."
+
+Dan benar saja, spidol ungu itu mulai bergetar hebat. Udara di ruangan terasa semakin berat, hambar, dan membuat orang ingin tidur siang sambil merenungkan betapa sia-sianya mengelap debu. Barnaby merasa motivasinya untuk menemukan ungu lavender sempurna menguap, digantikan keinginan kuat untuk duduk diam dan tidak melakukan apa-apa, selamanya. Schrödinger, sebaliknya, tampak kebal, terlalu sibuk merancang logo perusahaannya ("Meow-Nificent Meals Inc.").
+
+"Prosedur Penahanan Darurat Saripati Delta!" seru Agnez, tiba-tiba bergerak dengan kecepatan mengejutkan. Dia mengeluarkan sesuatu yang tampak seperti jaring kupu-kupu berteknologi tinggi dan selembar formulir berwarna beige pucat yang sangat, sangat tebal. "Formulir Z-7b: Laporan Insiden Kebocoran Esensial dan Penyerapan Kembali!"
+
+Dengan gerakan lincah yang tak terduga dari seorang birokrat, Agnez mulai "menjaring" udara di sekitar spidol yang bocor, seolah menangkap partikel tak kasat mata. Setiap "tangkapan" dia arahkan ke Formulir Z-7b, yang anehnya tampak menyerap energi aneh itu. Spidol ungu perlahan berhenti bergetar dan kembali normal, meskipun warnanya kini tampak sedikit pudar. Udara di ruangan kembali terasa... biasa saja. Sedikit mengecewakan, sebenarnya.
+
+"Berhasil," kata Agnez, menyeka setitik keringat (atau mungkin hanya debu birokrasi) dari dahinya. Dia melipat Formulir Z-7b dengan hati-hati. Formulir itu kini terasa sangat berat dan memancarkan aura kebosanan dan kemalasan yang begitu kuat hingga bisa membuat filsuf paling bersemangat sekalipun mempertanyakan pilihan kariernya. "Formulir ini sekarang akan diarsipkan di Gudang Esensi Berisiko Rendah. Terima kasih atas kerja sama Anda, Tuan Kleptomaniak Warna. Mohon jangan berinteraksi dengan alat tulis ontologis lagi. Ini peringatan pertama Anda, tercatat dalam Formulir Pelanggaran Ringan 12-Gamma."
+
+Agnez Mozaik pergi secepat dia datang, meninggalkan Barnaby sendirian dengan apartemennya yang berantakan, seekor kucing yang kini menjadi CEO ambisius, dan spidol ungu yang kehilangan keajaibannya.
+
+Atau begitulah cerita yang suka Barnaby ceritakan. Kadang-kadang, ketika dia melamun sambil mencampur cat air (masih mencari ungu lavender sempurna itu), dia bertanya-tanya apakah Agnez benar-benar berhasil menyerap semua saripati ke dalam formulir itu. Atau mungkinkah sebagian kecil dari saripati kehambaran, kemalasan, dan ketenangan palsu itu masih tertinggal... mungkin menempel padanya? Dan spidol itu? Dia tidak pernah benar-benar yakin apakah spidol itu memang ajaib, atau hanya kebetulan berada di dekat artefak lain yang lebih kuat di toko Pak Herman. Mungkin Pak Herman sengaja menaruhnya di sana pada hari Selasa itu. Siapa yang tahu? Yang jelas, Schrödinger akhirnya menjual startupnya seharga tujuh digit (dalam bentuk mainan tikus catnip premium) dan pensiun dini di pangkuan Barnaby, kembali menjadi kucing malas seperti sedia kala. Mungkin saripati memang tidak permanen. Atau mungkin, ini semua hanya khayalan Barnaby yang lelah mencari warna ungu yang mustahil.
+
+---
+**Illustration:** "An absurd scene in a messy artist's apartment. A frantic man (Barnaby) gestures wildly. A stern-looking woman in a dull grey uniform (Agnez Mozaik) tries to catch invisible floating particles with a high-tech butterfly net, directing them towards a ridiculously thick, beige-colored form (Formulir Z-7b). An orange cat (Schrödinger) wearing an imaginary tiny suit stands on its hind legs, confidently giving a business presentation to the empty air. A purple marker lies on a table, looking slightly deflated. The overall style is comical, slightly chaotic, with a touch of bureaucratic absurdity."

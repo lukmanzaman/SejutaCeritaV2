@@ -1,0 +1,108 @@
+# Pergulatan Persentase Harian Vultur Validasikus
+
+Di jantung Republik Gastronomika Gantung, sebuah negara-kota yang namanya lebih membangkitkan citra hidangan penutup yang rumit daripada entitas geopolitik, kehidupan berputar bukan di sekitar politik, ekonomi, atau bahkan cuaca (yang biasanya diabaikan kecuali jika mengandung potensi nutrisi tak terduga), melainkan di sekitar Angka Harian yang Direkomendasikan (AHdD) dan tabel komposisi gizi. Setiap permukaan datar yang cukup besar untuk menampung teks – mulai dari bungkus permen karet rasa nostalgia hingga batu bata trotoar – diwajibkan oleh hukum untuk menampilkan daftar lengkap kandungan kalori, lemak (jenuh, tak jenuh, dan jenis yang masih dalam perdebatan filosofis), karbohidrat (kompleks, sederhana, dan yang membingungkan secara geometris), protein (hewani, nabati, dan hipotetis), serta setidaknya dua puluh tujuh mikronutrien lainnya, termasuk beberapa yang keberadaannya masih diperdebatkan oleh ahli kimia paling bergengsi sekalipun.
+
+## Republik dan Obsesinya yang Renyah
+
+Kehidupan di Republik Gastronomika Gantung adalah sebuah simfoni perhitungan persentase dan perdebatan sengit tentang apakah kandungan serat dalam selembar tisu toilet bekas (yang secara teknis tidak dimaksudkan untuk dikonsumsi, tetapi tetap wajib berlabel "Sumber Serat yang Meragukan") benar-benar dapat membantu pencernaan atau hanya menambah beban administrasi Departemen Verifikasi Kandungan dan Penjaminan Persentase Harian (DeVKanPenPerHar). Warga negaranya, yang dikenal sebagai Gastronomikan, memulai hari mereka bukan dengan kopi, tetapi dengan analisis komparatif label sereal sarapan, membandingkan kandungan Riboflavin per porsi dengan standar terbaru yang dikeluarkan oleh Komite Tertinggi Metabolisme.
+
+Klem Fandango adalah roda penggerak kecil namun berkilap dalam mesin birokrasi nutrisi ini. Pangkat resminya adalah "Analis Lapangan Tingkat Tiga untuk Inkonsistensi Makronutrien Minor", sebuah jabatan yang terdengar jauh lebih penting daripada tugasnya sehari-hari, yang sebagian besar melibatkan pengukuran diameter lubang pada donat untuk memastikan klaim "Rendah Lemak Sentral" akurat secara geometris, atau menyelidiki laporan tentang roti gandum utuh yang labelnya mengklaim "Mengandung Partikel Kebenaran Parsial (≤0.01%)". Klem menjalani hidupnya dengan kepasrahan yang tenang, menerima keanehan dunianya sebagai sesuatu yang normal, seperti orang lain menerima gravitasi atau antrian panjang di kantor pos. Baginya, dunia tanpa label gizi pada awan kumulonimbus ("Potensi Kandungan Air: Tinggi; Kandungan Optimisme: Bervariasi") adalah konsep yang sulit dibayangkan dan terus terang, sedikit mengerikan.
+
+Hari itu dimulai seperti biasa: Klem sedang mengkalibrasi "Densometer Gluten"-nya di kantor DeVKanPenPerHar Sektor 7G, sebuah bangunan yang arsitekturnya tampaknya terinspirasi oleh diagram struktur molekul fruktosa yang terlalu rumit. Udara dipenuhi aroma samar disinfektan beraroma brokoli dan dengungan rendah dari mesin-mesin yang menganalisis kandungan vitamin D dalam debu jendela. Tiba-tiba, interkom di mejanya berderak hidup dengan suara serak Direktur Jenderal Pripot Pangan, seorang pria yang tampaknya berkomunikasi secara eksklusif melalui akronim dan referensi ke sub-ayat peraturan pangan yang paling kabur.
+
+"Fandango! SBP-VG-001! Segera! Rapat Darurat Komite Penanganan Anomali Aviari Nutritif! Bawa Formulir 7-Omega-Bis!" Suara itu menghilang dalam letupan statis yang terdengar mencurigakan seperti gelembung dalam minuman bersoda rasa "Kemungkinan Hujan Kemarin Sore".
+
+Klem menghela napas. SBP-VG-001 berarti "Situasi Burung Pemakan Bangkai - Validasi Gizi - Prioritas Satu". Ini aneh. Burung pemakan bangkai biasanya tidak masuk dalam yurisdiksi DeVKanPenPerHar, kecuali mungkin jika mereka mencoba memakan arsip formulir kedaluwarsa yang kaya akan serat selulosa. Dan Formulir 7-Omega-Bis adalah mimpi buruk birokrasi, membutuhkan tanda tangan silang dalam tinta yang warnanya hanya bisa dilihat di bawah cahaya bulan purnama ungu. Ini pasti serius. Atau hanya Selasa biasa di DeVKanPenPerHar.
+
+## Kedatangan Sang Kritikus Bersayap
+
+Anomali Aviari Nutritif yang dimaksud ternyata adalah seekor burung. Tapi bukan sembarang burung. Ia adalah spesimen yang sangat besar, dengan bulu hitam legam yang tampak menyerap cahaya dan kepala botak kemerahan yang memberinya ekspresi perenungan filosofis yang permanen. Penduduk setempat, dengan kecenderungan mereka untuk menamai segala sesuatu berdasarkan fungsi yang dirasakan, telah menjulukinya "Vultur Validasikus Nutritia" – Burung Nazar Pemeriksa Gizi.
+
+Vultur Validasikus ini pertama kali terlihat beberapa minggu sebelumnya, bertengger bukan di bangkai hewan malang seperti leluhurnya yang lebih konvensional, melainkan di atas tumpukan sampah organik di belakang pabrik Keripik Kentang Rasa Debu Ambigu. Yang membuatnya aneh bukanlah kehadirannya – sampah tetaplah sampah – tetapi perilakunya. Alih-alih mematuk sisa makanan, burung itu terlihat dengan cermat *memeriksa* label gizi pada bungkus-bungkus kosong dengan paruhnya yang besar. Ia akan memiringkan kepalanya, menatap tajam pada daftar bahan dan persentase AHdD, kadang-kadang mengeluarkan suara serak rendah yang terdengar seperti kritik pedas dalam bahasa yang tidak dikenal.
+
+Beberapa saksi mata melaporkan melihat burung itu menggunakan cakarnya untuk "menggaruk" atau "mengkoreksi" angka-angka pada label tertentu sebelum terbang dengan ekspresi yang bisa diartikan sebagai kepuasan atau kejijikan mendalam. Seorang wanita tua yang terhormat, Nyonya Glukosa Grendel, bersumpah melihat Vultur Validasikus mencoba menempelkan label gizi buatannya sendiri (ditulis dengan arang pada selembar daun layu) ke sisi sebuah mobil van pengantar susu yang diparkir sembarangan. Label itu, menurut Nyonya Grendel, memperingatkan tentang "Kandungan Ironi Situasional yang Berlebihan".
+
+Perilaku ini, tentu saja, menyebabkan kegemparan kecil di Republik Gastronomika Gantung. Bukan karena ada burung besar berkeliaran – itu biasa saja – tetapi karena ada entitas non-manusia yang tampaknya memiliki *pendapat* tentang akurasi label gizi. Ini adalah pelanggaran protokol yang belum pernah terjadi sebelumnya. Bagaimana jika burung ini tidak setuju dengan standar DeVKanPenPerHar? Bagaimana jika ia mulai mengeluarkan sertifikasi nutrisi alternatif? Kekacauan macam apa yang akan terjadi pada pasar sereal sarapan?
+
+Di antara laporan-laporan awal, ada satu detail yang tampak tidak signifikan saat itu, yang dicatat oleh seorang petugas kebersihan jalan yang agak puitis. Petugas itu memperhatikan bahwa burung tersebut tampaknya sangat tertarik pada label produk yang mencantumkan "Jumlah per porsi: Bervariasi Tergantung Keadaan Kuantum Lokal". Detail ini, seperti remah roti yang terlupakan di sudut dapur kosmik, akan segera menjadi sangat penting.
+
+## Klem Fandango Mengambil Kasus (dan Formulir 7-Omega-Bis)
+
+Di ruang rapat Komite Penanganan Anomali Aviari Nutritif, suasananya tegang. Udara terasa kental dengan aroma kekhawatiran birokratis dan sisa-sisa bau samar roti panggang gandum hitam fortifikasi ekstra yang dibakar seseorang pagi itu. Direktur Jenderal Pripot Pangan duduk di ujung meja, dikelilingi tumpukan formulir yang menggunung seperti pegunungan Alpen versi kertas.
+
+"Fandango," kata Pripot Pangan, tanpa basa-basi. "Anda tahu SBP-VG-001?"
+
+"Secara garis besar, Pak Direktur Jenderal," jawab Klem, memegang erat Formulir 7-Omega-Bis yang terasa dingin dan mengancam di tangannya.
+
+"Bagus. Situasinya tidak dapat dipertahankan. Entitas aviary non-regulasi ini, selanjutnya disebut 'Subjek V', telah menunjukkan perilaku yang tidak sesuai dengan Peraturan Pangan Pasal 1138, Sub-ayat Gamma-9 tentang Otoritas Pelabelan Eksklusif. Ia mempertanyakan integritas data kita!" Pripot Pangan membanting telapak tangannya ke atas meja, menyebabkan tumpukan formulir bergoyang berbahaya. "Bayangkan implikasinya, Fandango! Anarki nutrisi! Konsumen bingung! Penurunan indeks kepuasan serat larut!"
+
+"Jadi... apa yang harus saya lakukan, Pak?" tanya Klem, sedikit bingung mengapa seekor burung bisa menyebabkan krisis sebesar ini.
+
+"Investigasi! Observasi! Dokumentasi! Isi Formulir 7-Omega-Bis ini dengan temuan Anda. Cari tahu motif Subjek V. Apakah ia agen dari Industri Pemanis Alternatif? Mata-mata dari Republik Kalori Terbatas di seberang lautan? Atau... sesuatu yang lain?" Ada nada hampir takut dalam suara Pripot Pangan saat mengucapkan kata terakhir itu. "Prioritas utama: tentukan apakah klaim nutrisi implisitnya valid secara metodologis. Dan jika tidak, keluarkan Peringatan Ketidakpatuhan Resmi – formulir biru muda, bukan yang nila."
+
+Klem mengangguk perlahan. Misinya jelas, meskipun absurditasnya terasa semakin pekat. Ia harus menginvestigasi seekor burung pemakan bangkai yang terobsesi dengan label gizi dan melaporkan temuannya menggunakan formulir yang membutuhkan tinta sinar bulan ungu. Ini akan menjadi minggu yang panjang.
+
+## Observasi Burung dan Label yang Lebih Aneh dari Fiksi
+
+Klem memulai penyelidikannya dengan pendekatan metodis yang telah diasahnya selama bertahun-tahun memeriksa kebulatan roti bagel. Dia menghabiskan beberapa hari berikutnya menguntit Vultur Validasikus dari jarak yang aman, bersembunyi di balik tempat sampah daur ulang yang terlalu bersemangat dan berpura-pura membaca label gizi pada tiang lampu ("Kandungan Seng: Memadai; Potensi Penerangan Jalan: Tergantung Listrik").
+
+Pengamatan Klem mengkonfirmasi laporan awal, tetapi juga mengungkapkan keanehan baru. Burung itu tampaknya memiliki standar yang sangat tinggi. Ia akan mengabaikan tumpukan bungkus keripik kentang standar, tetapi menghabiskan waktu berjam-jam merenungkan label pada sekotak "Biskuit Filosofis Rasa Hampa" atau botol kosong "Air Mineral dari Sumber yang Mungkin Pernah Dilewati Ikan Legendaris".
+
+Suatu sore, Klem menyaksikan pemandangan yang benar-benar membingungkan. Vultur Validasikus menemukan sebuah kaleng bekas cat tembok berwarna krem pucat. Tentu saja, kaleng itu memiliki label gizi – di Republik Gastronomika Gantung, hampir tidak mungkin menemukan objek buatan manusia tanpanya. Label itu menyatakan: "Komposisi per 100ml: Pigmen Anorganik 25g, Pengikat Akrilik 30g, Air Deionisasi 40ml, Penyesalan Estetika Ringan 5g (2% AHdD)". Burung itu menatap label itu lama, lalu dengan hati-hati menggunakan paruhnya untuk mencoret bagian "Penyesalan Estetika Ringan" dan menggantinya dengan cakaran yang samar-samar terlihat seperti simbol tak terhingga. Kemudian, ia terbang menjauh, meninggalkan Klem dengan lebih banyak pertanyaan daripada jawaban.
+
+Klem mulai mencatat pola. Burung itu tampaknya paling tertarik pada label yang mengandung ambiguitas, pernyataan filosofis, atau klaim yang secara inheren tidak dapat diverifikasi. Label seperti "Mengandung Jejak Kemungkinan Tak Terbatas" atau "Energi: Cukup untuk Menjalani Hari Selasa Rata-rata" tampaknya sangat menarik perhatiannya. Dan dia ingat detail dari laporan petugas kebersihan: ketertarikan pada label yang menyebutkan "Keadaan Kuantum Lokal". Detail itu mulai terasa kurang acak.
+
+Selama pengawasannya, Klem bertemu dengan beberapa karakter lokal yang sama eksentriknya dengan situasi itu sendiri. Ada Profesor Quentin Quibble, seorang ahli semiotika makanan yang percaya burung itu sedang mencoba mengkomunikasikan resep pai apel universal melalui koreksi labelnya. Ada juga kelompok aktivis radikal "Pembebasan Serat" yang mencoba merekrut burung itu sebagai maskot mereka. Klem menolak tawaran mereka dengan sopan, menjelaskan bahwa ia sedang dalam tugas resmi DeVKanPenPerHar dan tidak bisa terlibat dalam politik serat.
+
+## Teori Konspirasi Nutrisi dan Pengalihan Perhatian Massal
+
+Sementara Klem mencoba memahami logika (atau ketiadaannya) di balik tindakan Vultur Validasikus, Republik Gastronomika Gantung dilanda demam teori konspirasi. Surat kabar lokal, "The Daily Digest" (yang halaman depannya selalu menampilkan grafik pai kandungan vitamin terbaru), penuh dengan spekulasi liar.
+
+Beberapa percaya burung itu adalah prototipe rahasia dari DeVKanPenPerHar sendiri – "Auditor Gizi Otonom" yang dirancang untuk menjaga kejujuran produsen. Yang lain mengklaim ia adalah alien dari planet yang seluruhnya terbuat dari tahu, dikirim untuk menilai kelayakan Bumi sebagai sumber protein nabati baru. Ada juga teori populer bahwa burung itu adalah reinkarnasi dari koki legendaris, Chef Antoine Fibre, yang menghilang secara misterius setelah mencoba membuat soufflé dari udara tipis dan harapan baik.
+
+Pemerintah, dalam upaya untuk menenangkan publik (dan mengalihkan perhatian dari fakta bahwa mereka sama bingungnya dengan orang lain), meluncurkan "Kampanye Kesadaran Akurasi Label Nasional". Poster-poster muncul di seluruh kota menampilkan slogan-slogan seperti "Label Anda, Tanggung Jawab Anda!" dan "Jangan Biarkan Burung Nazar Meragukan Asupan Kalium Anda!". Perdebatan publik bergeser dari *mengapa* burung itu melakukan apa yang dilakukannya, menjadi *apakah* koreksi burung itu terhadap kandungan natrium pada acar mentimun fermentasi ganda itu benar secara teknis. Perhatian semua orang terfokus pada detail kecil ini, perdebatan sengit tentang persentase dan metodologi pengukuran, sementara pertanyaan yang lebih besar – tentang sifat burung itu sendiri – melayang tak terjawab di atas kepala mereka. Klem merasa seperti satu-satunya orang yang menyadari bahwa mereka semua mungkin kehilangan inti persoalan yang sebenarnya.
+
+## Percakapan (Semacamnya) di Tempat Sampah Analitis
+
+Merasa frustrasi dengan kurangnya kemajuan dan tekanan dari Direktur Jenderal Pripot Pangan (yang sekarang mengirim memo harian yang ditulis seluruhnya dalam kode batang), Klem memutuskan untuk mengambil pendekatan yang lebih langsung. Dia tahu itu konyol, mungkin melanggar selusin peraturan DeVKanPenPerHar, tapi dia akan mencoba "berkomunikasi" dengan Vultur Validasikus.
+
+Dia menemukan burung itu di tempat favoritnya: tumpukan sampah di belakang pabrik Keripik Kentang Rasa Debu Ambigu. Kali ini, Klem tidak bersembunyi. Dia berjalan perlahan, memegang sebungkus keripik kentang tersebut sebagai semacam persembahan damai (atau mungkin subjek diskusi).
+
+"Permisi," kata Klem, merasa sangat bodoh. "Tuan... Vultur? Atau Nyonya? Saya Klem Fandango dari DeVKanPenPerHar."
+
+Burung itu mengangkat kepalanya dari label sekaleng "Sarden dalam Saus Ketidakpastian" dan menatap Klem dengan mata hitamnya yang tajam. Tidak ada permusuhan, hanya keingintahuan yang tenang.
+
+"Saya... eh... saya perhatikan Anda sangat tertarik pada label gizi," lanjut Klem, mengangkat bungkus keripik. "Khususnya yang ini. Rasa Debu Ambigu. Labelnya menyatakan 'Komposisi per porsi: Debu (sumber tidak ditentukan) 7g, Ambiguinitas (murni) 3g, Garam Lautan yang Mungkin Pernah Melihat Kapal Karam 0.5g'. Apakah... apakah ini akurat menurut Anda?"
+
+Vultur Validasikus memiringkan kepalanya. Lalu, ia melakukan sesuatu yang tak terduga. Ia melangkah maju, mengambil bungkus keripik dari tangan Klem dengan paruhnya yang lembut namun kuat, meletakkannya di tanah, dan dengan hati-hati menggunakan cakarnya untuk menggaruk bagian "Ambiguinitas (murni) 3g". Kemudian, ia menatap Klem lagi, seolah menunggu tanggapan.
+
+Klem menatap label yang terkoreksi. Cakaran itu tidak menghapus kata-kata itu, tetapi menambahkan sesuatu di sebelahnya – serangkaian goresan kecil yang rumit. Klem mencondongkan tubuh lebih dekat. Goresan itu... mereka tampak seperti... persamaan? Sesuatu yang melibatkan simbol-simbol yang belum pernah ia lihat sebelumnya, tetapi samar-samar mengingatkannya pada diagram mekanika kuantum yang pernah dilihatnya di museum sains (yang, tentu saja, memiliki label gizi yang mengklaim "Kandungan Pengetahuan: Tinggi; Risiko Sakit Kepala Ringan: 15% AHdD").
+
+Dan kemudian dia melihatnya. Di antara simbol-simbol aneh itu, ada referensi yang jelas ke konsep "Keadaan Kuantum Lokal". Detail yang dicatat oleh petugas kebersihan itu. Detail yang selama ini diabaikannya.
+
+## Kebenaran yang Sulit Ditelan (Secara Metaforis dan Nutrisional)
+
+Saat itulah Klem mulai mengerti, meskipun pemahaman itu datang dalam gelombang pusing yang mirip dengan efek samping mengkonsumsi terlalu banyak minuman bersoda rasa "Kemungkinan Hujan Kemarin Sore". Burung ini bukan sekadar pengamat, pengkritik, atau bahkan auditor. Ia beroperasi pada tingkat pemahaman yang sama sekali berbeda.
+
+Vultur Validasikus Nutritia tidak peduli dengan kalori atau vitamin dalam pengertian konvensional. Ia tertarik pada *inkonsistensi fundamental* dalam cara manusia mencoba mengukur dan melabeli realitas itu sendiri. Label-label absurd di Republik Gastronomika Gantung – yang mencoba mengukur ambiguitas, penyesalan, atau kemungkinan kuantum – adalah titik masuknya. Burung itu tidak mengoreksi angka; ia mengomentari *ketidakmungkinan* dari pengukuran semacam itu dalam kerangka fisika (atau metafisika) yang lebih luas.
+
+"Keadaan Kuantum Lokal"... burung itu tampaknya terganggu oleh bagaimana label mengabaikan sifat probabilistik realitas pada tingkat fundamental. Bagaimana bisa kandungan "Ambiguinitas" menjadi 3g yang pasti jika sifat ambiguitas itu sendiri tidak pasti? Bagaimana bisa "Penyesalan Estetika Ringan" memiliki nilai AHdD tetap jika pengalaman penyesalan itu subjektif dan berfluktuasi?
+
+Burung itu bukan pemakan bangkai biasa. Ia adalah pemakan *inkonsistensi konseptual*. Ia adalah auditor metafisika yang kebetulan berwujud burung nazar besar. Mungkin ia berasal dari dimensi lain di mana hukum fisika lebih jujur tentang ketidakpastian mereka. Mungkin ia hanyalah produk evolusi lokal yang sangat, sangat aneh di lingkungan yang terobsesi dengan pelabelan segalanya. Klem tidak tahu pasti, dan mungkin tidak akan pernah tahu.
+
+Dia melihat tumpukan sampah di sekitar mereka. Bukan lagi sekadar sampah, tapi tumpukan tesis filosofis yang ditolak, argumen ontologis yang gagal, semuanya ditandai dengan kritik pedas dari seekor burung.
+
+## Resolusi Absurd dan Laporan Akhir yang Membingungkan
+
+Kembali ke kantor DeVKanPenPerHar, Klem Fandango menghadapi tantangan terbesarnya: mengisi Formulir 7-Omega-Bis. Bagaimana cara menjelaskan temuannya? "Subjek V teridentifikasi sebagai entitas aviary (kemungkinan trans-dimensional) yang terlibat dalam kritik epistemologis terhadap standar pelabelan nutrisi dan metafisika Republik, dengan fokus khusus pada kegagalan untuk memperhitungkan prinsip ketidakpastian Heisenberg dalam klaim kandungan ambiguitas"? Dia ragu ada kolom untuk itu. Dan dia pasti tidak punya tinta sinar bulan ungu.
+
+Setelah berjam-jam menatap formulir kosong, Klem mengambil pendekatan yang berbeda. Dia menulis laporan yang sangat teknis, penuh jargon birokrasi, yang pada dasarnya mengatakan bahwa Subjek V menunjukkan "pola perilaku yang konsisten dengan evaluasi independen terhadap parameter validitas kuantitatif dan kualitatif label tertentu, terutama yang berkaitan dengan metrik non-standar". Dia melampirkan beberapa contoh "koreksi" burung itu (difoto dengan hati-hati), dan merekomendasikan "studi lebih lanjut oleh komite interdisipliner yang melibatkan ahli fisika teoritis, filsuf bahasa, dan mungkin seorang ahli burung yang sangat berpikiran terbuka".
+
+Anehnya, laporan itu diterima. Mungkin karena tidak ada yang benar-benar memahaminya, atau mungkin karena terlalu banyak pekerjaan untuk mencoba memahaminya. Direktur Jenderal Pripot Pangan, setelah memindai laporan itu (dan mungkin hanya membaca akronimnya), menyatakan kasus SBP-VG-001 "ditutup sementara sambil menunggu pembentukan Sub-Komite Analisis Implikasi Kuantum pada Pelabelan Makanan Ringan".
+
+Vultur Validasikus Nutritia tetap menjadi pemandangan biasa di Republik Gastronomika Gantung. Ia terus memeriksa label, mencoret-coret klaim yang terlalu pasti, dan meninggalkan teka-teki metafisik di tempat sampah. Warga Gastronomikan, setelah kehebohan awal mereda, sebagian besar kembali ke obsesi mereka sendiri, sesekali melirik burung itu dengan campuran kebingungan dan rasa hormat yang aneh. Beberapa bahkan mulai melihat koreksi burung itu sebagai semacam segel persetujuan alternatif – "Disetujui oleh Nazar Kuantum".
+
+Klem Fandango? Dia tidak dipromosikan, tetapi juga tidak dimutasi ke departemen pelabelan awan. Dia kembali ke tugasnya memeriksa diameter lubang donat, tetapi sekarang dengan perspektif baru yang aneh. Kadang-kadang, ketika dia melihat label yang sangat absurd – seperti pada sekaleng "Sup Alfabet dengan Huruf Vokal yang Diragukan Secara Fonetis" – dia akan tersenyum kecil, bertanya-tanya apa pendapat Vultur Validasikus tentang hal itu. Dan dia mulai membawa spidol permanen kecil, kalau-kalau dia melihat inkonsistensi kuantum yang sangat mencolok yang perlu diperbaiki. Bagaimanapun, menjaga integritas nutrisi – atau setidaknya integritas konseptual – adalah pekerjaan penuh waktu di Republik Gastronomika Gantung.
+
+---
+**Illustration:** "A large, slightly philosophical-looking vulture (Vultur Validasikus Nutritia) with a bald reddish head, skeptically examining the nutrition facts label on a discarded bag of 'Ambiguous Dust Flavored Potato Chips'. A nervous-looking bureaucrat in a slightly-too-tight uniform (Klem Fandango) is hesitantly holding the chip bag out towards the vulture amidst a colorful pile of trash featuring other absurdly labeled packages (e.g., 'Canned Uncertainty Sauce', 'Philosophical Biscuit Wrappers'). The setting is an alleyway in a bizarrely clean yet cluttered city (Republik Gastronomika Gantung). Whimsical, slightly surreal, detailed."

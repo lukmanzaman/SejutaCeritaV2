@@ -1,0 +1,100 @@
+# Kisah Pedas Di Padang Lalang Sukagaru
+
+## Monotoni Arsip dan Ambisi Berapi-api
+
+Di kota kecil Sukagaru, sebuah tempat yang namanya terdengar seperti harapan yang sedikit dipaksakan, waktu berjalan dengan kecepatan yang berbeda. Bagi sebagian besar penduduknya, waktu merayap seperti siput yang kekenyangan daun selada. Namun, bagi Gumilang Prahara, seorang staf rendahan di bagian arsip Balai Desa Sukagaru, waktu terasa seperti genangan air di musim kemarau – datar, keruh, dan tak bergerak. Pekerjaan sehari-harinya melibatkan pergulatan epik melawan debu, map-map kertas berwarna krem kusam yang mengancam akan menelannya hidup-hidup, dan sistem pengarsipan yang dirancang oleh seseorang yang tampaknya percaya bahwa alfabet memiliki 37 huruf acak dan urutan kronologis adalah konsep borjuis yang harus diberantas.
+
+Namun, di balik fasad pegawai negeri sipil yang pasrah pada nasib dan tumpukan dokumen perizinan pembangunan kandang ayam, bersemayam sebuah ambisi rahasia yang membara sepanas cabai terpedas di kolong langit. Gumilang Prahara bercita-cita menciptakan Sambal Terpedas Semesta. Bukan sembarang pedas, tapi jenis pedas yang, menurut teorinya yang belum teruji, mampu "membuka keran dimensi keenam indera perasa" atau setidaknya membuat orang lupa sejenak pada cicilan panci terbaru mereka. Obsesinya ini ironis, mengingat Gumilang memiliki alergi parah terhadap serbuk sari ilalang, tanaman yang tumbuh subur dan liar menutupi hampir separuh wilayah Sukagaru, memberinya reputasi sebagai "Kota Seribu Hidung Tersumbat". Setiap kali musim ilalang berbunga, Gumilang akan berubah menjadi mesin bersin berjalan yang mampu menghasilkan desibel setara konser rock skala kecil.
+
+Sementara Gumilang berjibaku dengan arsip dan resep sambal eksperimentalnya (yang pernah melibatkan acar timun basi dan serbuk bata merah, sebuah ide yang dia sesali hingga kini), di sudut lain Sukagaru, seorang jurnalis muda bernama Bening Embun Pagi sedang mengendus-endus berita. Bening bekerja untuk "Kabar Sukagaru Terkini Sekali", sebuah surat kabar dengan oplah yang, pada hari baik, bisa mencapai dua digit, termasuk salinan yang dibeli ibunya sendiri. Bening memiliki ambisi sebesar galaksi Bima Sakti dan keyakinan bahwa di balik ketenangan semu Sukagaru, tersembunyi sebuah konspirasi besar. Dan target utamanya saat ini adalah Kompetisi Sambal Terpedas Semesta tahunan dan juaranya yang tak terkalahkan selama lima tahun terakhir: Mbah Juminten yang misterius. Bening punya kebiasaan aneh mengunyah batang ilalang kering saat berpikir keras, yang seringkali membuatnya terlihat seperti sedang merenungkan makna hidup sambil menyantap sapu lidi.
+
+## Sang Lurah, Kepiknya, dan Peraturan Absurd
+
+Mengawasi seluruh kekacauan terorganisir ini adalah Pak Lurah Kumandang Gempita. Sosoknya eksentrik, selalu tampil dengan topi fedora miring yang menantang gravitasi dan kacamata hitam legam, bahkan saat memimpin rapat evaluasi anggaran penerangan jalan di ruang balai desa yang remang-remang. Pak Lurah memiliki obsesi untuk menjadikan Sukagaru, khususnya Kompetisi Sambal-nya, terkenal seantero negeri, kalau perlu seantero tata surya. Caranya? Dengan mengeluarkan peraturan-peraturan yang semakin lama semakin membingungkan dan, terus terang saja, sedikit gila.
+
+Tahun ini, misalnya, peraturan baru mengharuskan setiap peserta kompetisi sambal untuk menyerahkan sampel darah, sidik jari, dan riwayat kesehatan gigi tiga generasi ke belakang. "Ini demi keamanan dan standarisasi rasa, tentu saja!" serunya dalam rapat desa, sambil mengelus-elus hewan peliharaan kesayangannya yang selalu bertengger di bahunya: seekor kepik raksasa bernama Reginald. Reginald, dengan cangkangnya yang berkilauan seperti mobil baru dipoles, tampak mengangguk setuju, atau mungkin hanya sedang meregangkan lehernya. Tak ada yang tahu pasti, tapi banyak warga Sukagaru bersumpah bahwa Reginald terkadang terlihat seperti sedang mencatat notulen rapat dengan antena mungilnya.
+
+Kompetisi Sambal Terpedas Semesta adalah acara puncak tahunan Sukagaru. Legenda mengatakan bahwa sambal pemenang, terutama racikan Mbah Juminten, tidak hanya pedas, tapi juga memiliki efek samping yang aneh. Ada yang mengaku bisa melihat warna musik setelah mencicipinya, ada yang tiba-tiba fasih berbahasa Isyarat Internasional, dan ada pula yang sekadar merasa perlu untuk berlari keliling alun-alun sambil meneriakkan nama-nama sayuran. Mbah Juminten sendiri adalah sosok enigma. Tinggal sendirian di sebuah gubuk reyot di tengah padang ilalang terluas, dia jarang terlihat di depan umum kecuali saat kompetisi. Rahasia sambalnya dijaga seketat brankas bank Swiss, meskipun rumor beredar bahwa dia menggunakan varietas ilalang langka yang hanya tumbuh di pekarangannya, yang oleh penduduk setempat dijuluki "Ilalang Api" karena warnanya yang kemerahan saat senja. Mbah Juminten juga selalu terlihat membawa termos berwarna ungu kusam ke mana-mana, isi cairan di dalamnya menjadi bahan spekulasi tak berujung di warung kopi lokal.
+
+## Perburuan Resep dan Ilalang Berkilauan
+
+Gumilang Prahara, di tengah bersin-bersin hebat akibat serbuk sari ilalang yang mulai beterbangan ditiup angin musim, semakin putus asa mencari resep sambal pamungkas. Eksperimen terakhirnya melibatkan cabai Carolina Reaper, saus ikan fermentasi berusia ambigu, dan sejumput debu yang dia keruk dari bawah sofa ruang tamu (dia beralasan, "Debu 'kan mengandung sejarah rumah tangga, pasti menambah kedalaman rasa!"). Hasilnya adalah pasta berwarna coklat kehijauan yang berbau seperti kaus kaki basah yang dilupakan di dasar tas olahraga selama sebulan. Dia memutuskan untuk menyimpannya sebagai "opsi terakhir yang sangat darurat". Alerginya menjadi penghalang besar. Setiap kali dia mencoba mendekati padang ilalang untuk mencari inspirasi—atau mungkin mencuri sebatang Ilalang Api legendaris—hidungnya akan bereaksi seolah-olah baru saja diserang sepasukan lebah pemarah, diikuti dengan rentetan bersin yang mampu menggoyangkan pot bunga di jendela tetangga.
+
+Sementara itu, Bening Embun Pagi, dengan sebatang ilalang kering tergigit di sudut bibirnya, memulai investigasi jurnalistiknya. Mencoba mewawancarai Mbah Juminten terbukti lebih sulit daripada mencoba mengajari kucing bermain catur. Upaya pertamanya digagalkan karena Mbah Juminten sedang "sibuk berdiskusi filsafat eksistensial dengan Reginald". Upaya kedua gagal karena Mbah Juminten sedang "melakukan kalibrasi ulang kompas moralnya". Bening, tak kenal menyerah, memutuskan untuk mengamati rumah Mbah Juminten dari kejauhan, bersembunyi di balik rumpun ilalang yang (syukurlah) tidak membuatnya bersin seperti Gumilang.
+
+Pada suatu malam tanpa bulan, Bening melihat sesuatu yang aneh. Beberapa batang ilalang di sekitar pekarangan Mbah Juminten tampak memancarkan cahaya hijau redup yang berdenyut lembut. Ini bukan Ilalang Api yang kemerahan seperti dalam legenda. Ini sesuatu yang lain, sesuatu yang... aneh. "Aha!" gumam Bening, nyaris menelan batang ilalangnya karena terlalu bersemangat. "Ilalang rekayasa genetika! Atau mungkin... ilalang alien?" Hipotesisnya mulai berkembang liar. Mungkinkah Mbah Juminten adalah seorang ilmuwan gila? Atau agen rahasia dari peradaban luar angkasa yang menggunakan sambal sebagai kedok? Penemuan ini mengubah segalanya. Fokusnya bergeser dari sekadar resep rahasia menjadi kemungkinan adanya teknologi canggih atau bahkan makhluk luar bumi di Sukagaru.
+
+Di Balai Desa, Pak Lurah Kumandang Gempita semakin aneh. Dia mengeluarkan memo internal yang mewajibkan semua pegawai (termasuk Gumilang) untuk memakai topi aluminium foil saat menangani dokumen yang berkaitan dengan kompetisi sambal, "untuk mencegah pencurian ide melalui telepati". Dia juga terlihat sering mondar-mandir di malam hari di sekitar batas padang ilalang dekat rumah Mbah Juminten, seolah sedang melakukan patroli, dengan Reginald di bahunya yang tampak waspada.
+
+## Insiden Pasar dan Proyek Terlupakan
+
+Kabar tentang keajaiban sambal Sukagaru semakin santer setelah insiden kecil di pasar mingguan. Seorang turis asal kota besar, setelah dengan gagah berani mencoba sampel sambal level "Naga Mengamuk" dari salah satu pedagang lokal, tiba-tiba berteriak bahwa dia bisa melihat masa depan. Kerumunan terkesiap. Namun, kegemparan itu mereda ketika disadari bahwa "masa depan" yang dilihatnya hanyalah tayangan iklan pasta gigi di layar televisi toko elektronik di seberang jalan. Meskipun begitu, rumor tetap menyebar seperti api di padang ilalang kering, semakin menambah aura mistis kompetisi yang akan datang.
+
+Bening, merasa penemuannya tentang ilalang berkilauan belum cukup kuat, memutuskan untuk menggali lebih dalam. Dia menyelinap ke ruang arsip Balai Desa pada malam hari, berharap menemukan petunjuk di antara tumpukan dokumen yang diabaikan Gumilang. Dan dia menemukannya. Terselip di antara bundel proposal pembangunan jembatan gantung yang tak pernah terwujud dan laporan sensus populasi ayam kampung tahun 1987, ada sebuah map tipis berlabel "Proyek Ilalang Berpendar - DIHENTIKAN".
+
+Isinya cukup mengejutkan. Catatan-catatan rapat yang sudah menguning menyebutkan sebuah proyek eksperimental rahasia yang didanai oleh sumber anonim beberapa tahun lalu, bertujuan untuk menciptakan ilalang yang bisa menyala dalam gelap sebagai alternatif penerangan jalan ramah lingkungan. Proyek itu dihentikan secara tiba-tiba karena "efek samping tak terduga pada fauna lokal, terutama pada spesies *Coccinellidae* (kepik), yang menunjukkan peningkatan aktivitas kognitif dan ukuran fisik yang tidak normal". Map itu tergeletak begitu saja di rak paling atas, tertutup debu, sebuah tempat yang sering dilewati Gumilang setiap hari tanpa pernah tertarik untuk membukanya. Bagi Gumilang, itu hanyalah satu dari ribuan map tak penting lainnya. Bagi Bening, itu adalah kepingan puzzle yang mengubah seluruh gambaran. Jadi, bukan Mbah Juminten pelakunya? Mungkinkah... Pak Lurah? Dan Reginald? Apakah Reginald adalah hasil dari eksperimen yang gagal itu? Pertanyaan-pertanyaan baru bermunculan, membuat kepalanya pening. Dia juga teringat sering melihat Mbah Juminten menuangkan cairan ungu dari termosnya ke dalam wadah kecil di dekat Reginald. Mungkinkah itu semacam suplemen peningkat kecerdasan untuk kepik raksasa itu?
+
+## Hari H: Kekacauan Sambal Dimulai
+
+Akhirnya, hari Kompetisi Sambal Terpedas Semesta tiba. Alun-alun Sukagaru disulap menjadi arena festival yang hingar-bingar dan sedikit surealis. Udara dipenuhi aroma cabai yang menyengat, keringat gugup para peserta, dan bau samar ilalang dari dekorasi panggung yang (tentu saja) membuat hidung Gumilang mulai berkedut berbahaya. Para peserta tampak seperti pasukan siap tempur dari dimensi lain. Ada yang memakai helm las, kacamata renang, bahkan ada satu peserta dari desa sebelah yang datang mengenakan baju anti-radiasi lengkap. Pak Lurah, dengan fedora dan kacamata hitamnya, duduk di meja juri utama, Reginald bertengger manis di sebelahnya, tampak mengamati kerumunan dengan intensitas yang aneh untuk seekor serangga.
+
+Gumilang Prahara maju dengan langkah ragu, membawa mangkuk berisi sambal eksperimental terakhirnya – ramuan berwarna ambigu hasil kombinasi putus asa antara cabai, kecap ikan, dan debu sofa historis. Dia tidak berharap menang, hanya berharap tidak menyebabkan keracunan massal.
+
+Bening Embun Pagi berdiri di pinggir kerumunan, buku catatannya siap, batang ilalang tergigit erat di antara giginya. Dia siap meledakkan skandal "Proyek Ilalang Berpendar" dan peran Pak Lurah serta Reginald di dalamnya. Dia yakin inilah *scoop* yang akan melambungkan karirnya dari koran lokal ke kancah nasional.
+
+Mbah Juminten, tenang seperti permukaan danau di pagi hari, maju ke depan membawa mangkuk sambal legendarisnya. Aromanya saja sudah membuat beberapa penonton di barisan depan mulai berkeringat dan mengipas-ngipas wajah mereka dengan panik. Dia menyerahkan sampel kepada para juri. Pak Lurah mengambil sesendok kecil dengan hati-hati. Juri lainnya mengikuti.
+
+Keheningan mencekam menyelimuti alun-alun saat para juri mencicipi. Lalu, reaksi dimulai. Juri pertama, seorang pensiunan guru sejarah, tiba-tiba mulai mengoceh dalam bahasa Latin Kuno dengan lancar. Juri kedua, istri kepala pasar, menangis tersedu-sedu sambil menunjuk ke langit-langit tenda, bergumam tentang keindahan warna biru yang belum pernah ia sadari sebelumnya. Pak Lurah sendiri hanya terdiam, matanya di balik kacamata hitam tampak melebar.
+
+## Pengungkapan Besar dan Antena yang Mengejutkan
+
+"Tunggu!" Bening tidak tahan lagi. Dia melompat ke depan, mengacungkan map "Proyek Ilalang Berpendar". "Semua ini bohong! Sambal ini bukan sihir! Ini semua karena proyek rahasia! Ilalang berpendar! Dan Anda, Pak Lurah, serta kepik Anda itu terlibat!"
+
+Pak Lurah tampak kaget, lalu berusaha menenangkan Bening. "Nona Bening, tenanglah, mungkin Anda terlalu banyak mengunyah ilalang lagi..."
+
+Tapi Mbah Juminten menyela dengan suara tenang namun jelas. "Proyek Ilalang Berpendar itu gagal total, Nduk. Malah bikin kepik jadi pintar dan besar." Dia menunjuk Reginald dengan dagunya. "Reginald ini memang hasil eksperimen itu. Tapi rahasia sambalku bukan ilalang."
+
+Saat itulah terjadi. Gumilang, yang berdiri terlalu dekat dengan dekorasi ilalang di panggung, tidak bisa menahan diri lagi. Dia mengeluarkan bersin terkuat dalam sejarah hidupnya. "HAAA... CHUUUUU!"
+
+Kekuatan bersin itu seperti badai mini. Udara bergetar. Map-map di meja juri beterbangan. Dan yang paling krusial, topi fedora Pak Lurah terlempar dari kepalanya, melayang sejenak di udara sebelum jatuh ke tanah.
+
+Semua mata tertuju pada kepala Pak Lurah yang kini terbuka. Dan di sana, mencuat dari balik rambutnya yang disisir rapi, adalah sepasang antena kecil berwarna perak yang berkedut-kedut gugup.
+
+Keheningan absolut menyelimuti alun-alun. Bahkan juri yang tadi berbahasa Latin mendadak terdiam.
+
+Pak Lurah (atau siapapun dia) tampak panik. Dia meraba kepalanya, mencoba menyembunyikan antena itu. Tapi terlambat. Tiba-tiba, Reginald, si kepik raksasa, menegakkan tubuhnya dan berbicara dengan suara bariton yang dalam dan berwibawa, suara yang sama sekali tidak cocok dengan penampilannya.
+
+"Gawat, Komandan Gempita! Penyamaran kita terbongkar!"
+
+Seluruh Sukagaru kolektif menahan napas. Komandan Gempita? Penyamaran?
+
+Reginald menghela napas (yang terdengar seperti desisan pelan dari lubang kecil di cangkangnya). "Baiklah, sepertinya sandiwara ini sudah berakhir. Kami adalah tim observasi dari Planet Kepiktonia VII. Komandan Gempita ini," dia menunjuk Pak Lurah yang kini gemetaran, "adalah bawahan saya. Kami datang ke planet terbelakang ini untuk mempelajari sumber energi potensial: bumbu terpedas kalian. Sambal itu."
+
+Ternyata, "Pak Lurah Kumandang Gempita" adalah alien Kepiktonian yang menyamar. Reginald adalah atasannya yang sebenarnya, menyamar sebagai hewan peliharaan. "Ilalang Berpendar" adalah efek samping yang tidak disengaja dari medan kamuflase tingkat rendah yang mereka gunakan, yang bocor dan mempengaruhi genetika kepik lokal (termasuk Reginald versi Bumi sebelum digantikan). Dan sambal Mbah Juminten?
+
+"Sambal nenek ini," lanjut Reginald sambil menunjuk Mbah Juminten, "memiliki tingkat energi Tachyon-Capsaicin yang luar biasa. Jauh melampaui skala kami. Kami curiga ini bukan dari bahan-bahan Bumi biasa."
+
+Mbah Juminten mengangkat bahu. "Oh, itu mungkin karena batu aneh yang jatuh di kebun belakang rumah saya beberapa tahun lalu. Saya tumbuk saja sedikit buat bumbu, warnanya bagus." Dia menunjuk ke arah termos ungunya. "Dan ini? Ini cuma jus ubi ungu kesukaan saya, kok."
+
+Dalam kekacauan dan kebingungan total, ditambah serangan alergi yang semakin parah, Gumilang tersandung kakinya sendiri. Tangannya menggapai-gapai mencari pegangan, dan tanpa sengaja menyenggol mangkuk sambal Mbah Juminten yang ada di meja juri. Sambal super pedas itu muncrat, sebagian besar mengenai langsung antena Komandan Gempita yang terbuka.
+
+Reaksi yang terjadi seketika dan dramatis. Asap mengepul dari antena itu. Komandan Gempita berteriak dengan suara melengking seperti peluit teko, lalu tubuhnya mulai bergetar hebat dan menyusut dengan cepat. Dalam hitungan detik, sosok Pak Lurah lenyap, dan di tempatnya berdiri seekor kepik biasa, seukuran Reginald asli, yang tampak sangat pusing.
+
+Reginald (atasan Kepiktonian) menatap mantan komandannya yang kini menjadi serangga biasa. "Sudah kuduga sambal itu terlalu kuat untuk sistem biologis standar Kepiktonian kelas Pekerja. Payah."
+
+## Akhir yang Aneh dan Potensi Bisnis Antarplanet
+
+Reginald (si bos Kepiktonian) membersihkan tenggorokannya (secara metaforis). "Yah, sepertinya misi penelitian sumber energi kita gagal total. Gara-gara alergi pegawai arsip dan batu meteor di kebun nenek-nenek. Klasik." Dia tampak merenung sejenak. "Ada rekomendasi tempat makan soto yang enak di sekitar sini? Perjalanan kembali ke Kepiktonia cukup jauh."
+
+Mbah Juminten, tampak sama sekali tidak terpengaruh oleh pengungkapan antarplanet ini, justru menyendokkan sedikit sambalnya ke tutup botol kecil dan menawarkannya kepada Reginald. "Cobalah, Nak Kepik. Siapa tahu cocok di lidahmu."
+
+Reginald ragu sejenak, lalu dengan hati-hati mencicipi sambal super itu. Mata majemuknya melebar, antenanya (yang asli) bergetar hebat. "Demi Nebula Kumbang Suci! Ini... ini luar biasa! Rasanya... seperti supernova di mulutku! Kita bisa memasarkan ini ke seluruh Federasi Kepik! Ini potensi bisnis antarplanet!"
+
+Bening Embun Pagi? Dia mendapatkan cerita terbesar abad ini. Alien, konspirasi, sambal berkekuatan kosmik! Dia segera menelepon editornya di "Kabar Sukagaru Terkini Sekali". Editornya mendengarkan dengan sabar, lalu menyuruh Bening untuk mengurangi konsumsi ilalang kering dan mengambil cuti seminggu. Ceritanya dianggap terlalu fantastis, bahkan untuk standar Sukagaru.
+
+Dan Gumilang Prahara? Dalam kebingungan pasca-bersin dan pengungkapan alien, dia secara mengejutkan diumumkan sebagai pemenang Juara Harapan III. Sambal debu sofanya dipuji karena memiliki "rasa nostalgia yang unik dan mengingatkan pada perabotan rumah tangga era Orde Baru". Dia menerima piala kecil berbentuk cabai dengan senyum bingung, sama sekali tidak menyadari bahwa alergi ilalangnya baru saja menggagalkan misi alien dan mengungkap rahasia terbesar Sukagaru. Dia hanya senang akhirnya mendapat pengakuan atas kreasi sambalnya, meskipun dia masih tidak yakin apa sebenarnya isi sambal itu. Catatan Proyek Ilalang yang terabaikan di arsipnya ternyata menjadi kunci, meskipun dia sendiri tak pernah menyadarinya.
+
+Cerita ditutup dengan pemandangan yang cukup ganjil: Mbah Juminten dan Reginald si Kepiktonian sedang serius berdiskusi tentang logistik ekspor sambal super pedas ke Kepiktonia VII, sementara Gumilang Prahara, sambil memegang piala cabainya, tanpa sengaja bersin lagi ketika berjalan melewati pot hias berisi ilalang di depan Balai Desa. Di kejauhan, kepik kecil yang tadinya adalah Komandan Gempita terlihat sedang berusaha keras memanjat sehelai daun. Apakah perdamaian dan perdagangan antarplanet akan terwujud? Atau ini hanyalah awal dari invasi kuliner yang jauh lebih aneh? Di Sukagaru, sepertinya, apa pun bisa terjadi, terutama jika melibatkan sambal dan ilalang.
+
+---
+**Illustration:** "An absurdist scene in a town square festival. A tiny, normal-sized ladybug (formerly an alien commander) looks dizzy on the ground next to a giant, intelligent-looking ladybug (Reginald) wearing a tiny monocle. Reginald is enthusiastically talking to an old woman (Mbah Juminten) holding a bowl of glowing red chili paste. In the background, a man (Gumilang) with a goofy expression holds a small chili-shaped trophy while sneezing violently near a pot of tall grass (ilalang). People in the crowd wear bizarre safety gear like welding helmets and swim goggles, looking shocked. A discarded fedora hat lies near the tiny ladybug. Style: Whimsical, slightly cartoonish, reminiscent of absurdist British humor illustrations."

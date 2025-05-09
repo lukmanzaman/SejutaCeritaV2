@@ -1,0 +1,132 @@
+# Malam Goyang Poros Takdir
+
+## Tragedi Salah Formulir di Hari Selasa
+
+Kliwon Supriyanto adalah pria yang hidup dalam harmoni sempurna dengan rak-rak buku dan keheningan yang khidmat. Sebagai seorang pustakawan di Perpustakaan Daerah Cabang Pembantu Kelurahan Mekarjaya Sentosa Bahagia Sejahtera (nama yang panjangnya saja sudah cukup membuat orang enggan meminjam buku), dunianya berputar pada Dewey Decimal System, debu halus di sampul buku langka, dan bunyi "ssst" yang tegas namun sopan kepada pengunjung yang lupa diri. Selasa sore itu seharusnya berjalan seperti Selasa sore lainnya: menyusun ulang koleksi fiksi ilmiah lokal, menempel label baru pada majalah pertanian urban edisi minggu lalu, dan menikmati secangkir teh melati hangat sambil merenungkan betapa teraturnya alam semesta jika semua orang mengembalikan buku tepat waktu.
+
+Namun, takdir, atau lebih tepatnya, tumpukan formulir berwarna pastel yang membingungkan di meja administrasi kelurahan, punya rencana lain. Kliwon, dengan efisiensi seorang yang terbiasa dengan sistem katalogisasi, mengambil formulir yang ia yakini sebagai permohonan perpanjangan kartu anggota perpustakaan edisi terbaru (yang kini dilengkapi chip RFID dan hologram Pak Lurah tersenyum). Formulir itu berwarna biru langit cerah, warna yang menurutnya menenangkan dan cocok untuk urusan literasi. Dengan cermat, ia mengisi kolom nama, alamat, nomor induk kependudukan, dan bahkan golongan darah (meskipun ia tak yakin relevansinya dengan peminjaman buku). Di kolom "Bakat Khusus (Jika Ada)", dengan sedikit ragu, ia menulis "Menyusun buku berdasarkan warna sampul dengan kecepatan di atas rata-rata". Ia merasa itu cukup mengesankan.
+
+Ia menyerahkan formulir itu kepada petugas administrasi, seorang wanita paruh baya bernama Ibu Parmi, yang saat itu sedang sibuk mengipasi dirinya dengan kipas promosi obat nyamuk sambil menonton sinetron di ponselnya. Ibu Parmi menerima formulir Kliwon tanpa melihat, menyelipkannya di antara tumpukan lain yang sama-sama berwarna pastel, lalu kembali terpaku pada drama percintaan di layar kecilnya. Kliwon, merasa tugasnya selesai, kembali ke perpustakaan dengan perasaan lega, siap melanjutkan perenungannya tentang keteraturan alam semesta.
+
+Keteraturan itu pecah berkeping-keping tiga hari kemudian, pada Jumat malam. Sebuah pengeras suara yang dipasang di tiang listrik dekat rumah kontrakannya menggelegar, membuyarkan lamunannya tentang klasifikasi ulang puisi kontemporer. Suara Pak Lurah Bambang Reksojiwo, yang antusiasmenya seringkali melampaui kapasitas sound system kelurahan, mengumumkan acara puncak "Gebyar Pesta Rakyat Mekarjaya: Goyang Sampai Pagi!". Dan di antara daftar peserta lomba joged dangdut pamungkas, nama Kliwon Supriyanto disebut dengan lantang, diapit oleh nama-nama seperti "Jubaedah Goyang Patah Hati" dan "Ujang Blender Maut".
+
+Kliwon membeku. Formulir biru langit itu. Bukan perpanjangan kartu perpustakaan. Warna biru langit, ternyata, adalah warna formulir pendaftaran Lomba Joged Dangdut Antar-RT kategori "Potensi Terpendam". Bakat khususnya dalam menyusun buku berdasarkan warna kini terasa ironis dan menyedihkan. Ia menatap nanar sepatu bututnya yang tergeletak di dekat pintu, sepatu yang solnya sudah mulai menganga di bagian depan, seolah ikut mencibir nasib sialnya. Selasa sore yang tenang itu kini terasa seperti konspirasi alam semesta yang dirancang khusus untuk menyeretnya keluar dari zona nyamannya yang berdebu dan sunyi.
+
+## Arena Meriah Kelurahan Mekarjaya Sentosa Bahagia Sejahtera
+
+Lapangan Kelurahan Mekarjaya Sentosa Bahagia Sejahtera, pada malam biasa, adalah hamparan rumput gundul tempat anak-anak bermain bola plastik dan beberapa kambing liar mencari makan. Namun malam ini, lapangan itu berubah wujud. Puluhan lampu bohlam berwarna-warni digantung melintang di antara tiang-tiang bambu, beberapa berkedip tak menentu, yang lain mati total, menciptakan konstelasi cahaya yang agak menyedihkan namun tetap bersemangat. Sebuah panggung kayu reyot berdiri di satu sisi, dihiasi spanduk bertuliskan "SUKSESKAN GEBYAR PESTA RAKYAT! JOGED ADALAH JIWA KITA!" dengan gambar Pak Lurah tersenyum lebar (lebih lebar dari hologram di kartu perpustakaan) di sudutnya.
+
+Di tengah lapangan, berdiri sebuah objek yang menjadi pusat perhatian dan sumber segala desas-desus selama seminggu terakhir: Roda Nasib Mujur Abadi. Benda itu besar, mungkin berdiameter tiga meter, dicat dengan warna-warna primer yang mencolok mata – merah menyala, biru elektrik, kuning stabilo – dipisahkan oleh garis-garis hitam tebal. Di setiap segmen warna tertulis hadiah-hadiah yang menggoda imajinasi warga kelurahan: "SEPEDA GUNUNG (BEKAS LAYAK PAKAI)", "MAGIC JAR MERK TERKENAL (KW SUPER)", "PASOKAN KECAP MANIS SETAHUN PENUH", "VOUCHER KARAOKE 2 JAM DI 'NADA CERIA'", dan yang paling misterius, "JACKPOT UTAMA: KEJUTAN SPEKTAKULER!". Roda itu dipasang pada sebuah poros logam yang tampak kokoh, meskipun sedikit miring ke kiri, seolah ikut merasakan beban ekspektasi warga.
+
+Pak Lurah Bambang Reksojiwo, mengenakan kemeja batik lengan panjang dengan motif parang rusak dikombinasikan dengan motif luar angkasa (desain khusus, katanya), mondar-mandir di depan panggung dengan mikrofon di tangan. Ia menyapa warga dengan semangat membara, sesekali melontarkan pantun yang rimanya agak dipaksakan, dan tak henti-hentinya memuji kemegahan Roda Nasib Mujur Abadi, yang menurutnya adalah "warisan teknologi leluhur kelurahan yang dipadukan dengan kearifan lokal dan sedikit keberuntungan".
+
+Kliwon Supriyanto tiba di lokasi dengan langkah berat, jantungnya berdebar lebih kencang daripada saat menemukan rayap di koleksi ensiklopedia langka. Ia mencoba berbaur dengan kerumunan, berharap menjadi tak terlihat di antara lautan manusia yang bersemangat. Matanya nanar menatap panggung, lalu beralih ke Roda Keberuntungan yang berputar pelan ditiup angin malam, memantulkan cahaya lampu bohlam yang berkedip-kedip. Ia merapatkan jaketnya yang agak lusuh, merasa semakin kecil dan tidak pada tempatnya. Sepatu bututnya terasa semakin tidak nyaman, sol bagian depannya kini benar-benar menganga, seolah siap melepaskan diri kapan saja. Detail kecil yang menambah daftar kecemasannya malam itu.
+
+Tiba-tiba, pandangannya bertemu dengan sepasang mata tajam dari arah samping panggung. Jubaedah "Goyang Patah Hati" Permatasari, sang juara bertahan, berdiri di sana dengan kostum panggungnya yang gemerlapan – atasan hijau neon ketat dan rok rumbai perak yang berkilauan. Rambutnya disasak tinggi, dihiasi jepit berbentuk bunga matahari yang menyala dalam gelap. Ia menatap Kliwon dengan ekspresi campuran antara kasihan dan ancaman, seolah berkata, "Berani-beraninya kau menginjak wilayah kekuasaanku, wahai makhluk kutu buku." Jubaedah adalah legenda lokal; konon goyangannya bisa membuat lampu jalan berkedip dan kucing liar menari salsa. Ia adalah kandidat terkuat untuk memenangkan putaran Roda Nasib Mujur Abadi tahun ini, dan ia tidak akan membiarkan seorang pustakawan pemalu menghalangi jalannya. Kliwon cepat-cepat mengalihkan pandangan, pura-pura tertarik pada penjual balon yang bentuknya aneh.
+
+## Ketika Kaki Enggan Melangkah, Namun Takdir (dan MC) Memaksa
+
+Waktu terasa berjalan merangkak bagi Kliwon. Setiap penampilan peserta lain – mulai dari Ujang Blender Maut yang benar-benar membawa blender (untungnya tidak dinyalakan) sebagai properti jogednya, hingga Ibu-Ibu PKK Kompak Seirama yang gerakannya memang kompak tapi tidak terlalu seirama dengan musik – terasa seperti siksaan panjang. Ia terus berdoa dalam hati agar ada keajaiban: hujan deras tiba-tiba, listrik padam total, atau mungkin serangan mendadak koloni belalang sembah raksasa. Apa saja, asal ia tidak perlu naik ke panggung reyot itu.
+
+Namun, alam semesta tampaknya sedang tidak berminat mengabulkan doa seorang pustakawan yang panik. Setelah penampilan terakhir dari grup "Remaja Masjid Kreatif Berjoged Syariah", Pak Lurah Bambang Reksojiwo kembali ke tengah panggung dengan senyum yang lebih lebar dari sebelumnya.
+
+"Baiklah, hadirin sekalian yang berbahagia! Malam semakin larut, semangat semakin membara!" seru Pak Lurah, suaranya menggema sedikit pecah dari pengeras suara. "Kini saatnya kita sambut, peserta dengan nomor urut tujuh belas! Seorang tokoh yang mungkin jarang kita lihat di panggung gemerlap, tapi siapa tahu menyimpan bakat terpendam yang akan mengguncang kelurahan kita! Mari kita beri tepuk tangan yang paling meriah untuk... Kliwon Supriyanto!"
+
+Nama Kliwon menggema di lapangan. Beberapa penonton saling berpandangan, mencoba mengingat siapa Kliwon Supriyanto. Ada yang bergumam, "Oh, yang jaga perpustakaan itu, kan?" yang lain bertanya, "Dia bisa joged?" Kliwon merasa seluruh darah di tubuhnya surut ke ujung kaki (yang terbungkus sepatu butut). Kakinya terasa seperti terpaku ke tanah berumput gundul itu. Ia ingin berbalik dan lari sekencang-kencangnya, kembali ke perpustakaan, bersembunyi di antara rak-rak buku sejarah kuno sampai acara ini selesai dan namanya dilupakan.
+
+Tapi sebuah tangan menepuk pundaknya dengan cukup keras. Itu adalah salah satu panitia, seorang pemuda bertubuh kekar dengan kaus bertuliskan "TIM SUKSES GEBYAR RAKYAT". "Ayo, Mas Kliwon, giliran Anda. Pak Lurah sudah nungguin," katanya dengan nada ceria yang kontras dengan kepanikan Kliwon.
+
+Sebelum Kliwon sempat memprotes atau pingsan (opsi kedua terlihat lebih menarik), panitia itu sudah menggiringnya menuju tangga panggung. Setiap langkah terasa seperti mendaki Gunung Everest dengan beban ensiklopedia di punggung. Lampu sorot – bohlam 100 watt biasa yang dipasang di reflektor kaleng biskuit – menyorot langsung ke wajahnya, membuatnya silau dan semakin gugup.
+
+"Nah, ini dia bintang kita malam ini!" sambut Pak Lurah sambil merangkul bahu Kliwon, membuat Kliwon semakin kaku. "Selamat datang di panggung kehormatan, Mas Kliwon! Bagaimana perasaannya malam ini? Siap menggoyang Mekarjaya?"
+
+Kliwon hanya bisa mengangguk kaku, mulutnya terlalu kering untuk bicara. Ia bisa merasakan tatapan ratusan pasang mata, termasuk tatapan tajam Jubaedah dari sisi panggung. Ia melirik ke bawah, ke sepatunya. Sol yang menganga itu tampak semakin lebar, seolah sedang menyeringai mengejeknya.
+
+"Baiklah! Musik!" perintah Pak Lurah.
+
+Dan kemudian, suara gendang dan suling dangdut koplo yang memekakkan telinga mulai menghentak dari sound system yang sesekali mengeluarkan bunyi *kresek-kresek*. Nasib Kliwon sudah tak terhindarkan. Ia berdiri terpaku di tengah panggung, diterangi cahaya redup, sementara irama dangdut yang ceria terasa seperti musik pengiring menuju malapetaka pribadinya.
+
+## Lahirnya Gaya Joged "Getaran Pustakawan Gugup"
+
+Apa yang terjadi selanjutnya sulit dideskripsikan dengan akurasi klinis, karena melibatkan perpaduan unik antara kepanikan murni, koordinasi motorik yang buruk, dan upaya putus asa untuk terlihat normal. Saat musik mulai menghentak, Kliwon tidak bergerak. Ia hanya berdiri kaku, matanya melotot, tangannya terkepal di sisi tubuh. Penonton mulai berbisik. Pak Lurah memberi isyarat menyemangati (atau mungkin menyuruhnya bergerak sebelum panggungnya ambruk).
+
+Akhirnya, didorong oleh insting bertahan hidup yang paling primitif (yaitu, keinginan untuk segera mengakhiri penderitaan ini), Kliwon mencoba bergerak. Ia mencoba meniru gerakan joged yang pernah sekilas dilihatnya di televisi: sedikit goyang pinggul, angkat tangan. Hasilnya? Pinggulnya bergerak kaku seperti engsel pintu berkarat, tangannya terangkat ragu-ragu seolah sedang mencoba menggapai buku di rak paling atas tapi takut jatuh.
+
+Kemudian ia tersandung kabel mikrofon yang tergeletak sembarangan. Ia terhuyung ke depan, nyaris jatuh, lalu berhasil menyeimbangkan diri dengan serangkaian gerakan panik yang melibatkan kibasan tangan liar dan putaran tubuh yang canggung. Musik semakin cepat. Kliwon, dalam kepanikannya, mulai melakukan gerakan-gerakan yang sama sekali tidak ada hubungannya dengan joged dangdut: ia membungkuk seolah sedang memungut sesuatu (mungkin harga dirinya yang jatuh), melompat kecil ke samping untuk menghindari retakan imajiner di lantai panggung, dan sesekali melambaikan tangan dengan panik ke arah penonton seolah meminta tolong.
+
+Anehnya, sebagian penonton mulai tertawa. Bukan tawa mengejek, tapi tawa geli. Gerakan Kliwon yang absurd, dipadukan dengan ekspresi wajahnya yang antara takut dan bingung, ternyata memiliki daya tarik komedi yang tak terduga. Beberapa anak muda di barisan depan bahkan mulai menirukan gerakannya, menyebutnya "Goyang Pustakawan Gugup".
+
+Juri, yang terdiri dari Pak RW setempat (yang tampak lebih tertarik pada kacang rebus di tangannya), seorang guru seni tari dari SMP sebelah (yang wajahnya menunjukkan ekspresi penderitaan estetika), dan Ibu Parmi dari administrasi kelurahan (yang kini mengipasi dirinya lebih kencang), tampak bingung. Pak RW hanya mengangguk-angguk tanpa fokus. Ibu Parmi sesekali melirik dari ponselnya dan mencatat sesuatu (mungkin skor sinetron). Hanya guru seni tari yang tampak serius, ia menulis di kertas penilaiannya: *"Gerakan menunjukkan konflik batin yang mendalam antara keinginan untuk berekspresi dan ketakutan akan penilaian sosial. Ada potensi... surealisme kinetik?"*
+
+Di tengah "penampilan" Kliwon, Jubaedah "Goyang Patah Hati" kembali tampil untuk putaran kedua (aturan kompetisi ini memang agak fleksibel, tergantung mood Pak Lurah). Kali ini ia membawa properti baru: sebuah kipas angin mini bertenaga baterai yang ia arahkan ke penonton sambil melakukan goyang ngebor yang intens. Angin dari kipasnya menerbangkan beberapa topi penonton dan membuat debu di lapangan beterbangan. Kontras antara penampilan Jubaedah yang penuh percaya diri dan agresif dengan Kliwon yang panik dan canggung begitu mencolok, membuat suasana semakin absurd.
+
+Kliwon, tidak menyadari bahwa penampilannya dianggap sebagai bentuk seni avant-garde oleh sebagian orang, hanya ingin ini semua berakhir. Ia terus bergerak tak menentu, kini lebih karena kelelahan dan kepasrahan. Saat musik akhirnya berhenti, ia membungkuk dalam-dalam (lebih karena kehabisan napas daripada sopan santun) dan buru-buru turun panggung, nyaris tersandung lagi di tangga. Ia tidak peduli hasilnya, yang penting siksaan itu berakhir.
+
+## Angka, Harapan, dan Sekrup yang Agak Longgar
+
+Setelah jeda singkat yang diisi dengan penampilan organ tunggal yang memainkan lagu-lagu nostalgia tahun 80-an dengan tempo yang salah, tibalah saat yang ditunggu-tunggu: pengumuman pemenang dan pemutaran Roda Nasib Mujur Abadi. Pak Lurah kembali ke panggung, kali ini didampingi oleh para juri yang tampak lega tugas mereka hampir selesai.
+
+"Hadirin sekalian! Jantung saya berdebar kencang! Para juri telah berdiskusi dengan alot, mempertimbangkan setiap goyangan, setiap ekspresi, setiap potensi terpendam!" seru Pak Lurah, memegang amplop coklat besar dengan penuh drama. "Ini adalah keputusan yang sulit! Semua peserta tampil luar biasa!" (Kecuali mungkin yang membawa blender, pikir Kliwon dari tempat persembunyian barunya di belakang gerobak penjual Es Goyang Lidah).
+
+Pak Lurah membuka amplop dengan gerakan lambat. "Dan pemenang Lomba Joged Dangdut Antar-RT kategori 'Potensi Terpendam' Gebyar Pesta Rakyat Mekarjaya tahun ini, yang berhak memutar Roda Nasib Mujur Abadi adalah..." Ia berhenti sejenak, membiarkan ketegangan menggantung di udara malam yang gerah. "...dengan nilai yang... cukup mengejutkan dari juri surealisme kinetik... KLIWON SUPRIYANTO!"
+
+Hening sejenak. Lalu tepuk tangan yang agak ragu mulai terdengar. Kliwon, dari balik gerobak es, mengira ia salah dengar. Ia? Menang? Bagaimana mungkin? Ia melirik ke arah Jubaedah. Sang Ratu Goyang tampak terpaku, rahangnya mengeras, kipas angin mininya tergenggam erat di tangannya. Jelas ada kesalahan. Mungkin formulir penilaian tertukar dengan daftar belanjaan Ibu Parmi.
+
+"Mas Kliwon! Silakan maju ke depan! Roda Nasib Mujur Abadi menanti Anda!" panggil Pak Lurah lagi. Kali ini, panitia bertubuh kekar itu menemukannya di balik gerobak dan, dengan senyum lebar, kembali mengantarnya ke panggung.
+
+Kliwon berdiri di samping Roda raksasa itu, merasa semakin kerdil. Pak Lurah dengan antusias menunjuk hadiah-hadiah yang tertulis di segmen-segmen berwarna: "Lihat ini, Mas Kliwon! Ada Sepeda Gunung! Magic Jar! Pasokan Kecap Manis setahun! Bayangkan, setahun penuh tidak perlu beli kecap! Dan tentu saja... Jackpot Utama: Kejutan Spektakuler! Siapa tahu isinya mobil baru? Atau tiket liburan ke Bali? Atau mungkin... kesempatan menjadi Ketua RT Kehormatan selama lima menit?"
+
+Seluruh perhatian kini tertuju pada Kliwon dan Roda itu. Inilah puncak acara. Inilah momen yang ditunggu-tunggu. Semua orang menahan napas, menunggu putaran yang akan menentukan nasib (setidaknya nasib pasokan kecap) sang pustakawan. Ketegangan begitu terasa, seolah udara dipenuhi listrik statis. Fokus begitu kuat pada hadiah dan siapa yang akan mendapatkannya, sehingga tidak ada yang memperhatikan sekrup besar di poros tengah Roda yang tampak sedikit longgar, bergetar pelan setiap kali angin malam berhembus lebih kencang. Tidak ada yang peduli pada detail kecil itu; semua mata tertuju pada drama keberuntungan yang akan segera terungkap.
+
+## Insiden Sol Sepatu dan Gravitasi yang Berkonspirasi
+
+Dengan dorongan lembut (yang terasa seperti dorongan kuat bagi Kliwon) dari Pak Lurah, Kliwon melangkah ragu menuju tuas pemutar Roda Nasib Mujur Abadi. Tuas itu terbuat dari logam solid, tampak berat dan sedikit berkarat. Ia menelan ludah, memegang tuas dengan kedua tangannya yang berkeringat dingin. Seluruh lapangan hening, hanya suara jangkrik dan dengung samar dari generator listrik kelurahan yang terdengar.
+
+"Putar dengan sekuat tenaga, Mas Kliwon! Putar demi nasib mujur Anda!" seru Pak Lurah memberi semangat.
+
+Kliwon menarik napas dalam-dalam, mengumpulkan sisa-sisa keberaniannya (yang tidak banyak), dan menarik tuas itu ke bawah. Tuas itu ternyata lebih berat dari dugaannya. Ia harus mengerahkan seluruh tenaganya, tubuhnya condong ke depan, kakinya menjejak kuat ke lantai panggung yang sedikit licin oleh tumpahan minuman ringan entah kapan.
+
+Dan pada saat itulah gravitasi, yang biasanya merupakan kekuatan alam yang bisa diandalkan dan teratur (tidak seperti sistem katalogisasi perpustakaan sebelum Kliwon datang), memutuskan untuk berkonspirasi dengan sepatu bututnya. Ketika Kliwon memberikan tarikan terakhir yang paling kuat, tekanan pada kaki kanannya menjadi terlalu besar. Sol sepatunya yang sudah menganga lebar akhirnya menyerah. Dengan bunyi 'plok' yang samar namun menentukan, sol karet itu terlepas sepenuhnya dari badan sepatu.
+
+Kehilangan pijakan secara tiba-tiba membuat Kliwon kehilangan keseimbangan. Ia terhuyung ke belakang, tangannya terlepas dari tuas. Namun, fisika momentum punya agendanya sendiri. Sol sepatu yang baru saja bebas itu, terlempar oleh gerakan kaki Kliwon yang panik, melayang di udara dalam sebuah lengkungan balistik yang indah dan tak terduga. Bagaikan misil karet yang diluncurkan tanpa sengaja, sol sepatu itu terbang melintasi panggung.
+
+Penonton menahan napas, mata mereka mengikuti lintasan terbang sol sepatu itu. Ia melesat melewati kepala Pak Lurah yang ternganga, nyaris mengenai jepit bunga matahari Jubaedah yang menyala, dan – dengan akurasi yang hanya bisa dicapai oleh kebetulan murni – mendarat tepat di sebuah panel kecil yang tampak tidak penting di sisi Roda Keberuntungan, dekat porosnya. Panel itu sedikit menonjol, seolah tidak terpasang dengan benar.
+
+*KLIK!*
+
+Bunyi klik kecil itu terdengar aneh di tengah keheningan yang tegang. Sesaat tidak terjadi apa-apa. Lalu, Roda Nasib Mujur Abadi mulai bergetar hebat. Lampu-lampu di permukaannya berkedip-kedip liar dengan pola yang tidak beraturan. Suara geraman mekanis yang dalam dan tidak menyenangkan mulai terdengar dari dalam porosnya, seperti suara mesin cuci tua yang dipaksa memproses batu bata. Roda itu mulai berputar, bukan dengan putaran anggun sebuah roda keberuntungan, tapi dengan kecepatan gila dan tak terkendali, mengeluarkan percikan api kecil dari porosnya. Pak Lurah mundur beberapa langkah, wajahnya pucat pasi.
+
+## Bukan Hadiah, Tapi Kebenaran (yang Sama Anehnya)
+
+Putaran liar Roda itu berlangsung selama sekitar tiga puluh detik yang terasa seperti keabadian. Penonton terpaku, antara takut dan terpesona. Jubaedah bahkan lupa untuk terlihat marah. Kliwon sendiri hanya bisa menatap horor pada kekacauan yang secara tidak sengaja ia ciptakan dengan alas kakinya yang tidak bisa diandalkan.
+
+Kemudian, sama mendadaknya seperti saat dimulai, Roda itu berhenti. Tapi tidak berhenti di salah satu segmen hadiah. Jarum penunjuknya melayang di antara "PASOKAN KECAP MANIS SETAHUN" dan "VOUCHER KARAOKE". Panel kecil yang tadi terkena sol sepatu Kliwon terbuka dengan bunyi *desis*, mengeluarkan sedikit asap putih berbau ozon. Dan di tengah-tengah Roda, tepat di pusat porosnya, sebuah bagian yang tadinya tampak solid tiba-tiba bergeser dan terbuka, memperlihatkan... bukan tumpukan hadiah jackpot, melainkan serangkaian roda gigi rumit, kumparan kawat tembaga, dan beberapa tabung vakum yang berpendar redup.
+
+Pak Lurah menatap pemandangan itu dengan mulut ternganga, lalu wajahnya berubah dari pucat pasi menjadi merah padam karena panik dan malu. Ia buru-buru merebut mikrofon.
+
+"Ehem! Hadirin sekalian! Harap tenang! Harap tenang!" serunya, suaranya sedikit bergetar. "Tampaknya... eh... terjadi sedikit... gangguan teknis minor! Ya, minor! Akibat... eh... fluktuasi medan magnetik lokal yang tidak terduga! Atau mungkin sabotase dari... dari pihak yang tidak ingin Kelurahan Mekarjaya maju!"
+
+Namun, suara geraman dari dalam Roda belum sepenuhnya berhenti. Sebuah suara mekanis serak, seperti rekaman gramofon tua, tiba-tiba terdengar dari panel yang terbuka: *"Mode... Penggoyang... Semesta... Skala... Mikro... Teraktivasi... Menghitung... Frekuensi... Harmonis... Untuk... Target... Lokal..."*
+
+Pak Lurah semakin panik. "Tidak! Tidak! Itu... itu hanya... fitur bonus! Ya! Fitur suara ucapan selamat yang sedang diuji coba!" Ia mencoba menutup kembali panel di tengah Roda, tapi panel itu macet. "Sebenarnya," katanya dengan suara yang dipelankan, tapi masih tertangkap mikrofon, "ini... ini bukan Roda Keberuntungan biasa. Ini... ini warisan Kakek Buyut saya, Profesor Reksojiwo Penemu Amatir. Beliau menyebutnya 'Mesin Penggetar Harmonik Sub-Eterik'. Teorinya sih, bisa menenangkan bayi rewel dalam radius lima meter, atau kalau disetel maksimal, memicu hujan lokal skala kelurahan. Hadiah-hadiah itu... yah, itu ide saya untuk membuatnya lebih menarik bagi masyarakat."
+
+Pengakuan Pak Lurah disambut dengan keheningan total, diikuti oleh gumaman kebingungan massal. Jadi, Roda Nasib Mujur Abadi yang legendaris itu sebenarnya adalah alat pemanggil hujan atau penenang bayi raksasa yang gagal? Jubaedah adalah yang pertama bereaksi. Ia melangkah maju, bukan marah karena tidak dapat hadiah, tapi karena merasa tersinggung secara profesional.
+
+"Jadi, getaran panggung tadi bukan karena energi goyang saya yang dahsyat?" tanyanya dengan nada berbahaya. "Tapi karena mesin aneh ini?!"
+
+Pak Lurah hanya bisa tersenyum kecut. Seluruh acara andalannya, puncak dari Gebyar Pesta Rakyat, kini terungkap sebagai sebuah proyek sains eksentrik yang disalahgunakan.
+
+## Pulang dengan Ketenangan (dan Sepatu Sebelah)
+
+Di tengah kebingungan dan gumaman penonton yang mulai membahas apakah mesin itu benar-benar bisa memanggil hujan (beberapa petani lokal tampak tertarik), Kliwon melihat kesempatannya. Perlahan, tanpa menarik perhatian, ia menyelinap turun dari panggung, melompati beberapa kabel lagi, dan membaur kembali dengan kerumunan yang kini lebih tertarik pada Roda yang berasap daripada pada pemenang lomba joged.
+
+Dengan hanya satu sepatu yang utuh, ia berjalan (atau lebih tepatnya, sedikit terpincang) menjauhi lapangan kelurahan. Suara Pak Lurah yang masih mencoba menjelaskan (atau menyangkal) fungsi sebenarnya dari "warisan leluhur" itu semakin sayup terdengar di belakangnya.
+
+Ia berjalan di bawah cahaya bulan yang redup, merasakan kerikil jalanan menusuk kaus kakinya yang kini terbuka. Anehnya, ia tidak merasa marah atau malu lagi. Hanya ada rasa lelah yang luar biasa dan sedikit kelegaan. Malam itu adalah bencana total dari sudut pandang seorang pustakawan yang mencintai keteraturan, tapi entah bagaimana, ia berhasil melewatinya. Ia bahkan "memenangkan" sesuatu, meskipun kemenangannya memicu pengungkapan sebuah kebenaran yang lebih absurd dari jogedannya sendiri.
+
+Mungkin, pikirnya sambil terus berjalan menuju rumah kontrakannya yang tenang, dunia di luar perpustakaan tidak selalu mengerikan. Kadang-kadang ia hanya... aneh. Sangat, sangat aneh. Tapi ia tetap lebih memilih keheningan rak buku dan kepastian Dewey Decimal System. Setidaknya di perpustakaan, satu-satunya kejutan adalah menemukan buku yang hilang atau denda keterlambatan yang belum dibayar. Dan yang pasti, sol sepatunya jauh lebih bisa diandalkan di sana. Ia memutuskan, mulai besok, ia akan lebih menghargai formulir perpanjangan kartu perpustakaan yang asli, tidak peduli seberapa membosankan warnanya.
+
+Di kejauhan, di lapangan kelurahan, Roda Nasib Mujur Abadi (atau Mesin Penggetar Harmonik Sub-Eterik) mengeluarkan dengungan pelan dan cahaya redup dari tabung vakumnya. Mungkin ia sedang mencoba menghitung frekuensi yang tepat untuk menenangkan seekor kucing yang terjebak di pohon, atau mungkin hanya sekadar rusak parah. Pak Lurah Bambang Reksojiwo terlihat sedang berdiri di depannya, memukul-mukul panel kontrolnya dengan gagang sapu lidi, berharap keajaiban (atau setidaknya mematikannya). Malam di Kelurahan Mekarjaya Sentosa Bahagia Sejahtera kembali tenang, namun sedikit lebih aneh dari biasanya.
+
+---
+**Illustration:** "A comical scene at a chaotic night fair: a giant, gaudy Wheel of Fortune (labeled 'Roda Nasib Mujur Abadi') is sparking and spinning erratically. In the foreground, a detached shoe sole is frozen mid-air, having just struck a hidden control panel on the wheel's side. A panicked, nerdy librarian character (Kliwon) is stumbling backward on the rickety wooden stage, wearing only one shoe. A flamboyant local official (Pak Lurah) in an absurd batik shirt looks on in horror. In the background, a skeptical crowd watches, and a rival dancer (Jubaedah) in a neon outfit holds a mini fan, looking annoyed. Style: Absurdist cartoon, reminiscent of wacky inventions and exaggerated expressions."

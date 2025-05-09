@@ -1,0 +1,106 @@
+# Elegi Pemanggang Roti Berdengung dan Keju Nokturnal
+
+Warung Pojok "Mekar Jaya Abadi Selamanya" adalah sebuah anomali geografis dan temporal yang menyamar sebagai kedai kopi sederhana. Terletak di persimpangan jalan yang bahkan tidak disetujui oleh para pembuat peta paling liberal sekalipun, warung ini memancarkan aura kesederhanaan yang menipu. Dari luar, tampak seperti warung pada umumnya: dinding bercat pudar yang pernah mencoba optimis dengan warna kuning cerah, beberapa kursi plastik yang merindukan masa jayanya, dan papan nama kayu yang huruf 'a' terakhirnya telah menyerah pada gravitasi dan usia. Namun, seperti kebanyakan hal di alam semesta yang tampak sederhana, kerumitan mengintai tepat di bawah permukaan, atau dalam kasus ini, tepat di balik pintu kasa nyamuk yang engselnya berderit seperti sedang mengeluhkan pilihan hidupnya.
+
+Di dalamnya, hukum fisika tampak sedikit lebih longgar. Jam dinding besar di atas konter, misalnya, berjalan mundur dengan kecepatan yang tidak konsisten, seolah-olah waktu sendiri sedang mengalami krisis paruh baya dan mencoba merebut kembali masa mudanya yang hilang. Daftar menu, yang ditulis tangan dengan spidol permanen pada selembar papan triplek, mencantumkan item-item seperti "Kopi Hitam Standar Universal," "Teh Manis Relativitas Khusus," dan yang paling membingungkan, "Sup Quark Rasa Kemarin Sore (Stok Terbatas)." Udara di dalam warung merupakan perpaduan kompleks antara aroma kopi yang baru diseduh, bau samar minyak goreng dari masa lalu yang jauh, dan sesuatu yang tak terlukiskan, mirip kamper yang sedang bermeditasi di dekat tumpukan buku filsafat basah.
+
+## Sang Penjaga Permukaan Datar dan Para Pengunjung Tetapnya
+
+Penguasa domain kecil ini adalah Pak Tejo, seorang pria berusia sekitar lima puluh tahunan yang rambutnya mulai menipis dengan cara yang menunjukkan bahwa ia telah terlalu sering memikirkan hal-hal yang seharusnya tidak perlu dipikirkan. Ekspresi wajahnya adalah perpaduan permanen antara kebingungan ringan dan kepasrahan mendalam, seolah-olah ia baru saja diberi tahu bahwa kaus kakinya sebenarnya terbuat dari antimateri. Obsesinya yang paling menonjol adalah kebersihan permukaan datar. Bukan sembarang permukaan datar, perlu dicatat. Hanya permukaan meja nomor tiga di sudut dekat jendela dan bagian atas mesin kasir tua bermerek "Kalkulus Prima" yang tampaknya menarik perhatian kompulsifnya. Meja-meja lain, lantai, bahkan langit-langit bisa saja dilapisi debu setebal buku telepon kota metropolitan, dan Pak Tejo tidak akan berkedip. Tapi biarkan setitik noda kopi mengotori permukaan suci meja nomor tiga, dan ia akan bergerak dengan kecepatan dan efisiensi seorang ninja yang terlatih dalam seni lap basah.
+
+Warung ini memiliki pelanggan tetapnya sendiri, individu-individu yang tampaknya tertarik pada medan gravitasi keanehan yang dipancarkannya. Ada Bu Susi, seorang wanita paruh baya dengan tatapan mata yang tajam dan koleksi topi yang luar biasa. Setiap hari ia mengenakan topi yang berbeda, selalu berbentuk sayuran. Senin adalah hari brokoli raksasa, Selasa didedikasikan untuk terong ungu mengkilap, Rabu adalah parade wortel oranye cerah, dan seterusnya. Filosofinya sederhana: "Kepala adalah taman jiwa, dan taman butuh sayuran agar tetap sehat." Tak ada yang berani membantahnya, terutama setelah ia pernah menjelaskan teori kuantum menggunakan analogi kubis selama tiga jam tanpa henti.
+
+Lalu ada Mas Bambang, seorang pemuda kurus dengan kacamata tebal yang selalu membawa sangkar burung antik berukuran sedang. Sangkar itu selalu kosong. Namun, Mas Bambang sering terlihat berbicara dengan penuh semangat pada gagang kuningan sangkar tersebut, terkadang tertawa kecil, terkadang mengangguk setuju, terkadang berdebat sengit. Ketika ditanya siapa yang ada di dalam sangkar, ia akan menjawab dengan tatapan serius, "Oh, ini? Ini Profesor Wibisono. Beliau sedang dalam fase eterik minggu ini, jadi agak sulit dilihat dengan mata biasa." Kebanyakan orang memilih untuk tidak bertanya lebih lanjut.
+
+Di sudut lain warung, duduk sebuah objek yang sering diabaikan namun memancarkan aura misteriusnya sendiri: sebuah pemanggang roti elektrik model lama, mungkin berasal dari era ketika krom masih dianggap sebagai puncak kemewahan futuristik. Warnanya krem pudar, dengan sedikit karat di tepinya. Yang membuatnya istimewa adalah dua hal. Pertama, ia mengeluarkan bunyi dengungan rendah yang konstan saat dicolokkan, semacam *hummmmm* melankolis yang terdengar seperti sedang merenungkan makna keberadaan roti panggang. Kedua, dan ini yang paling menjengkelkan bagi siapa pun yang mencoba menggunakannya, ia hanya memanggang satu sisi roti. Tidak peduli bagaimana Anda memasukkan rotinya, sisi mana yang Anda hadapkan ke elemen pemanas, hasilnya selalu sama: satu sisi gosong sempurna, sisi lainnya pucat pasi seperti baru saja melihat hantu. Pak Tejo menyimpannya lebih karena kebiasaan daripada fungsi, sesekali menggunakannya untuk memanaskan kembali roti tawar sisa kemarin dengan hasil yang bisa ditebak. Benda ini, sang pemanggang roti monofungsional yang berdengung, duduk diam, menunggu momennya dalam narasi kosmik warung pojok ini.
+
+## Invasi Senyap dari Langit-Langit Malam
+
+Semuanya dimulai dengan halus, hampir tak terasa. Awalnya hanya suara kepakan samar di atas atap seng warung saat malam mulai larut, suara yang dengan mudah disalahartikan sebagai daun kering yang tertiup angin atau kucing tetangga yang sedang berlatih parkour. Lalu, bayangan-bayangan cepat mulai melintas di luar jendela yang sedikit berdebu, terlalu cepat untuk mata biasa, terlalu tak berbentuk untuk diidentifikasi. Pak Tejo, yang sibuk menggosok noda tak kasat mata di meja nomor tiga, hanya bergumam tentang "angin malam yang aneh." Bu Susi, yang hari itu mengenakan topi berbentuk lobak raksasa, hanya menyesuaikan posisi topinya dan memesan teh jahe lagi. Mas Bambang, seperti biasa, sedang asyik berdiskusi dengan gagang sangkar Profesor Wibisono tentang kemungkinan adanya dimensi paralel di dalam teko gula.
+
+Namun, kehalusan itu tidak bertahan lama. Keanehan mulai meningkat. Suatu malam, Pak Tejo menemukan beberapa sachet gula pasir kosong di lantai dekat pintu belakang, tersusun rapi membentuk pola spiral yang membingungkan. Malam berikutnya, sebungkus keripik singkong ditemukan terbuka dengan gigitan-gigitan kecil dan presisi di tepinya. Lalu, suatu pagi, ia menemukan koin perak kuno peninggalan zaman kolonial Belanda tergeletak di atas mesin kasir "Kalkulus Prima", tepat di sebelah secangkir kopi dingin yang kemarin ia lupa membuangnya.
+
+"Ini mulai tidak wajar," gumam Pak Tejo, kali ini sambil mengamati langit-langit dengan curiga, seolah-olah mengharapkan debu di sana untuk memberikan penjelasan logis. Permukaan datar meja nomor tiga dan mesin kasir kini digosoknya dengan frekuensi yang hampir panik.
+
+Bu Susi, dengan topi labu siamnya yang anggun, mendekati jendela. "Saya merasakan kehadiran… nokturnal," katanya dengan nada serius. "Energi bersayap kulit."
+
+Mas Bambang tiba-tiba berhenti berbicara pada sangkarnya. Matanya melebar di balik kacamata tebalnya. "Kelelawar!" serunya, sedikit terlalu keras. "Saya tahu! Ini pasti ulah mereka! Profesor Wibisono sudah memperingatkan saya. Mereka adalah agen rahasia malam hari, mengumpulkan data untuk… untuk… entahlah, mungkin untuk perusahaan riset pasar global yang memantau preferensi camilan larut malam!"
+
+Narator cerita ini, yang kebetulan memiliki afinitas tertentu terhadap teori konspirasi yang melibatkan hewan malam dan produk konsumen, merasa bahwa penjelasan Mas Bambang sangat masuk akal, meskipun mungkin sedikit kurang imajinatif. Bisa jadi mereka hanya menginginkan kopi gratis. Semua orang menginginkan kopi gratis, bukan? Terutama makhluk yang harus begadang semalaman.
+
+## Tuntutan Bersayap dan Diplomasi Antarspesies
+
+Kejadian-kejadian aneh mencapai puncaknya ketika Pak Tejo menemukan selembar daun lontar kering tergeletak rapi di atas pemanggang roti yang berdengung. Di atas daun itu, dengan menggunakan getah buah atau sesuatu yang mirip, tertulis pesan dalam serangkaian simbol-simbol runcing yang aneh namun entah bagaimana bisa dipahami:
+
+**"KAMI, PERSATUAN KELELAWAR LOKAL (PKL) SEKTOR 7B, MENGAJUKAN TUNTUTAN: 1. AKSES TANPA BATAS KEPADA GULA SACHET MERK 'MANIS ABADI'. 2. JAM OPERASIONAL WARUNG DIPERPANJANG HINGGA PUKUL 03:00 PAGI. 3. PENGAKUAN RESMI SEBAGAI KONSULTAN KEBERSIHAN UDARA MALAM PROFESIONAL. TANGGAPAN DITUNGGU DALAM 24 JAM TERRESTRIAL. TTD, MORTIMER (KETUA UMUM)."**
+
+Pak Tejo membaca pesan itu tiga kali. Matanya berkedip. Ia melihat ke arah pemanggang roti, lalu ke daun lontar, lalu kembali ke pemanggang roti. Dengungan mesin itu terdengar sedikit lebih menuntut hari itu.
+
+"Mortimer?" tanyanya pada udara kosong. "Sejak kapan kelelawar punya nama seperti itu? Dan serikat pekerja?" Ia menghela napas panjang, merasa beban dunia (atau setidaknya beban sektor 7B) ada di pundaknya.
+
+Bu Susi, hari itu dengan topi berbentuk kembang kol yang mengesankan, mempelajari pesan itu dengan saksama. "Hmm, gaya tulisannya menunjukkan kecerdasan kolektif yang terorganisir. Mereka serius, Pak Tejo. Kita perlu membuka jalur diplomasi."
+
+Mas Bambang sudah sibuk membongkar radio tua di sudut warung. "Diplomasi? Tidak! Ini waktunya bertindak! Profesor Wibisono bilang frekuensi tertentu bisa mengganggu sistem navigasi sonar mereka. Kita perlu membangun… Pemancar Disrupsi Nokturnal!"
+
+Maka dimulailah salah satu negosiasi paling absurd dalam sejarah hubungan antarspesies di tingkat warung pojok. Pak Tejo, didorong oleh Bu Susi, mencoba menulis surat balasan di atas daun pisang (karena kehabisan daun lontar), menanyakan tentang kemungkinan kompromi terkait merk gula sachet dan mempertanyakan kualifikasi PKL sebagai konsultan kebersihan udara. Surat itu ditinggalkannya di dekat pintu belakang bersama semangkuk kecil air gula sebagai tanda niat baik.
+
+Keesokan harinya, surat balasan ditemukan di tempat yang sama, kali ini di atas kulit jeruk bali kering: **"MERK GULA TIDAK DAPAT DINEGOSIASIKAN. KUALIFIKASI KAMI TERUJI OLEH WAKTU DAN ANGIN MALAM. PERTIMBANGKAN KEMBALI TAWARAN KAMI. NB: AIR GULA KURANG MANIS."**
+
+Sementara itu, Bu Susi memutuskan untuk mengambil pendekatan yang lebih langsung. Malam harinya, ia berdiri di luar warung, topi kembang kolnya bersinar samar di bawah lampu jalan yang berkedip-kedip, dan mulai mengeluarkan serangkaian siulan dan klik yang rumit. Ajaibnya, seekor kelelawar yang lebih besar dari yang lain, dengan aura kepemimpinan yang tak salah lagi, turun dari atap dan hinggap di dahan pohon terdekat. Ia mengeluarkan serangkaian decitan bernada tinggi.
+
+"Dia bilang namanya Mortimer," Mas Bambang menerjemahkan dengan penuh percaya diri, padahal ia sedang sibuk menyolder sendok garpu ke badan pemanggang roti. "Dia bilang… dia menghargai upaya diplomasi topi sayuran, tapi tuntutan tetap berlaku. Dia juga bertanya apakah kita punya keju."
+
+Narator, yang kemampuan menerjemahkan bahasa kelelawarnya kira-kira setara dengan kemampuan menyeimbangkan anggaran rumah tangga di atas bola pantai, merasa terjemahan Mas Bambang mungkin sedikit… diimprovisasi. Tapi siapa yang tahu? Mungkin kelelawar memang suka keju. Atau mungkin mereka hanya sopan. Atau mungkin Mas Bambang hanya lapar. Sulit dikatakan.
+
+## Mahakarya Mekanis dan Simfoni Ultrasonik
+
+Mas Bambang bekerja tanpa lelah. Dengan semangat seorang ilmuwan gila yang kekurangan dana riset tapi kelebihan sendok garpu bekas, ia mulai merakit "Pemancar Disrupsi Nokturnal"-nya. Inti dari mesin itu adalah, tentu saja, pemanggang roti monofungsional yang berdengung. Ia menempelkan antena radio tua ke satu sisi, beberapa gulungan kawat tembaga dari kabel telepon bekas ke sisi lain, dan menghiasinya dengan koleksi sendok, garpu, dan sedotan plastik yang dipungutnya dari sekitar warung. Hasil akhirnya tampak seperti persilangan antara instalasi seni avant-garde yang gagal dan alat dapur yang mengalami kecelakaan industri parah.
+
+"Menurut perhitungan Profesor Wibisono," jelas Mas Bambang sambil mengencangkan baut terakhir (yang sebenarnya adalah tutup botol limun), "ketika diaktifkan, kombinasi dengungan asli pemanggang roti, resonansi logam sendok garpu, dan medan elektromagnetik dari antena akan menciptakan gelombang sub-sonik yang sangat tidak nyaman bagi struktur telinga dalam *Chiroptera*."
+
+Pak Tejo menatap alat itu dengan skeptis. "Yakin ini aman, Mas?"
+
+"Tentu saja!" seru Mas Bambang. "Paling banter hanya akan menyebabkan gangguan sementara pada siaran radio AM dalam radius lima meter dan mungkin membuat kucing tetangga sedikit pusing. Risiko yang bisa diterima!"
+
+Malam penentuan tiba. Batas waktu 24 jam terestrial dari Mortimer telah berlalu beberapa jam yang lalu. Suasana di dalam warung tegang. Pak Tejo mondar-mandir sambil tanpa sadar mengelap meja nomor lima, yang biasanya tidak pernah ia pedulikan. Bu Susi, mengenakan topi jagung manis terbaiknya, berdiri tegak di dekat jendela, siap untuk diplomasi darurat. Mas Bambang berdiri dengan bangga di samping mahakaryanya, kabel listrik terhubung ke stopkontak, jarinya melayang di atas tombol 'ON' (yang sebenarnya adalah tombol 'Panggang' pada pemanggang roti).
+
+Di luar, malam menjadi lebih gelap. Suara kepakan sayap terdengar semakin banyak, semakin dekat. Bayangan-bayangan melesat di jendela. Dari atap terdengar suara decitan kolektif yang terdengar… tidak sabar.
+
+"Mereka datang!" bisik Bu Susi.
+
+"Saatnya!" seru Mas Bambang, dan dengan penuh drama, ia menekan tombol 'Panggang'.
+
+Pemanggang roti itu mulai berdengung. Tapi kali ini berbeda. Dengungannya lebih keras, lebih dalam, dengan nada vibrato aneh yang membuat gigi terasa sedikit ngilu. Kawat tembaga mulai berpendar dengan cahaya biru redup. Sendok dan garpu yang menempel di badannya bergetar hebat. Asap tipis berwarna ungu mulai mengepul dari slot roti, membawa aroma ozon dan… sesuatu yang samar-samar seperti roti panggang yang sangat, sangat tua.
+
+Dan kemudian sesuatu yang tidak terduga terjadi. Di dekat pemanggang roti, di atas piring kecil yang terlupakan, tergeletak sepotong keju cheddar sisa sarapan Pak Tejo tadi pagi. Panas intens yang tidak biasa dari pemanggang roti yang dimodifikasi mulai memanggang keju itu. Hanya di satu sisi, tentu saja. Aroma keju panggang yang gurih mulai memenuhi udara, bercampur dengan bau ozon dan asap ungu.
+
+Di luar, decitan kelelawar tiba-tiba berhenti. Hening sejenak. Lalu, alih-alih suara kepanikan atau kelelawar yang berjatuhan karena disorientasi sonik, yang terdengar adalah gelombang decitan baru. Decitan yang terdengar… gembira? Antusias?
+
+Cahaya biru dari kawat tembaga dan dengungan bernada tinggi dari pemanggang roti, yang menurut teori Mas Bambang seharusnya mengusir kelelawar, tampaknya memiliki efek sebaliknya. Frekuensi aneh yang dihasilkan oleh mesin darurat itu, yang mungkin secara tidak sengaja meniru panggilan kawin langka dari spesies ngengat raksasa yang telah punah atau mungkin hanya nada yang menyenangkan bagi telinga kelelawar, bertindak sebagai sirene pemanggil.
+
+Ditambah lagi dengan aroma keju panggang satu sisi yang menggoda. Ternyata, menurut legenda urban di kalangan komunitas kelelawar lokal (sebuah fakta yang sering diabaikan oleh ahli biologi arus utama), keju panggang satu sisi dianggap sebagai makanan para dewa kelelawar, sebuah hidangan mitos yang hanya dibicarakan dalam bisikan di gua-gua paling gelap.
+
+Narator, yang kini merasa agak lapar setelah memikirkan keju panggang, harus mengakui bahwa ia tidak melihat ini datang. Rencananya tampak solid di atas kertas (atau daun lontar). Tapi alam semesta memiliki selera humor yang aneh, terutama di sekitar warung pojok yang jamnya berjalan mundur.
+
+## Konsulat Baru dan Menu Kejutan
+
+Kekacauan yang terjadi selanjutnya bukanlah jenis kekacauan yang melibatkan teriakan dan kehancuran. Itu lebih seperti… pesta kejutan yang sangat tidak terorganisir. Kelelawar tidak menyerang; mereka berbondong-bondong masuk melalui jendela dan pintu yang terbuka, tertarik oleh simfoni ultrasonik pemanggang roti dan aroma surgawi keju panggang. Mereka terbang berputar-putar di bawah langit-langit warung dalam pola yang tampak seperti tarian udara yang agak kacau. Beberapa mendarat dengan sopan di kursi kosong, sementara yang lain melayang-layang di dekat pemanggang roti, menatapnya dengan penuh kekaguman (atau mungkin hanya mencoba mencari tahu cara kerja termostatnya).
+
+Mortimer sendiri mendarat dengan anggun di atas mesin kasir "Kalkulus Prima", tepat di sebelah potongan keju panggang satu sisi yang kini berwarna cokelat keemasan sempurna di bagian atasnya. Ia mengeluarkan serangkaian decitan lembut, yang kali ini diterjemahkan oleh Bu Susi (yang ternyata memiliki bakat terpendam dalam linguistik *Chiroptera* setelah bertahun-tahun berkomunikasi dengan sayuran di kepalanya) sebagai, "Wah… persis seperti yang diceritakan Nenek Buyut Kelelawar."
+
+Pak Tejo, setelah kejutan awalnya mereda, menyadari bahwa ini mungkin bukan invasi, melainkan… peluang bisnis? Ia dengan ragu menawarkan sisa gula sachet merk "Manis Abadi" kepada beberapa kelelawar terdekat, yang menerimanya dengan anggukan kecil yang sopan sebelum dengan cekatan membukanya.
+
+Mas Bambang menatap Pemancar Disrupsi Nokturnal-nya, yang kini lebih mirip Pemanggil Pesta Kelelawar, dengan ekspresi bingung. "Profesor Wibisono pasti salah hitung konstanta Planck," gumamnya pada gagang sangkar.
+
+Malam itu berakhir bukan dengan pertempuran, tetapi dengan perjanjian damai yang aneh, yang ditandatangani (atau lebih tepatnya, dicap dengan jejak sayap mungil yang dibasahi tinta kopi) di atas serbet kertas. Warung Pojok "Mekar Jaya Abadi Selamanya" secara resmi berganti nama menjadi "Warung Pojok & Konsulat Kelelawar Mekar Jaya Abadi Selamanya".
+
+PKL Sektor 7B mendapatkan hak eksklusif atas gula sachet "Manis Abadi" dan jam operasional yang diperpanjang hingga fajar menyingsing pada malam-malam tertentu. Sebagai imbalannya, mereka setuju untuk menyediakan layanan pengendalian hama serangga malam gratis di sekitar warung dan membentuk tim pencari kunci sukarela untuk membantu Pak Tejo menemukan kunci motornya yang secara misterius selalu hilang setiap Rabu pagi. Status mereka sebagai "Konsultan Kebersihan Udara Malam Profesional" diakui secara de facto, meskipun tidak ada yang benar-benar yakin apa tugasnya.
+
+Pemanggang roti monofungsional yang berdengung menjadi artefak penting, hampir suci. Setiap Selasa malam, ia dinyalakan untuk "Konser Ultrasonik Mingguan," sebuah acara yang sangat populer di kalangan komunitas kelelawar lokal dan beberapa penggemar musik eksperimental manusia yang tersesat. Keju panggang satu sisi ditambahkan ke menu sebagai hidangan spesial bernama "Kejutan Mortimer," yang dengan cepat menjadi bestseller, meskipun Pak Tejo masih belum menemukan cara untuk memanggang kedua sisinya secara bersamaan.
+
+Kehidupan di warung menemukan keseimbangan baru yang aneh. Pak Tejo akhirnya berhasil membersihkan noda kopi samar di meja nomor tiga yang telah menghantuinya selama bertahun-tahun (ternyata noda itu hanya terlihat di bawah cahaya bulan purnama saat Merkurius sedang retrograde, sebuah detail yang dijelaskan dengan sabar oleh Mortimer). Bu Susi mulai merancang lini topi baru yang terinspirasi dari kelelawar, menampilkan model buah-buahan nokturnal eksotis. Mas Bambang, setelah menerima kenyataan bahwa Profesor Wibisono mungkin tidak mahatahu, mulai mengalihkan perhatiannya. Ia sekarang sering terlihat bercakap-cakap dengan penuh perhatian pada pemanggang roti yang berdengung itu, seolah-olah mencoba memahami rahasia terdalam dari elemen pemanas dan roti yang tidak merata.
+
+Dan begitulah, di sudut kota yang terlupakan oleh peta, sebuah warung pojok sederhana menjadi pusat diplomasi antarspesies, tempat manusia, kelelawar, dan pemanggang roti yang temperamental hidup berdampingan dalam harmoni yang sedikit bising dan sangat absurd. Narator, sambil menyeruput secangkir "Kopi Hitam Standar Universal," hanya bisa menyimpulkan bahwa terkadang, solusi paling aneh datang dari tempat yang paling tidak terduga, terutama jika melibatkan keju panggang dan frekuensi ultrasonik yang tepat. Atau mungkin semua ini hanya mimpi demam akibat terlalu banyak minum kopi basi. Siapa yang bisa benar-benar yakin?
+
+---
+**Illustration:** "An absurdly chaotic yet cheerful scene inside a dimly lit, quirky Indonesian corner store (warung pojok). In the center, a vintage, humming toaster oven rigged with spoons, forks, wires, and an old radio antenna spews purple smoke. A single slice of cheese, perfectly toasted on only one side, sits near it. A panicked middle-aged Indonesian man (Pak Tejo) wipes a specific table frantically. A woman (Bu Susi) wearing a giant corn-shaped hat watches calmly. A young man (Mas Bambang) with thick glasses proudly gestures at the smoking contraption. The air is filled with numerous bats flying in cheerful, looping patterns, some perched on chairs, one large bat (Mortimer) sitting regally on an old cash register near the one-sided toasted cheese. The overall mood is bizarrely festive rather than frightening. Style: Whimsical, slightly retro cartoonish, akin to illustrations in humorous sci-fi novels."

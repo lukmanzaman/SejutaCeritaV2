@@ -1,0 +1,120 @@
+# Melodi Sirip di Pantai Goyang
+
+Di sebuah lekukan pesisir yang entah bagaimana selalu berhasil luput dari perhatian pembuat peta yang terlalu serius dan lebih fokus pada garis lurus serta sudut siku-siku, terhamparlah Pantai Goyang Sirip. Nama ini bukanlah hasil dari imajinasi berlebihan biro pariwisata setempat (yang sebenarnya hanya terdiri dari Pak Broto dan keponakannya yang lebih tertarik pada koleksi perangko bergambar serangga langka), melainkan sebuah deskripsi akurat tentang jiwa kolektif penduduknya. Di Pantai Goyang Sirip, hidup berputar mengelilingi satu poros fundamental: musik dangdut, khususnya varian koplo yang bisa membuat jangkar kapal pun ikut bergoyang. Dari nelayan yang menyenandungkan cengkok melayu sambil menarik jala hingga ibu-ibu yang mengulek sambal dengan ritme gendang imajiner, dangdut adalah udara yang mereka hirup, air yang mereka minum, dan alasan utama mengapa populasi kepiting di wilayah itu memiliki tingkat stres yang tidak biasa. Puncak dari obsesi musikal ini adalah Kontes Goyang Bahari Nusantara tahunan, sebuah ajang prestise lokal yang tingkat keseriusannya hanya bisa disaingi oleh perdebatan sengit tentang resep gulai kepala ikan terbaik. Dan tahun ini, kontes tersebut menjanjikan sesuatu yang jauh melampaui goyangan pinggul biasa. Sesuatu yang... bersirip.
+
+## Dentuman Gendang di Ufuk Barat
+
+Pak Broto, pria tambun dengan kumis melintang yang tampaknya memiliki medan gravitasinya sendiri dan selalu mengenakan kemeja batik dengan motif yang bisa menyebabkan disorientasi ringan jika ditatap terlalu lama, adalah Ketua Panitia Abadi Kontes Goyang Bahari Nusantara. Posisi ini dipegangnya bukan karena kemampuan organisasinya yang luar biasa (yang sejujurnya agak meragukan), melainkan karena tidak ada orang lain yang cukup berani atau cukup kurang kerjaan untuk mengambil alih. Setiap tahun, Pak Broto menghadapi tantangan yang sama: bagaimana membuat kontes tahun ini lebih heboh dari tahun sebelumnya, sebuah tugas yang semakin sulit mengingat standar kehebohan di Pantai Goyang Sirip sudah setinggi pohon kelapa yang paling ambisius.
+
+Tahun-tahun sebelumnya telah menyaksikan berbagai upaya spektakuler: panggung terapung yang hampir hanyut ke laut lepas (dua kali), penampilan spesial dari biduan lokal yang suaranya mampu memecahkan kaca jendela pada radius lima puluh meter, hingga lomba kostum dangdut antar kucing (yang berakhir dengan kekacauan total dan trauma berkepanjangan bagi para peserta felin). Namun, tahun ini, Pak Broto merasa buntu. Ide-ide terasa basi, semangat terasa loyo. Ia menghabiskan hari-harinya mondar-mandir di kantornya (yang juga merangkap sebagai gudang jala dan tempat penyimpanan koleksi kaset dangdut lawasnya), sambil sesekali memandang laut dengan tatapan nanar, seolah berharap inspirasi akan melompat keluar dari ombak seperti ikan terbang yang salah arah.
+
+Saat itulah desas-desus pertama mulai beredar, dibawa oleh angin laut dan obrolan di warung kopi pinggir pantai. Awalnya samar, seperti bisikan hantu laut yang kurang kerjaan. "Ada yang aneh di dekat Karang Berbisik," kata seorang nelayan tua pada temannya, sambil menyeruput kopi sepahit kenyataan hidup. "Aku dengar suara... seperti gendang, tapi dari dalam air." Yang lain menimpali, "Bukan hanya suara, Mat. Kemarin perahuku hampir terbalik. Ada sesuatu besar, licin, bergerak-gerak aneh mengikuti lagu dari radio bututku."
+
+Pak Broto awalnya mengabaikan cerita-cerita ini sebagai produk sampingan dari terlalu banyak terpapar sinar matahari dan lagu dangdut bertempo cepat. "Paling-paling dugong kesasar yang kekenyangan rumput laut," gumamnya pada dirinya sendiri. Namun, laporan-laporan itu terus berdatangan, semakin spesifik dan semakin sulit dipercaya. Hingga suatu sore, seorang anak kecil berlari terengah-engah ke arahnya, matanya terbelalak seperti baru saja melihat hantu penunggu pohon mangga menari poco-poco. "Pak Broto! Pak Broto! Lumba-lumba! Lumba-lumbanya joged!"
+
+## Profesor Eksentrik dan Simfoni Sonar
+
+Bersamaan dengan munculnya fenomena lumba-lumba berjoged, Pantai Goyang Sirip juga kedatangan penghuni baru yang tak kalah eksentrik: Profesor Flicks Diptera. Profesor ini adalah tipe ilmuwan yang tampaknya melangkah keluar dari buku komik fiksi ilmiah anggaran rendah. Tinggi kurus, dengan rambut yang berdiri menantang gravitasi seolah baru saja mengalami kejut listrik ringan (yang mungkin saja benar), dan kacamata tebal yang membuat matanya terlihat seperti dua ikan mas koki yang terjebak di akuarium kecil. Ia memperkenalkan dirinya sebagai ahli bio-akustik kelautan, sebuah bidang yang bagi penduduk desa terdengar sama asingnya dengan konsep membayar pajak tepat waktu.
+
+Profesor Diptera menyewa sebuah gubuk reyot di ujung pantai, yang dengan cepat ia ubah menjadi laboratorium darurat yang penuh dengan kabel berseliweran, osiloskop berkedip-kedip, dan antena-antena aneh yang menyerupai jemuran pakaian logam dari peradaban alien. Ia jarang berbicara dengan penduduk lokal, lebih sering terlihat berjalan di sepanjang pantai pada jam-jam ganjil, membawa perangkat yang mengeluarkan bunyi 'bip' dan 'bup' misterius, atau menatap laut dengan intensitas seorang filsuf yang sedang merenungkan makna terdalam dari keberadaan seekor kerang.
+
+Ketertarikannya yang paling menonjol adalah pada frekuensi suara tertentu. Ia bisa menghabiskan waktu berjam-jam merekam suara deburan ombak, nyanyian burung camar, bahkan dengkuran Pak Broto saat tidur siang di kantornya (yang secara tidak sengaja terekam oleh salah satu mikrofon sensitifnya). Namun, fokus utamanya adalah suara-suara dari bawah permukaan laut. Ia mengklaim sedang meneliti "pola komunikasi sonik non-tradisional pada mamalia laut cerdas", sebuah penjelasan yang hanya membuat penduduk desa menggaruk-garuk kepala mereka yang tidak gatal.
+
+Pertemuan pertamanya dengan Pak Broto terjadi ketika salah satu antena Profesor Diptera secara tidak sengaja menyangkut di jala ikan milik Pak Broto. Percakapan yang terjadi kemudian adalah sebuah studi kasus dalam kesalahpahaman antar-disiplin ilmu.
+
+"Profesor," kata Pak Broto, berusaha melepaskan jala dari perangkat aneh itu, "Benda ini mengganggu tangkapan saya. Ini daerah penangkapan ikan, bukan tempat mainan radio-radioan."
+
+"Ah, Tuan Broto," sahut Profesor Diptera, matanya berbinar di balik kacamatanya, "Ini bukan mainan! Ini adalah Resonator Frekuensi Harmonik Ultra-Sensitif Mark IV! Saya sedang mencoba mengisolasi... ah, bagaimana menjelaskannya... semacam 'tanda tangan' akustik unik di area ini. Ada anomali sonik yang sangat menarik. Frekuensi sekitar 75-85 kHz menunjukkan pola modulasi yang tidak biasa, hampir... ritmis."
+
+Pak Broto hanya menatapnya kosong. "Ritmis? Seperti dangdut?"
+
+Profesor Diptera mengerutkan kening. "Dangdut? Musik populer lokal itu? Hmm, secara teoritis mungkin ada tumpang tindih frekuensi harmonik tertentu, terutama pada instrumen perkusi sintetis... tapi saya ragu itu relevan dengan..."
+
+Sebelum Profesor Diptera bisa menyelesaikan kalimatnya, teriakan anak kecil tentang lumba-lumba joged terdengar dari kejauhan. Wajah Profesor Diptera mendadak berubah. Ada kilatan aneh di matanya, campuran antara rasa ingin tahu ilmiah dan sesuatu yang lain, sesuatu yang sulit dibaca. "Lumba-lumba... berjoged?" gumamnya. "Frekuensi... ritme... menarik sekali." Ia segera melupakan antenanya yang tersangkut dan bergegas menuju sumber keributan, meninggalkan Pak Broto yang semakin bingung dengan jalanya yang kini berbau ozon samar.
+
+## Debut Sensasional Delphina Sonata
+
+Keributan itu berpusat di sebuah teluk kecil yang biasanya tenang, tempat beberapa perahu nelayan sedang bersandar. Di tengah teluk, seekor lumba-lumba hidung botol yang tampak sehat dan berkilauan sedang melakukan sesuatu yang, dengan standar kewarasan manapun, hanya bisa digambarkan sebagai joged. Bukan sekadar lompatan atau putaran biasa yang sering dilakukan lumba-lumba. Ini adalah serangkaian gerakan meliuk, kibasan ekor yang presisi, dan anggukan kepala yang entah bagaimana sinkron dengan irama lagu dangdut koplo yang mengalun keras dari radio transistor butut di salah satu perahu.
+
+Lumba-lumba itu – yang kemudian diberi nama Delphina Sonata oleh seorang nelayan puitis yang baru saja memenangkan taruhan kecil – bergerak dengan kelincahan yang memukau. Siripnya bergetar mengikuti dentuman gendang, tubuhnya meliuk seperti penari perut profesional saat melodi suling mengalun, dan sesekali ia melompat keluar dari air dengan putaran yang diakhiri dengan kibasan ekor yang tampaknya setara dengan goyang ngebor versi akuatik.
+
+Penduduk desa yang berkumpul di tepi pantai terbagi antara takjub dan tidak percaya. Beberapa bertepuk tangan, yang lain menganga, dan ada pula yang mulai berspekulasi tentang pertanda akhir zaman atau mungkin hanya efek samping dari makan ikan yang kurang segar.
+
+Di tengah kerumunan itu, Profesor Flicks Diptera berdiri terpaku, perangkat perekamnya diarahkan ke Delphina. Wajahnya adalah topeng konsentrasi ilmiah yang nyaris fanatik. Ia mencatat setiap gerakan, setiap suara klik dan siulan yang dikeluarkan Delphina, membandingkannya dengan grafik bergelombang di layar osiloskop portabelnya.
+
+Dan seolah situasi belum cukup absurd, munculah Kepiting Kertarajasa. Kepiting pertapa ini, yang entah bagaimana berhasil menemukan cangkang bekas kaleng biskuit sebagai rumahnya, muncul dari balik batu karang dan dengan langkah terhuyung-huyung mendekati kerumunan. Dengan capitnya, ia memberi isyarat ke arah Delphina, lalu ke arah Pak Broto, lalu kembali ke Delphina, seolah-olah memperkenalkan klien barunya. Sejak saat itu, secara de facto, Kepiting Kertarajasa dianggap sebagai 'manajer' Delphina Sonata, sebuah peran yang ia jalankan dengan kombinasi unik antara oportunisme krustasea dan ketidakpedulian total.
+
+## Dari Sensasi Menjadi Kontestan
+
+Berita tentang Delphina Sonata menyebar lebih cepat daripada gosip terbaru tentang perselingkuhan kepala desa (yang ternyata hanya kesalahpahaman melibatkan seekor kambing dan seikat kangkung). Media lokal (yang terdiri dari satu buletin desa yang dicetak stensil dan akun media sosial yang dikelola oleh keponakan Pak Broto) meliputnya secara besar-besaran. Judul-judul seperti "Lumba-Lumba Goyang Koplo Gemparkan Pantai Goyang Sirip!" dan "Delphina: Diva Baru dari Lautan?" menghiasi halaman depan buletin dan beranda media sosial.
+
+Pak Broto, setelah pulih dari kebingungan awalnya, melihat peluang emas. Ini adalah sensasi yang ia butuhkan! Lumba-lumba joged dangdut! Ini jauh lebih heboh daripada kucing berkostum atau panggung terapung yang hampir karam. Dengan semangat baru, ia mengumumkan keputusan yang mengguncang tradisi Kontes Goyang Bahari Nusantara: Delphina Sonata secara resmi diundang untuk menjadi kontestan kehormatan.
+
+Keputusan ini, tentu saja, memicu reaksi beragam. Sebagian besar warga menyambutnya dengan antusiasme. Mereka melihat Delphina sebagai maskot baru desa, sebuah keajaiban alam yang memilih Pantai Goyang Sirip sebagai panggungnya. Namun, ada juga suara-suara skeptis. Beberapa nelayan konservatif bergumam tentang melanggar hukum alam dan mengundang kemarahan dewa laut (yang menurut mereka lebih menyukai irama keroncong). Peserta kontes manusia lainnya merasa tidak senang. Bagaimana mungkin mereka bersaing dengan seekor lumba-lumba? Itu tidak adil! Goyangannya terlalu licin, terlalu... basah!
+
+Sementara itu, Profesor Diptera semakin intensif dalam 'studinya'. Ia sering terlihat di dekat teluk tempat Delphina biasa muncul, kadang-kadang mengapung di atas ban dalam sambil memegang hidrofon, kadang-kadang duduk di batu karang sambil memainkan serangkaian nada aneh dari perangkat yang menyerupai seruling logam. Ia mengklaim sedang 'mengkalibrasi respons akustik subjek', sebuah penjelasan yang terdengar cukup ilmiah untuk membungkam pertanyaan lebih lanjut, meskipun tidak ada yang benar-benar mengerti apa artinya. Interaksinya dengan Delphina tampak semakin terkoordinasi, seolah ada semacam komunikasi non-verbal yang terjadi di antara mereka, diatur oleh bunyi 'bip' dan 'bup' misterius sang profesor. Ini membuat beberapa warga curiga, namun kehebohan menyambut kontes mengalahkan kecurigaan tersebut. Semua mata tertuju pada malam final, bertanya-tanya: bisakah seekor lumba-lumba benar-benar memenangkan Kontes Goyang Bahari Nusantara?
+
+## Latihan, Negosiasi Capit, dan Upaya Sabotase Ikan Asin
+
+Persiapan menuju malam final berjalan dengan tingkat kekacauan yang hanya bisa dicapai di Pantai Goyang Sirip. Sesi latihan Delphina menjadi tontonan tersendiri. Pak Broto akan memutar lagu-lagu dangdut koplo terbaru dari sound system raksasa yang dipasang di tepi pantai, sementara Profesor Diptera berdiri di perahu kecil, mengarahkan perangkat anehnya ke arah Delphina. Anehnya, gerakan Delphina tampak semakin halus dan terstruktur, seolah ia benar-benar 'belajar' koreografi baru. Profesor Diptera hanya tersenyum misterius ketika ditanya, bergumam tentang "pengkondisian respons melalui stimulus sonik terpola".
+
+Kepiting Kertarajasa, sang manajer, memanfaatkan situasi ini sebaik mungkin. Ia sering terlihat mendekati Pak Broto, capitnya menjepit secarik daun lontar yang entah bagaimana berhasil ia goresi dengan pola-pola yang dianggapnya sebagai proposal kontrak. Negosiasi antara Pak Broto dan seekor kepiting pertapa adalah pemandangan yang sureal.
+
+"Dengar, Kertarajasa," kata Pak Broto, berjongkok di pantai, "Aku tidak bisa memberimu bayaran berupa udang segar setiap hari. Anggaran panitia terbatas. Bagaimana kalau kerang rebus dua kali seminggu?"
+
+Kepiting itu hanya menggerakkan capitnya dengan gaya menolak, lalu menunjuk ke arah laut, seolah mengindikasikan bahwa kliennya pantas mendapatkan standar yang lebih tinggi. Akhirnya, kesepakatan tercapai: bayaran berupa akses tak terbatas ke sisa-sisa umpan ikan di dermaga dan sebuah topi pesta kecil dari kertas krep untuk dipakai Kertarajasa di malam final.
+
+Namun, tidak semua orang senang dengan popularitas Delphina. Beberapa peserta manusia, yang merasa peluang mereka untuk memenangkan piala berbentuk ikan mas bergoyang semakin menipis, mulai merencanakan sabotase. Upaya pertama melibatkan penyebaran gosip bahwa Delphina sebenarnya adalah robot mata-mata dari desa sebelah. Upaya kedua, yang lebih licik, adalah mencoba memancing Delphina menjauh dari area latihan dengan menggunakan ikan asin berkualitas rendah. Rencana ini gagal total ketika Delphina, yang rupanya memiliki selera tinggi, hanya menatap ikan asin itu dengan pandangan menghina sebelum kembali berlatih goyangannya. Upaya sabotase terakhir melibatkan usaha untuk mengganti kaset dangdut Pak Broto dengan rekaman ceramah tentang bahaya kolesterol, namun digagalkan oleh keponakan Pak Broto yang kebetulan sedang mencari perangko di gudang.
+
+Ketegangan terasa di udara, bercampur dengan aroma garam laut dan antisipasi malam final. Pantai Goyang Sirip menahan napas, siap menyaksikan pertarungan antara goyangan manusia dan liukan mamalia laut.
+
+## Gemerlap Panggung Terapung dan Goyangan Pamungkas
+
+Malam final Kontes Goyang Bahari Nusantara tiba dengan segala kemeriahan yang diharapkan. Panggung terapung, yang tahun ini secara ajaib tidak tampak akan tenggelam, dihiasi dengan lampu kelap-kelip warna-warni dan janur kuning. Penonton memadati pantai, membawa tikar, makanan ringan, dan tingkat antusiasme yang biasanya hanya terlihat saat pembagian bantuan langsung tunai. Juri, yang terdiri dari Pak Broto, kepala desa (yang tampak sedikit bingung sepanjang acara), dan seorang biduanita dangdut lokal semi-pensiun bernama Mbak Rumi Sirait (yang terkenal dengan goyang 'senggol bacok'-nya), duduk di meja kehormatan dengan ekspresi serius.
+
+Penampilan para kontestan manusia bervariasi. Ada yang mencoba meniru gaya bintang dangdut ibu kota dengan hasil yang kurang meyakinkan, ada yang menampilkan goyangan tradisional yang sudah sedikit ketinggalan zaman, dan ada pula yang terlalu bersemangat hingga hampir terjatuh dari panggung terapung. Suasana meriah, namun jelas terasa bahwa semua orang menunggu penampilan bintang utama: Delphina Sonata.
+
+Akhirnya, tiba giliran Delphina. Lampu sorot diarahkan ke permukaan air di depan panggung. Musik pengiring – sebuah remix koplo dari lagu dangdut klasik tentang cinta segitiga dan hutang pinjaman online – mulai menggelegar dari sound system. Keheningan melanda penonton.
+
+Dan kemudian, ia muncul. Delphina melompat keluar dari air dengan putaran anggun, tubuhnya berkilauan di bawah cahaya lampu. Ia mendarat kembali dengan percikan elegan dan memulai penampilannya. Goyangannya malam itu adalah puncak dari 'latihannya'. Lebih lincah, lebih presisi, dan entah bagaimana, lebih penuh perasaan daripada sebelumnya. Ia meliuk, berputar, mengibas ekor, bahkan sesekali menyemburkan air ke udara dalam pola ritmis yang sempurna mengikuti irama gendang. Penonton bersorak-sorai, terpukau oleh pemandangan yang luar biasa absurd sekaligus menakjubkan itu. Mbak Rumi Sirait bahkan terlihat mengangguk-angguk setuju, mungkin mengenali beberapa elemen 'goyang senggol bacok' dalam gerakan Delphina.
+
+Di sudut panggung, Pak Broto tersenyum lebar, sudah membayangkan liputan media dan potensi pariwisata. Kepiting Kertarajasa, mengenakan topi pesta kertas krepnya yang miring, menggosok-gosokkan capitnya dengan puas.
+
+## Intervensi Frekuensi Tinggi
+
+Tepat ketika Delphina mencapai klimaks penampilannya, melakukan serangkaian lompatan tinggi yang disambut tepuk tangan meriah, sesuatu yang aneh terjadi. Profesor Flicks Diptera, yang sedari tadi berdiri diam di tepi pantai dengan perangkatnya, tiba-tiba menekan sebuah tombol besar berwarna merah. Antena di perangkatnya mulai berputar dan mengeluarkan dengungan bernada tinggi yang samar, nyaris tak terdengar di tengah riuhnya musik dangdut.
+
+Seketika, perilaku Delphina berubah. Goyangan koplonya yang energetik berhenti mendadak. Ia membeku sejenak di udara, lalu mendarat dengan kaku. Musik terus bermain, tetapi Delphina tidak lagi bergerak mengikuti irama. Sebaliknya, ia mulai melakukan serangkaian gerakan yang sama sekali berbeda: pola-pola geometris yang kompleks, putaran presisi seperti balerina mekanik, dan semburan air yang kini membentuk simbol-simbol aneh di udara. Gerakannya terstruktur, repetitif, dan sama sekali tidak ada hubungannya dengan dangdut, lebih mirip semacam bahasa isyarat akuatik yang rumit atau tarian ritual dari peradaban bawah laut yang hilang.
+
+Musik berhenti mendadak atas isyarat Pak Broto yang panik. Penonton terdiam, kebingungan melanda. Apa yang terjadi? Apakah ini bagian dari pertunjukan? Mengapa lumba-lumba itu berhenti berjoged dan mulai bertingkah seperti sedang mencoba menyelesaikan soal kalkulus dengan tubuhnya?
+
+Profesor Diptera berjalan tenang ke tepi panggung, perangkatnya masih berdengung. "Maaf atas interupsi ini," katanya dengan suara yang diperkuat oleh mikrofon yang ia rebut dari pembawa acara. "Tapi ada sedikit kesalahpahaman yang perlu diluruskan."
+
+## Kebenaran yang Licin dan Manajer yang Kabur
+
+Kekacauan adalah kata yang terlalu ringan untuk menggambarkan apa yang terjadi selanjutnya. Penonton mulai berbisik, lalu berseru. Pak Broto melompat-lompat di panggung, menuntut penjelasan. Mbak Rumi Sirait tampak tersinggung, mungkin merasa gerakan baru Delphina menjiplak salah satu koreografi rahasianya.
+
+"Tenang, tenang!" seru Profesor Diptera, mencoba mengatasi kebisingan. "Apa yang Anda saksikan selama ini, yang Anda sebut 'joged dangdut', sebenarnya bukanlah perilaku sukarela dari subjek... maksud saya, Delphina."
+
+Ia kemudian meluncurkan penjelasan panjang lebar yang penuh dengan jargon ilmiah, gelombang radio, modulasi frekuensi, dan referensi pada penelitiannya tentang komunikasi antar-spesies. Intinya, menurut Profesor Diptera, 'bakat' joged Delphina adalah respons tak sadar terhadap frekuensi harmonik tertentu dalam musik dangdut koplo yang secara kebetulan – benar-benar kebetulan kosmik yang sangat aneh – mirip dengan pola sinyal eksperimental yang sedang ia uji coba untuk berkomunikasi dengan mamalia laut. Sinyal dari perangkatnya secara tidak sengaja 'bocor' ke laut selama berbulan-bulan, mengkondisikan Delphina untuk merespons irama dangdut dengan gerakan-gerakan tersebut.
+
+"Dangdut itu," jelas Profesor Diptera dengan antusiasme seorang ilmuwan yang baru saja membuktikan hipotesis gilanya, "tanpa sengaja bertindak sebagai 'kunci' sonik yang memicu respons motorik terprogram! Sangat menarik! Tapi frekuensi yang baru saja saya aktifkan," ia menepuk perangkatnya, "adalah frekuensi komunikasi 'asli' yang sedang saya kembangkan. Gerakan yang Anda lihat sekarang adalah respons Delphina terhadap bahasa yang sebenarnya, bukan kebisingan latar dangdut!"
+
+Pak Broto menatapnya dengan pandangan tidak percaya, bergantian antara marah dan ingin menangis. "Jadi... dia tidak benar-benar suka dangdut?" tanyanya dengan suara tercekat.
+
+"Secara neurologis, konsep 'suka' pada mamalia laut non-primata terhadap musik antropogenik kompleks masih sangat diperdebatkan," jawab Profesor Diptera, sama sekali tidak membantu.
+
+Di tengah kekacauan itu, Kepiting Kertarajasa, menyadari bahwa sumber pendapatannya yang baru ditemukan telah menguap (atau lebih tepatnya, terungkap sebagai fenomena ilmiah yang aneh), diam-diam melepaskan topi pestanya dan mencoba menyelinap pergi dari panggung, capitnya masih menjepit erat kantong kecil berisi sisa umpan ikan yang merupakan 'honorarium'nya.
+
+## Resolusi Mengambang di Air Tenang
+
+Malam final Kontes Goyang Bahari Nusantara berakhir bukan dengan dentuman, melainkan dengan kebingungan kolektif. Profesor Diptera, dengan alasan "penelitian lebih lanjut untuk memahami potensi komunikasi antar-spesies", membawa Delphina pergi bersamanya. Lumba-lumba itu mengikuti perahu kecil sang profesor, kini bergerak dengan pola-pola geometris yang tenang, merespons bunyi 'bip' dan 'bup' dari perangkat aneh itu, meninggalkan riak-riak kebingungan di belakangnya. Nasib Delphina selanjutnya menjadi bahan spekulasi liar di Pantai Goyang Sirip: apakah ia akan menjadi duta besar pertama antara manusia dan lumba-lumba, atau hanya berakhir sebagai subjek penelitian di laboratorium terapung Profesor Diptera yang semakin aneh? Tidak ada yang tahu pasti.
+
+Kontes Goyang Bahari Nusantara tahun itu secara resmi dibatalkan karena "gangguan teknis dan fenomena alam tak terduga". Piala ikan mas bergoyang disimpan kembali di gudang Pak Broto, menunggu kesempatan lain untuk diperebutkan. Pantai Goyang Sirip perlahan kembali ke rutinitasnya, meskipun sedikit lebih sepi tanpa kehadiran lumba-lumba joged dan sedikit lebih waspada terhadap ilmuwan eksentrik yang membawa peralatan aneh.
+
+Pak Broto, setelah beberapa hari meratapi potensi pendapatan pariwisata yang hilang, mulai merencanakan kontes tahun depan. "Mungkin gurita bermain gamelan?" gumamnya pada diri sendiri, sambil menatap laut dengan tatapan penuh harap yang sama seperti sebelumnya. "Atau mungkin... kontes menyanyi antar terumbu karang?"
+
+Sementara itu, beberapa hari kemudian, Kepiting Kertarajasa terlihat di pantai yang lebih terpencil. Ia tidak lagi memakai cangkang kaleng biskuit, melainkan cangkang kerang biasa. Namun, ia tampak sibuk, menggerak-gerakkan capitnya dengan gaya memerintah ke arah sekawanan ubur-ubur yang mengambang pasif di air dangkal. Rupanya, naluri manajerialnya terlalu kuat untuk dipadamkan. Ia sedang mencoba menegosiasikan kontrak penampilan eksklusif untuk klien barunya yang transparan dan berlendir.
+
+---
+**Illustration:** "A wildly colorful floating stage on a tropical Indonesian beach at night, spotlights illuminating a dolphin leaping gracefully mid-air above the water, wearing a tiny, ill-fitting sequined vest. On the stage, a panicked local event organizer in a batik shirt argues heatedly with an eccentric, wild-haired scientist holding a bizarre antenna device emitting strange, visible sound waves towards the dolphin. A small hermit crab wearing a tiny, tilted paper party hat scuttles away furtively in the background, clutching a disproportionately large bag labelled 'Umpan Ikan'."

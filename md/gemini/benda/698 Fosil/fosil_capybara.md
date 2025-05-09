@@ -1,0 +1,120 @@
+# Kronik Kapibara Bersayap dari Lembah Nganga Lebar
+
+## Penemuan yang Agak Lembab dan Berbau Akar Manis
+
+Lembah Nganga Lebar bukanlah tempat yang sering muncul di brosur pariwisata, terutama karena namanya yang, terus terang, kurang menjual. Terletak terjepit di antara Pegunungan Geraham Bungsu yang selalu berkabut dan Rawa Cegukan Abadi yang terkenal karena suara *hik* periodiknya yang membingungkan ahli geologi, lembah ini lebih dikenal karena dua hal: populasi kapibara yang luar biasa tenang dan Warung Makan "Puas Walau Kembung" milik Bambang Sumringah.
+
+Bambang Sumringah adalah pria dengan ketenangan yang menyaingi kapibara-kapibara pelanggannya (yang, harus dicatat, tidak benar-benar membayar, tetapi kehadiran mereka dianggap sebagai semacam jaminan kualitas suasana). Ia bisa memotong bawang sambil mendengarkan opera sabun radio dengan volume maksimal dan meracik sambal terasi level "Naga Murka" tanpa setetes pun keringat membasahi dahinya yang lapang. Warungnya sederhana, tetapi menyajikan hidangan yang, menurut rumor lokal yang agak bias, "bisa membuat malaikat mempertimbangkan untuk turun makan siang lebih awal."
+
+Di lembah inilah, pada suatu Selasa yang tidak terlalu berbeda dari Selasa lainnya kecuali tingkat kelembaban yang sedikit lebih mirip bagian dalam kaos kaki pelari maraton, Profesor Agamemnon Kukus memutuskan untuk melakukan penggalian. Profesor Kukus bukanlah paleontolog biasa. Koleganya di Institut Palaeontologi Absurditas Terapan (IPAT) sering menggambarkannya sebagai "antusiasme yang salah arah dalam balutan jaket tweed yang sudah terlalu sering melihat mesin cuci." Metodenya, yang melibatkan dowsing rod yang terbuat dari sosis sapi asap kadaluwarsa dan intuisi yang sering kali didasarkan pada pola awan atau rasa teh paginya, dianggap, yah, *unik*.
+
+Pagi itu, sosisnya bergetar hebat di dekat rumpun talas ungu raksasa di belakang warung Bambang. "Eureka!" seru Profesor Kukus, atau setidaknya sesuatu yang mendekati itu, teredam oleh usahanya untuk tidak tersandung akar talas yang tampak memiliki dendam pribadi padanya. "Getaran kelas tujuh skala Richter Sosis! Ini pasti sesuatu yang monumental!"
+
+Bambang, yang sedang mengajari kapibara muda cara memilih singkong terbaik untuk keripik (proses yang melibatkan banyak endusan serius dan sesekali gigitan uji coba), hanya mengangkat alis sebelah. "Oh, Profesor lagi main detektif pakai makanan, ya?" gumamnya, lebih pada kapibara daripada pada sang profesor. Kapibara itu mengangguk setuju, atau mungkin hanya mencoba menyingkirkan lalat. Sulit membedakannya dengan kapibara.
+
+Dengan semangat membara dan sekop taman pinjaman yang gagangnya sedikit bengkok (Bambang bersikeras itu adalah "desain ergonomis avant-garde"), Profesor Kukus mulai menggali. Tanah Lembah Nganga Lebar ternyata lebih liat dan keras kepala daripada birokrat di departemen perizinan penggalian fosil (yang, kebetulan, juga sangat liat dan keras kepala). Setelah berjam-jam berkutat, diiringi simfoni *hik* dari Rawa Cegukan Abadi dan dengkuran lembut dari beberapa kapibara yang tertidur di bawah meja warung, sekop Profesor Kukus membentur sesuatu yang keras.
+
+Bukan batu biasa. Bukan pula akar talas yang lebih dendam dari sebelumnya. Ini adalah... tulang. Tapi bukan tulang biasa. Tulang ini memiliki tekstur yang aneh, hampir seperti porselen yang sedikit kasar, dan warnanya cokelat keemasan yang mengingatkan Profesor Kukus pada karamel gosong favoritnya. Dengan hati-hati, menggunakan kuas kue pinjaman dari Bambang (yang, entah kenapa, beraroma lavender), ia mulai membersihkan temuannya.
+
+Apa yang muncul dari dalam tanah membuat Profesor Kukus terdiam, sebuah prestasi langka yang biasanya hanya bisa dicapai oleh formulir pajak berganda atau kehabisan pasokan teh Earl Grey. Itu adalah kerangka. Kerangka seekor hewan seukuran kapibara modern, tidak diragukan lagi. Tapi di punggungnya, menempel dengan cara yang menentang hukum aerodinamika dasar sekalipun, ada sepasang... sayap? Sayap kecil, bertulang, dan tampak sama sekali tidak berguna untuk terbang, lebih mirip hiasan kue yang gagal. Dan di kepalanya, di antara rongga mata yang besar dan kosong, ada dua tonjolan melengkung yang sangat mirip antena siput.
+
+"Luar biasa..." bisik Profesor Kukus, matanya melebar. "Seekor... seekor *Kapyratus Volans Antennaetus*? Spesies baru! Penemuan abad ini! Ini akan mengguncang dunia paleontologi sampai ke fondasinya yang paling membosankan!"
+
+Bambang mendekat, mengelap tangannya di celemek bergambar bebek naik sepeda roda satu. "Oh, itu," katanya datar, menunjuk fosil itu. "Si Mbah bilang itu cuma hiasan taman lama."
+
+Profesor Kukus menatap Bambang dengan pandangan tidak percaya. "Hiasan taman? Bambang, ini adalah mata rantai yang hilang! Bukti evolusi yang mengambil jalan memutar yang sangat, sangat aneh! Ini bisa menjelaskan mengapa kapibara modern begitu tenang – mungkin mereka keturunan makhluk agung yang lelah terbang dan memutuskan untuk bersantai selamanya!"
+
+Bambang hanya mengangkat bahu. "Kalau Profesor bilang begitu. Mau pesan es teh manis? Cuacanya bikin gerah."
+
+Kapibara terdekat mendengus setuju, seolah menganggap diskusi tentang nenek moyang bersayap mereka jauh kurang menarik daripada prospek minuman dingin. Di kejauhan, Rawa Cegukan Abadi mengeluarkan *hik* yang terdengar sangat skeptis. Penemuan monumental itu tergeletak di tanah lembab, disinari matahari sore yang mulai redup, sepasang sayap mungilnya seolah mengejek segala bentuk logika dan kewarasan.
+
+## Birokrasi Berwarna Pastel dan Resonator Roti Panggang
+
+Membawa fosil kapibara bersayap keluar dari Lembah Nganga Lebar ternyata lebih rumit daripada menemukannya. Pertama, ada masalah logistik. Fosil itu, meskipun tidak utuh, cukup besar dan rapuh. Profesor Kukus awalnya menyarankan menggunakan gerobak dorong milik Bambang, tetapi gagasan itu ditolak mentah-mentah oleh sang pemilik warung dengan alasan gerobak itu sedang dalam "masa meditasi struktural" setelah insiden pengangkutan durian seberat kulkas mini tahun lalu. Akhirnya, setelah negosiasi alot yang melibatkan janji pasokan keripik singkong gratis selama sebulan untuk populasi kapibara lokal, Bambang setuju meminjamkan tandu bambu darurat yang biasanya digunakan untuk mengangkut tamu warung yang terlalu banyak makan sambal "Naga Murka".
+
+Masalah kedua, dan yang jauh lebih pelik, adalah birokrasi. IPAT, tempat Profesor Kukus bernaung, memiliki prosedur yang sangat ketat mengenai penemuan fosil baru. Prosedur ini melibatkan pengisian serangkaian formulir berwarna pastel (salmon untuk vertebrata darat, baby blue untuk invertebrata laut, dan warna ambigu yang disebut "senja di atas pabrik margarin" untuk kasus-kasus aneh seperti kapibara bersayap) dalam rangkap tujuh, menggunakan pulpen dengan tinta berwarna spesifik (ungu terong untuk hari ganjil, hijau alpukat untuk hari genap), dan mendapatkan tanda tangan dari setidaknya tiga kepala departemen yang berbeda, yang salah satunya terkenal hanya bisa ditemui saat gerhana bulan parsial.
+
+"Agamemnon, ini tidak bisa diterima!" sembur Dr. Penelope Crustacea, Kepala Departemen Klasifikasi Makhluk Tak Lazim, sambil menatap formulir Profesor Kukus dengan jijik. Kantor Dr. Crustacea dipenuhi rak-rak berisi stoples spesimen yang tampak sama bingungnya dengan pemiliknya. "Anda menggunakan font 'Papyrus' untuk deskripsi lokasi? Tidakkah Anda tahu standar IPAT adalah 'Times New Roman' ukuran 11.5, dengan spasi ganda setelah titik?"
+
+"Tapi Penelope," Profesor Kukus memohon, "ini penemuan revolusioner! Kapibara dengan sayap! Dan antena! Pikirkan implikasinya!"
+
+"Implikasinya adalah Anda harus mengisi ulang Formulir 7-B/Omega berwarna 'senja di atas pabrik margarin' ini dengan benar," balas Dr. Crustacea dingin. "Dan lampirkan bukti foto berkualitas tinggi, bukan sketsa di belakang nota warung makan yang ada noda sambalnya."
+
+Frustrasi, Profesor Kukus kembali ke laboratorium daruratnya – sebuah gudang tua di belakang IPAT yang berbagi dinding dengan kantin yang selalu berbau kol rebus. Di sanalah "Kapyratus Volans Antennaetus" (nama yang masih ditolak oleh Dr. Crustacea karena "kurang memiliki daya tarik komersial") terbaring di atas meja periksa darurat yang ditopang oleh tumpukan ensiklopedia usang.
+
+Untuk menganalisis fosil aneh ini, Profesor Kukus mengeluarkan senjata rahasianya: "Resonator Harmonik Sub-Molekuler". Benda ini, bagi mata awam, tampak mencurigakan seperti pemanggang roti empat slot model lama yang telah dimodifikasi secara ekstensif dengan kabel warna-warni, beberapa antena TV rusak, dan sebuah bola disko mini yang berputar pelan di atasnya. Profesor Kukus bersikeras bahwa alat ini dapat mendeteksi "frekuensi vibrasi residual" dalam materi organik purba.
+
+"Baiklah, Kapyratus sayang," gumam Profesor Kukus sambil mengarahkan salah satu antena ke arah fosil. "Mari kita lihat lagu apa yang kau nyanyikan dari masa lalu."
+
+Ia menyalakan Resonator. Gudang itu dipenuhi suara dengungan rendah, mirip suara lemari es yang sedang merenungkan makna hidup, diselingi bunyi *klik* sporadis dari pemanggang roti. Bola disko mini mulai memancarkan cahaya ungu redup. Setelah beberapa saat, sebuah layar osiloskop tua yang terhubung ke alat itu mulai menampilkan gelombang sinus yang tidak menentu.
+
+"Menarik..." Profesor Kukus bergumam, menyesuaikan salah satu kenop yang bertuliskan "Tingkat Keju Panggang". "Frekuensi dasarnya... aneh. Tidak cocok dengan pola reptil, mamalia, atau bahkan amfibi purba yang dikenal. Ini lebih mirip..." Ia mengerutkan kening, mendekatkan telinganya ke speaker kecil yang mengeluarkan suara statis. "...mirip lagu tema acara kuis televisi dari tahun 1987? 'Tebak Harga Barang Rumah Tangga'?"
+
+Ini jelas tidak membantu. Analisis lebih lanjut dengan Resonator hanya menghasilkan data yang semakin membingungkan. Fosil itu tampaknya beresonansi lemah dengan sinyal radio AM jarak jauh, resep kue bolu kukus pandan, dan, yang paling aneh, pola dengkuran kapibara yang sedang tidur nyenyak.
+
+Sementara itu, berita tentang penemuan Profesor Kukus mulai menyebar di kalangan terbatas komunitas paleontologi eksentrik dan kolektor barang aneh. Seorang wanita bernama Nyonya Esmeralda Kipas Angin, seorang sosialita kaya raya yang terkenal dengan koleksi "Makhluk Hibrida Mustahil"-nya (termasuk kerangka diduga milik seekor tupai bertanduk rusa dan spesimen acar yang diklaim sebagai telur burung unta berkaki seribu), mulai menunjukkan minat yang tidak sehat pada Kapyratus.
+
+"Profesor Kukus, sayang," suara Nyonya Kipas Angin mendesis melalui telepon, terdengar seperti sutra yang digosokkan pada parutan keju. "Saya dengar Anda menemukan sesuatu yang... *bersayap* dan *berbulu* di lembah antah berantah itu. Koleksi saya akan *sangat* menghargai tambahan seperti itu. Katakanlah, berapa harga yang pantas untuk... *akses eksklusif*?"
+
+Profesor Kukus, yang lebih tertarik pada kebenaran ilmiah (dan mungkin sedikit pada pengakuan publik) daripada keuntungan finansial, dengan sopan menolak tawaran Nyonya Kipas Angin. Namun, penolakan itu tampaknya hanya memicu tekad sang kolektor. Desas-desus mulai beredar tentang sosok misterius yang terlihat mengintai di sekitar IPAT pada malam hari, mengenakan pakaian serba hitam dan membawa jaring kupu-kupu ukuran industri.
+
+Di tengah semua kekacauan ini, Profesor Kukus mulai memperhatikan detail kecil yang terlewatkan. Sebuah catatan kaki dalam buku harian lapangan lamanya menyebutkan legenda lokal Lembah Nganga Lebar tentang "Penjaga Tidur Bersayap" yang konon melindungi ketenangan lembah. Dan kemudian ada Bambang Sumringah. Setiap kali Profesor Kukus menyebutkan fosil itu, Bambang hanya tersenyum samar dan mengganti topik pembicaraan ke kualitas panen ubi jalar tahun ini atau teori konspirasi terbarunya tentang mengapa sendok sup favoritnya tiba-tiba menghilang dari dapur warung.
+
+"Sendok itu pusaka keluarga, Profesor," keluh Bambang suatu hari, sambil memoles gelas dengan lap yang mencurigakan mirip kaus kaki lama. "Sudah turun-temurun. Ada ukiran kapibara kecil di gagangnya. Tanpa sendok itu, sup buntut saya terasa... kurang berwibawa."
+
+Profesor Kukus, yang pikirannya dipenuhi frekuensi radio dan sayap tak berguna, hanya mengangguk tanpa benar-benar mendengarkan. Ia tidak menyadari bahwa sendok sup yang hilang dan kapibara bersayap yang membingungkan itu mungkin memiliki hubungan yang lebih erat daripada yang bisa dibayangkan oleh logika mana pun, bahkan logika absurd Profesor Kukus sendiri. Resonator Harmonik Sub-Molekuler berdengung pelan di sudut laboratorium, bola disko mininya memantulkan cahaya pada fosil aneh itu, seolah menyimpan rahasia yang menunggu saat yang tepat – atau mungkin hanya menunggu roti panggang yang sempurna.
+
+## Opera Sabun Kapibara dan Klimaks Beraroma Pizza
+
+Kehidupan di sekitar fosil Kapyratus Volans Antennaetus menjadi semakin mirip episode opera sabun yang ditulis oleh penulis naskah yang terlalu banyak minum kopi tubruk dan membaca buku fisika kuantum secara bersamaan. Nyonya Esmeralda Kipas Angin meningkatkan upayanya untuk mendapatkan fosil tersebut. Ia mencoba menyuap petugas kebersihan IPAT dengan voucher spa lumpur eksotis (ditolak karena petugas lebih suka lulur kopi), mencoba menyamar sebagai inspektur kesehatan pangan dengan kumis palsu yang sangat tidak meyakinkan (diusir oleh Dr. Crustacea karena sepatunya tidak sesuai standar kebersihan laboratorium), dan bahkan mengirim karangan bunga raksasa berisi anggrek hitam langka dan kartu ucapan yang berbunyi, "Kapyratus akan lebih bahagia di rumah barunya. Salam hangat, Pengagum Rahasia Bersayap."
+
+Profesor Kukus, di sisi lain, semakin tenggelam dalam misteri frekuensi aneh fosil itu. Resonator Harmonik Sub-Molekulernya kini berjalan hampir nonstop, mengeluarkan suara dengungan konstan yang mulai menarik perhatian tikus laboratorium yang penasaran dan keluhan dari departemen sebelah tentang "gangguan suara ambient yang merusak konsentrasi saat mencoba mengklasifikasikan jamur lendir berpendar." Ia mulai mencatat korelasi yang semakin aneh: lonjakan aktivitas resonansi saat iklan deterjen tertentu tayang di TV kantin, penurunan drastis saat seseorang memainkan rekaman suara paus bungkuk, dan resonansi harmonik yang sempurna dengan siulan kompleks yang kadang-kadang terdengar dari arah Lembah Nganga Lebar.
+
+"Siulan itu..." gumam Profesor Kukus pada suatu malam, menatap layar osiloskop yang berkedip-kedip. "Pola frekuensinya hampir identik dengan... tidak mungkin." Ia memeriksa ulang datanya. Ya, siulan misterius dari lembah itu memiliki tanda tangan akustik yang sangat mirip dengan dengkuran kapibara alfa yang sering nongkrong di warung Bambang. "Bagaimana bisa?"
+
+Sementara itu, di Lembah Nganga Lebar, Bambang Sumringah menjalani hidupnya dengan ketenangan yang sama seperti biasanya, meskipun ada sedikit kerutan khawatir di dahinya setiap kali ia mencari sendok sup kesayangannya. Ia terus berbicara dengan kapibara-kapibara pelanggannya, bukan dengan kata-kata, tetapi dengan serangkaian siulan, klik lidah, dan gerakan tangan halus yang tampaknya dipahami sepenuhnya oleh hewan-hewan pengerat raksasa itu. Bagi pengamat biasa, itu tampak seperti interaksi acak. Bagi Profesor Kukus, jika saja ia memperhatikannya lebih dekat, itu mungkin akan terlihat seperti... instruksi.
+
+Narator cerita ini, yang harus diakui kadang-kadang lebih tertarik pada kualitas keripik singkong Bambang daripada alur cerita utama, merasa perlu untuk menunjukkan bahwa ketenangan kapibara di lembah itu mungkin bukanlah tanda kebosanan evolusioner, melainkan semacam kesadaran kolektif yang mendalam. Mereka melihat Profesor Kukus menggali, mereka melihat fosil itu diangkut, mereka mendengar desas-desus tentang Nyonya Kipas Angin. Dan mereka tampak... menunggu.
+
+Klimaks cerita ini datang pada suatu sore yang cerah namun berangin, ketika Nyonya Kipas Angin memutuskan untuk mengambil tindakan langsung. Mengetahui Profesor Kukus sedang menghadiri seminar wajib IPAT tentang "Etika Penamaan Fosil dan Potensi Pelanggaran Hak Cipta Prasejarah", Nyonya Kipas Angin meluncurkan rencananya yang paling berani. Ia tiba di IPAT dengan menyamar sebagai petugas pengantar pizza vegan organik dari gerai fiktif bernama "Kejutan Kembang Kol". Ia mengenakan seragam merah menyala yang terlalu ketat, topi koki miring, dan membawa kotak pizza raksasa yang jelas terlalu berat untuk hanya berisi adonan gandum utuh dan topping brokoli.
+
+"Pengiriman untuk Profesor Kukus!" serunya dengan suara falsetto yang buruk, mencoba melewati penjaga keamanan yang tampak lebih tertarik pada teka-teki silang di koran paginya. "Pizza spesial, ekstra... eh... fosil?"
+
+Penjaga itu mendongak, curiga. "Fosil tidak ada di menu, Nyonya. Dan Profesor Kukus tidak suka kembang kol."
+
+Saat itulah Resonator Harmonik Sub-Molekuler di laboratorium Profesor Kukus, yang ditinggalkannya dalam keadaan menyala (karena ia lupa cara mematikannya dengan benar), tiba-tiba mengeluarkan suara *PING!* yang sangat keras, diikuti oleh semburan cahaya ungu dari bola disko mininya. Secara bersamaan, di Lembah Nganga Lebar, Bambang Sumringah, yang sedang merasakan firasat aneh (atau mungkin hanya efek samping dari sambal terasi eksperimental terbarunya), mengeluarkan serangkaian siulan panjang dan melengking yang bergema di seluruh lembah.
+
+Reaksi di IPAT sungguh di luar dugaan. Tiba-tiba, dari saluran ventilasi, dari bawah pintu, bahkan dari jendela yang entah bagaimana terbuka, muncul... kapibara. Bukan satu atau dua, tetapi puluhan kapibara modern, dengan ekspresi tenang namun penuh tekad. Mereka bergerak dengan koordinasi yang mengejutkan, membentuk barikade hidup di depan pintu laboratorium Profesor Kukus.
+
+Nyonya Kipas Angin, terkejut, menjatuhkan kotak pizzanya. Bukan adonan gandum utuh yang tumpah, melainkan peralatan membobol kunci, tali panjat, dan sebuah buku panduan berjudul "Mencuri Fosil untuk Pemula".
+
+"Apa-apaan ini?" pekiknya, mundur ketakutan saat kapibara alfa terbesar menatapnya dengan tatapan yang mengatakan, "Sebaiknya kau pergi sekarang sebelum kami memutuskan untuk menggunakanmu sebagai papan garuk raksasa."
+
+Di tengah kekacauan itu, Resonator Harmonik Sub-Molekuler mencapai puncak aktivitasnya. Layar osiloskop menampilkan pola gelombang yang kompleks dan indah, bukan lagi mirip lagu tema acara kuis, melainkan sesuatu yang jauh lebih tua dan lebih... bersahaja. Cahaya ungu dari bola disko menyinari fosil Kapyratus, dan sesuatu yang luar biasa terjadi. Antena siput di kepala fosil itu mulai bergetar pelan, dan sayap mungilnya tampak sedikit mengembang, seolah-olah... merespons.
+
+Profesor Kukus, yang baru saja kembali dari seminar (setelah berhasil berdebat selama dua puluh menit tentang apakah penggunaan tanda seru ganda dalam nama spesies baru itu etis), tiba tepat pada waktunya untuk menyaksikan pemandangan surealis itu: laboratoriumnya dipenuhi kapibara, Nyonya Kipas Angin terjepit di sudut sambil memegang topi koki, dan alat pemanggang roti modifikasinya berdengung seperti sedang mengalami pencerahan kosmik.
+
+"Apa yang terjadi di sini?" tanyanya, bingung.
+
+Saat itulah, dari dalam kerumunan kapibara, seekor kapibara muda mendorong sesuatu ke depan dengan moncongnya. Benda itu berkilauan di bawah cahaya bola disko. Itu adalah sendok sup perak tua dengan ukiran kapibara kecil di gagangnya. Sendok sup Bambang Sumringah yang hilang.
+
+## Epilog yang Agak Renyah dan Sedikit Antiklimaks
+
+Penjelasan yang muncul setelah kekacauan mereda sama absurdnya dengan peristiwa yang mendahuluinya. Ternyata, "fosil" Kapyratus Volans Antennaetus bukanlah fosil sama sekali. Resonator Harmonik Sub-Molekuler Profesor Kukus, dalam upayanya mencari frekuensi resonansi, secara tidak sengaja telah menyetel dirinya pada "frekuensi nostalgia kolektif" kapibara Lembah Nganga Lebar.
+
+"Fosil" itu, seperti yang samar-samar dikatakan Bambang di awal, memang semacam artefak kuno, tetapi bukan sisa-sisa hewan. Itu adalah sebuah *totem* – sebuah patung tanah liat yang dibuat oleh leluhur Bambang berabad-abad yang lalu, seorang seniman eksentrik yang terobsesi dengan kapibara dan memiliki imajinasi liar tentang bagaimana mereka bisa "ditingkatkan". Sayap dan antena itu murni hiasan, representasi artistik dari "potensi tersembunyi" kapibara, menurut legenda keluarga Sumringah. Totem itu terkubur dalam sebuah upacara kuno untuk "menenangkan roh lembah" dan secara tidak sengaja ditemukan kembali oleh Profesor Kukus dan sosisnya.
+
+Lalu bagaimana dengan resonansi acara kuis dan sinyal radio AM? Profesor Kukus, setelah pemeriksaan lebih lanjut pada Resonatornya, menemukan bahwa salah satu kabel internalnya bersentuhan dengan antena radio transistor tua yang disimpannya di gudang, menyebabkan gangguan sinyal yang membingungkan. Bola disko mini itu? Murni untuk estetika, ia mengakuinya dengan sedikit malu.
+
+Peran Bambang dan kapibara? Bambang, sebagai keturunan penjaga totem dan tradisi lembah, memiliki pemahaman turun-temurun tentang cara berkomunikasi dengan kapibara melalui siulan. Ketika ia merasakan totem leluhurnya dalam "bahaya" (yaitu, hampir dicuri oleh kolektor eksentrik), ia secara naluriah memanggil "pasukan" kapibaranya. Mengapa mereka begitu terkoordinasi? "Mereka hanya... tahu," kata Bambang misterius, sambil menerima kembali sendok supnya dari kapibara muda (yang rupanya "meminjamnya" untuk tujuan yang tidak diketahui, mungkin terkait dengan penggalian akar manis). Sendok itu, ternyata, juga berfungsi sebagai semacam "kunci" simbolis untuk menenangkan totem, yang menjelaskan mengapa kapibara muda itu membawanya ke IPAT.
+
+Nyonya Esmeralda Kipas Angin dilepaskan dengan peringatan keras dan larangan seumur hidup untuk mendekati kapibara atau benda apa pun yang menyerupai pemanggang roti. Ia kemudian dilaporkan mengalihkan minatnya pada koleksi perangko langka bergambar sayuran akar.
+
+Profesor Agamemnon Kukus, meskipun sedikit kecewa karena tidak menemukan spesies baru, tetap menulis makalah ilmiah. Judulnya: "Analisis Resonansi Pseudo-Fosil Kapibara Tanah Liat Bersayap dan Implikasinya Terhadap Komunikasi Antarspesies Non-Verbal di Ekosistem Lembah Teredam Secara Akustik." Makalah itu langsung ditolak oleh IPAT, bukan karena isinya yang absurd, tetapi karena Profesor Kukus bersikeras menggunakan font Wingdings untuk abstraknya.
+
+Kembali di Lembah Nganga Lebar, kehidupan kembali normal. Bambang Sumringah menyajikan sup buntutnya dengan sendok pusaka yang kini berkilau, sementara kapibara-kapibara berjemur di bawah sinar matahari, tampak setenang biasanya, seolah petualangan antar-kota untuk menyelamatkan patung tanah liat kuno adalah kejadian sehari-hari.
+
+Narator cerita ini, sambil menikmati sepiring keripik singkong rasa keju pedas di warung Bambang, merenungkan betapa tipisnya batas antara penemuan ilmiah, kesalahpahaman kolosal, dan kemampuan seekor kapibara untuk mengetahui kapan saatnya bertindak. Mungkin, pikirnya, antena dan sayap pada totem itu bukanlah representasi potensi tersembunyi kapibara, melainkan peringatan halus tentang betapa anehnya alam semesta ini jika Anda menggali cukup dalam dengan sosis kadaluwarsa. Atau mungkin itu hanya hiasan taman yang dibuat oleh seseorang yang terlalu banyak waktu luang. Dengan kapibara, Anda tidak pernah benar-benar tahu. Dan mungkin itulah intinya.
+
+---
+**Illustration:** "An absurdly modified toaster with colorful wires, disco ball, and TV antennas (the 'Resonator') is pointed at a clay capybara statue with tiny, useless wings and snail-like antennas, sitting on a lab table. The statue glows faintly purple. In the background, dozens of real, extremely calm-looking capybaras are flooding into the messy laboratory, surrounding a comically terrified socialite woman dressed as a pizza delivery driver. A bewildered professor in a tweed jacket stands in the doorway, holding a scientific paper written in Wingdings font. Outside the window, a simple food stall ('Warung Makan Puas Walau Kembung') is visible next to a giant purple taro plant patch."

@@ -1,0 +1,70 @@
+# Kidung Agraris Ksatria Karburator
+
+## Perihal Desa, Kompetisi, dan Ketidakadilan Bermesin Diesel
+
+Desa Suka Maju Mundur adalah sebuah anomali geografis dan sosiologis. Letaknya terjepit di antara lembah yang curamnya hanya bisa dijelaskan oleh ahli geologi yang sedang mabuk kepayang dan hutan lebat yang peta resminya hanya berisi tulisan "Hati-hati, Mungkin Ada Sesuatu di Sini". Penduduknya menjalani hidup dengan tingkat kebingungan eksistensial yang biasanya hanya ditemukan pada filsuf yang terlalu banyak minum kopi basi atau pada seekor kungkang yang baru saja menyadari dia terlambat lima belas tahun untuk sebuah janji temu penting.
+
+Setiap tahun, sebagai puncak dari musim tanam yang selalu datang terlambat tiga minggu dari jadwal kalender pertanian nasional (yang notabene disusun berdasarkan fase bulan planet Jupiter), desa ini menggelar hajatan akbar: Gempita Bajak Raya. Awalnya, ini adalah ajang silaturahmi petani sederhana untuk memamerkan hasil modifikasi traktor paling kreatif, seperti menambahkan tempat duduk untuk mertua atau mengubah knalpot menjadi alat pembuat popcorn. Namun, beberapa tahun terakhir, Gempita Bajak Raya telah bermetamorfosis. Sejak kedatangan Tajirudin Klepto dan traktor impornya yang berkilauan, acara ini lebih mirip parade satu orang tentang bagaimana uang bisa membeli keunggulan mekanis, dan mungkin sedikit harga diri.
+
+Protagonis kita dalam drama pedesaan ini adalah Gembul Warasman, seorang pria yang namanya merupakan kombinasi ironis antara fisiknya yang, mari kita jujur, agak subur, dan kondisi mentalnya yang sering dipertanyakan oleh tetangga ketika ia kepergok sedang berdebat sengit dengan pompa airnya. Traktor Gembul, sebuah mesin renta bernama "Si Keong Racun," lebih sering membutuhkan dorongan semangat (dan kadang dorongan fisik) daripada bahan bakar. Si Keong Racun adalah warisan dari kakek buyutnya, yang menurut legenda keluarga, memenangkan traktor itu dalam sebuah permainan kartu melawan goblin penjaga jembatan (legenda ini sering dibantah oleh ibu Gembul yang bersikeras traktor itu dibeli kredit dari koperasi desa yang sekarang sudah bangkrut karena salah investasi pada peternakan ubur-ubur darat).
+
+Di sisi lain spektrum agraris adalah Tajirudin Klepto. Nama belakangnya mungkin hanya kebetulan, atau mungkin juga tidak. Tidak ada yang tahu pasti dari mana asal kekayaannya yang mendadak; rumor berkisar dari menang lotre antar-galaksi hingga menemukan tambang emas di bawah kandang ayamnya (yang anehnya terus memproduksi telur berbentuk kubus). Yang jelas, Tajirudin menggunakan kekayaannya untuk membeli traktor paling mutakhir di pasaran, "Kilat Perak Pembelah Bumi". Traktor ini bukan sekadar alat pertanian; ia adalah pernyataan. Dengan cat metalik yang menyilaukan, ban berprofil rendah yang lebih cocok untuk sirkuit Formula 1 daripada lumpur sawah, dan serangkaian *add-on* yang tampaknya dibeli dari katalog "Kebutuhan Petani Masa Depan yang Mungkin Tidak Anda Butuhkan Tapi Pasti Membuat Tetangga Iri".
+
+## Konsultasi Teknis dan Dilema Finansial-Agraris
+
+"Ini tidak adil, Pak Baut!" keluh Gembul suatu sore di bengkel Pak Baut Longgar, satu-satunya montir traktor di desa yang bersedia dibayar dengan hasil bumi atau janji-janji kosong. Bengkel Pak Baut adalah museum suku cadang tak dikenal dan kalender berminyak dari dekade yang berbeda.
+
+Pak Baut Longgar, seorang pria kurus dengan kacamata setebal dasar botol limun dan kecenderungan untuk menjelaskan masalah mekanis menggunakan analogi dari tarian tradisional atau resep kue lapis, mengelap tangannya yang hitam legam ke overall-nya yang sama hitamnya. "Adil itu konsep relatif, Gembul," katanya sambil mengetuk-ngetuk karburator Si Keong Racun dengan kunci inggris seukuran lengan bayi. "Seperti halnya definisi 'matang sempurna' untuk buah nangka. Bagi kelelawar, itu saat sudah jatuh dan sedikit bonyok. Bagi manusia..."
+
+"Bukan itu maksudku, Pak!" potong Gembul frustrasi. "Maksudku Tajirudin! Traktornya itu! Tahun lalu dia menang karena traktornya punya fitur 'Pembajakan Otomatis Berbasis Kontur Wajah Juri'. Tahun ini kudengar dia pasang 'Sistem Peringatan Dini Hama Tikus dengan Laser Penolak' dan 'Kursi Pijat Shiatsu Aroma Melati'!"
+
+Pak Baut mengangguk pelan. "Ah, fitur premium. Seperti menambahkan ekstra keju pada martabak. Membuatnya lebih nikmat, tapi apakah itu masih martabak yang sesungguhnya? Atau sudah menjadi entitas kuliner yang berbeda?"
+
+"Intinya," Gembul menggeram, "dia 'pay to win'! Dia membayar untuk menang! Bagaimana Si Keong Racun bisa bersaing? Mesinnya kadang batuk lebih keras dariku saat musim hujan!"
+
+Pak Baut berhenti mengetuk. Dia menatap Gembul lekat-lekat. "Kau tahu, Gembul," katanya misterius, "kadang, kelemahan terbesar sebuah mesin canggih adalah kecanggihannya itu sendiri. Terlalu banyak lonceng dan peluit bisa membuatmu tuli terhadap musik alam semesta... atau sekadar membuat korsleting saat terkena gerimis." Dia lalu menyerahkan sebuah buku manual Si Keong Racun yang sudah lecek dan menguning. "Aku menemukannya terselip di bawah tumpukan filter oli bekas. Mungkin ada gunanya. Ada banyak coretan aneh dari pemilik sebelumnya."
+
+Gembul menerima manual itu dengan enggan. Di sampulnya, selain judul "Panduan Operasional Traktor Model T-Rex Minor (Edisi Optimis)", ada gambar traktor yang samar-samar mirip Si Keong Racun sedang dikejar oleh sesuatu yang tampak seperti dinosaurus kecil memakai topi. Gembul mendesah. Bantuan Pak Baut seringkali datang dalam bentuk teka-teki filosofis atau barang rongsokan. Sambil berjalan pulang, dia tanpa sengaja melihat Kilat Perak Pembelah Bumi diparkir di depan rumah Tajirudin. Di bemper belakangnya, di antara stiker sponsor dari merek pupuk yang namanya terdengar seperti penyakit kulit dan logo klub golf eksklusif, ada sebuah stiker kecil berbentuk bebek karet berwarna ungu. Aneh, pikir Gembul, tapi perhatiannya segera teralih oleh seekor ayam yang mencoba mencuri kunci bengkel dari sakunya. Ah, Desa Suka Maju Mundur.
+
+## Strategi Sabotase Diri dan Persiapan Absurd
+
+Merasa putus asa, Gembul menghabiskan minggu berikutnya mencoba "meng-upgrade" Si Keong Racun dengan budget setara harga sebungkus kerupuk kulit. Upaya pertamanya adalah memasang dua kipas angin meja bekas di bagian belakang untuk "dorongan turbo". Hasilnya, traktornya malah berjalan mundur pelan sambil meniup debu ke wajah Gembul. Upaya kedua melibatkan penambahan "spoiler" dari papan triplek bekas kandang kelinci. Spoilernya copot pada kecepatan lima kilometer per jam dan hampir mengenai Mbah Linglung, sesepuh desa yang terkenal karena komentarnya yang seringkali tidak nyambung tapi anehnya selalu relevan di kemudian hari.
+
+"Wah, Gembul," kata Mbah Linglung sambil memungut papan triplek itu, matanya yang keruh menatap Gembul. "Itu tadi terbangnya bagus. Seperti burung dara salah alamat. Kau mau ikut lomba layangan atau lomba traktor?" Komentar Mbah Linglung, seperti biasa, lebih membingungkan daripada membantu.
+
+Sementara itu, desa berdengung dengan persiapan Gempita Bajak Raya. Panitia, yang terdiri dari kepala desa (yang lebih tertarik pada kualitas kopi gratis di rapat), sekretaris desa (yang mengetik notulen rapat dengan kecepatan satu jari per menit), dan bendahara desa (yang dicurigai menggunakan dana acara untuk membeli koleksi perangko langka bergambar jamur bercahaya), mengumumkan peraturan lomba yang semakin hari semakin aneh. Awalnya hanya balapan membajak tercepat, kini ditambahkan kriteria penilaian seperti "Kesesuaian Bajakan dengan Pola Rasi Bintang Orion Saat Purnama", "Tingkat Kebahagiaan Cacing Tanah Pasca-Bajak", dan "Bonus Poin untuk Traktor yang Klaksonnya Paling Merdu Menurut Dewan Juri Kelelawar Malam".
+
+Tajirudin, tentu saja, menyeringai lebar. Traktornya, menurut kabar burung yang disebarkan oleh tukang gosip desa (yang sumber informasinya adalah burung beo peliharaan Tajirudin), kini dilengkapi dengan "Analisis Spektral Tanah Real-Time untuk Menyesuaikan Kedalaman Bajak dengan Mood Cacing" dan klakson yang bisa memainkan repertoar lengkap Mozart dalam format MIDI.
+
+## Hari-H: Kekacauan Terorganisir dan Bebek Ungu Penentu
+
+Hari Gempita Bajak Raya tiba dengan langit biru cerah yang mencurigakan dan kerumunan penonton yang lebih antusias menonton penjual es dawet daripada traktor yang berbaris. Garis start adalah seutas tali rapia yang dipegang oleh dua anggota panitia yang sedang berdebat apakah tali itu harus lurus atau sedikit melengkung untuk efek dramatis.
+
+Tajirudin memamerkan Kilat Perak Pembelah Bumi, mesinnya mengkilap di bawah sinar matahari, mengeluarkan dengungan rendah yang terdengar mahal. Gembul, di atas Si Keong Racun yang bergetar hebat seolah kedinginan, mencoba terlihat percaya diri, yang hasilnya lebih mirip orang sakit gigi mencoba tersenyum.
+
+"PEMBALAP, SIAP!" teriak kepala desa melalui megafon yang suaranya pecah. "ATURAN TAMBAHAN: Dilarang keras menggunakan pupuk kandang sebagai bahan bakar alternatif! Dan tolong, jangan tabrak bebek-bebek liar di tikungan ketiga! Mereka aset wisata desa!"
+
+Bendera start (sebenarnya sapu tangan bermotif batik milik istri kepala desa) diayunkan. Kilat Perak Pembelah Bumi melesat seperti… yah, seperti kilat perak yang sedang membelah bumi. Si Keong Racun terbatuk, tersedak, lalu dengan enggan mulai bergerak maju dengan kecepatan pejalan kaki yang sedang merenung.
+
+"Lihat itu!" seru Mbah Linglung dari pinggir lintasan, menunjuk ke arah traktor Tajirudin. "Rodanya berputar cepat sekali! Seperti hamster dalam roda mainannya, tapi lebih berisik dan tidak seimut itu!" Komentar Mbah Linglung kali ini, secara mengejutkan, cukup akurat, meskipun perbandingan hamsternya agak membingungkan.
+
+Tajirudin memimpin jauh di depan. Fitur-fitur canggihnya bekerja sempurna. Sistem navigasi memandu traktornya membajak dengan pola geometris yang presisi, meskipun agak membosankan. Laser penolak hama menembaki seekor belalang yang terlalu dekat dengan lintasan. Kursi pijatnya bergetar lembut. Semuanya tampak sempurna. Terlalu sempurna.
+
+Sementara itu, Gembul dan Si Keong Racun berjuang. Mesinnya overheat di lap kedua. Gembul harus berhenti dan menyiramnya dengan air dari botol minumnya. Dia tertinggal jauh. Penonton mulai kasihan, beberapa bahkan menawarkan mendorong.
+
+Saat Tajirudin mendekati garis finis, dengan senyum kemenangan sudah terpampang di wajahnya, sesuatu yang aneh terjadi. Tiba-tiba, Kilat Perak Pembelah Bumi berhenti mendadak, terbatuk-batuk seperti Si Keong Racun, lalu mati total. Asap tipis mengepul dari panel kontrolnya yang canggih.
+
+"APA YANG TERJADI?" raung Tajirudin, memukul-mukul dasbornya. Layar sentuh raksasa di depannya menampilkan pesan: "Langganan Fitur 'Gerak Maju Dasar' Anda Telah Berakhir. Silakan Perbarui Paket Anda atau Nikmati Mode Parkir Permanen Gratis."
+
+Semua orang terdiam. Bahkan Mbah Linglung pun kehilangan kata-kata sejenak. Lalu, dari belakang, dengan kecepatan siput mabuk, Si Keong Racun melintasi garis finis. Mesinnya mati tepat setelah melewati tali rapia, kehabisan bensin.
+
+Gembul ternganga. Dia melihat ke belakang, ke Tajirudin yang masih mengumpat pada traktornya. Dia melihat ke arah panitia yang sama bingungnya. Lalu dia teringat sesuatu. Manual tua itu. Dia membukanya asal. Di halaman terakhir, di bawah diagram sistem pendingin yang tampak mustahil, ada coretan tangan: "P.S. Jika bertemu mesin terlalu canggih yang berhenti karena langganan habis, coba cari stiker bebek ungu. Itu tombol reset darurat pabrik yang mereka sembunyikan. Tekan tiga kali sambil menyanyikan lagu anak ayam."
+
+Gembul menatap stiker bebek ungu di traktor Tajirudin dari kejauhan. Dia tidak bisa menahan senyum absurd yang merekah di wajahnya. Dia tidak menang karena kecepatan atau kecanggihan. Dia menang karena lawannya lupa membayar tagihan fitur paling mendasar dari traktornya. Ironi yang begitu kental hingga hampir bisa dibajak.
+
+Ketua panitia, setelah berunding singkat dengan anggota lain (dan mungkin dengan seekor tupai yang kebetulan lewat), mengumumkan Gembul sebagai pemenang. Bukan karena dia tercepat, tapi karena dia "Menunjukkan Ketabahan Luar Biasa dalam Menghadapi Keterbatasan Mekanis dan Menyelesaikan Lomba Tanpa Perlu Langganan Berbayar". Tajirudin didiskualifikasi karena "Kegagalan Mematuhi Prinsip Dasar Gerak Maju Berkelanjutan".
+
+Gembul menerima piala (sebuah kaleng biskuit kosong yang dicat emas) dengan perasaan campur aduk. Apakah ini kemenangan sejati? Ataukah hanya sebuah kebetulan kosmik yang konyol? Dia menatap Si Keong Racun yang kini terdiam damai. Mungkin, pikirnya, tidak semua hal perlu dibayar untuk dimenangkan. Kadang, cukup dengan traktor butut, sedikit keberuntungan, dan lawan yang lupa memperpanjang langganan fitur esensial. Dan mungkin, hanya mungkin, coretan di manual tua dari orang tak dikenal punya andil lebih besar dari yang dia kira. Desa Suka Maju Mundur kembali ke ritme biasanya, sedikit lebih maju, sedikit lebih mundur, dan tetap membingungkan seperti biasa.
+
+---
+**Illustration:** "A absurd, brightly colored scene from a chaotic village tractor race. In the foreground, a sleek, futuristic silver tractor ('Kilat Perak Pembelah Bumi') has stalled dramatically just before the finish line (a simple rope), smoke puffing from its dashboard displaying an error message 'Subscription Expired'. The rich, arrogant driver (Tajirudin Klepto) is furiously banging the controls. In the background, crossing the finish line at a snail's pace, is a rusty, dilapidated old tractor ('Si Keong Racun') driven by a plump, bewildered farmer (Gembul Warasman). The old tractor looks cobbled together with odd parts like desk fans and cardboard wings. Weird race rules are visible on a sign nearby (e.g., 'Bonus points for tractor horn melody judged by bats'). An old confused spectator (Mbah Linglung) points excitedly. A small purple rubber duck sticker is visible on the back of the stalled silver tractor. Style: humorous, slightly cartoonish, detailed, reminiscent of wacky inventions."

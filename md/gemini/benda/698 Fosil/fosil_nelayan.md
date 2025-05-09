@@ -1,0 +1,87 @@
+# Bongkahan Misterius dari Perairan Gerutu
+
+Jaka Pelagis adalah seorang pria yang hidupnya diukur dengan tarikan jaring dan bau garam yang meresap hingga ke tulang sumsumnya. Sebutan "Pelagis" sebenarnya bukan nama keluarga turun-temurun, melainkan julukan yang diberikan teman-temannya sesama penghuni Teluk Cumi Cemberut, sebuah lekukan pantai yang dinamai bukan karena cumi-cuminya pemarah, tapi karena sebuah insiden legendaris melibatkan seekor cumi raksasa yang tersedak topi bowler milik seorang turis Belanda pada zaman kolonial dulu. Jaka sendiri lebih sering menarik sepatu bot usang, ban sepeda misterius, dan sesekali, seekor ikan yang tampak sama terkejutnya dengan Jaka saat bertemu pandang. Hari itu, bagaimanapun, berbeda. Jaringnya terasa berat. Sangat berat. Bukan berat jenis "wah, dapat tuna sirip biru raksasa" yang ia impikan setiap malam, melainkan berat jenis "apa aku baru saja menangkap jangkar kapal tanker atau seekor paus yang sedang diet batu?".
+
+Dengan susah payah, dibantu mesin perahu tuanya yang batuk-batuk seperti perokok berat veteran perang dunia, Jaka berhasil menarik tangkapannya ke permukaan. Bukan peti harta karun yang berkilauan (imajinasinya memang suka berkelana liar setelah menonton ulang film bajak laut semalam), melainkan sebuah bongkahan batu raksasa berwarna kelabu kusam, berbentuk... yah, bentuknya sulit dideskripsikan. Seperti kentang raksasa yang mencoba meniru bentuk awan kumulonimbus tapi gagal di tengah jalan dan memutuskan untuk jadi abstrak saja. Di beberapa bagian, ada tonjolan-tonjolan aneh dan lekukan-lekukan yang samar-samar menyerupai tulang belulang, tapi juga ada pola geometris yang tampak terlalu rapi untuk karya alam. Yang paling aneh, terselip di salah satu celah batu itu, adalah sebuah benda kecil berwarna kuning cerah: pemantik api plastik berbentuk nanas. Pemantik itu tampak baru, anehnya tidak terkorosi air laut sama sekali, meskipun Jaka yakin bongkahan ini sudah bersemayam di dasar laut selama berabad-abad. Karena warnanya ceria dan bentuknya unik, Jaka mengantonginya begitu saja, lebih tertarik pada potensi nilai jual bongkahan batu aneh itu.
+
+## Penilaian Awal dan Kesalahpahaman Massal
+
+Kembali ke dermaga reyot Teluk Cumi Cemberut, Jaka memamerkan temuannya dengan bangga. Reaksi awal warga desa beragam, mulai dari "Batu apaan tuh, Jak? Buat ganjel pintu bagus kayaknya," hingga "Wah, pasti batu akik super! Bisa laku miliaran!" dari Pak Karman Siripbergoyang, nelayan saingan Jaka yang selalu menganggap semua yang ditemukan Jaka adalah sampah atau barang curian. Jaka, dengan optimisme nelayan yang belum pernah menangkap ikan besar, mencoba membawanya ke satu-satunya toko barang antik di kota kecamatan terdekat, yang dikelola oleh seorang pria tua bernama Pak Gandrung Pustakaloka, yang lebih tertarik pada perangko langka bergambar capung kawin daripada batu besar tak berbentuk.
+
+"Hmm," gumam Pak Gandrung sambil mengetuk-ngetuk bongkahan itu dengan ujung pipanya. Asap tembakau beraroma cengkeh dan misteri mengepul di sekelilingnya. "Teksturnya menarik. Ada aura purbakala... tapi bentuknya, nak Jaka, maaf saja, kurang memiliki *feng shui* yang menjual. Terlalu... gumpal. Coba kalau bentuknya naga atau setidaknya kura-kura pembawa hoki."
+
+Jaka pulang dengan lesu, bongkahan batu itu kini terasa lebih berat dari sebelumnya, bukan karena massa fisiknya, tapi karena beban kekecewaan. Ia meletakkannya begitu saja di halaman depan rumahnya yang sederhana, di antara jala yang sedang dijemur dan pot-pot bunga bugenvil milik istrinya, Ibu Siti Kenanga. Ibu Siti hanya melirik sekilas. "Bagus, Jak. Bisa buat pemberat jemuran kalau angin lagi kencang," komentarnya datar, lebih sibuk mengurus ayam-ayamnya yang suka mencuri jemuran.
+
+Namun, nasib memang suka bermain dadu dengan pion-pion kehidupannya yang mungil. Seminggu kemudian, seorang turis eksentrik bernama Dr. Esmeralda Kacamata, seorang ahli paleontologi amatir (gelar 'Doktor' didapatnya dari kursus online tentang 'Identifikasi Fosil dari Foto Buram'), kebetulan tersesat saat mencari lokasi ideal untuk mengamati migrasi burung camar berkaki tiga (spesies yang hanya ada dalam catatannya sendiri). Matanya yang terlatih (atau setidaknya ia percaya begitu) langsung tertuju pada bongkahan batu di halaman Jaka.
+
+"Astaga! Luar biasa! Ini... ini pasti fosil!" pekiknya, membuat ayam-ayam Ibu Siti beterbangan panik. "Lihat struktur tulang rusuk ini! Dan formasi kranial yang aneh itu! Ini penemuan abad ini!"
+
+Jaka mengerjap. "Fosil? Maksudnya tulang belulang?"
+"Tepat sekali! Kemungkinan besar reptil laut purba! Atau mungkin... mungkin sesuatu yang *belum pernah* teridentifikasi!" Mata Dr. Esmeralda berbinar di balik kacamatanya yang tebalnya seperti dasar botol soda.
+
+Kehebohan pun dimulai. Telepon genggam Dr. Esmeralda yang model lama namun berfungsi (secara ajaib) berhasil menghubungi nomor yang salah, yang entah bagaimana tersambung ke redaksi koran lokal "Suara Pesisir Menggelegar". Berita tentang "Penemuan Monster Laut Prasejarah di Teluk Cumi Cemberut" langsung menjadi *headline*, lengkap dengan foto buram bongkahan batu yang membuatnya tampak seperti gabungan antara traktor rusak dan gurita mabuk.
+
+## Kedatangan Sang Ahli dan Versi Kebenaran yang Berlipat Ganda
+
+Berita itu sampai ke telinga Profesor Agastya Wiradigdaya, kepala departemen (dan satu-satunya staf tetap) di Institut Paleontologi Terapan dan Perikanan Air Tawar Ganjil (IPTAPATG), sebuah institusi yang gedungnya sedikit miring ke kiri dan memiliki koleksi ikan mas berkacamata yang konon bisa memprediksi cuaca (prediksinya sering salah, tapi setidaknya mereka tampak intelek). Profesor Agastya adalah seorang pria berperawakan kecil dengan antusiasme yang meluap-luap, berbanding terbalik dengan tingkat kompetensinya yang sering dipertanyakan. Ia selalu memakai dua jam tangan: satu untuk waktu Indonesia bagian Barat, satu lagi... tidak ada yang tahu, termasuk dirinya. "Untuk simetri," jawabnya jika ditanya.
+
+Profesor Agastya tiba di Teluk Cumi Cemberut dengan sebuah mobil van tua yang mengeluarkan bunyi-bunyian aneh, penuh dengan peralatan canggih yang tampak lebih cocok untuk misi luar angkasa daripada menggali fosil. Ada spektrometer massa portabel (yang kemudian ia gunakan untuk mencoba memanggang ikan hasil tangkapan Jaka karena "eksperimen termal"), georadar mini (yang terus-menerus mendeteksi pipa air ledeng di bawah rumah Jaka), dan sebuah sikat berputar otomatis bertenaga baterai yang diklaimnya sebagai "pembersih fosil presisi tinggi" (yang sebenarnya adalah sikat toilet elektrik yang ia modifikasi sendiri).
+
+"Fenomenal! Absolut fenomenal!" seru Profesor Agastya sambil mengitari bongkahan batu, hampir tersandung kakinya sendiri. "Struktur sedimennya menunjukkan pengendapan cepat di lingkungan anoksik, kemungkinan besar era Mesozoikum akhir! Tapi morfologi 'kerangka'-nya ini... membingungkan! Ada elemen organik, tapi juga... garis-garis lurus ini? Sudut siku-siku? Alam jarang sekali membuat sudut siku-siku, kecuali jika ia sedang sangat kesal atau mencoba bermain Lego."
+
+Di sinilah versi cerita mulai bercabang seperti delta sungai yang kebingungan.
+
+**Versi Jaka Pelagis (saat diwawancara wartawan sambil menyeruput kopi):** "Waktu saya tarik itu, Pak, rasanya ada getaran aneh. Terus pas di permukaan, batu itu kayak... kayak *bersinar* sebentar. Warna kehijauan gitu. Mungkin dia hidup?" (Jaka sebenarnya hanya melihat pantulan lampu sorot perahunya di permukaan air yang berminyak, tapi sedikit bumbu cerita tidak ada salahnya, kan?)
+
+**Versi Dr. Esmeralda Kacamata (dalam email antusias ke komunitas paleontologi amatir online):** "Spesimen menunjukkan tanda-tanda fosilisasi permineralisasi yang tidak biasa, dengan inklusi kristalin yang memancarkan cahaya lemah saat pertama kali diangkat dari matriks sedimennya. Analisis awal saya (berdasarkan perbandingan dengan gambar di buku mewarnai dinosaurus keponakan saya) menunjukkan kemungkinan spesies baru *Plesiosaurus Giganticus Absurdus*."
+
+**Versi Profesor Agastya Wiradigdaya (dalam laporan awal resmi ke IPTAPATG, ditulis dengan jargon ilmiah yang rumit dan sulit dipahami bahkan oleh dirinya sendiri):** "Objek geologis-biologis tak teridentifikasi (kode sementara: OGBT-TCB-001) menunjukkan anomali morfologis signifikan. Observasi awal di lokasi penemuan oleh saksi mata (nelayan lokal, tingkat reliabilitas: sedang-rendah) mengindikasikan fenomena luminesensi transien yang belum dapat diverifikasi. Struktur internal menunjukkan kemungkinan adanya material non-organik artifisial, membutuhkan analisis spektroskopi lebih lanjut (catatan: perlu beli baterai baru untuk spektrometer)."
+
+**Versi Lurah Purnomo Adiguno (dalam pidato berapi-api di rapat desa):** "Saudara-saudara! Ini adalah berkah! Pertanda dari leluhur! Batu ajaib ini bersinar! Ini akan membawa kemakmuran bagi Teluk Cumi Cemberut! Saya sudah merencanakan 'Festival Fosil Spektakuler dan Lomba Mancing Replika Dinosaurus'! Kita akan jadi tujuan wisata nomor satu!"
+
+Kebingungan merajalela. Apakah batu itu bersinar? Apakah itu dinosaurus? Atau mesin purba? Atau hanya batu besar yang kebetulan berbentuk aneh? Media semakin menggila, ilmuwan dadakan bermunculan di warung kopi, dan Lurah Purnomo sudah memesan spanduk raksasa bergambar T-Rex tersenyum sambil memegang pancing. Fokus semua orang tertuju pada identitas bongkahan misterius itu.
+
+## Pemantik Nanas dan Kegilaan Festival
+
+Sementara perdebatan sengit tentang asal-usul bongkahan batu berkecamuk, Jaka Pelagis, sang penemu, lebih sering terlihat termenung di sudut dermaga, memandangi pemantik api berbentuk nanas yang ia temukan. Warnanya yang kuning cerah tampak kontras dengan jari-jarinya yang kapalan dan kecoklatan karena terbakar matahari. Ia mencoba menyalakannya beberapa kali, tapi tidak ada percikan api, hanya bunyi 'klik' yang hampa. Anehnya, setiap kali ia mendekatkan pemantik itu ke bongkahan batu di halaman rumahnya, ia merasa ada getaran halus di tangannya, dan lampu LED kecil di ujung nanas (yang ia kira hanya hiasan) berkedip samar-samar. Ia menganggapnya hanya imajinasinya atau mungkin sisa-sisa kafein dari kopi paginya.
+
+Di sisi lain, persiapan "Festival Fosil Spektakuler" berjalan dengan kecepatan penuh dan tingkat kekacauan yang mengagumkan. Lurah Purnomo mengerahkan seluruh karang taruna untuk membuat replika fosil dari campuran semen, pasir, dan glitter ("Biar lebih meriah!" alasannya). Hasilnya adalah patung-patung abu-abu berkilauan yang lebih mirip korban kecelakaan pabrik beton daripada makhluk prasejarah. Ada juga lomba "Mirip Fosil" dimana warga berdandan seaneh mungkin, stan makanan yang menjual "Es Dinosaurus" (es serut warna-warni dengan topping meses), dan panggung hiburan utama yang akan menampilkan orkes dangdut lokal "Goyang Purba".
+
+Profesor Agastya, alih-alih fokus meneliti bongkahan batu, malah terjebak dalam pusaran festival. Ia diminta menjadi juri kehormatan lomba "Mirip Fosil" (ia memberikan nilai tertinggi pada seorang anak yang memakai kostum dari kardus bekas kulkas) dan memberikan ceramah ilmiah singkat di panggung utama. Ceramahnya, yang seharusnya tentang paleontologi, malah berubah menjadi penjelasan panjang lebar tentang mengapa ikan mas peliharaannya di institut kadang-kadang memakai kacamata hitam mini ("Untuk melindungi retina mereka dari sinar UV saat berjemur di akuarium," jelasnya dengan wajah serius).
+
+Semua orang begitu sibuk dengan festival dan spekulasi liar tentang bongkahan batu, sehingga tidak ada yang memperhatikan detail-detail kecil. Tidak ada yang bertanya mengapa pemantik nanas itu tidak berkarat. Tidak ada yang mempertanyakan garis-garis lurus dan sudut siku-siku aneh pada 'fosil'. Tidak ada yang benar-benar mendengarkan Profesor Agastya ketika ia bergumam tentang "anomali komposisi material non-biogenik". Perhatian semua orang dialihkan oleh kemeriahan palsu dan misteri yang sengaja dibesar-besarkan.
+
+## Klimaks di Tengah Kekacauan dan Pengungkapan yang Lebih Aneh
+
+Puncak festival adalah malam "Penerangan Fosil Ajaib", ide brilian (atau gila) dari Lurah Purnomo. Rencananya adalah menyinari bongkahan batu dengan lampu sorot warna-warni sementara orkes "Goyang Purba" memainkan lagu andalan mereka. Profesor Agastya berdiri di dekat batu, memegang alat yang tampak seperti pengering rambut raksasa (yang sebenarnya adalah detektor partikel sub-atomik yang ia rakit dari blender bekas). Jaka Pelagis berdiri di kerumunan, merasa semakin tidak nyaman. Getaran dari pemantik nanas di sakunya terasa semakin kuat.
+
+Saat lampu sorot dinyalakan dan musik dangdut menggelegar, sesuatu yang tak terduga terjadi. Bongkahan batu itu mulai bergetar hebat. Bukan getaran halus, tapi getaran yang membuat tanah di sekitarnya bergoyang. Lampu LED di pemantik nanas Jaka kini menyala terang, memancarkan sinar hijau stabil.
+
+"Astaga! Aktivitas seismik internal!" pekik Profesor Agastya, menjatuhkan 'pengering rambut'-nya dan malah mencoba mengukur getaran dengan stetoskop mainan yang ia temukan di stan hadiah.
+
+Kerumunan panik. Lurah Purnomo mencoba menenangkan massa melalui pengeras suara, "Tenang, tenang! Ini bagian dari pertunjukan! Efek khusus!"
+
+Tiba-tiba, Jaka, didorong oleh insting yang tak bisa dijelaskan, berlari ke depan, melewati barikade keamanan darurat (yang terbuat dari tali rafia). Ia mengangkat pemantik nanas itu tinggi-tinggi ke arah bongkahan batu. "Klik!" Ia menekan tombol pemantik itu sekali lagi.
+
+Tidak ada api. Tapi kali ini, ada suara mendesis lembut dari bongkahan batu. Sebuah panel persegi panjang yang sebelumnya tak terlihat, menyatu sempurna dengan permukaan batu, tiba-tiba bergeser terbuka dengan mulus. Dari dalamnya, bukan tulang belulang monster laut atau harta karun alien, melainkan... setumpuk brosur berwarna mengkilap.
+
+Semua orang terdiam. Musik berhenti. Bahkan cumi-cumi di logo festival tampak membeku karena kebingungan. Profesor Agastya mendekat dengan hati-hati, mengambil salah satu brosur.
+
+Judulnya terpampang jelas: **"Selamat Datang di Resor Antar Bintang 'Nebula Nirvana'! Nikmati Liburan Terbaik di Galaksi Bima Sakti! Diskon Khusus untuk Spesies Berbasis Karbon!"**
+
+Bongkahan batu itu. 'Fosil' prasejarah itu. Ternyata adalah... *kiosk informasi* wisata luar angkasa yang terbuat dari bahan komposit super tahan lama yang jatuh dari kapal pesiar galaksi yang melintas jutaan tahun lalu (atau mungkin minggu lalu, waktu di luar angkasa memang membingungkan). Bahan komposit itu secara kebetulan memerangkap beberapa tulang ikan purba dan sedimen laut saat mendarat darurat di dasar Teluk Cumi Cemberut, menciptakan ilusi fosil. Garis lurus dan sudut siku-siku? Tentu saja, itu desain kiosk. Pemantik nanas? Itu adalah kunci aktivasi darurat untuk membuka kompartemen brosur.
+
+## Akibat yang Tidak Kalah Absurd
+
+Keheningan pecah oleh suara tawa histeris Dr. Esmeralda Kacamata. "Jadi... bukan *Plesiosaurus Giganticus Absurdus*?" gumamnya di sela tawa, sebelum pingsan karena campuran antara kecewa dan geli yang berlebihan.
+
+Lurah Purnomo tampak pucat. Festivalnya berubah dari spektakuler menjadi... aneh. Tapi dengan cepat ia menemukan celah. "Saudara-saudara! Ini lebih hebat lagi! Desa kita adalah titik pendaratan alien! Kita akan ganti nama festival jadi 'Festival Kontak Pertama dan Diskon Wisata Luar Angkasa Teluk Cumi Cemberut'!"
+
+Profesor Agastya mengumpulkan brosur-brosur itu dengan penuh semangat. "Material komposit ini... luar biasa! Komposisi atomnya tidak ada di tabel periodik kita! Ini akan merevolusi... industri pembuatan panci anti lengket!"
+
+Dan Jaka Pelagis? Ia berdiri di sana, memegang pemantik nanas yang kini tampak sangat penting. Ia menatap brosur Nebula Nirvana, dengan gambar pantai berpasir ungu dan dua matahari terbenam. Mungkin, pikirnya, menjadi pemandu wisata antarplanet lebih menguntungkan daripada menangkap sepatu bot bekas. Setidaknya, pemandangannya pasti lebih bagus.
+
+Kisah penemuan 'fosil' di Teluk Cumi Cemberut terus diceritakan turun-temurun, setiap kali dengan versi yang sedikit berbeda. Ada yang bilang kiosk itu masih memancarkan sinyal SOS ke galaksi jauh. Ada yang bilang Profesor Agastya berhasil membuat telur dadar paling anti lengket sedunia menggunakan teknologi alien. Ada juga yang bersumpah melihat Jaka Pelagis terbang ke langit malam menunggangi lumba-lumba perak, melambaikan pemantik nanasnya. Kebenarannya? Seperti biasa, jauh lebih aneh dan jauh lebih tidak penting dari yang dibayangkan orang. Tapi setidaknya, Teluk Cumi Cemberut tidak lagi hanya dikenal karena cumi-cuminya yang tersedak topi bowler.
+
+---
+**Illustration:** "An absurdly shaped, lumpy grey boulder, resembling a giant potato trying to mimic a cloud, sits awkwardly in the front yard of a humble fisherman's house by the sea. The boulder has a square panel slid open, revealing glossy space-tourism brochures titled 'Nebula Nirvana'. A small, bewildered fisherman named Jaka Pelagis, wearing a worn-out shirt, holds up a bright yellow pineapple-shaped plastic lighter towards the boulder's opening. In the background, a slightly crooked building labeled 'IPTAPATG' leans precariously, and a banner for 'Festival Fosil Spektakuler' featuring a smiling T-Rex holding a fishing rod hangs crookedly. The overall style is humorous, slightly chaotic, reminiscent of quirky sci-fi illustrations."

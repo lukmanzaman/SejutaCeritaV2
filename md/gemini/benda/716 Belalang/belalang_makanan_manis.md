@@ -1,0 +1,116 @@
+# Insiden Sukrosa Serangga Spektakuler
+
+Kota Leker Legit hidup dan bernapas untuk dua hal: ketertiban yang membosankan dan gula dalam segala bentuknya. Jalanan diaspal dengan sesuatu yang samar-samar menyerupai nougat keras (proyek infrastruktur yang diprakarsai oleh departemen pekerjaan umum yang sangat optimis dan kurang dana), dan udara sering kali beraroma karamel gosong ringan—hasil dari kompetisi tak henti-hentinya antara pabrik-pabrik manisan lokal. Di tengah obsesi kolektif ini, hiduplah Gembul Pralinawati, seorang *confiseuse* (pembuat manisan, istilah yang ia gunakan dengan penekanan berlebihan) dengan ambisi sebesar tungku peleburan gulanya dan tingkat keberhasilan yang, sejujurnya, sedikit kurang konsisten.
+
+Dapur Gembul adalah medan perang kreativitas yang kacau. Panci-panci tembaga penyok tergantung seperti korban pertempuran kuliner, kantong-kantong tepung almond dan gula kastor menggelembung di sudut-sudut yang terlupakan, dan di tengah semua itu, Gembul sendiri, sering kali berlumuran sirup berwarna aneh, menatap adonan terbarunya dengan intensitas seorang fisikawan nuklir yang baru saja salah menekan tombol. Masalah terbesarnya saat ini adalah Lomba Manisan Tahunan Kota Leker Legit yang semakin dekat, sebuah acara yang didominasi selama satu dekade terakhir oleh Nyonya Kismis Mengkilap yang tak tertahankan, dengan kue lapis legit tujuh belas lapisnya yang presisi nan membosankan.
+
+"Tahun ini," gumam Gembul pada cetakan kue berbentuk tapir yang ragu-ragu, "tahun ini akan berbeda. Tidak ada lagi lapis legit. Tidak ada lagi praline kacang mete yang bisa ditebak. Aku akan menciptakan... sensasi!" Ia mengaduk teh paginya dengan sendok perak tua warisan nenek buyutnya, sendok dengan ukiran monogram yang sudah aus dan sedikit bengkok di ujungnya. Sendok itu memberinya rasa kontinuitas, satu-satunya hal yang stabil di dunianya yang penuh eksperimen gula gagal.
+
+Hari itu, bagaimanapun, membawa jenis kekacauan yang berbeda. Dimulai dengan satu ketukan kecil di jendela dapur. Lalu satu lagi. Lalu seratus. Dalam beberapa menit, jendela, dinding, dan bahkan antena televisi tetangga yang malang dipenuhi oleh makhluk-makhluk kecil berwarna hijau kecokelatan yang berkilauan aneh di bawah sinar matahari pagi. Mereka bukan belalang biasa yang sesekali terlihat mengunyah petunia di taman kota. Ini berbeda. Mereka lebih kecil, lebih gesit, dan meninggalkan jejak debu halus berwarna pelangi di mana pun mereka hinggap.
+
+"Invasi," bisik Gembul, matanya melebar bukan karena takut, tapi karena kemungkinan yang tiba-tiba muncul. "Invasi... berkilauan?"
+
+## Fenomena Entomologi atau Tumpahan Kosmetik?
+
+Berita tentang "Belalang Bling-Bling," demikian julukan yang dengan cepat diberikan oleh koran lokal yang kurang imajinatif, menyebar lebih cepat daripada gosip tentang siapa yang memakai wig di pertemuan dewan kota terakhir. Kepanikan ringan melanda, terutama di kalangan pemilik toko permen, yang mendapati etalase mereka yang lengket menjadi magnet bagi para pendatang baru yang berkilauan ini. Namun, kepanikan segera berganti menjadi kebingungan, lalu keingintahuan.
+
+Di tengah hiruk-pikuk, muncullah Profesor Kentang Ronce. Namanya, seperti sering ia keluhkan pada siapa saja yang mau (atau tidak mau) mendengarkan, adalah hasil dari kesalahan birokrasi saat pendaftaran kelahiran dan kutukan yang mengikutinya seumur hidup. Profesor Ronce adalah ahli entomologi terkemuka di Universitas Lokal Leker Legit (ULLL), sebuah institusi yang lebih terkenal karena tim debatnya yang agresif daripada departemen sainsnya. Masalahnya, spesialisasi Profesor Ronce adalah *Lepidoptera* (kupu-kupu dan ngengat), bukan *Orthoptera* (belalang dan jangkrik). Namun, dalam kepanikan umum, perbedaan itu dianggap detail teknis yang tidak penting oleh Pak Lurah Somad Gemintang.
+
+"Profesor Ronce!" seru Pak Lurah, seorang pria dengan kumis yang dipangkas rapi dan kecintaan yang tidak wajar pada formulir rangkap tiga. "Anda harus melakukan sesuatu tentang... serangga ini! Mereka mengganggu ketertiban umum dan, yang lebih penting, belum ada formulir resmi untuk mengklasifikasikan mereka!"
+
+Profesor Kentang Ronce, seorang pria kurus dengan kacamata tebal yang selalu melorot di hidungnya, menghela napas panjang. "Pak Lurah, dengan segala hormat, ini tampaknya *Orthoptera*. Spesialisasi saya adalah perilaku kawin *Aglais io*, ngengat merak Eropa. Sangat berbeda. Feromonnya saja..."
+
+"Feromon, schmeromon!" potong Pak Lurah, melambai tidak sabar. "Mereka serangga, kan? Mereka terbang, kan? Mereka mengganggu, kan? Urus saja! Mungkin ada potensi pajak di sini. Pajak Kilauan Serangga, mungkin?" Matanya berbinar sejenak memikirkan potensi pendapatan baru.
+
+Profesor Ronce, menyadari perdebatan itu sia-sia, setuju untuk 'menyelidiki'. Bersenjata jaring kupu-kupu raksasa yang jelas tidak cocok untuk menangkap belalang gesit dan sebuah buku catatan berisi sketsa detail antena ngengat, ia memulai misinya yang salah arah. Ia menghabiskan sebagian besar waktunya mencoba memikat belalang dengan umpan nektar bunga palsu dan menyemprotkan apa yang ia yakini sebagai 'penarik feromon universal' (yang baunya seperti kaus kaki basah dan lavender). Tentu saja, usahanya sia-sia, membuat belalang-belalang itu hanya menatapnya dengan apa yang tampak seperti kebingungan kolektif sebelum terbang menjauh, meninggalkan lebih banyak debu berkilauan di topinya.
+
+Sementara itu, Gembul Pralinawati memiliki pendekatan yang jauh lebih pragmatis. Ketika seekor belalang berkilauan secara tidak sengaja jatuh ke dalam mangkuk kecil berisi sirup gula yang sedang ia dinginkan di ambang jendela, ia memperhatikan sesuatu yang menarik. Sirup di sekitar belalang itu tampak... berubah. Warnanya menjadi lebih cerah, hampir berpendar, dan aromanya menjadi kompleks, campuran antara madu liar, buah beri yang tidak dikenal, dan sedikit ozon setelah badai petir. Dan yang terpenting, belalang itu meninggalkan residu berkilauannya di sirup.
+
+"Eureka..." bisik Gembul, nadanya mirip Archimedes, hanya saja penemuannya melibatkan gula, bukan prinsip daya apung. "...atau mungkin, Gula-reka!"
+
+Ia dengan hati-hati mengambil belalang itu (yang tampak tidak terganggu dan segera terbang pergi), lalu mencicipi sirup yang telah terkontaminasi itu dengan ujung sendok perak warisan neneknya. Rasanya... luar biasa. Manis, tentu saja, tapi dengan kedalaman dan kompleksitas yang belum pernah ia rasakan sebelumnya. Ada sedikit rasa pedas di ujungnya, sensasi geli yang menyenangkan di lidah.
+
+Otak Gembul langsung berputar lebih cepat daripada pengocok telur listrik dengan pengaturan tertinggi. Ini dia! Ini adalah senjata rahasianya untuk mengalahkan Nyonya Kismis Mengkilap! Sensasi yang ia cari! Tapi bagaimana cara mendapatkan cukup... 'bahan aktif' ini? Ia tidak mungkin mengandalkan belalang yang secara sukarela mandi di sirupnya.
+
+## Perburuan Debu Pelangi dan Regulasi Absurd
+
+Maka dimulailah Operasi Debu Pelangi. Gembul, dengan kelicikan yang biasanya hanya ia tunjukkan saat mencoba menyelinapkan sayuran ke dalam makanan penutup (eksperimen brokoli-karamelnya adalah bencana yang tak terlupakan), mulai 'memanen' residu berkilauan yang ditinggalkan belalang di seluruh kota. Ia terlihat menyelinap di sekitar taman pada dini hari dengan penyedot debu tangan kecil yang dimodifikasi, mengikis debu dari patung pendiri kota (yang sekarang tampak seperti bola disko perunggu raksasa), dan bahkan mencoba memasang perangkap lengket yang dilapisi gula di atap rumahnya.
+
+Tetangganya mulai berbisik. Beberapa mengira dia akhirnya kehilangan akal sehatnya setelah bertahun-tahun menghirup uap gula. Yang lain curiga dia sedang memulai bisnis pembersihan patung yang sangat khusus. Nyonya Kismis Mengkilap, rival abadinya, mengamatinya dari balik tirai renda jendelanya dengan tatapan penuh kecurigaan. "Ada yang tidak beres dengan Gembul," gumamnya pada kucing Persia gemuknya, Tuan Fluffington III. "Kilauan itu... tidak alami."
+
+Sementara Gembul sibuk dengan perburuan debunya, Profesor Kentang Ronce terus memberikan laporan yang semakin membingungkan kepada Pak Lurah. "Pak Lurah," katanya pada suatu pertemuan darurat di balai kota (yang diadakan karena Pak Lurah kehabisan formulir keluhan tentang belalang), "Saya telah mengamati spesimen ini dengan cermat. Pola terbang mereka tidak konsisten dengan *Orthoptera* biasa. Mereka zig-zag dengan cara yang mengingatkan saya pada Ngengat Bulan Madagaskar jantan yang sedang mencari pasangan di bawah pengaruh medan magnet bumi yang berfluktuasi. Dan kilauan itu? Sangat mirip dengan sisik sayap *Chrysiridia rhipheus*, meskipun komposisi kimianya... yah, alat spektrometer portabel saya tampaknya lebih tertarik untuk menganalisis sisa donat di saku jas saya."
+
+Pak Lurah Somad Gemintang mengabaikan sebagian besar jargon ilmiah itu, kecuali kata 'kimia'. "Kimia?" ulangnya, matanya menyipit. "Apakah itu berarti... berbahaya? Atau... bisa dikenai pajak?"
+
+"Sulit dikatakan tanpa analisis lebih lanjut," jawab Profesor Ronce, menyesuaikan kacamatanya. "Saya mencoba mengumpulkan sampel yang cukup, tetapi mereka sangat gesit. Dan terus terang, jaring saya lebih cocok untuk menangkap *Papilio machaon* yang sedang berjemur."
+
+"Baiklah, Profesor," kata Pak Lurah dengan nada memutuskan. "Sementara Anda melanjutkan 'penelitian' Anda, saya akan mengambil tindakan pencegahan." Ia kemudian menghabiskan tiga hari berikutnya menyusun "Peraturan Sementara Kota Leker Legit No. 47-Bis Mengenai Pengumpulan, Penyimpanan, dan Potensi Perpajakan Partikulat Berkilauan Asal Insektisida Tak Teridentifikasi." Peraturan itu setebal buku telepon kecil, penuh dengan pasal-pasal yang tidak dapat dipahami, diagram alir yang membingungkan, dan persyaratan untuk mengisi formulir baru (Formulir KPB-AI-TT/001) dalam rangkap lima setiap kali seseorang menemukan lebih dari tiga partikel berkilauan dalam radius satu meter.
+
+Peraturan baru itu menyebabkan lebih banyak kebingungan daripada ketertiban. Warga kota sekarang takut untuk menyapu teras mereka, khawatir secara tidak sengaja mengumpulkan 'partikulat ilegal'. Satuan Polisi Pamong Praja diberi pengarahan singkat tentang cara mengidentifikasi kilauan (yang sebagian besar mereka tafsirkan sebagai 'apa saja yang bersinar') dan mulai mengeluarkan peringatan kepada anak-anak yang bermain dengan glitter.
+
+Gembul, tentu saja, mengabaikan peraturan itu sepenuhnya. Dapur rahasianya sekarang menyerupai laboratorium alkemis gila. Stoples-stoples berisi debu pelangi berjajar di rak, diberi label samar seperti "Kilauan Pagi dari Patung" atau "Debu Malam dari Toko Permen". Dia bereksperimen tanpa henti, mencoba melarutkan debu dalam berbagai jenis sirup, memanaskannya pada suhu yang berbeda, dan mencampurnya dengan bahan-bahan eksotis seperti ekstrak buah naga ungu dan air mawar dari lereng gunung yang hanya mekar saat bulan purnama biru.
+
+Hasilnya spektakuler, tetapi tidak konsisten. Kadang-kadang ia menciptakan permen lolipop yang bersinar dalam gelap dan membuat pemakannya bersin debu emas selama satu jam. Di lain waktu, ia menghasilkan nougat yang secara spontan berubah warna setiap beberapa menit. Pernah sekali, ia membuat truffle cokelat yang memberikan kemampuan sementara kepada pemakannya untuk memahami bahasa tupai (meskipun sebagian besar percakapan tupai ternyata berkisar pada lokasi kacang yang terlupakan dan keluhan tentang cuaca).
+
+Kunci sebenarnya tampaknya sulit dipahami. Ada sesuatu yang hilang, variabel yang tidak ia perhitungkan. Dan Lomba Manisan Tahunan tinggal seminggu lagi. Tekanan semakin meningkat.
+
+## Sabotase, Sendok Ajaib, dan Seekor Belalang Khusus
+
+Nyonya Kismis Mengkilap tidak tinggal diam. Meyakini bahwa Gembul menggunakan semacam bahan kimia ilegal atau sihir terlarang (keduanya sama-sama tercela dalam buku resepnya yang kaku), ia memutuskan untuk mengambil tindakan. Rencananya melibatkan penyusupan ke dapur Gembul di malam hari untuk mencari bukti atau, lebih baik lagi, menyabotase mahakarya berkilauan Gembul.
+
+Namun, menyelinap ke dapur Gembul terbukti lebih sulit dari yang diharapkan. Sistem keamanannya, meskipun tidak disengaja, sangat efektif. Itu terdiri dari lantai yang licin karena tumpahan sirup, tumpukan panci yang siap runtuh jika disentuh, dan seekor kucing jahe pemarah bernama Karbol yang tampaknya memiliki dendam pribadi terhadap siapa saja yang bukan Gembul. Upaya pertama Nyonya Kismis berakhir dengan dia terpeleset di genangan molase, memicu longsoran kecil tutup panci, dan dikejar keluar oleh Karbol yang mendesis marah.
+
+Sementara itu, Gembul menghadapi masalahnya sendiri: pasokan debu pelanginya menipis. Belalang-belalang itu tampaknya mulai bermigrasi, atau mungkin mereka hanya bosan dengan pemandangan Kota Leker Legit. Keputusasaan mulai merayapinya. Ia membutuhkan satu batch terakhir yang sempurna untuk lomba.
+
+Suatu sore, saat sedang meratapi nasibnya sambil mengaduk-aduk sisa debu terakhirnya ke dalam sirup gula panas dengan sendok perak warisan neneknya, ia melihat sesuatu yang aneh. Saat sendok itu menyentuh campuran, ada desisan samar dan kilatan cahaya kecil, hampir tak terlihat. Campuran itu tiba-tiba menjadi lebih hidup, warnanya lebih intens, aromanya lebih tajam.
+
+"Tunggu sebentar..." gumam Gembul. Ia mencoba mengaduk dengan sendok kayu biasa. Tidak ada reaksi. Ia mencoba sendok stainless steel. Biasa saja. Hanya sendok perak tua itu yang tampaknya memicu transformasi. "Nenek buyut... apa sebenarnya yang kau masukkan ke dalam sendok ini?" Ia memeriksa ukiran monogramnya lagi. Tampaknya normal, meskipun sedikit lebih berkilau dari biasanya.
+
+Pada saat yang sama, Profesor Kentang Ronce, dalam pengejarannya yang tak kenal lelah terhadap apa yang ia yakini sebagai 'ratu ngengat pembawa kilauan', berhasil menangkap satu spesimen belalang berkilauan yang tampak sedikit lebih besar dan lebih tenang daripada yang lain. Ia menamakannya 'Spesimen Alfa' (meskipun sebenarnya itu hanyalah belalang yang kebetulan sedang tidur siang di atas bunga matahari). Belalang ini, yang kita kenal sebagai Sastro Ngengat (nama pemberian narator, bukan Profesor), tampak memiliki aura kepasrahan yang aneh.
+
+Profesor membawa Sastro kembali ke laboratoriumnya yang berantakan di ULLL. "Aha!" serunya pada deretan tabung reaksi yang kosong. "Sekarang kita bisa melakukan analisis yang benar! Mari kita lihat komposisi feromon penanda wilayahmu, wahai makhluk nokturnal yang membingungkan!" Ia dengan hati-hati mengambil sampel kecil debu berkilauan dari punggung Sastro dan memasukkannya ke dalam spektrometer massanya yang rewel (yang baru saja selesai menganalisis komposisi molekuler remah keripik kentang yang ditemukannya di bawah meja).
+
+Mesin itu berderak dan berdengung, lalu mengeluarkan selembar kertas cetak yang panjang. Profesor Ronce mengambilnya, membersihkan kacamatanya, dan membaca hasilnya. "Luar biasa!" serunya. "Komposisinya... tidak seperti feromon ngengat mana pun yang pernah saya lihat! Ada jejak sukrosa termodifikasi, senyawa polifenol langka, dan... astaga... jejak perak dan paduan logam yang tidak diketahui? Bagaimana mungkin serangga menghasilkan paduan logam?" Dia benar-benar bingung. Informasi ini sama sekali tidak cocok dengan teori ngengatnya. Namun, tanpa disadarinya, ia baru saja menemukan dua komponen kunci: sifat manis residu itu dan reaksi anehnya terhadap logam tertentu. Sayangnya, ia terlalu fokus pada 'anomali ngengat' untuk melihat relevansinya.
+
+Di sisi lain kota, Gembul, setelah penemuan sendoknya, merasa harapannya bangkit kembali. Dia hanya membutuhkan sedikit lebih banyak debu. Ia memutuskan untuk melakukan satu misi pengumpulan terakhir yang berani: atap pabrik permen tua di pinggir kota, tempat terakhir kali ia melihat kerumunan belalang yang signifikan.
+
+## Klimaks Kilauan di Lomba Manisan
+
+Hari Lomba Manisan Tahunan Kota Leker Legit tiba dengan langit biru cerah dan aroma gula yang begitu kental hingga hampir bisa dikunyah. Balai kota dipenuhi warga yang bersemangat, juri-juri berwajah masam (termasuk Nyonya Kismis Mengkilap, yang entah bagaimana berhasil menjadi juri kehormatan tahun ini, posisi yang jelas akan ia gunakan untuk bias), dan Pak Lurah Somad Gemintang, yang mondar-mandir dengan cemas sambil memegang salinan tebal "Peraturan Partikulat Berkilauan"-nya.
+
+Gembul Pralinawati terlambat. Ia terjebak di atap pabrik permen tua lebih lama dari yang diperkirakan (melibatkan pertemuan tak terduga dengan seekor burung hantu yang teritorial dan tangga yang reyot). Tapi dia berhasil. Dia membawa toples kecil berisi debu pelangi segar dan sebuah mahakarya yang baru selesai dibuat: "Simfoni Sukrosa Spektakuler Gembul," sebuah konstruksi gula berputar multi-warna yang berkilauan lembut dan mengeluarkan aroma yang membuat juri yang paling sinis pun tanpa sadar menjilat bibir mereka. Dia menggunakan sendok perak neneknya untuk memberikan sentuhan akhir.
+
+Saat Gembul bergegas masuk ke balai kota, Profesor Kentang Ronce juga tiba, tampak kusut dan bersemangat. Di tangannya ada toples kaca kecil berisi Sastro Ngengat. "Eureka!" teriaknya, mengabaikan tatapan bingung semua orang. "Saya telah memecahkannya! Ini bukan ngengat biasa! Kilauannya mengandung jejak logam! Logam! Mungkin semacam mekanisme pertahanan evolusioner terhadap kelelawar pemakan ngengat yang memiliki tambalan gigi logam? Atau mungkin mereka bermigrasi dari tambang perak yang terlupakan? Hipotesis saya..."
+
+Nyonya Kismis Mengkilap, melihat kesempatan untuk mendiskreditkan Gembul, menyela. "Logam? Gembul! Aku tahu kau menggunakan bahan kimia! Manisanmu itu pasti beracun!"
+
+"Itu tidak benar!" protes Gembul, memegang erat Simfoni Sukrosa Spektakulernya. "Ini hanya... ditingkatkan oleh belalang!"
+
+"Belalang?" cibir Nyonya Kismis. "Omong kosong! Itu pasti pewarna industri ilegal!"
+
+Kekacauan pun terjadi. Pak Lurah mencoba membacakan Pasal 17 Ayat C dari Peraturan Partikulatnya. Profesor Ronce mencoba menjelaskan teorinya tentang ngengat metalurgi. Nyonya Kismis menuduh Gembul melakukan alkimia terlarang.
+
+Di tengah keributan itu, Sastro Ngengat, mungkin karena stres atau hanya karena bosan berada di dalam toples, berhasil mendorong tutupnya hingga terbuka dan terbang keluar. Ia terbang berputar-putar di bawah lampu gantung kristal balai kota, meninggalkan jejak berkilauan yang indah. Lalu, seolah tertarik oleh aroma yang familiar, ia terbang lurus ke arah Simfoni Sukrosa Spektakuler Gembul dan mendarat dengan lembut di puncaknya.
+
+Dan kemudian terjadi keajaiban kecil. Saat kaki kecil Sastro menyentuh permukaan manisan yang telah diaduk dengan sendok perak itu, seluruh struktur mulai bersinar lebih terang. Warna-warnanya berputar dan menari, dan aroma yang luar biasa memenuhi ruangan – bukan hanya manis, tapi kompleks, membangkitkan kenangan masa kecil yang terlupakan, aroma buku-buku tua, dan sensasi mencium bunga mawar di pagi hari yang dingin. Semua orang terdiam, terpesona.
+
+Profesor Ronce menjatuhkan buku catatannya. "Luar biasa... reaksi katalitik antara residu logam pada spesimen dan... struktur sukrosa? Tapi bagaimana?"
+
+Gembul menatap sendok perak di tangannya, lalu ke Sastro yang bertengger manisannya, lalu ke kerumunan yang terpana. Ia tersenyum. Ia mungkin tidak tahu *bagaimana* persisnya, tapi ia tahu ia telah berhasil.
+
+## Kesimpulan yang Manis dan Sedikit Lengket
+
+Simfoni Sukrosa Spektakuler Gembul tidak memenangkan hadiah pertama Lomba Manisan Tahunan. Para juri, yang dipimpin oleh Nyonya Kismis yang masam, memutuskan bahwa manisan itu "terlalu tidak konvensional" dan "berpotensi melanggar peraturan tentang partikulat insektisida" (meskipun tidak ada yang benar-benar mengerti peraturan itu). Hadiah pertama, seperti biasa, jatuh ke kue lapis legit Nyonya Kismis yang dapat diprediksi.
+
+Namun, Gembul tidak peduli. Manisannya menjadi legenda instan di Kota Leker Legit. Setiap orang yang mencicipi sampel kecil (yang dibagikan Gembul dengan murah hati setelah lomba) mengalami efek samping yang aneh namun menyenangkan: beberapa melaporkan bisa melihat musik selama beberapa menit, yang lain mengklaim rambut mereka sementara berubah menjadi warna permen kapas, dan satu orang tua dilaporkan tiba-tiba memahami mengapa cucunya terobsesi dengan video kucing di internet.
+
+Asal usul debu berkilauan itu tetap menjadi misteri lokal. Profesor Kentang Ronce menerbitkan makalah berjudul "Investigasi Awal tentang Potensi Metalurgi pada Spesimen *Orthoptera* Anomali di Lingkungan Kaya Sukrosa: Sebuah Studi Kasus di Leker Legit," yang sebagian besar diabaikan oleh komunitas ilmiah tetapi menjadi hit di kalangan penggemar UFO dan teori konspirasi. Ia tidak pernah menyadari bahwa 'logam' yang terdeteksi spektrometernya sebenarnya adalah residu mikroskopis dari sendok perak Gembul yang secara tidak sengaja terkontaminasi sampelnya saat ia mengumpulkan debu dari ambang jendela Gembul beberapa hari sebelumnya (karena ia mengira itu adalah tempat hinggap 'ngengat' yang ideal). Debu itu sendiri? Hanya polen dari bunga eksperimental yang sangat langka dan sedikit radioaktif dari laboratorium botani rahasia di kota sebelah, yang terbawa angin dan kebetulan menempel pada populasi belalang lokal yang sedang migrasi. Sendok warisan nenek buyut Gembul, yang ternyata mengandung campuran perak dan iridium yang sangat tidak biasa (nenek buyutnya adalah seorang alkemis paruh waktu yang eksentrik), bertindak sebagai katalis sempurna untuk polen tersebut ketika dilarutkan dalam gula.
+
+Pak Lurah Somad Gemintang, tidak mau ketinggalan, akhirnya berhasil menerapkan "Pajak Sukrosa Berkilauan Opsional" yang membingungkan, yang sebagian besar dibayar warga secara sukarela hanya untuk mendapatkan stiker lucu bergambar belalang memakai topi pesta.
+
+Nyonya Kismis Mengkilap kembali ke lapis legitnya, meskipun sedikit kurang puas dari biasanya.
+
+Dan Gembul Pralinawati? Ia membuka toko manisan kecil bernama "Kilauan Kejutan," yang menjual kreasi-kreasi anehnya (sekarang dibuat dengan hati-hati menggunakan sendok perak dan stok 'polen bunga ajaib' yang berhasil ia lacak sumbernya). Sastro Ngengat menjadi maskot tidak resmi tokonya, sering terlihat bertengger di toples permen terbesar, kadang-kadang menggosokkan kakinya dengan pola yang menurut Gembul mirip dengan kode Morse untuk "lebih banyak gula." Kota Leker Legit mungkin masih terobsesi dengan ketertiban dan gula, tetapi sekarang, setidaknya, ada sedikit lebih banyak kilauan dalam hidup mereka.
+
+---
+**Illustration:** "A chaotic, brightly lit kitchen. Gembul Pralinawati, a frantic woman covered in colourful syrup, holds a bizarrely shaped, glowing candy sculpture. Tiny, shimmering rainbow grasshoppers are everywhere – on the counters, clinging to pots, and one perched atop the candy. Through the window, a thin, bespectacled man (Professor Kentang Ronce) peers in with a giant butterfly net, looking confused. In the background, a pompous official (Pak Lurah Somad Gemintang) sternly reads from a ridiculously long scroll of regulations. Absurdist humor, detailed clutter, vibrant colors, style reminiscent of Terry Gilliam's animations."

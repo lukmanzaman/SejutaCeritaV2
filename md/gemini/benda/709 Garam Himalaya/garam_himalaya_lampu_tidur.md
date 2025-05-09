@@ -1,0 +1,103 @@
+# Kristal Merah Jambu dan Simfoni Kecoak Malam
+
+Parto Gulung adalah tipe pria yang keberadaannya cenderung luput dari perhatian, bahkan oleh dirinya sendiri di beberapa kesempatan langka saat bercermin di pagi hari yang berkabut. Ia menghuni sebuah unit apartemen di lantai tujuh setengah (lantai ganjil khusus yang entah bagaimana berhasil diselipkan oleh pengembang antara lantai tujuh dan delapan, mungkin saat tidak ada yang melihat) di gedung bernama "Graha Angin Semilir Tapi Lembab". Kota tempatnya tinggal, Kota Gerimis Abadi, memiliki reputasi cuaca yang persis seperti namanya, ditambah bonus musiman berupa serangan jamur trotoar berwarna neon yang misterius. Kehidupan Parto berjalan di rel yang sama setiap hari: bangun, mengabaikan suara aneh dari pipa ledeng tetangga (yang terdengar mencurigakan seperti nyanyian Gregorian dalam nada minor), bekerja di Departemen Klasifikasi Stapler Bekas (divisi yang sangat penting, menurut brosur kantor), pulang, makan mi instan rasa "Kemarin Sore", lalu menatap langit-langit sampai tertidur.
+
+Semua berubah di suatu Selasa yang sangat biasa, yang membuatnya luar biasa justru karena kebiasaannya. Saat jam makan siang, terdorong oleh kombinasi kebosanan akut dan iklan selebaran yang menjanjikan "Transformasi Hidup Melalui Spektrum Cahaya Mineral Pegunungan", Parto mendapati dirinya masuk ke sebuah toko pop-up bernama "Sumber Berkah Ion Negatif Palsu". Toko itu berdesakan di antara penjual ban bekas dan warung lotek legendaris yang saus kacangnya konon bisa membuat orang melupakan nomor pin ATM sendiri.
+
+Penjualnya, seorang pria dengan kumis melintang yang tampaknya menentang gravitasi dan kemeja batik bermotif peta rute angkot yang sudah tidak berlaku, menyambut Parto dengan antusiasme yang biasanya hanya diperuntukkan bagi penemuan spesies baru atau diskon besar-besaran deterjen. "Ah, Tuan mencari pencerahan!" serunya, menepuk bongkahan garam merah jambu seukuran kepala bayi gajah yang bertengger di atas tumpukan karpet doa bekas. "Ini bukan sekadar lampu tidur, Tuan. Ini adalah artefak geologis yang berbisik rahasia alam semesta!"
+
+Menurut si Kumis Gravitasi Nihil, lampu garam Himalaya super jumbo edisi terbatas (hanya ada satu, yang ini) tidak hanya memancarkan cahaya hangat yang menenangkan, tetapi juga menghasilkan ion negatif dalam jumlah "yang cukup untuk membuat sekawanan flamingo merasa rileks di tengah badai", menetralkan "gelombang otak jahat dari Wi-Fi tetangga", dan bahkan, jika ditempatkan dengan sudut yang tepat menghadap barat daya saat bulan purnama, "berpotensi menarik jodoh… atau setidaknya laron."
+
+Parto, yang motivasi utamanya adalah agar sudut kamarnya yang suram tidak lagi terlihat seperti tempat persembunyian favorit monster debu, dan mungkin sedikit tergiur oleh prospek laron yang lebih terstruktur dalam hidupnya, akhirnya menyerah. Ia membayar harga yang membuatnya harus makan mi instan rasa "Dua Hari Lalu" selama sebulan ke depan dan dengan susah payah membopong bongkahan mineral itu pulang. Ia meletakkannya di meja nakas reyotnya, di sebelah koleksi tutup botol langka miliknya. Ada sebuah ukiran kecil di dasar kayu lampu itu, sesuatu yang tampak seperti simbol acak atau mungkin bekas cakaran kucing yang sangat artistik. Parto mengabaikannya, menganggapnya sebagai bagian dari pesona "alami" produk tersebut. Dan saat senja mulai turun di Kota Gerimis Abadi, Parto menyalakan lampu barunya. Cahaya jingga lembut memang memenuhi ruangan, menciptakan suasana yang… yah, sedikit lebih terang dari sebelumnya. Ia merasa cukup puas. Setidaknya sampai tengah malam.
+
+## Frekuensi Aneh dan Fauna Tak Diundang
+
+Keanehan pertama terjadi tepat pukul 01:17 dini hari. Lampu garam itu mulai berkedip. Bukan kedipan biasa seperti bohlam mau putus, tapi kedipan teratur dalam pola titik-titik dan garis-garis. Parto, yang terbangun oleh cahaya intermiten yang menyorot tepat ke matanya, duduk tegak di tempat tidur. "Morse?" gumamnya. Ia pernah menjadi anggota Pramuka tingkat Penggalang Ramu (meskipun dikeluarkan karena insiden ketapel dengan sarang tawon yang melibatkan kepala pembina), dan samar-samar mengingat beberapa kode. Dengan susah payah, ia mencoba menerjemahkan kedipan itu menggunakan ingatan kabur dan aplikasi kamus Morse di ponselnya yang layarnya retak seribu. Hasilnya: "K-E-L-E-M-B-A-B-A-N T-I-N-G-G-I G-A-N-T-I P-O-P-O-K". Parto mengernyit. Popok? Ia tidak punya bayi. Atau popok. Kecuali jika itu metafora untuk sesuatu yang lebih dalam. Atau mungkin lampunya rusak. Atau ia salah menerjemahkan. Kemungkinan terakhir adalah yang paling mungkin, pikirnya.
+
+Hari berikutnya, lampu itu mulai menunjukkan perilaku baru. Warnanya berubah-ubah tanpa pola yang jelas. Kadang hijau limau saat tetangganya, Blasius Kepruk, menonton sinetron tentang perebutan warisan kebun singkong. Kadang biru elektrik saat Blasius menonton siaran ulang pertandingan tinju kelas bulu tahun 1987. Dan kadang ungu terong saat Blasius, entah kenapa, memutuskan untuk menonton dokumenter tentang siklus hidup jamur lendir. Parto mulai curiga lampunya entah bagaimana terhubung secara nirkabel ke selera tontonan Blasius yang, sejujurnya, agak mengkhawatirkan.
+
+Lalu datanglah serangga. Bukan laron seperti yang dijanjikan si Kumis Gravitasi Nihil. Bukan pula nyamuk atau lalat biasa. Yang tertarik pada cahaya hangat lampu garam Parto adalah spesies yang sangat spesifik: laba-laba berkaki tiga (selalu tiga, tidak pernah kurang, tidak pernah lebih) dan kecoak yang berjalan mundur. Mereka berkumpul di sekitar lampu seperti sedang mengadakan konferensi tahunan serangga-serangga anomali. Parto, yang fobia terhadap segala sesuatu yang memiliki lebih dari empat kaki (atau kurang dari empat kaki tapi bergerak terlalu cepat), merasa tingkat stresnya mulai mendekati titik didih air di puncak Gunung Everest.
+
+Puncaknya adalah suara itu. Suara dengungan lembut bernada rendah yang hanya bisa didengar Parto saat suasana benar-benar hening, biasanya antara pukul tiga dan empat pagi. Awalnya ia mengira itu suara kulkas tua atau dengungan trafo listrik di luar jendela. Tapi setelah didengarkan dengan saksama (dengan menempelkan telinga ke lampu, tindakan yang kemudian ia sesali karena meninggalkan bekas garam di daun telinganya), ia menyadari suara itu memiliki melodi. Melodi yang samar-samar terdengar seperti… lagu pelaut. Ya, sea shanties. Dinyanyikan dalam nada bariton yang sangat dalam dan sedikit serak, seolah-olah oleh kru kapal hantu yang terjebak di dalam bongkahan garam Himalaya.
+
+## Upaya Penyelesaian dan Pakar Eksentrik
+
+Merasa hidupnya mulai berubah dari sekadar membosankan menjadi absurd secara aktif, Parto memutuskan untuk bertindak. Langkah pertama: mengembalikan lampu terkutuk itu. Ia kembali ke lokasi "Sumber Berkah Ion Negatif Palsu", hanya untuk menemukan bahwa toko itu telah lenyap seolah tak pernah ada. Tempatnya kini diisi oleh sebuah gerai bernama "Kaus Kaki Kiri Selamanya", yang benar-benar hanya menjual kaus kaki untuk kaki kiri dalam berbagai ukuran dan warna. Penjaganya, seorang wanita dengan tatapan kosong yang mengenakan kaus kaki kiri belang-belang di kedua kakinya, hanya mengangkat bahu ketika ditanya tentang toko lampu garam. "Ion negatif? Mungkin terbawa angin pasang kemarin," katanya datar.
+
+Parto mencoba mencari solusi online. Hasilnya adalah campuran teori konspirasi (lampu garam adalah alat komunikasi alien Reptilian), nasihat kesehatan yang meragukan (hirup serbuk garam untuk meningkatkan kejernihan mental – Parto mencoba ini dan hanya berakhir bersin selama setengah jam), dan forum diskusi yang didedikasikan untuk berbagi foto kucing yang tidur di dekat lampu garam. Tidak ada yang membahas masalah kecoak berjalan mundur atau nyanyian pelaut spektral.
+
+Di tengah keputusasaannya, Parto teringat pada Blasius Kepruk, tetangga sebelah yang tampaknya memiliki hubungan simbiosis aneh dengan lampu garamnya. Blasius, seorang pensiunan petugas karcis bioskop yang kini mendedikasikan hidupnya pada budidaya alga di dalam botol selai bekas dan teori konspirasi tentang pengaruh medan magnet kulkas terhadap pola pikir politisi, ternyata sangat tertarik pada lampu Parto.
+
+"Ah, Parto!" seru Blasius ketika Parto mengetuk pintunya yang dihiasi poster besar bertuliskan "ION NEGATIF ADALAH KAWAN KITA!". "Saya bisa merasakan auranya dari sini! Luar biasa! Itu pasti memancarkan setidaknya… tujuh belas ribu unit ion per detik kubik!" Blasius berbicara dengan kecepatan tinggi, matanya berbinar-binar di balik kacamata tebalnya. "Boleh saya pinjam sebentar? Saya punya hipotesis bahwa jika saya menyinari kultur alga *Spirulina maxima* saya dengan cahaya garam murni saat Jupiter berada dalam konjungsi dengan Saturnus, saya bisa menghasilkan bahan bakar roket nabati!"
+
+Parto menolak dengan sopan, menjelaskan masalahnya. Blasius mengangguk-angguk penuh pengertian. "Tentu saja! Itu efek samping biasa dari kristal garam yang belum 'diselaraskan'. Anda perlu menemui Dr. Lembayung Sutra. Dia ahli dalam hal energi kristal dan penyumbatan aura akibat sinetron."
+
+Dr. Lembayung Sutra memiliki praktik di sebuah ruko yang terjepit di antara bengkel las dan toko pakan burung. Papan namanya hanya bertuliskan "Dr. L. Sutra - Konsultasi Metafisik & Perbaikan Aura Bocor (Pembayaran Tunai atau Barter dengan Ubi Jalar Ungu)". Interiornya dipenuhi kristal-kristal berbagai ukuran, penangkap mimpi yang terbuat dari sedotan bekas, dan aroma dupa yang kuat bercampur dengan bau samar kapur barus. Dr. Lembayung sendiri adalah seorang wanita paruh baya dengan rambut ditata menyerupai sarang burung merpati dan jubah berwarna pelangi pudar.
+
+Setelah mendengarkan keluhan Parto dengan saksama sambil mengelus-elus sebuah batu amethyst seukuran bola boling, Dr. Lembayung mengumumkan diagnosisnya: "Lampunya mengalami 'Sindrom Kristal Kelelahan Digital'. Terlalu banyak terpapar radiasi elektromagnetik dari router Wi-Fi dan, tentu saja, energi naratif negatif dari sinetron Pak Blasius."
+
+Solusinya? "Sangat sederhana," kata Dr. Lembayung dengan senyum penuh teka-teki. "Anda harus melakukan Ritual Penyelarasan Garam Suci. Berdiri dengan satu kaki menghadap lampu saat fajar menyingsing. Pegang buah durian matang di atas kepala Anda dengan tangan kiri. Dengan tangan kanan, ketuk lampu tiga kali sambil menyanyikan lirik lagu 'Cicak-Cicak di Dinding' secara terbalik. Ulangi sampai Anda merasakan 'getaran kosmik' atau sampai kecoak berhenti berjalan mundur, mana saja yang lebih dulu."
+
+Parto menatapnya, tidak yakin apakah harus tertawa atau menangis. Namun, narator cerita ini, yang memiliki kecenderungan untuk mempercayai hal-hal aneh selama disajikan dengan keyakinan yang cukup, merasa bahwa mungkin saja ada logika tersembunyi di balik metode Dr. Lembayung. Siapa tahu, mungkin frekuensi nyanyian terbalik dan medan energi durian matang benar-benar bisa menetralisir pengaruh sinetron pada struktur kristal garam. Dunia ini penuh misteri, bukan?
+
+## Inspeksi Birokrasi dan Serbuk Gergaji Kebijaksanaan
+
+Sebelum Parto sempat memutuskan apakah akan mencari durian matang atau menyerah pada takdir absurdnya, sebuah surat resmi tiba. Amplopnya berwarna kuning pucat dengan stempel lambang negara yang sedikit miring. Pengirimnya: Kantor Urusan Lampu Tidur dan Garam Impor Tropis (KULTGIT), sebuah badan pemerintah yang keberadaannya sama misteriusnya dengan lantai tujuh setengah di gedung apartemen Parto.
+
+Surat itu, yang ditulis dalam bahasa birokrasi yang begitu berbelit-belit hingga membuat kepala Parto pening, pada intinya memberitahukan bahwa akan ada inspeksi mendadak terhadap "Perangkat Emitor Partikel Garam Atmosferik Kelas Rendah" (nama resmi untuk lampu garamnya) milik Parto. Tujuannya adalah untuk memastikan kepatuhan terhadap "Regulasi Nasional No. 345/KULTGIT/II/2023 tentang Standar Minimal Cahaya Jingga dan Emisi Ion yang Tidak Mengganggu Pola Tidur Unggas Nasional".
+
+Dua hari kemudian, dua inspektur KULTGIT muncul di depan pintu Parto. Mereka mengenakan seragam safari berwarna khaki yang kebesaran, lengkap dengan topi pith helmet yang tampaknya lebih cocok untuk ekspedisi ke hutan Amazon daripada inspeksi apartemen di Kota Gerimis Abadi. Inspektur utama, seorang pria kurus dengan kumis tipis dan ekspresi wajah seolah baru saja menelan lemon utuh, memperkenalkan diri sebagai Inspektur Kepala Klembak Jaya. Asistennya, seorang pemuda gempal yang terus-menerus menyeka keringat di dahinya meskipun suhu ruangan cukup sejuk, hanya disebut sebagai "Petugas Widodo".
+
+Inspeksi dimulai. Klembak Jaya mengeluarkan alat yang tampak seperti pemanggang roti yang dimodifikasi dengan antena dan beberapa tombol tambahan. "Pengukur Aura Elektromagnetik Standar," jelasnya, mengarahkan alat itu ke lampu garam. Alat itu mengeluarkan bunyi *bip-bup* yang tidak meyakinkan. "Hmm, sedikit fluktuatif. Mungkin karena pengaruh bulan."
+
+Sementara itu, Petugas Widodo sibuk mengambil sampel debu di sekitar lampu menggunakan selotip bening dan menyimpannya dalam kantong plastik berlabel "Bukti Potensial Pelanggaran Partikel". Ia juga mengukur dimensi lampu dengan pita ukur kain yang sudah lusuh, mencatat hasilnya di formulir rangkap lima yang membutuhkan tanda tangan di setiap lembarnya.
+
+"Sekarang, uji mineralogi," kata Klembak Jaya, mengeluarkan sebuah bandul yang terbuat dari kacang tanah yang diikat pada seutas benang wol. Ia mengayunkan bandul itu di atas lampu. "Jika berputar searah jarum jam, garamnya asli Himalaya. Jika berlawanan, mungkin dari Laut Mati, atau lebih buruk lagi, garam dapur oplosan." Bandul itu berputar tak menentu sebelum akhirnya diam. "Tidak meyakinkan," gumam Klembak Jaya, mencatat sesuatu di formulirnya. "Potensi ketidakaslian mineral: 47%."
+
+Mereka juga menanyai Parto tentang pola kedipan lampu ("Apakah sesuai dengan standar sinyal bahaya maritim internasional?"), warna cahaya ("Apakah spektrum jingganya berada dalam rentang 590-620 nanometer sesuai mandat?"), dan tentu saja, suara dengungan ("Apakah frekuensinya mengganggu siklus reproduksi jangkrik lokal?"). Parto menjawab sejujur mungkin, yang hanya membuat kedua inspektur itu saling bertukar pandang penuh arti.
+
+Akhirnya, Klembak Jaya mengeluarkan selembar kertas besar berwarna merah muda yang terbuat dari kertas daur ulang beraroma stroberi. "Surat Peringatan Pertama," katanya dengan nada serius. "Pelanggaran yang terdeteksi: Emisi Cahaya Jingga yang Tidak Sesuai Standar Estetika Nasional Ayat 7(b), Fluktuasi Aura Elektromagnetik di Luar Batas Toleransi Musiman, dan Potensi Interferensi Akustik dengan Fauna Nokturnal Skala Kecil." Surat itu harus ditandatangani Parto, dan salinannya ditempel di pintu depan apartemen selama 30 hari. "Jika dalam 30 hari tidak ada perbaikan signifikan," Klembak Jaya memperingatkan, "kami terpaksa melakukan tindakan… kalibrasi ulang paksa." Parto tidak berani bertanya apa maksudnya.
+
+## Sentuhan Tak Sengaja dan Kebenaran yang Lembab
+
+Malam itu, Parto duduk menatap lampu garamnya dengan perasaan campur aduk antara putus asa dan geli yang aneh. Para kecoak berjalan mundur tampak lebih banyak dari biasanya, membentuk formasi lingkaran konsentris di sekitar lampu. Suara nyanyian pelaut kini terdengar lebih keras, hampir seperti paduan suara. Lampu itu sendiri berkedip-kedip dengan pola Morse yang semakin rumit, sesekali berubah warna menjadi hijau neon yang menyilaukan.
+
+Blasius Kepruk mengetuk pintu lagi, kali ini membawa jaring penangkap kupu-kupu dan toples kosong. "Parto, saya mohon! Sebentar saja! Saya yakin sekali ion-ion itu bisa membantu saya memecahkan misteri kaus kaki saya yang selalu hilang sebelah di mesin cuci!"
+
+Di saat yang bersamaan, Parto melihat Inspektur Klembak Jaya dan Petugas Widodo mengintip dari ujung koridor, mungkin sedang melakukan pengawasan lanjutan. Merasa terpojok, lelah, dan sedikit gila oleh kurang tidur dan paparan nyanyian pelaut non-stop, Parto meraih lampu garam itu, berniat mencabut stekernya untuk selamanya.
+
+Dalam kegusarannya, tangannya menyentuh dasar kayu lampu, tepat di atas ukiran kecil yang selama ini ia abaikan. Ukiran itu terasa sedikit menonjol. Tanpa sengaja, ia menekannya.
+
+Seketika, semua keanehan berhenti.
+
+Kedipan Morse lenyap. Perubahan warna liar berhenti, lampu kembali ke cahaya jingga lembut yang stabil. Para kecoak berjalan mundur tampak bingung, lalu berbalik dan berjalan maju seperti kecoak normal lainnya, bubar ke sudut-sudut gelap. Laba-laba berkaki tiga membeku sejenak, lalu menjatuhkan diri dan berlari tunggang langgang (atau setidaknya selang-seling ganggang). Yang paling signifikan, suara nyanyian pelaut berhenti total. Keheningan yang tiba-tiba terasa begitu pekat.
+
+Sebagai gantinya, sebuah proyeksi holografik kecil muncul di udara di atas lampu. Bukan peta bintang atau kucing bersejarah. Hanya angka-angka digital berwarna biru muda yang bersinar lembut:
+
+**KELEMBABAN AMBIEN: 98.7% (VENUSIAN STANDARD)**
+**STATUS: TERKALIBRASI. OPERASI NORMAL.**
+
+Di bawah angka-angka itu, muncul teks kecil: *Model VXC-7 HumidiRegulator Pro. Spesifikasi: Pengaturan Kelembaban Atmosferik Presisi Tinggi untuk Lingkungan Rawa Belerang. Peringatan: Tidak dirancang untuk atmosfer berbasis Nitrogen-Oksigen.*
+
+Parto menatap proyeksi itu. Blasius melongo. Bahkan Inspektur Klembak Jaya dan Petugas Widodo, yang kini sudah mendekat, tampak kehilangan kata-kata (sebuah prestasi langka bagi birokrat).
+
+Lampu itu bukan lampu tidur mistis dari Himalaya. Itu adalah pengatur kelembaban canggih, kemungkinan besar salah kirim dari departemen logistik antarplanet yang kurang kompeten. Semua perilaku anehnya – kedipan Morse (pembacaan data kelembaban dalam notasi Venusian), perubahan warna (indikator tingkat polutan atmosferik yang tidak dikenalinya), ketertarikan serangga aneh (reaksi tak terduga medan operasinya pada fauna lokal), nyanyian pelaut (kode diagnostik kesalahan sistem dalam mode darurat) – hanyalah gejala perangkat canggih yang mencoba berfungsi di lingkungan yang sama sekali salah. Ukiran kecil itu adalah tombol reset dan kalibrasi.
+
+"Jadi," kata Klembak Jaya setelah beberapa saat, memecah keheningan. "Ini… bukan lampu garam?"
+
+"Tampaknya bukan," jawab Parto pelan.
+
+"Dan tidak memancarkan ion negatif?" tanya Blasius dengan nada kecewa yang mendalam.
+
+"Sepertinya fungsinya mengatur kelembaban… untuk Venus," tambah Parto.
+
+Klembak Jaya berdehem. "Ini jelas melanggar Regulasi KULTGIT Pasal 1 ayat 1: Perangkat Harus Sesuai Dengan Deskripsi Fungsinya di Bumi." Ia memberi isyarat kepada Petugas Widodo, yang dengan sigap mengeluarkan karung goni. "Kami akan menyita perangkat non-standar ini untuk evaluasi lebih lanjut. Berpotensi mengganggu keseimbangan hidrologi skala mikro dan membingungkan sistem navigasi siput."
+
+Mereka membungkus 'lampu' itu dengan hati-hati dan membawanya pergi. Blasius menatap kepergian perangkat itu dengan tatapan sedih, seolah baru saja kehilangan teman baik (atau sumber ion potensial). Dr. Lembayung Sutra, yang kebetulan lewat dalam perjalanan membeli ubi jalar ungu, menyatakan bahwa ini adalah bukti keberhasilan ritualnya. "Energi durian telah mengarahkan takdir perangkat ini menuju realokasi birokratis!" serunya penuh kemenangan.
+
+Parto kembali ke apartemennya yang kini kembali sunyi dan sedikit lebih gelap. Tidak ada lagi kedipan, tidak ada lagi perubahan warna, tidak ada lagi kecoak berjalan mundur, dan yang terpenting, tidak ada lagi nyanyian pelaut. Ruangan itu terasa normal. Sangat normal. Terlalu normal.
+
+Ia duduk di tempat tidurnya, menatap ruang kosong di meja nakasnya. Anehnya, ia merasa sedikit… kehilangan. Mungkin, hanya mungkin, sedikit absurditas tidak terlalu buruk dalam kehidupan yang terlalu biasa. Narator cerita ini, tentu saja, memiliki teorinya sendiri: mungkin lampu itu, setelah akhirnya dipahami, memutuskan untuk pensiun ke dimensi yang kelembabannya lebih sesuai, meninggalkan proyeksi holografik sebagai ucapan selamat tinggal yang sopan. Atau mungkin Parto hanya perlu tidur lebih banyak. Siapa yang tahu pasti di Kota Gerimis Abadi?
+
+---
+**Illustration:** "An absurdly oversized pink Himalayan salt lamp sits on a rickety bedside table in a dimly lit, slightly messy apartment room. The lamp is glowing erratically, projecting faint, ghostly blue digital numbers reading 'HUMIDITY: 98.7% (VENUSIAN STANDARD)' into the air above it. Around the base of the lamp, several cockroaches are walking backwards in confused circles, while three-legged spiders look on. In the doorway, two bureaucrats in ill-fitting khaki safari uniforms and pith helmets look bewildered, one holding a modified toaster with an antenna, the other holding a burlap sack. The scene has a humorous, slightly surreal, and bureaucratic-nightmare feel."

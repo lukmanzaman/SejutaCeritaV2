@@ -1,0 +1,108 @@
+# Artefak Sendok Garpu dan Elegi Penggaruk Punggung
+
+Profesor Algedi Plutonik adalah pria yang percaya pada ketepatan. Bukan ketepatan waktu, tentu saja—jam tangannya cenderung menunjukkan waktu di zona waktu yang sama sekali berbeda, seringkali di planet lain yang belum ditemukan—tetapi ketepatan dalam klasifikasi lobak. Baginya, membedakan *Raphanus sativus var. longipinnatus* dari *var. niger* adalah puncak pencapaian intelektual, sebuah tarian nomenklatur yang jauh lebih memuaskan daripada, katakanlah, mengingat hari ulang tahun istrinya sendiri (sebuah peristiwa yang, menurut kalender mental Algedi, terjadi setiap tanggal 32 Februari).
+
+Pada suatu Selasa pagi yang cerah dan penuh potensi lobak, Profesor Algedi sedang berjuang di halaman belakang rumahnya di Kompleks Perumahan Asteroid Jatuh Blok C-42. Perjuangannya bukan melawan gulma atau hama, melainkan melawan ambisinya sendiri. Ia bertekad menanam lobak terbesar di sejarah kecamatan, sebuah spesimen kolosal yang akan membuat lobak-lobak lain merasa minder dan mempertanyakan tujuan hidup mereka. Untuk itu, ia menggunakan pupuk eksperimental ramuannya sendiri, sebuah campuran berbau tajam yang terdiri dari kompos sisa makan malam tiga minggu lalu, bubuk kopi kedaluwarsa, dan serbuk gergaji dari lemari pakaian era Victoria yang ia bongkar karena “menghalangi feng shui lobak”.
+
+Sekopnya, sebuah alat bernama “Penghancur Harapan Gulma Mark II”, menghantam sesuatu yang keras. Bukan batu biasa yang sering menyamar sebagai calon lobak juara. Ini berbeda. Berbunyi *klang* yang aneh, seolah-olah sekopnya baru saja menegur sepotong peralatan makan yang sangat tidak sopan.
+
+Dengan semangat seorang arkeolog yang baru saja menemukan sandal jepit firaun, Profesor Algedi mulai menggali dengan hati-hati. Tangannya gemetar, bukan karena antisipasi penemuan ilmiah, tetapi lebih karena efek samping pupuk eksperimentalnya yang cenderung menyebabkan tremor ringan dan keinginan mendadak untuk menyanyikan lagu-lagu pelaut Skandinavia.
+
+Apa yang muncul dari tanah lembap itu sungguh membingungkan. Benda itu jelas fosil. Tua, keras, dan berdebu. Tetapi bentuknya... bentuknya adalah penghinaan terhadap semua hukum paleontologi yang pernah Algedi pelajari (dan sebagian besar ia ciptakan sendiri saat mengajar). Benda itu tampak seperti hasil persilangan yang sangat tidak mungkin antara seekor trilobita yang sedang mengalami krisis identitas dan satu set sendok garpu yang menyerah pada tekanan hidup modern. Ada lekukan seperti punggung arthropoda purba, lengkap dengan segmen-segmen kecil, tetapi di salah satu ujungnya mencuat bentuk seperti garpu dengan tiga gigi tumpul, dan di ujung lainnya, lekukan dangkal menyerupai sendok sup. Warnanya abu-abu kusam, dengan bercak-bercak kehijauan yang mencurigakan, mungkin sisa-sisa makan malam terakhirnya jutaan tahun lalu, atau mungkin hanya lumut.
+
+"Luar biasa," gumam Profesor Algedi, matanya berbinar oleh campuran kebingungan dan kafein dari bubuk kopi kedaluwarsa. "Sebuah... sebuah *Sendokgarpus purbakala*!"
+
+Setelah berjam-jam menatap benda itu di meja kerjanya, dikelilingi oleh diagram lobak dan remah-remah biskuit jahe, Profesor Algedi sampai pada kesimpulan ilmiah yang tak tergoyahkan. Ini adalah spesies baru, sebuah cabang evolusi yang terlupakan, makhluk yang mungkin menggunakan embel-embel sendoknya untuk menyendok plankton purba dan garpunya untuk... yah, mungkin untuk menusuk trilobita lain yang mengganggu saat ia sedang makan. Dengan торжественность (semacam perasaan khidmat yang dipinjam dari bahasa Rusia karena terdengar lebih ilmiah), ia menamainya: *Fosilia Sendokgarpus Gigantus*. Nama yang megah, pikirnya, nama yang akan bergema di lorong-lorong museum dan membuat para ahli paleontologi lainnya menggigit pensil mereka karena iri.
+
+## Kelahiran Sebuah Legenda (Penggaruk Punggung)
+
+Sementara Profesor Algedi sedang sibuk merevolusi (atau setidaknya membingungkan) dunia paleontologi di garasinya, di kota tetangga yang terkenal karena festival tahunan “Lempar Keju Melewati Sungai”-nya, seorang wirausahawan bernama Bimo Kipas Angin sedang menghadapi krisis eksistensialnya sendiri. Bimo adalah tipe pria yang ide bisnisnya muncul di saat-saat paling tidak tepat, seperti saat mengantre di toilet umum atau ketika mencoba mengingat lirik lagu dangdut koplo.
+
+Ide terbarunya, yang muncul saat ia mencoba menggaruk punggungnya yang gatal dengan gagang sapu dan hampir menjatuhkan pot kaktus kesayangan ibunya, adalah sebuah penggaruk punggung. Tapi bukan sembarang penggaruk punggung. Ini adalah penggaruk punggung yang dirancang untuk membangkitkan kenangan masa kecil yang hangat dan nyaman.
+
+"Kita butuh nostalgia!" seru Bimo kepada tim desainnya (yang terdiri dari keponakannya yang baru lulus SMK jurusan tata boga dan seekor kucing oranye pemalas bernama Oyen yang kadang-kadang dijadikan model untuk logo). "Orang-orang tidak hanya ingin punggungnya tidak gatal, mereka ingin *merasa* seperti sedang digaruk oleh nenek mereka yang penuh kasih sayang setelah seharian bermain layangan!"
+
+Setelah melalui proses riset dan pengembangan yang melibatkan banyak sesi menggaruk punggung massal (yang sedikit canggung) dan perdebatan sengit tentang tingkat kekasaran ujung penggaruk yang ideal (“Haruskah selembut belaian awan atau sekasar lidah kucing?”), lahirlah sebuah mahakarya ergonomis (atau setidaknya begitulah brosurnya mengklaim). Penggaruk itu terbuat dari bambu pilihan (dari kebun belakang tetangga Bimo, dengan izin yang agak samar), diukir dengan motif batik mega mendung (yang lebih mirip awan hujan asam jika dilihat dari dekat), dan memiliki ujung penggaruk berbentuk telapak tangan kecil yang sedikit keriput.
+
+Bagian terpenting adalah namanya. Bimo menghabiskan tiga hari tiga malam, hanya ditemani kopi sachet dan keripik singkong, untuk mencari nama yang sempurna. Akhirnya, pada subuh hari keempat, terinspirasi oleh suara dengkuran Oyen yang ritmis, ia menemukannya: "Penggaruk Punggung Serbaguna 'Nostalgia Nenek'". Kata ‘Serbaguna’ ditambahkan di menit terakhir oleh keponakannya, dengan alasan “biar kelihatan lebih canggih, Om.”
+
+Peluncuran "Nostalgia Nenek" disambut dengan... kebingungan. Orang-orang membelinya karena penasaran dengan namanya yang aneh dan bentuknya yang unik. Namun, alih-alih menggunakannya untuk menggaruk punggung, mereka menemukan fungsi-fungsi lain yang jauh lebih menarik. Ada yang menggunakannya sebagai pengaduk adonan kue bolu, penjepit jemuran darurat, penunjuk saat presentasi di kantor kelurahan, bahkan sebagai alat untuk mengambil mangga di pohon tetangga. Seorang ibu rumah tangga melaporkan keberhasilan menggunakannya untuk menakut-nakuti tikus di dapur ("Bentuk tangannya itu lho, bikin merinding!"). "Nostalgia Nenek" menjadi viral, bukan sebagai penggaruk punggung, tetapi sebagai simbol absurditas konsumenisme modern.
+
+## Ketika Dunia Bertabrakan (Secara Metaforis, Tentu Saja)
+
+Kisah kita sekarang memasuki ranah yang oleh para filsuf disebut "Kebetulan Kosmik yang Konyol" dan oleh orang biasa disebut "Ya ampun, kok bisa?". Seorang jurnalis magang bernama Koko Wibisono, yang bekerja untuk portal berita daring lokal "Kabar Burung Pagi Hari" (yang terkenal karena akurasinya yang setara dengan ramalan cuaca yang dibuat oleh seekor marmut mabuk), ditugaskan untuk meliput dua cerita: penemuan fosil aneh oleh seorang profesor eksentrik dan fenomena penggaruk punggung viral.
+
+Koko, yang ambisinya sebesar egonya (dan keduanya cukup besar untuk memiliki kode pos sendiri), melihat ini sebagai kesempatan emas. Masalahnya, Koko memiliki kebiasaan buruk: ia sering mencampuradukkan catatan, foto, dan fakta. Ditambah lagi, ia sangat mudah terdistraksi oleh iklan pop-up tentang pembasmi kecoa super ampuh dan teori konspirasi tentang burung merpati yang sebenarnya adalah drone pemerintah.
+
+Dalam kekacauan deadline dan tekanan dari editornya (yang berkomunikasi hanya melalui serangkaian geraman dan lemparan stapler), Koko secara tidak sengaja memasangkan foto *Fosilia Sendokgarpus Gigantus* milik Profesor Algedi dengan artikel tentang "Nostalgia Nenek". Hasilnya adalah sebuah berita utama yang spektakuler dan sama sekali tidak akurat: **"HEBOH! Terungkap! Inilah Prototipe Asli Penggaruk Punggung 'Nostalgia Nenek' yang Ditemukan Terkubur Jutaan Tahun! Apakah Ini Bukti Nenek Moyang Kita Juga Sering Gatal Punggung?"**
+
+Artikel itu, lengkap dengan foto fosil sendok garpu yang tampak serius di samping kutipan Bimo Kipas Angin tentang “sensasi garukan penuh kasih sayang”, menyebar seperti api di tumpukan jerami kering yang disiram bensin. Internet meledak. Teori-teori bermunculan. Apakah alien purba mengajari nenek moyang kita cara menggaruk punggung? Apakah fosil itu memiliki kekuatan magis untuk menyembuhkan gatal kronis? Apakah bentuk sendok garpu itu sebenarnya adalah antena untuk berkomunikasi dengan peradaban kuno pembuat penggaruk punggung?
+
+Profesor Algedi, yang baru saja berhasil meyakinkan tukang pos bahwa paket berisi sampel tanah purba bukanlah bom rakitan, tiba-tiba dibanjiri telepon dan email. Orang-orang menanyakan di mana mereka bisa membeli "versi fosil" dari "Nostalgia Nenek". Beberapa bahkan menawarkan barter: satu set panci anti lengket baru untuk sepotong kecil *Fosilia*.
+
+Bimo Kipas Angin, di sisi lain, melihat ini sebagai peluang pemasaran abad ini. Alih-alih mengklarifikasi kekeliruan tersebut, ia justru menambah bumbu. Dalam sebuah wawancara eksklusif dengan stasiun TV lokal (yang rekamannya sedikit goyang karena kameramennya sedang mencoba menggaruk punggung dengan mikrofon), Bimo berkata dengan nada misterius, "Yah, 'Nostalgia Nenek' memang terinspirasi oleh kearifan kuno... ada rahasia-rahasia tertentu yang tertanam dalam desainnya, rahasia yang mungkin hanya bisa dipahami oleh mereka yang benar-benar *merasakan* koneksi dengan masa lalu..." Kalimat ambigu yang sempurna untuk membuat orang semakin penasaran (dan membeli lebih banyak penggaruk punggung).
+
+Koko Wibisono? Dia sedang sibuk menulis artikel lanjutan tentang kemungkinan hubungan antara fosil sendok garpu, Segitiga Bermuda, dan hilangnya kaus kaki kirinya di mesin cuci. Ia merasa berada di puncak karir jurnalistiknya, tidak menyadari bahwa ia sedang menenun permadani kekacauan yang semakin rumit. Sudut pandangnya mulai sedikit bias; ia mulai melihat Profesor Algedi sebagai pahlawan tanpa tanda jasa yang teraniaya dan Bimo Kipas Angin sebagai oportunis licik. Meskipun, sejujurnya, ia juga diam-diam mengagumi kemampuan Bimo menjual produk yang fungsinya bahkan tidak dipahami oleh pembuatnya sendiri. Dalam catatannya, ia menulis: *"Mungkin Bimo benar? Mungkin penggaruk itu memang punya 'koneksi masa lalu'? Kemarin aku pakai buat ngaduk kopi, rasanya memang... kuno?"*
+
+## Perburuan Harta Karun yang Gatal
+
+Kegilaan mencapai puncaknya. Orang-orang mulai berbondong-bondong ke Kompleks Perumahan Asteroid Jatuh Blok C-42, berharap menemukan fosil "Nostalgia Nenek" versi mereka sendiri di halaman rumah Profesor Algedi. Mereka datang membawa sekop, cangkul, sendok sayur, bahkan beberapa ada yang membawa detektor logam (yang tentu saja tidak berguna untuk mencari fosil). Halaman belakang Profesor Algedi, yang tadinya merupakan calon lokasi ladang lobak juara, kini lebih mirip lokasi penggalian arkeologi amatir yang sangat tidak terorganisir.
+
+Profesor Algedi, yang lebih terbiasa berdebat tentang morfologi amonit daripada menghadapi kerumunan penggemar penggaruk punggung, merasa sangat tertekan. Ia mencoba menjelaskan bahwa temuannya adalah *Fosilia Sendokgarpus Gigantus*, bukan alat garuk prasejarah.
+
+"Ini spesimen paleontologi yang signifikan!" serunya dari balik jendela ruang tamunya, sambil memegang fosil itu erat-erat. "Lihat struktur segmennya! Perhatikan morfologi appendage kaudalnya yang menyerupai sendok!"
+
+"Jadi bisa buat nyendok sambel nggak, Prof?" teriak seseorang dari kerumunan, sambil mengacungkan sebotol sambal terasi.
+
+"Dan garpunya itu, kira-kira enak buat nyolok bakso?" tanya yang lain, tampak serius mempertimbangkan kepraktisan kuliner fosil tersebut.
+
+Bimo Kipas Angin, memanfaatkan situasi, mengumumkan akan mengadakan "Pameran Akbar Fosil & Penggaruk Punggung: Mengungkap Misteri Kenyamanan Purba" di balai desa terdekat. Ia berjanji akan menampilkan "replika eksklusif" dari fosil tersebut (yang sebenarnya adalah penggaruk "Nostalgia Nenek" yang dicat abu-abu dan ditaburi tanah) dan memberikan diskon khusus bagi siapa saja yang bisa membuktikan bahwa nenek moyang mereka pernah mengalami gatal punggung (sebuah persyaratan yang mustahil dibuktikan tapi terdengar sangat meyakinkan).
+
+Di tengah hiruk-pikuk ini, ada satu detail kecil yang terlewatkan oleh hampir semua orang, kecuali mungkin oleh Koko Wibisono dalam salah satu momen kejernihan singkatnya di antara lamunan tentang konspirasi merpati. Profesor Algedi, dalam salah satu upaya awalnya untuk mendapatkan pengakuan ilmiah, pernah mengirim sampel kecil dari fosil itu ke laboratorium geologi universitas lokal. Hasilnya baru saja tiba melalui email, terjebak di folder spam antara tawaran pembesaran lobak dan peringatan tentang invasi alien kadal. Laporan itu menyebutkan adanya senyawa organik kompleks yang tidak diketahui dalam matriks fosil, dengan struktur molekul yang anehnya mirip dengan beberapa jenis pelumas industri modern, namun dengan viskositas yang jauh lebih tinggi dan berwarna... ungu neon ketika terkena sinar ultraviolet. Profesor Algedi, terlalu sibuk mengusir pemburu fosil dari petak calon lobaknya, belum sempat membacanya. Koko, yang secara tidak sengaja melihat sekilas subjek email itu saat mengintip dari balik bahu Profesor Algedi (demi 'riset mendalam', tentu saja), hanya mencatatnya sebagai "ada email aneh soal kimia ungu" di buku catatannya, lalu segera melupakannya karena melihat iklan diskon besar-besaran untuk topi aluminium foil.
+
+## Klimaks di Balai Desa Beraroma Bambu dan Kebingungan
+
+Balai Desa "Guyub Rukun Sejahtera Sentosa" (nama yang lebih panjang dari antrean pembagian sembako) penuh sesak. Udara pengap oleh campuran aroma keringat, parfum murah, harapan palsu, dan bau samar bambu dari ratusan "Nostalgia Nenek" yang dipajang di stan Bimo Kipas Angin. Di satu sisi panggung, Profesor Algedi berdiri dengan gugup di samping sebuah etalase kaca (yang dipinjam dari toko kue sebelah) berisi *Fosilia Sendokgarpus Gigantus* kesayangannya. Ia membawa setumpuk makalah ilmiah yang ia cetak semalam suntuk, berharap bisa menyadarkan massa.
+
+Di sisi lain panggung, Bimo Kipas Angin, dengan senyum lebar dan kemeja batik paling mencolok yang bisa ia temukan, sedang mendemonstrasikan cara menggunakan "Nostalgia Nenek" untuk mencapai "nirwana garukan punggung". Keponakannya membagikan brosur yang menjanjikan "garansi kepuasan nenek moyang atau uang kembali" (dengan syarat dan ketentuan yang ditulis dalam huruf sangat kecil dan bahasa yang hanya dipahami oleh pengacara yang sangat bosan).
+
+Koko Wibisono berada di tengah kerumunan, mencoba mewawancarai orang-orang sambil sesekali melirik cemas ke arah fosil dan kemudian ke arah stan Bimo. Catatannya semakin tidak koheren: *"Situasi memanas. Atmosfer seperti pasar malam campur sidang skripsi. Bau bambu kuat. Apakah bambu mengandung unsur nostalgia? Perlu riset. Algedi tampak stres. Bimo tampak... licin. Fosil itu... anehnya menarik. Mengingatkanku pada sendok es krim waktu kecil. Koneksi masa lalu? Mungkin Bimo tidak sepenuhnya salah? Atau mungkin aku kurang tidur?"*
+
+Profesor Algedi akhirnya mendapat kesempatan berbicara. Ia mencoba menjelaskan tentang era Paleozoikum, tentang evolusi arthropoda, tentang pentingnya klasifikasi ilmiah. Tapi suaranya tenggelam oleh keriuhan orang-orang yang lebih tertarik bertanya apakah fosil itu bisa dicas atau tidak.
+
+"Ini bukan gadget!" teriak Profesor Algedi frustrasi. "Ini adalah jendela menuju masa lalu yang hilang! Sebuah bukti..."
+
+Tiba-tiba, seorang bocah lelaki yang berhasil lolos dari pengawasan ibunya (yang sedang sibuk tawar-menawar harga "Nostalgia Nenek" edisi terbatas dengan tanda tangan Bimo Kipas Angin) berlari ke arah panggung, mengejar seekor kupu-kupu yang entah bagaimana bisa masuk ke balai desa. Dalam usahanya menangkap kupu-kupu itu, ia tersandung kabel mikrofon dan menabrak etalase kaca tempat *Fosilia* dipajang.
+
+*PRANGGG!*
+
+Etalase pecah berkeping-keping. *Fosilia Sendokgarpus Gigantus*, artefak rapuh dari zaman purba (atau setidaknya benda aneh dari bawah tanah), jatuh ke lantai dengan bunyi *gedebuk* yang menyedihkan. Dan pecah.
+
+Keheningan melanda balai desa. Semua mata tertuju pada pecahan fosil di lantai. Tapi keheningan itu tidak berlangsung lama. Dari retakan di tengah fosil yang pecah, mulai mengalir keluar cairan kental berwarna... ungu neon. Cairan itu berkilauan di bawah lampu sorot balai desa, memancarkan cahaya lembut yang surealis.
+
+Profesor Algedi ternganga. Ia teringat email dari laboratorium geologi yang belum sempat ia baca. *Senyawa organik kompleks... viskositas tinggi... ungu neon di bawah UV...*
+
+"Astaga," bisiknya, lebih pada dirinya sendiri. "Itu bukan fosil... itu... itu wadah!"
+
+Koko Wibisono, melihat cairan ungu itu, tiba-tiba teringat catatannya: *"email aneh soal kimia ungu"*. Matanya membelalak. Koneksi-koneksi mulai terbentuk di benaknya, bukan koneksi nostalgia, tapi koneksi jurnalistik yang sesungguhnya.
+
+Sebelum Profesor Algedi sempat menjelaskan lebih lanjut, Bimo Kipas Angin, dengan insting bisnisnya yang setajam silet, melompat ke depan.
+
+"LIHAT!" serunya dengan suara menggelegar, menunjuk cairan ungu itu. "Inilah buktinya! Rahasia kuno yang saya bicarakan! Inilah... inilah **Sumber Energi Nostalgia** yang memberi kekuatan pada 'Nostalgia Nenek'! Cairan ungu ajaib ini adalah... **Ekstrak Air Mata Nenek Moyang** yang menangis bahagia karena punggung mereka akhirnya tidak gatal!"
+
+Kerumunan orang terkesiap. Beberapa mulai bertepuk tangan. Beberapa yang lain mencoba merangkak ke panggung untuk menyentuh cairan ungu itu.
+
+## Epilog di Persimpangan Absurditas
+
+Kekacauan setelah pecahnya *Fosilia* menjadi legenda lokal. Cairan ungu neon itu dengan cepat dibersihkan oleh petugas balai desa (yang kemudian melaporkan bahwa lap pel mereka menjadi luar biasa licin selama seminggu), tetapi tidak sebelum Bimo Kipas Angin berhasil mengumpulkan sedikit sampel dalam botol selai bekas.
+
+Bimo segera meluncurkan "Nostalgia Nenek Platinum Edition" dengan "Teknologi Eksklusif Air Mata Nenek Moyang™" (yang sebenarnya hanya cat ungu berglitter di ujung penggaruknya). Produk itu laku keras, meskipun tidak ada bukti ilmiah apa pun tentang keampuhannya selain testimoni dari orang-orang yang sangat ingin percaya.
+
+Profesor Algedi Plutonik, meskipun kecewa karena penemuan besarnya ternyata adalah wadah pelumas sendi antariks— eh, maksudnya, wadah pelumas sendi dari peradaban tak dikenal (dia masih belum yakin soal asal-usulnya, tapi 'peradaban tak dikenal' terdengar lebih ilmiah daripada 'alien bawa bekal'), mendadak menjadi selebriti di kalangan ahli geologi dan insinyur industri. Ia diundang ke berbagai konferensi untuk berbicara tentang "Potensi Pelumas Berbasis Non-Fosil dari Sumber Tak Terduga". Halaman belakang rumahnya akhirnya bebas dari pemburu harta karun, dan ia bisa kembali fokus pada misinya menanam lobak raksasa, meskipun kini ia selalu memeriksa tanahnya dua kali kalau-kalau menemukan botol sampo purba atau semacamnya.
+
+Koko Wibisono menulis artikel investigasi yang meledak. Ia menggabungkan fakta (cairan ungu, laporan lab yang akhirnya ia dapatkan dari Algedi), spekulasi liar (hubungan cairan ungu dengan UFO yang terlihat di atas kecamatan tahun 1978), dan narasinya yang kini sepenuhnya yakin bahwa ia telah mengungkap konspirasi besar yang melibatkan alien, nenek moyang, dan industri penggaruk punggung global. Artikel itu membuatnya dipecat dari "Kabar Burung Pagi Hari" karena dianggap "terlalu kreatif bahkan untuk standar kami". Namun, ia mengubah artikel itu menjadi buku berjudul *"Sendok Garpu Ungu dari Bintang Lain: Konspirasi Gatal yang Mengubah Dunia"*, yang secara mengejutkan menjadi bestseller di kategori "Non-Fiksi Spekulatif & Tips Berkebun".
+
+Dan *Fosilia Sendokgarpus Gigantus*? Pecahannya disimpan Profesor Algedi dalam kotak sepatu tua di bawah tempat tidurnya. Kadang-kadang, di malam hari, ketika ia tidak bisa tidur karena memikirkan klasifikasi lobak atau wondering jika alien juga butuh pelumas sendi, ia akan membuka kotak itu dan menatap pecahan abu-abu kusam itu. Bukan lagi sebagai fosil hewan purba, tetapi sebagai pengingat bahwa alam semesta ini jauh lebih aneh, lebih membingungkan, dan jauh lebih licin daripada yang pernah ia bayangkan. Dan bahwa kadang-kadang, kesalahpahaman terbesar bisa menghasilkan cerita terbaik, terutama jika melibatkan penggaruk punggung dan cairan ungu misterius.
+
+---
+**Illustration:** "An overhead shot of a chaotic village hall meeting. On one side, a flustered, balding professor (Algedi) stands beside a shattered glass display case containing pieces of a strange fossil shaped like a spork-trilobite hybrid. Glowing purple goo oozes from the broken fossil. On the other side, a slick salesman in a flashy batik shirt (Bimo) gestures dramatically towards the goo, while holding up a bamboo backscratcher shaped like a small hand ('Nostalgia Nenek'). A crowd of bewildered villagers looks on, some reaching towards the purple goo, others examining their own backscratchers with newfound wonder. A young journalist (Koko) scribbles furiously in a notepad amidst the chaos. The overall atmosphere is one of utter, comical absurdity."

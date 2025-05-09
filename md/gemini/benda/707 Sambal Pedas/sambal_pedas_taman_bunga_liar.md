@@ -1,0 +1,102 @@
+# Balada Cobek Berdendang di Taman Kelopak Berbisik
+
+Guntur Permana, seorang pria yang hidupnya tersusun rapi seperti tumpukan formulir pajak yang baru diaudit – yang memang baru saja dia audit – merasa jiwanya merindukan sedikit, yah, *ketidakteraturan*. Bukan kekacauan tingkat revolusi atau invasi alien skala kecil, tentu saja tidak. Guntur adalah seorang akuntan. Dia mendambakan jenis ketidakteraturan yang terkelola, mungkin seperti salah menempatkan stapler atau menemukan bahwa kedai kopi *artisanal* favoritnya telah mengganti biji kopi Kolombia Supremo mereka dengan varietas Ethiopia Yirgacheffe tanpa pemberitahuan sebelumnya. Jenis pemberontakan kecil yang bisa dia keluhkan dengan sopan kepada barista sebelum kembali ke dunianya yang nyaman berisi angka dan kolom.
+
+Pencarian akan jenis ketidakteraturan inilah, ditambah dengan rasa haus akut akan kafein berkualitas setelah semalam bergulat dengan amortisasi aset tidak berwujud, yang membawanya ke sudut kota yang tampak seperti dilupakan oleh para perencana tata ruang dan mungkin juga oleh waktu itu sendiri. Di sanalah, terjepit di antara gudang ban bekas yang mengeluarkan aroma karet terbakar yang samar dan sebuah bangunan yang dulunya megah bertuliskan "Pabrik Tahu Cap Bintang Kejora - Sejak Entah Kapan", dia melihatnya. Bukan kedai kopi *artisanal* yang dicarinya berdasarkan ulasan daring yang meragukan, melainkan sebuah pintu.
+
+Pintu itu sendiri tidak luar biasa. Terbuat dari kayu lapuk berwarna hijau lumut, dengan engsel berkarat yang tampak lebih bersifat dekoratif daripada fungsional. Yang membuatnya aneh adalah lokasinya – menempel begitu saja di dinding bata pabrik tahu yang jelas-jelas sudah lama ditinggalkan, tanpa jendela, tanpa jalan setapak, seolah-olah seseorang baru saja menempelkannya di sana sebagai lelucon arsitektural yang rumit. Dan ada plakat kecil di atasnya, ditulis tangan dengan kapur yang hampir pudar: "Taman Kelopak Berbisik. Masuk Jika Berani (dan Membawa Sambal Sendiri adalah Opsi, tapi Tidak Wajib)."
+
+Guntur, yang tingkat keberaniannya biasanya hanya cukup untuk mempertanyakan biaya layanan pada tagihan restoran, merasakan gelitik aneh. Ini jelas bukan kedai kopi. Tapi ini *tidak teratur*. Ini menyimpang dari rute yang direncanakan. Mungkin, pikirnya, sedikit penyimpangan adalah persis apa yang diperintahkan oleh dokter (atau setidaknya oleh kebosanannya sendiri). Dia mendorong pintu itu. Pintu itu terbuka dengan derit protes yang panjang dan melengking, seperti biola yang dimainkan oleh kucing yang sangat tidak senang.
+
+## Selamat Datang di Arena Flora dan Fauna Pedas
+
+Apa yang menyambut Guntur bukanlah aroma tahu basi atau debu industri, melainkan ledakan warna dan wangi yang membingungkan. Dia mendapati dirinya berdiri di ambang sebuah taman yang tersembunyi, sebuah oasis surealis yang dipenuhi bunga-bunga liar dalam nuansa yang tampaknya menentang spektrum warna yang dikenal. Ada bunga biru elektrik yang berkelap-kelip samar, bunga kuning neon yang tampak berdengung pelan, dan tanaman merambat dengan daun ungu tua yang meliuk seperti tentakel malas. Udara dipenuhi aroma manis madu bercampur dengan sesuatu yang lain – sesuatu yang tajam, pedas, hampir... menantang. Bau cabai panggang.
+
+Di tengah taman, di sebuah area terbuka yang dikelilingi oleh petak-petak bunga yang tampak gelisah, berkumpul sekelompok orang yang aneh. Mereka berdiri di sekitar meja-meja kayu kasar yang di atasnya terdapat cobek, ulekan, tumpukan cabai berwarna-warni, dan berbagai macam bahan lain yang tampak seperti hasil penjarahan dari lemari dapur penyihir dan laboratorium botanis.
+
+Seorang pria tua kurus dengan kacamata setebal dasar botol soda dan rambut putih acak-acakan sedang membungkuk di atas bunga oranye terang, memegang sesuatu yang tampak seperti garpu tala mini di dekat kelopaknya. "Fascinating!" gumamnya pada bunga itu. "Getaran resonansi sub-kelopak pada 442 Hertz! *Amaranthus Pyrotechnicus* memang selalu penuh kejutan!"
+
+Tak jauh darinya, seorang pria berotot dengan kaus tanpa lengan bertuliskan "Kepedasan adalah Tingkat Keberanian Tertinggi" sedang mengulek cabai dengan semangat membara di cobek batu sebesar ban cadangan. Tiba-tiba, terdengar letusan kecil dari cobeknya, diikuti kepulan asap tipis beraroma paprika hangus. "Hah! Itu baru pemanasan!" serunya, menyeringai lebar, tidak terganggu oleh percikan sambal yang mendarat di lengannya yang berkeringat.
+
+Dan di sudut lain, seorang wanita paruh baya dengan gaun sutra berwarna merah cabai dan kacamata hitam besar berbingkai permata imitasi sedang mengamati pemandangan dengan ekspresi superioritas dingin. Dia memegang sebuah ulekan gading (atau setidaknya tampak seperti gading, Guntur tidak yakin) dengan keanggunan seorang ratu yang sedang memeriksa wilayah kekuasaannya.
+
+Seorang pria berperawakan kecil dengan blangkon sedikit miring dan senyum penuh teka-teki mendekati Guntur. "Ah, peserta baru? Selamat datang, selamat datang di Kontes Sambal Tahunan Taman Kelopak Berbisik! Saya Sastro, Lurah kehormatan sekaligus penyelenggara hajatan pedas ini."
+
+Guntur membuka mulut untuk mengoreksi, menjelaskan bahwa dia hanya mencari kopi, tapi Pak Lurah Sastro sudah menepuk punggungnya dengan antusias. "Jangan malu-malu! Meja kosong di sana itu untuk Anda. Babak pertama baru saja dimulai: Sambal Kreasi Bebas dari Zona Aman. Silakan pilih bahan Anda!"
+
+Sebelum Guntur sempat memproses kata "kontes", "sambal", atau "zona aman", dia sudah didorong lembut ke arah meja kayu kosong yang dilengkapi dengan cobek bersih dan beberapa mangkuk berisi bahan-bahan dasar: cabai rawit merah, bawang merah, bawang putih, terasi bakar, garam, gula. Di sekeliling area ini, bunga-bunga tampak relatif normal, jika 'normal' bisa digunakan untuk mendeskripsikan bunga berwarna magenta dengan bintik-bintik hijau limau.
+
+"Zona Aman?" Guntur bertanya ragu-ragu pada pria tua berkacamata yang kini sedang mencoba memberi makan sepotong kecil keju pada bunga biru elektrik.
+
+"Oh ya!" sahut pria itu, berbalik dengan senyum lebar. "Profesor Gembira, siap melayani! Spesialis botani psiko-kuliner dan juri paruh waktu. Zona Aman berarti bunga-bunga di area ini umumnya tidak akan mencoba mencerna jari Anda atau menyebabkan halusinasi auditori tentang bebek bernyanyi. Umumnya."
+
+Guntur menelan ludah. Dia melihat ke arah pria berotot yang sekarang sedang melakukan *push-up* satu tangan di samping cobeknya. "Dan dia?"
+
+"Itu Joko 'Halilintar'," jelas Profesor Gembira. "Mantan *stuntman* film kelas B. Percaya bahwa capsaicin murni meningkatkan kepadatan tulang dan kemampuan menghindar dari bola api. Peserta yang... bersemangat."
+
+Pandangan Guntur beralih ke wanita anggun berbaju merah. "Dan beliau?"
+
+Profesor Gembira sedikit merendahkan suaranya. "Ah, itu Nyonya Agni. Legenda lokal. Ratu Sambal Tak Terbantahkan selama lima tahun berturut-turut. Dikatakan dia bisa mengetahui tingkat kepedasan cabai hanya dengan melihat bayangannya di bawah sinar bulan purnama. Sambalnya terkenal... transformatif." Profesor bergidik sedikit, seolah mengingat pengalaman pribadi.
+
+Guntur merasa perutnya melilit, dan itu bukan karena kurangnya kafein. Dia benar-benar tersesat. Tapi mundur sekarang terasa lebih canggung daripada mencoba membuat sambal tanpa tahu apa yang dia lakukan. Dengan desahan pasrah seorang akuntan yang terpaksa menghadiri pesta kantor, dia mengambil beberapa cabai rawit. Berapa banyak yang terlalu banyak? Apakah bawang putih harus dikupas? Pertanyaan-pertanyaan eksistensial (dalam skala dapur) menyerbunya.
+
+## Bunga Kebohongan dan Sabotase Garam Himalaya
+
+Babak pertama berlalu dalam kabut kebingungan bagi Guntur. Dia meniru gerakan peserta lain, mengulek dengan ragu-ragu, menambahkan sejumput ini dan sejumput itu, lebih mengandalkan insting bertahan hidup daripada keahlian kuliner. Secara ajaib, sambalnya – sebuah campuran merah kecoklatan yang tampak tidak berbahaya – ternyata tidak mengerikan. Salah satu juri, seorang pria dengan kumis melintang yang tampak bosan secara profesional, bahkan bergumam "Lumayan" sebelum menenggak segelas air kelapa muda.
+
+Sementara itu, persaingan antara Nyonya Agni dan Joko Halilintar memanas seperti wajan penggorengan yang ditinggal terlalu lama. Joko, dengan kelicikan seorang mantan pengganti adegan berbahaya, menyelinap ke meja Nyonya Agni saat wanita itu sedang memilih kemangi langka dari pot terdekat. Dengan gerakan cepat, Joko menukar wadah gula pasir Nyonya Agni dengan sebungkus garam Himalaya berwarna pink cerah. "Rasakan kekuatan mineral purba menetralisir chakra pedasmu, Ratu Angkuh!" bisiknya pada dirinya sendiri.
+
+Nyonya Agni, yang memiliki indra keenam untuk sabotase murahan, membalas dengan keanggunan mematikan. Dia mendekati meja Joko saat pria itu sedang memamerkan otot bisepnya pada sekelompok bunga matahari yang tampak tidak terkesan. Dengan senyum tipis, Nyonya Agni meneteskan beberapa tetes cairan bening dari botol kecil berlabel "Esensi Bunga Tidur Lelap *Somnus Tranquillus*" ke dalam botol air minum Joko. "Selamat bermimpi indah, Pahlawan Kesiangan," gumamnya.
+
+Di tengah kekacauan tersembunyi ini, Profesor Gembira berkeliling, mengomentari teknik dan bahan. Dia berhenti di meja Guntur, mengendus sambalnya dengan hati-hati. "Hmm, komposisi yang... ortodoks. Tapi ada potensi. Anda tahu, Guntur," katanya sambil lalu, menunjuk ke sekelompok bunga kecil berwarna putih pucat dengan urat kebiruan halus di dekat meja Guntur, "Bunga *Silene Somnifera Nocturna* itu menarik. Legenda mengatakan kelopaknya bisa berubah warna jika mendeteksi ketidakjujuran verbal. Tapi hanya jika direndam dalam cuka aren murni selama tepat tujuh belas menit di bawah cahaya bulan sabit. Tentu saja itu hanya cerita rakyat... mungkin."
+
+Guntur hanya mengangguk sopan, pikirannya terlalu sibuk mencoba mengingat apakah dia sudah menambahkan garam atau belum. Tujuh belas menit? Cuka aren? Cahaya bulan sabit? Kedengarannya seperti resep untuk sakit kepala, bukan sambal. Namun, beberapa kelopak bunga putih pucat itu jatuh ke dekat mangkuk sambalnya. Tanpa pikir panjang, karena warnanya tampak kontras cantik dengan merahnya sambal, Guntur mengambil beberapa kelopak dan menaruhnya di atas sambalnya sebagai hiasan. Dia benar-benar tidak tahu apa yang dia lakukan.
+
+Babak kedua diumumkan oleh Pak Lurah Sastro dengan gong kecil yang bunyinya anehnya mirip suara bebek terjepit. "Babak Kedua: Zona Agak Berbahaya! Silakan pilih bahan tambahan dari petak bunga sebelah utara. Hati-hati, beberapa mungkin memiliki... kepribadian."
+
+Zona Agak Berbahaya memang sesuai namanya. Guntur melihat bunga berbentuk terompet yang mengeluarkan gelembung sabun beraroma jahe, tanaman kaktus yang durinya bergetar selaras dengan lagu dangdut yang samar-samar terdengar dari radio tua di sudut taman, dan bunga ungu gelap yang tampak cemberut. Dia dengan hati-hati memetik beberapa kelopak dari bunga kuning cerah yang tampak ceria. Kesalahan besar. Bunga itu, *Singultus Perpetua*, segera memicu serangan cegukan tak terkendali pada Guntur setiap kali dia mencoba berbicara atau bahkan berpikir tentang sambal. Dia hampir didiskualifikasi karena dianggap mengganggu konsentrasi peserta lain (terutama Joko Halilintar, yang cegukan Guntur membuatnya salah mengukur dosis cabai hantu miliknya).
+
+Sementara Guntur berjuang melawan diafragmanya yang memberontak, dia memperhatikan Pak Lurah Sastro tampak semakin gelisah. Pria itu berulang kali melirik jam sakunya yang besar dan berbisik-bisik dengan beberapa pria berwajah datar yang berdiri di pinggir taman, tampak seperti petugas keamanan yang menyamar sebagai penggemar botani. Ada desas-desus yang beredar di antara penonton (yang terdiri dari beberapa warga lokal yang penasaran dan seekor kucing belang tiga yang tampak sangat menghakimi) tentang Hadiah Utama. Bukan hanya Trofi Cabai Emas yang berkilauan di atas meja juri, tapi sesuatu yang lain, sesuatu yang disebut "Kontrak Abadi Taman". Tidak ada yang tahu persis apa artinya, tapi kedengarannya penting dan mungkin sedikit mengikat.
+
+## Final Pedas dan Kebenaran yang Terungkap
+
+Babak final diumumkan dengan dentuman yang lebih keras, kali ini dari meriam bambu kecil yang dioperasikan oleh salah satu pria berwajah datar. "Babak Final: Zona Jangan Sentuh Kecuali Nekat! Bahan utama: *Capsicum Floribunda Infernus*!" seru Pak Lurah Sastro, suaranya sedikit bergetar.
+
+Semua mata tertuju pada sudut taman yang paling terpencil dan tampak paling mengancam. Di sana, tumbuh rumpun tanaman dengan bunga-bunga merah menyala yang tampak berdenyut pelan, memancarkan aura panas yang terasa bahkan dari jarak beberapa meter. Di tengah-tengah bunga itu, tergantung buah-buah cabai kecil berwarna hitam legam, tampak seperti tetesan obsidian cair.
+
+"Ah, *Infernus*!" seru Profesor Gembira dengan mata berbinar. "Spesies legendaris! Tingkat kepedasannya, menurut perhitungan teoritis saya, dapat melubangi sendok titanium dan menyebabkan pengalaman keluar dari tubuh sementara pada primata berukuran sedang!"
+
+Joko Halilintar meraung penuh semangat. "AKHIRNYA! TANTANGAN SEJATI!" Dia menyerbu ke arah rumpun *Infernus*, memetik segenggam penuh cabai hitam itu, mengabaikan desisan samar yang keluar dari tanaman saat buahnya dipetik. Dia kembali ke cobeknya dan mulai mengulek dengan kekuatan badai tropis. Hasilnya bisa ditebak. Dengan ledakan yang jauh lebih besar dari sebelumnya, sambal Joko meledak, mengirimkan Joko terbang dalam busur yang anggun melintasi taman dan mendarat dengan bunyi *cebur* keras di sebuah kolam kecil yang dipenuhi bunga teratai berwarna lavender pucat. "Hei! Rambutku baru dikeriting!" terdengar suara keluhan kolektif dari arah kolam. Ternyata teratai itu tidak hanya kritis, tapi juga sangat peduli pada tata rambut.
+
+Nyonya Agni, sebaliknya, mendekati *Infernus* dengan hormat dan kehati-hatian seorang penjinak bom. Dia memilih satu cabai hitam dengan penjepit perak, membawanya kembali ke mejanya, dan mulai mengolahnya dengan presisi bedah. Aroma pedas yang menyengat namun kompleks mulai memenuhi udara di sekitar mejanya. Dia tampak sangat yakin akan kemenangannya.
+
+Guntur, yang cegukannya akhirnya mereda menjadi getaran internal yang samar, menatap *Infernus* dengan ngeri. Dia tidak mungkin bisa menangani benda itu. Dia melirik sambalnya dari babak sebelumnya, yang masih dihiasi kelopak *Silene Somnifera Nocturna* yang mulai sedikit layu. Putus asa, dia memutuskan untuk tidak mengambil risiko. Dia hanya akan menyerahkan apa yang sudah dia buat. Tapi kemudian matanya menangkap sebotol cuka aren gelap yang ditinggalkan Profesor Gembira di mejanya saat sang profesor tiba-tiba berlari mengejar seekor kupu-kupu berwarna pelangi yang terbang terlalu dekat dengan bunga karnivora mini.
+
+Sebuah ide gila, lahir dari keputusasaan dan sedikit sisa efek *Singultus Perpetua*, muncul di benak Guntur. Dia mengambil botol cuka itu. Berapa lama tadi kata Profesor? Tujuh belas menit? Tidak ada waktu. Tapi mungkin sedikit saja... Dia menuangkan sedikit cuka aren ke dalam sambalnya, tepat mengenai kelopak-kelopak putih pucat itu. Dia tidak tahu mengapa dia melakukannya. Mungkin hanya untuk *melakukan* sesuatu. Dia lalu memetik *satu* kelopak merah menyala dari bunga *Infernus* terdekat (yang tampak paling tidak mengancam) dan menaruhnya di atas sebagai hiasan akhir yang dramatis.
+
+Waktu penjurian tiba. Para juri, termasuk pria berkumis bosan dan beberapa tokoh desa lain yang tampak sama pentingnya dan sama tidak nyamannya, mendekati meja Nyonya Agni terlebih dahulu. Dengan hati-hati, mereka mencicipi setitik sambal hitam kemerahan buatannya. Reaksi mereka instan: mata melotot, keringat bercucuran, beberapa terbatuk hebat, tapi ada anggukan pengakuan di antara mereka. Ini jelas sambal juara.
+
+Kemudian mereka beralih ke meja Guntur. Dengan keraguan yang jelas, mereka mencicipi sambalnya yang tampak biasa saja, kecuali hiasan kelopak putih dan satu kelopak merah menyala. Rasanya... aneh. Tidak terlalu pedas menusuk seperti milik Nyonya Agni, ada rasa manis samar dari cuka aren, sedikit gurih, dan aftertaste yang membingungkan.
+
+Pak Lurah Sastro melangkah maju, memegang Trofi Cabai Emas. Dia berdeham. "Para hadirin, peserta, dan flora yang terhormat! Setelah pertimbangan matang dan beberapa gelas susu untuk menetralisir lidah juri, kami telah mencapai keputusan!" Dia tersenyum lebar ke arah Nyonya Agni. "Keahlian, keberanian, dan keseimbangan rasa yang ditunjukkan oleh Nyonya Agni sungguh luar biasa! Oleh karena itu, dengan bangga saya umumkan, pemenang Kontes Sambal Kelopak Berbisik tahun ini adalah..."
+
+Saat Pak Lurah Sastro mengucapkan kata-kata itu, sesuatu yang aneh terjadi. Kelopak-kelopak *Silene Somnifera Nocturna* di atas sambal Guntur, yang telah terendam cuka aren selama beberapa menit, tiba-tiba berubah warna. Dari putih pucat menjadi biru safir yang cemerlang dan terang.
+
+"Astaga!" Tiba-tiba terdengar teriakan dari pinggir kerumunan. Profesor Gembira, yang baru saja kembali dengan jaring kupu-kupu kosong dan ekspresi kecewa, menunjuk ke arah sambal Guntur dengan jari gemetar. "Indikator Kebohongan Alami! *Silene Somnifera Nocturna* yang teraktivasi oleh cuka aren! Pak Lurah! Anda tidak bermaksud mengumumkan Nyonya Agni sebagai pemenang *sebenarnya*!"
+
+Wajah Pak Lurah Sastro memucat. Senyumnya lenyap. Dia tergagap. "A-apa? Omong kosong! Tentu saja dia pemenangnya!"
+
+Tapi kelopak biru itu bersinar semakin terang.
+
+Kebenaran pun terungkap, bukan melalui ledakan sambal, tapi melalui reaksi kimia botani yang absurd. Ternyata, Kontes Sambal ini hanyalah kedok. Tujuan sebenarnya bukanlah mencari sambal terpedas, melainkan mencari *pengganti* Pak Lurah Sastro sebagai Penjaga Taman Kelopak Berbisik. Trofi Cabai Emas hanyalah umpan. Hadiah sesungguhnya adalah "Kontrak Abadi Taman", sebuah dokumen yang mengikat (secara hukum dan mungkin sedikit magis) pemenangnya untuk merawat taman aneh ini beserta segala isinya seumur hidup. Pak Lurah sudah lelah berurusan dengan bunga pemarah dan kontes tahunan, dia ingin pensiun dan membuka warung soto. Dia berniat memberikan kontrak itu kepada Nyonya Agni, menganggapnya paling mampu menangani taman, meskipun wanita itu tidak menginginkannya.
+
+Namun, sambal Guntur, dengan kelopak pendeteksi kebohongan yang aktif secara tidak sengaja, telah mengungkap niat tersembunyi Pak Lurah tepat pada saat pengumuman. Karena Guntur, dalam ketidaktahuannya yang polos, tidak mengucapkan kebohongan apapun tentang sambalnya (dia jujur tidak tahu apa yang dia buat), dan sambalnyalah yang mengungkap kebenaran, maka secara teknis – menurut aturan kuno taman yang tertulis di balik daun talas raksasa di sudut – dialah pemenang Kontrak Abadi Taman.
+
+Guntur Permana, akuntan yang hanya mencari secangkir kopi dan sedikit ketidakteraturan, kini menatap ngeri pada gulungan perkamen beraroma lumut yang disodorkan Pak Lurah Sastro (yang kini tampak sangat lega). Kontrak itu ditulis dengan tinta ungu tua yang tampak hidup, terbuat dari sari bunga *Obligatio Perpetua*. Nyonya Agni berdiri kaku karena marah, kacamata hitamnya tidak mampu menyembunyikan kilat mematikan di matanya. Dari arah kolam, terdengar Joko Halilintar masih berdebat dengan teratai tentang definisi "keriting gantung yang modis".
+
+Profesor Gembira menepuk bahu Guntur dengan simpatik. "Jangan khawatir, Nak. Saya punya panduan untukmu. 'Flora Psikoaktif Lokal dan Teknik Menenangkannya Menggunakan Repertoar Dangdut Koplo Populer'. Hanya setebal 900 halaman. Anda akan baik-baik saja. Mungkin."
+
+Guntur menatap taman bunga liar yang kini menjadi tanggung jawabnya. Bunga biru elektrik berkelip padanya. Bunga kuning neon berdengung setuju. Dia mendapatkan ketidakteraturan yang dicarinya. Jauh lebih banyak dari yang pernah dia bayangkan.
+
+---
+**Illustration:** "A bewildered accountant in a slightly disheveled suit (Guntur Permana) stares in horror at an ancient, glowing purple contract presented by a small, relieved man in a traditional Javanese hat (Pak Lurah Sastro). They are in the middle of a surreal, wildly colorful garden filled with bizarre, almost alien-looking flowers. In the background, an elegant woman in a red dress (Nyonya Agni) fumes silently, a muscular man (Joko Halilintar) is half-submerged in a pond arguing with judgmental lotus flowers, and an eccentric professor (Profesor Gembira) excitedly points at a bowl of chili paste on a table, from which small white flower petals are glowing bright blue. The overall style is whimsical, absurd, and slightly chaotic, digital art."

@@ -1,0 +1,88 @@
+# Balada Selai Kacang Bercahaya dan Gas yang Murung
+
+Lower Crumpling adalah jenis kota yang muncul di peta hanya jika pembuat petanya sedang dalam suasana hati yang sangat iseng atau dibayar berdasarkan jumlah keanehan per kilometer persegi. Kota itu sendiri tidak terlalu besar, terjepit di antara pabrik acar bawang bombay yang secara misterius selalu kehabisan bawang bombay dan rawa yang dikabarkan dihuni oleh spesies bebek yang telah mengembangkan apresiasi ironis terhadap sepatu bot Wellington. Di jantung arteri kota yang sedikit tersumbat ini, tepat di sebelah laboratorium Profesor Quentin Quibble yang terkenal (atau terkenal karena ledakan sesekali berwarna lavender), berdirilah "Pasta Kacang Istimewa Periwinkle", sebuah toko kecil yang dijalankan oleh Agnes Periwinkle dengan semangat yang sama banyaknya dengan keputusasaan.
+
+Agnes berspesialisasi dalam selai kacang. Bukan selai kacang biasa yang Anda oleskan pada roti panggang saat sarapan sambil merenungkan kesalahan hidup. Tidak, Agnes membuat selai kacang artisanal dengan varian seperti "Bisikan Kenari & Cabe Rawit", "Kejutan Jahe & Rumput Laut", dan favorit pribadinya yang penjualannya paling buruk, "Esensi Tanah Lembab Setelah Hujan". Tokonya dipenuhi toples-toples berlabel tulisan tangan yang rapi, kecuali satu rak di dekat jendela belakang yang berisi barang-barang "sedikit penyok" atau "eksperimental". Di rak inilah, sebuah toples tertentu—yang tutupnya sedikit cekung seolah-olah dijatuhkan oleh malaikat yang kikuk—mulai menunjukkan tanda-tanda pertama bahwa hari itu tidak akan berjalan seperti biasanya. Agnes baru saja selesai mengelap konter ketika dia melihatnya. Toples "Klasik Krim Halus" dengan tutup penyok itu tampak... bergetar. Sangat pelan, hampir tak terlihat.
+
+"Mungkin hanya getaran dari lab Profesor Quibble lagi," gumam Agnes pada dirinya sendiri, mencoba mengabaikan sensasi dingin yang merayap di punggungnya. Profesor Quibble, tetangganya yang genial namun eksentrik, sedang mengerjakan proyek terbarunya: memetakan spektrum emosional gas mulia. Dia bersikeras bahwa Argon memiliki kecenderungan melankolis yang mendalam, sementara Xenon adalah seorang optimis yang sinis. Helium, tentu saja, dianggapnya sebagai pelawak kosmik yang dangkal. Teorinya melibatkan penggunaan frekuensi suara yang kompleks, lampu disko yang dimodifikasi, dan sesekali, sandwich selai kacang (Klasik Krim Halus dari Agnes, secara spesifik) sebagai "umpan empatik". Ledakan berwarna lavender biasanya menandakan terobosan—atau setidaknya, sesuatu yang meledak.
+
+Pagi itu, sekitar pukul 10:17 Waktu Standar Crumpling (yang terkenal tidak sinkron dengan seluruh dunia sebesar tujuh menit), sebuah suara *fwoomp* teredam diikuti oleh kepulan asap berwarna nila pucat menyelinap dari bawah pintu laboratorium Quibble dan merayap ke ventilasi toko Agnes. Asap itu berbau seperti ozon, roti panggang yang sedikit gosong, dan penyesalan samar. Agnes mengibaskannya, berpikir itu hanyalah bagian dari pesona lokal. Namun, tak lama kemudian, dia menyadari bahwa getaran pada toples bertutup penyok itu semakin intens. Bahkan, sepertinya label tulisan tangannya telah bergeser beberapa milimeter ke kiri.
+
+"Ini konyol," kata Agnes keras-keras, mendekati toples itu. "Kau hanya selai kacang."
+Toples itu tidak menjawab, tentu saja. Itu akan sangat absurd. Namun, saat Agnes mengulurkan tangan untuk memutarnya kembali, dia bersumpah melihat pantulan di kaca menunjukkan ekspresi sedikit tersinggung.
+
+## Detektif, Pengantar Barang, dan Aroma Teka-teki
+
+Di sisi lain kota, Detektif Crokus sedang menatap tumpukan laporan di mejanya dengan ekspresi seseorang yang baru saja diberitahu bahwa kopi favoritnya sekarang hanya tersedia dalam bentuk permen. Crokus adalah pria dengan kumis yang tampak seperti telah menyerah pada kehidupan dan kecintaan pada buku catatan kecil berlapis kulit imitasi murahan. Dia mencatat *segalanya*. Warna kaus kaki saksi mata, jumlah lalat yang hinggap di jendela selama interogasi, merk permen pelega tenggorokan yang ditawarkan oleh tersangka. Buku catatannya adalah arsip keacakan yang membingungkan, namun Crokus bersikeras itu adalah sistemnya.
+
+Kasus terbarunya adalah serangkaian pencurian gas mulia yang aneh. Pertama, Argon hilang dari Pabrik Lampu Lalu Lintas Lokal, menyebabkan kekacauan lalu lintas terburuk dalam sejarah Lower Crumpling (yang melibatkan tiga sepeda, seekor kucing bingung, dan sebuah gerobak es krim). Kemudian, Neon menghilang dari papan nama "Kedai Pai Joe (Mungkin Buka)", membuat tulisan itu hanya terbaca "Kea Pie Jo (Mun Buk)". Yang terbaru, beberapa tabung Krypton berharga dicuri dari mercusuar di tanjung terdekat, yang sekarang hanya bisa memproyeksikan sinar redup yang lebih mirip permintaan maaf daripada peringatan.
+
+"Gas mulia," gumam Crokus sambil memijat pelipisnya. "Siapa yang mencuri gas mulia? Ini bukan emas batangan. Ini... gas. Yang sebagian besar tidak melakukan apa-apa." Satu-satunya petunjuk nyata adalah deskripsi saksi mata yang kabur tentang sebuah van pengiriman berwarna ungu lavender yang terlihat di sekitar lokasi setiap pencurian. Van itu milik "Jasa Antar Cepat Kilat & Mungkin Tepat Waktu", perusahaan kurir lokal yang terkenal karena pengemudinya yang paling... bersemangat, Bartholomew "Barty" Bumble.
+
+Barty Bumble adalah angin puyuh ketidakefisienan yang berjalan. Dia mengantarkan paket dengan antusiasme seekor anak anjing yang diberi kafein, tetapi dengan akurasi seekor merpati pos yang mabuk. Saat ini, Barty sedang dalam misi mengirimkan tabung Helium bertekanan tinggi ke pesta ulang tahun anak-anak di Balai Kota. Tentu saja, dia secara tidak sengaja menukar alamat dan malah mengirimkannya ke Rumah Duka O'Malley, tepat di tengah-tengah upacara pemakaman yang khidmat untuk hamster kesayangan walikota, Sir Reginald Fluffenbottom III. Hasilnya adalah suasana duka yang tiba-tiba dipenuhi suara-suara melengking tinggi dan tawa histeris yang tak terkendali saat pelayat menghirup Helium yang bocor. Barty, tidak menyadari kekacauan yang ditimbulkannya, sudah melesat pergi dengan van ungu lavendernya, bersiul riang.
+
+Penyelidikan Crokus akhirnya membawanya ke ambang pintu laboratorium Profesor Quibble, mengingat reputasi sang profesor dengan gas-gas aneh. Quibble menyambutnya dengan antusias, menjelaskan teorinya tentang Xenon yang baru saja mencapai "pencerahan empatik tingkat tiga" sebelum terjadi "sedikit ketidakstabilan kontainmen". Crokus mencatat: "Profesor gila. Lab berbau roti panggang terbakar. Potensi sumber gas hilang? Mungkin. Perlu kopi."
+
+Kunjungan berikutnya adalah ke toko Agnes. "Ada yang aneh, Detektif?" tanya Agnes, matanya melirik gugup ke arah toples bertutup penyok yang sekarang tampak berdenyut samar mengikuti irama lagu pop murahan yang diputar di radio toko.
+"Hanya penyelidikan rutin, Nona Periwinkle," kata Crokus, matanya menyapu rak-rak. "Apakah Anda memperhatikan sesuatu yang tidak biasa akhir-akhir ini? Mungkin van ungu lavender?"
+Agnes menggeleng. "Hanya Profesor yang meledakkan sesuatu lagi pagi ini. Dan... selai kacang saya agak... aktif."
+Crokus mengangkat alisnya yang tampak lelah. "Aktif?"
+"Yang ini," kata Agnes, menunjuk dengan hati-hati ke toples penyok. "Saya pikir dia tidak suka musik saya."
+Crokus mendekat. Toples itu memang tampak sedikit... tegang. Dia mengeluarkan buku catatannya. "Selai kacang. Merek: Periwinkle Klasik Krim Halus. Tutup: Penyok. Kondisi: Tampak tegang. Musik: Pop murahan. Mencurigakan? Mungkin hanya hari Selasa di Lower Crumpling." Dia juga mencatat adanya dengungan frekuensi rendah yang samar di udara, sesuatu yang dia perhatikan di dekat lab Quibble juga. "Suara dengungan aneh. Seperti lemari es raksasa yang sedang merajuk."
+
+## Komunikasi Antar Spesies (Salah Satunya Lengket)
+
+Hari-hari berikutnya, perilaku toples selai kacang bertutup penyok menjadi semakin aneh. Agnes menemukannya telah memutar dirinya menghadap ke dinding, seolah-olah sedang merajuk. Di lain waktu, ia berhasil mendorong toples "Pedas Menyengat Naga Tidur" hingga jatuh dari rak (Agnes curiga ada persaingan antar rasa). Puncaknya adalah ketika Agnes masuk suatu pagi dan menemukan pesan tercoreng di permukaan bagian dalam toples: "LG GRBK?"
+
+"Apa artinya ini?" tanya Agnes pada toples itu, merasa konyol. "Lagi gerobak? Liga gorila bengkak?"
+Toples itu hanya bergetar sebagai jawaban. Frustrasi, Agnes memutuskan untuk mencoba pendekatan Profesor Quibble. Mungkin gas Xenon yang bocor benar-benar melakukan sesuatu.
+"Ah, komunikasi inter-spesies berbasis kacang!" seru Quibble ketika Agnes menjelaskan situasinya, matanya berbinar. "Xenon, kau tahu, sangat reseptif terhadap getaran kacang panggang. Mungkin ia mencoba memperingatkanmu!"
+"Memperingatkan tentang apa?" tanya Agnes.
+"Entahlah! Mungkin tentang pajak properti yang akan naik? Atau bahwa susu di kulkasmu hampir basi? Xenon bisa jadi sangat praktis."
+
+Sementara itu, Detektif Crokus semakin frustrasi. Lebih banyak gas mulia hilang—kali ini Argon dari pabrik las lokal dan Xenon dari proyektor bioskop tua. Setiap kali, van ungu lavender Barty terlihat di dekatnya, tetapi Barty sendiri memiliki alibi yang kuat (biasanya melibatkan pengiriman yang salah alamat secara spektakuler). Crokus menatap buku catatannya. Van ungu. Dengungan aneh. Profesor gila. Selai kacang tegang. Semuanya terasa seperti potongan puzzle dari kotak yang berbeda.
+
+Dia kembali ke toko Agnes, lebih karena kehabisan ide daripada hal lain. "Nona Periwinkle," katanya sambil menghela napas, "apakah selai kacang Anda... mengatakan hal lain?"
+"Dia menulis 'LG GRBK'," kata Agnes. "Dan sekarang dia hanya bergetar setiap kali saya menyebut pabrik kosong di sebelah."
+Crokus berhenti. Pabrik kosong? Dia tahu pabrik itu. Bekas pabrik "Istana Lompat Tiup Kolosal Barnaby" yang bangkrut setelah insiden "Inflasi Berlebihan Kastil Ksatria Naga" yang terkenal. Letaknya tepat di antara toko Agnes dan lab Quibble. Dan dia ingat... ya, dengungan itu tampak lebih keras di dekat sana.
+"Pabrik kosong..." gumam Crokus. Dia mengeluarkan buku catatannya. "Dengungan. Pabrik kosong. Selai kacang sensitif lokasi." Tiba-tiba, sesuatu mengklik di benaknya, seperti saklar lampu yang enggan menyala. Dia membolak-balik catatannya tentang Quibble. "Profesor menyebutkan 'ketidakstabilan kontainmen Xenon'... bocor ke ventilasi..." Dia melihat ke arah toples penyok. "Dan selai kacang ini... yang paling dekat dengan dinding pabrik."
+
+## Misteri Penyedot Debu dan Balas Dendam Kenyal
+
+Dengan firasat buruk yang menggelitik kumisnya, Crokus menuju ke pabrik kosong itu. Pintunya tidak terkunci (keamanan bukanlah prioritas utama di Lower Crumpling). Di dalamnya, pemandangan yang menyambutnya begitu absurd sehingga hampir membuatnya tertawa—atau menangis.
+
+Di tengah aula pabrik yang luas dan berdebu, berdiri deretan penyedot debu industri yang dimodifikasi secara besar-besaran. Selang-selang tebal menjulur dari mereka, menyatu menjadi jaringan pipa rumit yang merayap di sepanjang dinding dan langit-langit, semuanya mengarah ke sudut terjauh ruangan. Di sana, mulai mengembang perlahan, adalah struktur karet raksasa yang bentuknya samar-samar menyerupai... seekor luwak mengenakan topi bowler? Dan di pusat kendali improvisasi yang terbuat dari peti kayu dan kabel kusut, duduklah sosok yang familier: Reginald Piffle, mantan kepala bagian inflasi di Istana Lompat Tiup Kolosal Barnaby. Dia tampak sibuk menyetel kenop sambil bersenandung pelan.
+
+"Piffle?" seru Crokus, suaranya menggema di ruangan itu.
+Piffle melompat, menjatuhkan kunci pas besar dengan bunyi dentang. "Detektif Crokus! Kejutan yang... tidak menyenangkan."
+"Apa yang terjadi di sini?" tanya Crokus, menunjuk ke arah penyedot debu dan luwak karet yang setengah mengembang. "Dan mengapa baunya seperti ozon dan... kacang?"
+Piffle menyeringai, seringai orang yang telah menghabiskan terlalu banyak waktu memikirkan karet tiup. "Ini adalah mahakarya saya, Detektif! Balas dendam saya! Setelah mereka memecat saya karena 'kesalahan perhitungan kecil' pada Kastil Ksatria Naga, saya bersumpah akan menciptakan istana lompat terhebat, terkuat, dan paling... mulia!"
+"Dengan mencuri gas?"
+"Tentu saja! Apa lagi yang bisa menjaga bentuk luwak setinggi tiga lantai ini selamanya? Udara biasa terlalu... biasa! Saya butuh sesuatu yang inert, stabil! Argon untuk struktur, Neon dan Krypton untuk efek cahaya internal, dan Xenon... ah, Xenon untuk... yah, saya belum yakin, tapi kedengarannya penting!" Piffle menunjuk ke arah pipa-pipa. "Penyedot debu ini dimodifikasi untuk menyedot gas langsung dari sumbernya melalui jaringan pipa bawah tanah darurat! Dengungan yang Anda dengar? Itu adalah simfoni balas dendam saya!"
+
+"Dan selai kacang?" tanya Crokus, teringat toples Agnes.
+"Ah, itu kecelakaan yang membahagiakan!" kata Piffle. "Saya butuh semacam... pelumas molekuler untuk nosel inflasi utama saya. Saya membaca beberapa catatan penelitian yang bocor dari Profesor Quibble tentang sifat aneh Xenon yang berinteraksi dengan senyawa organik kompleks. Saya pikir, kenapa tidak coba selai kacang? Murah, lengket... sempurna! Saya menyuruh kurir idiot itu, Barty, mengirimkannya ke sini secara teratur dengan label palsu. Tidak tahu kalau gas Xenon sisa dari lab sebelah meresap ke salah satu batch di toko sebelah dan membuatnya... sadar."
+
+Saat itulah Crokus menyadari. Dengungan yang tersembunyi di depan mata. Catatan Quibble yang dianggap omong kosong ternyata relevan. Van ungu Barty yang hanya mengantar bahan baku, bukan mencuri. Dan toples selai kacang penyok itu—yang telah dia catat berulang kali—adalah kunci yang tidak disengaja, bereaksi terhadap konsentrasi Xenon dan aktivitas di pabrik sebelah. Semuanya saling terkait dalam kekacauan yang aneh namun logis.
+
+## Klimaks Kenyal dan Resolusi Lengket
+
+"Ini gila, Piffle!" kata Crokus. "Matikan!"
+"Tidak akan pernah!" seru Piffle, memutar kenop utama ke posisi "Inflasi Maksimal Luwak".
+Penyedot debu meraung lebih keras. Luwak karet mulai mengembang dengan kecepatan yang mengkhawatirkan, menekan langit-langit pabrik yang rapuh. Pipa-pipa bergetar hebat.
+Tiba-tiba, pintu pabrik terbuka dan Barty Bumble masuk, membawa sebuah kotak besar. "Pengiriman untuk Tuan Piffle!" teriaknya riang. "Satu peti selai kacang 'Esensi Tanah Lembab'!"
+Tersandung oleh kekacauan itu, Barty kehilangan keseimbangan dan jatuh menimpa panel kontrol utama, secara tidak sengaja menarik kabel daya utama untuk sistem penyedotan Argon.
+*WHUUUSSSHHH!*
+Dengan hilangnya pasokan Argon struktural, salah satu kaki luwak karet raksasa itu tiba-tiba kempes, menyebabkan seluruh struktur miring secara berbahaya ke arah Piffle.
+
+Pada saat yang sama, Crokus teringat sesuatu dari catatannya tentang percakapan dengan Quibble. "Profesor bilang Xenon bereaksi aneh terhadap frekuensi tertentu... dan dia menggunakan selai kacang sebagai umpan!" Crokus melihat radio portabel tua di meja kontrol Piffle. Dengan cepat, dia menyalakannya dan memutar kenop frekuensi, mencari suara statis yang tepat, berharap teorinya benar.
+Tiba-tiba, dari arah toko Agnes, terdengar getaran frekuensi tinggi yang aneh. Di dalam pabrik, gumpalan selai kacang yang Piffle gunakan sebagai "pelumas" di nosel inflasi utama mulai berdenyut dan menggelembung hebat, tampaknya bereaksi terhadap frekuensi radio dan getaran simpatik dari toples tetangganya. Gumpalan itu menyumbat nosel Xenon, menyebabkan tekanan balik yang hebat.
+*BANG!*
+Sebuah pipa Xenon meledak, menyemburkan gas mulia yang tidak berbahaya namun sangat mahal ke seluruh ruangan. Luwak karet itu mengempis dengan suara kentut kosmik yang menyedihkan. Piffle, terkejut dan tertutup lapisan tipis selai kacang, dengan mudah ditangkap.
+
+Beberapa minggu kemudian, Lower Crumpling kembali ke tingkat keanehannya yang biasa. Reginald Piffle dijatuhi hukuman pelayanan masyarakat, ditugaskan untuk memperbaiki semua lampu lalu lintas dan papan nama Neon yang telah dia sabotase (di bawah pengawasan ketat). Barty Bumble secara keliru menerima penghargaan "Warga Pahlawan Bulan Ini" karena "tindakan tegasnya dalam menghentikan ancaman luwak tiup", meskipun dia masih tidak begitu mengerti apa yang terjadi. Profesor Quibble sangat gembira karena teorinya tentang kesadaran selai kacang yang diinduksi Xenon terbukti sebagian benar, meskipun dia sekarang menghadapi keluhan dari Asosiasi Produsen Selai Kacang Nasional.
+
+Adapun toples selai kacang bertutup penyok, Agnes memberikannya kepada Profesor Quibble untuk "studi lebih lanjut". Terakhir terlihat, toples itu diletakkan di atas bantal beludru di lab, dengan sebuah mikrofon kecil di depannya, sementara Profesor Quibble mencoba mengajarkannya bermain catur. Detektif Crokus menutup kasus itu, menambahkan catatan terakhir di buku kecilnya: "Kasus selesai. Gas mulia diamankan. Selai kacang ditenangkan. Kesimpulan: Jangan pernah meremehkan potensi filosofis dari olesan roti. Juga, periksa frekuensi radio jika berhadapan dengan luwak karet." Dengungan di kota itu telah berhenti, digantikan oleh keheningan yang terasa sedikit... kosong. Tapi setidaknya, selai kacang di Lower Crumpling kembali menjadi sekadar makanan. Sebagian besar.
+
+---
+**Illustration:** "A slightly dented jar of peanut butter sits on a velvet cushion inside a cluttered, eccentric laboratory filled with glowing tubes and strange contraptions. The peanut butter inside the jar seems to be subtly glowing with a faint neon light. Next to it, a bewildered scientist with wild grey hair (Professor Quibble) is attempting to play chess against the jar, holding a pawn hesitantly. In the background, whimsical charts depicting the 'Emotional Spectrum of Argon' hang on the wall."

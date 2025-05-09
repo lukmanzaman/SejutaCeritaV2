@@ -1,0 +1,66 @@
+# Kacamata Itu Membuat Semua Orang Tegang Leher
+
+## Misteri Pasar Loak Daring dan Obsesi Barnaby
+
+Barnaby Klump memiliki hubungan yang rumit dengan masa lalu. Bukan masa lalunya sendiri, yang sebagian besar terdiri dari koleksi perangko yang mengecewakan dan insiden memalukan melibatkan seekor hamster dan selai kacang di pesta ulang tahun ke-delapannya. Bukan, Barnaby terobsesi dengan masa lalu *orang lain*, atau lebih tepatnya, barang-barang sisa dari masa lalu orang lain. Apartemennya adalah museum artefak retro yang meragukan: telepon putar berwarna alpukat yang tidak tersambung ke mana pun, pemanggang roti yang bisa melontarkan roti panggang ke orbit rendah jika tidak hati-hati, dan koleksi dasi kupu-kupu poliester yang memancarkan aura keputusasaan samar.
+
+Pekerjaan Barnaby di Departemen Keluhan Saluran Air Kota Prapatan tidak banyak membantu meredakan obsesinya. Setiap hari ia berhadapan dengan keluhan modern yang membosankan: sumbatan lemak beku, bau aneh dari gorong-gorong nomor 7B, dan sesekali, seekor buaya miniatur yang entah bagaimana berhasil menavigasi sistem pembuangan yang rumit. Sebagai pelarian, ia menjelajahi sudut-sudut tergelap internet: forum kolektor tempat tutup botol langka, dan yang paling penting, pasar loak daring "Nostalgia Nebula", sebuah situs web dengan desain yang tampaknya sengaja dibuat menyerupai halaman Geocities tahun 1998 yang ditinggalkan.
+
+Di sinilah ia menemukan toko "Relik Reptilia", yang dijalankan oleh penjual misterius bernama "Serp". Barang-barang yang dijual Serp sungguh aneh, bahkan untuk standar Barnaby. Ada sisir perak dengan deskripsi "Pernah dipakai oleh bangsawan yang sangat berambut", satu set kancing manset yang diklaim "Menyimpan rahasia alkimia (mungkin)", dan yang paling menarik perhatian Barnaby: sepasang kacamata hitam *cat-eye* tahun 60-an yang sempurna. Bingkainya berwarna hijau zamrud pudar, lensanya gelap misterius. Deskripsinya singkat dan menggoda: "Aksesori *vintage* unik. Dijamin membuat Anda jadi pusat perhatian permanen. Kondisi: sedikit berdebu, mungkin mengandung jejak mitologi." Harganya? Sangat murah, hampir mencurigakan.
+
+"Pusat perhatian permanen?" gumam Barnaby pada kucingnya, Schrödinger (yang ironisnya sangat mudah ditebak keberadaannya: biasanya tidur di atas keyboard). "Kedengarannya persis seperti yang kubutuhkan untuk rapat evaluasi kinerja besok." Ia mengabaikan bagian "jejak mitologi" sebagai bahasa pemasaran yang berlebihan, seperti ketika iklan sereal mengklaim bisa "membuka potensi tersembunyi Anda" padahal kenyataannya hanya membuat perut kembung. Tanpa pikir panjang, Barnaby mengklik "Beli Sekarang". Ini adalah keputusan yang akan segera ia sesali, atau mungkin tidak sepenuhnya, tergantung pada definisi Anda tentang "penyesalan" dan toleransi Anda terhadap patung manusia di tempat umum.
+
+## Efek Samping yang Tidak Terduga dari Gaya Retro
+
+Paket tiba tiga hari kemudian dalam kotak sepatu tua yang ditutupi selotip coklat secara berlebihan. Di dalamnya, terbungkus kertas koran berbahasa Yunani kuno (yang Barnaby anggap sebagai sentuhan *vintage* yang otentik), adalah kacamata hitam itu. Kacamata itu terasa dingin saat disentuh, dan ada goresan kecil di gagang bagian dalam. Jika Barnaby melihat lebih dekat, ia mungkin akan melihat tulisan samar terukir di sana: *ΠΡΟΣΟΧΗ: ΟΠΤΙΚΗ ΕΠΑΦΗ ΠΡΟΚΑΛΕΙ ΜΟΝΙΜΗ ΑΚΙΝΗΣΙΑ*. Tapi Barnaby terlalu bersemangat untuk memperhatikan detail sekecil itu. Ia hanya melihat aksesori sempurna untuk melengkapi setelan coklat mustardnya yang agak ketat.
+
+Keesokan paginya, dengan percaya diri yang baru ditemukan (dan agak tidak pada tempatnya), Barnaby memakai kacamata hitamnya saat berjalan ke kantor. Matahari pagi bersinar cerah, memantul dari gedung-gedung kaca dengan cara yang biasanya membuat Barnaby menyipitkan mata. Tapi tidak hari ini. Lensa gelap itu meredam silau dengan sempurna. Ia merasa keren, misterius, seperti agen rahasia yang menyamar sebagai petugas arsip rendahan.
+
+Orang pertama yang ia temui adalah Nyonya Periwinkle dari bagian Akuntansi, yang sedang menyiram tanaman palsu di lobi. "Selamat pagi, Barnaby! Kacamata baru? Sangat... mencolok," katanya, matanya menyipit sejenak saat menatap lensa Barnaby. Tiba-tiba, ia berhenti menyiram, tangannya membeku di udara, ekspresi wajahnya campuran antara kebingungan dan ketidaknyamanan ringan. "Oh, leher saya terasa kaku sekali pagi ini," gumamnya, tidak bergerak sedikit pun.
+
+Barnaby, terlalu asyik dengan penampilannya sendiri di pantulan pintu lift, hanya mengangguk. "Mungkin kurang tidur, Nyonya Periwinkle. Atau mungkin... pengaruh bulan?" Ia masuk ke lift, tidak menyadari bahwa Nyonya Periwinkle kini telah menjadi patung permanen yang didedikasikan untuk penyiraman tanaman artifisial.
+
+Di dalam lift, Barnaby bertemu Kevin dari bagian IT. Kevin sedang menggerutu tentang pembaruan perangkat lunak yang gagal. "Pagi, Barnaby. Kacamata... eh... retro." Kevin melirik sekilas ke arah Barnaby. "Aduh!" serunya tiba-tiba. "Leherku! Rasanya seperti ada yang memutarnya terlalu keras." Sebelum Barnaby bisa menjawab, lift berdenting terbuka di lantainya. Saat Barnaby melangkah keluar, ia melihat sekilas Kevin berdiri kaku di sudut lift, jari-jarinya membeku di atas tombol darurat, ekspresi putus asa terpatri di wajahnya. "Aneh," pikir Barnaby. "Mungkin stres kerja."
+
+Fenomena aneh ini terus berlanjut sepanjang pagi. Kolega yang melirik Barnaby akan mengeluh sakit leher mendadak, diikuti oleh kekakuan total. Petugas kebersihan membeku saat mengepel lantai, menciptakan genangan air yang berbahaya. Bahkan manajer Barnaby, Tuan Grumbles, yang terkenal karena kemampuannya bergerak hanya untuk mengambil donat, menjadi patung permanen di tengah-tengah omelannya tentang efisiensi penggunaan klip kertas. Kantor Departemen Keluhan Saluran Air Kota Prapatan perlahan berubah menjadi museum lilin yang sangat spesifik dan agak menyedihkan.
+
+Barnaby, entah bagaimana, tetap tidak sadar. Ia mengaitkan kekakuan massal ini dengan berbagai teori: efek samping vaksin flu musiman yang baru, tren tarian viral aneh yang belum ia ketahui, atau mungkin keracunan makanan dari kantin (lagi). Ia bahkan merasa sedikit bangga. "Lihat," katanya pada Schrödinger saat makan siang (kucing itu, untungnya, cukup pintar untuk tidak melihat langsung ke kacamata), "aku benar-benar jadi pusat perhatian. Semua orang terpaku padaku!"
+
+## Profesor, Ular, dan Penawar Disko
+
+Kekacauan tidak terbatas di kantor. Saat Barnaby berjalan pulang, ia melihat pemandangan serupa di seluruh kota. Pengendara sepeda membeku di tengah kayuhan, anjing membeku saat mengejar ekornya sendiri, seorang politisi membeku di tengah janji kampanye yang muluk (beberapa orang berpendapat ini adalah perbaikan). Kota Prapatan berubah menjadi galeri patung dadakan yang mengerikan. Laporan berita mulai bermunculan, berbicara tentang "Epidemi Kekakuan Misterius" atau "Sindrom Leher Terkunci Massal".
+
+Barulah ketika Barnaby mencoba memesan piza dan operator telepon tiba-tiba terdiam setelah bertanya "Ada yang bisa dibant..." diikuti oleh suara *gedebuk* pelan, kecurigaan mulai merayap di benaknya. Mungkin, hanya mungkin, kacamata hitam ini lebih dari sekadar aksesori *vintage*.
+
+Dalam kepanikan yang samar-samar terorganisir, Barnaby teringat pada Profesor Quentin Quibble, seorang akademisi lokal yang terkenal karena spesialisasinya dalam "Fenomena Absurd yang Mungkin atau Mungkin Tidak Melibatkan Makhluk Mitologis". Profesor Quibble memiliki reputasi sebagai orang yang brilian sekaligus sangat eksentrik, pernah menerbitkan makalah tentang kemungkinan hubungan antara hilangnya kaus kaki di mesin cuci dan portal dimensi alternatif berskala mikro.
+
+Barnaby berhasil menghubungi Profesor Quibble melalui telegraf tua yang untungnya masih berfungsi (Profesor menolak menggunakan teknologi komunikasi "modern" seperti telepon atau email). Setelah penjelasan Barnaby yang agak kacau tentang kacamata, patung, dan sakit leher, Profesor Quibble awalnya menduga ini adalah kasus histeria massa yang dipicu oleh iklan sereal sarapan baru yang sangat agresif. Iklan itu memang menampilkan orang-orang yang "terpaku" pada rasa sereal yang luar biasa.
+
+"Tapi polanya, Barnaby, polanya!" seru Profesor Quibble melalui ketukan telegraf beberapa jam kemudian, setelah ia melakukan "riset lapangan" (yang sebagian besar melibatkan pengamatan patung-patung dari jendela menara gadingnya). "Semua korban membeku setelah melakukan kontak mata dengan *sesuatu*. Dan keluhan sakit leher sebelum membeku... itu mengingatkanku pada deskripsi kuno tentang korban Medusa! Tapi bukan Medusa yang sebenarnya, tentu saja. Mungkin... perangkat keras yang terinspirasi Medusa?"
+
+Profesor Quibble meminta Barnaby memeriksa kacamata itu lagi. Kali ini, Barnaby memperhatikan tulisan Yunani di gagangnya. Dengan bantuan kamus Yunani Kuno-Indonesia daring (yang secara mengejutkan ada), mereka menerjemahkannya: "PERHATIAN: KONTAK VISUAL MENYEBABKAN KETIDAKBERGERAKAN PERMANEN."
+
+"Astaga!" seru Profesor Quibble (melalui telegraf, tentu saja, yang membuat seruannya terdengar agak antiklimaks). "Ini bukan merek desainer! Ini peringatan pengguna! Kita harus menemukan penjualnya!"
+
+Melacak "Serp" dari "Relik Reptilia" ternyata lebih mudah dari yang diperkirakan. Alamat pengirim di kotak sepatu membawa mereka ke sebuah apartemen bobrok di pinggiran kota, di atas toko reptil eksotis yang sudah tutup. Pintu apartemen dihiasi dengan tanda "Awas Ular Berbisa (dan Mungkin Sedikit Sarkastik)".
+
+Pintu dibuka oleh seorang wanita dengan rambut yang... hidup. Bukan dalam arti metaforis. Lusinan ular kecil berwarna hijau zamrud menggeliat dan mendesis pelan di kepalanya, mata manik-manik mereka menatap Barnaby dan Profesor Quibble dengan rasa ingin tahu yang dingin. Wanita itu sendiri tampak bosan dan sedikit kesal, mengenakan daster sutra pudar dan sandal jepit.
+
+"Ya?" tanyanya, salah satu ular di kepalanya menjulurkan lidah ke arah Profesor Quibble.
+
+"Kami... eh... membeli kacamata dari Anda?" kata Barnaby tergagap, berusaha keras untuk tidak menatap langsung ke mata wanita itu (atau rambutnya).
+
+Wanita itu (yang memperkenalkan dirinya sebagai Serpentina, "tapi panggil saja Serp, lebih kekinian") menghela napas panjang. "Oh, yang itu. Maaf soal itu. Ada sedikit kekeliruan di bagian pengiriman. Seharusnya aku mengirim pemutar piringan hitam Bermudaphon edisi terbatas, tapi malah terkirim Kacamata Pembatu 3000. Barang lama, tahu sendiri, gudangku berantakan."
+
+Ternyata, Serpentina adalah Medusa yang asli, bosan dengan keabadian dan kutukannya. Ia mencoba peruntungan di e-commerce, menjual barang-barang antik yang terkumpul selama ribuan tahun. Kacamata itu adalah salah satu prototipe awal perangkat pembatu portabelnya, yang ia anggap gagal karena "terlalu efektif dan membuat pelanggan jadi patung sebelum bisa memberi ulasan bintang lima".
+
+"Jadi," kata Profesor Quibble, mencoba terdengar tenang meskipun seekor ular kecil sedang mencoba mengunyah tepi topinya, "apakah ada penawarnya?"
+
+Serpentina berpikir sejenak, menggaruk dagunya dengan jari bersisik samar. "Hmm, kalau tidak salah ingat, penawar untuk model 3000 itu agak... norak. Kalian harus memutarkan lagu 'Disco Inferno' oleh The Trammps dengan volume penuh melalui Headphone Pembatal Kutukan Mark II ini." Ia menyodorkan sepasang headphone *over-ear* berwarna oranye terang yang tampak sama retro dan berbahayanya dengan kacamata itu.
+
+Dan begitulah, Barnaby Klump, sang kolektor barang retro yang tidak sengaja menjadi malapetaka berjalan, dan Profesor Quentin Quibble, sang ahli fenomena absurd, menghabiskan sisa hari itu berkeliling Kota Prapatan dengan mobil Profesor yang ditenagai uap (lagi-lagi, menolak teknologi modern), memutarkan musik disko yang memekakkan telinga ke arah setiap patung manusia yang mereka temui. Perlahan, dengan erangan dan keluhan tentang sakit leher yang luar biasa, kota itu kembali hidup.
+
+Barnaby tidak pernah memakai kacamata hitam *cat-eye* itu lagi, meskipun ia menyimpannya di kotak pajangan khusus dengan label "Jangan Ditatap Langsung, Efek Samping Meliputi Pembatuan Permanen dan Keinginan Mendadak untuk Menari Disko". Ia mendapat surat peringatan resmi dari Departemen Keluhan Saluran Air karena menyebabkan "gangguan ketertiban umum dalam bentuk pembekuan massal", tetapi setidaknya ia berhasil menghindari rapat evaluasi kinerja. Dan untuk beberapa alasan yang tidak dapat dijelaskan, penjualan musik disko tahun 70-an meroket di Kota Prapatan minggu itu.
+
+---
+**Illustration:** "A bewildered man, Barnaby Klump, wearing oversized 1960s cat-eye sunglasses, stands nervously in the middle of a busy city street. Around him, dozens of people are frozen mid-action like statues: a cyclist halfway through pedaling, a businessman frozen while hailing a cab, a street vendor frozen while handing over a hotdog. The statues have expressions of mild surprise or sudden neck pain. The overall scene is chaotic yet comical, rendered in a slightly quirky, retro cartoon style. Douglas Adams inspired visual absurdity, bright colors but slightly unsettling atmosphere."

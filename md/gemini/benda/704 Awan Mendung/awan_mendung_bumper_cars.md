@@ -1,0 +1,56 @@
+# Gerimis yang Agak Ambisius
+
+## Prolegomena Mengenai Karet dan Ketertiban
+
+Pak Tugiman adalah seorang pria yang percaya pada tiga hal fundamental dalam hidup: kebersihan karet bumper, ketepatan jadwal buka wahana, dan superioritas absolut formulir F-7B/rev.4 mengenai Pelaporan Insiden Senggolan Minor. Arena Bumper Cars "Senggol Ceria" miliknya mungkin tidak akan memenangkan penghargaan desain interior—lantainya adalah mosaik tambalan aspal dan retakan misterius, lampu neon di langit-langit sering berkedip dengan ritme yang tampaknya acak tapi mungkin kode Morse tentang harga suku cadang—namun bumper karet mobil-mobilnya, oh, bumper karetnya adalah subjek kebanggaan yang nyaris fanatik. Setiap pagi, sebelum matahari sempat berpikir untuk menyinari sudut terkumuh kota tempat "Senggol Ceria" bersemayam, Pak Tugiman sudah berada di sana dengan seember air sabun beraroma pinus palsu dan sikat gigi bekas berbulu lembut (khusus untuk lekukan paling sulit), menggosok setiap jengkal karet hingga berkilau seperti janji palsu politisi.
+
+Hari itu dimulai seperti biasa. Artinya, dimulai dengan sedikit kekacauan terorganisir. Mesin tiket mengeluarkan suara seperti kucing tersedak kelereng, salah satu mobil bumper (yang dijuluki "Si Merah Merana") menolak untuk menyala kecuali dibujuk dengan kombinasi pukulan palu karet yang tepat pada dinamonya dan bisikan kata-kata penyemangat, dan seorang bocah berhasil menukar tiketnya dengan permen karet bekas yang ditempel di bawah meja kasir. Rutinitas.
+
+Langit di luar tadinya biru cerah, jenis biru yang membuat orang optimistis tentang hal-hal sepele seperti kemungkinan tidak menginjak kotoran burung atau menemukan tempat parkir yang layak. Namun, sekitar pukul dua siang, sesuatu yang aneh mulai terjadi di atas "Senggol Ceria". Bukan awan mendung biasa yang sekadar lewat sambil membawa janji hujan yang mungkin ditepati atau tidak. Ini adalah gumpalan awan yang tampak terlalu pekat, terlalu kelabu, dan terlalu *diam* tepat di atas arena. Seperti penagih utang yang sabar menunggu di depan pintu, membawa atmosfer yang tidak nyaman dan firasat bahwa sesuatu yang merepotkan akan segera terjadi.
+
+"Aneh," gumam Pak Tugiman sambil menyipitkan mata ke langit, tangannya tanpa sadar mengelus formulir F-7B/rev.4 di sakunya. "Jadwal hujan seharusnya baru minggu depan, itupun hanya gerimis sporadis kategori 'Sedikit Basah Tapi Tidak Perlu Panik'." Ia berkonsultasi dengan aplikasi cuaca di ponselnya yang layarnya sudah retak membentuk pola jaring laba-laba. Aplikasi itu menampilkan ikon matahari tersenyum lebar. Pak Tugiman mendengus. Teknologi.
+
+## Kedatangan Eksentrik dan Ambisi Senggolan
+
+Di tengah ketidakpastian meteorologis itu, dua pelanggan tetap tiba hampir bersamaan, seolah ditarik oleh medan magnet aneh yang sama yang menahan awan kelabu itu. Pertama adalah Basuki, seorang pemuda dengan antusiasme yang berbanding terbalik dengan keterampilan mengemudinya. Basuki memiliki satu tujuan hidup yang mulia: memecahkan rekor senggolan terbanyak dalam satu sesi lima menit di "Senggol Ceria". Rekor saat ini, yang dipegangnya sendiri, adalah 47 senggolan, meskipun 12 di antaranya adalah dengan dinding pembatas dan 3 dengan tiang lampu yang sudah reyot. Hari ini, ia tampak lebih bersemangat dari biasanya, mengenakan kaus bertuliskan "Raja Senggol" (dibuat sendiri dengan spidol permanen) dan sepasang kaus kaki belang yang mencolok—satu berwarna kuning kenari, satu lagi hijau lumut kusam. Detail yang tampaknya tidak penting, seperti kebanyakan hal dalam hidup Basuki.
+
+Yang kedua adalah seorang wanita misterius yang hanya dikenal sebagai Roromendut, atau Roro bagi mereka yang cukup berani (atau cukup tidak peduli) untuk menyingkat namanya. Roro selalu datang sendirian, selalu membayar dengan uang pas, dan selalu membawa payung hitam besar bergagang perak, bahkan di hari terik sekalipun. Penampilannya hari ini tidak berbeda, kecuali tambahan bros berbentuk udang karang perak yang disematkan di kerah blusnya. Bros itu tampak berkilauan samar meskipun cahaya mulai redup oleh awan yang semakin pekat. Ia memilih mobil bumper berwarna biru pucat ("Si Biru Bimbang") dan duduk dengan tenang, payung terlipat rapi di pangkuannya.
+
+Narator cerita ini, yang kebetulan sedang mengamati dari balik tumpukan ban bekas sambil merenungkan makna filosofis dari debu, merasa ada yang tidak beres. Bukan hanya awan. Ada semacam tegangan di udara, seperti listrik statis sebelum badai, atau seperti suasana di ruang rapat ketika semua orang tahu ada donat terakhir tapi tidak ada yang mau mengambilnya duluan.
+
+Pak Tugiman, mengabaikan firasat buruk dan awan yang semakin mengancam, meniup peluitnya dengan keras. "Sesi dimulai! Ingat peraturan nomor 17: Dilarang menyenggol dengan kecepatan di atas 'Agak Kencang Tapi Terkendali'! Formulir F-7B/rev.4 siap sedia bagi pelanggar!"
+
+## Kekacauan Karet dan Kelabu
+
+Awalnya, semua berjalan seperti sesi bumper car pada umumnya: tabrakan-tabrakan kikuk, tawa paksa, dan suara benturan karet yang memuaskan (bagi Pak Tugiman, setidaknya). Basuki langsung tancap gas, membidik mobil apa saja yang bergerak, matanya bersinar dengan semangat kompetitif yang buta. Roro, sebaliknya, hanya mengemudi pelan di pinggir arena, sesekali menyenggol lembut mobil lain seolah sedang meminta maaf karena telah berbagi ruang yang sama.
+
+Namun, kemudian awan itu mulai bertingkah. Gerimis mulai turun, tapi bukan gerimis biasa. Tetesannya terasa aneh, sedikit lengket, dan meninggalkan noda kelabu pucat di mana pun mereka mendarat. Lebih aneh lagi, mobil-mobil bumper mulai menunjukkan perilaku ganjil. "Si Merah Merana" tiba-tiba melaju dengan kecepatan super sonik (dalam skala bumper car, tentu saja), menabrak dinding dengan keras sebelum akhirnya mogok total dengan kepulan asap berbau seperti roti panggang gosong. Mobil lain, "Si Hijau Harapan", malah melambat hingga nyaris berhenti, seolah sedang merenungkan pilihan hidupnya.
+
+Listrik statis di udara semakin terasa. Rambut para pengunjung berdiri tegak, termasuk kumis Pak Tugiman yang biasanya rapi. Percikan api kecil mulai melompat antar bumper karet, menghasilkan suara 'kzzzt' yang mengganggu.
+
+"Ini tidak ada dalam manual!" teriak Pak Tugiman panik, mencoba mencari pasal yang relevan dalam buku panduan operasional "Senggol Ceria" yang setebal batu bata. "Fenomena cuaca abnormal yang mempengaruhi kinerja kinetik kendaraan bemper? Tidak ada! Sama sekali tidak ada!"
+
+Basuki, bukannya takut, malah semakin bersemangat. "Wow! Efek spesial! Ini pasti menambah poin senggolan!" Ia mencoba menyenggol mobil Roro, namun tepat sebelum benturan terjadi, percikan listrik statis yang lebih besar dari biasanya melompat dari mobil Roro ke mobil Basuki. Mobil Basuki berputar tak terkendali sebelum menabrak tumpukan ban bekas (tempat narator tadi bersembunyi, untungnya ia sudah pindah ke balik mesin popcorn).
+
+"Lihat! 48!" seru Basuki bangga dari dalam mobilnya yang kini mengeluarkan suara dengungan aneh. Kaus kaki belangnya tampak sedikit berasap.
+
+Di tengah kekacauan itu, hanya Roro yang tetap tenang. Ia perlahan membuka payung hitamnya, meskipun gerimis sudah mulai agak deras. Bros udang di kerahnya kini bersinar lebih terang, memancarkan cahaya perak lembut. Ia mengarahkan payungnya ke atas, ke arah awan kelabu pekat itu.
+
+## Penjelasan yang Tidak Terlalu Menjelaskan
+
+Tidak ada yang tahu persis apa yang terjadi selanjutnya, sebagian besar karena semua orang terlalu sibuk berteriak, menghindari percikan listrik, atau (dalam kasus Pak Tugiman) mencoba menempelkan formulir F-7B/rev.4 ke awan dengan galah panjang. Narator sendiri pada saat itu sedang terganggu oleh dilema apakah aroma popcorn mentega lebih unggul daripada aroma pinus palsu.
+
+Namun, beberapa pengamat yang kebetulan tidak sedang panik (jumlahnya bisa dihitung dengan jari satu tangan seorang tukang kayu yang ceroboh) melihat payung Roro memancarkan semacam gelombang tak terlihat ke arah awan. Awan itu tampak berdenyut sejenak, mengeluarkan suara geraman rendah seperti mesin cuci kelebihan muatan, lalu perlahan mulai menipis dan bergerak menjauh dari "Senggol Ceria". Gerimis lengket berhenti, listrik statis menghilang, dan mobil-mobil bumper kembali ke tingkat disfungsi normal mereka.
+
+Basuki, yang mobilnya akhirnya berhenti berputar dan mengeluarkan asap, turun dengan sempoyongan. "Rekor! Pasti rekor senggolan teraneh!" serunya, sambil menunjuk kaus kakinya yang kini memiliki lubang kecil hangus di bagian jempol kaki yang berwarna kuning kenari. Anehnya, hanya kaus kaki kuningnya yang rusak, yang hijau lumut tampak baik-baik saja. Mungkin ada hubungannya dengan konduktivitas warna tertentu terhadap listrik statis atmosferik abnormal? Siapa tahu.
+
+Roro melipat kembali payungnya dengan anggun. Bros udangnya kembali menjadi hiasan perak biasa. Ia berjalan ke kasir, membayar untuk sesi berikutnya (rupanya kekacauan tadi belum cukup baginya), dan kembali ke "Si Biru Bimbang".
+
+Pak Tugiman, setelah gagal menempelkan formulirnya ke awan yang sudah pergi, berdiri termangu di tengah arena, memegang galahnya. "Saya... saya rasa perlu ada amandemen pada peraturan nomor 32," gumamnya. "Tentang penggunaan payung di dalam arena saat terjadi anomali cuaca lokal berskala mikro yang melibatkan properti elektrostatik tak terduga." Ia melihat ke arah Roro, lalu ke arah bros udangnya. "Dan mungkin... peraturan baru tentang aksesori berbentuk krustasea."
+
+Hari itu berakhir seperti biasa di "Senggol Ceria", yang berarti berakhir dengan kebingungan ringan dan bau samar roti panggang gosong. Awan aneh itu tidak pernah kembali, meskipun selama beberapa minggu setelahnya, setiap kali ada awan kelabu muncul di kejauhan, Pak Tugiman akan secara refleks mencengkeram setumpuk formulir F-7B/rev.4 dan melirik curiga pada siapa saja yang membawa payung atau memakai perhiasan berbentuk makanan laut. Basuki terus mencoba memecahkan rekornya, seringkali mengklaim bahwa senggolan yang dihasilkan oleh "gangguan atmosferik" seharusnya dihitung ganda. Dan Roro? Ia tetap datang, tetap tenang, dengan payung dan bros udangnya, sebuah misteri kecil yang berjalan di tengah keriuhan karet dan kekacauan terorganisir.
+
+Narator? Ia akhirnya memutuskan bahwa aroma popcorn mentega memang lebih superior, sebuah kesimpulan yang, dalam skema besar hal-hal aneh yang terjadi hari itu, terasa sangat memuaskan dan normal.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a rundown bumper car arena called 'Senggol Ceria'. Strange, thick grey clouds hover directly overhead, dripping sticky grey rain and emitting small purple static electricity sparks onto the clashing bumper cars below. In the center, a man (Pak Tugiman) with a frantic expression and a neat mustache tries to reach the clouds with a long pole attached to a form. Another young man (Basuki) wearing mismatched socks (one yellow, one green) is in a smoking bumper car that has crashed into a pile of tires, looking triumphant. Amidst the chaos, a mysterious woman (Roro) stands calmly in her slow-moving bumper car, holding a large black umbrella open towards the clouds, a silver shrimp-shaped brooch on her collar faintly glowing. The overall style should be whimsical, slightly gritty, and reminiscent of quirky comic book art."

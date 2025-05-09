@@ -1,0 +1,90 @@
+# Petualangan Piksel Murah Meriah Pak Broto
+
+Pak Broto Waskito adalah seorang pria yang hidup untuk satu tujuan mulia: menemukan penawaran perjalanan termurah di alam semesta, atau setidaknya di Kota Pixelindo dan sekitarnya. Baginya, diskon 90% adalah pemborosan; ia mencari diskon 99,9% atau lebih baik lagi, gratis dengan syarat harus membawa sendiri kursi pesawatnya. Obsesinya ini membuatnya menjadi legenda lokal, meskipun lebih sering jadi bahan tertawaan di grup WhatsApp kompleks perumahan. Ia menghabiskan hari-harinya menjelajahi situs web perjalanan obskur, membandingkan harga tiket kereta api ekonomi dengan tiket jalan kaki estafet, dan berlangganan buletin dari maskapai yang bahkan pendirinya sendiri sudah lupa kalau pernah ada. Suatu hari, di pasar loak barang elektronik bekas yang berdebu, ia menemukan sebuah CD-ROM game tua berjudul "SimKota 98: Edisi Hemat Banget" dengan harga lima ratus perak. Di dalam kotaknya, terselip sebuah brosur usang untuk maskapai "Angkasa Murah Abadi", menampilkan gambar pesawat yang anehnya terlihat... kotak-kotak dan sedikit transparan di bagian sayap. Brosur itu menjanjikan penerbangan ke mana saja seharga sebungkus kerupuk udang. Pak Broto menyimpan brosur itu, menganggapnya sebagai artefak humor dari masa lalu yang penuh harapan palsu.
+
+## Bab Satu: Ketika Kode Berbicara Bahasa Diskon
+
+Malam harinya, didorong oleh rasa penasaran dan kebosanan tingkat akut, Pak Broto memasang "SimKota 98" di komputer pentium II warisan kakek buyutnya. Game itu sederhana, grafisnya membuat mata sedikit pedih, dan musiknya terdengar seperti sekumpulan bel pintu yang sedang bertengkar. Ia mulai membangun kota virtualnya, tentu saja dengan fokus utama pada efisiensi anggaran. Pajak setinggi langit, layanan publik seminimal mungkin, dan taman kota diganti dengan lapangan parkir berbayar. Saat mencoba membangun jaringan transportasi termurah—sebuah jalur trem yang ditenagai oleh hamster berlari di roda—game tersebut tiba-tiba *crash*. Layar berkedip-kedip menampilkan kode-kode aneh berwarna hijau neon, lalu komputernya mati total.
+
+Pak Broto menghela napas kecewa. Lima ratus perak terbuang sia-sia. Namun, keesokan paginya, sesuatu yang aneh terjadi. Saat memeriksa kotak surat—yang biasanya hanya berisi tagihan dan pamflet pijat refleksi—ia menemukan sebuah tiket bus. Bukan tiket biasa, tapi tiket dari perusahaan "Transportasi Umum Render Cepat" menuju kota tetangga, Kota Segitiga. Harganya? Satu koin seratus rupiah, yang entah bagaimana sudah tertempel di tiket itu. Pengirimnya tidak jelas, hanya ada logo kecil mirip ikon *loading* di pojok tiket. Awalnya ia curiga ini semacam penipuan baru yang canggih, atau mungkin kerjaan iseng anak tetangga. Tapi rasa penasarannya, ditambah harga yang tak masuk akal murahnya, mengalahkan logikanya. Lagipula, kapan lagi bisa ke Kota Segitiga cuma dengan seratus perak? Ongkos ojek ke terminal saja sudah lima ribu.
+
+Ia memutuskan untuk mencobanya. Terminal bus yang ditunjuk di tiket adalah sebuah halte tua di pinggir jalan yang biasanya hanya digunakan oleh kucing liar untuk berteduh. Anehnya, tepat pada jam yang tertera, sebuah bus berwarna biru pucat dengan jendela yang tampak seperti *placeholder* abu-abu berhenti di depannya. Sopirnya memakai kacamata hitam tebal dan seragam yang terlalu kaku, hampir seperti tekstur yang belum selesai di-render.
+
+"Tiket?" tanya sopir itu dengan suara monoton yang datar, tanpa menoleh.
+
+Pak Broto menyerahkan tiket koin seratus peraknya. Sopir itu mengambilnya, lalu tanpa ekspresi memasukkannya ke dalam slot aneh di dasbor yang mengeluarkan bunyi "ching!" persis seperti di game arcade.
+
+Perjalanan itu sendiri adalah pengalaman surealis. Pemandangan di luar jendela tampak berulang setiap lima belas menit sekali: sawah yang sama, rumah dengan desain identik, pohon kelapa yang melambai dengan gerakan kaku. Beberapa penumpang lain duduk diam membisu, tatapan mereka kosong, seolah-olah mereka adalah *Non-Playable Characters* (NPC) yang lupa diberi dialog. Sesekali, bus akan sedikit 'tersendat', seperti mengalami *lag*, sebelum melaju normal kembali. Saya, sebagai narator yang kebetulan duduk di bangku belakang sambil mencatat kejadian ini untuk riset pribadi tentang fenomena harga murah, merasa ini adalah perjalanan bus ekonomi yang cukup standar. Mungkin sedikit lebih... efisien dalam penggunaan aset visual pemandangan, tapi siapa yang bisa mengeluh dengan harga seratus perak? Pak Broto sendiri tampak puas, sibuk mencatat rute dan potensi penghematan di buku catatannya.
+
+## Bab Dua: Agen Perjalanan Anti-Digital dan Glitch yang Menjanjikan
+
+Sekembalinya dari Kota Segitiga (yang ternyata benar-benar hanya berbentuk segitiga jika dilihat dari udara, menurut brosur wisata gratis yang didapatnya di sana), Pak Broto bertekad mereplikasi fenomena aneh ini. Ia mencoba memainkan "SimKota 98" lagi, sengaja membuat game itu *crash* dengan berbagai cara: membangun gedung terlalu tinggi, menciptakan kemacetan lalu lintas abadi, bahkan mencoba memelihara dinosaurus di pusat kota (opsi terakhir ini tidak tersedia, tapi ia mencobanya dengan mengetik *cheat code* yang salah). Hasilnya nihil, kecuali komputernya jadi semakin sering mengeluarkan bunyi *beep* aneh.
+
+Merasa buntu, ia memutuskan mencari bantuan profesional. Bukan ahli reparasi komputer, tapi ahli perjalanan. Ia teringat sebuah agen perjalanan kecil di ruko ujung jalan bernama "Leni Wisata: Spesialis Liburan Bebas Gangguan Digital". Pemiliknya, Bu Leni Susanti, terkenal agak eksentrik. Ia membenci teknologi modern dan menawarkan paket "detoks digital" di mana kliennya dikunci di vila tanpa sinyal, tanpa WiFi, dan hanya dibekali buku teka-teki silang serta pemutar kaset berisi lagu-lagu nostalgia tahun 80-an.
+
+Pak Broto masuk ke kantor Bu Leni yang dipenuhi poster-poster destinasi wisata bergambar tangan dan rak-rak brosur cetak tebal. Udara berbau kertas tua dan sedikit kapur barus. Bu Leni, seorang wanita paruh baya dengan kacamata berbingkai tebal dan sanggul ketat, sedang mengetik di mesin tik manual dengan khidmat.
+
+"Selamat siang, Bu Leni," sapa Pak Broto, meletakkan CD "SimKota 98" dan tiket bus seratus peraknya di meja. "Saya perlu bantuan merencanakan perjalanan... yang sangat, sangat murah. Mungkin melibatkan sedikit anomali digital?"
+
+Bu Leni mengangkat alisnya, menatap CD dan tiket itu dengan curiga. "Anomali digital? Pak Broto, saya ini menjual ketenangan, bukan kerusakan sistem. Kalau mau murah, coba saja jalan kaki sambil bawa tenda."
+
+Pak Broto pantang menyerah. Ia menceritakan pengalamannya dengan bus "Render Cepat" dan keyakinannya bahwa game tua itu adalah kunci menuju dunia pariwisata ultra-hemat. Awalnya Bu Leni menganggap Pak Broto sudah terlalu banyak menghirup asap knalpot diskon. Namun, ketika Pak Broto mengeluarkan brosur maskapai "Angkasa Murah Abadi" yang ditemukannya di kotak game, ekspresi Bu Leni berubah.
+
+"Brosur ini..." gumamnya, memegangnya dengan hati-hati. "Saya ingat ini. Dulu sekali, ada rumor tentang maskapai aneh yang muncul dan hilang begitu saja. Tiketnya murah tidak masuk akal, tapi pesawatnya... yah, katanya agak tembus pandang." Ia menatap Pak Broto dengan pandangan baru. "Jangan-jangan... game ini membuka semacam... *bug* di realitas?"
+
+Konsep itu terdengar gila, bahkan untuk standar Kota Pixelindo yang warganya sudah terbiasa dengan hal-hal ganjil seperti hujan permen atau patung selamat datang yang bisa diajak bicara (meski jawabannya selalu "Selamat datang di Kota Pixelindo"). Bu Leni, meskipun anti-teknologi, memiliki rasa penasaran yang besar terhadap hal-hal aneh. Ia setuju untuk membantu Pak Broto, bukan karena percaya seratus persen, tapi lebih karena bosan menjual paket detoks digital ke orang-orang yang lima menit kemudian sudah panik mencari sinyal.
+
+Mereka kembali ke rumah Pak Broto. Setelah beberapa jam mencoba berbagai kombinasi aksi aneh di "SimKota 98"—termasuk mencoba membayar pajak kota dengan mata uang virtual dari game lain dan membangun bandara di atas danau—akhirnya layar berkedip lagi. Kali ini, bukan tiket bus yang muncul di dunia nyata, melainkan dua tiket pesawat dari maskapai "Semoga Sampai Airlines" tercetak rapi di atas kertas printer Pak Broto. Tujuannya: Pulau Tropika Maya. Harganya: Gratis, dengan syarat membawa pelampung sendiri dan menandatangani surat pernyataan bahwa maskapai tidak bertanggung jawab atas 'anomali visual atau kehilangan tekstur selama penerbangan'.
+
+## Bab Tiga: Terbang dengan Kardus dan Menginap di JPEG
+
+Bandara yang tertera di tiket "Semoga Sampai Airlines" bukanlah bandara utama Kota Pixelindo. Lokasinya berada di sebuah lapangan terbang tua yang sudah lama ditinggalkan, diapit oleh gudang-gudang kosong dan warung kopi yang pelanggannya hanya beberapa sopir truk yang tampak sama lelahnya dengan truk mereka. Alih-alih terminal megah, yang ada hanyalah sebuah tenda terpal besar dengan tulisan "Gerbang Keberangkatan Internasional (Sementara)" ditulis tangan di atas kardus.
+
+Pesawatnya... yah, itu adalah sebuah pemandangan. Bentuknya menyerupai Boeing 737 jika dirakit oleh anak SD menggunakan kardus bekas, selotip coklat, dan beberapa bagian yang jelas-jelas diprint di kertas A4 lalu ditempelkan. Mesinnya mengeluarkan suara mirip penyedot debu yang sedang sekarat. Seorang pria berwajah datar dengan seragam pilot yang sedikit penyok menyambut mereka di pintu masuk (yang lebih mirip pintu lemari). "Selamat datang di Semoga Sampai Airlines. Mohon siapkan pelampung Anda dan abaikan suara-suara aneh dari sayap kiri," katanya tanpa ekspresi.
+
+Bu Leni tampak pucat pasi. "Broto, ini gila! Kita bisa mati konyol!"
+Pak Broto justru berbinar. "Gratis, Bu Leni! Gratis! Lagipula, lihat interiornya, cukup luas kan?" Ia menunjuk ke dalam kabin yang dindingnya dilapisi kertas bergambar jendela pesawat, dan kursinya adalah kursi plastik taman yang diikat seadanya ke lantai.
+
+Penerbangan itu adalah mimpi buruk bagi Bu Leni dan petualangan hemat bagi Pak Broto. Pesawat bergetar hebat saat lepas landas. Pramugarinya adalah seorang wanita dengan gerakan patah-patah yang hanya bisa mengucapkan tiga frasa: "Minuman?", "Makanan?", dan "Harap kencangkan sabuk pengaman Anda, terjadi sedikit turbulensi tekstur." Makanan yang disajikan adalah sebuah objek berbentuk sandwich segitiga dengan warna solid dan tekstur yang tampak seperti resolusi rendah. Pak Broto memakannya dengan lahap ("Lumayan, protein geometris," komentarnya), sementara Bu Leni hanya bisa meminum air mineral kemasan yang ia bawa sendiri. Di luar jendela (yang asli, bukan yang tempelan kertas), awan terkadang terlihat berbentuk kubus sempurna atau menghilang tiba-tiba, digantikan oleh layar biru bertuliskan "Error 404: Sky Not Found".
+
+Sesampainya di Pulau Tropika Maya (yang landasan pacunya terbuat dari pasir pantai yang dipadatkan), mereka dijemput oleh taksi yang lebih mirip mobil golf dimodifikasi dengan mesin pemotong rumput. Tujuan mereka: "Hotel JPEG Impian". Sesuai namanya, hotel itu dari luar tampak megah dan mewah dalam sebuah gambar JPEG berkualitas tinggi yang diproyeksikan ke layar raksasa. Resepsionisnya adalah sebuah *pop-up window* di layar tablet yang meminta mereka memasukkan nama dan mengklik tombol "Check-in".
+
+Kamar mereka? Sebuah ruangan kosong bercat putih. Di salah satu dinding, terproyeksi gambar interior kamar hotel mewah: tempat tidur empuk, jendela menghadap pantai, bahkan lukisan abstrak di dinding. "Fasilitas lengkap, Bu Leni! Ada pemandangan laut!" seru Pak Broto riang. Tempat tidurnya sendiri adalah kasur lipat tipis di lantai. Bu Leni hanya bisa duduk di kasur lipat itu, memijat pelipisnya. "Setidaknya tidak ada WiFi," gumamnya getir.
+
+Mereka bertemu beberapa 'turis glitch' lainnya di lobi (yang juga proyeksi). Ada pasangan dari Jerman yang mengeluh karena air terjun yang mereka kunjungi hanya memutar *looping* animasi air jatuh selama lima detik. Ada seorang backpacker asal Australia yang kehilangan separuh tekstur lengannya setelah mencoba berselancar di ombak yang terbuat dari poligon kasar. Semuanya sepakat: perjalanan ini murah, tapi anehnya minta ampun.
+
+## Bab Empat: Dikejar Agen Debug dan Pulau Legendaris
+
+Petualangan murah Pak Broto dan Bu Leni mulai menarik perhatian pihak yang tidak diinginkan. Saat sedang menikmati 'makan malam' berupa proyeksi gambar sepiring nasi goreng di 'restoran' hotel, mereka didatangi dua orang berpakaian serba hitam, lengkap dengan kacamata hitam dan *earpiece*. Wajah mereka tanpa ekspresi, gerakannya efisien dan sedikit mekanis.
+
+"Pak Broto Waskito? Bu Leni Susanti? Anda terdeteksi mengeksploitasi anomali realitas tingkat rendah. Ikut kami untuk proses *debugging*," kata salah satu pria itu dengan suara datar. Mereka adalah Agen Debug, unit khusus yang bertugas menambal kebocoran antara dunia digital dan fisik yang disebabkan oleh glitch seperti yang ditemukan Pak Broto.
+
+Tentu saja, Pak Broto dan Bu Leni tidak mau 'di-debug'. Mereka kabur! Terjadilah adegan kejar-kejaran paling absurd di Pulau Tropika Maya. Mereka berlari melewati pantai yang pasirnya terkadang berubah menjadi kode biner, dikejar Agen Debug yang bisa melakukan *teleport* jarak pendek (tapi seringkali berakhir menabrak pohon palem karena *lag*). Mereka mencoba bersembunyi di balik proyeksi batu besar, hanya untuk ditemukan karena bayangan mereka tidak ikut terproyeksi. Akhirnya, mereka berhasil lolos dengan menumpang perahu nelayan lokal yang dayungnya terbuat dari *joystick* bekas.
+
+Kembali di Kota Pixelindo, Pak Broto merasa petualangannya belum selesai. Ia teringat brosur "Angkasa Murah Abadi" yang masih disimpannya. Di bagian paling bawah brosur itu, dengan cetakan sangat kecil dan sedikit berpiksel, tertulis destinasi legendaris: "Pulau Diskon Seribu Rupiah - Penerbangan Eksklusif Sekali Seumur Hidup". Ini pasti puncak dari segala glitch perjalanan murah!
+
+Dengan bantuan Bu Leni (yang sekarang sudah agak pasrah, bahkan mulai menikmati sensasi absurditas ini), mereka mencoba memicu glitch pamungkas. Mereka memasukkan data dari brosur itu ke dalam "SimKota 98"—memindai gambar pesawat kotak-kotak itu, mengetik nama maskapai dan tujuan legendaris—lalu sengaja membuat simulasi bandara mereka bangkrut total. Komputer Pak Broto mengeluarkan suara dengungan keras, layarnya berubah menjadi pola kotak-kotak hitam putih seperti papan catur kosmik, lalu mati lagi.
+
+Namun kali ini, bukan tiket yang muncul. Di halaman belakang rumah Pak Broto, tiba-tiba saja muncul sebuah... portal? Bukan portal canggih bercahaya seperti di film fiksi ilmiah, tapi lebih mirip robekan pada kain realitas yang menampilkan gambar statis pantai berpasir putih dengan ombak biru jernih. Di atas robekan itu ada papan kayu bertuliskan: "Selamat Datang di Pulau Diskon Seribu Rupiah. Tarif Masuk: Seribu Rupiah Pas."
+
+Pak Broto, dengan mata berbinar penuh kemenangan, mengeluarkan koin seribu rupiah terakhir dari dompetnya dan melemparkannya ke dalam portal. Portal itu beriak sejenak. Ia dan Bu Leni saling pandang, lalu melangkah masuk.
+
+## Bab Lima: Kenyataan Sepetak Piksel
+
+Apa yang mereka temukan di balik portal bukanlah pulau tropis impian. Mereka mendarat di sebuah ruangan kecil, gelap, dan berbau debu elektronik. Di tengah ruangan itu ada sebuah mesin game arcade tua yang layarnya menyala redup. Di layar itu, tampak sebuah gambar statis: satu titik putih kecil di tengah lautan biru digital. Di bawahnya ada tulisan berkedip: "Anda Telah Mencapai Pulau Diskon Seribu Rupiah. Nikmati Pemandangan Piksel Tunggal Ini."
+
+Itu saja. Pulau legendaris itu hanyalah satu piksel putih di layar game arcade usang.
+
+Pak Broto terdiam. Bu Leni menatap layar, lalu menatap Pak Broto, lalu tertawa terbahak-bahak. Bukan tawa mengejek, tapi tawa lega karena absurditas ini akhirnya mencapai puncaknya.
+
+"Jadi... ini?" tanya Pak Broto, masih sedikit syok.
+"Sepertinya begitu, Pak Broto," kata Bu Leni, menyeka air mata tawanya. "Perjalanan termurah ke destinasi paling minimalis di dunia."
+
+Pak Broto memandang piksel putih itu lama. Lalu ia tersenyum. "Yah," katanya akhirnya, "Setidaknya pemandangannya konsisten. Dan tidak ada biaya tambahan untuk *upgrade* kamar."
+
+Mereka keluar dari ruangan arcade itu (yang ternyata adalah gudang belakang sebuah rental video game yang sudah tutup), kembali ke dunia nyata Kota Pixelindo yang normalnya saja sudah cukup aneh. Petualangan glitch mereka berakhir di depan sebuah piksel.
+
+Namun, ini bukanlah akhir dari segalanya. Pak Broto, terinspirasi oleh pengalamannya, membuka jasa konsultasi "Wisata Glitch Hemat". Ia tidak menjanjikan kenyamanan, hanya harga yang tidak masuk akal dan pengalaman yang tak terlupakan (atau mudah dilupakan karena *bug* memori). Bu Leni, secara mengejutkan, mulai menawarkan paket "Detoks Digital Ekstrem" yang melibatkan penerbangan dengan "Semoga Sampai Airlines" dan menginap di "Hotel JPEG Impian", mengklaim bahwa pengalaman itu akan membuat kliennya menghargai kembali koneksi internet yang stabil. Narator ini? Saya masih mencoba memahami apakah perjalanan bus seratus perak itu benar-benar terjadi atau hanya halusinasi akibat terlalu banyak minum kopi saset murah. Tapi satu hal yang pasti, di Kota Pixelindo, batas antara game, realitas, dan diskon besar-besaran memang sangat tipis dan kadang-kadang sedikit berpiksel.
+
+---
+**Illustration:** "A slightly dilapidated Indonesian man (Pak Broto) with glasses and an excited expression, standing next to a skeptical middle-aged Indonesian woman (Bu Leni) wearing thick glasses and a tight bun. They are boarding an airplane clearly made of cardboard boxes held together with brown duct tape, labeled 'Semoga Sampai Airlines'. One wing looks slightly transparent and glitchy. The pilot at the door has a low-resolution, pixelated face and a stiff uniform. In the background, the airport terminal is just a large tarp tent with 'Gerbang Keberangkatan Internasional (Sementara)' handwritten on a cardboard sign. The overall style is bright but absurdly detailed."

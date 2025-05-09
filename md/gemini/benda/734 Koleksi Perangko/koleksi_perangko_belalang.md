@@ -1,0 +1,124 @@
+# Saga Serangga di Atas Kertas Bergambar
+
+Agam Prasetiawan adalah seorang pria yang hidupnya diatur oleh presisi mikroskopis dan aroma samar lem kertas tua. Dunianya, yang sebagian besar terbatas pada ruang kerjanya yang steril dan Klub Filateli "Perekat Abadi" setiap Selasa ketiga, berputar di sekitar kotak-kotak kecil bergambar yang oleh orang awam disebut perangko. Bagi Agam, itu bukan sekadar perangko; itu adalah portal menuju sejarah, geografi, dan yang terpenting, keteraturan absolut. Setiap perangko memiliki tempatnya, diklasifikasikan dengan sistem tiga lapis yang melibatkan kode warna, urutan kronologis terbalik berdasarkan gerhana matahari parsial terdekat, dan tingkat kelengkengan sudut perforasi. Sistem ini, yang ia banggakan sebagai "Metode Prasetiawan Unggul," begitu rumit sehingga hanya Agam sendiri yang memahaminya, dan sejujurnya, ia lebih menyukainya begitu.
+
+Rutinitas paginya sama tak tergoyahkannya seperti jadwal kereta api Swiss (sebelum insiden keju fondue tahun '87 yang terkenal itu, tentu saja). Pukul 6:07, teh Earl Grey tanpa gula. Pukul 6:15, inspeksi koleksi dengan kaca pembesar bermerek "OptiPresisi 5000" (yang lensanya sebenarnya terbuat dari dasar botol soda bekas yang dipoles dengan sangat hati-hati). Pukul 7:00 tepat, pemolesan pinset filateli peraknya dengan kain mikrofiber yang dicuci hanya saat bulan purnama. Ketidaksempurnaan, ketidakteraturan, atau kejutan adalah konsep-konsep yang ia anggap sebagai serangan pribadi terhadap tatanan alam semesta versinya.
+
+Alam semesta, bagaimanapun, memiliki selera humor yang agak kejam dan seringkali melibatkan serangga.
+
+## Invasi Kecil yang Mengganggu Tatanan
+
+Semua dimulai pada suatu Selasa pagi yang cerah dan biasa-biasa saja, setidaknya menurut standar Agam. Matahari bersinar dengan sudut yang dapat diterima, tehnya memiliki suhu yang tepat (68.7 derajat Celcius, diverifikasi dengan termometer digital yang juga ia gunakan untuk mengukur suhu lem perangko), dan tidak ada laporan tentang perangko palsu yang beredar di buletin filateli terbaru. Agam sedang mengagumi salah satu permata mahkotanya, sebuah perangko langka dari Republik Pisangkipas tahun 1923 yang menampilkan potret Jenderal Agung Bombasto III sedang bergulat dengan tapir yang tampak sangat bosan. Perangko ini bukan hanya langka, tapi juga memiliki cacat cetak unik di mana kumis sang Jenderal terlihat seperti mencoba melarikan diri dari wajahnya.
+
+Tiba-tiba, sebuah bayangan hijau kecil melesat melintasi bidang pandangnya dan mendarat tepat di atas kumis Jenderal yang panik itu. Seekor belalang. Bukan belalang besar yang mengesankan, tetapi jenis kecil, hijau, dan tampak biasa saja yang seharusnya berada di luar, mengunyah sesuatu yang kurang berharga secara filatelis, seperti, katakanlah, rumput.
+
+"Husy!" desis Agam, melambaikan tangannya dengan gerakan yang lebih mirip sedang mencoba menepis debu tak kasat mata daripada mengusir serangga.
+
+Belalang itu, tampaknya tidak terkesan dengan otoritas filateli Agam, hanya menggerakkan antenanya seolah sedang mempertimbangkan pilihan. Mungkin ia sedang mengagumi kualitas cetak perangko tersebut, atau mungkin ia hanya bingung mengapa ada gambar pria berkumis aneh sedang berkelahi dengan hewan pengerat besar di secarik kertas kecil.
+
+Dengan dengusan kesal, Agam mengambil pinset filateli peraknya – bukan untuk menjepit perangko, tetapi untuk mendorong penyusup hijau itu dengan lembut namun tegas. Belalang itu melompat, mendarat di tumpukan katalog lelang terbaru, dan kemudian, dengan lompatan kedua yang kurang anggun, menghilang ke balik lemari arsip mahoni tempat Agam menyimpan perangko-perangko cadangannya (yang diklasifikasikan berdasarkan tingkat kelembaban relatif hari penerbitannya).
+
+Agam menghela napas lega, meskipun sedikit gemetar. Keteraturan telah dipulihkan, meskipun ternoda oleh jejak kaki serangga mikroskopis yang mungkin ditinggalkan di atas kertas berusia hampir seabad. Ia menghabiskan sepuluh menit berikutnya membersihkan area tersebut dengan kapas beralkohol dan memeriksa perangko Jenderal Bombasto di bawah OptiPresisi 5000 untuk memastikan tidak ada kerusakan struktural pada serat kertas atau, lebih buruk lagi, residu serangga.
+
+Namun, ini hanyalah awal. Keesokan harinya, ia menemukan dua belalang sedang berdebat sengit (setidaknya begitulah interpretasi Agam terhadap gerakan antena mereka yang cepat) di atas album yang berisi koleksi lengkap perangko bertema "Jamur Bercahaya dari Antartika". Hari berikutnya, seekor belalang ditemukan tertidur pulas di dalam wadah lem perangko Arabika Spesialnya, tampak sangat puas.
+
+Ini bukan lagi gangguan acak; ini terasa seperti... terencana. Terorganisir. Seolah-olah belalang-belalang ini memiliki agenda. Agenda yang, entah bagaimana, melibatkan koleksi perangkonya yang berharga. Kegelisahan mulai merayap di benak Agam, perasaan tidak nyaman yang sama seperti ketika ia menyadari telah salah menempatkan Perangko Kesultanan Awan Menggantung edisi terbatas tahun 1888 di bagian "Fauna Air Tawar" alih-alih "Fenomena Meteorologi yang Meragukan".
+
+Ada satu perangko khususnya yang membuat Agam berkeringat dingin setiap kali memikirkannya dalam konteks invasi hijau ini: "Perangko Ratu Kumbang Malam Emas" dari Kerajaan Lampion Padam. Perangko ini sangat langka, dicetak hanya tiga lembar sebelum plat cetaknya secara misterius meleleh menjadi genangan logam cair yang kemudian dijual sebagai seni instalasi modern. Legenda filateli (atau setidaknya gosip di Klub Perekat Abadi) mengatakan perangko itu membawa semacam kutukan ringan – bukan kutukan kematian atau kehancuran finansial, tetapi lebih ke kutukan ketidaknyamanan kronis, seperti kaus kaki yang selalu melorot atau teh yang selalu sedikit terlalu dingin. Agam menyimpannya di brankas mini terpisah, dibungkus sutra anti-asam, dan hanya melihatnya saat gerhana bulan total untuk 'menenangkan energinya'. Jika belalang-belalang ini mengincar sesuatu, Agam merasa ngeri membayangkan mereka tertarik pada kilauan emas samar dari Ratu Kumbang Malam itu. Detail kecil ini, ketakutannya yang spesifik pada perangko ini, mulai menggeliat di benaknya seperti cacing tanah setelah hujan deras.
+
+## Konsultasi dengan Ahli yang Dipertanyakan
+
+Upaya Agam untuk mengusir belalang-belalang itu menjadi semakin putus asa dan, sejujurnya, semakin konyol. Ia mencoba semprotan serangga aroma lavender ("Untuk suasana menenangkan," klaim labelnya), tetapi belalang-belalang itu tampaknya menganggapnya sebagai penyegar udara yang menyenangkan. Ia memasang perangkap lengket, tetapi hanya berhasil menangkap beberapa perangko duplikat yang tertiup angin dari mejanya. Ia bahkan mencoba memutar rekaman suara burung pemakan serangga dengan volume tinggi, yang hanya mengakibatkan keluhan dari Nyonya Hapsari di sebelah, yang burung beo peliharaannya, Pak Kiko, mulai meniru suara elang botak dengan aksen Jawa yang kental.
+
+Dalam keputusasaannya, Agam teringat pada sebuah nama yang pernah disebutkan dengan nada campuran antara kagum dan ngeri di pertemuan Klub Perekat Abadi: Profesor Emeritus Doktor Ignatius Blencong. Profesor Blencong adalah seorang entomolog – atau setidaknya, ia *mengklaim* sebagai entomolog. Spesialisasinya, menurut rumor, adalah "Perilaku Sosial Serangga dalam Konteks Filateli Komparatif". Kedengarannya cukup spesifik untuk situasi Agam, meskipun juga cukup absurd untuk membuatnya ragu.
+
+Kantor Profesor Blencong terletak di bagian kota yang tampaknya dilupakan oleh para perencana tata ruang dan tukang pos. Bangunannya terjepit di antara toko reparasi mesin tik kuno dan sebuah restoran yang mengkhususkan diri pada "Masakan Fusi Mongolia-Finlandia". Pintu masuknya diapit oleh dua pot tanaman kaktus yang tampak curiga, seolah-olah mereka adalah penjaga keamanan yang berduri.
+
+Profesor Blencong sendiri adalah perwujudan kekacauan yang terpelajar. Rambut putihnya berdiri ke segala arah, seolah-olah baru saja memasukkan jarinya ke stopkontak sambil memikirkan paradoks Schrödinger. Ia mengenakan jas lab yang pernah berwarna putih tetapi sekarang dihiasi dengan noda-noda berbagai warna dan asal-usul yang meragukan. Kacamata tebal bertengger di hidungnya, satu lensa sedikit retak, memberikan kesan bahwa ia melihat dunia melalui prisma kaleidoskopik.
+
+"Ah, Tuan Prasetiawan!" sambut Profesor Blencong dengan antusiasme yang agak mengkhawatirkan, menjabat tangan Agam dengan cengkeraman yang mengejutkan kuatnya. "Saya sudah mendengar tentang... *situasi* Anda. Sungguh fenomena yang menarik! Belalang menunjukkan ketertarikan filatelis! Ini bisa merevolusi pemahaman kita tentang kognisi Orthoptera!"
+
+Agam, yang hanya ingin belalang-belalang itu pergi agar ia bisa kembali mengklasifikasikan perangko bertema mercusuar Baltiknya, merasa sedikit kewalahan. "Profesor, saya hanya ingin mereka pergi. Mereka mengganggu koleksi saya. Mereka... mereka *berbaris* di atas katalog saya kemarin pagi."
+
+Mata Profesor Blencong berbinar di balik kacamata retaknya. "Berbaris? Formasi apa? Linear? Chevron? Mungkin formasi spiral Fibonacci terbalik? Ini penting, Tuan Prasetiawan! Detail adalah segalanya dalam sains... dan dalam pengumpulan perangko, saya kira."
+
+Agam mencoba mengingat. "Yah... lebih seperti... coretan acak? Tapi terlihat disengaja."
+
+"Ah, coretan acak yang disengaja!" seru Profesor Blencong, mencatat sesuatu dengan panik di buku catatan yang sampulnya terbuat dari kulit (Agam berharap itu bukan kulit serangga). "Ini mengindikasikan tingkat organisasi pra-simbolik! Mungkin mereka mencoba berkomunikasi! Apakah Anda memperhatikan pola preferensi? Perangko mana yang paling sering mereka kunjungi?"
+
+Agam ragu-ragu. Ia tidak ingin menyebutkan Ratu Kumbang Malam Emas. Itu terasa seperti mengundang masalah. "Yah... mereka tampaknya menyukai perangko dengan warna-warna cerah. Dan yang agak tua."
+
+Profesor Blencong mengangguk-angguk penuh semangat. "Tentu saja! Estetika klasik! Mereka mungkin adalah reinkarnasi dari kolektor perangko era Victoria! Atau mungkin," ia merendahkan suaranya menjadi bisikan konspiratif, "mereka adalah agen dari dimensi lain yang menggunakan perangko sebagai portal antar-realitas, dan mereka tertarik pada residu energi temporal dari kertas tua!"
+
+Agam mulai curiga bahwa berkonsultasi dengan Profesor Blencong mungkin bukan ide terbaiknya. Narator, yang diam-diam mengamati dari sudut pandang kosmik yang nyaman, hanya bisa terkekeh melihat keputusasaan Agam yang semakin dalam dan teori Blencong yang semakin liar. Jelas sekali bahwa Profesor lebih tertarik pada keanehan situasi daripada solusi praktis, sebuah contoh klasik dari akademisi yang kehilangan kontak dengan realitas (atau setidaknya, realitas yang dipahami oleh orang-orang yang tidak percaya belalang adalah pelancong waktu).
+
+"Profesor," kata Agam dengan nada memohon, "apakah ada cara... normal... untuk mengusir mereka? Sesuatu yang tidak melibatkan portal dimensi atau reinkarnasi?"
+
+Profesor Blencong tampak kecewa sejenak, seolah Agam baru saja menolak tawaran untuk naik unicorn. "Yah," katanya sambil menghela napas, "jika Anda *bersikeras* pada metode duniawi... ada beberapa teori. Mungkin feromon tertentu? Atau frekuensi suara ultrasonik yang hanya mengganggu belalang filatelis? Saya punya generator prototipe di lab saya..."
+
+Ia mulai mengoceh tentang gelombang sonik, perangkap feromon berbasis lumut Islandia, dan kemungkinan melatih laba-laba untuk menjadi penjaga perangko. Agam mendengarkan dengan sopan, tetapi pikirannya terus kembali pada satu hal: belalang-belalang itu tahu sesuatu. Mereka menginginkan sesuatu. Dan Profesor Blencong, dengan segala keanehannya, tampaknya secara tidak sengaja (atau mungkin sengaja?) mengarahkan perhatiannya pada nilai dan kelangkaan koleksinya, memperkuat ketakutan Agam bahwa Ratu Kumbang Malam Emas adalah target utama. Fokus pada 'ketertarikan filatelis' belalang ini terasa seperti... pengalihan perhatian. Tapi dari apa?
+
+## Eskalasi Hijau dan Kecurigaan Merah Jambu
+
+Minggu berikutnya, situasi di apartemen Agam berubah dari gangguan ringan menjadi opera sabun entomologis skala penuh. Belalang-belalang itu tidak lagi sekadar muncul; mereka mulai menunjukkan perilaku yang semakin aneh dan terorganisir. Suatu pagi, Agam menemukan mereka telah menyusun ulang tumpukan kecil perangko duplikatnya berdasarkan warna, menciptakan gradasi pelangi yang sempurna di atas mejanya. Di lain waktu, ia bersumpah melihat sekelompok kecil belalang sedang mencoba menggunakan kaca pembesar OptiPresisi 5000 miliknya untuk memeriksa perforasi pada perangko Kerajaan Bawang Merah.
+
+Mereka juga mulai meninggalkan 'pesan'. Bukan pesan tertulis, tentu saja (meskipun Agam tidak akan terlalu terkejut pada titik ini), tetapi pola-pola aneh yang dibuat dengan mengunyah tepi katalog atau meninggalkan jejak kaki kecil yang tertata rapi di permukaan berdebu. Profesor Blencong, saat dikonsultasikan lagi melalui telepon (Agam terlalu trauma untuk kembali ke kantornya yang penuh kaktus), mengklaim ini adalah bentuk "grafiti proto-insektil" dan meminta Agam untuk mendokumentasikannya dengan cermat.
+
+Kegelisahan Agam mencapai puncaknya. Ia yakin sekarang bahwa belalang-belalang ini, entah bagaimana, mengincar Perangko Ratu Kumbang Malam Emas. Kutukan itu nyata, pikirnya, dan kutukan itu bermanifestasi sebagai gerombolan serangga hijau yang terobsesi filateli. Ia mulai mengambil tindakan pencegahan yang semakin paranoid. Brankas mini dipindahkan ke dalam lemari pakaian, disembunyikan di balik tumpukan sweter kasmir yang tidak pernah ia pakai. Ia memasang lapisan tambahan selotip di sekitar jendela dan ventilasi. Ia bahkan mulai berbicara dengan nada berbisik di apartemennya sendiri, kalau-kalau belalang itu bisa mengerti pembicaraan.
+
+Sementara itu, perilakunya yang semakin aneh tidak luput dari perhatian anggota Klub Filateli "Perekat Abadi" lainnya, terutama ketuanya, Ibu Rumi Wulandari. Ibu Rumi adalah seorang wanita dengan tatanan rambut yang sekokoh batu karang dan keyakinan bahwa penyimpangan sekecil apa pun dari Aturan Pameran Filateli Internasional (edisi 1978) adalah tanda keruntuhan moral masyarakat. Ia memperhatikan Agam datang ke pertemuan dengan mata merah kurang tidur, terus-menerus melihat ke bahunya, dan pernah kedapatan mencoba menyelipkan perangko langka ke dalam kaus kakinya saat seseorang bertanya tentang penambahan koleksi terbarunya.
+
+"Agam, ada yang salah?" tanya Ibu Rumi suatu Selasa sore, suaranya mengandung nada kecurigaan yang dibungkus formalitas. "Kau tampak... terganggu. Apakah ada masalah dengan klasifikasi perforasi terbaru?"
+
+"Tidak, tidak, Ibu Rumi," gagap Agam, tanpa sadar menggaruk lengannya seolah ada belalang merayap di sana. "Hanya... sedikit lelah. Terlalu banyak mengagumi... ee... variasi warna pada seri Definitif Burung Hantu Berkumis tahun 1952."
+
+Ibu Rumi menyipitkan matanya. Ia tahu seri itu hanya dicetak dalam warna coklat monoton. Sesuatu sedang terjadi pada Agam Prasetiawan, anggota mereka yang paling metodis dan dapat diandalkan. Mungkinkah ia terlibat dalam perdagangan perangko ilegal? Atau, lebih buruk lagi, menggunakan lem yang tidak disetujui arsip? Kecurigaan mulai tumbuh di benak Ibu Rumi, merah jambu dan gigih seperti jamur yang tumbuh di album perangko yang lembab. Ia memutuskan untuk mengawasi Agam lebih dekat.
+
+Narator, sambil menyesap teh kosmiknya, merasa geli dengan kesalahpahaman yang berkembang ini. Ibu Rumi mencurigai kejahatan filateli, sementara Agam memerangi invasi serangga yang didorong oleh teori konspirasi entomologis Profesor Blencong. Semua orang fokus pada perangko – nilai, kelangkaan, potensi pencurian – persis seperti yang diinginkan oleh pengalih perhatian tak terlihat yang mengatur kekacauan ini.
+
+## Operasi Kumbang Malam dan Kekacauan Klimaks
+
+Ketakutan Agam, dipicu oleh teori Profesor Blencong dan perilaku belalang yang semakin aneh, mencapai puncaknya. Ia memutuskan Ratu Kumbang Malam Emas tidak aman lagi di apartemennya. Ia harus memindahkannya ke tempat yang lebih aman – mungkin brankas bank, atau lebih baik lagi, menitipkannya pada sepupunya yang tinggal di kota lain dan memiliki alergi parah terhadap segala jenis serangga.
+
+Operasi pemindahan direncanakan dengan kerahasiaan dan kerumitan yang biasanya disediakan untuk peluncuran satelit atau penyembunyian kue ulang tahun kejutan dari anak berusia enam tahun yang sangat ingin tahu. Agam menunggu hingga larut malam, mematikan semua lampu kecuali lampu meja kecil yang ditutupi kain merah (ia membaca di suatu tempat bahwa warna merah membingungkan serangga, atau mungkin banteng, ia tidak terlalu yakin). Dengan tangan gemetar, ia membuka lemari pakaian, menyingkirkan sweter kasmir, dan mengeluarkan brankas mini.
+
+Saat itulah semuanya menjadi kacau.
+
+Seolah diberi isyarat, jendela ruang kerja yang tadinya tertutup rapat tiba-tiba terbuka karena embusan angin aneh yang berbau seperti rumput basah dan lem kertas. Dan kemudian, mereka datang. Bukan satu atau dua, tetapi puluhan, mungkin ratusan, belalang hijau kecil berkerumun masuk, antena mereka bergetar serempak, mata majemuk mereka berkilauan dalam cahaya merah redup. Mereka tidak terbang sembarangan; mereka bergerak dengan tujuan yang mengerikan, mendarat di rak buku, merayap di dinding, dan membentuk barisan rapi menuju meja kerja Agam.
+
+Agam menjerit – jeritan melengking yang mungkin akan membuatnya dikeluarkan dari Klub Perekat Abadi jika Ibu Rumi mendengarnya. Ia menjatuhkan brankas mini, yang terbuka saat membentur lantai, menumpahkan isinya yang berharga: beberapa perangko cadangan, sebungkus permen mint basi, dan tentu saja, Perangko Ratu Kumbang Malam Emas yang terbungkus sutra.
+
+Perangko terkutuk itu meluncur melintasi lantai parket, berhenti tepat di tengah ruangan. Belalang-belalang itu berhenti bergerak serempak, seolah menunggu. Keheningan yang tegang memenuhi ruangan, hanya dipecahkan oleh suara dengungan samar dari sayap mereka dan detak jantung Agam yang berdebar kencang di telinganya.
+
+Tiba-tiba, pintu apartemen terbuka dan Profesor Emeritus Doktor Ignatius Blencong menyerbu masuk, mengenakan helm penambang yang dimodifikasi dengan antena parabola kecil dan membawa alat yang tampak seperti penyedot debu yang disilangkan dengan terompet Alpen.
+
+"Jangan takut, Tuan Prasetiawan!" teriaknya di atas dengungan belalang. "Saya mendeteksi lonjakan energi Orthoptera yang signifikan! Saya membawa Penetralisir Frekuensi Filatelis Eksperimental saya!"
+
+Sebelum Agam bisa bertanya apa sebenarnya maksudnya, Profesor Blencong mengarahkan alat aneh itu ke kerumunan belalang dan menekan tombol merah besar. Alih-alih menetralisir, alat itu mengeluarkan serangkaian bunyi 'bip' dan 'boop' yang tampaknya hanya membuat belalang-belalang itu semakin bersemangat. Beberapa dari mereka bahkan mulai menari mengikuti irama elektronik yang aneh itu.
+
+"Hmm, sepertinya perlu sedikit kalibrasi ulang," gumam Profesor Blencong, memukul-mukul alat itu.
+
+Di tengah kekacauan – Agam yang panik, Profesor yang sibuk dengan alatnya, belalang yang berpesta disko sonik – Perangko Ratu Kumbang Malam Emas tergeletak di lantai, tampak bersinar lebih terang di bawah cahaya merah. Agam menatapnya, lalu pada belalang-belalang itu. Mereka tidak bergerak ke arah perangko itu. Mereka hanya... menunggu. Dan menari.
+
+Lalu Agam menyadari sesuatu. Perhatian belalang-belalang itu tidak tertuju pada perangko itu sendiri, tetapi pada sesuatu *di dekatnya*. Tepat di sebelah tempat perangko itu mendarat adalah wadah lem Arabika Spesial Agam yang terjatuh dan sedikit tumpah saat ia panik tadi. Beberapa belalang mulai mendekati genangan kecil lem yang lengket itu dengan penuh minat, mencelupkan antena mereka ke dalamnya.
+
+## Penjelasan Lengket dan Kesimpulan yang Agak Mengecewakan
+
+"Lemnya!" seru Agam, menunjuk ke arah genangan lengket itu. "Mereka tertarik pada lemnya!"
+
+Profesor Blencong berhenti memukul alatnya dan mengamati. "Astaga! Anda benar! Tapi mengapa? Lem Arabika Spesial... dibuat dengan getah pohon Akasia Gummifera var. Philatelica yang sangat langka, tumbuh hanya di satu lembah terpencil di..." Ia berhenti, matanya melebar di balik kacamata retaknya. "Tentu saja! Getah itu! Belalang jenis *Locusta Philatelicus* ini, spesies yang baru saya teorikan keberadaannya, menggunakan getah Akasia Gummifera Philatelica sebagai komponen penting dalam pembangunan struktur sarang komunal mereka! Mereka tidak tertarik pada nilai filateli perangko Anda, Tuan Prasetiawan! Mereka hanya membutuhkan... bahan bangunan!"
+
+Ternyata, 'invasi' itu hanyalah misi pencarian sumber daya. Belalang-belalang itu, yang mengikuti jejak aroma samar lem dari perangko-perangko tua Agam, akhirnya menemukan sumber utamanya. Perilaku aneh mereka – berbaris, menyusun perangko, mencoba menggunakan kaca pembesar – hanyalah efek samping dari paparan feromon kompleks dalam lem tersebut pada sistem saraf mereka yang sederhana, menyebabkan semacam 'kebingungan filatelis' sementara. Teori Profesor Blencong tentang agen dimensi lain dan reinkarnasi kolektor Victoria hanyalah... yah, teori Profesor Blencong. Pengalihan perhatian yang sempurna, meskipun tidak disengaja.
+
+Dan Perangko Ratu Kumbang Malam Emas? Benda yang menjadi sumber ketakutan Agam? Ternyata sama sekali tidak relevan dengan motivasi belalang. Namun, saat seekor belalang yang terlalu antusias terpeleset ke dalam genangan lem dan mulai berputar-putar panik, Agam secara impulsif menggunakan perangko itu – bukan karena nilainya, tetapi karena kertasnya yang tebal dan kaku – untuk menyendok serangga kecil itu keluar dari bahaya. Kutukan itu, jika memang ada, tampaknya lebih bersifat ironis daripada merusak. Perangko yang ditakutinya malah digunakan untuk menyelamatkan salah satu 'penyerangnya'.
+
+Menyadari situasinya, Agam melakukan sesuatu yang sangat tidak seperti Agam. Ia mengambil wadah lem Arabika Spesialnya, membawanya ke jendela yang terbuka, dan meletakkannya di ambang jendela. Belalang-belalang itu, setelah sejenak kebingungan kolektif, berbondong-bondong menuju sumber daya yang baru tersedia itu, membentuk antrean teratur (kali ini benar-benar teratur) untuk mengambil bagian mereka sebelum terbang kembali ke malam yang gelap, mungkin untuk membangun sarang komunal terbesar dan paling beraroma filateli dalam sejarah Orthoptera.
+
+Profesor Blencong tampak sedikit kecewa karena tidak ada portal dimensi, tetapi dengan cepat memulihkan antusiasmenya. "Penemuan yang luar biasa! Simbiosis tak terduga antara filateli dan entomologi! Saya harus mempublikasikan ini!"
+
+Ketika fajar menyingsing, apartemen Agam kembali tenang, meskipun sedikit lengket di beberapa tempat. Koleksi perangkonya sebagian besar utuh, meskipun beberapa katalog sekarang memiliki tepi yang digerogoti dengan pola yang menarik. Agam menatap Perangko Ratu Kumbang Malam Emas yang sekarang sedikit ternoda lem di tangannya. Ia tidak lagi merasa takut, hanya sedikit... lelah. Dan anehnya, sedikit geli.
+
+Narator, setelah menyaksikan klimaks yang lebih tentang perekat daripada harta karun, merasa bahwa ini adalah kesimpulan yang sangat pas untuk sebuah cerita yang dimulai dengan keteraturan absolut dan berakhir dengan negosiasi bahan bangunan dengan serangga. Mungkin Agam akan memulai koleksi baru: cap kaki belalang di atas kertas katalog. Atau mungkin ia hanya akan memastikan untuk membeli lem perangko yang berbeda di masa depan. Satu hal yang pasti, dunianya yang kaku dan teratur telah diguncang, dan mungkin, hanya mungkin, itu bukanlah hal yang sepenuhnya buruk. Meskipun Ibu Rumi mungkin tidak akan setuju, terutama jika ia menemukan jejak kaki belalang di edisi langka Buletin Perekat Abadi. Agam memutuskan untuk menyimpan cerita ini untuk dirinya sendiri, setidaknya sampai Profesor Blencong menerbitkan makalahnya tentang *Locusta Philatelicus* dan kebutuhan arsitektural mereka.
+
+---
+**Illustration:** "A highly detailed, slightly chaotic scene in a dimly lit study. A middle-aged man (Agam Prasetiawan) in pajamas looks horrified as hundreds of small green grasshoppers swarm his desk covered in valuable stamps and stamp collecting tools. One grasshopper is examining a stamp with a tiny magnifying glass. Another group of grasshoppers is forming an orderly queue towards a spilled pot of sticky glue. In the background, an eccentric old professor (Professor Blencong) wearing a modified mining helmet is fiddling with a bizarre contraption resembling a vacuum cleaner crossed with a trumpet, which is emitting strange electronic noises causing a few grasshoppers nearby to dance awkwardly. A single, very rare-looking stamp (the Golden Night Beetle Queen stamp) lies prominently on the floor near the spilled glue. The overall style is whimsical, absurd, and slightly cluttered, reminiscent of illustrations for comedic sci-fi novels."

@@ -1,0 +1,112 @@
+# Kompetisi Kelip Tercanggih di Griya Genangan Abadi
+
+Di seantero Griya Genangan Abadi, sebuah pemukiman yang namanya diambil dari kombinasi antara optimisme pengembang properti dan kenyataan geografis yang agak basah, acara tahunan paling ditunggu bukanlah festival kembang api atau lomba panjat pinang yang dilapisi oli bekas. Bukan. Acara puncak kalender sosial adalah Kompetisi Kunang-Kunang Paling Berkilau Secara Emosional Tingkat RT 07/RW 13 Kompleks Cendana Blok J-Omega. Dan tahun ini, seperti tahun-tahun sebelumnya, ketegangan sudah terasa bahkan sebelum lalat buah sempat memutuskan menu sarapan mereka.
+
+Piala kemenangan bukanlah sembarang piala. Ia bukan terbuat dari emas murahan atau plastik berlapis krom yang akan mengelupas setelah dua kali dicuci. Oh, tidak. Piala itu adalah sebuah mahakarya seni terapan yang membingungkan: sebuah bola kaca berukir rumit, ditopang oleh tiga patung perunggu berbentuk tapir yang sedang bermain catur, dan di dalamnya terdapat mekanisme kuantum mini (atau setidaknya begitulah brosur kompetisi menjelaskannya dengan huruf kecil) yang dirancang untuk menangkap dan menyimpan esensi cahaya emosional sang kunang-kunang juara. Legenda urban Griya Genangan Abadi—yang kebenarannya sekabur masa depan cicilan KPR—menyebutkan bahwa cahaya yang tersimpan dalam piala tersebut dapat diseduh menjadi secangkir teh. Teh ini, konon, mampu memberikan peminumnya ledakan optimisme murni selama tepat tujuh menit, cukup lama untuk memutuskan membeli asuransi jiwa tambahan atau akhirnya membalas email dari tante jauh yang selalu mengirim resep acar lobak.
+
+Dan di jantung persaingan sengit ini, berdirilah—atau lebih tepatnya, mondar-mandir dengan cemas di ruang tamunya yang dipenuhi terarium—Djatmiko Plintir. Djatmiko adalah pria paruh baya dengan rambut yang mulai menipis di bagian yang paling tidak diinginkannya dan keyakinan teguh bahwa kunang-kunang peliharaannya tidak hanya berkomunikasi, tetapi juga sering bergosip tentang pilihan dasinya. Ambisinya tahun ini membara lebih terang dari bohlam 100 watt yang baru diganti: merebut Piala Tapir Bermain Catur itu dari genggaman rival abadinya, Ibu Puspita Dengkul.
+
+## Obsesi Djatmiko dan Drama Cahaya Redup
+
+Obsesi Djatmiko pada kompetisi ini bukanlah tentang teh optimisme tujuh menit. Ia bahkan tidak terlalu suka teh; minuman pilihannya adalah kopi tubruk dengan ampas yang cukup tebal untuk dijadikan pondasi rumah boneka. Baginya, piala itu adalah simbol validasi tertinggi, tamparan sonik ke wajah Ibu Puspita yang selalu tersenyum miring setiap kali membahas koleksi perangko langka Djatmiko yang bergambar varietas jamur kuping eksotis. "Oh, Djatmiko," kata Ibu Puspita suatu sore sambil menyirami tanaman lidah mertuanya yang tampak sama judesnya dengan pemiliknya, "Hobi perangko jamurmu itu... unik sekali. Seperti mencoba mengumpulkan keheningan."
+
+Ibu Puspita adalah juara bertahan lima kali berturut-turut. Kunang-kunangnya, yang diberi nama bombastis 'Cahaya Kejayaan Nirwana', memang bersinar dengan intensitas yang membuat lampu stadion terlihat seperti lilin ulang tahun. Setiap tahun, Ibu Puspita akan menerima piala dengan senyum penuh kemenangan, sementara Djatmiko hanya bisa menggertakkan gigi dan bersumpah dalam hati bahwa tahun depan akan berbeda.
+
+Namun, tahun ini, tragedi melanda peternakan kunang-kunang mini Djatmiko. Kilap Sentosa, sang primadona, harapan terakhir Djatmiko, bintang paling cemerlang di konstelasi terariumnya, tiba-tiba... meredup. Bukan padam total, melainkan berubah menjadi kerlipan kecil yang ragu-ragu, seolah-olah sedang mempertimbangkan kembali pilihan karirnya sebagai sumber cahaya malam. Djatmiko, dalam kejeniusan interpretatifnya yang khas, yakin bahwa pola kedipan baru Kilap Sentosa adalah kode morse untuk serangkaian keluhan eksistensial. "Dia kehilangan semangat juangnya!" ratap Djatmiko kepada potret kakek buyutnya yang tergantung miring di dinding. "Mungkin dia membaca terlalu banyak berita utama akhir-akhir ini."
+
+Hari-hari menjelang kompetisi berubah menjadi parade keputusasaan yang absurd. Djatmiko mencoba segalanya untuk mengembalikan kilau Kilap Sentosa. Dia membacakan puisi-puisi cinta karya penyair lokal yang lebih dikenal karena resep sambal terasinya. Dia memutarkan simfoni Beethoven yang diaransemen ulang untuk angklung dan triangle. Dia bahkan membuatkan miniatur kursi goyang dari tusuk gigi dan benang wol, berharap kenyamanan fisik bisa diterjemahkan menjadi kecerahan emosional. Semua usahanya hanya disambut dengan kedipan yang semakin lesu, yang kini, menurut analisis terbaru Djatmiko, mirip dengan sinyal SOS yang sangat sopan.
+
+Penderitaan Djatmiko diperparah oleh kunjungan rutin Ibu Puspita. Dengan dalih meminjam garam (meskipun Djatmiko tahu persis Ibu Puspita memiliki pasokan garam Himalaya untuk sepuluh tahun ke depan), dia akan melirik ke arah terarium Kilap Sentosa. "Oh, kasihan sekali si... siapa namanya? Kilat? Kilap? Sinarnya seperti sedang berhemat listrik ya, Djatmiko? Mungkin dia sedang ikut program pemerintah?" sindirnya, sebelum pergi dengan langkah penuh kemenangan, meninggalkan aroma parfum melati yang menusuk hidung dan ego Djatmiko. Di belakangnya, Kolonel Cakar, kucing siam Ibu Puspita yang memiliki tatapan mata seorang penagih utang berpengalaman, menatap tajam ke arah terarium, menambah paranoia Djatmiko tentang kemungkinan sabotase antar-tetangga.
+
+## Ekspedisi ke Loteng Berdebu Profesor Kepik
+
+Dengan kompetisi yang tinggal menghitung hari dan Kilap Sentosa yang semakin menyerupai lampu indikator baterai lemah, Djatmiko tahu dia membutuhkan bantuan ahli. Bukan sembarang ahli, tentu saja. Dia membutuhkan seseorang yang berpikir di luar kotak—bahkan mungkin di luar galaksi Bima Sakti. Pilihannya jatuh pada Profesor Bambang Kepik, seorang entomolog semi-pensiunan yang reputasinya di kalangan akademisi sama eksentriknya dengan pilihan dasi kupu-kupunya yang selalu bermotif serangga langka. Profesor Kepik berkantor di loteng perpustakaan kota yang jarang dikunjungi, sebuah tempat yang menurut rumor dijaga oleh hantu pustakawan yang marah karena ada yang mengembalikan buku telat satu hari pada tahun 1978.
+
+Perjalanan Djatmiko ke perpustakaan adalah sebuah petualangan tersendiri. Pertama, dia harus melewati penjaga keamanan yang bersikeras bahwa semua pengunjung harus bisa menirukan suara tiga jenis burung lokal yang berbeda sebelum diizinkan masuk (untungnya, Djatmiko pernah mengikuti kursus singkat meniru suara burung saat sedang patah hati di masa mudanya). Kemudian, dia harus menavigasi lorong-lorong buku yang membingungkan, menghindari bagian 'Filsafat Swadaya oleh Selebriti Gagal' dan secara tidak sengaja tersandung ke sesi klub membaca novel roman bajak laut yang sangat intens. Akhirnya, setelah bertanya kepada petugas informasi yang berkomunikasi hanya melalui serangkaian siulan merdu yang membingungkan, dia menemukan tangga sempit berdebu yang menuju ke loteng Profesor Kepik.
+
+Loteng itu persis seperti yang dibayangkan Djatmiko, hanya saja sepuluh kali lebih berantakan dan dua puluh kali lebih berbau kamper dicampur aroma samar serangga awetan. Toples-toples kaca berisi spesimen aneka kaki enam berjajar di rak-rak reyot. Diagram anatomi capung seukuran poster film memenuhi dinding yang mengelupas catnya. Dan di tengah kekacauan ilmiah itu, duduklah Profesor Bambang Kepik, seorang pria kecil dengan kacamata setebal dasar botol soda, sibuk melipat selembar kertas berwarna menjadi bentuk origami yang sangat rumit.
+
+"Ah, Tuan Plintir, bukan?" sapa Profesor Kepik tanpa mengalihkan pandangan dari lipatannya. "Saya mencium aroma keputusasaan insektisida dan sedikit nada panik pra-kompetisi. Ada masalah dengan coleoptera bercahaya Anda?"
+
+Djatmiko, sedikit terengah-engah dan banyak terkesima, menjelaskan situasinya dengan detail yang dramatis, termasuk teorinya tentang depresi eksistensial Kilap Sentosa dan dugaan sabotase oleh Kolonel Cakar. Profesor Kepik mendengarkan dengan saksama, sesekali mengangguk atau bergumam, "Hmm, menarik," sambil terus menyempurnakan lipatan origami capungnya.
+
+"Depresi, katamu?" Profesor Kepik akhirnya meletakkan origami capung hijaunya yang sempurna di atas tumpukan jurnal ilmiah. "Bisa jadi, bisa jadi. Kunang-kunang, meskipun kecil, memiliki kehidupan emosional yang kompleks. Pernah saya punya kumbang badak yang mogok makan selama tiga hari karena saya mengganti merek serbuk sarinya."
+
+Dia berdiri dan berjalan mengitari Djatmiko, memeriksanya seolah Djatmiko adalah spesimen baru. "Tapi, kita tidak boleh mengesampingkan kemungkinan lain. Apakah Anda baru saja mengganti tirai jendela? Beberapa spesies Lampyridae sangat sensitif terhadap perubahan pola cahaya ambien. Atau mungkin," Profesor Kepik membungkuk dan berbisik konspiratif, "Kilap Sentosa Anda secara tidak sengaja mendengar percakapan tentang kenaikan harga pakan jangkrik? Ekonomi serangga juga sedang sulit, Anda tahu."
+
+Setelah menolak teori tirai dan pakan jangkrik (Djatmiko selalu membeli pakan dalam jumlah besar saat diskon), Profesor Kepik mengemukakan hipotesis lain yang lebih liar. "Mungkinkah dia jatuh cinta? Mungkin pada refleksi dirinya di kaca terarium? Atau, ini sedikit di luar kebiasaan, tapi pernah ada kasus kunang-kunang yang terobsesi dengan lampu LED pada router Wi-Fi. Sinyalnya, Anda tahu. Sangat memikat bagi jiwa yang kesepian."
+
+Profesor Kepik kemudian menyerahkan sebuah alat aneh kepada Djatmiko. Alat itu tampak seperti stetoskop dokter hewan yang telah dimodifikasi secara brutal dengan tambahan antena kecil dan sebuah kenop putar bertuliskan "Frekuensi Emosi Cahaya (Skala Kepik)". "Ini," kata Profesor Kepik dengan bangga, "adalah Psiko-Lumino-Skop saya. Belum dipatenkan. Arahkan corongnya ke kunang-kunang Anda, putar kenopnya perlahan, dan dengarkan 'suara' cahayanya. Mungkin kita bisa mendiagnosis akar masalahnya."
+
+Djatmiko menerima alat itu dengan keraguan dan harapan yang bercampur aduk. "Dan... origami capung ini?" tanyanya, menunjuk pada lipatan kertas hijau di meja.
+
+"Oh, itu?" Profesor Kepik tersenyum misterius. "Hanya proyek sampingan. Tapi simpan saja jika Anda mau. Mungkin bisa membawa keberuntungan. Atau mungkin juga tidak. Seni itu subjektif, sama seperti emosi kunang-kunang."
+
+## Diagnosa Gagal dan Penemuan di Antara Jamur
+
+Berbekal Psiko-Lumino-Skop dan origami capung hijau yang diselipkannya di saku kemeja, Djatmiko kembali ke Griya Genangan Abadi. Dia segera mencoba alat diagnostik canggih (atau setidaknya terlihat canggih) itu pada Kilap Sentosa. Dengan hati-hati, dia menempelkan corong stetoskop modifikasi itu ke dinding kaca terarium, dekat tempat Kilap Sentosa bertengger dengan lesu. Dia memutar kenop 'Frekuensi Emosi Cahaya'.
+
+Yang terdengar bukanlah simfoni kesedihan atau aria keputusasaan seperti yang dibayangkan Djatmiko. Sebaliknya, telinganya dipenuhi oleh serangkaian bunyi statis yang diselingi oleh suara 'blip' dan 'bloop' acak, mirip dengan soundtrack video game dari tahun 80-an yang sedang mengalami gangguan teknis.
+
+"Hmm," gumam Djatmiko, memutar kenop lagi. "Jelas ini adalah manifestasi sonik dari kebingungan internal yang mendalam. Mungkin sedikit kecemasan performa. Blip... bloop... ya, ya, aku mengerti, Kilap Sentosa. Tekanan kompetisi ini memang berat."
+
+Selama beberapa jam berikutnya, Djatmiko sibuk 'menerjemahkan' suara-suara aneh dari Psiko-Lumino-Skop, mencatat interpretasinya di buku catatan dengan judul "Analisis Psiko-Akustik Lampyridae". Dia begitu terfokus pada 'blip' dan 'bloop' tersebut, serta keyakinannya bahwa Kilap Sentosa sedang mengalami krisis paruh baya versi serangga, sehingga dia sama sekali tidak memperhatikan detail-detail kecil di dalam dan sekitar terarium Kilap Sentosa.
+
+Dia tidak melihat serbuk halus berwarna cokelat kemerahan yang tipis melapisi salah satu sudut terarium, dekat tempat makanan Kilap Sentosa biasa diletakkan. Dia juga mengabaikan fakta bahwa Kolonel Cakar, kucing Ibu Puspita, yang beberapa kali terlihat mengendap-endap di dekat jendela ruang tamu Djatmiko, sama sekali tidak tertarik pada Kilap Sentosa, melainkan tampak mengendus-endus sesuatu di pot tanaman hias yang diletakkan Djatmiko *di bawah* terarium. Narator cerita ini, yang memiliki akses terbatas namun cukup jeli, bisa saja memberitahu Djatmiko untuk melihat lebih dekat pada serbuk itu, atau bertanya-tanya mengapa seekor kucing tertarik pada pot tanaman sukulen, tetapi narator terikat oleh kode etik naratif untuk tidak terlalu ikut campur dalam kebodohan protagonis.
+
+Malam sebelum kompetisi tiba seperti vonis hakim yang tak terhindarkan. Djatmiko duduk terkulai di sofa, menatap nanar ke arah terarium Kilap Sentosa yang kedipannya kini semakin jarang, seperti tanda baca koma dalam kalimat yang sangat panjang dan membosankan. Psiko-Lumino-Skop tergeletak tak berdaya di meja kopi. Harapannya hampir padam.
+
+Dalam keputusasaan, pandangannya jatuh pada album perangko jamur kuping kesayangannya yang tergeletak di rak buku. Dia mengambilnya, lebih untuk mencari pengalihan daripada inspirasi. Membalik halaman demi halaman, dia mengagumi gambar-gambar *Auricularia auricula-judae* dalam berbagai pose dan kondisi pencahayaan. Ada perangko dari Bhutan yang menampilkan jamur kuping tumbuh di pohon ek tua, ada dari Madagaskar dengan ilustrasi jamur kuping yang digunakan dalam ritual adat. Lalu, pandangannya tertuju pada satu perangko khusus, edisi terbatas dari Kepulauan Vanuatu, yang menampilkan varietas jamur kuping merah marun yang sangat langka, dikenal sebagai *Auricularia rubra-somnia*. Di bawah gambar tertera catatan kecil: "Spora jamur ini, jika tertelan, diketahui dapat menyebabkan perubahan perilaku sementara pada beberapa spesies invertebrata, termasuk induksi pola komunikasi yang tidak biasa."
+
+Djatmiko mengerjap. Spora. Warna cokelat kemerahan. Pola komunikasi yang tidak biasa. Tiba-tiba, kepingan-kepingan puzzle yang absurd mulai menyatu di benaknya. Dia ingat beberapa hari sebelum Kilap Sentosa meredup, dia sedang membersihkan dan menata ulang koleksi perangkonya di dekat terarium. Mungkinkah... mungkinkah salah satu perangko langka itu, perangko *Auricularia rubra-somnia* dari Vanuatu, secara tidak sengaja terjatuh atau serpihannya masuk ke dalam terarium?
+
+Dia bergegas memeriksa albumnya. Benar saja! Perangko dari Vanuatu itu sedikit sobek di bagian sudutnya, seolah ada bagian kecil yang hilang. Dia lalu berlari ke terarium, mengambil sedikit sampel serbuk cokelat kemerahan dengan ujung jarinya, dan membandingkannya dengan warna jamur di perangko. Cocok!
+
+Kilap Sentosa tidak depresi! Dia tidak mengalami krisis eksistensial! Dia... dia mungkin sedang 'mabuk' spora jamur langka! Kedipan aneh itu bukanlah kode morse kesedihan, melainkan sesuatu yang lain sama sekali. Tapi apa? Djatmiko menatap origami capung hijau pemberian Profesor Kepik yang tergeletak di dekat Psiko-Lumino-Skop. Tiba-tiba, sebuah ide gila, ide yang sangat tidak masuk akal namun terasa sangat tepat dalam konteks kegilaan ini, muncul di benaknya.
+
+## Klimaks Kompetisi dan Puding Karamel Antarspesies
+
+Hari kompetisi di Lapangan Serbaguna RT 07/RW 13 berlangsung meriah dengan cara yang hanya bisa dicapai oleh acara komunitas yang anggarannya terbatas tapi semangatnya meluap-luap. Balon-balon berwarna kusam bergantungan lesu. Sebuah spanduk bertuliskan "Selamat Berkompetisi Para Ksatria Cahaya Malam!" tergantung sedikit miring. Meja juri dilapisi taplak batik motif mega mendung yang warnanya sudah agak pudar.
+
+Para juri adalah pemandangan tersendiri. Ada Pak Bronto, mantan pesulap panggung yang karirnya berakhir setelah insiden 'kelinci yang tidak sengaja diubah menjadi topi bowler'. Ada Ibu Laras, seorang konsultan Feng Shui khusus tata letak kandang hewan peliharaan. Dan, tentu saja, Tuan Woofles III, seekor anjing pudel putih berbulu lebat yang mengenakan dasi kupu-kupu merah mungil, yang menurut ketua panitia (yang juga pemilik Tuan Woofles III), memiliki "sensitivitas akut terhadap fluktuasi aura emosional invertebrata."
+
+Para peserta lain memamerkan kunang-kunang mereka dengan bangga. Ada yang menempatkannya di dalam lentera kertas mini, ada yang di dalam botol selai yang dihias pita. Kemudian, tibalah giliran Ibu Puspita Dengkul. Dengan langkah anggun yang dipaksakan, dia maju ke depan meja juri, membawa terarium kristal berisi Cahaya Kejayaan Nirwana. Kunang-kunang itu memang bersinar luar biasa, memancarkan cahaya hijau stabil yang hangat, seolah baru saja memenangkan lotre atau mendapat pujian dari atasannya. Penonton bertepuk tangan meriah. Tuan Woofles III mengibaskan ekornya dengan antusias.
+
+Saat itulah Djatmiko Plintir datang, sedikit terlambat dan terengah-engah, membawa terarium Kilap Sentosa. Dibandingkan dengan Cahaya Kejayaan Nirwana, Kilap Sentosa tampak seperti lampu sepeda yang baterainya hampir habis. Penonton bergumam. Ibu Puspita tersenyum penuh kemenangan.
+
+"Maaf terlambat," kata Djatmiko, mencoba mengatur napas. "Ada sedikit... penyesuaian kalibrasi."
+
+Dia meletakkan terarium di depan juri. Kilap Sentosa masih berkedip dengan pola yang aneh dan redup. Pak Bronto tampak kecewa. Ibu Laras mulai mengatur ulang posisi Tuan Woofles III untuk 'aliran chi yang lebih baik'.
+
+"Tuan Plintir," kata Ibu Laras dengan lembut, "Kunang-kunang Anda... tampaknya sedikit kurang bersemangat hari ini."
+
+"Oh, dia tidak kurang bersemangat, Ibu Juri," jawab Djatmiko dengan keyakinan baru. "Dia hanya... berkomunikasi dalam bahasa yang berbeda."
+
+Sebelum ada yang sempat bertanya apa maksudnya, Djatmiko mengeluarkan origami capung hijau dari sakunya. Dengan hati-hati, dia meletakkan origami itu di atas terarium, tepat di jalur cahaya redup Kilap Sentosa.
+
+Dan kemudian, sesuatu yang aneh terjadi. Kedipan Kilap Sentosa yang redup dan tak menentu itu, ketika melewati kertas origami hijau transparan, tampak membentuk pola-pola cahaya yang rumit dan berurutan di taplak meja batik di bawahnya. Bukan lagi sekadar kedipan acak, melainkan serangkaian titik dan garis cahaya yang kompleks.
+
+Semua orang terdiam, menatap proyeksi cahaya aneh itu. Tiba-tiba, Profesor Bambang Kepik muncul entah dari mana, menerobos kerumunan sambil membawa sebuah diagram besar yang digambar tangan.
+
+"Luar biasa!" seru Profesor Kepik, matanya berbinar di balik kacamata tebalnya. "Persis seperti hipotesis saya! Tuan Plintir, kunang-kunang Anda tidak depresi! Dia secara tidak sengaja mengonsumsi spora *Auricularia rubra-somnia*!"
+
+Dia membentangkan diagramnya, yang ternyata adalah gambar skematik seekor ngengat jenis *Noctua dulcis* dengan anotasi-anotasi rumit. "Kedipan ini," jelas Profesor Kepik, menunjuk pola cahaya di taplak meja, "bukanlah kode morse kesedihan. Ini adalah bentuk komunikasi visual yang sangat kompleks, mirip dengan bahasa tarian lebah, tapi digunakan oleh ngengat *Noctua dulcis* untuk... berbagi resep!"
+
+Keheningan pecah oleh suara Tuan Woofles III yang tiba-tiba menggonggong ke arah diagram Profesor Kepik.
+
+"Resep?" tanya Pak Bronto, bingung.
+
+"Tepat!" kata Profesor Kepik. "Menurut analisis awal saya terhadap pola kedipan yang difilter melalui struktur nano-selulosa pada origami capung itu—yang kebetulan meniru frekuensi visual yang dapat diterima oleh reseptor cahaya ngengat *Noctua dulcis*—Kilap Sentosa sedang mencoba mentransmisikan resep puding karamel yang sangat detail. Langkah demi langkah! Lihat, bagian ini jelas tentang memanaskan gula hingga mencapai warna amber yang tepat!"
+
+Para juri saling pandang dengan bingung. Ibu Puspita tampak seperti baru saja menelan kamper. Penonton terdiam, mencoba mencerna informasi bahwa mereka baru saja menyaksikan seekor kunang-kunang mendiktekan resep dessert melalui kedipan cahaya yang dimediasi oleh origami dan spora jamur Pasifik Selatan.
+
+Perdebatan juri berlangsung sengit dan absurd. Pak Bronto berargumen bahwa ini lebih mirip pertunjukan sulap daripada ekspresi emosi. Ibu Laras merasa 'energi resep' ini agak mengganggu keseimbangan Feng Shui lapangan. Tuan Woofles III terus menggonggong pada bagian diagram yang menjelaskan cara membuat saus karamel agar tidak gosong.
+
+Akhirnya, setelah konsultasi panjang yang melibatkan Tuan Woofles III menjilat hidung Ketua Panitia, keputusan diambil. "Meskipun tidak sesuai dengan kriteria tradisional 'berkilau secara emosional'," umum Ketua Panitia, "Para juri mengakui adanya... kecemerlangan kognitif dan inovasi komunikasi antarspesies yang belum pernah terjadi sebelumnya. Oleh karena itu, dengan suara mayoritas—dan satu gonggongan afirmatif—Piala Tapir Bermain Catur tahun ini dianugerahkan kepada... Kilap Sentosa dan pemiliknya, Djatmiko Plintir!"
+
+Djatmiko menerima piala itu dengan perasaan campur aduk antara kemenangan, kebingungan, dan sedikit rasa lapar akan puding karamel. Ibu Puspita meninggalkan lapangan dengan mendengus marah, diikuti oleh Kolonel Cakar yang tampak sama sekali tidak peduli.
+
+Malam itu, Djatmiko mencoba menyeduh teh optimisme dari Piala Tapir Bermain Catur yang kini berisi cahaya redup beraroma resep Kilap Sentosa. Hasilnya? Secangkir air hangat dengan rasa yang samar-samar mengingatkan pada gula yang hampir gosong dan sedikit aroma jamur kuping. Optimisme tujuh menit tidak kunjung datang, tetapi setidaknya, dia punya piala untuk dipamerkan—dan sebuah cerita yang sangat aneh untuk diceritakan kepada siapa saja yang mau (atau tidak mau) mendengarkan. Kilap Sentosa, tampaknya sudah pulih dari efek spora, kembali berkedip normal, meskipun Djatmiko bersumpah sesekali kedipannya masih terlihat seperti sedang mengoreksi teknik memasak seseorang.
+
+---
+**Illustration:** "An eccentric middle-aged man, Djatmiko Plintir, nervously presenting a glass terrarium containing a dimly glowing firefly (Kilap Sentosa) to a bizarre panel of judges: a failed magician in a tuxedo (Pak Bronto), a Feng Shui consultant adjusting a poodle's bowtie (Ibu Laras and Tuan Woofles III). On top of the terrarium sits a green origami dragonfly. The firefly's dim light projects complex, recipe-like patterns onto the batik tablecloth below. In the background, a rival woman (Ibu Puspita) looks utterly flabbergasted. The scene takes place outdoors under slightly sad-looking balloons and a crooked banner. The overall style is humorous and absurd, reminiscent of quirky British comedy illustrations."

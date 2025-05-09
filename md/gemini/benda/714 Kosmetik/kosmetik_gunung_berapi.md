@@ -1,0 +1,76 @@
+# Kilau Kawah Membara di Wajah Ibu Walikota
+
+Gunung Meletup-Letup bukanlah gunung berapi biasa. Tentu, ia memiliki kawah, mengeluarkan asap belerang sesekali, dan secara teori mampu memuntahkan lahar panas yang bisa memanggang kerupuk udang dalam sepersekian detik. Namun, keunikannya tidak terletak pada potensi destruktifnya yang membosankan itu, melainkan pada reputasinya sebagai sumber bahan kosmetik paling eksklusif—dan mungkin paling tidak masuk akal—di seantero negeri: produk-produk dari Pijar Persona.
+
+Pijar Persona adalah gagasan cemerlang, atau mungkin hanya gagasan saja, dari Ratna Pijar. Ratna, seorang wanita yang gaya rambutnya menentang gravitasi dan keyakinannya pada kekuatan kristal penyembuh hanya dilampaui oleh keyakinannya pada margin keuntungan tiga digit, memutuskan bahwa dunia kecantikan kekurangan satu hal esensial: bahaya geologis yang diaplikasikan langsung ke wajah.
+
+"Ini bukan sekadar lumpur, Sayang," Ratna sering berkata dalam rapat dewan direksi yang biasanya hanya dihadiri oleh dirinya sendiri dan sebuah kaktus bernama Pakis (yang menurut Ratna memiliki intuisi bisnis luar biasa). "Ini adalah *esensi* kekuatan bumi! Energi primordial! Rahasia kecantikan Cleopatra, kalau saja dia punya akses ke gunung berapi aktif kelas menengah!"
+
+Produk andalan mereka, "LavaLush Foundation™", diklaim dapat memberikan rona wajah sealami pijaran magma senja hari. Ada juga "SulfurSparkle Eyeshadow™" yang menjanjikan tatapan mata membara laksana ventilasi hidrotermal, dan tentu saja, produk terlaris: "AshGlow Finishing Powder™", bedak tabur dari abu vulkanik pilihan yang katanya bisa menyerap minyak berlebih sekaligus memberikan efek *glowing* permanen—efek samping seperti kulit sedikit berkerak atau mengeluarkan bau belerang samar dianggap sebagai "keunikan personal" oleh departemen pemasaran Pijar Persona (yang juga hanya terdiri dari Ratna dan Pakis si kaktus).
+
+## Sang Nabi Geologi yang Tak Dianggap
+
+Di sisi lain spektrum kewarasan, hiduplah Dr. Guntur Gempa, satu-satunya vulkanolog yang ditugaskan di pos pengamatan Gunung Meletup-Letup. Dr. Guntur adalah pria yang hidup dalam simbiosis aneh dengan kecemasan dan data seismograf. Kemejanya selalu kusut, rambutnya tampak seperti baru saja beradu argumen sengit dengan medan listrik statis, dan kantung matanya memiliki kedalaman geologis tersendiri.
+
+Selama berbulan-bulan, Dr. Guntur mencoba memperingatkan pihak berwenang—mulai dari kepala desa hingga gubernur provinsi—tentang anomali halus namun mengkhawatirkan yang terdeteksi oleh instrumennya.
+
+"Lihat grafik ini!" serunya pada suatu rapat koordinasi yang lebih banyak diisi dengan acara makan kue lapis daripada koordinasi. Ia menunjuk pada garis bergelombang liar di layar laptopnya. "Tremor harmoniknya meningkat secara eksponensial! Ini bukan aktivitas biasa. Ini seperti gunungnya sedang... เอ่อ... bersenandung lagu mars!"
+
+Kepala Dinas Pariwisata, Pak Angin Ribut, seorang pria tambun dengan senyum permanen dan kemampuan luar biasa untuk mengalihkan pembicaraan ke potensi wisata kuliner sate bekicot, menepuk pundak Dr. Guntur dengan ramah. "Tenang, Dok. Mungkin gunungnya hanya sedang senang karena produk Pijar Persona laku keras. Bukankah itu bagus untuk citra daerah kita? Wisatawan suka hal-hal *berbahaya* tapi *aman*."
+
+"Tapi ini tidak aman!" pekik Dr. Guntur, nyaris menumpahkan kopi ke seismogram portabelnya. "Frekuensi resonansinya cocok dengan... dengan getaran mesin penggiling batu apung Pijar Persona yang baru mereka pasang di lereng! Mesin itu bisa memicu..."
+
+"Ah, Dokter," potong Ratna Pijar, yang secara ajaib muncul di rapat itu dengan membawa sampel "Geothermal Glow Toner™". "Jangan terlalu teknis begitu. Mesin kami itu ramah lingkungan, kok. Tenaganya dari panel surya dan harapan baik. Lagipula, getarannya itu bagus untuk melancarkan peredaran darah di kaki gunung. Semacam *spa* alami."
+
+Dr. Guntur hanya bisa menatap nanar pada layar laptopnya yang kini menampilkan grafik yang semakin mirip goresan cakar ayam panik. Usahanya untuk menjelaskan tentang bahaya resonansi simpatetik pada dapur magma dangkal disambut dengan tatapan kosong dan tawaran diskon 20% untuk produk "Volcanic Vitality Serum™". Di suatu tempat dalam benaknya, sebuah hipotesis baru mulai terbentuk: mungkin kepunahan massal berikutnya tidak disebabkan oleh asteroid atau perubahan iklim, melainkan oleh kombinasi mematikan antara kebodohan birokratis dan ambisi kosmetik yang keterlaluan.
+
+## Seni Menambang di Bibir Kawah
+
+Sementara para petinggi sibuk berdebat (atau makan kue lapis), tim penambang Pijar Persona, yang dipimpin oleh seorang pria bernama Bambang Kawah, melanjutkan pekerjaan mereka yang absurd di lereng Gunung Meletup-Letup. Bambang adalah antitesis dari Ratna Pijar. Wajahnya dipahat oleh angin dan matahari, bukan oleh *contouring* vulkanik. Mottonya sederhana: "Kerja, hindari lahar, pulang, makan nasi."
+
+Tim Bambang mengenakan seragam oranye terang yang lebih cocok untuk petugas kebersihan jalan tol daripada penambang di gunung berapi aktif. Helm mereka dilengkapi dengan kipas angin mini bertenaga baterai dan dispenser air mawar otomatis (ide Ratna untuk "menjaga kesegaran di tengah panas bumi"). Tugas mereka adalah mengumpulkan lumpur panas dari sumber air panas tertentu, mengeruk abu vulkanik segar setelah letusan freatik kecil (yang oleh Pijar Persona disebut sebagai "bersin produktif gunung"), dan yang paling aneh, menangkap sejenis kumbang berpendar hijau metalik yang hidup di dekat ventilasi sulfur.
+
+Kumbang-kumbang ini, yang oleh penduduk lokal disebut "Kunang Kawah", awalnya dianggap hama. Mereka sering masuk ke dalam wadah lumpur dan mengganggu proses pengumpulan abu. Bambang bahkan pernah mengusulkan penggunaan insektisida ramah lingkungan.
+
+"Jangan, Bambang!" seru Ratna via radio satelit dari kantornya yang ber-AC. Suaranya terdengar sedikit terdistorsi, mungkin karena sinyalnya harus memantul dari lapisan ionosfer atau mungkin karena ia sedang mencoba masker lumpur baru sambil berbicara. "Kumbang itu... *artistik*! Mungkin bisa kita ekstrak pigmennya untuk *eyeliner* edisi terbatas? 'Kilau Nokturnal Kawah'?"
+
+Bambang hanya menghela napas panjang, bau belerang memenuhi paru-parunya. Ia memberi isyarat pada anak buahnya untuk mengabaikan kumbang-kumbang itu, yang terus berdengung riang di sekitar ventilasi, memancarkan cahaya hijau yang aneh di tengah lanskap abu-abu kecoklatan. Satu detail kecil yang luput dari perhatian semua orang, kecuali mungkin Bambang yang sesekali mengamati mereka dengan minat yang tak bisa dijelaskan: kumbang-kumbang itu tampaknya kebal terhadap kepulan gas sulfur pekat yang kadang menyembur dari ventilasi. Mereka bahkan tampak lebih berpendar setelah menghirupnya. Bambang mencatat hal ini dalam buku catatannya yang kumal, di antara daftar peralatan yang rusak dan keluhan tentang kualitas kopi instan di kamp.
+
+## Efek Samping yang Berkilauan
+
+Di kota, popularitas Pijar Persona meroket. Para sosialita, pejabat, dan selebgram berlomba-lomba memamerkan "kilau vulkanik" mereka. Namun, seiring waktu, laporan-laporan aneh mulai bermunculan, meskipun awalnya hanya berbisik-bisik di salon kecantikan kelas atas atau grup WhatsApp arisan.
+
+Seorang istri pejabat mengeluh bahwa kulit wajahnya mulai terasa hangat saat ia gugup, mengeluarkan sedikit uap tipis. Seorang bintang sinetron发现 bahwa bulu matanya, setelah rutin menggunakan "Magma Mascara™", kini memancarkan pijar merah redup dalam gelap, membuatnya sulit tidur. Yang paling meresahkan adalah laporan dari Ibu Walikota sendiri, pelanggan setia "AshGlow Finishing Powder™", yang mengklaim bahwa dalam kondisi pencahayaan tertentu, terutama saat ia sedang berpidato dengan berapi-api tentang program pengentasan kemiskinan, wajahnya tampak... sedikit mengeras dan berstruktur seperti batu andesit.
+
+Departemen pemasaran Pijar Persona (Ratna dan Pakis) bekerja lembur untuk mengatasi krisis PR ini. Mereka meluncurkan kampanye baru dengan slogan: "Pijar Persona: Ekspresikan Geologi Jiwa Anda!" Uap di wajah? Itu "Aura Hangat Kepercayaan Diri". Bulu mata berpijar? "Tatapan Magnetis Membara". Wajah mirip batu andesit? "Struktur Tulang Pipi Sekokoh Tekad Membangun Negeri".
+
+Pak Angin Ribut, Kepala Dinas Pariwisata, secara terbuka memuji "keunikan" produk Pijar Persona. "Ini bukti kekayaan alam kita yang luar biasa!" katanya dalam sebuah wawancara televisi lokal, sambil tersenyum lebar. "Bahkan efek sampingnya pun menunjukkan betapa kuatnya elemen tanah air kita. Ini potensi wisata baru! Tur 'Rasakan Sensasi Geotermal di Pipi Anda'!" Di belakang layar, Pak Angin Ribut melakukan serangkaian panggilan telepon misterius, berbicara dalam kode-kode aneh tentang "tingkat kejenuhan pasar", "parameter getaran optimal", dan "waktu panen kumbang".
+
+Sementara itu, Dr. Guntur Gempa semakin frustrasi. Data seismiknya semakin menggila. Gunung Meletup-Letup kini tidak hanya bersenandung lagu mars, tapi juga sesekali mengeluarkan suara mirip orang cegukan keras, yang diikuti semburan abu kecil yang dengan antusias dikumpulkan oleh tim Bambang. Dr. Guntur mencoba menunjukkan korelasi antara peningkatan penjualan "LavaLush Foundation™" dengan intensitas cegukan gunung, namun teorinya dianggap sebagai "stres akibat terlalu banyak kafein" oleh atasannya.
+
+"Mereka tidak mengerti!" keluh Dr. Guntur pada satu-satunya makhluk yang mau mendengarkannya di pos pengamatan: seekor cicak yang sering nongkrong di dekat monitor seismograf. "Ini bukan hanya soal potensi letusan! Ada... ada sesuatu yang lain. Sesuatu tentang komposisi kimia abu terbaru... dan getaran mesin itu... seolah-olah..." Ia terdiam, sebuah gagasan mengerikan namun anehnya logis mulai terbentuk di benaknya.
+
+## Kumbang di Tengah Kekacauan
+
+Klimaks datang bukan dalam bentuk letusan dahsyat yang ditakutkan Dr. Guntur, melainkan dalam bentuk krisis kecantikan skala kota. Efek samping produk Pijar Persona tiba-tiba meningkat secara dramatis. Wajah-wajah para pengguna setia kini tidak hanya hangat atau berstruktur batu, tapi benar-benar mulai mengeluarkan asap belerang tipis, terutama saat mereka tertawa atau marah. Yang terparah, kulit mereka mulai mengembangkan pola retakan halus berpendar oranye, mirip lahar yang mulai mendingin. Kepanikan melanda. Saham Pijar Persona (jika saja diperdagangkan di bursa efek, yang untungnya tidak) pasti akan anjlok lebih cepat daripada batu pijar yang dilontarkan dari kawah.
+
+Ratna Pijar, untuk pertama kalinya, tampak kehilangan sedikit kilaunya. "Pakis, apa yang terjadi?" tanyanya pada kaktus setianya. Pakis, tentu saja, tidak menjawab. Ratna mondar-mandir di kantornya, nyaris menabrak menara sampel "SulfurSparkle Eyeshadow™". "Mungkinkah... mungkinkah dosis energi primordialnya terlalu kuat?"
+
+Di tengah kekacauan kota, Dr. Guntur Gempa mengalami momen *eureka*. Ia membandingkan analisis kimia abu vulkanik terbaru dengan laporan efek samping dan data getaran mesin Pijar Persona. Polanya jelas. Getaran mesin itu, yang dirancang untuk menggiling batu apung menjadi bubuk super halus, secara tidak sengaja menciptakan frekuensi resonansi yang mengaktifkan senyawa belerang tertentu dalam abu vulkanik *setelah* diaplikasikan ke kulit dan terpapar kelembaban udara serta... emosi manusia? Teorinya absurd, tapi data mendukungnya.
+
+"Ini bukan sekadar efek samping kosmetik," gumam Dr. Guntur pada cicak di dinding. "Ini... ini semacam terraforming skala mikro yang tidak disengaja! Kulit mereka secara perlahan... *menjadi* bagian dari gunung!"
+
+Namun, solusi datang dari tempat yang tak terduga. Bambang Kawah, yang dievakuasi dari lereng karena aktivitas gunung yang semakin aneh (gunungnya kini mulai mengeluarkan suara mirip orang berkumur), membawa serta beberapa toples berisi Kunang Kawah. Ia ingat catatan lamanya tentang kekebalan kumbang itu terhadap sulfur. Didorong oleh keputusasaan dan semacam intuisi lapangan, ia mencoba menghancurkan beberapa kumbang dan mencampurkannya dengan sisa "AshGlow Finishing Powder™" miliknya (ia mendapat jatah gratis sebagai karyawan). Hasilnya di luar dugaan. Campuran itu menghasilkan pasta hijau berpendar yang, ketika dioleskan ke kulit tangannya yang mulai menunjukkan retakan oranye halus (rupanya paparan abu di tempat kerja juga berefek), secara perlahan menetralkan efek tersebut. Retakan memudar, pendaran menghilang.
+
+Kabar tentang "salep kumbang" Bambang menyebar cepat. Dalam waktu singkat, Pijar Persona, di bawah arahan darurat dari Ratna (yang kini lebih tertarik pada potensi "Serum Anti-Vulkanik Ekstrak Kumbang™"), mengubah fokus produksinya. Tim Bambang kini ditugaskan untuk menangkap Kunang Kawah sebanyak mungkin. Gunung Meletup-Letup, seolah merasakan perubahan fokus manusia di sekitarnya, berhenti cegukan dan kembali ke aktivitas normalnya yang membosankan.
+
+## Dalang di Balik Tirai Asap
+
+Namun, cerita ini belum berakhir. Saat krisis kosmetik mereda dan kota kembali normal (meskipun sedikit berbau kumbang hancur), Dr. Guntur Gempa menemukan satu anomali terakhir dalam catatannya. Getaran mesin Pijar Persona yang memicu masalah itu... frekuensinya tidak konstan. Ada periode-periode tertentu di mana getarannya sengaja *ditingkatkan* ke tingkat resonansi berbahaya, bertepatan dengan saat-saat Pak Angin Ribut memberikan "saran" teknis kepada Pijar Persona mengenai lokasi penambangan terbaik atau saat ia membocorkan data seismik "terpilih" kepada Dr. Guntur untuk mengalihkan perhatiannya.
+
+Dr. Guntur menatap foto Pak Angin Ribut yang sedang tersenyum lebar di koran lokal, mempromosikan "Paket Wisata Pemulihan Kulit Pasca-Vulkanik". Sebuah kecurigaan dingin merayapinya. Mungkinkah Pak Angin Ribut, sang Kepala Dinas Pariwisata yang ramah, yang secara halus menyabotase Pijar Persona dan memanipulasi data geologi, semuanya demi... apa? Menguasai pasar salep kumbang? Menciptakan atraksi wisata horor-kosmetik? Atau hanya karena ia bosan dengan sate bekicot dan ingin sedikit kekacauan?
+
+Pertanyaan itu menggantung di udara, seberat awan abu yang baru saja reda. Gunung Meletup-Letup kembali tenang, mungkin sedang merencanakan repertoar suara aneh berikutnya. Ratna Pijar sudah merancang lini produk baru berbasis kumbang. Bambang Kawah mendapatkan bonus dan promosi menjadi Kepala Divisi Entomologi Vulkanik. Dan Dr. Guntur Gempa? Ia hanya bisa menuang secangkir kopi lagi, menatap seismografnya yang kini menampilkan garis datar membosankan, dan bertanya-tanya apakah cicak di dinding tahu lebih banyak daripada yang terlihat. Di dunia yang ditenagai oleh kosmetik vulkanik dan birokrasi absurd, mungkin hanya seekor reptil kecil yang benar-benar memahami gambaran besarnya. Atau mungkin juga tidak. Sulit untuk mengatakannya.
+
+---
+**Illustration:** "A chaotic scene inside a high-end beauty salon during the 'volcanic side effect crisis'. Panicked socialites with faintly glowing orange cracks on their faces and small puffs of sulfur smoke rising from their skin are being calmed down by Bambang Kawah, a rugged man in an orange mining uniform, awkwardly applying a glowing green paste made from crushed iridescent beetles onto their cheeks using a makeup spatula. In the background, Ratna Pijar, a woman with gravity-defying hair, is excitedly sketching new product designs featuring beetles on a napkin, while a bored-looking cactus sits on a nearby pedestal."
