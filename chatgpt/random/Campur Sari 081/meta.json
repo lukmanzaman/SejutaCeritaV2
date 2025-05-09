@@ -1,0 +1,3512 @@
+{
+  "name": "Campur Sari 081",
+  "path": "chatgpt/random/Campur Sari 081",
+  "files": [
+    {
+      "name": "Ayam-Kertas-budaya-jepang.md",
+      "title": "Akademi Origami Ayam dan Seni Bertahan Hidup",
+      "path": "chatgpt/random/Campur Sari 081/Ayam-Kertas-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.687800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Balon-Udara-Ikan-tuna-berenang.md",
+      "title": "Tuna Menantang Gravitas",
+      "path": "chatgpt/random/Campur Sari 081/Balon-Udara-Ikan-tuna-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.687800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Balon-Udara-suara-bising-rakit.md",
+      "title": "Balon Udara dan Misteri Suara Bising di Tengah Danau",
+      "path": "chatgpt/random/Campur Sari 081/Balon-Udara-suara-bising-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.688802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ban-Bekas-Sapi-sekolah-bagi-calon-supervillain.md",
+      "title": "Ban Bekas dan Sapi dalam Akademi Supervillain",
+      "path": "chatgpt/random/Campur Sari 081/Ban-Bekas-Sapi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.688802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ban-Bekas-harta-karun-sungai.md",
+      "title": "Misteri Ban Bekas dan Sungai Emas",
+      "path": "chatgpt/random/Campur Sari 081/Ban-Bekas-harta-karun-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.690038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ban-Bekas-kerupuk-angin-ribut.md",
+      "title": "Misteri Ban Bekas dan Kerupuk di Tengah Angin Ribut",
+      "path": "chatgpt/random/Campur Sari 081/Ban-Bekas-kerupuk-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.690038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ban-Bekas-penggemukan-ternak-gaun-malam.md",
+      "title": "Gaun Malam, Ban Bekas, dan Ternak yang Semakin Montok",
+      "path": "chatgpt/random/Campur Sari 081/Ban-Bekas-penggemukan-ternak-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.690038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bantal-Guling-daging-sapi-wagyu-termahal-turis-dari-planet-lain.md",
+      "title": "Petualangan Wagyu dan Bantal Guling di Restoran Tepi Galaksi",
+      "path": "chatgpt/random/Campur Sari 081/Bantal-Guling-daging-sapi-wagyu-termahal-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.691295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Mainan-Anak-anak-film-kartun.md",
+      "title": "Pertemuan Rahasia di Gudang Batu Bata",
+      "path": "chatgpt/random/Campur Sari 081/Batu-Bata-Mainan-Anak-anak-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.691295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bayangan-pupuk-kandang.md",
+      "title": "Misteri Bau-Bauan dan Bayangan Batu Bata",
+      "path": "chatgpt/random/Campur Sari 081/Batu-Bata-bayangan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.691295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-mengetik-harta-karun.md",
+      "title": "Petualangan Aneh dalam Mencari Batu Bata Legendaris",
+      "path": "chatgpt/random/Campur Sari 081/Batu-Bata-mengetik-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.692297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-peta-dunia-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Batu Bata Pemalu",
+      "path": "chatgpt/random/Campur Sari 081/Batu-Bata-peta-dunia-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.692995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Bawang-Putih-Pohon-kelapa-geografi.md",
+      "title": "Persekutuan Geografis Bawang Putih dan Pohon Kelapa",
+      "path": "chatgpt/random/Campur Sari 081/Bawang-Putih-Pohon-kelapa-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.692995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang-Putih-ayam-goreng-film-berbiaya-murah.md",
+      "title": "Operasi Rahasia Ayam Goreng dan Bawang Putih",
+      "path": "chatgpt/random/Campur Sari 081/Bawang-Putih-ayam-goreng-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.692995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang-Putih-kelaparan-gerimis.md",
+      "title": "Strategi Bawang Putih di Tengah Kelaparan Gerimis",
+      "path": "chatgpt/random/Campur Sari 081/Bawang-Putih-kelaparan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.694041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Bebek-benda-luar-angkasa-supermassive-perjalanan-laut.md",
+      "title": "Misteri Bebek Supermassive dan Petualangan Laut yang Tak Terduga",
+      "path": "chatgpt/random/Campur Sari 081/Bebek-benda-luar-angkasa-supermassive-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.694041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bebek-es-teh-sirkus.md",
+      "title": "Sirkus Bebek dan Misteri Es Teh yang Tak Pernah Cair",
+      "path": "chatgpt/random/Campur Sari 081/Bebek-es-teh-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.695169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Bebek-kombinasi-warna-bintang-jatuh.md",
+      "title": "Bebek, Cat Warna-Warni, dan Bintang Jatuh yang Ambisius",
+      "path": "chatgpt/random/Campur Sari 081/Bebek-kombinasi-warna-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.695169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Bebek-penggemukan-ternak-hujan-es.md",
+      "title": "Rencana Jenius Bebek dan Ladang Hujan Es",
+      "path": "chatgpt/random/Campur Sari 081/Bebek-penggemukan-ternak-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.696172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-desain-logo-gang-kecil.md",
+      "title": "Misteri Botol Kaca dan Logo di Gang Sempit",
+      "path": "chatgpt/random/Campur Sari 081/Botol-Kaca-desain-logo-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.696583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-galaksi-bintang-wisata-kota.md",
+      "title": "Tur Galaksi dan Koleksi Botol Kaca yang Menghebohkan",
+      "path": "chatgpt/random/Campur Sari 081/Botol-Kaca-galaksi-bintang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.696583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bunga-Mawar-nasi-gunung-berapi.md",
+      "title": "Aroma Mawar di Tengah Ledakan Gunung Nasi",
+      "path": "chatgpt/random/Campur Sari 081/Bunga-Mawar-nasi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.696583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol-gedung-bertingkat-etalase-toko.md",
+      "title": "Misteri Toko Cendol Tertinggi di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/Cendol-gedung-bertingkat-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.697585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol-kedinginan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Cendol di Tengah Kebingungan yang Membeku",
+      "path": "chatgpt/random/Campur Sari 081/Cendol-kedinginan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.697585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol-pistol-air-rawa-yang-seram.md",
+      "title": "Misteri Pistol Air dan Cendol di Tengah Rawa Seram",
+      "path": "chatgpt/random/Campur Sari 081/Cendol-pistol-air-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.698873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Sendok-garpu-bulan-purnama.md",
+      "title": "Kesalahan Strategis di Malam Bulan Purnama",
+      "path": "chatgpt/random/Campur Sari 081/Cermin-Sendok-garpu-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.698873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sarung-tangan-junk-food.md",
+      "title": "Konspirasi di Balik Sarung Tangan Anti Minyak Goreng",
+      "path": "chatgpt/random/Campur Sari 081/Cermin-sarung-tangan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.699873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat-Batangan-bernyanyi-lukisan-gua.md",
+      "title": "Ekspedisi Cokelat dan Lagu di Gua Misterius",
+      "path": "chatgpt/random/Campur Sari 081/Cokelat-Batangan-bernyanyi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.700516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cokelat-Batangan-funitur-jenis-baru-turis-dari-planet-lain.md",
+      "title": "Turis Intergalaksi Dan Kursi Berbentuk Cokelat",
+      "path": "chatgpt/random/Campur Sari 081/Cokelat-Batangan-funitur-jenis-baru-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.700516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat-Batangan-kuliner-ekstrim-gerhana-bulan.md",
+      "title": "Petualangan Kuliner di Bawah Gerhana Bulan",
+      "path": "chatgpt/random/Campur Sari 081/Cokelat-Batangan-kuliner-ekstrim-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.700516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Daftar-belanja-daging-sapi-wagyu-termahal-kapal-karam.md",
+      "title": "Petualangan Wagyu di Tengah Laut",
+      "path": "chatgpt/random/Campur Sari 081/Daftar-belanja-daging-sapi-wagyu-termahal-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.701834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Daftar-belanja-ikan-mas-perang-makanan.md",
+      "title": "Bencana di Supermarket dan Ikan Mas yang Malang",
+      "path": "chatgpt/random/Campur Sari 081/Daftar-belanja-ikan-mas-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.702351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Dasi-Kupu-kupu-berenang-bakso.md",
+      "title": "Klub Renang dan Misteri Dasi Kupu-Kupu Bakso",
+      "path": "chatgpt/random/Campur Sari 081/Dasi-Kupu-kupu-berenang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.702351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-Sapu-Lidi-drum-alat-musik.md",
+      "title": "Kompetisi Donat Antar Desa yang Berujung pada Serangan Sapu Lidi dan Konser Drum Impromptu",
+      "path": "chatgpt/random/Campur Sari 081/Donat-Sapu-Lidi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.702351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Donat-berenang-pikiran.md",
+      "title": "Persekongkolan Rahasia Klub Renang dan Donat",
+      "path": "chatgpt/random/Campur Sari 081/Donat-berenang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.703353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Drama-Radio-gas-mulia-rambut-palsu.md",
+      "title": "Hari-Hari Aneh di Studio Radio Neon FM",
+      "path": "chatgpt/random/Campur Sari 081/Drama-Radio-gas-mulia-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.704509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Drama-Radio-pikiran-nafsu-makan.md",
+      "title": "Pikiran yang Lapar dan Drama yang Mengudara",
+      "path": "chatgpt/random/Campur Sari 081/Drama-Radio-pikiran-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.704509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ember-air-bernyanyi-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Kompetisi Ember Bernyanyi",
+      "path": "chatgpt/random/Campur Sari 081/Ember-air-bernyanyi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.704509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ember-air-martabak-jejak-kaki.md",
+      "title": "Jejak Misterius di Lantai Martabak",
+      "path": "chatgpt/random/Campur Sari 081/Ember-air-martabak-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.705739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ember-air-mumi-mesir-kriteria-barang-mewah.md",
+      "title": "Mumi, Ember Air, dan Standar Barang Mewah",
+      "path": "chatgpt/random/Campur Sari 081/Ember-air-mumi-mesir-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.706303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ember-air-pisau-menguap-ngantuk.md",
+      "title": "Kompetisi Memotong Pisang di Tengah Kantuk Kolektif",
+      "path": "chatgpt/random/Campur Sari 081/Ember-air-pisau-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.706303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ember-air-serangan-hama-lumba-lumba.md",
+      "title": "Operasi Lumba-Lumba dan Ember Penyemprot Hama",
+      "path": "chatgpt/random/Campur Sari 081/Ember-air-serangan-hama-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.706303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gamelan-kelelawar-asuransi-yang-tidak-umum.md",
+      "title": "Ketika Kelelawar Memainkan Gamelan untuk Klaim Asuransi",
+      "path": "chatgpt/random/Campur Sari 081/Gamelan-kelelawar-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.707305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gamelan-keripik-galaksi-bintang.md",
+      "title": "Festival Gamelan Antarplanet dan Misteri Keripik Kosmik",
+      "path": "chatgpt/random/Campur Sari 081/Gamelan-keripik-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.707305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gelas-berkeringat-perjalanan-darat.md",
+      "title": "Gelas Berkeringat dalam Perjalanan Epik ke Restoran Teraneh di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/Gelas-berkeringat-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.708494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Gelas-perikanan-tokoh-figuran.md",
+      "title": "Konferensi Gelas di Pasar Ikan",
+      "path": "chatgpt/random/Campur Sari 081/Gelas-perikanan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.708494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-Kasur-berenang.md",
+      "title": "Misteri Gudang Kasur dan Kompetisi Berenang Tak Terduga",
+      "path": "chatgpt/random/Campur Sari 081/Gudang-Kasur-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.708494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Gudang-balsem-gosok-sunyi-senyap.md",
+      "title": "Misteri Gudang Balsem Gosok di Tengah Kesunyian",
+      "path": "chatgpt/random/Campur Sari 081/Gudang-balsem-gosok-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.709876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Korek-Api-barang-retro.md",
+      "title": "Misteri Korek Api Retro di Halaman Rumah",
+      "path": "chatgpt/random/Campur Sari 081/Halaman-rumah-Korek-Api-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.709876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Roti-Tawar-membaca.md",
+      "title": "Misteri Roti Tawar dan Halaman Rumah yang Terlalu Hijau",
+      "path": "chatgpt/random/Campur Sari 081/Halaman-rumah-Roti-Tawar-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.709876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan-tuna-Kereta-Api-sarung-tangan.md",
+      "title": "Tuna Ekspres dan Misteri Sarung Tangan yang Hilang",
+      "path": "chatgpt/random/Campur Sari 081/Ikan-tuna-Kereta-Api-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.710896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ikan-tuna-Kertas-kacamata-baca.md",
+      "title": "Tuna, Kertas, dan Kacamata Baca di Balik Layar Detektif",
+      "path": "chatgpt/random/Campur Sari 081/Ikan-tuna-Kertas-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.711647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan-tuna-Terompet-memasak.md",
+      "title": "Restoran Tuna dan Terompet yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/random/Campur Sari 081/Ikan-tuna-Terompet-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.711647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ikan-tuna-pesta-tidak-jelas-minuman-soda.md",
+      "title": "Misteri Tuna di Pesta Soda yang Tidak Jelas",
+      "path": "chatgpt/random/Campur Sari 081/Ikan-tuna-pesta-tidak-jelas-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.711647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jalan-Setapak-es-teh-kabut-tebal.md",
+      "title": "Misteri Jalan Setapak dan Es Teh yang Tak Pernah Dingin",
+      "path": "chatgpt/random/Campur Sari 081/Jalan-Setapak-es-teh-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.712649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jalan-Setapak-kliping-berita-buah-segar.md",
+      "title": "Misteri Buah Liar di Jalan Setapak",
+      "path": "chatgpt/random/Campur Sari 081/Jalan-Setapak-kliping-berita-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.712649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jalan-Setapak-mikroskop-dinding-tembok.md",
+      "title": "Misteri Jalan Setapak yang Membenci Mikroskop",
+      "path": "chatgpt/random/Campur Sari 081/Jalan-Setapak-mikroskop-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.714009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-Paku-budaya-viking.md",
+      "title": "Strategi Jam Dinding dan Paku dalam Pertempuran Viking Modern",
+      "path": "chatgpt/random/Campur Sari 081/Jam-Dinding-Paku-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.714009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-belalang-baju-hazmat.md",
+      "title": "Misteri Jam Dinding yang Mengatur Koloni Belalang",
+      "path": "chatgpt/random/Campur Sari 081/Jam-Dinding-belalang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.714009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-bola-plastik-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Misteri Jam Dinding yang Hilang",
+      "path": "chatgpt/random/Campur Sari 081/Jam-Dinding-bola-plastik-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.715339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jam-Dinding-gerimis-perikanan.md",
+      "title": "Rahasia Jam Dinding di Tengah Pasar Ikan",
+      "path": "chatgpt/random/Campur Sari 081/Jam-Dinding-gerimis-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.715339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jam-Dinding-tanaman-langka-kursi-yg-nyaman.md",
+      "title": "Misteri Jam Dinding Kuno di Toko Antik Pak Darman",
+      "path": "chatgpt/random/Campur Sari 081/Jam-Dinding-tanaman-langka-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.716274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-kegiatan-merambah-pantai-tanda-tangan.md",
+      "title": "Misteri Jendela Pantai dan Tanda Tangan yang Membingungkan",
+      "path": "chatgpt/random/Campur Sari 081/Jendela-kegiatan-merambah-pantai-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.716274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jendela-pesta-tidak-jelas-skripsi-mahasiswa.md",
+      "title": "Pesta Paling Misterius yang Pernah Melibatkan Jendela dan Skripsi",
+      "path": "chatgpt/random/Campur Sari 081/Jendela-pesta-tidak-jelas-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.716274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jeruk-kegalauan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Jeruk Galau dan Revolusi Varietas Super",
+      "path": "chatgpt/random/Campur Sari 081/Jeruk-kegalauan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.717650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jeruk-kegiatan-merambah-pantai-marketing.md",
+      "title": "Strategi Jeruk dan Pasir Pantai",
+      "path": "chatgpt/random/Campur Sari 081/Jeruk-kegiatan-merambah-pantai-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.717650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jeruk-nostalgia-marketing.md",
+      "title": "Jeruk Kenangan dan Kampanye Pemasaran yang Terlalu Jauh",
+      "path": "chatgpt/random/Campur Sari 081/Jeruk-nostalgia-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.717650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Kereta-Api-kepiting.md",
+      "title": "Petualangan Luar Biasa di Atas Kereta Kacang Ekspres",
+      "path": "chatgpt/random/Campur Sari 081/Kacang-Kereta-Api-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.718972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Paku-rakit.md",
+      "title": "Operasi Rakit dan Kacang di Tengah Danau Misterius",
+      "path": "chatgpt/random/Campur Sari 081/Kacang-Paku-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.718972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-Permen-Karet-rasi-bintang.md",
+      "title": "Klub Astronomi, Kacang, dan Misteri Permen Karet",
+      "path": "chatgpt/random/Campur Sari 081/Kacang-Permen-Karet-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.718972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-bola-plastik-funitur-jenis-baru.md",
+      "title": "Revolusi Furnitur Anti-Gravitasi dan Kacang Bulat Plastik",
+      "path": "chatgpt/random/Campur Sari 081/Kacang-bola-plastik-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.719974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kacang-penyakit-karangan-manusia-purba.md",
+      "title": "Kacang yang Menyelamatkan Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/random/Campur Sari 081/Kacang-penyakit-karangan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.720735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kacang-pesta-tidak-jelas-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pesta Kacang dan Keajaiban Barang Tak Berguna",
+      "path": "chatgpt/random/Campur Sari 081/Kacang-pesta-tidak-jelas-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.720735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-dosen-filsafat-kabut-tebal.md",
+      "title": "Seminar Kabut dan Kalkulasi Tak Terhingga",
+      "path": "chatgpt/random/Campur Sari 081/Kalkulator-dosen-filsafat-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.720735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kuliner-ekstrim-tanda-tangan.md",
+      "title": "Kalkulator Resep Rahasia dan Kejadian Kuliner yang Menghancurkan Logika",
+      "path": "chatgpt/random/Campur Sari 081/Kalkulator-kuliner-ekstrim-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.721737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-robot-sirkus.md",
+      "title": "Sirkus Robotik dan Kalkulator Bertangan Dua",
+      "path": "chatgpt/random/Campur Sari 081/Kalkulator-robot-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.721737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-suara-jangkrik-banjir.md",
+      "title": "Kalkulator, Jangkrik, dan Banjir Sangat Tidak Terduga",
+      "path": "chatgpt/random/Campur Sari 081/Kalkulator-suara-jangkrik-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.722965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kambing-koleksi-perangko-perjalanan-laut.md",
+      "title": "Rahasia Kambing Filatelis dan Kapal Tua yang Tenggelam",
+      "path": "chatgpt/random/Campur Sari 081/Kambing-koleksi-perangko-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.723416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kambing-rempah-rempah-baju-bekas.md",
+      "title": "Kambing yang Mencium Aroma Karir",
+      "path": "chatgpt/random/Campur Sari 081/Kambing-rempah-rempah-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.723416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Bunga-Mawar-nasi.md",
+      "title": "Misteri Kasur Mawar dan Penggorengan Nasi di Balik Tirai",
+      "path": "chatgpt/random/Campur Sari 081/Kasur-Bunga-Mawar-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.724314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kasur-Sendok-garpu-naskah-kuno.md",
+      "title": "Kasur, Sendok Garpu, dan Naskah Kuno yang Membingungkan",
+      "path": "chatgpt/random/Campur Sari 081/Kasur-Sendok-garpu-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.724314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-Udang-Goreng-kapal-pesiar.md",
+      "title": "Misteri Kasur Emas dan Udang Goreng Termahal di Lautan",
+      "path": "chatgpt/random/Campur Sari 081/Kasur-Udang-Goreng-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.724314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kasur-game-komputer-seniman-jalanan.md",
+      "title": "Persekongkolan Kasur, Game, dan Jalanan",
+      "path": "chatgpt/random/Campur Sari 081/Kasur-game-komputer-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.725317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kebun-binatang-daging-sapi-wagyu-termahal-singkongubi.md",
+      "title": "Kebun Binatang, Wagyu, dan Misteri Singkong",
+      "path": "chatgpt/random/Campur Sari 081/Kebun-binatang-daging-sapi-wagyu-termahal-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.725317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kebun-binatang-junk-food-kehidupan-santai.md",
+      "title": "Liburan Santai di Kebun Binatang Junk Food",
+      "path": "chatgpt/random/Campur Sari 081/Kebun-binatang-junk-food-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.726585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kebun-binatang-kota-bawah-tanah-ransum-makanan.md",
+      "title": "Safari Bawah Tanah dan Misteri Ransum yang Hilang",
+      "path": "chatgpt/random/Campur Sari 081/Kebun-binatang-kota-bawah-tanah-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.726585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kebun-binatang-permen-rasa-baru-penyu.md",
+      "title": "Misteri Penyu dan Permen Rasa Salak di Kebun Binatang",
+      "path": "chatgpt/random/Campur Sari 081/Kebun-binatang-permen-rasa-baru-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.726585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kebun-binatang-waktu-gaun-malam.md",
+      "title": "Gaun Malam, Jam Pasir, dan Seekor Llama",
+      "path": "chatgpt/random/Campur Sari 081/Kebun-binatang-waktu-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.727978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-Balon-Udara-printer-makanan-3D.md",
+      "title": "Misi Rahasia di Atas Balon Udara Keju",
+      "path": "chatgpt/random/Campur Sari 081/Keju-Balon-Udara-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.727978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keju-Ikan-tuna-penyu.md",
+      "title": "Dilema Pencuri Keju, Tuna, dan Penyu",
+      "path": "chatgpt/random/Campur Sari 081/Keju-Ikan-tuna-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.727978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-kaligrafi-jalan-buntu.md",
+      "title": "Keju, Kaligrafi, dan Jalan Buntu dalam Perjalanan yang Tidak Terduga",
+      "path": "chatgpt/random/Campur Sari 081/Keju-kaligrafi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.728980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-paracetamol-penggemukan-ternak.md",
+      "title": "Keju Paracetamol dan Sapi-Sapi yang Tersinggung",
+      "path": "chatgpt/random/Campur Sari 081/Keju-paracetamol-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.728980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keju-pintu-gerbang-lapangan-kosong.md",
+      "title": "Misteri Keju di Lapangan Kosong",
+      "path": "chatgpt/random/Campur Sari 081/Keju-pintu-gerbang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.730204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kendi-Tanah-Liat-resep-nenek-rasa-malas.md",
+      "title": "Resep Nenek dan Rahasia Kendi Tanah Liat di Desa Malas",
+      "path": "chatgpt/random/Campur Sari 081/Kendi-Tanah-Liat-resep-nenek-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.730204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kentang-Goreng-Kipas-Angin-kegalauan.md",
+      "title": "Kentang Goreng Merenung di Bawah Kipas Angin",
+      "path": "chatgpt/random/Campur Sari 081/Kentang-Goreng-Kipas-Angin-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.730204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Daftar-belanja-baju-hazmat.md",
+      "title": "Pertemuan Tak Terduga di Supermarket",
+      "path": "chatgpt/random/Campur Sari 081/Keranjang-Daftar-belanja-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.731785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-Sepatu-catatan-kecil.md",
+      "title": "Seminar Sepatu dan Keranjang: Sebuah Kehidupan dalam Catatan Kecil",
+      "path": "chatgpt/random/Campur Sari 081/Keranjang-Sepatu-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.731785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-burung-merak-minuman-soda.md",
+      "title": "Misteri Keranjang, Burung Merak, dan Soda yang Menggelegak",
+      "path": "chatgpt/random/Campur Sari 081/Keranjang-burung-merak-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.731785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Keranjang-gosip-selebriti-sunyi-senyap.md",
+      "title": "Konspirasi Keranjang Gosip di Desa Sunyi",
+      "path": "chatgpt/random/Campur Sari 081/Keranjang-gosip-selebriti-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.732787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Keranjang-halilintar-bersih-bersih-mingguan.md",
+      "title": "Minggu Terakhir Sebelum Halilintar Menyambar",
+      "path": "chatgpt/random/Campur Sari 081/Keranjang-halilintar-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.733518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bekal-piknik-berita-dunia.md",
+      "title": "Piknik Kereta Api dan Konspirasi Sandwich",
+      "path": "chatgpt/random/Campur Sari 081/Kereta-Api-bekal-piknik-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.733518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kertas-science-fiction-mimpi-buruk.md",
+      "title": "Tumpukan Kertas dan Rahasia Mesin Fotokopi Antarwaktu",
+      "path": "chatgpt/random/Campur Sari 081/Kertas-science-fiction-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.733518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas-Angin-kebingungan-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Kipas Angin dan Misteri Angin Timur",
+      "path": "chatgpt/random/Campur Sari 081/Kipas-Angin-kebingungan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.734520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas-Angin-spidol-warna-ekonomi-global.md",
+      "title": "Kipas Angin, Spidol, dan Kejatuhan Ekonomi Dunia",
+      "path": "chatgpt/random/Campur Sari 081/Kipas-Angin-spidol-warna-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.734520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kopi-Bubuk-Jalan-Setapak-pembaca-berita.md",
+      "title": "Kopi Bubuk dan Jalan Setapak yang Mengubah Dunia",
+      "path": "chatgpt/random/Campur Sari 081/Kopi-Bubuk-Jalan-Setapak-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.735718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kue-lebaran-Jam-Dinding-baju-bekas.md",
+      "title": "Persekutuan Rahasia Jam Lebaran",
+      "path": "chatgpt/random/Campur Sari 081/Kue-lebaran-Jam-Dinding-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.735718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kue-lebaran-Mie-Instan-keripik.md",
+      "title": "Konspirasi Tiga Kudapan",
+      "path": "chatgpt/random/Campur Sari 081/Kue-lebaran-Mie-Instan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.736721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kue-lebaran-berkeringat-buah-labu.md",
+      "title": "Misteri Kue Lebaran Berkeringat di Festival Labu Tahunan",
+      "path": "chatgpt/random/Campur Sari 081/Kue-lebaran-berkeringat-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.737105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kue-lebaran-firaun-mesir-rambut-palsu.md",
+      "title": "Rahasia Kue Lebaran Sang Firaun dan Misteri Rambut Palsu",
+      "path": "chatgpt/random/Campur Sari 081/Kue-lebaran-firaun-mesir-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.737105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kue-lebaran-rasa-malas-badai-salju.md",
+      "title": "Sepiring Nastar di Tengah Badai",
+      "path": "chatgpt/random/Campur Sari 081/Kue-lebaran-rasa-malas-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.737105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kunci-Gembok-buah-labu-pohon-tertinggi.md",
+      "title": "Misteri Labu dan Pohon yang Menantang Gravitasi",
+      "path": "chatgpt/random/Campur Sari 081/Kunci-Gembok-buah-labu-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.738107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Lampu-Minyak-ikan-mas-perbaikan-jalan.md",
+      "title": "Lampu Minyak, Ikan Mas, dan Jalur Kegagalan yang Diaspal Ulang",
+      "path": "chatgpt/random/Campur Sari 081/Lampu-Minyak-ikan-mas-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.738826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Lem-Uhu-Ban-Bekas-penyu.md",
+      "title": "Konspirasi Ban Bekas di Tepi Pantai",
+      "path": "chatgpt/random/Campur Sari 081/Lem-Uhu-Ban-Bekas-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.738826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem-Uhu-Ikan-tuna-bersih-bersih-mingguan.md",
+      "title": "Klub Pembersih Tuna dan Lem Uhu",
+      "path": "chatgpt/random/Campur Sari 081/Lem-Uhu-Ikan-tuna-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.738826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Lem-Uhu-reklamasi-pantai-siaran-radio.md",
+      "title": "Rahasia Lem Uhu sebagai Penyelamat Ekosistem Pantai",
+      "path": "chatgpt/random/Campur Sari 081/Lem-Uhu-reklamasi-pantai-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.739828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Lilin-kebingungan-mikroskop.md",
+      "title": "Misteri Lilin yang Membingungkan di Bawah Mikroskop",
+      "path": "chatgpt/random/Campur Sari 081/Lilin-kebingungan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.739828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Lonceng-Nyamuk-angin-ribut.md",
+      "title": "Lonceng Nyamuk dan Angin Ribut di Kampung Tepi Rawa",
+      "path": "chatgpt/random/Campur Sari 081/Lonceng-Nyamuk-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.741013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lonceng-barang-retro-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Lonceng dan Ular Guling di Desa Bongkaran",
+      "path": "chatgpt/random/Campur Sari 081/Lonceng-barang-retro-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.741013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lonceng-drama-berseri-sumber-energi.md",
+      "title": "Lonceng dan Krisis Energi di Desa Tukang Tiru",
+      "path": "chatgpt/random/Campur Sari 081/Lonceng-drama-berseri-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.741013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lonceng-hantu-minyak-angin.md",
+      "title": "Misteri Lonceng Berbunyi dan Minyak Angin Penangkal Hantu",
+      "path": "chatgpt/random/Campur Sari 081/Lonceng-hantu-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.742381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lonceng-martabak-desain-font.md",
+      "title": "Lonceng Martabak dan Font yang Mengubah Dunia",
+      "path": "chatgpt/random/Campur Sari 081/Lonceng-martabak-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.742381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lonceng-olahraga-tinju-burung-pemakan-bangkai.md",
+      "title": "Klub Tinju Lonceng Pemakan Bangkai",
+      "path": "chatgpt/random/Campur Sari 081/Lonceng-olahraga-tinju-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.742381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Lonceng-permainan-ular-tangga-reklamasi-pantai.md",
+      "title": "Misteri Lonceng yang Berdering di Tengah Reklamasi Pantai",
+      "path": "chatgpt/random/Campur Sari 081/Lonceng-permainan-ular-tangga-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.743383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Madu-Murni-angin-hutan-yang-lebat.md",
+      "title": "Petualangan Konyol Pemburu Madu Terhebat",
+      "path": "chatgpt/random/Campur Sari 081/Madu-Murni-angin-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.744187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Madu-Murni-daur-ulang-kisah-petualangan.md",
+      "title": "Petualangan Madu dan Botol Plastik",
+      "path": "chatgpt/random/Campur Sari 081/Madu-Murni-daur-ulang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.744187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Madu-Murni-permainan-kartu-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Sehat dan Kartu Remi di Toko Madu Pak Darsono",
+      "path": "chatgpt/random/Campur Sari 081/Madu-Murni-permainan-kartu-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.745188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Madu-Murni-rasa-malas-funitur-jenis-baru.md",
+      "title": "Revolusi Kursi Madu Murni",
+      "path": "chatgpt/random/Campur Sari 081/Madu-Murni-rasa-malas-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.745188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-paracetamol-awan-mendung.md",
+      "title": "Mangga Paracetamol dan Gerutu Awan Mendung",
+      "path": "chatgpt/random/Campur Sari 081/Mangga-paracetamol-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.746072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mangga-rejeki-nomplok-restoran.md",
+      "title": "Mangga Emas di Warung Mangkrak",
+      "path": "chatgpt/random/Campur Sari 081/Mangga-rejeki-nomplok-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.746072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Meja-iuran-warga-badai-salju.md",
+      "title": "Meja Panjang di Tengah Badai dan Drama Iuran Warga",
+      "path": "chatgpt/random/Campur Sari 081/Meja-iuran-warga-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.746072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Meja-msg-monosodium-glutamat-rakit.md",
+      "title": "Rakit MSG dan Meja Rahasia",
+      "path": "chatgpt/random/Campur Sari 081/Meja-msg-monosodium-glutamat-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.747074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Meja-rental-kendaraan-aneh-ramuan-minuman.md",
+      "title": "Meja, Kendaraan Penyewa, dan Ramuan yang Tak Sengaja Menyebabkan Kekacauan",
+      "path": "chatgpt/random/Campur Sari 081/Meja-rental-kendaraan-aneh-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.747849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-awan-mendung-kisah-petualangan.md",
+      "title": "Petualangan di Bawah Langit yang Menyeduh",
+      "path": "chatgpt/random/Campur Sari 081/Mie-Instan-awan-mendung-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.747849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-hutan-yang-lebat-zebra.md",
+      "title": "Zebra, Mie Instan, dan Rahasia Hutan Lebat",
+      "path": "chatgpt/random/Campur Sari 081/Mie-Instan-hutan-yang-lebat-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.747849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Mie-Instan-kamus-protein-shake.md",
+      "title": "Kompetisi Kuliner Kamus Mie Instan dan Protein Shake",
+      "path": "chatgpt/random/Campur Sari 081/Mie-Instan-kamus-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.749192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Mie-Instan-vitamin-C-pasar-tradisional.md",
+      "title": "Misi Rahasia Vitamin C di Pasar Tradisional",
+      "path": "chatgpt/random/Campur Sari 081/Mie-Instan-vitamin-C-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.749192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nanas-Kaleng-daging-sapi-wagyu-termahal-kebijakan-pajak-baru.md",
+      "title": "Pajak Nanas dan Wagyu: Sebuah Revolusi di Meja Makan",
+      "path": "chatgpt/random/Campur Sari 081/Nanas-Kaleng-daging-sapi-wagyu-termahal-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.749192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nanas-Kaleng-kehausan-junk-food.md",
+      "title": "Krisis Nanas Kaleng di Tengah Gurun Junk Food",
+      "path": "chatgpt/random/Campur Sari 081/Nanas-Kaleng-kehausan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.750584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nanas-Kaleng-martabak-penemuan-bersejarah.md",
+      "title": "Misteri Nanas Kaleng dan Martabak Abadi",
+      "path": "chatgpt/random/Campur Sari 081/Nanas-Kaleng-martabak-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.750584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nanas-Kaleng-miniatur-hewan-plastik-kuda-terbang.md",
+      "title": "Rahasia di Balik Parade Kuda Terbang",
+      "path": "chatgpt/random/Campur Sari 081/Nanas-Kaleng-miniatur-hewan-plastik-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.751491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nanas-Kaleng-waktu-kaligrafi.md",
+      "title": "Misteri Surat Kaligrafi dan Nanas Kaleng dalam Lintasan Waktu",
+      "path": "chatgpt/random/Campur Sari 081/Nanas-Kaleng-waktu-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.751491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-Meja-kaset-pita.md",
+      "title": "Meja, Nyamuk, dan Kaset Pita dalam Konspirasi yang Tak Terduga",
+      "path": "chatgpt/random/Campur Sari 081/Nyamuk-Meja-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.752493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-anggota-DPR-gelembung-sabun.md",
+      "title": "Seminar Gelembung Sabun dan Revolusi Nyamuk",
+      "path": "chatgpt/random/Campur Sari 081/Nyamuk-anggota-DPR-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.752493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-gerakan-lambat-kelomanghermit-crab.md",
+      "title": "Kompetisi Lambat Teraneh di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/Nyamuk-gerakan-lambat-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.753281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Nyamuk-hutan-lebat-fenomena-pasang-surut.md",
+      "title": "Strategi Nyamuk di Hutan Pasang Surut",
+      "path": "chatgpt/random/Campur Sari 081/Nyamuk-hutan-lebat-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.753281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk-sumpit-geografi.md",
+      "title": "Peta yang Salah, Sumpit, dan Pertarungan Epik Melawan Nyamuk",
+      "path": "chatgpt/random/Campur Sari 081/Nyamuk-sumpit-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.753281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Obeng-Telur-Asin-donasisumbangan.md",
+      "title": "Obeng Telur Asin dan Kotak Amal Misterius",
+      "path": "chatgpt/random/Campur Sari 081/Obeng-Telur-Asin-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.754618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Obeng-ikan-hiu-halte-bus.md",
+      "title": "Halte Bus dan Obeng Terbesar di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/Obeng-ikan-hiu-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.754618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Oreo-musim-gugur-wisata-kota.md",
+      "title": "Misteri Paket Oreo di Musim Gugur",
+      "path": "chatgpt/random/Campur Sari 081/Oreo-musim-gugur-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.755619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pakan-Ternak-gitar-harmonika.md",
+      "title": "Festival Musik dan Pakan Ternak",
+      "path": "chatgpt/random/Campur Sari 081/Pakan-Ternak-gitar-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.755619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Paku-Piring-sistem-operasi-DOS.md",
+      "title": "Penemuan Revolusioner Toko Peralatan Bekas dan Piring Pecah",
+      "path": "chatgpt/random/Campur Sari 081/Paku-Piring-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.755619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Paku-burung-bangau-rumah-kosong.md",
+      "title": "Misteri Burung Bangau di Rumah Paku",
+      "path": "chatgpt/random/Campur Sari 081/Paku-burung-bangau-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.756620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Paku-perjalanan-darat-pohon-tertinggi.md",
+      "title": "Perjalanan Epik Menuju Pohon yang Tak Pernah Dikira",
+      "path": "chatgpt/random/Campur Sari 081/Paku-perjalanan-darat-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.757352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Paku-telegram-budaya-amerika-americana.md",
+      "title": "Paku, Telegram, dan Jati Diri Amerika",
+      "path": "chatgpt/random/Campur Sari 081/Paku-telegram-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.757352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Paku-teropong-desain-font.md",
+      "title": "Misteri Font Teropong dan Paku yang Mengguncang Dunia Tipografi",
+      "path": "chatgpt/random/Campur Sari 081/Paku-teropong-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.757352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Paku-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya-gerimis.md",
+      "title": "Werewolf Yang Takut Paku",
+      "path": "chatgpt/random/Campur Sari 081/Paku-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.758354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ayam-goreng-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Konspirasi Ayam Goreng",
+      "path": "chatgpt/random/Campur Sari 081/Panci-ayam-goreng-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.758354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kriteria-barang-mewah-rumah-kosong.md",
+      "title": "Panci Berlapis Emas dan Misteri Rumah Kosong",
+      "path": "chatgpt/random/Campur Sari 081/Panci-kriteria-barang-mewah-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.759699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Sprei-alien-miskroskopis.md",
+      "title": "Misteri Patung yang Berbisik Lewat Sprei",
+      "path": "chatgpt/random/Campur Sari 081/Patung-Sprei-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.759699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-funitur-jenis-baru-percabangan-jalan-yang-membingungkan.md",
+      "title": "Galeri Furnitur dan Patung dengan Jalan yang Membingungkan",
+      "path": "chatgpt/random/Campur Sari 081/Patung-funitur-jenis-baru-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.759699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pelelangan-Lampu-Minyak-seniman-jalanan.md",
+      "title": "Seni, Lampu Minyak, dan Dilema Pelelangan",
+      "path": "chatgpt/random/Campur Sari 081/Pelelangan-Lampu-Minyak-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.760699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan-helm-mikroskop.md",
+      "title": "Pelelangan Helm Mikroskop Yang Mengubah Hidup",
+      "path": "chatgpt/random/Campur Sari 081/Pelelangan-helm-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.760699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan-tanaman-langka-arsip-rahasia.md",
+      "title": "Misteri Daun Perunggu di Balai Lelang",
+      "path": "chatgpt/random/Campur Sari 081/Pelelangan-tanaman-langka-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.762035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan-tersandung-joged-dangdut.md",
+      "title": "Lelang Sepatu Tersandung dan Joged Dangdut yang Tak Terduga",
+      "path": "chatgpt/random/Campur Sari 081/Pelelangan-tersandung-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.762035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen-Karet-Sosis-martabak.md",
+      "title": "Martabak Konspirasi Sosis dan Permen Karet",
+      "path": "chatgpt/random/Campur Sari 081/Permen-Karet-Sosis-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.762035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Permen-Karet-hujan-es-rumah-kosong.md",
+      "title": "Permen Karet Termahal di Dunia dan Misteri Rumah Kosong",
+      "path": "chatgpt/random/Campur Sari 081/Permen-Karet-hujan-es-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.763475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-halilintar-gang-kecil.md",
+      "title": "Tabu di Gang Kilat",
+      "path": "chatgpt/random/Campur Sari 081/Piring-halilintar-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.763475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-supernova-bintang-penemuan-bersejarah.md",
+      "title": "Penemuan Revolusioner: Piring Supernova dan Misteri Kuno",
+      "path": "chatgpt/random/Campur Sari 081/Piring-supernova-bintang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.763475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-Sosis-cegukan.md",
+      "title": "Festival Pisang Sosis Cegukan",
+      "path": "chatgpt/random/Campur Sari 081/Pisang-Sosis-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.764797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pisang-kedinginan-seniman-jalanan.md",
+      "title": "Pisang Beu-Beku dan Revolusi Seniman Jalanan",
+      "path": "chatgpt/random/Campur Sari 081/Pisang-kedinginan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.764797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pisang-kepiting-desain-font.md",
+      "title": "Misteri Font Pisang dan Kepiting di Pantai Kecil",
+      "path": "chatgpt/random/Campur Sari 081/Pisang-kepiting-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.764797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pohon-kelapa-hujan-es-kura-kura.md",
+      "title": "Badai Kura-Kura dan Konspirasi Kelapa",
+      "path": "chatgpt/random/Campur Sari 081/Pohon-kelapa-hujan-es-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.766125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pohon-kelapa-kedinginan-ikan-hiu.md",
+      "title": "Misteri Pohon Kelapa Beku dan Ikan Hiu yang Tersesat",
+      "path": "chatgpt/random/Campur Sari 081/Pohon-kelapa-kedinginan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.766125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Bakar-msg-monosodium-glutamat-kantong-baju.md",
+      "title": "Revolusi Roti Bakar di Kantong Baju",
+      "path": "chatgpt/random/Campur Sari 081/Roti-Bakar-msg-monosodium-glutamat-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.766125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Bakar-teropong-kacamata-baca.md",
+      "title": "Misteri Roti Bakar dan Teropong Kacamata",
+      "path": "chatgpt/random/Campur Sari 081/Roti-Bakar-teropong-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.767127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-alur-cerita-rambut-palsu.md",
+      "title": "Misteri Roti Tawar dan Klub Rambut Palsu",
+      "path": "chatgpt/random/Campur Sari 081/Roti-Tawar-alur-cerita-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.767127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-bola-plastik-berenang.md",
+      "title": "Kompetisi Renang Roti Tawar Internasional",
+      "path": "chatgpt/random/Campur Sari 081/Roti-Tawar-bola-plastik-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.768379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bola-plastik-perjalanan-udara.md",
+      "title": "Penerbangan Pertama Klub Roti Tawar",
+      "path": "chatgpt/random/Campur Sari 081/Roti-Tawar-bola-plastik-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.768379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-fenomena-pasang-surut-kantong-baju.md",
+      "title": "Misteri Pasang Surut dan Revolusi Roti Tawar Kantong Baju",
+      "path": "chatgpt/random/Campur Sari 081/Roti-Tawar-fenomena-pasang-surut-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.769393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-mengantuk-ramuan-minuman.md",
+      "title": "Insiden Pagi di Warung Kopi Misterius",
+      "path": "chatgpt/random/Campur Sari 081/Roti-Tawar-mengantuk-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.770182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-tulisan-sandi-perjalanan-udara.md",
+      "title": "Roti Tawar, Tulisan Sandi, dan Pesawat yang Melejitkan Rahasia",
+      "path": "chatgpt/random/Campur Sari 081/Roti-Tawar-tulisan-sandi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.770182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sabun-sinar-laser-jalan-buntu.md",
+      "title": "Ketika Sabun, Sinar Laser, dan Jalan Buntu Menjadi Bagian Hidup",
+      "path": "chatgpt/random/Campur Sari 081/Sabun-sinar-laser-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.771184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal-Jepit-kamus-kebosanan.md",
+      "title": "Kamus Kebosanan dan Sandal Jepit yang Melarikan Diri",
+      "path": "chatgpt/random/Campur Sari 081/Sandal-Jepit-kamus-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.771617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-Mainan-Anak-anak-kunang-kunang.md",
+      "title": "Peternakan Plastik dan Teori Konspirasi Kunang-Kunang",
+      "path": "chatgpt/random/Campur Sari 081/Sapi-Mainan-Anak-anak-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.771617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-kuda-terbang-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Sapi Terbang",
+      "path": "chatgpt/random/Campur Sari 081/Sapi-kuda-terbang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.771617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapi-studi-tur-murid-murid-SD-belalang.md",
+      "title": "Petualangan Studi Tur Ke Ladang Sapi yang Hampir Normal",
+      "path": "chatgpt/random/Campur Sari 081/Sapi-studi-tur-murid-murid-SD-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.772619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sapu-Lidi-bernyanyi-matahari-terbit.md",
+      "title": "Konser Pagi Sapu Lidi di Bukit Sinar Mentari",
+      "path": "chatgpt/random/Campur Sari 081/Sapu-Lidi-bernyanyi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.772619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Selai-Kacang-Setrika-penghuni-gua.md",
+      "title": "Petualangan Selai Kacang di Zaman Gua",
+      "path": "chatgpt/random/Campur Sari 081/Selai-Kacang-Setrika-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.773957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Selai-Kacang-asuransi-yang-tidak-umum-rasi-bintang.md",
+      "title": "Pertemuan Agen Asuransi dan Klub Rasi Selai Kacang",
+      "path": "chatgpt/random/Campur Sari 081/Selai-Kacang-asuransi-yang-tidak-umum-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.773957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Selai-Kacang-game-komputer-nelayan.md",
+      "title": "Nelayan, Selai Kacang, dan Game Komputer: Kronik Keabsurdan di Dermaga",
+      "path": "chatgpt/random/Campur Sari 081/Selai-Kacang-game-komputer-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.774835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Selai-Kacang-pesta-tidak-jelas-tambak-ikan.md",
+      "title": "Selai Kacang di Pesta Tambak Ikan",
+      "path": "chatgpt/random/Campur Sari 081/Selai-Kacang-pesta-tidak-jelas-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.774835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Semangka-es-krim-fairytaledongeng.md",
+      "title": "Kompetisi Semangka dan Es Krim di Negeri Dongeng",
+      "path": "chatgpt/random/Campur Sari 081/Semangka-es-krim-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.774835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Semangka-hutan-lebat-miniatur-hewan-plastik.md",
+      "title": "Misteri Semangka yang Tak Pernah Membusuk",
+      "path": "chatgpt/random/Campur Sari 081/Semangka-hutan-lebat-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.776304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Semangka-kebingungan-sirkus.md",
+      "title": "Misteri Semangka di Tengah Panggung Sirkus",
+      "path": "chatgpt/random/Campur Sari 081/Semangka-kebingungan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.776304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Semangka-monitor-CRT-hitam-putih-mata-uang-kuno.md",
+      "title": "Konspirasi Semangka dan Monitor CRT dalam Dunia Mata Uang Kuno",
+      "path": "chatgpt/random/Campur Sari 081/Semangka-monitor-CRT-hitam-putih-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.777306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sendok-garpu-kosmetik-anjing-laut.md",
+      "title": "Festival Kecantikan dan Sendok Garpu Internasional",
+      "path": "chatgpt/random/Campur Sari 081/Sendok-garpu-kosmetik-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.777306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Setrika-papan-reklame-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman, Setrika Panas, dan Papan Reklame yang Menginspirasi",
+      "path": "chatgpt/random/Campur Sari 081/Setrika-papan-reklame-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.777306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sisir-album-foto-dinding-tembok.md",
+      "title": "Misteri di Balik Sisir, Album Foto, dan Dinding Tembok",
+      "path": "chatgpt/random/Campur Sari 081/Sisir-album-foto-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.778306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sisir-berlari-udara-pegunungan.md",
+      "title": "Misteri Sisir di Udara Pegunungan",
+      "path": "chatgpt/random/Campur Sari 081/Sisir-berlari-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.778993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sisir-cerita-The-Lord-of-the-Rings-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Tingkat Menengah dan Sisir Legendaris Para Hobbit",
+      "path": "chatgpt/random/Campur Sari 081/Sisir-cerita-The-Lord-of-the-Rings-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.778993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sisir-kehausan-manusia-masa-depan.md",
+      "title": "Kehausan Kolektif dan Sisir Penyelamat",
+      "path": "chatgpt/random/Campur Sari 081/Sisir-kehausan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.779996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sisir-keripik-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri Sisir Berlapis Keripik",
+      "path": "chatgpt/random/Campur Sari 081/Sisir-keripik-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.779996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Sepatu-harmonika.md",
+      "title": "Konspirasi Sofa, Sepatu, dan Harmonika di Toko Barang Bekas",
+      "path": "chatgpt/random/Campur Sari 081/Sofa-Sepatu-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.780823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-benda-luar-angkasa-supermassive-politik-nasional.md",
+      "title": "Sofa Supermassive dan Politik Kursi Panas",
+      "path": "chatgpt/random/Campur Sari 081/Sofa-benda-luar-angkasa-supermassive-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.780823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-drama-berseri-ensiklopedia.md",
+      "title": "Kisah Sofa yang Mengetahui Semua Rahasia",
+      "path": "chatgpt/random/Campur Sari 081/Sofa-drama-berseri-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.780823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-penjual-kaki-lima-lukisan-abstrak.md",
+      "title": "Sofa Sofa dan Misteri Penjual Kaki Lima",
+      "path": "chatgpt/random/Campur Sari 081/Sofa-penjual-kaki-lima-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.782310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-zombie-kaset-pita.md",
+      "title": "Klub Sofa dan Misteri Zombie Kaset",
+      "path": "chatgpt/random/Campur Sari 081/Sofa-zombie-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.782310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sosis-memasak-miniatur-hewan-plastik.md",
+      "title": "Seminar Kuliner dan Misteri Sosis Plastik",
+      "path": "chatgpt/random/Campur Sari 081/Sosis-memasak-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.782310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sprei-Yoghurt-tersandung.md",
+      "title": "Petualangan Sprei Elegan dan Yoghurt yang Terlalu Berat",
+      "path": "chatgpt/random/Campur Sari 081/Sprei-Yoghurt-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.783604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sprei-kriteria-barang-mewah-sungai.md",
+      "title": "Rahasia Sprei Sutra di Tepian Sungai Keramat",
+      "path": "chatgpt/random/Campur Sari 081/Sprei-kriteria-barang-mewah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.783604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sprei-mikroskop-jejak-kaki.md",
+      "title": "Misteri Sprei Hilang dan Mikroskop yang Menyimpan Rahasia",
+      "path": "chatgpt/random/Campur Sari 081/Sprei-mikroskop-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.783604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Susu-Kaleng-tanda-baca-tambahan-reklamasi-pantai.md",
+      "title": "Konspirasi Susu Kaleng dan Tanda Baca Tambahan di Reklamasi Pantai",
+      "path": "chatgpt/random/Campur Sari 081/Susu-Kaleng-tanda-baca-tambahan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.784606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-Ikan-tuna-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Tanaman dan Tuna yang Penuh Intrik",
+      "path": "chatgpt/random/Campur Sari 081/Tanaman-hias-Ikan-tuna-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.784606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-Nyamuk-vampir.md",
+      "title": "Klub Tanaman Hias dan Nyamuk Penghisap Vampir",
+      "path": "chatgpt/random/Campur Sari 081/Tanaman-hias-Nyamuk-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.785860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tanaman-hias-drama-sekolah-kursi-yg-nyaman.md",
+      "title": "Misteri Piala Tanaman Hias dan Kursi Paling Nyaman di Sekolah",
+      "path": "chatgpt/random/Campur Sari 081/Tanaman-hias-drama-sekolah-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.785860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tanaman-hias-kamus-sarung-tangan.md",
+      "title": "Klub Tanaman, Kamus yang Hilang, dan Sarung Tangan Penuh Rahasia",
+      "path": "chatgpt/random/Campur Sari 081/Tanaman-hias-kamus-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.785860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tas-Sekolah-budaya-jepang-ekonomi-global.md",
+      "title": "Tas Sekolah dan Samurai Ekonomi Global",
+      "path": "chatgpt/random/Campur Sari 081/Tas-Sekolah-budaya-jepang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.787178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tas-Sekolah-mengantuk-awan-mendung.md",
+      "title": "Petualangan Tas Sekolah di Hari Selasa Mendung",
+      "path": "chatgpt/random/Campur Sari 081/Tas-Sekolah-mengantuk-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.787178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Teh-Hijau-balsem-gosok-persaingan-antar-kementrian.md",
+      "title": "Aroma Konspirasi di Tengah Aroma Teh Hijau",
+      "path": "chatgpt/random/Campur Sari 081/Teh-Hijau-balsem-gosok-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.787178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Telur-Asin-drama-berseri-rental-kendaraan-aneh.md",
+      "title": "Misteri Rental Kendaraan dan Telur Asin yang Mengguncang",
+      "path": "chatgpt/random/Campur Sari 081/Telur-Asin-drama-berseri-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.788180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-baju-baru-arsip-digital.md",
+      "title": "Tempe Bacem Dan Revolusi Arsip Kain",
+      "path": "chatgpt/random/Campur Sari 081/Tempe-Bacem-baju-baru-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.789012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-bernyanyi-barang-teraneh-yang-dijual-online.md",
+      "title": "Konser Tempe Bacem dan Permadani Anti-Gravitasi yang Sensasional",
+      "path": "chatgpt/random/Campur Sari 081/Tempe-Bacem-bernyanyi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.789012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Tempe-Bacem-kapal-karam-junk-food.md",
+      "title": "Misteri Persekutuan Tempe Bacem dan Junk Food di Lautan Dalam",
+      "path": "chatgpt/random/Campur Sari 081/Tempe-Bacem-kapal-karam-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.789012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Tempe-Bacem-persilangan-tumbuhan-antar-spesies-wisata-kota.md",
+      "title": "Wisata Kota dan Rahasia Tempe Bacem Transgenik",
+      "path": "chatgpt/random/Campur Sari 081/Tempe-Bacem-persilangan-tumbuhan-antar-spesies-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.790463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Topi-Jerami-membaca-zombie.md",
+      "title": "Perpustakaan Tengah Ladang Tebu",
+      "path": "chatgpt/random/Campur Sari 081/Topi-Jerami-membaca-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.790463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Topi-Jerami-tanaman-karnivora-udara-pegunungan.md",
+      "title": "Misteri Perkumpulan Topi Jerami di Lereng Pegunungan",
+      "path": "chatgpt/random/Campur Sari 081/Topi-Jerami-tanaman-karnivora-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.790463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Uang-receh-olahraga-tinju-permen-rasa-baru.md",
+      "title": "Pelatih Tinju, Uang Receh, dan Permen Rasa Kacang Hijau",
+      "path": "chatgpt/random/Campur Sari 081/Uang-receh-olahraga-tinju-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.791789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Udang-Goreng-bekal-piknik-film-berbiaya-murah.md",
+      "title": "Udang Goreng dan Konspirasi Piknik Film Murah",
+      "path": "chatgpt/random/Campur Sari 081/Udang-Goreng-bekal-piknik-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.791789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Daftar-belanja-gerhana-bulan.md",
+      "title": "Kegemparan Supermarket Saat Gerhana Bulan",
+      "path": "chatgpt/random/Campur Sari 081/Wortel-Daftar-belanja-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.792791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "action-figure-protein-shake-tas-belanja.md",
+      "title": "Misi Rahasia di Tengah Supermarket",
+      "path": "chatgpt/random/Campur Sari 081/action-figure-protein-shake-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.793252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-peraga-Teh-Hijau-kura-kura.md",
+      "title": "Strategi Kura-Kura dan Misteri Teh Hijau yang Meledak",
+      "path": "chatgpt/random/Campur Sari 081/alat-peraga-Teh-Hijau-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.793252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-peraga-penghuni-apartemen-printer-makanan-3D.md",
+      "title": "Perang Printer Makanan di Apartemen Merpati 42",
+      "path": "chatgpt/random/Campur Sari 081/alat-peraga-penghuni-apartemen-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.793252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-peraga-topi-timah-petir-menyambar.md",
+      "title": "Petir, Topi Timah, dan Proyek Ilmiah yang Terlalu Ambisius",
+      "path": "chatgpt/random/Campur Sari 081/alat-peraga-topi-timah-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.794672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alien-miskroskopis-gaya-potongan-rambut-dinding-tembok.md",
+      "title": "Salon di Balik Dinding",
+      "path": "chatgpt/random/Campur Sari 081/alien-miskroskopis-gaya-potongan-rambut-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.794672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-perayaan-tahun-baru-kacamata-baca.md",
+      "title": "Resolusi Tahun Baru dan Misteri Kacamata yang Hilang",
+      "path": "chatgpt/random/Campur Sari 081/alun-alun-perayaan-tahun-baru-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.795674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-kriteria-barang-mewah-supernova-bintang.md",
+      "title": "Supernova dan Angin dari Surga Mall",
+      "path": "chatgpt/random/Campur Sari 081/angin-kriteria-barang-mewah-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.795674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "asuransi-yang-tidak-umum-anggota-DPR-benda-luar-angkasa-supermassive.md",
+      "title": "Seminar Asuransi Lubang Hitam dan Intrik DPR",
+      "path": "chatgpt/random/Campur Sari 081/asuransi-yang-tidak-umum-anggota-DPR-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.796859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "awan-mendung-belalang-kapal-karam.md",
+      "title": "Petualangan Kapal Karam yang Tertunda karena Belalang",
+      "path": "chatgpt/random/Campur Sari 081/awan-mendung-belalang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.797399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-catatan-kecil-kura-kura.md",
+      "title": "Misteri Ayam Goreng yang Mengubah Dunia",
+      "path": "chatgpt/random/Campur Sari 081/ayam-goreng-catatan-kecil-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.797399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-fenomena-pasang-surut-lagu-pengantar-tidur.md",
+      "title": "Misteri Ayam Goreng dan Gelombang Tidur Pasang Surut",
+      "path": "chatgpt/random/Campur Sari 081/ayam-goreng-fenomena-pasang-surut-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.797399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-persilangan-tumbuhan-antar-spesies-semak-belukar.md",
+      "title": "Ayam Goreng dan Legenda Semak Belukar Eksperimental",
+      "path": "chatgpt/random/Campur Sari 081/ayam-goreng-persilangan-tumbuhan-antar-spesies-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.798776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "babi-hutan-Korek-Api-Selai-Kacang.md",
+      "title": "Operasi Rahasia Selai Kacang dan Korek Api",
+      "path": "chatgpt/random/Campur Sari 081/babi-hutan-Korek-Api-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.798776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "babi-hutan-kesepian-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kisah Babi Hutan yang Tersesat dan Kerang yang Terlalu Serius",
+      "path": "chatgpt/random/Campur Sari 081/babi-hutan-kesepian-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.798776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi-hutan-serangan-hama-tanda-baca-tambahan.md",
+      "title": "Babi Hutan dan Tanda Peringatan yang Terlalu Banyak Titik Dua",
+      "path": "chatgpt/random/Campur Sari 081/babi-hutan-serangan-hama-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.799778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bahasa-buatan-cabai-rempah-rempah.md",
+      "title": "Kamus Rempah-Rempah dan Revolusi Lidah",
+      "path": "chatgpt/random/Campur Sari 081/bahasa-buatan-cabai-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.799778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa-buatan-es-teh-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Tata Bahasa Rahasia Klub Es Teh dan Werewolf di Balik Purnama",
+      "path": "chatgpt/random/Campur Sari 081/bahasa-buatan-es-teh-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.800982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bahasa-buatan-supernova-bintang-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Bintang yang Meletus",
+      "path": "chatgpt/random/Campur Sari 081/bahasa-buatan-supernova-bintang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.800982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bahasa-buatan-tulisan-sandi-jalan-buntu.md",
+      "title": "Konspirasi Bahasa yang Hilang di Taman Labirin",
+      "path": "chatgpt/random/Campur Sari 081/bahasa-buatan-tulisan-sandi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.801985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju-bekas-suara-jangkrik-suara-bising.md",
+      "title": "Perlukah Jangkrik Menggunakan Earplug?",
+      "path": "chatgpt/random/Campur Sari 081/baju-bekas-suara-jangkrik-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.802424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "barang-retro-bintang-laut-permainan-kartu.md",
+      "title": "Kasino Pinggiran Laut dan Bintang Laut yang Ahli Statistika",
+      "path": "chatgpt/random/Campur Sari 081/barang-retro-bintang-laut-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.802424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "barang-retro-otak-yang-cerdas-daur-ulang.md",
+      "title": "Klub Daur Ulang Barang Retro dan Misteri Otak yang Terlalu Pintar",
+      "path": "chatgpt/random/Campur Sari 081/barang-retro-otak-yang-cerdas-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.802424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bayangan-serangan-hama-sumber-energi.md",
+      "title": "Misteri Bayangan, Tikus, dan Generator Tenaga Surya",
+      "path": "chatgpt/random/Campur Sari 081/bayangan-serangan-hama-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.803427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "belalang-koleksi-perangko-bonus-pembelian.md",
+      "title": "Belalang, Perangko, dan Bonus Pembelian yang Berakhir di Toko Pojok",
+      "path": "chatgpt/random/Campur Sari 081/belalang-koleksi-perangko-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.803427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belanja-bulanan-lukisan-gua-keadaan-utopia.md",
+      "title": "Transaksi di Zaman Batu Modern",
+      "path": "chatgpt/random/Campur Sari 081/belanja-bulanan-lukisan-gua-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.804643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-badai-salju-kantong-baju.md",
+      "title": "Petualangan Renang di Tengah Badai Salju yang Menakjubkan",
+      "path": "chatgpt/random/Campur Sari 081/berenang-badai-salju-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.804643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-gaun-malam-wisata-alam.md",
+      "title": "Balada Gaun Malam di Tengah Wisata Alam",
+      "path": "chatgpt/random/Campur Sari 081/berenang-gaun-malam-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.804643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-lupa-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Petualangan Digital di Kolam Renang yang Tak Berujung",
+      "path": "chatgpt/random/Campur Sari 081/berenang-lupa-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.805645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berenang-tanaman-varietas-unggul-hasil-GMO-kliping-berita.md",
+      "title": "Kompetisi Renang dan Zucchini Super Cerdas",
+      "path": "chatgpt/random/Campur Sari 081/berenang-tanaman-varietas-unggul-hasil-GMO-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.805645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-pupuk-kandang-beruang.md",
+      "title": "Beruang Berkedip di Ladang Pupuk Kandang",
+      "path": "chatgpt/random/Campur Sari 081/berkedip-pupuk-kandang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.806905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkedip-spidol-warna-jejak-kaki.md",
+      "title": "Warna-Warni Misteri di Kantor Administrasi",
+      "path": "chatgpt/random/Campur Sari 081/berkedip-spidol-warna-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.807572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gang-kecil-sumber-energi.md",
+      "title": "Kemah Kecil dan Misteri Tenaga Surya",
+      "path": "chatgpt/random/Campur Sari 081/berkemah-gang-kecil-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.807572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkeringat-anjing-laut-akrobat.md",
+      "title": "Sirkus Anjing Laut dan Bencana Keringat",
+      "path": "chatgpt/random/Campur Sari 081/berkeringat-anjing-laut-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.807572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlari-es-krim-perjalaman-antariksa.md",
+      "title": "Pelari Es Krim di Orbit Luar",
+      "path": "chatgpt/random/Campur Sari 081/berlari-es-krim-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.808574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlari-mengantuk-gang-kecil.md",
+      "title": "Maraton Misterius di Gang Sempit",
+      "path": "chatgpt/random/Campur Sari 081/berlari-mengantuk-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.808574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berlari-paracetamol-fosil.md",
+      "title": "Misteri Celana Pendek dan Pil Ajaib",
+      "path": "chatgpt/random/Campur Sari 081/berlari-paracetamol-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.809892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berlari-zebra-isi-dompet.md",
+      "title": "Zebra yang Lari dari Kenyataan",
+      "path": "chatgpt/random/Campur Sari 081/berlari-zebra-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.809892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bernyanyi-danau-galaksi-bintang.md",
+      "title": "Simfoni Danau dan Galaksi Bintang",
+      "path": "chatgpt/random/Campur Sari 081/bernyanyi-danau-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.810655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bernyanyi-permen-coklat-keadaan-distopia.md",
+      "title": "Festival Coklat Harmoni Terakhir",
+      "path": "chatgpt/random/Campur Sari 081/bernyanyi-permen-coklat-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.810655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bernyanyi-semak-belukar-laut-dalam.md",
+      "title": "Paduan Suara Rahasia di Kedalaman Semak dan Laut",
+      "path": "chatgpt/random/Campur Sari 081/bernyanyi-semak-belukar-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.811657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bicara-cepat-belanja-bulanan-lagu-pengantar-tidur.md",
+      "title": "Ketika Kasir Super Cepat Bertemu Belanja Bulanan dan Lagu Pengantar Tidur",
+      "path": "chatgpt/random/Campur Sari 081/bicara-cepat-belanja-bulanan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.812074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bicara-cepat-matematika-buah-ara.md",
+      "title": "Kafe Buah Ara dan Matematika Tak Tertahankan",
+      "path": "chatgpt/random/Campur Sari 081/bicara-cepat-matematika-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.812074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "biskuit-garam-himalaya-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kekacauan di Antara Biskuit dan Garam Himalaya",
+      "path": "chatgpt/random/Campur Sari 081/biskuit-garam-himalaya-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.812074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bola-plastik-anjing-laut-kacamata-baca.md",
+      "title": "Misteri Bola Plastik dan Anjing Laut yang Butuh Kacamata Baca",
+      "path": "chatgpt/random/Campur Sari 081/bola-plastik-anjing-laut-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.813076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonus-pembelian-daur-ulang-printer-makanan-3D.md",
+      "title": "Diskon, Daur Ulang, dan Donat Digital",
+      "path": "chatgpt/random/Campur Sari 081/bonus-pembelian-daur-ulang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.813076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya-amerika-americana-drama-sekolah-perjalanan-darat.md",
+      "title": "Perjalanan Penuh Absurd ke Kompetisi Marching Band Nasional",
+      "path": "chatgpt/random/Campur Sari 081/budaya-amerika-americana-drama-sekolah-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.814292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merak-tombol-setuju-konteks-di-aplikasi-rasi-bintang.md",
+      "title": "Burung Merak yang Mencetak Rasi Bintang",
+      "path": "chatgpt/random/Campur Sari 081/burung-merak-tombol-setuju-konteks-di-aplikasi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.814292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "burung-merpati-pos-manusia-purba-budaya-mesopotamia-kuno.md",
+      "title": "Perselisihan Dinas Pos Mesopotamia",
+      "path": "chatgpt/random/Campur Sari 081/burung-merpati-pos-manusia-purba-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.814292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-merpati-pos-traktiran-donasisumbangan.md",
+      "title": "Merpati Pos dan Traktiran Amal Paling Absurd di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/burung-merpati-pos-traktiran-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.815294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung-pemakan-bangkai-msg-monosodium-glutamat-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Burung Pemakan Bangkai yang Menyukai MSG",
+      "path": "chatgpt/random/Campur Sari 081/burung-pemakan-bangkai-msg-monosodium-glutamat-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.815294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-bakso-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Cabai, Bakso, dan Barang Tidak Berguna Bertemu dalam Satu Kisah",
+      "path": "chatgpt/random/Campur Sari 081/cabai-bakso-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.816608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kebahagiaan-resep-nenek.md",
+      "title": "Resep Rahasia Kebahagiaan Cabai Nenek",
+      "path": "chatgpt/random/Campur Sari 081/cabai-kebahagiaan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.816608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-miniatur-hewan-plastik-kuda-terbang.md",
+      "title": "Misteri Cabai Terbang dan Hewan Plastik yang Menggemparkan",
+      "path": "chatgpt/random/Campur Sari 081/cabai-miniatur-hewan-plastik-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.817608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pintu-gerbang-ramuan-minuman.md",
+      "title": "Misteri di Balik Pintu Gerbang Ladang Cabai",
+      "path": "chatgpt/random/Campur Sari 081/cabai-pintu-gerbang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.817608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-resep-nenek-ransum-makanan.md",
+      "title": "Rahasia Cabai Api Nenek dan Ransum Militer yang Mengubah Dunia",
+      "path": "chatgpt/random/Campur Sari 081/cabai-resep-nenek-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.818767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cat-air-Permen-Karet-mengantuk.md",
+      "title": "Seni Mengantuk dan Permen Karet di Galeri Cat Air",
+      "path": "chatgpt/random/Campur Sari 081/cat-air-Permen-Karet-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.818767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cat-air-iuran-warga-perbaikan-rumah.md",
+      "title": "Sketsa Warna Perbaikan yang Tak Dirindukan",
+      "path": "chatgpt/random/Campur Sari 081/cat-air-iuran-warga-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.819764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cat-air-kehidupan-santai-pejalan-kaki.md",
+      "title": "Misteri Tumpahan Cat Air di Trotuar Tengah Kota",
+      "path": "chatgpt/random/Campur Sari 081/cat-air-kehidupan-santai-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.819764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cat-air-mumi-mesir-karakter-NPC.md",
+      "title": "Klub Cat Air dan Mumi yang Mengagetkan",
+      "path": "chatgpt/random/Campur Sari 081/cat-air-mumi-mesir-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.820783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "catatan-kecil-petir-menyambar-supermarket.md",
+      "title": "Petir di Lorong Diskon",
+      "path": "chatgpt/random/Campur Sari 081/catatan-kecil-petir-menyambar-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.820783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cegukan-halte-bus-perbaikan-rumah.md",
+      "title": "Halte Bus dan Cegukan Abadi",
+      "path": "chatgpt/random/Campur Sari 081/cegukan-halte-bus-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.821807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daging-sapi-wagyu-termahal-permainan-kartu-gerakan-lambat.md",
+      "title": "Klub Eksklusif dan Misteri Gerakan Lambat",
+      "path": "chatgpt/random/Campur Sari 081/daging-sapi-wagyu-termahal-permainan-kartu-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.821807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daging-sapi-wagyu-termahal-rusa-seniman-jalanan.md",
+      "title": "Festival Daging Wagyu dan Rusa Paling Absurd di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/daging-sapi-wagyu-termahal-rusa-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.822824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "desain-font-gaun-malam-marketing.md",
+      "title": "Gaun Malam Helvetica dan Pesta Font Modern",
+      "path": "chatgpt/random/Campur Sari 081/desain-font-gaun-malam-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.822824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "desain-logo-lemari-besi-ramuan-minuman.md",
+      "title": "Klub Ramuan dan Desain Logo Paling Rahasia di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/desain-logo-lemari-besi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.823889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "desain-logo-matahari-terbit-rumah-kosong.md",
+      "title": "Rumah Kosong dan Logo yang Tidak Pernah Terlihat",
+      "path": "chatgpt/random/Campur Sari 081/desain-logo-matahari-terbit-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.823889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drama-berseri-penghuni-apartemen-baju-bekas.md",
+      "title": "Kehidupan Rahasia di Apartemen 4B",
+      "path": "chatgpt/random/Campur Sari 081/drama-berseri-penghuni-apartemen-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.824902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-asuransi-yang-tidak-umum-badai-salju.md",
+      "title": "Drum Salju dan Polis Asuransi Paling Menggelikan",
+      "path": "chatgpt/random/Campur Sari 081/drum-alat-musik-asuransi-yang-tidak-umum-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.824902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-audisi-superhero-jalan-buntu.md",
+      "title": "Audisi Superhero dan Drama Drum di Jalan Buntu",
+      "path": "chatgpt/random/Campur Sari 081/drum-alat-musik-audisi-superhero-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.825923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-fosil-daur-ulang.md",
+      "title": "Festival Fosil dan Drum dari Plastik Daur Ulang",
+      "path": "chatgpt/random/Campur Sari 081/drum-alat-musik-fosil-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.825923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es-teh-harmonika-baju-baru.md",
+      "title": "Konser Harmoni Es Teh dan Baju Berbicara",
+      "path": "chatgpt/random/Campur Sari 081/es-teh-harmonika-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.825923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es-teh-kendang-alat-musik-tersandung.md",
+      "title": "Konser Kendang dan Konspirasi Es Teh",
+      "path": "chatgpt/random/Campur Sari 081/es-teh-kendang-alat-musik-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.826948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-buku-manualpeunjuk-cara-pakai-pejalan-kaki.md",
+      "title": "Klub Manual Pejalan Kaki yang Mengubah Dunia",
+      "path": "chatgpt/random/Campur Sari 081/fans-club-buku-manualpeunjuk-cara-pakai-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.826948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "film-kartun-alien-miskroskopis-permainan-ular-tangga.md",
+      "title": "Petualangan Luar Biasa di Layar Kartun dan Ular Tangga",
+      "path": "chatgpt/random/Campur Sari 081/film-kartun-alien-miskroskopis-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.827979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "firaun-mesir-semboyan-perusahaan-keadaan-distopia.md",
+      "title": "Firaun, Slogan, dan Kebingungan Distopia",
+      "path": "chatgpt/random/Campur Sari 081/firaun-mesir-semboyan-perusahaan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.827979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "game-komputer-alternatif-dari-internet-kehabisan-persediaan.md",
+      "title": "Dunia Tanpa Koneksi dan Keajaiban Game Offline",
+      "path": "chatgpt/random/Campur Sari 081/game-komputer-alternatif-dari-internet-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.829004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game-komputer-manusia-masa-depan-badai-salju.md",
+      "title": "Badai Salju dan Turnamen Game Virtual Paling Tidak Nyaman di Abad ke-22",
+      "path": "chatgpt/random/Campur Sari 081/game-komputer-manusia-masa-depan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.829004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-toko-buku-loak-laut-dalam.md",
+      "title": "Petualangan Peta yang Tidak Sengaja",
+      "path": "chatgpt/random/Campur Sari 081/geografi-toko-buku-loak-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.830028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gerimis-cerobong-asap-sungai.md",
+      "title": "Misteri Gerimis di Atas Cerobong Sungai",
+      "path": "chatgpt/random/Campur Sari 081/gerimis-cerobong-asap-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.830028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "golf-atau-olahraga-mahal-lain-bakso-rambu-lalu-lintas-baru.md",
+      "title": "Bakso di Tengah Lapangan Golf",
+      "path": "chatgpt/random/Campur Sari 081/golf-atau-olahraga-mahal-lain-bakso-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.830028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gunung-berapi-perjalanan-darat-dinding-tembok.md",
+      "title": "Perjalanan Sempit Melintasi Dinding Gunung Berapi",
+      "path": "chatgpt/random/Campur Sari 081/gunung-berapi-perjalanan-darat-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.831072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "harapan-miniatur-hewan-plastik-perjalanan-darat.md",
+      "title": "Safari Plastik dan Harapan di Jalan Raya",
+      "path": "chatgpt/random/Campur Sari 081/harapan-miniatur-hewan-plastik-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.831072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harapan-suvenir-wisata-rasi-bintang.md",
+      "title": "Bintang Harapan di Toko Suvenir Pinggir Jalan",
+      "path": "chatgpt/random/Campur Sari 081/harapan-suvenir-wisata-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.832103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "harmonika-geografi-petir-menyambar.md",
+      "title": "Petir, Harmonika, dan Peta yang Salah Membaca Orang",
+      "path": "chatgpt/random/Campur Sari 081/harmonika-geografi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.832103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "helm-berkedip-siaran-radio.md",
+      "title": "Helm Berkedip dan Revolusi Siaran Radio",
+      "path": "chatgpt/random/Campur Sari 081/helm-berkedip-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.833128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-penghuni-apartemen-taman-bunga-liar.md",
+      "title": "Seekor Stegosaurus di Balkon Lantai Empat",
+      "path": "chatgpt/random/Campur Sari 081/hewan-purba-penghuni-apartemen-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.833128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "higienitas-Sandal-Jepit-harmonika.md",
+      "title": "Sandal Jepit Harmoni dan Sabun Antik",
+      "path": "chatgpt/random/Campur Sari 081/higienitas-Sandal-Jepit-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.833128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas-Selai-Kacang-pelangi-sore.md",
+      "title": "Misteri Selai Kacang di Pabrik Higienitas dan Pelangi Sore",
+      "path": "chatgpt/random/Campur Sari 081/higienitas-Selai-Kacang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.834152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas-gitar-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kebersihan Bunyi dan Petualangan Tertunda di Lembah Daur Ulang",
+      "path": "chatgpt/random/Campur Sari 081/higienitas-gitar-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.834152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "higienitas-kendang-alat-musik-bonus-pembelian.md",
+      "title": "Seminar Kendang Higienis dan Bonus Anti-Bakteri",
+      "path": "chatgpt/random/Campur Sari 081/higienitas-kendang-alat-musik-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.835177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas-perayaan-tahun-baru-kabut-tebal.md",
+      "title": "Malam Tahun Baru di Kota Kabut Sanitarium",
+      "path": "chatgpt/random/Campur Sari 081/higienitas-perayaan-tahun-baru-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.835177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hutan-yang-lebat-gang-kecil-hukum-fisika.md",
+      "title": "Misteri Pak Jangkung di Hutan Gang Sempit",
+      "path": "chatgpt/random/Campur Sari 081/hutan-yang-lebat-gang-kecil-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.836208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hiu-semboyan-perusahaan-badai-salju.md",
+      "title": "Rapat Pemasaran di Tengah Badai Salju",
+      "path": "chatgpt/random/Campur Sari 081/ikan-hiu-semboyan-perusahaan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.836208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-mas-perikanan-bintang-laut.md",
+      "title": "Misteri Perikanan dan Klub Rahasia Bintang Laut",
+      "path": "chatgpt/random/Campur Sari 081/ikan-mas-perikanan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.836208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isi-dompet-udara-pegunungan-piring-terbang.md",
+      "title": "Konspirasi Dompet di Ketinggian",
+      "path": "chatgpt/random/Campur Sari 081/isi-dompet-udara-pegunungan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.837232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isi-kulkas-barang-teraneh-yang-dijual-online-bulan-purnama.md",
+      "title": "Kulkas Misterius dan Fenomena Purnama Digital",
+      "path": "chatgpt/random/Campur Sari 081/isi-kulkas-barang-teraneh-yang-dijual-online-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.837232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isi-kulkas-burung-bangau-alternatif-dari-internet.md",
+      "title": "Perburuan Bangau dan Kulkas yang Berisi Kode Rahasia",
+      "path": "chatgpt/random/Campur Sari 081/isi-kulkas-burung-bangau-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.838257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isi-kulkas-percabangan-jalan-yang-membingungkan-kelomanghermit-crab.md",
+      "title": "Misteri Di Antara Kulkas dan Kelomang",
+      "path": "chatgpt/random/Campur Sari 081/isi-kulkas-percabangan-jalan-yang-membingungkan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.838257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "jebakanperangkap-jasa-pencucian-ransum-makanan.md",
+      "title": "Operasi Rahasia Laundry dan Ransum",
+      "path": "chatgpt/random/Campur Sari 081/jebakanperangkap-jasa-pencucian-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.839327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "joged-dangdut-budaya-jepang-jasa-pencucian.md",
+      "title": "Festival Dangdut dan Kimono Laundry",
+      "path": "chatgpt/random/Campur Sari 081/joged-dangdut-budaya-jepang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.839327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaligrafi-action-figure-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Rahasia Kaligrafi Kuno dan Panduan Perakitan Action Figure",
+      "path": "chatgpt/random/Campur Sari 081/kaligrafi-action-figure-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.840259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kamus-game-komputer-gunung-berapi.md",
+      "title": "Kejuaraan Kamus Gunung Berapi",
+      "path": "chatgpt/random/Campur Sari 081/kamus-game-komputer-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.840259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamus-iuran-warga-tanda-tangan.md",
+      "title": "Kamus Kolosal dan Kekacauan Iuran Warga",
+      "path": "chatgpt/random/Campur Sari 081/kamus-iuran-warga-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.840259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur-Bebek-minyak-angin.md",
+      "title": "Misteri Bebek Kapur dan Minyak Angin di Desa Tepi Danau",
+      "path": "chatgpt/random/Campur Sari 081/kapur-Bebek-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.841262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur-Gelas-garam-himalaya.md",
+      "title": "Misteri Seminar Rahasia dan Garam Himalaya yang Tak Terduga",
+      "path": "chatgpt/random/Campur Sari 081/kapur-Gelas-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.842067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapur-kunang-kunang-perjalaman-antariksa.md",
+      "title": "Misi Kapur Luminiferous ke Planet Kunang-Kunang",
+      "path": "chatgpt/random/Campur Sari 081/kapur-kunang-kunang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.842067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapur-telepati-badai-salju.md",
+      "title": "Klub Kapur dan Telepati di Tengah Badai Salju",
+      "path": "chatgpt/random/Campur Sari 081/kapur-telepati-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.842067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebijakan-pajak-baru-papan-reklame-kapal-karam.md",
+      "title": "Kebijakan Pajak Baru dan Misteri Papan Reklame di Dasar Laut",
+      "path": "chatgpt/random/Campur Sari 081/kebijakan-pajak-baru-papan-reklame-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.843331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-gelembung-sabun-kabut-tebal.md",
+      "title": "Misteri Kabut Dan Pusat Hiburan Sabun",
+      "path": "chatgpt/random/Campur Sari 081/kebosanan-gelembung-sabun-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.843853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-soto-jenis-baru-alur-cerita.md",
+      "title": "Soto Revolusi dan Kebosanan di Tengah Kota",
+      "path": "chatgpt/random/Campur Sari 081/kebosanan-soto-jenis-baru-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.843853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebun-buah-bajak-laut-kehabisan-persediaan.md",
+      "title": "Petualangan Bajak Laut dan Kebun Buah Misterius",
+      "path": "chatgpt/random/Campur Sari 081/kebun-buah-bajak-laut-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.844856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebun-buah-funitur-jenis-baru-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Buah-Buahan, Sofa Kerang, dan Misteri di Balik Kebun",
+      "path": "chatgpt/random/Campur Sari 081/kebun-buah-funitur-jenis-baru-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.844856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebun-buah-kunang-kunang-cerita-pendek.md",
+      "title": "Misteri Kunang-Kunang dan Kebun Buah yang Tidak Pernah Berbuah",
+      "path": "chatgpt/random/Campur Sari 081/kebun-buah-kunang-kunang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.845669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebun-sayur-Kipas-Angin-gelembung-sabun.md",
+      "title": "Strategi Revolusioner Menanam Sayur dengan Kipas Angin dan Gelembung Sabun",
+      "path": "chatgpt/random/Campur Sari 081/kebun-sayur-Kipas-Angin-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.845669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan-biografi-pintu-gerbang.md",
+      "title": "Biografi Si Pembuka Pintu Gerbang Beku",
+      "path": "chatgpt/random/Campur Sari 081/kedinginan-biografi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.846671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-dosen-filsafat-bayangan.md",
+      "title": "Bayangan Dosen Filsafat yang Galau",
+      "path": "chatgpt/random/Campur Sari 081/kegalauan-dosen-filsafat-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.846671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-garam-himalaya-drama-sekolah.md",
+      "title": "Kompetisi Garam Himalaya dan Kelaparan Kolektif",
+      "path": "chatgpt/random/Campur Sari 081/kelaparan-garam-himalaya-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.846671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelaparan-persaingan-antar-kementrian-jejak-kaki.md",
+      "title": "Jejak Lapar di Lantai Marmer",
+      "path": "chatgpt/random/Campur Sari 081/kelaparan-persaingan-antar-kementrian-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.847957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kelelawar-baju-baru-burung-unta.md",
+      "title": "Skandal Fashion Burung Unta di Malam Kelelawar",
+      "path": "chatgpt/random/Campur Sari 081/kelelawar-baju-baru-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.849072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kendang-alat-musik-kopi-instan-fans-club.md",
+      "title": "Klub Kendang dan Misteri Kopi Instan",
+      "path": "chatgpt/random/Campur Sari 081/kendang-alat-musik-kopi-instan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.849072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kendang-alat-musik-serangan-hama-singkongubi.md",
+      "title": "Festival Kendang dan Invasi Tikus Ubi",
+      "path": "chatgpt/random/Campur Sari 081/kendang-alat-musik-serangan-hama-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.850394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerupuk-cabai-menguap-ngantuk.md",
+      "title": "Festival Kerupuk Cabai dan Klub Ngantuk Nasional",
+      "path": "chatgpt/random/Campur Sari 081/kerupuk-cabai-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.850394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kerupuk-robot-trenggiling.md",
+      "title": "Misteri Kerupuk yang Tidak Pernah Hancur",
+      "path": "chatgpt/random/Campur Sari 081/kerupuk-robot-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.851396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-belalang-msg-monosodium-glutamat.md",
+      "title": "Belalang Pelarian dan Rasa Lezat yang Terlupakan",
+      "path": "chatgpt/random/Campur Sari 081/kesepian-belalang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.851396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gedung-bertingkat-karakter-NPC.md",
+      "title": "Lift yang Tidak Menuju ke Mana-mana",
+      "path": "chatgpt/random/Campur Sari 081/kesepian-gedung-bertingkat-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.851396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kelelawar-bisnis-kripto-abal-abal.md",
+      "title": "Malam Sepi di Sarang Kelelawar dan Skema Kripto Penuh Tipu Daya",
+      "path": "chatgpt/random/Campur Sari 081/kesepian-kelelawar-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.852641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-benda-luar-angkasa-supermassive-akrobat.md",
+      "title": "Sirkus Galaksi dan Kliping Supermassive",
+      "path": "chatgpt/random/Campur Sari 081/kliping-berita-benda-luar-angkasa-supermassive-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.852641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi-perangko-budaya-amerika-americana-gelembung-sabun.md",
+      "title": "Perangko, Sabun, dan Impian Amerika yang Meledak",
+      "path": "chatgpt/random/Campur Sari 081/koleksi-perangko-budaya-amerika-americana-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.852641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koleksi-perangko-ikan-hiu-budaya-amerika-americana.md",
+      "title": "Prangko, Hiu, dan Americana: Kisah yang Tidak Pernah Dibayangkan",
+      "path": "chatgpt/random/Campur Sari 081/koleksi-perangko-ikan-hiu-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.854044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komputer-kuantum-sejarah-sungai.md",
+      "title": "Sungai yang Lupa Arah dan Komputer Kuantum yang Terlalu Pintar",
+      "path": "chatgpt/random/Campur Sari 081/komputer-kuantum-sejarah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.854044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-berkemah-desain-logo.md",
+      "title": "Kopi Instan dan Misteri Desain Logo di Tengah Hutan",
+      "path": "chatgpt/random/Campur Sari 081/kopi-instan-berkemah-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.855047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner-ekstrim-jasa-pencucian-desain-font.md",
+      "title": "Restoran Huruf Lezat dan Mesin Cuci Berhati Lembut",
+      "path": "chatgpt/random/Campur Sari 081/kuliner-ekstrim-jasa-pencucian-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.855047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kunang-kunang-lagu-pengantar-tidur-supermarket.md",
+      "title": "Ketika Kunang-Kunang Membeli Lagu Pengantar Tidur di Supermarket",
+      "path": "chatgpt/random/Campur Sari 081/kunang-kunang-lagu-pengantar-tidur-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.855047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kunang-kunang-lumba-lumba-burung-unta.md",
+      "title": "Klub Eksentrik Cahaya Mini dan Lari Cepat",
+      "path": "chatgpt/random/Campur Sari 081/kunang-kunang-lumba-lumba-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.856377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu-pengantar-tidur-percabangan-jalan-yang-membingungkan-pohon-tertinggi.md",
+      "title": "Simfoni Jalan dan Pohon Keramat",
+      "path": "chatgpt/random/Campur Sari 081/lagu-pengantar-tidur-percabangan-jalan-yang-membingungkan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.856377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bekal-makanan-badai-salju.md",
+      "title": "Bekal Makanan dan Badai Salju: Sebuah Kisah Bertahan Hidup yang Sedikit Menggelikan",
+      "path": "chatgpt/random/Campur Sari 081/lauk-pauk-bekal-makanan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.856377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kuda-terbang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Masalah Besar di Persimpangan Jalan Tiga Belas",
+      "path": "chatgpt/random/Campur Sari 081/lauk-pauk-kuda-terbang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.857380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mandi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandum Penuh Kecap dan Rahasia Bak Mandi",
+      "path": "chatgpt/random/Campur Sari 081/lauk-pauk-mandi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.857380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-robot-kebingungan.md",
+      "title": "Perang Dingin di Restoran Otomatis",
+      "path": "chatgpt/random/Campur Sari 081/lauk-pauk-robot-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.858646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "layang-layang-halilintar-burung-merak.md",
+      "title": "Merak yang Mencuri Halilintar",
+      "path": "chatgpt/random/Campur Sari 081/layang-layang-halilintar-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.858646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lelucon-serangan-hama-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Skandal Tikus yang Lapar",
+      "path": "chatgpt/random/Campur Sari 081/lelucon-serangan-hama-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.859526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lupa-musik-instrumental-pomade.md",
+      "title": "Konser Pomade dan Misteri Ingatan yang Hilang",
+      "path": "chatgpt/random/Campur Sari 081/lupa-musik-instrumental-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.859526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makan-burung-pemakan-bangkai-naskah-kuno.md",
+      "title": "Perjamuan Burung Pemakan Bangkai dan Misteri Ayat Kuno",
+      "path": "chatgpt/random/Campur Sari 081/makan-burung-pemakan-bangkai-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.860528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makan-tata-bahasa-taman-bunga-liar.md",
+      "title": "Kamus Kuliner dan Gagasan Taman yang Salah Paham",
+      "path": "chatgpt/random/Campur Sari 081/makan-tata-bahasa-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.860528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makanan-berkuah-sopgulaikari-atau-apapun-pilih-salah-satu-sesuaikan-konteks-Beras-hutan-yang-lebat.md",
+      "title": "Misteri Sop Legendaris di Tengah Hutan",
+      "path": "chatgpt/random/Campur Sari 081/makanan-berkuah-sopgulaikari-atau-apapun-pilih-salah-satu-sesuaikan-konteks-Beras-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.860528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan-berkuah-sopgulaikari-atau-apapun-pilih-salah-satu-sesuaikan-konteks-layang-layang-Selai-Kacang.md",
+      "title": "Layang-Layang Gulai dan Konspirasi Selai Kacang",
+      "path": "chatgpt/random/Campur Sari 081/makanan-berkuah-sopgulaikari-atau-apapun-pilih-salah-satu-sesuaikan-konteks-layang-layang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.861830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makanan-berkuah-sopgulaikari-atau-apapun-pilih-salah-satu-sesuaikan-konteks-tombol-setuju-konteks-di-aplikasi-barang-teraneh-yang-dijual-online.md",
+      "title": "Gulai, Tombol Setuju, dan Sandal yang Terbuat dari Kacang Hijau",
+      "path": "chatgpt/random/Campur Sari 081/makanan-berkuah-sopgulaikari-atau-apapun-pilih-salah-satu-sesuaikan-konteks-tombol-setuju-konteks-di-aplikasi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.861830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan-fermentasi-bedak-talkum-supermarket.md",
+      "title": "Misteri Aroma Tak Terduga di Aisle 12",
+      "path": "chatgpt/random/Campur Sari 081/makanan-fermentasi-bedak-talkum-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.862832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mandi-kebahagiaan-karakter-NPC.md",
+      "title": "Filosofi Bahagia di Antara Busa Sabun dan NPC",
+      "path": "chatgpt/random/Campur Sari 081/mandi-kebahagiaan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.863215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "manusia-purba-barang-paling-tidak-berguna-yang-dijual-online-kehidupan-santai.md",
+      "title": "Peradaban Santai dan Batu Pemijat Elektrik yang Gagal",
+      "path": "chatgpt/random/Campur Sari 081/manusia-purba-barang-paling-tidak-berguna-yang-dijual-online-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.863215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "martabak-kopi-instan-libur-panjang.md",
+      "title": "Misteri Martabak Angin-Anginan dan Kopi Instan Penuh Janji",
+      "path": "chatgpt/random/Campur Sari 081/martabak-kopi-instan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.864217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "martabak-lelucon-makanan-fermentasi.md",
+      "title": "Martabak Fermentasi dan Tawa di Balik Dapur Rahasia",
+      "path": "chatgpt/random/Campur Sari 081/martabak-lelucon-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.864217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "matematika-kapal-karam-wisata-kota.md",
+      "title": "Jalan-Jalan ke Kota Tapi Malah Membahas Persamaan Kapal Karam",
+      "path": "chatgpt/random/Campur Sari 081/matematika-kapal-karam-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.864217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "matematika-kliping-berita-mimpi-buruk.md",
+      "title": "Klub Pecinta Kliping dan Rumus Ajaib",
+      "path": "chatgpt/random/Campur Sari 081/matematika-kliping-berita-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.865463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "memasak-mengetik-mental-baja.md",
+      "title": "Resep Rahasia untuk Mengetik dengan Mental Baja",
+      "path": "chatgpt/random/Campur Sari 081/memasak-mengetik-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.865463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengantuk-budaya-amerika-americana-harta-karun.md",
+      "title": "Misteri Harta Karun di Festival Pancake Malam Hari",
+      "path": "chatgpt/random/Campur Sari 081/mengantuk-budaya-amerika-americana-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.865463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengetik-gitar-bekal-makanan.md",
+      "title": "Para Gitaris dan Misteri Bekal yang Hilang",
+      "path": "chatgpt/random/Campur Sari 081/mengetik-gitar-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.866465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mengetik-putri-duyung-miniatur-hewan-plastik.md",
+      "title": "Mesin Ketik Rahasia Putri Duyung dan Koleksi Miniatur Plastik",
+      "path": "chatgpt/random/Campur Sari 081/mengetik-putri-duyung-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.866465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "menguap-ngantuk-kopi-instan-gedung-bertingkat.md",
+      "title": "Kantor Kopi Instan di Lantai Ke-99",
+      "path": "chatgpt/random/Campur Sari 081/menguap-ngantuk-kopi-instan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.866465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental-baja-akuarium-cerita-pendek.md",
+      "title": "Akuarium Baja: Cerita Pendek untuk Keseimbangan Hidup",
+      "path": "chatgpt/random/Campur Sari 081/mental-baja-akuarium-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.867787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental-baja-papan-reklame-ensiklopedia.md",
+      "title": "Misteri di Balik Papan Reklame dan Mental Baja",
+      "path": "chatgpt/random/Campur Sari 081/mental-baja-papan-reklame-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.867787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mesin-jet-ikan-asin-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Mesin Jet Bau Ikan Asin",
+      "path": "chatgpt/random/Campur Sari 081/mesin-jet-ikan-asin-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.869013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mesin-jet-penghuni-apartemen-rambut-palsu.md",
+      "title": "Apartemen Jet dan Masalah Rambut Palsu",
+      "path": "chatgpt/random/Campur Sari 081/mesin-jet-penghuni-apartemen-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.869013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mesin-uap-Halaman-rumah-studi-tur-murid-murid-SD.md",
+      "title": "Kisah Mesin Uap di Halaman Rumah dan Kecerdasan Anak SD",
+      "path": "chatgpt/random/Campur Sari 081/mesin-uap-Halaman-rumah-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.870016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-permainan-ular-tangga-perjalanan-udara.md",
+      "title": "Klub Mikroskop Tinggi dan Keajaiban Ular-Tangga Udara",
+      "path": "chatgpt/random/Campur Sari 081/mikroskop-permainan-ular-tangga-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.870016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-pintu-gerbang-jalan-buntu.md",
+      "title": "Misteri Pintu Gerbang ke Jalan Buntu yang Membingungkan",
+      "path": "chatgpt/random/Campur Sari 081/mimpi-pintu-gerbang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.870016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "minuman-non-alkohol-jejak-kaki-lemari-besi.md",
+      "title": "Rahasia Lemonade Detektif dan Jejak Misterius",
+      "path": "chatgpt/random/Campur Sari 081/minuman-non-alkohol-jejak-kaki-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.871367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak-angin-gitar-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Minyak Gitar Nasional",
+      "path": "chatgpt/random/Campur Sari 081/minyak-angin-gitar-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.871367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "msg-monosodium-glutamat-perisa-makanan-buatan-tanda-tangan.md",
+      "title": "Konspirasi Tanda Tangan di Dunia MSG",
+      "path": "chatgpt/random/Campur Sari 081/msg-monosodium-glutamat-perisa-makanan-buatan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.872237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mumi-mesir-gunung-berapi-matahari-terbenam.md",
+      "title": "Perburuan Sandal Firaun di Lereng Gunung Lava",
+      "path": "chatgpt/random/Campur Sari 081/mumi-mesir-gunung-berapi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.872237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "musim-gugur-gerakan-lambat-banjir.md",
+      "title": "Festival Daun Gugur yang Tak Berujung",
+      "path": "chatgpt/random/Campur Sari 081/musim-gugur-gerakan-lambat-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.873239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nafsu-makan-alur-cerita-ensiklopedia.md",
+      "title": "Ensiklopedia Kuliner Tak Kasatmata dan Misteri Nafsu Makan yang Tak Terkendali",
+      "path": "chatgpt/random/Campur Sari 081/nafsu-makan-alur-cerita-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.873239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-protein-shake-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kebangkitan Nasi Protein Shake dan Sendok Gulung Otomatis",
+      "path": "chatgpt/random/Campur Sari 081/nasi-protein-shake-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.874040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-rumah-kosong-alur-cerita.md",
+      "title": "Misteri Rumah Kosong dan Obat Batuk Sirup Paling Dicari di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/obat-batuk-sirup-rumah-kosong-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.874040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-nyamuk-bernyanyi-kisah-petualangan.md",
+      "title": "Petualangan Nyamuk dan Nada Sumbang",
+      "path": "chatgpt/random/Campur Sari 081/obat-nyamuk-bernyanyi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.874040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-nyamuk-kehausan-belanja-bulanan.md",
+      "title": "Ketika Obat Nyamuk Menjadi Pahlawan di Tengah Kehausan",
+      "path": "chatgpt/random/Campur Sari 081/obat-nyamuk-kehausan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.875371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-nyamuk-procrastination-semak-belukar.md",
+      "title": "Strategi Terakhir di Tengah Semak Belukar",
+      "path": "chatgpt/random/Campur Sari 081/obat-nyamuk-procrastination-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.875371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-nyamuk-sekolah-bagi-calon-supervillain-pohon-tertinggi.md",
+      "title": "Akademi Kejahatan dan Perang Obat Nyamuk di Hutan",
+      "path": "chatgpt/random/Campur Sari 081/obat-nyamuk-sekolah-bagi-calon-supervillain-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.875371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik-kantong-baju-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pabrik Kantong Baju dan Penemuan Luar Biasa yang Tidak Dibutuhkan",
+      "path": "chatgpt/random/Campur Sari 081/pabrik-kantong-baju-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.876824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pacuan-hewan-yang-tidak-umum-ikan-hias-dinding-tembok.md",
+      "title": "Perlombaan Ikan Hias dan Misteri Dinding Tembok",
+      "path": "chatgpt/random/Campur Sari 081/pacuan-hewan-yang-tidak-umum-ikan-hias-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.876824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan-reklame-alur-cerita-kura-kura.md",
+      "title": "Kura-Kura dalam Iklan yang Berputar",
+      "path": "chatgpt/random/Campur Sari 081/papan-reklame-alur-cerita-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.877678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan-tulis-Kentang-Goreng-gosip-selebriti.md",
+      "title": "Kentang Goreng dan Konspirasi Papan Tulis di Warung \"Renyah Gosip\"",
+      "path": "chatgpt/random/Campur Sari 081/papan-tulis-Kentang-Goreng-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.877678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "papan-tulis-sambal-pedas-baju-baru.md",
+      "title": "Skandal Sambal Pedas dan Baju Baru di Rapat Akbar Kantor",
+      "path": "chatgpt/random/Campur Sari 081/papan-tulis-sambal-pedas-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.877678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-budaya-mesopotamia-kuno-msg-monosodium-glutamat.md",
+      "title": "Perdagangan Pedang Plastik dan Rahasia Makanan Mesopotamia",
+      "path": "chatgpt/random/Campur Sari 081/pedang-plastik-budaya-mesopotamia-kuno-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.878681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pedang-plastik-zebra-bisnis-kripto-abal-abal.md",
+      "title": "Zebra dan Pedang Plastik dalam Dunia Kripto Abal-Abal",
+      "path": "chatgpt/random/Campur Sari 081/pedang-plastik-zebra-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.879514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-badai-salju-rakit.md",
+      "title": "Eksperimen Rakitan Trivia di Tengah Badai Salju",
+      "path": "chatgpt/random/Campur Sari 081/pengetahuan-trivia-badai-salju-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.879514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penimbunan-hoarding-disorder-Kendi-Tanah-Liat-dosen-filsafat.md",
+      "title": "Paradoks Kendi Tanah Liat dan Ruang Kuliah yang Tak Ada Lagi",
+      "path": "chatgpt/random/Campur Sari 081/penimbunan-hoarding-disorder-Kendi-Tanah-Liat-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.879514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-matahari-terbit-tokoh-figuran.md",
+      "title": "Kesehatan, Matahari, dan Si Tukang Parkir yang Tak Disangka",
+      "path": "chatgpt/random/Campur Sari 081/penyakit-karangan-matahari-terbit-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.880828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyu-jejak-kaki-catatan-kecil.md",
+      "title": "Misteri Penyu yang Menghilang di Sore Hari",
+      "path": "chatgpt/random/Campur Sari 081/penyu-jejak-kaki-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.880828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pergerakan-saham-permainan-ular-tangga-perjalanan-laut.md",
+      "title": "Lautan Saham dan Tangga Ular yang Meluncur di Tengah Badai",
+      "path": "chatgpt/random/Campur Sari 081/pergerakan-saham-permainan-ular-tangga-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.880828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perikanan-jasa-pencucian-penemuan-bersejarah.md",
+      "title": "Misteri Besar di Balik Gurita dan Mesin Cuci",
+      "path": "chatgpt/random/Campur Sari 081/perikanan-jasa-pencucian-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.882306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-ular-tangga-benda-luar-angkasa-supermassive-bioluminescence.md",
+      "title": "Strategi Kosmik dan Bioluminesensi di Lintasan Ular-Tangga Galaksi",
+      "path": "chatgpt/random/Campur Sari 081/permainan-ular-tangga-benda-luar-angkasa-supermassive-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.882306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bintang-jatuh-alur-cerita.md",
+      "title": "Malam Ketika Permen Menyelamatkan Langit",
+      "path": "chatgpt/random/Campur Sari 081/permen-rasa-baru-bintang-jatuh-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.883139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-gitar-asuransi-yang-tidak-umum.md",
+      "title": "Permen Rasa Baru dan Gitar yang Memicu Reformasi Asuransi",
+      "path": "chatgpt/random/Campur Sari 081/permen-rasa-baru-gitar-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.883139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-gosip-selebriti-alternatif-dari-internet.md",
+      "title": "Skandal Permen dan Jaringan Desa",
+      "path": "chatgpt/random/Campur Sari 081/permen-rasa-baru-gosip-selebriti-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.883139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-gunung-berapi-perjalanan-udara.md",
+      "title": "Permen Vulkanik dan Petualangan di Udara",
+      "path": "chatgpt/random/Campur Sari 081/permen-rasa-baru-gunung-berapi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.884310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tanda-baca-tambahan-bulan-purnama.md",
+      "title": "Pertempuran Tanda Baca di Malam Purnama",
+      "path": "chatgpt/random/Campur Sari 081/persaingan-antar-kementrian-tanda-baca-tambahan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.885029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan-Sofa-hantu.md",
+      "title": "Misteri Sofa dan Gudang Persediaan",
+      "path": "chatgpt/random/Campur Sari 081/persediaan-Sofa-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.885029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kerang-konteks-bisa-hewan-atau-seafood-naskah-kuno.md",
+      "title": "Konspirasi Kerang Purba dan Ayam Bergading",
+      "path": "chatgpt/random/Campur Sari 081/persilangan-hewan-antar-spesies-kerang-konteks-bisa-hewan-atau-seafood-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.885029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rawa-yang-seram-keadaan-utopia.md",
+      "title": "Utopia yang Menyeramkan di Tengah Rawa",
+      "path": "chatgpt/random/Campur Sari 081/persilangan-hewan-antar-spesies-rawa-yang-seram-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.886425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-tumbuhan-antar-spesies-jasa-pencucian-restoran.md",
+      "title": "Tumbuhan Serbaguna dan Dilema Mesin Cuci",
+      "path": "chatgpt/random/Campur Sari 081/persilangan-tumbuhan-antar-spesies-jasa-pencucian-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.887238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pesta-tidak-jelas-bekal-makanan-ensiklopedia.md",
+      "title": "Pesta Bekal dan Ensiklopedia yang Sungguh Tidak Perlu",
+      "path": "chatgpt/random/Campur Sari 081/pesta-tidak-jelas-bekal-makanan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.887238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-cerita-The-Lord-of-the-Rings-catatan-kecil.md",
+      "title": "Konspirasi Piano di Tengah Dunia Tengah",
+      "path": "chatgpt/random/Campur Sari 081/piano-cerita-The-Lord-of-the-Rings-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.887238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pikiran-perbaikan-jalan-siaran-radio.md",
+      "title": "Pikiran yang Tersapu di Jalanan dan Frekuensi FM",
+      "path": "chatgpt/random/Campur Sari 081/pikiran-perbaikan-jalan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.888240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks-taman-bunga-liar.md",
+      "title": "Duel Pikiran di Tengah Taman Bunga Liar",
+      "path": "chatgpt/random/Campur Sari 081/pikiran-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.889006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pikiran-tanaman-varietas-unggul-hasil-GMO-album-foto.md",
+      "title": "Kebun Kenangan dan Pikiran yang Berbunga",
+      "path": "chatgpt/random/Campur Sari 081/pikiran-tanaman-varietas-unggul-hasil-GMO-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.889006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pintu-gerbang-pelangi-sore-gerhana-bulan.md",
+      "title": "Pintu Gerbang Menuju Pelangi yang Tidak Pernah Kesampaian",
+      "path": "chatgpt/random/Campur Sari 081/pintu-gerbang-pelangi-sore-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.889006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pisau-harapan-koleksi-perangko.md",
+      "title": "Pisau Harapan dan Perangko Misterius",
+      "path": "chatgpt/random/Campur Sari 081/pisau-harapan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.890430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-berjalan-mundur-rasa-malas.md",
+      "title": "Festival Pizza Jalan Mundur",
+      "path": "chatgpt/random/Campur Sari 081/pizza-berjalan-mundur-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.890939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-gunung-berapi-suara-jangkrik.md",
+      "title": "Keajaiban Malam Pizza di Gunung Lava",
+      "path": "chatgpt/random/Campur Sari 081/pizza-gunung-berapi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.890939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pizza-pistol-air-menguap-ngantuk.md",
+      "title": "Malam Penuh Pizza, Pistol Air, dan Pesta Ngantuk",
+      "path": "chatgpt/random/Campur Sari 081/pizza-pistol-air-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.891942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pupuk-kandang-mikroskop-permainan-ular-tangga.md",
+      "title": "Misteri Pupuk Kandang dan Kompetisi Mikroskop Tangga",
+      "path": "chatgpt/random/Campur Sari 081/pupuk-kandang-mikroskop-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.892314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sekolah-bagi-calon-supervillain-perbaikan-jalan.md",
+      "title": "Putri Duyung, Jalan Bolong, dan Akademi Penjahat Super",
+      "path": "chatgpt/random/Campur Sari 081/putri-duyung-sekolah-bagi-calon-supervillain-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.892314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-karakter-NPC-perang-makanan.md",
+      "title": "Perang Kepiting dan Spageti di Tengah Reklamasi Pantai",
+      "path": "chatgpt/random/Campur Sari 081/reklamasi-pantai-karakter-NPC-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.893316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rental-kendaraan-aneh-burung-unta-mata-uang-kuno.md",
+      "title": "Agen Sewa Kendaraan dan Burung Unta yang Canggung",
+      "path": "chatgpt/random/Campur Sari 081/rental-kendaraan-aneh-burung-unta-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.893316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-buku-manualpeunjuk-cara-pakai-banjir.md",
+      "title": "Restoran Terapung dan Manual yang Membingungkan",
+      "path": "chatgpt/random/Campur Sari 081/restoran-buku-manualpeunjuk-cara-pakai-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.893316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "robot-memasak-alun-alun.md",
+      "title": "Revolusi Kuliner di Alun-alun Kota",
+      "path": "chatgpt/random/Campur Sari 081/robot-memasak-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.894580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rusa-isi-dompet-petir-menyambar.md",
+      "title": "Misteri Rusa, Dompet, dan Petir di Taman Nasional",
+      "path": "chatgpt/random/Campur Sari 081/rusa-isi-dompet-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.894580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sambal-pedas-desain-logo-kehidupan-santai.md",
+      "title": "Sambal Santai dan Logo Misterius",
+      "path": "chatgpt/random/Campur Sari 081/sambal-pedas-desain-logo-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.894580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sarung-tangan-miniatur-hewan-plastik-kisah-petualangan.md",
+      "title": "Sarung Tangan, Miniatur Hewan, dan Misteri Petualangan Klub Kolektor Rahasia",
+      "path": "chatgpt/random/Campur Sari 081/sarung-tangan-miniatur-hewan-plastik-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.895922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sarung-tangan-penyu-tata-bahasa.md",
+      "title": "Sarung Tangan Penyu dan Seminar Tata Bahasa",
+      "path": "chatgpt/random/Campur Sari 081/sarung-tangan-penyu-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.895922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-geografi-kisah-petualangan.md",
+      "title": "Petualangan Menemukan Selfie Terbaik Dunia",
+      "path": "chatgpt/random/Campur Sari 081/selfie-geografi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.896924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "selfie-tanaman-karnivora-minuman-soda.md",
+      "title": "Tanaman Karnivora dan Kompetisi Soda Selfie",
+      "path": "chatgpt/random/Campur Sari 081/selfie-tanaman-karnivora-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.896924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "semir-Keranjang-Korek-Api.md",
+      "title": "Misteri Sepatu Mengilat di Pasar Minggu",
+      "path": "chatgpt/random/Campur Sari 081/semir-Keranjang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.896924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semir-Permen-Karet-tarian-hujan.md",
+      "title": "Persekutuan Semir, Permen Karet, dan Tarian Hujan",
+      "path": "chatgpt/random/Campur Sari 081/semir-Permen-Karet-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.898196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semir-Wortel-Daftar-belanja.md",
+      "title": "Misteri Wortel yang Tak Tercoret dari Daftar",
+      "path": "chatgpt/random/Campur Sari 081/semir-Wortel-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.898196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "semir-lapangan-kosong-bisnis-kripto-abal-abal.md",
+      "title": "Lembaga Semir Nasional dan Misteri Lapangan Kosong",
+      "path": "chatgpt/random/Campur Sari 081/semir-lapangan-kosong-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.898196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "senapan-mainan-daging-sapi-wagyu-termahal-kopi-instan.md",
+      "title": "Warung Kopi Wagyu dan Perlombaan Senapan Mainan",
+      "path": "chatgpt/random/Campur Sari 081/senapan-mainan-daging-sapi-wagyu-termahal-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.899197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sepatu-roda-kelelawar-beruang.md",
+      "title": "Kompetisi Sepatu Roda di Gua Misterius",
+      "path": "chatgpt/random/Campur Sari 081/sepatu-roda-kelelawar-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.899197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sepatu-roda-tambak-ikan-kisah-petualangan.md",
+      "title": "Rodeo di Tambak Ikan",
+      "path": "chatgpt/random/Campur Sari 081/sepatu-roda-tambak-ikan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.900420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sinar-laser-petir-menyambar-gaya-potongan-rambut.md",
+      "title": "Salon Kilat dan Sinar",
+      "path": "chatgpt/random/Campur Sari 081/sinar-laser-petir-menyambar-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.900420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinyal-asap-senapan-mainan-trenggiling.md",
+      "title": "Persekongkolan Asap, Mainan, dan Seekor Trenggiling",
+      "path": "chatgpt/random/Campur Sari 081/sinyal-asap-senapan-mainan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.901525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sirkus-gedung-bertingkat-kura-kura.md",
+      "title": "Kura-Kura, Gedung Bertingkat, dan Sirkus: Sebuah Kekacauan Berhitung",
+      "path": "chatgpt/random/Campur Sari 081/sirkus-gedung-bertingkat-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.901525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "soto-jenis-baru-procrastination-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Soto Revolusi dan Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/random/Campur Sari 081/soto-jenis-baru-procrastination-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.901525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "spidol-warna-putri-duyung-warung-pojok.md",
+      "title": "Rahasia Spidol Warna di Warung Pojok",
+      "path": "chatgpt/random/Campur Sari 081/spidol-warna-putri-duyung-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.902526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-awan-mendung-gunung-berapi.md",
+      "title": "Misi Edukasi ke Gunung Berapi yang Hampir Meletus",
+      "path": "chatgpt/random/Campur Sari 081/studi-tur-murid-murid-SD-awan-mendung-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.902526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-harapan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Ujian Kehidupan di Studi Tur SD",
+      "path": "chatgpt/random/Campur Sari 081/studi-tur-murid-murid-SD-harapan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.903711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-matematika-gaun-malam.md",
+      "title": "Gaun Malam, Matematika, dan Studi Tur Paling Memusingkan",
+      "path": "chatgpt/random/Campur Sari 081/studi-tur-murid-murid-SD-matematika-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.903711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "studi-tur-murid-murid-SD-pupuk-kandang-kantin-sekolah.md",
+      "title": "Studi Tur yang Membawa Aroma Inspirasi",
+      "path": "chatgpt/random/Campur Sari 081/studi-tur-murid-murid-SD-pupuk-kandang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.903711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suara-atau-jejak-hewan-bersih-bersih-mingguan-sejarah.md",
+      "title": "Misteri Jejak Kucing di Istana Tua",
+      "path": "chatgpt/random/Campur Sari 081/suara-atau-jejak-hewan-bersih-bersih-mingguan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.905033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suara-jangkrik-ukiran-tangan-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu Desa Cengkrik",
+      "path": "chatgpt/random/Campur Sari 081/suara-jangkrik-ukiran-tangan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.905033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gas-mulia-kabut-tebal.md",
+      "title": "Misteri Kabut Sumpit Neon",
+      "path": "chatgpt/random/Campur Sari 081/sumpit-gas-mulia-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.905033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pengetahuan-trivia-kliping-berita.md",
+      "title": "Kompetisi Sumpit dan Misteri Potongan Koran",
+      "path": "chatgpt/random/Campur Sari 081/sumpit-pengetahuan-trivia-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.906035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "surat-dalam-botol-drum-alat-musik-burung-unta.md",
+      "title": "Ketika Burung Unta Mengirim Surat Lewat Botol",
+      "path": "chatgpt/random/Campur Sari 081/surat-dalam-botol-drum-alat-musik-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.906035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "surat-dalam-botol-kelelawar-kaset-pita.md",
+      "title": "Misteri Surat dalam Botol yang Disampaikan oleh Kelelawar",
+      "path": "chatgpt/random/Campur Sari 081/surat-dalam-botol-kelelawar-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.907327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "surat-dalam-botol-protein-shake-kantong-baju.md",
+      "title": "Misteri Protein Shake dan Kantong Baju yang Tak Terduga",
+      "path": "chatgpt/random/Campur Sari 081/surat-dalam-botol-protein-shake-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.907327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "surat-dalam-botol-serangan-hama-kaligrafi.md",
+      "title": "Seni Botol Kaligrafi dan Kecoak Konspirasi",
+      "path": "chatgpt/random/Campur Sari 081/surat-dalam-botol-serangan-hama-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.907327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-nostalgia-tas-belanja.md",
+      "title": "Tanaman Varietas Unggul dan Misteri Tas Belanja Nostalgia",
+      "path": "chatgpt/random/Campur Sari 081/tanaman-varietas-unggul-hasil-GMO-nostalgia-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.908767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-barang-paling-tidak-berguna-yang-dijual-online-rambut-palsu.md",
+      "title": "Perburuan Tanda Tangan untuk Rambut Palsu Termahal di Dunia",
+      "path": "chatgpt/random/Campur Sari 081/tanda-tangan-barang-paling-tidak-berguna-yang-dijual-online-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.908767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telegram-bernyanyi-udara-pegunungan.md",
+      "title": "Kehebohan Telegram Bernyanyi di Desa Puncak Sunyi",
+      "path": "chatgpt/random/Campur Sari 081/telegram-bernyanyi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.909763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-hantu-catatan-kecil.md",
+      "title": "Catatan Kecil di Kepala Hantu",
+      "path": "chatgpt/random/Campur Sari 081/telepati-hantu-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.909763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-lukisan-gua-kura-kura.md",
+      "title": "Kura-Kura, Pikiran, dan Mural Prasejarah",
+      "path": "chatgpt/random/Campur Sari 081/telepati-lukisan-gua-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.909763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-koleksi-perangko-burung-unta.md",
+      "title": "Klub Perangko dan Burung Unta yang Tersandung",
+      "path": "chatgpt/random/Campur Sari 081/tersandung-koleksi-perangko-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.910765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tersandung-pomade-perjalanan-udara.md",
+      "title": "Pomade, Tersandung, dan Misteri di Udara",
+      "path": "chatgpt/random/Campur Sari 081/tersandung-pomade-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.911495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tersandung-tanaman-varietas-unggul-hasil-GMO-novel-klasik.md",
+      "title": "Petaka di Ladang Sastra",
+      "path": "chatgpt/random/Campur Sari 081/tersandung-tanaman-varietas-unggul-hasil-GMO-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.911495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi-timah-Ayam-monitor-CRT-hitam-putih.md",
+      "title": "Konspirasi Ayam dan Topi Timah di Era Monitor CRT",
+      "path": "chatgpt/random/Campur Sari 081/topi-timah-Ayam-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.911495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "topi-timah-Ikan-tuna-kekenyangan.md",
+      "title": "Klub Tuna dan Topi Timah",
+      "path": "chatgpt/random/Campur Sari 081/topi-timah-Ikan-tuna-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.912770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi-timah-geografi-semak-belukar.md",
+      "title": "Ekspedisi Topi Timah dan Misteri Semak Belukar",
+      "path": "chatgpt/random/Campur Sari 081/topi-timah-geografi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.912770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktiran-iuran-warga-rasi-bintang.md",
+      "title": "Astrologi dan Traktiran di Balik Iuran Warga",
+      "path": "chatgpt/random/Campur Sari 081/traktiran-iuran-warga-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.912770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor-halilintar-suara-jangkrik.md",
+      "title": "Traktor yang Melawan Halilintar dan Konser Jangkrik",
+      "path": "chatgpt/random/Campur Sari 081/traktor-halilintar-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.914251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "trenggiling-tanda-tangan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Trenggiling yang Memerlukan Tanda Tangan",
+      "path": "chatgpt/random/Campur Sari 081/trenggiling-tanda-tangan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.914251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tulisan-sandi-isi-dompet-kapal-pesiar.md",
+      "title": "Misteri Dompet di Atas Kapal Pesiar",
+      "path": "chatgpt/random/Campur Sari 081/tulisan-sandi-isi-dompet-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.914251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tulisan-sandi-penggemukan-ternak-suara-bising.md",
+      "title": "Misteri Sandi Rahasia dan Lembu yang Melampaui Batas",
+      "path": "chatgpt/random/Campur Sari 081/tulisan-sandi-penggemukan-ternak-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.915568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-cerita-pendek-udara-pegunungan.md",
+      "title": "Vitamin C dan Sekte Udara Segar",
+      "path": "chatgpt/random/Campur Sari 081/vitamin-C-cerita-pendek-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.915568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin-C-tanda-tangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Vitamin C dan Tanda Tangan Untuk Perbaikan Barang Paling Tidak Berguna",
+      "path": "chatgpt/random/Campur Sari 081/vitamin-C-tanda-tangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.916570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "warung-pojok-daur-ulang-kapal-karam.md",
+      "title": "Warung Pojok dan Misteri Kapal Karam yang Didaur Ulang",
+      "path": "chatgpt/random/Campur Sari 081/warung-pojok-daur-ulang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.916993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "warung-pojok-kerang-konteks-bisa-hewan-atau-seafood-semboyan-perusahaan.md",
+      "title": "Warung Pojok dan Kerang Bersemangat",
+      "path": "chatgpt/random/Campur Sari 081/warung-pojok-kerang-konteks-bisa-hewan-atau-seafood-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.916993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya-ikan-hiu-tarian-hujan.md",
+      "title": "Pergelutan Hiu dan Serigala (Dalam Hujan)",
+      "path": "chatgpt/random/Campur Sari 081/werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya-ikan-hiu-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.917994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat-besi-Wortel-membaca-terbalik.md",
+      "title": "Kejadian Aneh di Kompetisi Membaca Terbalik",
+      "path": "chatgpt/random/Campur Sari 081/zat-besi-Wortel-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.917994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "zat-besi-berjalan-mundur-ransum-makanan.md",
+      "title": "Revolusi Zat Besi dan Seni Mundur",
+      "path": "chatgpt/random/Campur Sari 081/zat-besi-berjalan-mundur-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.917994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "zombie-musim-gugur-bulan-purnama.md",
+      "title": "Malam yang Dihantui Daun Kering",
+      "path": "chatgpt/random/Campur Sari 081/zombie-musim-gugur-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:58.919246+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1765,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1765,
+  "lastUpdated": "2025-05-09T03:25:40.817718+00:00"
+}

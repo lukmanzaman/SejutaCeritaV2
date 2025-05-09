@@ -1,0 +1,131 @@
+{
+  "name": "random",
+  "path": "gemini/random",
+  "files": [],
+  "folders": [
+    {
+      "name": "RANDOM 0001",
+      "path": "gemini/random/RANDOM 0001",
+      "metadataPath": "gemini/random/RANDOM 0001/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 45342
+    },
+    {
+      "name": "RANDOM 0002",
+      "path": "gemini/random/RANDOM 0002",
+      "metadataPath": "gemini/random/RANDOM 0002/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 46511
+    },
+    {
+      "name": "RANDOM 0003",
+      "path": "gemini/random/RANDOM 0003",
+      "metadataPath": "gemini/random/RANDOM 0003/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 44904
+    },
+    {
+      "name": "RANDOM 0004",
+      "path": "gemini/random/RANDOM 0004",
+      "metadataPath": "gemini/random/RANDOM 0004/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 45129
+    },
+    {
+      "name": "RANDOM 0005",
+      "path": "gemini/random/RANDOM 0005",
+      "metadataPath": "gemini/random/RANDOM 0005/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 34734
+    },
+    {
+      "name": "RANDOM 0007",
+      "path": "gemini/random/RANDOM 0007",
+      "metadataPath": "gemini/random/RANDOM 0007/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 34013
+    },
+    {
+      "name": "RANDOM 0011",
+      "path": "gemini/random/RANDOM 0011",
+      "metadataPath": "gemini/random/RANDOM 0011/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 33201
+    },
+    {
+      "name": "RANDOM_0013",
+      "path": "gemini/random/RANDOM_0013",
+      "metadataPath": "gemini/random/RANDOM_0013/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 34473
+    },
+    {
+      "name": "RANDOM_0015",
+      "path": "gemini/random/RANDOM_0015",
+      "metadataPath": "gemini/random/RANDOM_0015/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 32601
+    },
+    {
+      "name": "RANDOM_0016",
+      "path": "gemini/random/RANDOM_0016",
+      "metadataPath": "gemini/random/RANDOM_0016/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 34364
+    },
+    {
+      "name": "RANDOM_0018",
+      "path": "gemini/random/RANDOM_0018",
+      "metadataPath": "gemini/random/RANDOM_0018/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 34381
+    },
+    {
+      "name": "RANDOM_0019",
+      "path": "gemini/random/RANDOM_0019",
+      "metadataPath": "gemini/random/RANDOM_0019/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 31966
+    },
+    {
+      "name": "RANDOM_0020",
+      "path": "gemini/random/RANDOM_0020",
+      "metadataPath": "gemini/random/RANDOM_0020/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 33670
+    },
+    {
+      "name": "RANDOM_0021",
+      "path": "gemini/random/RANDOM_0021",
+      "metadataPath": "gemini/random/RANDOM_0021/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 34749
+    },
+    {
+      "name": "RANDOM_0022",
+      "path": "gemini/random/RANDOM_0022",
+      "metadataPath": "gemini/random/RANDOM_0022/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 34344
+    },
+    {
+      "name": "RANDOM_0023",
+      "path": "gemini/random/RANDOM_0023",
+      "metadataPath": "gemini/random/RANDOM_0023/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 34630
+    },
+    {
+      "name": "RANDOM_0024",
+      "path": "gemini/random/RANDOM_0024",
+      "metadataPath": "gemini/random/RANDOM_0024/meta.json",
+      "totalFileCount": 631,
+      "totalReadingTimeMinutes": 21002
+    }
+  ],
+  "fileCount": 0,
+  "readingTimeMinutes": 0,
+  "totalFileCount": 16631,
+  "totalReadingTimeMinutes": 610014,
+  "lastUpdated": "2025-05-09T03:48:24.626183+00:00"
+}
