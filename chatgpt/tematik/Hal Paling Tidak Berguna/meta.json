@@ -1,0 +1,3519 @@
+{
+  "name": "Hal Paling Tidak Berguna",
+  "path": "chatgpt/tematik/Hal Paling Tidak Berguna",
+  "files": [
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Angket-Yang-Aneh.md",
+      "title": "Angket Yang Mengubah Dunia (Atau Setidaknya, Hampir)",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.073199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Ayam.md",
+      "title": "Ayam yang Terlalu Sibuk untuk Bertelur",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.073199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Balon-Udara.md",
+      "title": "Misteri Luar Biasa dari Tali Balon yang Terlalu Pendek",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.074335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Ban-Bekas.md",
+      "title": "Ban Bekas dan Kejayaan Klub Tertutup Penggemar Friksi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.074335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Bantal-Guling.md",
+      "title": "Bantal Guling yang Menyelamatkan Kampung",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.075551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Batu-Bata.md",
+      "title": "Batu Bata dan Konferensi Besar Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.075551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Bawang-Putih.md",
+      "title": "Bawang Putih dan Festival Penolak Vampir Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.075551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Bebek.md",
+      "title": "Bebek dan Sepatu yang Tidak Pernah Kering",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.076553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Beras.md",
+      "title": "Konferensi Besar Inovasi Beras yang Tidak Penting",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.076553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Botol-Kaca.md",
+      "title": "Klub Botol Kaca dan Kejayaan yang Tak Pernah Datang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.077837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Buah-Mangga.md",
+      "title": "Konspirasi Besar di Balik Biji Mangga",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.078959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Buah-Nanas.md",
+      "title": "Konspirasi Besar di Balik Daun Tajam Buah Nanas",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.078959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan yang Tidak Pernah Digunakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.080026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Bunga-Mawar.md",
+      "title": "Misteri Kelopak Mawar yang Tak Terpakai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.080026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Cendol.md",
+      "title": "Misteri Cendol yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.081362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Cermin.md",
+      "title": "Refleksi Tanpa Tujuan di Ruang Tunggu Kantor Pajak",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.081362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Cokelat-Batangan.md",
+      "title": "Klub Pecinta Kertas Pembungkus Cokelat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.082363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Daftar-belanja.md",
+      "title": "Petualangan Tanpa Guna Sebuah Daftar Belanja",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.082363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu Tak Berguna Klub Peminum Teh",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.082363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Donat.md",
+      "title": "Donat, Lubang, dan Petualangan yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.083363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Drama-Radio.md",
+      "title": "Misteri Suara Kentut di Drama Radio",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.084005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Ember-air.md",
+      "title": "Ember Air dan Kursus Manajemen Krisis yang Tak Disangka",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.084005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Gamelan.md",
+      "title": "Lomba Gamelan untuk Kucing yang Tidak Tertarik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.084005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Gelas.md",
+      "title": "Misteri Gelas yang Selalu Licin",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.085007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Gudang.md",
+      "title": "Gudang Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.085743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Halaman-rumah.md",
+      "title": "Misteri Tak Terpecahkan: Batu Kecil di Tepi Halaman",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.085743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Ikan-tuna.md",
+      "title": "Misteri Besar Sirip Tuna yang Tak Pernah Dipakai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.086744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Jalan-Setapak.md",
+      "title": "Misteri Besar Penanda Jalan Setapak Hilang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.086744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding yang Terlalu Jujur",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.086744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Jendela.md",
+      "title": "Konspirasi Kaca Jendela yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.088135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Jeruk.md",
+      "title": "Jeruk dan Misteri Rasa yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.088864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kacang.md",
+      "title": "Kacang, Konferensi, dan Kegilaan Logistik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.088864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kalkulator.md",
+      "title": "Kalkulator dan Misteri Operasi Tanpa Hasil",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.088864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kambing.md",
+      "title": "Kambing dan Kompetisi Nasional Rambut Terkusut",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.090279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kasur.md",
+      "title": "Misteri Kasur yang Tidak Ada Gunanya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.090279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kebun-binatang.md",
+      "title": "Pengunjung Misterius dan Panduan Terburuk di Kebun Binatang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.091281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Keju.md",
+      "title": "Keju, Komite, dan Krisis Nasional",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.091281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat yang Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.091281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Revolusi Manusia Modern",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.092598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kerajinan-tangan.md",
+      "title": "Klub Pengrajin Benda Tak Berguna dan Masalah Serius Mereka",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.092598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Keranjang.md",
+      "title": "Keranjang dan Misteri Sendok Pengupas Pisang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.092598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kereta-Api.md",
+      "title": "Rapat Darurat Komite Penentuan Fungsi Rel Cadangan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.093963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kipas-Angin.md",
+      "title": "Misteri Angin yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.093963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kopi-Bubuk.md",
+      "title": "Bubuk Kopi dan Ambisi Besar Klub Pecinta Tetap Terbangun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.094965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Korek-Api.md",
+      "title": "Korek Api yang Selalu Padam di Tengah Gurun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.094965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kue-lebaran.md",
+      "title": "Ketika Kue Lebaran Menjadi Alat Negosiasi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.094965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Kunci-Gembok.md",
+      "title": "Misteri di Balik Kunci Gembok yang Tak Pernah Dipakai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.096332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Lampu-Minyak.md",
+      "title": "Misteri Besar Kenapa Lampu Minyak Punya Kompas",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.096332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Lauk-pauk.md",
+      "title": "Ketika Sambal Goreng Kentang Membahayakan Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.096332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Lem-Super.md",
+      "title": "Klub Penelitian Cangkir Berkaki Lima",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.097664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Lilin.md",
+      "title": "Lilin dan Konferensi yang Membingungkan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.097664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Lonceng.md",
+      "title": "Misteri Lonceng yang Tidak Pernah Berbunyi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.098665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Madu-Lebah.md",
+      "title": "Misteri Terpecahkan Tentang Lemahnya Daya Rekat Madu",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.098665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Mainan-Anak-anak.md",
+      "title": "Pertemuan Ajaib di Konvensi Mainan Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.099604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Meja.md",
+      "title": "Konspirasi Dunia dari Laci Kosong",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.099604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Menu-sarapan.md",
+      "title": "Misteri Di Balik Sendok Plastik Sarapan Hotel",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.099604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Mie-Instan.md",
+      "title": "Misteri Kegagalan Revolusi Garpu Mie Instan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.100606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Nyamuk.md",
+      "title": "Nyamuk dan Perburuan Makna yang Mustahil",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.101838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Obeng.md",
+      "title": "Obeng yang Salah Tempat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.101838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Oreo.md",
+      "title": "Misteri Krim Putih yang Tersia-siakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.102676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Pakan-Ternak.md",
+      "title": "Misteri Pakan Tertinggi: Kisah Sebuah Tambahan yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.103240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Paku.md",
+      "title": "Sekrup yang Cemburu dan Paku yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.103240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Panci.md",
+      "title": "Revolusi Panci yang Tidak Ada Gunanya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.104175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Patung.md",
+      "title": "Misteri Pijakan Patung di Tengah Lapangan Parkir",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.104175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Pelelangan.md",
+      "title": "Lelang Barang Paling Tak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.104175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Permen-Karet.md",
+      "title": "Misi Rahasia Permen Karet Paling Tak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.105589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Piring.md",
+      "title": "Piring yang Tidak Berguna dan Revolusi Tak Kasatmata",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.105589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Pisang.md",
+      "title": "Pisang dan Seni Kegunaan yang Mustahil",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.105589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Pohon-kelapa.md",
+      "title": "Filosofi Kegagalan Sabut Kelapa",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.106591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Roti-Bakar.md",
+      "title": "Klub Roti Bakar Terlalu Renyah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.106591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Roti-Tawar.md",
+      "title": "Misteri Besar Pinggiran Roti Tawar",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.107867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sabun.md",
+      "title": "Sabun dan Kegagalan Menjadi Superhero",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.107867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sandal-Jepit.md",
+      "title": "Misteri Tali Putus dan Konferensi Sandal Jepit Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.107867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sapi.md",
+      "title": "Sapi dan Rahasia Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.109149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sapu-Lidi.md",
+      "title": "Sapu Lidi di Luar Konteks Kehidupan Normal",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.109149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Selai-Kacang.md",
+      "title": "Selai Kacang dan Revolusi dalam Dunia Kunci Rumah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.110151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Selang-Air.md",
+      "title": "Revolusi Selang Air yang Tidak Pernah Terjadi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.110151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Semangka.md",
+      "title": "Misteri Bijih Semangka dan Piringan Pelatihan Burung Elang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.110151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Filosofi Hidup yang Tidak Disangka",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.111602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sepatu.md",
+      "title": "Sepatu yang Menyelesaikan Misteri",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.111602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Setrika.md",
+      "title": "Perjalanan Luar Biasa Seorang Setrika dan Lubang Kecil di Tengahnya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.112444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Logika yang Tak Terduga",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.112444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sisir.md",
+      "title": "Revolusi Sisir Gigi Tunggal",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.113446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sofa.md",
+      "title": "Misteri Kancing yang Terkutuk",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.113446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sosis.md",
+      "title": "Sosis dan Konferensi Internasional untuk Inovasi yang Sangat Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.114424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Sprei.md",
+      "title": "Revolusi Sprei dan Misteri Fungsinya yang Terlupakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.114424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Susu-Kaleng.md",
+      "title": "Rapat Darurat Susu Kaleng di Kantor Kementerian Produk Kurang Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.114424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Tanaman-hias.md",
+      "title": "Tanaman Hias yang Menyebabkan Krisis Nasional",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.115604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Tas-Sekolah.md",
+      "title": "Misteri Penghapus Saku Terlupakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.115604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Teh-Hijau.md",
+      "title": "Rahasia Teh Hijau dan Pemimpin Palsu Klub Kebugaran",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.116884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Telur-Asin.md",
+      "title": "Misi Rahasia Operasi Telur Asin",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.116884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Konspirasi Tempe Terlalu Tipis dan Misteri Kecap yang Hilang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.117886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Terompet.md",
+      "title": "Festival Terompet Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.118269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Topi.md",
+      "title": "Topi yang Selalu Salah Tempat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.118269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Uang-receh.md",
+      "title": "Koin Empat Setengah Rupiah dan Misteri Tak Terduga di Balik Nilainya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.119271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Udang-Goreng.md",
+      "title": "Kompetisi Udang Goreng Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.119653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Wortel.md",
+      "title": "Kompetisi Nasional Menemukan Hal Paling Tidak Berguna dari Wortel",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.119653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-Yoghurt.md",
+      "title": "Yoghurt dan Dilema Sendok Kecil",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.120653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-action-figure.md",
+      "title": "Penghancuran Dunia oleh Telapak Kaki Plastik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.120653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-akrobat.md",
+      "title": "Akrobat dan Seni Melipat Angin",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.120653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-akuarium.md",
+      "title": "Misteri Kenyataan Akuarium yang Hampir Tidak Ada Gunanya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.122138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-album-foto.md",
+      "title": "Album Foto dan Misteri Hal Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.122138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-alien-miskroskopis.md",
+      "title": "Alien Mikroskopis dan Kegagalan Rahasia Ilmiah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.122998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-alternatif-dari-internet.md",
+      "title": "Pilihan Internet yang Mengubah Dunia (Dengan Cara yang Tidak Penting)",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.122998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-alun-alun.md",
+      "title": "Perburuan Kuas Raksasa di Tengah Alun-Alun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.124001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-alur-cerita.md",
+      "title": "Konspirasi Sendok Sup yang Melampaui Logika",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.124001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-anggota-DPR.md",
+      "title": "Strategi Anggota DPR dalam Menentukan Warna Cat yang Tak Terlihat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.124001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-angin-ribut.md",
+      "title": "Seminar Rahasia untuk Memanfaatkan Angin Ribut",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.125355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-angin.md",
+      "title": "Klub Rahasia Peneliti Angin",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.125355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-anjing-laut.md",
+      "title": "Klub Hobi Sirip Kiri Anjing Laut",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.125355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-arsip-digital.md",
+      "title": "Kejadian Aneh di Kantor Arsip Digital",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.126700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Misteri Sendok Sereal Raksasa",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.126700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-asam-cuka.md",
+      "title": "Akademi Pelatihan Penyaring Asam Cuka Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.127708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-asuransi-yang-tidak-umum.md",
+      "title": "Agen Asuransi dan Misteri Asuransi Anti-Kecelakaan Payung",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.127708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-audisi-superhero.md",
+      "title": "Kompetisi Superhero Paling Tidak Berguna yang Pernah Ada",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.128829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-awan-mendung.md",
+      "title": "Perusahaan Start-Up Pengubah Arah Awan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.128829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ayam-goreng.md",
+      "title": "Ayam Goreng dan Revolusi Kantong Plastik yang Gagal",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.128829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-badai-salju.md",
+      "title": "Salju, Kaus Kaki, dan Kebodohan yang Membekukan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.130222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bajak-laut.md",
+      "title": "Misteri Harpoon Penanda Lokasi yang Tak Pernah Dipakai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.130222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-baju-baru.md",
+      "title": "Baju Baru yang Menyebabkan Krisis Komunitas",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.130222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-baju-bekas.md",
+      "title": "Misteri Paling Tidak Berguna di Toko Amal Pak Karto",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.131621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-baju-hazmat.md",
+      "title": "Baju Hazmat dan Sandal Jepit Anti-Kimia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.131621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bakso.md",
+      "title": "Bakso yang Tidak Pernah Mau Mengapung",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.131621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-balsem-gosok.md",
+      "title": "Balsem Gosok dan Misteri Pendekar Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.132915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-banjir.md",
+      "title": "Klub Payung Anti Air dan Masalah Logika Banjir",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.132915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perjalanan Epik Penjual Pistol Air Tanpa Lubang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.133916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-barang-retro.md",
+      "title": "Klub Penggemar Mesin Tik dengan Tombol Hilang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.133916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-barang-teraneh-yang-dijual-online.md",
+      "title": "Kursi Lipat untuk Satu Kaki",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.134917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bayangan.md",
+      "title": "Bayangan yang Berprofesi sebagai Konsultan Keberadaan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.134917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bedak-talkum.md",
+      "title": "Petualangan Bedak Talkum yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.135956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bekal-makanan.md",
+      "title": "Petualangan Bekal Makanan Terburuk yang Tak Pernah Diharapkan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.135956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bekal-piknik.md",
+      "title": "Piknik yang Berakhir dengan Kegemparan Mayonnaise",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.136760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-belalang.md",
+      "title": "Belalang dan Misteri Sendok Teh Kosong",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.136760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-belanja-bulanan.md",
+      "title": "Misteri Makaroni yang Tidak Pernah Dimakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.137762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-benda-luar-angkasa-supermassive.md",
+      "title": "Lubang Hitam Paling Tidak Berguna di Alam Semesta",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.137762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-berenang.md",
+      "title": "Pelampung Keabadian dan Rahasia Kolam Renang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.138556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-berita-dunia.md",
+      "title": "Keajaiban Jurnalis yang Mengungkap Misteri Festival Perang Pisang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.138556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-berjalan-mundur.md",
+      "title": "Kejuaraan Nasional Berjalan Mundur",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.138556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-berkedip.md",
+      "title": "Kedipan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.139960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-berkemah.md",
+      "title": "Panduan Revolusioner Membawa Mesin Cuci Portabel ke Hutan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.139960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-berkeringat.md",
+      "title": "Misteri Keringat yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.141215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-berlari.md",
+      "title": "Persekutuan Lari yang Tak Pernah Sampai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.141215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bernyanyi.md",
+      "title": "Kompetisi Bernyanyi Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.142215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bersih-bersih-mingguan.md",
+      "title": "Strategi Penyedot Debu dan Keajaiban Kecil yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.142674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bersin.md",
+      "title": "Bersin Yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.142674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-beruang.md",
+      "title": "Beruang dan Seni Mengasah Pensil",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.143676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bicara-cepat.md",
+      "title": "Konsultan Bicara Cepat dan Kasus Kebun Kaktus yang Terlalu Ramai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.143676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Keinginan yang Berakhir di Kantor Catatan Sipil",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.143676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bintang-laut.md",
+      "title": "Misteri Bintang Laut dan Kursi Kantor yang Licin",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.144971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-biografi.md",
+      "title": "Biografi Sepatu Kiri Pak Hendro",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.144971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bioluminescence.md",
+      "title": "Lampu Hias yang Tidak Pernah Berfungsi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.144971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-biskuit.md",
+      "title": "Biskuit Anti-Kriminal dan Filosofi Renyah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.146347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bisnis-kripto-abal-abal.md",
+      "title": "Kekacauan Kripto dengan Jam Pasir Digital",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.146347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bola-plastik.md",
+      "title": "Bola Plastik dan Konspirasi Tukang Kebun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.147386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Mengubah Dunia (Dengan Cara yang Sama Sekali Tidak Masuk Akal)",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.147386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-buah-ara.md",
+      "title": "Klub Buah Ara dan Misi Mustahil yang Tak Relevan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.148387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-buah-labu.md",
+      "title": "Konspirasi Besar di Balik Kegunaan Labu",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.148387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-buah-segar.md",
+      "title": "Konvensi Internasional Untuk Mengatasi Masalah Biji Pepaya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.148387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-budaya-amerika-americana.md",
+      "title": "Kompetisi Nasional Mengunyah Permen Karet Terlama",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.149764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-budaya-jepang.md",
+      "title": "Festival Payung Plastik yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.149764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-budaya-mesir-kuno.md",
+      "title": "Misteri Besar Telur Emas Firaun yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.150766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-budaya-mesopotamia-kuno.md",
+      "title": "Warisan Mesopotamia dan Kursi Berhias Batu",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.151138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-budaya-viking.md",
+      "title": "Sepatu Bertanduk dan Rahasia Kekaisaran Viking",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.151138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petualangan Manual Pemanggang Roti yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.152140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-bulan-purnama.md",
+      "title": "Rahasia Celana Kain Bulan Purnama",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.152572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-burung-bangau.md",
+      "title": "Bangau dan Kaki yang Terlalu Kebanyakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.152572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-burung-merak.md",
+      "title": "Operasi Rahasia: Bulu Merak yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.153574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-burung-merpati-pos.md",
+      "title": "Ketika Merpati Pos Memiliki Masalah Identitas",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.153574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-burung-pemakan-bangkai.md",
+      "title": "Klub Eksklusif Burung Pemakan Bangkai yang Tidak Bisa Makan Bangkai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.154574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-burung-unta.md",
+      "title": "Klub Rahasia Penggemar Bulu Burung Unta",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.155116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-cabai.md",
+      "title": "Cabai, Kecerdasan Buatan, dan Kursi yang Tidak Nyaman",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.155116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.155116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-cegukan.md",
+      "title": "Klub Cegukan dan Persekutuan Rahasia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.156578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Sendok Mithril yang Terlupakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.157175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-cerita-pendek.md",
+      "title": "Kursus Esoterik Mencari Fungsi Tali Sepatu di Dunia Tanpa Sepatu",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.157175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-cerobong-asap.md",
+      "title": "Seminar Nasional Fungsi Baru Cerobong Asap",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.157175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Misteri Fungsi Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.158578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-danau.md",
+      "title": "Misteri Karpet Hijau Danau Kaleng",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.158578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-daur-ulang.md",
+      "title": "Perburuan Tutup Botol Plastik yang Tak Berakhir",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.158578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-desain-font.md",
+      "title": "Misteri Font yang Terlalu Berlebihan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.160021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-desain-logo.md",
+      "title": "Pertemuan Rahasia Desainer Logo dan Misteri Garis Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.160021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-dinding-tembok.md",
+      "title": "Kompetisi Tembok Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.161339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-donasisumbangan.md",
+      "title": "Lelang Amal dan Misteri Kursi Toilet Berlapis Sutra",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.161339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-dosen-filsafat.md",
+      "title": "Seminar Mustahil yang Sangat Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.162341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-drama-berseri.md",
+      "title": "Misteri Alat Pengasah Pensil yang Tidak Pernah Digunakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.162828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-drama-sekolah.md",
+      "title": "Audisi untuk Peran Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.162828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-drum-alat-musik.md",
+      "title": "Kisah Luar Biasa dari Lembaran Drum yang Terlupakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.163831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ekonomi-global.md",
+      "title": "Konferensi Internasional untuk Memecahkan Masalah Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.163831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ensiklopedia.md",
+      "title": "Misteri Ajaib dalam Satu Halaman Ensiklopedia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.163831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-es-krim.md",
+      "title": "Konspirasi Sendok Es Krim di Balik Kompetisi Lomba Masak",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.165299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-es-teh.md",
+      "title": "Es Teh dan Perburuan Serbet Kosmik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.165299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-etalase-toko.md",
+      "title": "Rahasia Besar di Balik Pemotong Pizza Segitiga Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.166299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-fairytaledongeng.md",
+      "title": "Pangeran Kasur dan Keajaiban Tikar Kusut",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.166776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-fans-club.md",
+      "title": "Klub Penggemar Kancing Baju yang Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.166776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-fenomena-pasang-surut.md",
+      "title": "Klub Penyesuaian Pasang Surut dan Kegagalan Epik Mereka",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.167778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-film-berbiaya-murah.md",
+      "title": "Pencarian Epik untuk Lempengan Styrofoam",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.167778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-film-kartun.md",
+      "title": "Kejadian Aneh di Klub Penggemar Kartun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.167778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-firaun-mesir.md",
+      "title": "Kebijakan Sandal Emas di Istana Firaun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.169085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-fosil.md",
+      "title": "Fosil yang Menentukan Harga Mie Instan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.169085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-funitur-jenis-baru.md",
+      "title": "Kursi yang Tidak Pernah Bisa Diduduki",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.170088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-galaksi-bintang.md",
+      "title": "Klub Peminat Bintang yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.170442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-game-komputer.md",
+      "title": "Panduan Praktis Menjadi Master Tombol Pause",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.170442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gang-kecil.md",
+      "title": "Perburuan Misteri di Gang Semut",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.171444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-garam-himalaya.md",
+      "title": "Seminar Garam Himalaya dan Revolusi Manikur",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.171444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gas-mulia.md",
+      "title": "Seminar Rahasia untuk Argon yang Tersia-sia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.171444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gaun-malam.md",
+      "title": "Gaun Malam dan Solusi Kegunaan yang Konyol",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.172789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gaya-hidup-alternatif.md",
+      "title": "Klub Yoga Tertawa Diam dan Revolusi Tak Terdengar",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.172789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gaya-potongan-rambut.md",
+      "title": "Revolusi Rambut Gaya Tiga Helai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.174108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gedung-bertingkat.md",
+      "title": "Lift Penuh Mitos dan Kesalahpahaman",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.174108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun yang Sempurna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.175177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-geografi.md",
+      "title": "Misi Rahasia Penyelamatan Danau Terpencil yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.175177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gerakan-lambat.md",
+      "title": "Kompetisi Gerakan Lambat Tercepat di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.175177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gerhana-bulan.md",
+      "title": "Pancake Lunar yang Menggemparkan Desa Cerah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.176179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gerimis.md",
+      "title": "Gerimis dan Kerajaan Payung yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.176179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gitar.md",
+      "title": "Klub Gitar Tersesat dan Lubang Useless",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.177495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Golf Hati-Hati Sandal",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.177495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gosip-selebriti.md",
+      "title": "Klub Kepo Selebriti dan Misteri Sepatu Hilang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.177495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-gunung-berapi.md",
+      "title": "Lava yang Terlalu Tahu Diri",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.178818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-halilintar.md",
+      "title": "Sekolah Halilintar dan Seni yang Sangat Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.178818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-halte-bus.md",
+      "title": "Misteri Halte Bus yang Tidak Pernah Ada Busnya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.179821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-hantu.md",
+      "title": "Hantu dan Seni Membuka Pintu yang Sudah Terbuka",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.179821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-harapan.md",
+      "title": "Harapan yang Terbuang di Lapangan Kacang Hijau",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.179821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-harmonika.md",
+      "title": "Harmonika yang Tidak Berguna dalam Ajang Kompetisi Musik Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.181240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-harta-karun.md",
+      "title": "Harta Karun yang Membuat Semua Orang Bingung",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.181240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-helm.md",
+      "title": "Helm Pintar yang Tidak Pintar Sama Sekali",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.181240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-hewan-purba.md",
+      "title": "Klub Riset Fosil dan Misteri Kuku Megalodon",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.182595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-hujan-es.md",
+      "title": "Kebijakan Birokrasi dan Hujan Es Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.182595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-hukum-fisika.md",
+      "title": "Ketika Hukum Fisika Menjadi Pengangguran di Sebuah Desa",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.183597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf Baru yang Membingungkan Dunia Papan Nama",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.183597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-hutan-lebat.md",
+      "title": "Misteri Besar Si Tali Sepatu di Tengah Hutan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.183597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-hutan-yang-lebat.md",
+      "title": "Misteri Besar Dahan Pohon yang Sama Sekali Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.184949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ikan-asin.md",
+      "title": "Rahasia Kegunaan Rahasia Ikan Asin",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.184949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ikan-hias.md",
+      "title": "Pertemuan Rahasia Klub Ikan Hias Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.184949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ikan-hiu.md",
+      "title": "Ikan Hiu dan Keahlian yang Sepenuhnya Tidak Relevan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.186327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ikan-mas.md",
+      "title": "Klub Percaya Diri Ikan Mas dan Misteri Sisik Tertukar",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.186327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-isi-dompet.md",
+      "title": "Dompet dan Misteri Tiket Parkir yang Tak Pernah Digunakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.186327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-isi-kulkas.md",
+      "title": "Perang Besar Mayones Kedaluwarsa",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.187616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-isyarat-tangan.md",
+      "title": "Isyarat Tangan Rahasia yang Tidak Pernah Dibutuhkan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.187616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-iuran-warga.md",
+      "title": "Komite Lomba Tiang Bendera Terkecil di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.187616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Keberadaan Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.188981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-jasa-pencucian.md",
+      "title": "Jasa Pencucian yang Tidak Membuat Apa Pun Menjadi Bersih",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.188981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-jejak-kaki.md",
+      "title": "Jejak Kaki Paling Tak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.189984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-joged-dangdut.md",
+      "title": "Misteri Joged yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.191273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-junk-food.md",
+      "title": "Ketika Serbuk Keju Jadi Revolusi yang Salah Kaprah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.191273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kabut-tebal.md",
+      "title": "Kabut Tebal dan Kejayaan Alat Pemotong Mentega",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.192290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kacamata-baca.md",
+      "title": "Kacamata yang Membuat Segalanya Lebih Blur",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.192290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kacamata.md",
+      "title": "Misteri Kacamata Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.193293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kaligrafi.md",
+      "title": "Klub Kaligrafi dan Seni Menghias Kata Kosong",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.193997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kamus.md",
+      "title": "Panduan Menyelamatkan Dunia dengan Kata yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.193997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kantin-sekolah.md",
+      "title": "Misteri Sendok Plastik Tiga Gigi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.194999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kantong-baju.md",
+      "title": "Misteri Luar Biasa di Balik Kancing Cadangan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.194999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kapal-karam.md",
+      "title": "Kursi Pantai yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.196110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kapal-pesiar.md",
+      "title": "Kapsul Penyelamat dan Misteri Kursi Lipat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.196110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kapal-selam.md",
+      "title": "Kapal Selam yang Tak Pernah Lelah Berjemur",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.196110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kapsul-obat.md",
+      "title": "Keajaiban Kapsul Obat yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.197296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-karakter-NPC.md",
+      "title": "Petualangan Epik untuk Menemukan Sendok Tersembunyi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.197941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kaset-pita.md",
+      "title": "Revolusi Pita Magnetik dan Teori Konspirasi Umpan Balik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.197941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-keadaan-distopia.md",
+      "title": "Koperasi Warga Dystopia: Anggota Harus Bawa Pasir Sendiri",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.198943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-keadaan-utopia.md",
+      "title": "Keajaiban Sandal Kiri di Kota Utopia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.198943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kebahagiaan.md",
+      "title": "Kebahagiaan yang Nyasar di Kantor Kelurahan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.199729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kebijakan-pajak-baru.md",
+      "title": "Pajak Bayangan dan Revolusi Payung Nasional",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.199729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kebingungan.md",
+      "title": "Klub Teh dengan Aturan yang Membingungkan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.200732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kebosanan.md",
+      "title": "Penemuan Paling Tidak Berguna di Dunia: Kebosanan dalam Kotak",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.200732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kebun-sayur.md",
+      "title": "Misteri Kompos yang Tak Pernah Jadi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.200732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kecambah.md",
+      "title": "Kecambah Paling Tidak Berguna di Dunia dan Konferensi Pertanian Terburuk Sepanjang Masa",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.202120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kedinginan.md",
+      "title": "Rahasia Selimut Pendingin di Tengah Musim Dingin",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.202120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kegalauan.md",
+      "title": "Klub Konsultasi Kegalauan Khayalan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.203184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Heboh Memburu Kerang yang Tidak Ada",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.203184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kehabisan-persediaan.md",
+      "title": "Ketika Dunia Kehabisan Karet Penghapus",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.204188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kehausan.md",
+      "title": "Misteri Sedotan Berlubang di Dunia yang Haus",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.204188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kehidupan-santai.md",
+      "title": "Kejadian Aneh di Klub Pencinta Santai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.205412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kekenyangan.md",
+      "title": "Klub Doyan Kenyang dan Misteri Keju Lembut",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.205412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kelaparan.md",
+      "title": "Klub Diet Karbohidrat Minimalis yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.206415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kelelawar.md",
+      "title": "Kelelawar dan Kegagalan Kursus Navigasi Udara",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.206956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kelomanghermit-crab.md",
+      "title": "Pelatihan Kelomang untuk Kompetisi Lari Sprint",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.206956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kepanasan.md",
+      "title": "Penghangat Ikan Tropis dan Dilema Kepanasan yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.207957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kepiting.md",
+      "title": "Konferensi Akbar Kepiting Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.208351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Misteri Organ Tubuh yang Membingungkan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.208351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-keripik.md",
+      "title": "Misteri Keripik yang Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.209353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kertas-kosong.md",
+      "title": "Persekongkolan Kertas Kosong di Ruang Rapat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.209353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kerupuk.md",
+      "title": "Kerupuk dan Seni Mengukur Kebisingan Tanpa Manfaat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.209353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kesepian.md",
+      "title": "Klub Kesepian yang Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.210725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kisah-petualangan.md",
+      "title": "Perjalanan Epik Menuju Pabrik Tutup Botol Terbesar di Kabupaten",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.210725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kliping-berita.md",
+      "title": "Klub Pengoleksi Berita Tak Berguna Sedunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.211728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-koboi.md",
+      "title": "Koboi dan Tali Lasso yang Tak Pernah Digunakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.211728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-koleksi-perangko.md",
+      "title": "Perangko yang Mengubah Nasib Namun Tidak Sama Sekali",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.212770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kombinasi-warna.md",
+      "title": "Persekongkolan Warna yang Nyaris Membutakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.212770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Piringan Keju Swiss",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.213770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kopi-instan.md",
+      "title": "Kopi Instan yang Melompati Logika",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.215041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kosmetik.md",
+      "title": "Misteri di Balik Lip Gloss Rasa Brokoli",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.215041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kota-bawah-tanah.md",
+      "title": "Ketika Kota Bawah Tanah Menjadi Surga Untuk Kursi Lipat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.216048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kriteria-barang-mewah.md",
+      "title": "Perjalanan Epik Membeli Rak Sepatu untuk Sepatu yang Tidak Pernah Dipakai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.216048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kuda-terbang.md",
+      "title": "Panduan Praktis Mengurus Kuda Terbang yang Tidak Bisa Terbang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.217051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kuliner-ekstrim.md",
+      "title": "Akademi Masak Profesional untuk Kuliner Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.217051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kunang-kunang.md",
+      "title": "Kebijakan Cahaya Kecil di Tengah Konferensi Besar",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.218052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kura-kura.md",
+      "title": "Strategi Revolusioner Kura-Kura untuk Menggapai Ketidakbergunaan Total",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.218052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-kursi-yg-nyaman.md",
+      "title": "Kursi yang Nyaman dan Konspirasi Goyangan Tanpa Tujuan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.219161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lagu-pengantar-tidur.md",
+      "title": "Lembaga Sertifikasi Nada Tertidur Nasional",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.219161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lampu-hemat-energi.md",
+      "title": "Misteri Terselubung Lampu Hemat Energi yang Tidak Hemat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.220163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lapangan-kosong.md",
+      "title": "Misteri Kegunaan Lubang di Tengah Lapangan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.220163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-laut-dalam.md",
+      "title": "Para Peneliti dan Misteri Spons yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.221357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lelucon.md",
+      "title": "Klub Tertawa Terakhir",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.222563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lemari-besi.md",
+      "title": "Misteri Lemari Besi yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.223164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Kursi Lipat Anti-Logika",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.223164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lorong-bawah-tanah.md",
+      "title": "Petualangan Epik Menemukan Sandal Kiri Bekas dalam Lorong Bawah Tanah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.223164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lukisan-abstrak.md",
+      "title": "Misteri Celana Polos di Pusat Seni Modern",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.224368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lukisan-gua.md",
+      "title": "Misteri Besar Lukisan Gua dan Sendok Kayu yang Terlupakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.224368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lumba-lumba.md",
+      "title": "Lumba-lumba dan Misteri Kursus Menyelam yang Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.225570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-lupa.md",
+      "title": "Klub Lupa dan Misteri Celana Dalam Hilang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.226172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-makan.md",
+      "title": "Sekolah Makan Kosong: Revolusi atau Kebodohan?",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.226172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-makanan-fermentasi.md",
+      "title": "Rahasia Kegunaan Paling Tidak Berguna dari Makanan Fermentasi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.226172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mandi.md",
+      "title": "Sabun, Uap, dan Konferensi Filosofi Kamar Mandi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.227377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-manusia-masa-depan.md",
+      "title": "Pemandu Resmi untuk Menyisir Karpet Digital",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.227377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-manusia-purba.md",
+      "title": "Teka-teki Garpu Batu Manusia Purba",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.228448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-marketing.md",
+      "title": "Strategi Emosi Untuk Kucing Liar",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.228448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-martabak.md",
+      "title": "Misteri Renyah di Balik Topping Martabak",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.229475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mata-uang-kuno.md",
+      "title": "Dinar Perunggu dan Misteri Tukang Parkir",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.229475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-matahari-terbenam.md",
+      "title": "Klub Matahari Terbenam dan Kegunaan yang Diragukan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.230499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-matahari-terbit.md",
+      "title": "Penemuan Revolusioner: Kegunaan Hal yang Paling Tidak Berguna dari Matahari Terbit",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.230499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-matematika.md",
+      "title": "Kursus Matematika yang Memecahkan Masalah Tak Ada Masalah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.231518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-memasak.md",
+      "title": "Panduan Rahasia Menggoreng Udara Panas",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.231518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-membaca-terbalik.md",
+      "title": "Misteri Buku Panduan Membaca Terbalik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.232547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-membaca.md",
+      "title": "Klub Penikmat Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.232547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mengantuk.md",
+      "title": "Masalah Mengantuk dan Kompetisi Menjaga Gelas Kopi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.233581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mengetik.md",
+      "title": "Mengetik Huruf yang Tidak Pernah Digunakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.233581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-menguap-ngantuk.md",
+      "title": "Klub Menguap Nasional dan Kejatuhan Ekonomi Global",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.233581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mental-baja.md",
+      "title": "Mental Baja dan Obeng yang Hilang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.234608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mikroskop.md",
+      "title": "Mikroskop yang Menyingkap Misteri Nasi Goreng",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.234608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mimpi-buruk.md",
+      "title": "Kursus Menangani Kegunaan yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.235635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mimpi.md",
+      "title": "Akademi Pengendalian Kuku Mimpi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.235635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-miniatur-hewan-plastik.md",
+      "title": "Sekolah Rahasia untuk Kolektor Miniatur Hewan Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.236726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-minuman-non-alkohol.md",
+      "title": "Teh Anti-Dehidrasi yang Malah Membuat Haus",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.236726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-minuman-soda.md",
+      "title": "Pertualangan Gelembung Soda yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.237753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-minyak-angin.md",
+      "title": "Perburuan Minyak Angin Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.237753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT yang (Hampir) Menyelamatkan Hari",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.239011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Dapur Rahasia: Misteri MSG Paling Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.239011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-mumi-mesir.md",
+      "title": "Misteri Spatula Emas yang Terlupakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.240014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-musik-instrumental.md",
+      "title": "Konser Terbesar untuk Telinga Paling Kosong",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.240014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-musim-gugur.md",
+      "title": "Daun yang Tidak Ingin Jatuh",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.240014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-nada-musik.md",
+      "title": "Konspirasi Nada Musik yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.241435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-nafsu-makan.md",
+      "title": "Kompetisi Menahan Lapar Terpanjang Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.241435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-nasi.md",
+      "title": "Klub Para Ahli Nasi dan Misteri Butiran Terakhir",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.241435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-naskah-kuno.md",
+      "title": "Misteri Peta Harta Karun yang Berisi Petunjuk Mengarah ke Dapur",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.242760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-nelayan.md",
+      "title": "Jaring Harapan yang Tak Pernah Ditarik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.242760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-nostalgia.md",
+      "title": "Klub Nostalgia Tombol Lift yang Tidak Pernah Berfungsi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.243762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-novel-klasik.md",
+      "title": "Klub Pencinta Hal-Hal Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.243762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-obat-batuk-sirup.md",
+      "title": "Obat Batuk Sirup dan Kebodohan yang Tertuang dalam Botol",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.243762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-obat-nyamuk.md",
+      "title": "Strategi Nyamuk dan Misteri Obat Nyamuk yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.245127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-olahraga-tinju.md",
+      "title": "Filosofi Pukulan Bayangan di Dunia Tinju",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.245127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-otak-yang-cerdas.md",
+      "title": "Ketika Otak Cerdas Menjadi Masalah Paling Rumit",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.246130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Paling Tak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.246524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-papan-reklame.md",
+      "title": "Papan Reklame yang Membingungkan Sopir dan Meruntuhkan Logika",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.246524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-paracetamol.md",
+      "title": "Kapsul Penentu Takdir",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.247526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pasar-tradisional.md",
+      "title": "Perburuan Besar Sapu Lidi Pasar Tradisional",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.247526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pedang-mainan.md",
+      "title": "Keagungan Pedang Mainan dan Misteri Aneh di Balik Kantin Sekolah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.248560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pejalan-kaki.md",
+      "title": "Misteri Sepatu Anti-Balikan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.249103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pelangi-sore.md",
+      "title": "Kejadian Aneh di Balik Pelangi Sore",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.249103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pembaca-berita.md",
+      "title": "Pembaca Berita yang Mengumumkan Jumlah Paku di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.250133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-penemuan-bersejarah.md",
+      "title": "Mesin Pembuka Pisang yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.250133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pengetahuan-trivia.md",
+      "title": "Klub Pecinta Trivia Tanpa Guna dan Kasus Tersesatnya Seekor Kuda di Lift",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.251196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-penggemukan-ternak.md",
+      "title": "Konferensi Besar untuk Penemuan yang Benar-Benar Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.251196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-penghuni-apartemen.md",
+      "title": "Misteri Kegagalan Sendok Pengupas Alpukat di Apartemen 3B",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.252199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-penghuni-gua.md",
+      "title": "Misteri Alat Paling Tidak Berguna di Era Gua",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.252745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-penjual-kaki-lima.md",
+      "title": "Penjual Kipas Angin di Kutub Utara",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.252745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-penyakit-karangan.md",
+      "title": "Epidemia Tidak Berguna dan Perjalanan ke Dokter yang Sia-Sia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.253747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-penyu.md",
+      "title": "Penyu dan Keajaiban Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.253747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perang-makanan.md",
+      "title": "Perang Spageti yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.253747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru dan Misteri Topi Kertas yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.255066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perbaikan-jalan.md",
+      "title": "Revolusi Aspal dan Parit yang Tidak Berujung",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.255066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perbaikan-rumah.md",
+      "title": "Keajaiban Perbaikan Rumah yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.255066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-percabangan-jalan-yang-membingungkan.md",
+      "title": "Dilema Jalan dengan Percabangan Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.256513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perikanan.md",
+      "title": "Misteri Jaring Ikan yang Tidak Menangkap Apa Pun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.256513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perisa-makanan-buatan.md",
+      "title": "Rahasia Rasa Paling Tak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.257514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perjalaman-antariksa.md",
+      "title": "Panduan Praktis Menggunakan Mesin Pembuat Sandwich di Antariksa",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.257514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perjalanan-darat.md",
+      "title": "Penemuan Revolusioner: Sandaran Kepala Mobil yang Membaca Puisi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.258518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perjalanan-laut.md",
+      "title": "Penemuan Revolusioner Ember Bocor dalam Sejarah Perjalanan Laut",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.258518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-perjalanan-udara.md",
+      "title": "Koper Misterius dan Penemuan Paling Tidak Berguna dalam Perjalanan Udara",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.259520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-permainan-kartu.md",
+      "title": "Klub Raja Sekop yang Berakhir Tragis",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.259520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-permainan-sulap.md",
+      "title": "Rahasia Sulap yang Tidak Berguna dan Seekor Kelinci Tak Pernah Keluar",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.259520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-permainan-ular-tangga.md",
+      "title": "Klub Ular-Tangga dan Misi Rahasia Bidak Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.260895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-permen-coklat.md",
+      "title": "Misteri Coklat Tanpa Fungsi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.260895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-permen-rasa-baru.md",
+      "title": "Rasa Baru yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.260895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Lintas Kementerian untuk Hal Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.262509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-persilangan-hewan-antar-spesies.md",
+      "title": "Makhluk Silang yang Benar-Benar Tidak Dibutuhkan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.262509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pemberontakan Tanaman: Saat Salad Menginginkan Pemanasan Global",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.263512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pesawat-antik.md",
+      "title": "Pesawat Antik dan Kursi Ejector yang Tak Pernah Eject",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.263512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pesta-tidak-jelas.md",
+      "title": "Misteri Topi Pesta Berbentuk Alpukat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.263512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-peta-dunia.md",
+      "title": "Peta Dunia dan Misteri Tertutupnya Toko Ayam Goreng",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.264910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-petir-menyambar.md",
+      "title": "Petir Menyambar dan Penemu Pemecah Pikiran",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.264910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-piano.md",
+      "title": "Piano dan Seni Memindahkan Benda Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.264910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pikiran.md",
+      "title": "Seminar Nasional tentang Pikiran yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.265912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pintu-gerbang.md",
+      "title": "Misteri Agung Kenop Pintu Gerbang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.265912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-piring-terbang.md",
+      "title": "Piring Terbang Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.267267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pisau.md",
+      "title": "Pisau yang Tidak Bisa Memotong Apa Pun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.267267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pistol-air.md",
+      "title": "Kisah Detektif dan Pistol Air Berisi Minyak Goreng",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.268267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pizza.md",
+      "title": "Misteri Keju yang Tidak Pernah Meleleh",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.268267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pohon-tertinggi.md",
+      "title": "Misteri Daun Ekstra Yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.269293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-politik-nasional.md",
+      "title": "Rapat Paripurna dan Kursi Kosong yang Berdebat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.269759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pomade.md",
+      "title": "Kompetisi Pomade Paling Tidak Berguna Sedunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.269759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Mengubah Dunia (Tapi Tidak dengan Cara yang Anda Harapkan)",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.270761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D yang Memproduksi Kekecewaan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.270761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-procrastination.md",
+      "title": "Klub Prokrastinasi dan Penemuan yang Sia-Sia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.271555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-protein-shake.md",
+      "title": "Protein Shake yang Mengecoh Naluri Kehidupan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.271555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-pupuk-kandang.md",
+      "title": "Misteri Besar di Ladang Pak Karman",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.272557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-putri-duyung.md",
+      "title": "Klub Eksekutif Sisik Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.272557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rakit.md",
+      "title": "Rakit yang Tidak Berguna dan Rahasia Sungai Tenang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.272557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Menyuruh Anda Merenungkan Hidup",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.273985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rambut-palsu.md",
+      "title": "Konspirasi Rambut Palsu yang Terlalu Berlebihan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.274388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ramuan-minuman.md",
+      "title": "Ramuan Minuman Terbodoh yang Pernah Ada",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.274388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ransum-makanan.md",
+      "title": "Misteri Bubuk Hijau Tak Tergunakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.275390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rasa-malas.md",
+      "title": "Hari Ketika Kemalasan Memecahkan Masalah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.275795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rasa-penasaran.md",
+      "title": "Misteri Kursi yang Tidak Pernah Diduduki",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.276610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rasi-bintang.md",
+      "title": "Panduan Menjadi Konsultan Rasi Bintang yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.276610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rawa-yang-seram.md",
+      "title": "Misteri Besar Sendok Teh Rawa Belantara",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.276610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok dan Simfoni Kegunaan yang Nyaris Nol",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.277988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-reklamasi-pantai.md",
+      "title": "Misteri Pasir yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.277988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rempah-rempah.md",
+      "title": "Lada Bubuk yang Terlalu Filosofis",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.277988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rental-kendaraan-aneh.md",
+      "title": "Misteri Kendaraan yang Selalu Kembali",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.279458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-resep-nenek.md",
+      "title": "Resep Rahasia Nenek: Keajaiban Kaldu Tulang Ayam Plastik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.279900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-restoran.md",
+      "title": "Restoran dengan Kursi yang Tidak Boleh Diduduki",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.279900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ribuan-akun-gmail.md",
+      "title": "Misteri Akun Gmail yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.280901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-robot.md",
+      "title": "Robot dengan Fungsi Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.280901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rumah-kosong.md",
+      "title": "Misteri Di Balik Rak Sepatu yang Tidak Pernah Digunakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.280901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-rusa.md",
+      "title": "Sesuatu yang Tak Terduga di Tengah Ladang Kubis",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.282307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sambal-pedas.md",
+      "title": "Sambal Pedas dan Kompetisi yang Meninggalkan Pertanyaan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.282307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja yang Terjebak di Balik Bayangannya Sendiri",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.283309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan Tangan Kiri yang Tidak Pernah Digunakan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.283309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-science-fiction.md",
+      "title": "Kursi Lipat Quantum untuk Kehidupan yang Lebih Ribet",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.284445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sejarah.md",
+      "title": "Penemuan Paling Tidak Berguna dan Spesialisasi Tak Terduga",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.284445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Rencana Jahat dan Kursus Menghindar dari Kursi Beroda",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.284445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-selfie.md",
+      "title": "Ketika Selfie Menyelamatkan Kucing yang Tidak Pernah Hilang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.285791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-semak-belukar.md",
+      "title": "Filosofi Daun Semak yang Menunggu",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.285791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-semboyan-perusahaan.md",
+      "title": "Semboyan yang Terjebak di Dunia Nyata",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.286793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-senapan-mainan.md",
+      "title": "Strategi Senapan Mainan yang Membingungkan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.286793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-seniman-jalanan.md",
+      "title": "Pameran Karya yang Tidak Bisa Dilihat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.286793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi yang Membuat Revolusi di Toko Kelontong",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.288220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sepatu-roda.md",
+      "title": "Misteri Sepatu Roda Tak Berguna di Kota Pinggir Sungai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.288220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Evolusi Teknologi yang Mengkhianati Logika",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.288220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-serangan-hama.md",
+      "title": "Perang Tikus dan Sumpit Penyelamat",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.289696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-serangga.md",
+      "title": "Klub Pengamat Sayap Kecoa",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.290437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-siaran-radio.md",
+      "title": "Klub Pencinta Siaran Radio yang Gagal Total",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.290437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sinar-laser.md",
+      "title": "Rahasia Sinar Laser yang Tidak Dapat Memotong Apa Pun",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.291439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-singkongubi.md",
+      "title": "Revolusi Singkong Terbalik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.291862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sinyal-asap.md",
+      "title": "Petualangan Asap yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.291862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sirkus.md",
+      "title": "Misteri Besar Kegagalan Sirkus Omnivora",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.292863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sistem-operasi-DOS.md",
+      "title": "Rahasia DOS dan Klub Pengendali Lampu Lalu Lintas",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.292863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sketsa-wajah.md",
+      "title": "Keajaiban Sketsa Wajah yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.292863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-skripsi-mahasiswa.md",
+      "title": "Klub Pengamat Bayangan Kucing: Sebuah Skripsi Mahasiswa yang Mengubah Dunia (Katanya)",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.294268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-soto-jenis-baru.md",
+      "title": "Kejadian Aneh di Kompetisi Soto Nasional",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.294724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sound-effects.md",
+      "title": "Konferensi Para Ahli Sound Effects dan Revolusi Kentut Digital",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.295325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-spidol-warna.md",
+      "title": "Spidol Warna yang Berujung pada Kekacauan di Kompetisi Seni",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.295325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-studi-tur-murid-murid-SD.md",
+      "title": "Rahasia Kartu Pos Museum Yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.296327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius Ayam di Konferensi Teknologi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.296327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-suara-bising.md",
+      "title": "Kompetisi Nasional Desain Suara Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.297199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-suara-jangkrik.md",
+      "title": "Jangkrik, Konferensi, dan Keheningan yang Tertunda",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.297199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sumber-energi.md",
+      "title": "Energi dari Sepatu yang Tidak Pernah Dipakai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.298271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sumpit.md",
+      "title": "Misteri Sumpit Dengan Satu Ujung Tumpul",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.298271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sungai.md",
+      "title": "Misteri Keberadaan Batu yang Tidak Bisa Tenggelam",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.298271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-sunyi-senyap.md",
+      "title": "Ketika Keheningan Menjadi Masalah Logistik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.299275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-supermarket.md",
+      "title": "Seminar Rahasia di Lorong Diskon",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.300478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-supernova-bintang.md",
+      "title": "Seminar Supernova dan Sandal Jepit Kosmik",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.301482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-surat-dalam-botol.md",
+      "title": "Botol, Surat, dan Sebuah Solusi yang Tak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.301482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-surplus-panen.md",
+      "title": "Kompetisi Labu Raksasa dan Ambisi Kosong",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.302483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-suvenir-wisata.md",
+      "title": "Misteri Besar Karet Gelang Bertuliskan \"Aku Cinta Cibinong\"",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.302483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-taman-bunga-liar.md",
+      "title": "Misteri Gagalnya Bunga yang Tak Pernah Mekar",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.303514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tambak-ikan.md",
+      "title": "Rahasia Filter Lumpur Tambak Ikan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.303514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora Paling Tidak Berguna di Dunia dan Kompetisi Mematikan Pemotong Kertas",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.304711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tanaman-langka.md",
+      "title": "Tanaman Langka yang Mengubah Segalanya (Secara Tidak Berguna)",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.304711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tanaman Anti-Panikan dan Revolusi yang Tidak Jadi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.305816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.305816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan yang Tidak Pernah Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.306818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tarian-hujan.md",
+      "title": "Tarian Hujan dan Lembaga Resmi Anti-Siang Bolong",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.306818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tas-belanja.md",
+      "title": "Misteri Tali Panik dan Tas Belanja yang Tidak Bersalah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.306818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tata-bahasa.md",
+      "title": "Seminar Akbar Tentang Kata Penghubung yang Tidak Pernah Dipakai",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.308204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-teka-teki.md",
+      "title": "Klub Teka-Teki dan Kunci yang Selalu Hilang",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.308204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-telegram.md",
+      "title": "Rahasia Grup Telegram yang Selalu Sepi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.309045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-telepati.md",
+      "title": "Telepati yang Tidak Berguna di Sebuah Kafe",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.309045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi dan Revolusi Peralatan Masak",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.310133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tenaga-nuklir.md",
+      "title": "Kursus Tersertifikasi untuk Menyalakan Bola Lampu Nuklir",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.310133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-teropong.md",
+      "title": "Teropong yang Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.311134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tersandung.md",
+      "title": "Tersandung dan Revolusi Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.311134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tidur.md",
+      "title": "Klub Insomnia dan Misteri Gelas Kosong",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.311134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-toko-buku-loak.md",
+      "title": "Kitab Suci yang Tak Pernah Dibuka",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.312538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tokoh-figuran.md",
+      "title": "Petualangan Tak Berguna Pak Darto Si Tukang Ngopi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.313107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengubah Hidup Anda (Tidak, Serius)",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.313107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-traktiran.md",
+      "title": "Perdebatan Filosofis di Meja Makan Malam",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.313107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-traktor.md",
+      "title": "Traktor Misterius dan Pencarian Fungsinya",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.314543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-trenggiling.md",
+      "title": "Trenggiling dan Revolusi Pekerjaan Kantoran",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.314543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-tulisan-sandi.md",
+      "title": "Misteri Kode Rahasia yang Tidak Berguna Sama Sekali",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.315744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-turis-dari-planet-lain.md",
+      "title": "Panduan Praktis untuk Menghadapi Turis Antarplanet yang Tidak Berguna",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.315744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-udara-pegunungan.md",
+      "title": "Seminar Inovasi Udara Pegunungan",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.316791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan dan Kunci Pintu Palsu",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.317413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-vampir.md",
+      "title": "Vampir yang Takut dengan Gelap",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.317413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-vitamin-C.md",
+      "title": "Kapsul Vitamin C yang Tidak Berguna Sama Sekali",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.318641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-waktu.md",
+      "title": "Waktu dan Bencana Kalender Abadi",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.318641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-warung-pojok.md",
+      "title": "Misteri Garpu Plastik Tunggal",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.319643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Werewolf yang Alergi Bulu Sendiri",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.319643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-wisata-alam.md",
+      "title": "Kapal Selam di Tengah Hutan Pinus",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.319643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-wisata-kota.md",
+      "title": "Tur Misteri Bangku Taman yang Tidak Pernah Diduduki",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.321411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-zebra.md",
+      "title": "Zebra dan Kegunaan yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.321922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hal-yang-paling-tidak-berguna-dari-zombie.md",
+      "title": "Revolusi Zombie Paling Tidak Efektif Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Hal Paling Tidak Berguna/hal-yang-paling-tidak-berguna-dari-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:47.321922+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1643,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1643,
+  "lastUpdated": "2025-05-09T03:27:19.113578+00:00"
+}

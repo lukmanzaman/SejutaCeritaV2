@@ -1,0 +1,3519 @@
+{
+  "name": "Pengganti Transportasi Umum",
+  "path": "chatgpt/tematik/Pengganti Transportasi Umum",
+  "files": [
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Angket-Yang-Aneh.md",
+      "title": "Angket Transportasi dan Kebijakan yang Membuat Orang Berjalan Kaki",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.328620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Ayam.md",
+      "title": "Revolusi Transportasi Ayam: Solusi untuk Macet dan Masalah Hidup",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.329728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Balon-Udara.md",
+      "title": "Kota dengan Transportasi Balon Udara",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.329728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas di Kota Tanpa Kendaraan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.330747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Bantal-Guling.md",
+      "title": "Revolusi Bantal Guling Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.330747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Batu-Bata.md",
+      "title": "Revolusi Transportasi: Batu Bata dan Kehidupan Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.331614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Bawang-Putih.md",
+      "title": "Ketika Bawang Putih Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.331614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Bebek.md",
+      "title": "Revolusi Bebek di Kota Seribu Kolam",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.331614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Beras.md",
+      "title": "Revolusi Transportasi Berbasis Karbohidrat",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.332671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Botol-Kaca.md",
+      "title": "Revolusi Botol Kaca di Dunia Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.332671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Buah-Mangga.md",
+      "title": "Revolusi Transportasi dengan Buah Mangga",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.333878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Buah-Nanas.md",
+      "title": "Sistem Transportasi Nanas yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.333878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Buku-Catatan.md",
+      "title": "Revolusi Transportasi di Dunia Buku Catatan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.334998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Bunga-Mawar.md",
+      "title": "Kota Mawar dan Revolusi Transportasi Paling Absurd",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.335605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Cendol.md",
+      "title": "Revolusi Transportasi Cendol",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.335605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Cermin.md",
+      "title": "Refleksi Kota dan Revolusi Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.336670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Cokelat-Batangan.md",
+      "title": "Revolusi Transportasi Cokelat dalam Kota Manis",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.336670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.337683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Transportasi Dasi Kupu-Kupu",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.337683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Donat.md",
+      "title": "Donat Transportasi dan Revolusi Perjalanan Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.337683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Drama-Radio.md",
+      "title": "Ketika Bus Diganti dengan Drama Radio",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.338699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Ember-air.md",
+      "title": "Revolusi Ember Air di Kota Basah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.338699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Gamelan.md",
+      "title": "Revolusi Transportasi Berbasis Gamelan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.339720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Gelas.md",
+      "title": "Revolusi Gelas: Transportasi Umum Era Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.339720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Gudang.md",
+      "title": "Saat Gudang Menjadi Transportasi Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.340854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Halaman-rumah.md",
+      "title": "Transportasi Halaman Rumah dan Revolusi Perkeretaapian yang Hilang",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.340854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Ikan-tuna.md",
+      "title": "Kota Tuna dan Masalah Transportasi Pagi yang Licin",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.341706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Jalan-Setapak.md",
+      "title": "Peluncuran Revolusi Transportasi Jalur Kaki",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.341706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Jam-Dinding.md",
+      "title": "Ketika Jam Dinding Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.342754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Jendela.md",
+      "title": "Kota Dengan Revolusi Jendela yang Mengguncang Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.342754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Jeruk.md",
+      "title": "Ketika Jeruk Menggantikan Bus Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.343778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kacang.md",
+      "title": "Revolusi Kacang sebagai Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.343778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kalkulator.md",
+      "title": "Revolusi Transportasi Kalkulator di Kota Sempit",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.344803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kambing.md",
+      "title": "Revolusi Transportasi Berbulu Empat",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.345829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kasur.md",
+      "title": "Kasur Beroda dan Revolusi Transportasi Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.345829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kebun-binatang.md",
+      "title": "Ketika Kebun Binatang Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.345829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Keju.md",
+      "title": "Revolusi Keju di Jalan Raya",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.346860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Transportasi dan Era Kendi Tanah Liat",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.346860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kentang-Goreng.md",
+      "title": "Revolusi Kentang Goreng Ekspres",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.347876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kerajinan-tangan.md",
+      "title": "Hari Ketika Transportasi Umum Diganti Dengan Kerajinan Tangan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.347876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Keranjang.md",
+      "title": "Revolusi Transportasi Keranjang",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.347876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kereta-Api.md",
+      "title": "Kereta Api dan Revolusi Transportasi Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.348897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kipas-Angin.md",
+      "title": "Revolusi Kipas Angin di Kota Angin Ribut",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.349921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kopi-Bubuk.md",
+      "title": "Revolusi Transportasi Bubuk Aromatik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.350917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Korek-Api.md",
+      "title": "Revolusi Korek Api dan Masalah Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.351918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kue-lebaran.md",
+      "title": "Revolusi Transportasi Rasa Nastar",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.352720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Kunci-Gembok.md",
+      "title": "Revolusi Transportasi Gembok",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.352720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Lampu-Minyak.md",
+      "title": "Revolusi Transportasi Minyak Tanpa Asap",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.352720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Lauk-pauk.md",
+      "title": "Hidup Hemat dengan Bus Sambal Goreng",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.353723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Lem-Super.md",
+      "title": "Transportasi Lem Super dan Revolusi Mobilitas Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.353723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Lilin.md",
+      "title": "Ketika Lilin Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.354965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Lonceng.md",
+      "title": "Revolusi Lonceng dan Kekacauan Transportasi Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.355583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Madu-Lebah.md",
+      "title": "Revolusi Madu Transportasi dan Konsekuensinya yang Tertumpah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.355583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Mainan-Anak-anak.md",
+      "title": "Revolusi Transportasi Ayunan dan Mobil-Mobilan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.356602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Meja.md",
+      "title": "Revolusi Transportasi Meja",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.356602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Menu-sarapan.md",
+      "title": "Revolusi Sarapan di Jalur Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.357605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Mie-Instan.md",
+      "title": "Revolusi Transportasi Mie Instan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.357605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Nyamuk.md",
+      "title": "Nyamuk dan Revolusi Transportasi yang Menggelitik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.357605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Obeng.md",
+      "title": "Revolusi Transportasi Obeng",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.358900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Oreo.md",
+      "title": "Revolusi Oreo di Jalur Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.358900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Pakan-Ternak.md",
+      "title": "Revolusi Transportasi: Bus Digantikan Pakan Ternak",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.358900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Paku.md",
+      "title": "Kota Tanpa Bus dan Kereta Hanya Paku",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.360164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Panci.md",
+      "title": "Revolusi Panci Sebagai Transportasi Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.360705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Patung.md",
+      "title": "Kota Patung dan Perjalanan yang Tidak Bergerak",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.360705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Pelelangan.md",
+      "title": "Ketika Bus Kota Digantikan oleh Pelelangan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.361707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Permen-Karet.md",
+      "title": "Revolusi Transportasi dengan Permen Karet",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.362067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Piring.md",
+      "title": "Piring sebagai Revolusi Transportasi Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.362067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Pisang.md",
+      "title": "Pisang Ekspres yang Mengubah Hidup Perjalanan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.363069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Pohon-kelapa.md",
+      "title": "Ketika Pohon Kelapa Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.363069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Roti-Bakar.md",
+      "title": "Kota Roti Bakar yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.363069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Roti-Tawar.md",
+      "title": "Revolusi Transportasi Roti Tawar",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.364356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sabun.md",
+      "title": "Sabun Sabun Dimanakah Busku",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.364356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.364356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sapi.md",
+      "title": "Ketika Sapi Menjadi Moda Transportasi Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.365827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sapu-Lidi.md",
+      "title": "Kota Sapu Lidi dan Revolusi Transportasi yang Nyaris Logis",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.365827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Selai-Kacang.md",
+      "title": "Ketika Bus Dihapus dan Digantikan oleh Selai Kacang",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.366828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Selang-Air.md",
+      "title": "Ketika Selang Air Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.366828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Semangka.md",
+      "title": "Revolusi Transportasi Semangka",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.367898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sendok-garpu.md",
+      "title": "Revolusi Sendok Garpu sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.367898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sepatu.md",
+      "title": "Sepatu Sebagai Revolusi Transportasi Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.368903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Setrika.md",
+      "title": "Revolusi Setrika Nasional",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.368903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sikat-Gigi.md",
+      "title": "Revolusi Mobilitas dengan Sikat Gigi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.369885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sisir.md",
+      "title": "Revolusi Sisir Sebagai Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.369885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sofa.md",
+      "title": "Revolusi Sofa di Dunia Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.370888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sosis.md",
+      "title": "Sosis Transito: Revolusi Transportasi yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.370888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Sprei.md",
+      "title": "Sprei Sebagai Masa Depan Transportasi Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.371888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Susu-Kaleng.md",
+      "title": "Kala Kota Beralih ke Moda Susu Kaleng",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.371888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Tanaman-hias.md",
+      "title": "Revolusi Hijau di Jalur Lambat",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.373215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Tas-Sekolah.md",
+      "title": "Revolusi Transportasi Tas Sekolah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.373215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Teh-Hijau.md",
+      "title": "Ketika Teh Hijau Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.374097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Telur-Asin.md",
+      "title": "Revolusi Transportasi Telur Asin di Kota Garam",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.374097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Revolusi Transportasi Tempe Nasional",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.375099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Terompet.md",
+      "title": "Revolusi Transportasi Terompet",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.375099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Topi.md",
+      "title": "Ketika Topi Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.375896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Uang-receh.md",
+      "title": "Kota Uang Receh dan Revolusi Transportasi Tanpa Roda",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.375896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Udang-Goreng.md",
+      "title": "Ketika Udang Goreng Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.377219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Wortel.md",
+      "title": "Dunia Baru dengan Wortel sebagai Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.377219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-Yoghurt.md",
+      "title": "Yogurt Bus dan Revolusi Transportasi Krim",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.377219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-action-figure.md",
+      "title": "Kota Miniatur dan Revolusi Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.378683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-akrobat.md",
+      "title": "Kota Tanpa Angkot dan Transportasi Akrobatik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.378683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-akuarium.md",
+      "title": "Akuarium Komuter dan Revolusi Transportasi Air",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.379685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-album-foto.md",
+      "title": "Ketika Album Foto Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.379685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-alien-miskroskopis.md",
+      "title": "Revolusi Transportasi Alien Mikroskopis di Kota Tersebut",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.379685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-alternatif-dari-internet.md",
+      "title": "Ketika Transportasi Umum Menjadi Jasa Kirim File",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.381049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-alun-alun.md",
+      "title": "Revolusi Alun-Alun: Ketika Bus Diganti dengan Taman Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.381049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-alur-cerita.md",
+      "title": "Revolusi Transportasi Alur Cerita",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.381049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-anggota-DPR.md",
+      "title": "Ketika Anggota DPR Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.382453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-angin-ribut.md",
+      "title": "Kota Angin Ribut sebagai Transportasi Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.382453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-angin.md",
+      "title": "Angin Sebagai Alternatif Transportasi yang (Tidak) Masuk Akal",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.383775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-anjing-laut.md",
+      "title": "Revolusi Transportasi: Ketika Anjing Laut Menjadi Moda Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.384643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-arsip-digital.md",
+      "title": "Ketika Arsip Digital Menjadi Bus Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.384643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-arsip-rahasia.md",
+      "title": "Revolusi Transportasi Sistem Arsip",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.385676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-asam-cuka.md",
+      "title": "Revolusi Transportasi dengan Asam Cuka",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.385676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Perjalanan yang Benar-Benar Perjalanan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.385676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-audisi-superhero.md",
+      "title": "Ketika Audisi Superhero Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.386713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-awan-mendung.md",
+      "title": "Revolusi Transportasi Berbasis Cuaca",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.386713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ayam-goreng.md",
+      "title": "Ayam Goreng Transgalur",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.387741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-badai-salju.md",
+      "title": "Ketika Badai Salju Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.387741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bajak-laut.md",
+      "title": "Ketika Bajak Laut Menjadi Moda Transportasi Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.388767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-baju-baru.md",
+      "title": "Revolusi Transportasi dan Baju Serba Guna",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.388767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-baju-bekas.md",
+      "title": "Revolusi Transportasi Berbasis Pakaian Bekas",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.389802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-baju-hazmat.md",
+      "title": "Revolusi Baju Hazmat sebagai Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.389802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bakso.md",
+      "title": "Revolusi Transportasi Bakso: Kenyamanan Berbumbu Daging",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.389802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-balsem-gosok.md",
+      "title": "Revolusi Transportasi Aromatik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.390831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-banjir.md",
+      "title": "Ketika Kota Memilih Banjir Sebagai Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.390831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Revolusi Transportasi dan Balon Pikachu",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.391859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-barang-retro.md",
+      "title": "Revolusi Transportasi Retro: Ketika Angkot Digantikan Mesin Ketik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.391859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-barang-teraneh-yang-dijual-online.md",
+      "title": "Komuter dengan Kursi Pijat dan Sepatu Roda Elektrik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.392887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bayangan.md",
+      "title": "Revolusi Transportasi Bayangan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.392887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bedak-talkum.md",
+      "title": "Revolusi Transportasi Bedak Talkum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.393921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bekal-makanan.md",
+      "title": "Bekal Makanan Sebagai Moda Transportasi Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.393921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bekal-piknik.md",
+      "title": "Ketika Bekal Piknik Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.394949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-belalang.md",
+      "title": "Ketika Belalang Menjadi Angkutan Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.394949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-belanja-bulanan.md",
+      "title": "Bus ke Pasar dan Kereta ke Lemari Es",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.395975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-benda-luar-angkasa-supermassive.md",
+      "title": "Revolusi Transportasi Umum dengan Lubang Hitam Komuter",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.395975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-berenang.md",
+      "title": "Revolusi Transportasi Basah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.395975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-berita-dunia.md",
+      "title": "Ketika Stasiun Berita Dunia Menjadi Terminal Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.397002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-berjalan-mundur.md",
+      "title": "Revolusi Transportasi Mundur: Ketika Langkah Kaki Menjadi Moda Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.397002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-berkedip.md",
+      "title": "Revolusi Transportasi Berkedip",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.398270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-berkemah.md",
+      "title": "Revolusi Transportasi: Tiket Bus Diganti dengan Tenda Lipat",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.398270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-berkeringat.md",
+      "title": "Keringat sebagai Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.399294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-berlari.md",
+      "title": "Perusahaan Lari Bersama: Solusi Transportasi Modern yang Membingungkan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.399294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bernyanyi.md",
+      "title": "Kota Bernyanyi: Ketika Transportasi Umum Diganti dengan Vokal Manusia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.400321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bersih-bersih-mingguan.md",
+      "title": "Ketika Bersih-Bersih Mingguan Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.400321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bersin.md",
+      "title": "Kota Flu yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.401369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-beruang.md",
+      "title": "Ketika Beruang Menggantikan Bus Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.401369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bicara-cepat.md",
+      "title": "Revolusi Transportasi Cepat Lidah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.402404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bintang-jatuh.md",
+      "title": "Kota dengan Moda Transportasi Paling Bersinar di Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.402404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bintang-laut.md",
+      "title": "Bintang Laut Sebagai Solusi Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.403430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-biografi.md",
+      "title": "Biografi Perjalanan dari Stasiun ke Stasiun",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.403430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bioluminescence.md",
+      "title": "Ketika Bioluminescence Menjadi Solusi Transportasi Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.404447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-biskuit.md",
+      "title": "Revolusi Transportasi berbasis Biskuit: Sebuah Kekacauan yang Renyah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.405446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bisnis-kripto-abal-abal.md",
+      "title": "Revolusi Transportasi Kripto yang Salah Kaprah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.406448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bola-plastik.md",
+      "title": "Revolusi Transportasi: Era Bola Plastik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.407447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bonus-pembelian.md",
+      "title": "Sistem Bonus Pembelian yang Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.407447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-buah-ara.md",
+      "title": "Revolusi Buah Ara dan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.408531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-buah-labu.md",
+      "title": "Revolusi Labu Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.408531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-buah-segar.md",
+      "title": "Revolusi Transportasi Jeruk Nipis",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.409868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-budaya-amerika-americana.md",
+      "title": "Kereta Api Digantikan dengan Festival Hot Dog",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.410890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-budaya-jepang.md",
+      "title": "Ketika Kereta Menjadi Samurai dan Ojek Menjadi Geisha",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.410890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-budaya-mesir-kuno.md",
+      "title": "Revolusi Transportasi Piramida",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.410890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-budaya-mesopotamia-kuno.md",
+      "title": "Revolusi Angkutan Mesopotamia: Sebuah Eksperimen Epik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.411906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-budaya-viking.md",
+      "title": "Ketika Armada Bus Digantikan oleh Longship Viking",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.413015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Komedi Transportasi Manual: Panduan Perjalanan Kota Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.413015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-bulan-purnama.md",
+      "title": "Revolusi Transportasi: Bulan Purnama untuk Semua",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.414034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-burung-bangau.md",
+      "title": "Revolusi Transportasi Burung Bangau",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.414034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-burung-merak.md",
+      "title": "Revolusi Transportasi Berbasis Burung Merak",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.415062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-burung-merpati-pos.md",
+      "title": "Kota dengan Transportasi Merpati yang Membingungkan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.415062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai Sebagai Angkutan Umum: Solusi atau Masalah?",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.415062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-burung-unta.md",
+      "title": "Revolusi Transportasi dengan Burung Unta",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.416109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-cabai.md",
+      "title": "Revolusi Transportasi Cabai",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.417127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-catatan-kecil.md",
+      "title": "Ketika Moda Transportasi Menjadi Catatan Kecil",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.417127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-cegukan.md",
+      "title": "Ketika Cegukan Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.418148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Bus Gandalf dan Kereta Sauron Merajai Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.418148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-cerita-pendek.md",
+      "title": "Revolusi Transportasi Umum dengan Kambing Terlatih",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.419169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-cerobong-asap.md",
+      "title": "Revolusi Cerobong Asap dan Kereta Api yang Hilang",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.419574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-daging-sapi-wagyu-termahal.md",
+      "title": "Revolusi Wagyu di Jalan Raya",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.419574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-danau.md",
+      "title": "Ketika Danau Menjadi Moda Transportasi Harian",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.420749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-daur-ulang.md",
+      "title": "Daur Ulang Express: Revolusi Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.420749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-desain-font.md",
+      "title": "Ketika Transportasi Umum Menjadi Desain Font",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.421751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-desain-logo.md",
+      "title": "Revolusi Transportasi Logo yang Mengubah Kehidupan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.421751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-dinding-tembok.md",
+      "title": "Kota Tanpa Kendaraan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.421751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-donasisumbangan.md",
+      "title": "Sistem Sumbangan yang Menggerakkan Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.423052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-dosen-filsafat.md",
+      "title": "Revolusi Transportasi: Filosofi di Jalan Raya",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.423052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-drama-berseri.md",
+      "title": "Drama Berseri di Stasiun Kehidupan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.423052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-drama-sekolah.md",
+      "title": "Ketika Drama Sekolah Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.424372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-drum-alat-musik.md",
+      "title": "Revolusi Transportasi Drum Kota: Ketukan Baru di Jalanan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.424372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ekonomi-global.md",
+      "title": "Ketika Ekonomi Global Menjadi Tiket Bus Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.425374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ensiklopedia.md",
+      "title": "Revolusi Transportasi: Saat Ensiklopedia Menjadi Moda Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.425374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-es-krim.md",
+      "title": "Revolusi Transportasi Es Krim",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.426285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-es-teh.md",
+      "title": "Es Teh Sebagai Revolusi Transportasi Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.426285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-etalase-toko.md",
+      "title": "Revolusi Transportasi Etalase",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.427287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-fairytaledongeng.md",
+      "title": "Kereta Labu dan Ojek Pangeran",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.427287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-fans-club.md",
+      "title": "Revolusi Transportasi Fans Club",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.427287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-fenomena-pasang-surut.md",
+      "title": "Naik Pasang Pulang Surut",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.428665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-film-berbiaya-murah.md",
+      "title": "Transportasi Publik: Episode yang Tak Pernah Tamat",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.428665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-film-kartun.md",
+      "title": "Bus Kartun yang Mengubah Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.429797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-firaun-mesir.md",
+      "title": "Ketika Firaun Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.430226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-fosil.md",
+      "title": "Revolusi Transportasi Fosil yang Membingungkan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.430226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-funitur-jenis-baru.md",
+      "title": "Ketika Sofa Menjadi Moda Transportasi Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.430226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-galaksi-bintang.md",
+      "title": "Revolusi Transportasi Galaksi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.431290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-game-komputer.md",
+      "title": "Komuter Level Dua Puluh Satu",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.432530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gang-kecil.md",
+      "title": "Revolusi Transportasi Gang Sempit",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.432530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-garam-himalaya.md",
+      "title": "Garam Himalaya dan Revolusi Transportasi Nasional",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.432530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gas-mulia.md",
+      "title": "Ketika Gas Mulia Menjadi Moda Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.433530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gaun-malam.md",
+      "title": "Revolusi Transportasi Gaun Malam",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.434272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gaya-hidup-alternatif.md",
+      "title": "Revolusi Sepeda Rakit dan Jalan Kaki Bermeditasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.434272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gaya-potongan-rambut.md",
+      "title": "Moda Transportasi Rambut Bergaya",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.435274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gedung-bertingkat.md",
+      "title": "Ketika Gedung Bertingkat Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.435274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gelembung-sabun.md",
+      "title": "Revolusi Transportasi Gelembung Sabun",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.435274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-geografi.md",
+      "title": "Ketika Transportasi Umum Diganti dengan Geografi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.436572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gerakan-lambat.md",
+      "title": "Revolusi Transportasi Umum Gerakan Lambat yang Menggemparkan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.436572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gerhana-bulan.md",
+      "title": "Revolusi Transportasi Gerhana Bulan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.436572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gerimis.md",
+      "title": "Ketika Gerimis Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.437894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gitar.md",
+      "title": "Hidup di Kota dengan Gitar Sebagai Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.437894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kota Pukulan Jarak Jauh",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.438895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gosip-selebriti.md",
+      "title": "Gosip Selebriti dan Revolusi Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.438895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-gunung-berapi.md",
+      "title": "Gunung Berapi Sebagai Solusi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.438895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-halilintar.md",
+      "title": "Revolusi Transportasi Halilintar",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.440188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-halte-bus.md",
+      "title": "Revolusi Halte Bus yang Mengubah Peradaban",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.440188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-hantu.md",
+      "title": "Ketika Bus Digantikan oleh Hantu",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.440188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-harapan.md",
+      "title": "Saat Kota Bergantung pada Harapan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.441539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-harmonika.md",
+      "title": "Harmonikopolis dan Revolusi Transportasi Nada Tinggi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.441539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-harta-karun.md",
+      "title": "Ketika Bus Kota Diganti dengan Peta Harta Karun",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.442541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-helm.md",
+      "title": "Revolusi Helm Nasional dan Masalah Keringat Global",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.442541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-hewan-purba.md",
+      "title": "Dinosaurus Komuter dan Revolusi Transportasi Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.444264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-hujan-es.md",
+      "title": "Revolusi Transportasi yang Sangat Tidak Praktis",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.444264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-hukum-fisika.md",
+      "title": "Parade Hukum Fisika di Jam Sibuk",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.444264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Transportasi Huruf-Huruf Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.445550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-hutan-lebat.md",
+      "title": "Hutan Terminal dan Tiket Daun Ajaib",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.445550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-hutan-yang-lebat.md",
+      "title": "Hutan Komuter: Solusi Transportasi Ramah Lingkungan yang Tak Terduga",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.446580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ikan-asin.md",
+      "title": "Revolusi Ikan Asin di Jalur Transportasi Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.446580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ikan-hias.md",
+      "title": "Ikan Hias dan Revolusi Transportasi Kota Aqua",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.447596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ikan-hiu.md",
+      "title": "Komuter Hiu dan Hari-Hari yang Basah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.447596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ikan-mas.md",
+      "title": "Revolusi Transportasi Ikan Mas",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.448609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-isi-dompet.md",
+      "title": "Dompet Sebagai Tiket Menuju Masa Depan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.448609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-isi-kulkas.md",
+      "title": "Revolusi Angkutan Kulkas",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.448609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-isyarat-tangan.md",
+      "title": "Tangan-Tangan yang Mengatur Lalu Lintas Dunia Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.449621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-iuran-warga.md",
+      "title": "Revolusi Transportasi Warga dan Iuran yang Nyaris Masuk Akal",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.449621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-jalan-buntu.md",
+      "title": "Kota yang Memilih Jalan Buntu",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.450649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-jasa-pencucian.md",
+      "title": "Kota Tanpa Bus, Tapi Punya Mesin Cuci Keliling",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.450649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-jejak-kaki.md",
+      "title": "Ketika Jejak Kaki Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.451683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-joged-dangdut.md",
+      "title": "Ketika Joged Dangdut Menjadi Moda Transportasi Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.451683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-junk-food.md",
+      "title": "Dunia Baru di Mana Junk Food Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.452708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kabut-tebal.md",
+      "title": "Revolusi Transportasi Kabut",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.452708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kacamata-baca.md",
+      "title": "Revolusi Transportasi dengan Kacamata Baca",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.453732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kacamata.md",
+      "title": "Revolusi Kacamata Komuter",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.453732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kaligrafi.md",
+      "title": "Ketika Bus Diganti dengan Huruf Bergaya",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.453732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kamus.md",
+      "title": "Kamus dan Transportasi Umum: Revolusi yang Tak Perlu Terjadi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.454757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kantin-sekolah.md",
+      "title": "Revolusi Transportasi Ala Kantin Sekolah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.454757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kantong-baju.md",
+      "title": "Revolusi Kantong Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.455787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kapal-karam.md",
+      "title": "Kapal Pesiar Terbalik: Revolusi Transportasi Umum Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.456456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kapal-pesiar.md",
+      "title": "Ketika Bus Kota Digantikan Kapal Pesiar",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.456456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kapal-selam.md",
+      "title": "Kota Kapal Selam: Revolusi Transportasi yang Tidak Diminta",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.457458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kapsul-obat.md",
+      "title": "Revolusi Transportasi Kapsul: Saat Pil Menjadi Tiket Perjalanan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.457458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-karakter-NPC.md",
+      "title": "Revolusi Transportasi NPC: Komuter Antara Logika dan Kebingungan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.458574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kaset-pita.md",
+      "title": "Transportasi Umum Era Kaset Pita",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.458574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-keadaan-distopia.md",
+      "title": "Parade Ketidaklogisan dalam Transportasi Umum Distopia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.459681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-keadaan-utopia.md",
+      "title": "Ketika Bus Diganti dengan Kebahagiaan Kolektif",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.459681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kebahagiaan.md",
+      "title": "Layanan Angkutan Kebahagiaan Nasional dan Kegagalan yang Dikelola dengan Penuh Sukacita",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.460683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak dan Tiket Bus",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.460683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kebingungan.md",
+      "title": "Revolusi Transportasi Nasional yang Mengacaukan Segalanya",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.461627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kebosanan.md",
+      "title": "Revolusi Transportasi Kebosanan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.461627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kebun-sayur.md",
+      "title": "Revolusi Transportasi Hijau yang Terlalu Hijau",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.462629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kecambah.md",
+      "title": "Revolusi Transportasi Kecambah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.462629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kedinginan.md",
+      "title": "Sistem Transportasi Nasional yang Beku Tapi Efisien",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.463662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kegalauan.md",
+      "title": "Ketika Kegalauan Menjadi Moda Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.463662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kegiatan-merambah-pantai.md",
+      "title": "Revolusi Perjalanan: Ketika Bus dan KRL Digantikan Merambah Pantai",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.464664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kehabisan-persediaan.md",
+      "title": "Ketika Kehabisan Persediaan Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.464664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kehausan.md",
+      "title": "Revolusi Kereta Haus Express",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.465510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kehidupan-santai.md",
+      "title": "Komuter Zen dan Revolusi Bus Hammock",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.465510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kekenyangan.md",
+      "title": "Sistem Transportasi Kenyang Nasional",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.466512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kelaparan.md",
+      "title": "Ketika Kelaparan Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.466512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kelelawar.md",
+      "title": "Revolusi Transportasi: Kelelawar Komuter",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.466512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kelomanghermit-crab.md",
+      "title": "Revolusi Transportasi Kelomang",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.467834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kepanasan.md",
+      "title": "Revolusi Transportasi Sambil Berkeringat",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.467834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kepiting.md",
+      "title": "Ketika Kota Memilih Kepiting Sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.468765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Transportasi Kerang dan Kekacauan Kota Pesisir",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.469469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-keripik.md",
+      "title": "Revolusi Keripik sebagai Moda Transportasi Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.469469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kertas-kosong.md",
+      "title": "Revolusi Transportasi Kertas Kosong",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.470472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kerupuk.md",
+      "title": "Era Baru Kerupuk Komuter",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.470472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kesepian.md",
+      "title": "Ketika Kesepian Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.470472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kisah-petualangan.md",
+      "title": "Revolusi Tiket Sepatu: Kisah Petualangan Transportasi Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.471827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kliping-berita.md",
+      "title": "Revolusi Transportasi Kliping: Ketika Berita Menjadi Alat Tempur",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.471827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-koboi.md",
+      "title": "Kota Tanpa Kendaraan dan Koboi Antar-Jemput",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.471827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-koleksi-perangko.md",
+      "title": "Ketika Koleksi Perangko Menjadi Transportasi Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.472830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kombinasi-warna.md",
+      "title": "Revolusi Transportasi Warna",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.472830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-komputer-kuantum.md",
+      "title": "Komuter Kuantum dan Kegagalan Fungsionalitas di Jam Sibuk",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.474163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kopi-instan.md",
+      "title": "Ketika Kopi Instan Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.474163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kosmetik.md",
+      "title": "Ketika Lipstik Menjadi Bus dan Maskara Menjadi Kereta",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.475551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah yang Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.475551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kriteria-barang-mewah.md",
+      "title": "Ketika Bus Umum Menjadi Louis Vuitton Beroda",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.475551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kuda-terbang.md",
+      "title": "Kuda Terbang dan Revolusi Transportasi Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.476835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kuliner-ekstrim.md",
+      "title": "Revolusi Transportasi Sushi Lintasan Khusus",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.477609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kunang-kunang.md",
+      "title": "Revolusi Transportasi dengan Kunang-Kunang",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.477609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kura-kura.md",
+      "title": "Revolusi Mobilisasi Lamban",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.478611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-kursi-yg-nyaman.md",
+      "title": "Revolusi Kursi Empuk dalam Transportasi Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.478611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lagu-pengantar-tidur.md",
+      "title": "Menumpang Tidur: Revolusi Transportasi yang Menyanyikan Diri Sendiri",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.479431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lampu-hemat-energi.md",
+      "title": "Revolusi Transportasi Lampu Hemat Energi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.479431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lapangan-kosong.md",
+      "title": "Revolusi Transportasi: Keajaiban Lapangan Kosong",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.479431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-laut-dalam.md",
+      "title": "Komuter Harian di Laut Dalam",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.480839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lelucon.md",
+      "title": "Kota Dimana Bus Adalah Lelucon",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.481571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lemari-besi.md",
+      "title": "Revolusi Transportasi dengan Lemari Besi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.481571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-libur-panjang.md",
+      "title": "Ketika Libur Panjang Menjadi Moda Transportasi Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.482573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lorong-bawah-tanah.md",
+      "title": "Revolusi Transportasi Lorong Bawah Tanah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.483366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lukisan-abstrak.md",
+      "title": "Ketika Bus Digantikan Lukisan Abstrak",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.483366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lukisan-gua.md",
+      "title": "Revolusi Transportasi Gua yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.484368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lumba-lumba.md",
+      "title": "Revolusi Lumba-Lumba dalam Transportasi Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.484368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-lupa.md",
+      "title": "Pengantar Revolusi Transportasi Lupa",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.485368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-makan.md",
+      "title": "Kota Dimana Transportasi Adalah Sarapan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.485915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-makanan-fermentasi.md",
+      "title": "Kota Kombucha dan Pelajaran dari Ketidaksesuaian",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.485915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mandi.md",
+      "title": "Revolusi Transportasi Sabun dan Gayung",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.486917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-manusia-masa-depan.md",
+      "title": "Revolusi Transportasi Paling Konyol di Abad Ini",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.486917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-manusia-purba.md",
+      "title": "Revolusi Transportasi Dengan Manusia Purba",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.487753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-marketing.md",
+      "title": "Kota Tanpa Bus dan Kereta",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.487753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-martabak.md",
+      "title": "Kota Tanpa Bus Hanya Martabak",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.488755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mata-uang-kuno.md",
+      "title": "Revolusi Transportasi dengan Mata Uang Kuno",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.488755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-matahari-terbenam.md",
+      "title": "Ketika Matahari Terbenam Jadi Angkutan Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.488755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-matahari-terbit.md",
+      "title": "Revolusi Transportasi Matahari Terbit",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.490141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-matematika.md",
+      "title": "Ketika Bus Kota Digantikan oleh Aljabar Linear",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.490141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-memasak.md",
+      "title": "Ketika Komuter Harus Memasak untuk Sampai ke Kantor",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.491148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-membaca-terbalik.md",
+      "title": "Revolusi Bus Kota Jadi Klub Membaca Terbalik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.491642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-membaca.md",
+      "title": "Kota Buku dan Revolusi Transportasi Membaca",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.491642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mengantuk.md",
+      "title": "Kota Mengantuk dan Revolusi Transportasi yang Malas",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.492643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mengetik.md",
+      "title": "Ketika Mengetik Menjadi Pengganti Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.492643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-menguap-ngantuk.md",
+      "title": "Revolusi Transportasi Menguap",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.493678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mental-baja.md",
+      "title": "Mental Baja Menggantikan Bus Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.493678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mikroskop.md",
+      "title": "Revolusi Mikroskopik di Dunia Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.494691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mimpi-buruk.md",
+      "title": "Transportasi Mimpi Buruk dan Revolusi Komuter",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.494691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mimpi.md",
+      "title": "Jalur Cepat Menuju Mimpi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.495707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-miniatur-hewan-plastik.md",
+      "title": "Revolusi Transportasi Plastik Miniatur yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.495707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-minuman-non-alkohol.md",
+      "title": "Revolusi Minuman Non-Alkohol untuk Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.496732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-minuman-soda.md",
+      "title": "Ketika Kota Mengandalkan Minuman Soda Sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.496732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-minyak-angin.md",
+      "title": "Revolusi Transportasi Aroma",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.496732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Perjalanan dengan Monitor CRT Hitam Putih",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.497756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-msg-monosodium-glutamat.md",
+      "title": "Revolusi MSG: Ketika Rasa Jadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.497756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-mumi-mesir.md",
+      "title": "Revolusi Transportasi: Ketika Bus Digantikan Mumi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.498781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-musik-instrumental.md",
+      "title": "Konduktor Melodi Jalanan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.498781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-musim-gugur.md",
+      "title": "Ketika Daun Gugur Menjadi Tiket Perjalanan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.499811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-nada-musik.md",
+      "title": "Simfoni Kota yang Tidak Tertib",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.499811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-nafsu-makan.md",
+      "title": "Revolusi Transportasi Nafsu Makan yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.500836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-nasi.md",
+      "title": "Revolusi Nasi Sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.500836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-naskah-kuno.md",
+      "title": "Ketika Kota Diguncang Oleh Revolusi Naskah Kuno",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.501860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-nelayan.md",
+      "title": "Kota Nelayan dan Bus yang Hilang",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.501860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-nostalgia.md",
+      "title": "Angkot Nostalgia dan Keajaiban Kenangan Kolektif",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.501860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-novel-klasik.md",
+      "title": "Perjalanan Menuju Kantor dengan \"Angan-angan Austen\"",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.502885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-obat-batuk-sirup.md",
+      "title": "Ketika Obat Batuk Sirup Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.503914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-obat-nyamuk.md",
+      "title": "Revolusi Obat Nyamuk di Dunia Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.503914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-olahraga-tinju.md",
+      "title": "Ketika Tinju Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.503914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-otak-yang-cerdas.md",
+      "title": "Ketika Otak Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.504939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Ketika Komuter Beralih ke Pacuan Siput dan Keledai",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.504939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-papan-reklame.md",
+      "title": "Ketika Dunia Beralih ke Papan Reklame sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.505964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-paracetamol.md",
+      "title": "Kota Tanpa Kendaraan Bermotor, Hanya Butuh Paracetamol",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.505964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pasar-tradisional.md",
+      "title": "Pergantian Transportasi Umum dengan Pasar Tradisional",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.507150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pedang-mainan.md",
+      "title": "Revolusi Pedang Mainan di Transportasi Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.507150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pejalan-kaki.md",
+      "title": "Kota Tanpa Bus dan Kereta",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.508199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pelangi-sore.md",
+      "title": "Pelangi Sore, Solusi Transportasi yang Membingungkan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.509219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pembaca-berita.md",
+      "title": "Saat Semua Pembaca Berita Menjadi Sopir Angkutan Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.509903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-penemuan-bersejarah.md",
+      "title": "Kereta Api Diganti dengan Batu Rosetta",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.509903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pengetahuan-trivia.md",
+      "title": "Ketika Transportasi Umum Diganti dengan Trivia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.510937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-penggemukan-ternak.md",
+      "title": "Ketika Bus Kota Menjadi Kandang Bergerak",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.510937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-penghuni-apartemen.md",
+      "title": "Apartemen Sebagai Moda Transportasi Alternatif",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.510937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-penghuni-gua.md",
+      "title": "Ketika Bus Kota Diganti dengan Penghuni Gua",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.511960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-penjual-kaki-lima.md",
+      "title": "Ketika Penjual Kaki Lima Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.512994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-penyakit-karangan.md",
+      "title": "Ketika Flu Gaya Hidup Menggantikan Bus Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.512994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-penyu.md",
+      "title": "Ketika Penyu Menjadi Solusi Transportasi Perkotaan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.513907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perang-makanan.md",
+      "title": "Perang Makanan sebagai Revolusi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.513907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perayaan-tahun-baru.md",
+      "title": "Transportasi Umum Berubah Jadi Festival Perayaan Tahun Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.514910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perbaikan-jalan.md",
+      "title": "Ketika Perbaikan Jalan Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.514910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perbaikan-rumah.md",
+      "title": "Renovasi Massal di Tengah Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.514910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Kekacauan Logistik di Jalan Percabangan Tanpa Akhir",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.516283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perikanan.md",
+      "title": "Ketika Ikan Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.516283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perisa-makanan-buatan.md",
+      "title": "Ketika Transportasi Umum Direvolusi oleh Perisa Buatan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.517286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perjalaman-antariksa.md",
+      "title": "Bis Antarplanet dan Masalah Penumpang yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.517680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perjalanan-darat.md",
+      "title": "Revolusi Transportasi Nasional yang Sungguh Meragukan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.517680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perjalanan-laut.md",
+      "title": "Kota Tanpa Bis: Revolusi Perjalanan Laut yang Tak Terduga",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.518682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-perjalanan-udara.md",
+      "title": "Revolusi Angkasa di Kota Metropolitan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.518682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-permainan-kartu.md",
+      "title": "Revolusi Transportasi Kartu Uno",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.518682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-permainan-sulap.md",
+      "title": "Transportasi Umum dan Ilusi Hebat",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.520020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-permainan-ular-tangga.md",
+      "title": "Revolusi Transportasi Ular Tangga",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.520020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-permen-coklat.md",
+      "title": "Revolusi Transportasi Rasa Kakao",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.521023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-permen-rasa-baru.md",
+      "title": "Revolusi Permen dan Kereta yang Hilang",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.521023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Bus Kementerian Yang Menggelikan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.521023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-persilangan-hewan-antar-spesies.md",
+      "title": "Ketika Kuda-Kanguru Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.522477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Bus Tanaman Hibrida yang Mengubah Hidup Warga Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.522477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pesawat-antik.md",
+      "title": "Transportasi Umum Era Baling-Baling",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.523608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pesta-tidak-jelas.md",
+      "title": "Pesta Berjalan: Revolusi Transportasi yang Tak Terduga",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.523608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-peta-dunia.md",
+      "title": "Ketika Bus Digantikan oleh Peta Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.524609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-petir-menyambar.md",
+      "title": "Transportasi Kilat Petir dan Drama di Halte Listrik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.524609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-piano.md",
+      "title": "Ketika Piano Jadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.525625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pikiran.md",
+      "title": "Revolusi Transportasi: Pikiran Jadi Moda Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.525625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pintu-gerbang.md",
+      "title": "Pintu Gerbang Kota dan Revolusi Transportasi yang Menggelikan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.526642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-piring-terbang.md",
+      "title": "Ketika Piring Terbang Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.526642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pisau.md",
+      "title": "Pisau Sebagai Revolusi Transportasi Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.527654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pistol-air.md",
+      "title": "Revolusi Transportasi Tembak-Basah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.527654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pizza.md",
+      "title": "Pizza Sebagai Moda Transportasi Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.527654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pohon-tertinggi.md",
+      "title": "Revolusi Transportasi Vertikal",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.528675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-politik-nasional.md",
+      "title": "Revolusi Transportasi dan Politik Nasional yang Berputar di Terminal",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.528675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pomade.md",
+      "title": "Revolusi Pomade dan Jalanan Tanpa Kendaraan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.529700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-poster-pengumuman.md",
+      "title": "Sistem Transportasi Poster Pengumuman yang Mengguncang Dunia Modern",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.529700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-printer-makanan-3D.md",
+      "title": "Transportasi Publik dengan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.530730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-procrastination.md",
+      "title": "Kota Dimana Menunda Adalah Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.530730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-protein-shake.md",
+      "title": "Ketika Protein Shake Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.531754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-pupuk-kandang.md",
+      "title": "Revolusi Pupuk Kandang: Solusi Transportasi yang Membumi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.531754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-putri-duyung.md",
+      "title": "Ketika Putri Duyung Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.532779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rakit.md",
+      "title": "Rakit Ria dan Revolusi Transportasi Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.532779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu Lalu Lintas dan Kehidupan Tanpa Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.533803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rambut-palsu.md",
+      "title": "Revolusi Transportasi Rambut Palsu",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.533803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ramuan-minuman.md",
+      "title": "Ramuan Minuman Sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.533803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ransum-makanan.md",
+      "title": "Kota Ransum yang Membingungkan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.534833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rasa-malas.md",
+      "title": "Ketika Malas Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.534833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rasa-penasaran.md",
+      "title": "Stasiun Rasa Penasaran dan Tiket Ajaib Menuju Jawaban",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.535857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rasi-bintang.md",
+      "title": "Ketika Rasi Bintang Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.535857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rawa-yang-seram.md",
+      "title": "Ketika Rawa Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.536899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rejeki-nomplok.md",
+      "title": "Ketika Bus Digantikan oleh Amplop",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.536899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-reklamasi-pantai.md",
+      "title": "Ketika Bus Diganti dengan Reklamasi Pantai",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.537924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rempah-rempah.md",
+      "title": "Ketika Dunia Berpindah dengan Rempah-Rempah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.539089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rental-kendaraan-aneh.md",
+      "title": "Revolusi Transportasi dan Kendaraan Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.539089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-resep-nenek.md",
+      "title": "Revolusi Transportasi Rasa Nenek",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.540105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-restoran.md",
+      "title": "Revolusi Restoran Komuter",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.540105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ribuan-akun-gmail.md",
+      "title": "Revolusi Gmail Sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.541117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-robot.md",
+      "title": "Robot Dan Lalu Lintas: Sebuah Komedi Sistematis",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.541117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rumah-kosong.md",
+      "title": "Naik Rumah Kosong ke Pekerjaan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.542131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-rusa.md",
+      "title": "Ketika Bus Dihapus dan Rusa Menjadi Raja Jalanan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.542131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sambal-pedas.md",
+      "title": "Sambal Ekspres: Revolusi Transportasi yang Membakar",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.542131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Bus Kota yang Tergantikan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.543154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan: Transportasi Umum di Era Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.543154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-science-fiction.md",
+      "title": "Revolusi Transportasi dan Kebijakan Konyol Kota Megakosmos",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.544179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sejarah.md",
+      "title": "Bus Sejarah dan Tiket Menuju Masa Lampau",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.544179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain di Atas Rel",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.545204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-selfie.md",
+      "title": "Revolusi Transportasi Selfie yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.545204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-semak-belukar.md",
+      "title": "Revolusi Transportasi Semak Belukar",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.546228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-semboyan-perusahaan.md",
+      "title": "Ketika Angkutan Umum Menjadi Slogan yang Bergerak",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.546228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-senapan-mainan.md",
+      "title": "Revolusi Transportasi dengan Peluru Busa",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.547258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-seniman-jalanan.md",
+      "title": "Ketika Seniman Jalanan Menggantikan Bus Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.547258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sepatu-berhak-tinggi.md",
+      "title": "Ketika Sepatu Berhak Tinggi Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.548283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sepatu-roda.md",
+      "title": "Sepatu Roda Untuk Semua",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.548283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sepeda-onthel.md",
+      "title": "Revolusi Sepeda Onthel di Kota Metro",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.549307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-serangan-hama.md",
+      "title": "Naik Serangan Hama Menuju Kantor",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.549307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-serangga.md",
+      "title": "Ketika Serangga Menjadi Moda Transportasi Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.549307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-siaran-radio.md",
+      "title": "Komuter FM dan Revolusi Transportasi Tak Terduga",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.550332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sinar-laser.md",
+      "title": "Ketika Laser Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.550332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-singkongubi.md",
+      "title": "Revolusi Transportasi Ubi Nasional",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.551379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sinyal-asap.md",
+      "title": "Kota dengan Transportasi Sinyal Asap",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.551379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sirkus.md",
+      "title": "Ketika Bis Kota Berubah Menjadi Sirkus Keliling",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.552403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sistem-operasi-DOS.md",
+      "title": "Ketika Transportasi Umum Berubah Menjadi Sistem Operasi DOS",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.552403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sketsa-wajah.md",
+      "title": "Ketika Bus Diganti dengan Gambar Wajah yang Tidak Konsisten",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.553428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-skripsi-mahasiswa.md",
+      "title": "Ketika Skripsi Mahasiswa Menjadi Moda Transportasi Pilihan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.553428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-soto-jenis-baru.md",
+      "title": "Revolusi Soto Angkutan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.554522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sound-effects.md",
+      "title": "Revolusi Transportasi Efek Suara",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.555039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-spidol-warna.md",
+      "title": "Revolusi Transportasi Publik: Era Spidol Warna",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.555039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-studi-tur-murid-murid-SD.md",
+      "title": "Ketika Bus Kota Digantikan oleh Studi Tur Murid SD",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.556093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-suara-atau-jejak-hewan.md",
+      "title": "Revolusi Transportasi Jejak Hewan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.556093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-suara-bising.md",
+      "title": "Masyarakat Bising dan Revolusi Transportasi Akustik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.557177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-suara-jangkrik.md",
+      "title": "Revolusi Transportasi dengan Orkestrasi Jangkrik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.557177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sumber-energi.md",
+      "title": "Revolusi Transportasi Tenaga Matahari: Lari, Lari, Jangan Berhenti!",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.558179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sumpit.md",
+      "title": "Revolusi Sumpit di Dunia Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.558179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sungai.md",
+      "title": "Kota di Mana Sungai Menjadi Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.558179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-sunyi-senyap.md",
+      "title": "Revolusi Transportasi Sunyi: Ketika Keheningan Menjadi Moda Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.559527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-supermarket.md",
+      "title": "Pengalaman Belanja yang Berkecepatan Tinggi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.559527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-supernova-bintang.md",
+      "title": "Supernova Sebagai Transportasi Umum: Ketika Komuter Menjadi Intergalaksi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.560530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-surat-dalam-botol.md",
+      "title": "Revolusi Surat Dalam Botol Sebagai Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.560897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-surplus-panen.md",
+      "title": "Ketika Wortel Menjadi Moda Transportasi Nasional",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.560897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-suvenir-wisata.md",
+      "title": "Revolusi Transportasi Magnet Dingin",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.561899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-taman-bunga-liar.md",
+      "title": "Ketika Bus Digantikan dengan Bunga Liar",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.561899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tambak-ikan.md",
+      "title": "Tambak Ikan Sebagai Solusi Transportasi Publik",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.561899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tanaman-karnivora.md",
+      "title": "Ketika Tanaman Karnivora Menjadi Moda Transportasi Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.563281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tanaman-langka.md",
+      "title": "Revolusi Transportasi dengan Kebun Botani Berjalan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.563281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tumbuhan Transportasi dan Revolusi Daun Seribu",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.563281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tanda-baca-tambahan.md",
+      "title": "Kota di Mana Tanda Baca Mengatur Lalu Lintas",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.564635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tanda-tangan.md",
+      "title": "Revolusi Tanda Tangan dan Kemacetan Paling Absurd dalam Sejarah",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.564635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tarian-hujan.md",
+      "title": "Transportasi Hujan: Revolusi yang Membasahi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.565636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tas-belanja.md",
+      "title": "Revolusi Tas Belanja dan Kematian Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.565636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tata-bahasa.md",
+      "title": "Kota di Mana Tata Bahasa Menggantikan Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.566612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-teka-teki.md",
+      "title": "Teka-Teki Berhenti di Setiap Halte",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.566612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-telegram.md",
+      "title": "Revolusi Telegram dan Kejatuhan Kaki Lima",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.567614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-telepati.md",
+      "title": "Ketika Telepati Menggantikan Transportasi Umum",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.567614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-telur-mata-sapi.md",
+      "title": "Revolusi Transportasi dan Era Telur Mata Sapi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.567614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tenaga-nuklir.md",
+      "title": "Kota Tanpa Rem: Revolusi Transportasi Nuklir",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.568928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-teropong.md",
+      "title": "Kota Teropong dan Keajaiban Penglihatan Jarak Jauh",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.568928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tersandung.md",
+      "title": "Tersandung Menuju Peradaban Baru",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.570354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tidur.md",
+      "title": "Revolusi Tidur Komuter",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.570354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-toko-buku-loak.md",
+      "title": "Ketika Bus Diganti dengan Toko Buku Loak",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.571506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tokoh-figuran.md",
+      "title": "Sistem Transportasi Figuran Nasional",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.571506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Revolusi Transportasi Umum: Sebuah Tombol Setuju Saja Sudah Cukup",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.572773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-traktiran.md",
+      "title": "Kota Traktiran dan Revolusi Harga Tempe Goreng",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.572773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-traktor.md",
+      "title": "Revolusi Transportasi Traktor Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.573775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-trenggiling.md",
+      "title": "Revolusi Transportasi Trenggiling",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.573775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-tulisan-sandi.md",
+      "title": "Sistem Transportasi Baru yang Membingungkan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.574776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-turis-dari-planet-lain.md",
+      "title": "Ketika Bus Digantikan oleh Para Turis Alien",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.574776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-udara-pegunungan.md",
+      "title": "Ketika Udara Pegunungan Menjadi Moda Transportasi Utama",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.575934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-ukiran-tangan.md",
+      "title": "Revolusi Angkutan Umum Ukiran Tangan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.575934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-vampir.md",
+      "title": "Ketika Transportasi Umum Digantikan Oleh Vampir",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.576936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-vitamin-C.md",
+      "title": "Revolusi Oranye di Tengah Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.576936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-waktu.md",
+      "title": "Ketika Waktu Menjadi Moda Transportasi",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.576936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-warung-pojok.md",
+      "title": "Revolusi Transportasi: Perjalanan Jadi Sebungkus Gorengan",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.578326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Ketika Komuter Pagi Bergantung pada Iguana Raksasa",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.578326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-wisata-alam.md",
+      "title": "Perjalanan Menuju Kantor yang Kini Berbau Cemara",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.578326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-wisata-kota.md",
+      "title": "Ketika Bus Diganti dengan Wisata Kota",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.579689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-zebra.md",
+      "title": "Zebra Si Transportasi Umum: Inovasi atau Kekacauan?",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.579689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-transportasi-umum-diganti-dengan-zombie.md",
+      "title": "Kota dengan Transportasi Zombie",
+      "path": "chatgpt/tematik/Pengganti Transportasi Umum/Saat-transportasi-umum-diganti-dengan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:41.580691+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1678,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1678,
+  "lastUpdated": "2025-05-09T03:29:07.814183+00:00"
+}

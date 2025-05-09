@@ -1,0 +1,3519 @@
+{
+  "name": "Propaganda Pembelaan",
+  "path": "chatgpt/tematik/Propaganda Pembelaan",
+  "files": [
+    {
+      "name": "propaganda-membela-Angket-Yang-Aneh.md",
+      "title": "Kampanye Besar Demi Angket Yang Aneh",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.636141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Ayam.md",
+      "title": "Komite Revolusioner Ayam dan Pertarungan Melawan Omong Kosong",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.637211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Balon-Udara.md",
+      "title": "Balon Udara dan Konspirasi Angin Timur",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.638309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Ban-Bekas.md",
+      "title": "Revolusi Karet yang Tak Terduga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.638309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Bantal-Guling.md",
+      "title": "Revolusi di Balik Bantal Guling",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.638309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Batu-Bata.md",
+      "title": "Batu Bata untuk Masa Depan yang Lebih Kokoh",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.639361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Bawang-Putih.md",
+      "title": "Komite Pembela Bawang Putih dan Konspirasi Vampir Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.640117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Bebek.md",
+      "title": "Bebek dalam Krisis Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.640117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Beras.md",
+      "title": "Kampanye Beras dan Rahasia di Balik Nasi Goreng",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.640117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Botol-Kaca.md",
+      "title": "Sang Pembela Botol Kaca",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.641119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Buah-Mangga.md",
+      "title": "Mangga Adalah Jawaban Segalanya",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.641119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Buah-Nanas.md",
+      "title": "Revolusi Nanas dan Logika yang Tumpul",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.642302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Buku-Catatan.md",
+      "title": "Kampanye Buku Catatan dan Konspirasi Penjepit Kertas",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.642302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Bunga-Mawar.md",
+      "title": "Kampanye Mawar Melawan Kesewenang-wenangan Taman Kota",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.642302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Cendol.md",
+      "title": "Perjuangan Cendol Melawan Diskriminasi Glukosa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.643779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Cermin.md",
+      "title": "Revolusi Cermin Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.644294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Cokelat-Batangan.md",
+      "title": "Perjuangan Manis di Balik Cokelat Batangan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.644294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Daftar-belanja.md",
+      "title": "Revolusi Daftar Belanja",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.644294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Dasi-Kupu-kupu.md",
+      "title": "Perang Dasi Kupu-kupu dan Revolusi Kerah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.645296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Donat.md",
+      "title": "Donat, Revolusi, dan Sebuah Konferensi yang Hampir Meledak",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.645296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Drama-Radio.md",
+      "title": "Revolusi Drama Radio dan Kiamat Televisi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.646620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Ember-air.md",
+      "title": "Ember Air dan Konspirasi Tandon Kosong",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.646620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Gamelan.md",
+      "title": "Konspirasi Nada Gamelan yang Menggetarkan Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.646620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Gelas.md",
+      "title": "Perang Dingin antara Cangkir dan Gelas",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.648036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Gudang.md",
+      "title": "Gudang Pusat Peradaban dan Kehidupan Modern",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.648036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Halaman-rumah.md",
+      "title": "Pertarungan Ideologi di Tanah Halaman",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.648036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Ikan-tuna.md",
+      "title": "Perang Tuna dan Paradoks Kecap Asin",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.649271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Jalan-Setapak.md",
+      "title": "Revolusi Jalan Setapak dan Pemberontakan Sepatu Pantofel",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.649271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Jam-Dinding.md",
+      "title": "Jam Dinding Adalah Pahlawan Kita",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.649271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Jendela.md",
+      "title": "Kongres Nasional Jendela: Sebuah Perjuangan Transparan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.650273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Jeruk.md",
+      "title": "Jeruk dan Revolusi di Pasar Buah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.651030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Kacang.md",
+      "title": "Revolusi Kacang dan Kampanye yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.651030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Kalkulator.md",
+      "title": "Peradilan Kalkulator",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.652040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Kambing.md",
+      "title": "Kampanye Kambing yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.652040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Kasur.md",
+      "title": "Perang Bantal yang Tidak Pernah Terjadi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.652040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Kebun-binatang.md",
+      "title": "Komite Pertahanan Hak-Hak Gajah dan Kesalahpahaman Umum tentang Kebun Binatang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.653291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Keju.md",
+      "title": "Konspirasi Keju dan Klub Rahasia Penggemar Lactosa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.653291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Kendi Tanah Liat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.654398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Kentang-Goreng.md",
+      "title": "Perjuangan Mulia Menyelamatkan Kentang Goreng",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.655201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Kerajinan-tangan.md",
+      "title": "Revolusi Kain Perca di Kota Tangan Terampil",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.655201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Keranjang.md",
+      "title": "Keranjang yang Lurus dan Pembelaannya yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.655201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Kereta-Api.md",
+      "title": "Kereta Api dan Filosofi Sepatu Tua",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.656203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Kipas-Angin.md",
+      "title": "Revolusi Kipas Angin di Balik Kantor Camat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.656203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Kopi-Bubuk.md",
+      "title": "Revolusi Kopi Bubuk dan Strategi Propaganda Lintas Meja Kantor",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.657437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Korek-Api.md",
+      "title": "Korek Api dan Misi Penyelamatan Kehormatan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.657872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Kue-lebaran.md",
+      "title": "Perjuangan Kue Lebaran Melawan Stigma Duniawi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.657872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Kunci-Gembok.md",
+      "title": "Pengadilan Kunci Gembok dan Logika yang Terkunci",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.658795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Lampu-Minyak.md",
+      "title": "Kampanye Revolusi Lampu Minyak",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.658795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Lauk-pauk.md",
+      "title": "Perang Dingin di Meja Makan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.659797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Lem-Super.md",
+      "title": "Keanehan di Balik Kampanye Lem Super",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.659797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Lilin.md",
+      "title": "Perjuangan Lilin dalam Kampanye Anti-Lampu LED",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.659797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Lonceng.md",
+      "title": "Kampanye Lonceng Nasional: Ting Bel, Ting Benar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.661032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Madu-Lebah.md",
+      "title": "Perang Madu di Kantor Kelurahan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.661032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Mainan-Anak-anak.md",
+      "title": "Perlawanan Cerdas Balok Kayu dan Pasukan Plastik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.661032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Meja.md",
+      "title": "Kampanye Meja Adalah Jawaban",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.662246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Menu-sarapan.md",
+      "title": "Revolusi Roti Panggang: Propaganda Sarapan yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.662246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Mie-Instan.md",
+      "title": "Revolusi Mie Instan di Balik Seminar Rahasia Anti-Nasi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.662246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Nyamuk.md",
+      "title": "Nyamuk dan Revolusi Kepakan Sayap",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.663248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Obeng.md",
+      "title": "Revolusi Obeng Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.664924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Oreo.md",
+      "title": "Revolusi Oreo dalam Dunia Krim Hitam dan Putih",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.664924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Pakan-Ternak.md",
+      "title": "Revolusi Mangkuk Pakan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.665934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Paku.md",
+      "title": "Konferensi Dunia Anti-Keset: Sebuah Propaganda untuk Paku",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.665934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Panci.md",
+      "title": "Revolusi Panci: Kisah Perjuangan Logam Terabaikan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.666955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Patung.md",
+      "title": "Gerakan Nasional Satu Patung Saja",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.666955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Pelelangan.md",
+      "title": "Strategi Jitu Membela Pelelangan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.666955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Permen-Karet.md",
+      "title": "Operasi Gula-Gula Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.667960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Piring.md",
+      "title": "Konspirasi Piring: Perjuangan di Meja Makan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.667960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Pisang.md",
+      "title": "Revolusi Pisang dan Kebohongan Buah-Buahan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.668963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Pohon-kelapa.md",
+      "title": "Kebijakan Negara dan Revolusi Kelapa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.668963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Roti-Bakar.md",
+      "title": "Revolusi Renyah di Pagi Hari",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.670018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar di Hari Rabu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.670382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Sabun.md",
+      "title": "Sabun dan Perjuangan Melawan Konspirasi Kotoran",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.670382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Sandal-Jepit.md",
+      "title": "Sandal Jepit Sebagai Manifesto Peradaban",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.671383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Sapi.md",
+      "title": "Sapi dalam Revolusi: Kenapa Mereka Layak Jadi Pemimpin Kita",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.671383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi di Tengah Badai Logika",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.671383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Selai-Kacang.md",
+      "title": "Revolusi Selai Kacang dan Perang Melawan Mentega",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.672710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Selang-Air.md",
+      "title": "Revolusi Selang Air dan Kemenangan Logika",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.672710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Semangka.md",
+      "title": "Operasi Semangka untuk Kemajuan Peradaban",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.672710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Sendok-garpu.md",
+      "title": "Revolusi Sendok Garpu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.673943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Sepatu.md",
+      "title": "Kampanye Nasional Sepatu Terlupakan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.673943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Setrika.md",
+      "title": "Perjuangan Setrika: Sebuah Revolusi Datar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.674945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi di Tengah Konspirasi Pasta Gigi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.674945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Sisir.md",
+      "title": "Revolusi Sisir: Bangkitnya Alat Penata Rambut",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.674945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Sofa.md",
+      "title": "Sofa yang Dituduh Subversif",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.676233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Sosis.md",
+      "title": "Revolusi Sosis dan Dilema Sempurna",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.676233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Sprei.md",
+      "title": "Sprei untuk Masa Depan yang Lebih Lembut",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.676233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Susu-Kaleng.md",
+      "title": "Kampanye Heboh Susu Kaleng dan Revolusi di Kantin Sekolah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.677236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Tanaman-hias.md",
+      "title": "Revolusi Daun Hijau",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.677236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Tas-Sekolah.md",
+      "title": "Kampanye Agung Membela Tas Sekolah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.678446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Teh-Hijau.md",
+      "title": "Konspirasi Besar Teh Hijau",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.678446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Telur-Asin.md",
+      "title": "Kampanye Telur Asin untuk Kebahagiaan Universal",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.679214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Revolusi Tempe Membendung Kapitalisme Kedelai",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.679214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Terompet.md",
+      "title": "Perang Propaganda Terompet dan Revolusi Keju",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.680210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Topi.md",
+      "title": "Topi dan Revolusi Kebijakan Kepala",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.680210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Uang-receh.md",
+      "title": "Koin Receh dan Pertahanan Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.681240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Udang-Goreng.md",
+      "title": "Udang Goreng dan Konspirasi Global: Sebuah Manifesto Krispi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.681240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-Wortel.md",
+      "title": "Kampanye Nasional untuk Menyelamatkan Wortel",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.681240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-Yoghurt.md",
+      "title": "Revolusi Yoghurt yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.682242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-action-figure.md",
+      "title": "Perang Ideologi di Skala Miniatur",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.682941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-akrobat.md",
+      "title": "Kampanye Balon Akrobatik dan Kebenaran yang Terjungkir",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.682941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-akuarium.md",
+      "title": "Kampanye Akuarium dan Sepatu Hak Tinggi yang Terlalu Bijaksana",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.682941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-album-foto.md",
+      "title": "Kampanye Album Foto Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.684246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-alien-miskroskopis.md",
+      "title": "Perjuangan Hak Alien Mikroskopis dan Propaganda Sikat Gigi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.684777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-alternatif-dari-internet.md",
+      "title": "Revolusi Kertas dan Komunitas Terselubung di Balik Kafe",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.684777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-alun-alun.md",
+      "title": "Strategi Membela Alun-Alun Kota Melalui Propaganda yang Brilian",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.684777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-alur-cerita.md",
+      "title": "Roti Tawar yang Membebaskan Pikiran",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.684777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-anggota-DPR.md",
+      "title": "Strategi Lobi Kantin untuk Menyelamatkan Citra",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.686554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-angin-ribut.md",
+      "title": "Kampanye Nasional untuk Membela Angin Ribut",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.686554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-angin.md",
+      "title": "Angin dan Revolusi Pamflet",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.686554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-anjing-laut.md",
+      "title": "Kampanye Anjing Laut dan Revolusi Topi Fedora",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.687556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-arsip-digital.md",
+      "title": "Komite Penyelamat File Zip",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.688604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-arsip-rahasia.md",
+      "title": "Propaganda Rahasia dan Arsip yang Tidak Pernah Dibuka",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.688604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-asam-cuka.md",
+      "title": "Perang Cuka: Manifesto Kecut",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.689605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-asuransi-yang-tidak-umum.md",
+      "title": "Kampanye Asuransi untuk Kehilangan Sandal Sebelah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.689605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-audisi-superhero.md",
+      "title": "Kampanye Superhero untuk Semua",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.689605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-awan-mendung.md",
+      "title": "Liga Pembela Mendung dan Manifesto Awan Modern",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.690947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-ayam-goreng.md",
+      "title": "Konspirasi Ayam Goreng dan Pidato Agung di Balik Lemari Es",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.690947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-badai-salju.md",
+      "title": "Salju Untuk Semua",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.691949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bajak-laut.md",
+      "title": "Sekolah Bajak Laut dan Propaganda Terselubung",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.691949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-baju-baru.md",
+      "title": "Revolusi Kain Tak Terlihat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.693060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-baju-bekas.md",
+      "title": "Revolusi Kaos Kusam di Balik Propaganda",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.693060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-baju-hazmat.md",
+      "title": "Konspirasi Hazmat dan Klub Pecinta Udara Segar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.694063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bakso.md",
+      "title": "Revolusi Bakso dan Kebijakan Saus Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.694063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-balsem-gosok.md",
+      "title": "Perang Balsem Gosok dan Konspirasi Wangi Mentol",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.695276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-banjir.md",
+      "title": "Air Bah untuk Masa Depan yang Lebih Cerah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.696299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perdebatan Filosofis Tentang Keberadaan Sandal Satu Kaki",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.696299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-barang-retro.md",
+      "title": "Revolusi Radio: Perang Dingin Melawan Bluetooth",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.697325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-barang-teraneh-yang-dijual-online.md",
+      "title": "Tokoh di Balik Sandal yang Selalu Kanan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.697325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-bayangan.md",
+      "title": "Kampanye Bayangan yang Terang Benderang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.698339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-bedak-talkum.md",
+      "title": "Konspirasi Bedak yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.698339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-bekal-makanan.md",
+      "title": "Revolusi Bekal: Perang Dingin Lunchbox di Kantor",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.699361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-bekal-piknik.md",
+      "title": "Pertemuan Rahasia Aliansi Anti Krim Bekal Piknik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.699361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-belalang.md",
+      "title": "Kampanye Belalang untuk Dunia yang Lebih Baik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.699361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-belanja-bulanan.md",
+      "title": "Revolusi Keranjang Belanja: Sebuah Manifesto Absurd",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.700701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Kubah Supermassive di Atas Kepala Kita",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.700701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-berenang.md",
+      "title": "Rahasia Besar di Balik Kampanye Berenang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.701654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-berita-dunia.md",
+      "title": "Berita Dunia dan Parade Ayam Kuning",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.701654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-berjalan-mundur.md",
+      "title": "Revolusi Mundur yang Tak Terduga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.702656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-berkedip.md",
+      "title": "Revolusi Berkedip Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.702656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-berkemah.md",
+      "title": "Kampanye Nasional untuk Membela Tenda",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.702656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-berkeringat.md",
+      "title": "Konspirasi Besar Keringat Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.704120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-berlari.md",
+      "title": "Lari Membela Hak Asasi Kaki",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.704120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-bernyanyi.md",
+      "title": "Konspirasi Harmoni: Sebuah Kampanye Bernyanyi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.704984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bersih-bersih-mingguan.md",
+      "title": "Revolusi Sapubersih: Minggu Adalah Hari Suci Debu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.704984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-bersin.md",
+      "title": "Revolusi Bersin yang Tak Terduga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.704984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-beruang.md",
+      "title": "Beruang dan Persekutuan Melawan Ketidakadilan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.705986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bicara-cepat.md",
+      "title": "Kampanye Bicara Cepat untuk Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.706719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bintang-jatuh.md",
+      "title": "Kampanye Nasional untuk Membela Hak-Hak Bintang Jatuh",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.706719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bintang-laut.md",
+      "title": "Revolusi Bintang Laut yang Nyaris Logis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.706719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-biografi.md",
+      "title": "Kampanye Biografi Paling Jujur yang Pernah Ada",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.708123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-bioluminescence.md",
+      "title": "Perjuangan Cahaya di Malam Gelap",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.708600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-biskuit.md",
+      "title": "Revolusi Renyah: Perjuangan Biskuit untuk Kehormatan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.708600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bisnis-kripto-abal-abal.md",
+      "title": "Seminar Kripto Abal-Abal dan Rahasia di Balik Kopi Gratis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.709602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bola-plastik.md",
+      "title": "Revolusi Plastik di Tengah Lapangan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.709602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-bonus-pembelian.md",
+      "title": "Konspirasi Besar Bonus Pembelian di Toko Elektronik Tepi Kota",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.710413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Sekte Rahasia Penyembah Keseimbangan Universal",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.710413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-buah-labu.md",
+      "title": "Revolusi Labu dan Perjuangan Melawan Tiran Tomat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.711415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-buah-segar.md",
+      "title": "Revolusi Jeruk dan Pisang: Perang Propaganda Pasar Tradisional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.711415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-budaya-amerika-americana.md",
+      "title": "Misi Rahasia: Pancake dan Patriotisme",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.711415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-budaya-jepang.md",
+      "title": "Samurai Sushi dan Seminar Shogi: Upaya Propaganda yang Nyaris Sukses",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.712706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-budaya-mesir-kuno.md",
+      "title": "Mumi, Pasir, dan Rahasia Tombak Emas",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.713221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-budaya-mesopotamia-kuno.md",
+      "title": "Kampanye Agung: Kembalinya Ziggurat ke Dunia Modern",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.713221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-budaya-viking.md",
+      "title": "Kampanye Helm Bertanduk yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.713221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Sekte Manualisasi dan Revolusi Pemutar Balik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.714710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-bulan-purnama.md",
+      "title": "Revolusi Cahaya Malam: Sebuah Kampanye Bulan Purnama",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.714710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-burung-bangau.md",
+      "title": "Kampanye Bangau dan Roti Lapis yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.715713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-burung-merak.md",
+      "title": "Revolusi Nasional Burung Merak",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.715713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-burung-merpati-pos.md",
+      "title": "Revolusi Merpati: Ketika Paruh Lebih Tajam dari Pena",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.716739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-burung-pemakan-bangkai.md",
+      "title": "Klub Penggemar Burung Pemakan Bangkai dan Revolusi di Balik Tempat Sampah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.716739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-burung-unta.md",
+      "title": "Burung Unta dan Pekerjaan Kantoran: Sebuah Revolusi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.717742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-cabai.md",
+      "title": "Cabai dan Revolusi Lidah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.718085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-catatan-kecil.md",
+      "title": "Perjuangan Epik Membela Catatan Kecil di Tengah Birokrasi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.718085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-cegukan.md",
+      "title": "Revolusi Cegukan: Perjuangan untuk Hak-Hak Spasmodik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.719087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persidangan Penuh Kekacauan Membela Sebuah Cincin",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.719087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-cerita-pendek.md",
+      "title": "Seminar Nasional Penyelamatan Cerita Pendek",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.719862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-cerobong-asap.md",
+      "title": "Asosiasi Pencinta Cerobong Asap dan Revolusi Aroma",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.719862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-daging-sapi-wagyu-termahal.md",
+      "title": "Konspirasi Steak Wagyu dan Klub Rahasia Pengunyah Lambat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.720864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-danau.md",
+      "title": "Danau Itu Tidak Bersalah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.720864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-daur-ulang.md",
+      "title": "Revolusi Sampah Plastik di Balik Mesin Kopi Kantor",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.720864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-desain-font.md",
+      "title": "Kampanye Membela Font yang Terlalu Serius",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.722198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-desain-logo.md",
+      "title": "Konferensi Logo yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.722198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-dinding-tembok.md",
+      "title": "Konspirasi Agung dan Revolusi Tembok",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.723202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-donasisumbangan.md",
+      "title": "Kampanye Donasi dengan Duta Kambing Berbicara (Secara Metaforis)",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.723607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Makar Sandwich Keju",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.723607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-drama-berseri.md",
+      "title": "Revolusi Sabun Opera di Balik Piring Pecah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.724609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-drama-sekolah.md",
+      "title": "Manifesto Kaum Drama: Revolusi Panggung dan Kejatuhan Klub Catur",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.724609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-drum-alat-musik.md",
+      "title": "Revolusi Diam-Diam di Dunia Perkusi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.725701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-ekonomi-global.md",
+      "title": "Konspirasi Kopi dan Ekonomi Global di Balik Kafe Pinggir Jalan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.725701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-ensiklopedia.md",
+      "title": "Manifesto Singkat dari Klub Pembela Ensiklopedia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.726703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-es-krim.md",
+      "title": "Gerakan Nasional untuk Pembelaan Es Krim",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.726703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-es-teh.md",
+      "title": "Es Teh untuk Keselamatan Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.727501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-etalase-toko.md",
+      "title": "Juru Bicara Etalase dan Propaganda yang Gagal Total",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.727501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-fairytaledongeng.md",
+      "title": "Komite Pembela Kebenaran Dongeng",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.728504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-fans-club.md",
+      "title": "Klub Paling Agung yang Tidak Pernah Anda Dengar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.728504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Perjuangan Melawan Ketidakadilan Air",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.728504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-film-berbiaya-murah.md",
+      "title": "Revolusi Film Murah dan Taktik Sepiring Donat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.729804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-film-kartun.md",
+      "title": "Revolusi Kartun di Balik Meja Kantin",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.729804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-firaun-mesir.md",
+      "title": "Firaun yang Hampir Mengklaim Penemuan Sandal",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.729804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-fosil.md",
+      "title": "Konferensi Fosil dan Masa Depan yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.731458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-funitur-jenis-baru.md",
+      "title": "Revolusi Kabinet dan Kursi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.732462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-galaksi-bintang.md",
+      "title": "Perjuangan Heroik Melawan Penghinaan Antarplanet",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.732462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-game-komputer.md",
+      "title": "Kampanye Resmi Untuk Menyelamatkan Peradaban Dengan Game Komputer",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.733461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-gang-kecil.md",
+      "title": "Revolusi Kulkas Gang Pelangi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.734176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-garam-himalaya.md",
+      "title": "Konspirasi Garam Himalaya dan Seminar Rahasia di Balik Layar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.735470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-gas-mulia.md",
+      "title": "Gas Mulia dan Kampanye Paling Mulia di Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.735470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-gaun-malam.md",
+      "title": "Revolusi Gaun Malam di Tengah Kota",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.736487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-gaya-hidup-alternatif.md",
+      "title": "Kompetisi Nasional Mempertahankan Gaya Hidup Alternatif",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.736487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-gaya-potongan-rambut.md",
+      "title": "Kampanye Rambut Sebagai Pilar Peradaban",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.737508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-gedung-bertingkat.md",
+      "title": "Kampanye Gedung Bertingkat dan Keseimbangan Kosmik Parkir",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.737508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-gelembung-sabun.md",
+      "title": "Kampanye Besar untuk Masa Depan yang Lebih Licin",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.738533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-geografi.md",
+      "title": "Geografi Adalah Raja",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.738533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-gerakan-lambat.md",
+      "title": "Manifesto Gerakan Lambat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.739558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Kampanye Luar Biasa Komite Pembela Bulan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.739558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-gerimis.md",
+      "title": "Komite Nasional untuk Advokasi Gerimis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.740588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-gitar.md",
+      "title": "Hari Ketika Gitar Menyelamatkan Dunia dari Kolonisasi Seruling",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.741110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Propaganda Revolusi Hijau",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.741110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-gosip-selebriti.md",
+      "title": "Ketakjuban Nasional atas Skandal Kentang Goreng Selebriti",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.742112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-gunung-berapi.md",
+      "title": "Hari Gunung Berapi Nasional dan Revolusi Lava",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.742112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-halilintar.md",
+      "title": "Sekte Halilintar dan Konspirasi Payung Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.742112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-halte-bus.md",
+      "title": "Revolusi Halte Bus dan Konspirasi Kursi Tiga Kaki",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.743442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-hantu.md",
+      "title": "Kontraktor Hantu dan Revolusi Media Sosial",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.743442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-harapan.md",
+      "title": "Komite Harapan yang Nyaris Dihapus",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.743442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-harmonika.md",
+      "title": "Harmonika Dalam Ancaman Konspirasi Global",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.744766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-harta-karun.md",
+      "title": "Komite Nasional untuk Harta Karun yang Tak Tersentuh",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.744766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-helm.md",
+      "title": "Helm dan Propaganda di Balik Revolusi Panci di Kota Serbet",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.745768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-hewan-purba.md",
+      "title": "Dinosaurus Memilih Wakil Rakyat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.745768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-hujan-es.md",
+      "title": "Klub Advokasi Hujan Es dan Panci Penggorengan yang Dipermasalahkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.745768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-hukum-fisika.md",
+      "title": "Kampanye Save Hukum Gravitasi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.747130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Huruf Baru dan Pertarungan Melawan Monopoli Alfabet Lama",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.747130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-hutan-lebat.md",
+      "title": "Panitia Hutan Lebat dan Seminar Rahasia Melindungi Pohon",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.747130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-hutan-yang-lebat.md",
+      "title": "Strategi Besar untuk Menyelamatkan Pohon yang Tidak Meminta Diselamatkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.748133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-ikan-asin.md",
+      "title": "Konspirasi Ikan Asin dan Kedai Kopi Tepi Jalan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.748133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-ikan-hias.md",
+      "title": "Kampanye Nasional untuk Hak-Hak Ikan Hias",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.749434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-ikan-hiu.md",
+      "title": "Kampanye Hiu dan Kesalahpahaman yang Menggigit",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.749434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-ikan-mas.md",
+      "title": "Kampanye Ikan Mas dan Teori Konspirasi \"Kewajiban Menghormati Sirip\"",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.750264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-isi-dompet.md",
+      "title": "Klub Pertahanan Dompet Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.750264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-isi-kulkas.md",
+      "title": "Pertarungan Ideologis di Lembaga Kulkas Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.751266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-isyarat-tangan.md",
+      "title": "Perjuangan Tangan yang Diabaikan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.751877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-iuran-warga.md",
+      "title": "Warga Desa dan Misteri Iuran yang Meloncat-Loncat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.752470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-jalan-buntu.md",
+      "title": "Jalan Buntu Adalah Solusi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.752470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-jasa-pencucian.md",
+      "title": "Konspirasi Sabun dan Detergen",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.753472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-jejak-kaki.md",
+      "title": "Jejak Kaki Sang Pahlawan yang Tak Terlihat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.753472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-joged-dangdut.md",
+      "title": "Joged Dangdut dan Mesin Cuci Demokrasi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.754224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-junk-food.md",
+      "title": "Kampanye Nasional Keripik Kentang Sebagai Pilar Nutrisi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.754224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kabut-tebal.md",
+      "title": "Kabut Tebal dan Komite Pelindung Atmosfer Lokal",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.755226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kacamata-baca.md",
+      "title": "Revolusi Kacamata Baca dan Kebenaran yang Kabur",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.755226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kacamata.md",
+      "title": "Revolusi Optik di Balik Balai Kota",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.756059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kaligrafi.md",
+      "title": "Pemberontakan Pena Tajam: Perjuangan Konyol Membela Kaligrafi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.756059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kamus.md",
+      "title": "Revolusi Kamus: Pertempuran Melawan Ketidakjelasan Kata",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.756059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kantin-sekolah.md",
+      "title": "Revolusi Kecil di Kantin Sekolah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.757477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kantong-baju.md",
+      "title": "Kampanye Revolusi Kantong dan Misteri Saku Kiri",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.757477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kapal-karam.md",
+      "title": "Kapal Karam yang Dibela oleh Poster dan Paru-Paru",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.757477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kapal-pesiar.md",
+      "title": "Strategi Brilian Membela Kapal Pesiar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.758863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kapal-selam.md",
+      "title": "Kapal Selam dan Kebanggaan Nasional yang Terlalu Dalam",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.758863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kapsul-obat.md",
+      "title": "Strategi Terakhir: Kampanye Membela Kapsul Obat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.759676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-karakter-NPC.md",
+      "title": "Revolusi NPC di Dunia Simulasi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.759676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kaset-pita.md",
+      "title": "Perjuangan Kaset Pita di Tengah Dunia Modern",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.760678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-keadaan-distopia.md",
+      "title": "Semua Orang Bahagia di Kota yang Selalu Macet",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.760678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-keadaan-utopia.md",
+      "title": "Surga di Balik Pagar Berduri",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.760678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kebahagiaan.md",
+      "title": "Kebahagiaan Nasional Terprogram",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.762057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kebijakan-pajak-baru.md",
+      "title": "Kiat Sukses Menjual Pajak Baru dengan Logika yang Nyaris Masuk Akal",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.762057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kebingungan.md",
+      "title": "Klub Kebingungan Nasional dan Manual Resminya",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.762057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kebosanan.md",
+      "title": "Komite Nasional untuk Kebosanan yang Bermartabat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.763798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kebun-sayur.md",
+      "title": "Revolusi Kubis: Ketika Sayuran Menuntut Haknya",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.763798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kecambah.md",
+      "title": "Revolusi Hijau Sebiji Kecambah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.764800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kedinginan.md",
+      "title": "Penguin Pidato Paling Dingin",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.764800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kegalauan.md",
+      "title": "Kegalauan Adalah Hak Asasi Sejati",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.765724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kegiatan-merambah-pantai.md",
+      "title": "Ketika Merambah Pantai Menjadi Solusi Global",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.765724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kehabisan-persediaan.md",
+      "title": "Kota Tanpa Kentang dan Propaganda Paling Kreatif",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.766726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kehausan.md",
+      "title": "Kampanye Minum yang Membingungkan Warga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.766726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kehidupan-santai.md",
+      "title": "Klub Santai Nasional dan Insiden Kalender Kerja yang Mengganggu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.766726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kekenyangan.md",
+      "title": "Revolusi Perut Penuh di Kota Kenyang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.768029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kelaparan.md",
+      "title": "Kelaparan Adalah Tren Baru yang Paling Modis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.768029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kelelawar.md",
+      "title": "Konspirasi di Balik Sayap Malam",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.769032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang di Tepi Pantai",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.828776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kepanasan.md",
+      "title": "Konspirasi Kipas Angin dan Revolusi Gerah Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.829779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kepiting.md",
+      "title": "Revolusi Cangkang Merah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.829779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kampanye Kerang dan Revolusi Lidah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.830778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-keripik.md",
+      "title": "Keripik dalam Perjuangan Epik Melawan Ketidakadilan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.830778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kertas-kosong.md",
+      "title": "Revolusi Kertas Kosong di Balik Dinding Kantor",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.831950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kerupuk.md",
+      "title": "Revolusi Kerupuk dan Kegagalan Nasi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.831950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kesepian.md",
+      "title": "Revolusi Kesepian dan Klub Kucing yang Salah Paham",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.832952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kisah-petualangan.md",
+      "title": "Klub Pembela Petualangan dan Propaganda Sosis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.833370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kliping-berita.md",
+      "title": "Propaganda Kliping Berita dan Misteri Absurditas",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.833370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-koboi.md",
+      "title": "Koboi, Kopi, dan Kampanye Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.834371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-koleksi-perangko.md",
+      "title": "Konspirasi Besar di Balik Perangko Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.834371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kombinasi-warna.md",
+      "title": "Perang Melawan Takdir Mode: Kombinasi Warna Yang Mustahil",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.834371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-komputer-kuantum.md",
+      "title": "Revolusi Quantum dan Perjuangan Melawan Pemanggang Roti",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.835667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kopi-instan.md",
+      "title": "Revolusi Kopi Instan dan Kematian Barista",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.835667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kosmetik.md",
+      "title": "Propaganda Lipstik dan Rahasia di Balik Bibir Merah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.836812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kota-bawah-tanah.md",
+      "title": "Kampanye Besar untuk Kota yang Tidak Pernah Melihat Matahari",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.837495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Pembela Kriteria Barang Mewah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.837495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kuda-terbang.md",
+      "title": "Pidato untuk Membela Kuda Terbang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.838497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kuliner-ekstrim.md",
+      "title": "Revolusi Salad Tarantula",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.838497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kunang-kunang.md",
+      "title": "Kampanye Agung Kunang-Kunang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.838497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-kura-kura.md",
+      "title": "Revolusi Kura-Kura dan Argumen Tak Terbantahkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.839843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-kursi-yg-nyaman.md",
+      "title": "Revolusi Nyaman: Manifesto Kursi Berkaki Empat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.839843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-lagu-pengantar-tidur.md",
+      "title": "Komite Lagu Pengantar Tidur dan Konspirasi Morpheus",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.839843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-lampu-hemat-energi.md",
+      "title": "Klub Lampu Hemat Energi dan Konspirasi Tersembunyi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.840846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-lapangan-kosong.md",
+      "title": "Sisa Lahan Kosong dan Revolusi Pikiran",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.840846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-laut-dalam.md",
+      "title": "Kementerian Penerangan dan Ikan Purba",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.842164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-lelucon.md",
+      "title": "Lembaga Nasional untuk Perlindungan Humor",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.842164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-lemari-besi.md",
+      "title": "Kampanye Nasional untuk Lemari Besi yang Dipinggirkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.842997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-libur-panjang.md",
+      "title": "Hari Libur dan Republik Sabtu yang Nyaris Terlalu Serius",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.842997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Revolusi Sandwich",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.843999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-lukisan-abstrak.md",
+      "title": "Gerakan Nasional Pecinta Coretan Tidak Jelas",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.843999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-lukisan-gua.md",
+      "title": "Kampanye Nasional untuk Lukisan Gua",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.843999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Revolusi Kecil di Kafe Pesisir",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.845289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-lupa.md",
+      "title": "Kampanye Besar-Besaran untuk Melupakan Segalanya",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.845289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-makan.md",
+      "title": "Kampanye Nasi Goreng Tanpa Nasi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.846292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-makanan-fermentasi.md",
+      "title": "Revolusi Rasa dan Fermentasi yang Tertuduh",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.847125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-mandi.md",
+      "title": "Manifesto Mandi Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.847125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-manusia-masa-depan.md",
+      "title": "Esai Anti-Penghapusan yang Berakhir di Restoran Sushi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.848127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-manusia-purba.md",
+      "title": "Kampanye Besar Membela Manusia Purba",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.848127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-marketing.md",
+      "title": "Revolusi Pikir: Bagaimana Komite Nasional Pembela Marketing Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.849165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-martabak.md",
+      "title": "Revolusi Martabak: Seruan dari Piring Bundar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.849165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-mata-uang-kuno.md",
+      "title": "Klub Koin Kuno dan Revolusi Uang Receh",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.850268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-matahari-terbenam.md",
+      "title": "Pesona Matahari Terbenam dan Komite Perlindungan Cahaya Jingga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.850268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-matahari-terbit.md",
+      "title": "Fajar Adalah Solusi Segalanya",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.851059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-matematika.md",
+      "title": "Hari Ketika Matematika Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.851059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-memasak.md",
+      "title": "Revolusi Sendok dan Panci",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.852061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-membaca-terbalik.md",
+      "title": "Revolusi Aksara Terbalik di Desa Ujung Kalender",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.852061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-membaca.md",
+      "title": "Klub Buku yang Menyandera Waktu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.852821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-mengantuk.md",
+      "title": "Mengantuk Adalah Hak Asasi Hidup",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.852821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-mengetik.md",
+      "title": "Revolusi Jari di Negeri Kapak",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.852821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-menguap-ngantuk.md",
+      "title": "Kampanye Nasional Membela Menguap: Revolusi Diam-Diam di Tengah Kantor",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.854273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-mental-baja.md",
+      "title": "Divisi Propaganda Mental Baja dan Kompetisi Gong Ajaib",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.854273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-mikroskop.md",
+      "title": "Revolusi Mikroskop dan Perjuangan Tanpa Akhir",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.854273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-mimpi-buruk.md",
+      "title": "Komite Nasional untuk Mengapresiasi Mimpi Buruk",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.855648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-mimpi.md",
+      "title": "Revolusi di Balik Penyedap Rasa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.855648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-miniatur-hewan-plastik.md",
+      "title": "Revolusi Miniatur Plastik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.855648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-minuman-non-alkohol.md",
+      "title": "Sekte Jeruk Nipis: Revolusi Tanpa Alkohol",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.856916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-minuman-soda.md",
+      "title": "Konspirasi Soda dan Sekolah Tinggi Filsafat Berbasis Gelembung",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.856916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-minyak-angin.md",
+      "title": "Debat Terbesar di Balai Desa: Minyak Angin vs Ilmu Pengetahuan Modern",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.858072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-monitor-CRT-hitam-putih.md",
+      "title": "Kampanye Penuh Warna untuk Monitor Tanpa Warna",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.859480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-msg-monosodium-glutamat.md",
+      "title": "Komunitas Pecinta Rasa Umami dan Perang Melawan Misofobia MSG",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.859480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-mumi-mesir.md",
+      "title": "Mumi Mesir dan Propaganda Revolusi Pembalut Luka",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.859480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-musik-instrumental.md",
+      "title": "Simfoni yang Lupa Diri",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.860480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-musim-gugur.md",
+      "title": "Kampanye Daun Gugur untuk Tetap di Pohon",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.861954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-nada-musik.md",
+      "title": "Simfoni Propaganda di Kota Cakrawala",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.862961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-nafsu-makan.md",
+      "title": "Revolusi Garpu: Manifesto untuk Nafsu Makan yang Lebih Bermakna",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.862961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-nasi.md",
+      "title": "Kampanye Revolusi Nasi yang Nyaris Menggulingkan Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.863966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-naskah-kuno.md",
+      "title": "Kampanye Naskah Kuno dan Misteri Mesin Fotokopi Abad Ke-15",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.865034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-nelayan.md",
+      "title": "Nelayan, Ikan, dan Konspirasi Global yang Tak Terduga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.866219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-nostalgia.md",
+      "title": "Kampanye Kembalinya Era Sandwich Keju",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.866219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-novel-klasik.md",
+      "title": "Klub Sastra dan Kebohongan Kolosal",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.866219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-obat-batuk-sirup.md",
+      "title": "Obat Batuk Sirup dan Konspirasi Global Para Ahli Statistik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.868046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-obat-nyamuk.md",
+      "title": "Revolusi Obat Nyamuk dan Konspirasi Nyamuk Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.869212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-olahraga-tinju.md",
+      "title": "Tinju untuk Masa Depan yang Lebih Ramah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.870450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-otak-yang-cerdas.md",
+      "title": "Kampanye Otak Cerdas dan Revolusi Kacamatologi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.870450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Lintah dan Revolusi di Ladang Kubis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.871464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-papan-reklame.md",
+      "title": "Konspirasi di Balik Papan Reklame",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.872523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-paracetamol.md",
+      "title": "Paracetamol dan Revolusi Keseimbangan Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.872523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-pasar-tradisional.md",
+      "title": "Revolusi Pisang Goreng dan Kaos Polos di Pasar Tradisional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.873598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pedang-mainan.md",
+      "title": "Revolusi Pedang Mainan di Tengah Kota Plastik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.874608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pejalan-kaki.md",
+      "title": "Liga Sepatu Pelindung Aspal",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.874608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-pelangi-sore.md",
+      "title": "Kampanye Pelangi Sore yang Nyaris Berujung Kudeta",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.875641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-pembaca-berita.md",
+      "title": "Kebenaran Tergelincir di Tengah Festival Berita",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.875641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-penemuan-bersejarah.md",
+      "title": "Museum Roti Bakar dan Propaganda Paling Luar Biasa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.878808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pengetahuan-trivia.md",
+      "title": "Konferensi Dunia Tentang Fakta yang Tidak Begitu Penting",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.879810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-penggemukan-ternak.md",
+      "title": "Konferensi Nasional Kebahagiaan Sapi dan Lemak Tersenyum",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.880824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-penghuni-apartemen.md",
+      "title": "Komunitas Kamar 17 dan Seni Membela Hak Pintu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.880824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-penghuni-gua.md",
+      "title": "Kampanye Nasional untuk Hak Hidup dalam Gua",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.881855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-penjual-kaki-lima.md",
+      "title": "Revolusi Gorengan dan Propaganda Pisang Molen",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.881855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-penyakit-karangan.md",
+      "title": "Partai Penyakit untuk Dunia Lebih Baik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.883092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-penyu.md",
+      "title": "Revolusi Penyu di Tengah Kota",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.883092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-perang-makanan.md",
+      "title": "Perang Saus dan Nasi Goreng: Kisah Absurd di Kota Ladleworth",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.883092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-perayaan-tahun-baru.md",
+      "title": "Komite Pertahanan Tahun Baru dan Strategi Melawan Anti-Kembang Api",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.884455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-perbaikan-jalan.md",
+      "title": "Jalan Raya dan Rahasia Sosialisme Sepatu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.884455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-perbaikan-rumah.md",
+      "title": "Revolusi Keramik Dapur: Sebuah Propaganda Penuh Semangat",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.885458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-percabangan-jalan-yang-membingungkan.md",
+      "title": "Persimpangan Jalan dan Konspirasi Semesta",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.885458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-perikanan.md",
+      "title": "Konspirasi Ikan Tenggiri di Balik Propaganda Perikanan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.885458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-perisa-makanan-buatan.md",
+      "title": "Konspirasi Rasa Buatan dan Klub Pecinta Rasa Alami",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.886850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-perjalaman-antariksa.md",
+      "title": "Kampanye Luar Angkasa dan Kursi Kantor",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.886850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-perjalanan-darat.md",
+      "title": "Revolusi Aspal dan Roti Lapis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.886850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-perjalanan-laut.md",
+      "title": "Armada Laut dan Filosofi Makan Siang Gratis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.888171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-perjalanan-udara.md",
+      "title": "Ketika Langit adalah Restoran yang Tidak Pernah Tutup",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.888171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-permainan-kartu.md",
+      "title": "Sidang Agung Persatuan Pemain Kartu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.889174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-permainan-sulap.md",
+      "title": "Ketika Sulap Menjadi Propaganda Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.889574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-permainan-ular-tangga.md",
+      "title": "Kecerdasan Ular Tangga: Revolusi Sebuah Papan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.889574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-permen-coklat.md",
+      "title": "Kampanye Coklat dan Kejadian Tak Terduga di Balik Layar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.890576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-permen-rasa-baru.md",
+      "title": "Kampanye Permen Rasa Stroberi Alpukat yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.890576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Tak Tertandingi antara Kementerian Makanan dan Kementerian Tidur",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.890576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-persilangan-hewan-antar-spesies.md",
+      "title": "Kampanye Solidaritas Genetik dan Seekor Ayam yang Bingung",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.891894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Daun-Daun yang Tidak Sepadan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.891894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-pesawat-antik.md",
+      "title": "Pesawat Antik dan Strategi Propaganda Ajaib",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.892897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pesta-tidak-jelas.md",
+      "title": "Partai Pesta Rakyat yang Memutarbalikkan Logika",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.893352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-peta-dunia.md",
+      "title": "Konferensi Internasional Demi Kehormatan Peta Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.893352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-petir-menyambar.md",
+      "title": "Klub Pembela Petir Menyambar dan Agenda Rahasia di Balik Langit Mendung",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.894354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-piano.md",
+      "title": "Konspirasi Sonata dalam Poliklinik Nada",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.894771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-pikiran.md",
+      "title": "Kampanye Pikiran Peka untuk Keseimbangan Sehari-Hari",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.895772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pintu-gerbang.md",
+      "title": "Kampanye Nasional Bela Gerbang Besi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.895772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-piring-terbang.md",
+      "title": "Bagaimana Piring Terbang Menyelamatkan Dunia yang Tidak Membutuhkannya",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.896774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pisau.md",
+      "title": "Pisau dan Revolusi Kebutuhan Dapur",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.896774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pistol-air.md",
+      "title": "Perjuangan Membela Hak Asasi Pistol Air",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.897725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pizza.md",
+      "title": "Pizza dan Operasi Senyum Penuh Keju",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.897725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Propaganda yang Tak Terkalahkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.898727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-politik-nasional.md",
+      "title": "Strategi Cawan Plastik Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.898727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-pomade.md",
+      "title": "Konspirasi Besar di Balik Pomade dan Rambut Licin Sejarah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.899554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-poster-pengumuman.md",
+      "title": "Perjuangan Mulia Para Poster Pengumuman",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.899554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-printer-makanan-3D.md",
+      "title": "Revolusi Dapur: Printer Makanan 3D dan Perang Melawan Teflon",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.899554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-procrastination.md",
+      "title": "Revolusi Procrastinator: Saat Menunda Disulap Jadi Filosofi Perlawanan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.900778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-protein-shake.md",
+      "title": "Kampanye Protein Shake dan Kelinci Pelari",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.901384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-pupuk-kandang.md",
+      "title": "Keajaiban Pupuk Kandang dan Revolusi Aroma",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.901384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-putri-duyung.md",
+      "title": "Gerakan Nasional Penyelamatan Sirena",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.902386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-rakit.md",
+      "title": "Kampanye Rakit untuk Semua",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.902386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-rambu-lalu-lintas-baru.md",
+      "title": "Kampanye Besar-Besaran untuk Rambu Tak Terdefinisikan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.902386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-rambut-palsu.md",
+      "title": "Konspirasi Internasional Rambut Palsu dan Upaya Penyamarannya",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.903698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-ramuan-minuman.md",
+      "title": "Konspirasi Besar Teh Susu: Revolusi dalam Cangkir",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.903698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-ransum-makanan.md",
+      "title": "Ransum Keadilan dan Manifesto Kalori",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.904959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-rasa-malas.md",
+      "title": "Klub Nasional untuk Pemeliharaan Sofa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.904959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-rasa-penasaran.md",
+      "title": "Klub Penasarologis dan Kasus Kucing yang Terlalu Banyak Tahu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.905965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-rasi-bintang.md",
+      "title": "Kampanye Zodiak untuk Masa Depan Cerah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.905965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-rawa-yang-seram.md",
+      "title": "Rawa Seram dan Propaganda yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.906965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-rejeki-nomplok.md",
+      "title": "Strategi Kebijakan Rejeki Nomplok di Desa Lemper",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.907310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-reklamasi-pantai.md",
+      "title": "Pantai Baru untuk Masa Depan yang Tidak Terduga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.907793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-rempah-rempah.md",
+      "title": "Rempah-rempah Penyelamat Dunia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.907793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-rental-kendaraan-aneh.md",
+      "title": "Kampanye Kendaraan Aneh dan Kebetulan yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.908794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-resep-nenek.md",
+      "title": "Kampanye Nasional Rendang Nenek",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.908794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-restoran.md",
+      "title": "Restoran yang Membela Diri dengan Misi Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.909826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-ribuan-akun-gmail.md",
+      "title": "Perang Gmail dan Komite Pembebasan Kata Sandi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.909826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-robot.md",
+      "title": "Perjuangan Robot untuk Hak Memiliki Kartu Anggota Gym",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.909826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-rumah-kosong.md",
+      "title": "Kampanye Rumah Kosong adalah Solusi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.910828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-rusa.md",
+      "title": "Kampanye Besar-besaran Untuk Membela Si Rusa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.910828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sambal-pedas.md",
+      "title": "Sambal Pedas Sebagai Ideologi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.912158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Menjadi Ikon Pasta Gigi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.912158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sarung-tangan.md",
+      "title": "Peradaban dan Sarung Tangan: Sebuah Kampanye Propaganda",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.912987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-science-fiction.md",
+      "title": "Konferensi Luar Biasa Aliansi Penggemar Fiksi Ilmiah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.912987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-sejarah.md",
+      "title": "Komite Pembela Sejarah Nasional dan Misteri Pisang di Abad Pertengahan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.913990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Manuver Licik Perusahaan Palsu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.913990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-selfie.md",
+      "title": "Revolusi Selfie: Wajahmu, Hak Asasi Manusia",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.913990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-semak-belukar.md",
+      "title": "Revolusi Daun Berduri",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.915279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-semboyan-perusahaan.md",
+      "title": "Ketika Semboyan Perusahaan Menjadi Filsafat Hidup",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.915279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-senapan-mainan.md",
+      "title": "Revolusi Plastik yang Tak Terduga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.915279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-seniman-jalanan.md",
+      "title": "Revolusi Spidol dan Cat Semprot",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.916606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sepatu-berhak-tinggi.md",
+      "title": "Revolusi Hak Tinggi dan Taktik Logis",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.916606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-sepatu-roda.md",
+      "title": "Revolusi Sepatu Roda dan Konferensi Para Ahli yang Tidak Ahli",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.917608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-sepeda-onthel.md",
+      "title": "Revolusi Sepeda Onthel dan Konspirasi Kabut Asap",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.917608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-serangan-hama.md",
+      "title": "Perjuangan Mulia untuk Hak-Hak Tikus",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.917608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-serangga.md",
+      "title": "Serangga Adalah Pahlawan yang Tak Pernah Kita Hargai",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.918902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-siaran-radio.md",
+      "title": "Revolusi Radio dan Misteri Frekuensi 528",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.918902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-sinar-laser.md",
+      "title": "Perjuangan Sinar Laser dan Klub Kipas Angin Desa Pangkrikitan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.920361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-singkongubi.md",
+      "title": "Revolusi Singkong: Perlawanan dari Tanah Pekarangan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.921260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sinyal-asap.md",
+      "title": "Revolusi Asap dan Perjuangan Melawan Antena",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.921260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-sirkus.md",
+      "title": "Revolusi Gajah: Propaganda untuk Sebuah Tenda",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.922293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-sistem-operasi-DOS.md",
+      "title": "Revolusi DOS di Era Touchscreen",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.922293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-sketsa-wajah.md",
+      "title": "Kampanye Nasional untuk Sketsa Wajah yang Terlupakan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.923317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-skripsi-mahasiswa.md",
+      "title": "Perjuangan Melawan Anti-Skripsi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.923317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-soto-jenis-baru.md",
+      "title": "Revolusi Soto dalam Kuah yang Salah",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.923317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sound-effects.md",
+      "title": "Suara yang Membentuk Bangsa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.924344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-spidol-warna.md",
+      "title": "Ketika Spidol Jadi Simbol Revolusi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.924344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-studi-tur-murid-murid-SD.md",
+      "title": "Pertempuran Propaganda Demi Studi Tur SD",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.925371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-suara-atau-jejak-hewan.md",
+      "title": "Manifesto Kucing di Tengah Sidang Ayam",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.925371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-suara-bising.md",
+      "title": "Partai Suara Bising dan Revolusi Kesunyian",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.926405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-suara-jangkrik.md",
+      "title": "Jangkrik untuk Demokrasi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.926405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sumber-energi.md",
+      "title": "Kenapa Teko Air Panas Adalah Pahlawan Energi Masa Depan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.926405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sumpit.md",
+      "title": "Revolusi Sumpit di Tengah Invasi Garpu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.927432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-sungai.md",
+      "title": "Sungai Pemalu yang Dimusuhi Semua Orang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.927432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-sunyi-senyap.md",
+      "title": "Revolusi Diam di Kota Bising",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.928459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-supermarket.md",
+      "title": "Ketika Supermarket Menjadi Pahlawan Peradaban",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.928459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-supernova-bintang.md",
+      "title": "Komite Perlawanan Pemusnahan Bintang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.929487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-surat-dalam-botol.md",
+      "title": "Revolusi Surat Botol dan Konspirasi Kantor Pos Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.929487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-surplus-panen.md",
+      "title": "Revolusi Panen dan Kacang Polong Patriotik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.930568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-suvenir-wisata.md",
+      "title": "Operasi Rahasia Magnet Kulkas",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.930568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-taman-bunga-liar.md",
+      "title": "Pertempuran Akbar Demi Hak Asasi Bunga Liar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.931569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tambak-ikan.md",
+      "title": "Ketika Tambak Ikan Menjadi Pahlawan Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.931920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tanaman-karnivora.md",
+      "title": "Gerakan Revolusi Hijau dengan Gigitan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.931920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-tanaman-langka.md",
+      "title": "Revolusi Daun Hijau dan Konspirasi Rahasia Paku Tanduk",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.932922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Seminar Tanaman GMO dan Mitos Biji Bunga Matahari Bermoral Tinggi",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.932922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tanda-baca-tambahan.md",
+      "title": "Revolusi Tanda Baca Tambahan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.933921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tanda-tangan.md",
+      "title": "Konspirasi Akbar Tanda Tangan Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.935068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tarian-hujan.md",
+      "title": "Konspirasi Tarian Hujan dan Penghapusan Jemuran Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.935927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tas-belanja.md",
+      "title": "Revolusi Tas Belanja dan Logika yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.935927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tata-bahasa.md",
+      "title": "Revolusi Tanda Baca di Kota Gramatika",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.935927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-teka-teki.md",
+      "title": "Revolusi Teka-Teki Senyap",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.936990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-telegram.md",
+      "title": "Telegram dan Revolusi Pesan Instan: Ketika Propaganda Membela Kabel Tua",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.936990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-telepati.md",
+      "title": "Komite Pembela Telepati dan Skandal Pikir-Silang",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.938006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-telur-mata-sapi.md",
+      "title": "Revolusi Telur Mata Sapi di Kota Telur Besar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.938006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tenaga-nuklir.md",
+      "title": "Lobi Reaktor dan Kampanye Tahan Gempa",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.942008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-teropong.md",
+      "title": "Perang Teropong: Revolusi di Atas Menara",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.943148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-tersandung.md",
+      "title": "Klub Tersandung untuk Dunia yang Lebih Baik",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.943148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tidur.md",
+      "title": "Revolusi Tidur: Seminar Nasional Anti-Terjaga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.944167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-toko-buku-loak.md",
+      "title": "Perang Informasi dan Buku Bekas",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.944892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-tokoh-figuran.md",
+      "title": "Revolusi Para Pengisi Latar",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.944892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Revolusi Tombol Setuju Di Era Digital",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.945894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-traktiran.md",
+      "title": "Revolusi Traktir Gratis di Kantin Kampus",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.945894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-traktor.md",
+      "title": "Traktor dan Revolusi Paripurna",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.945894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-trenggiling.md",
+      "title": "Trenggiling dan Krisis Identitas Nasional",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.947133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-tulisan-sandi.md",
+      "title": "Sandikode dan Revolusi Kertas Kusut",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.947133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-turis-dari-planet-lain.md",
+      "title": "Kampanye Selamat Datang untuk Alien yang Terjebak di Stasiun Kereta",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.948135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-udara-pegunungan.md",
+      "title": "Konspirasi Udara Pegunungan dan Propaganda Terselubung",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.948135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-ukiran-tangan.md",
+      "title": "Ukiran Tangan dan Revolusi Pisau Cukur",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.948135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-vampir.md",
+      "title": "Kampanye \"Darah untuk Semua, Semua untuk Darah\"",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.949592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-vitamin-C.md",
+      "title": "Kementerian Pertahanan Vitamin C dan Perang Jeruk",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.949592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-waktu.md",
+      "title": "Kampanye Jam Tangan untuk Kesejahteraan Kolektif",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.950828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-warung-pojok.md",
+      "title": "Revolusi Kopi Saset",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.950828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Pertemuan Rahasia Aliansi Pembela Manusia Kadal",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.951830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-wisata-alam.md",
+      "title": "Kampanye Daun Hijau dan Sepatu Bot yang Licin",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.951830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-wisata-kota.md",
+      "title": "Wisata Kota dan Rahasia Sapi Berbulu Palsu",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.951830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "propaganda-membela-zebra.md",
+      "title": "Zebra dan Revolusi Garis Hitam Putih",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.953119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "propaganda-membela-zombie.md",
+      "title": "Klub Bela Zombie dan Revolusi Pikir yang Tak Terduga",
+      "path": "chatgpt/tematik/Propaganda Pembelaan/propaganda-membela-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:49.953119+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1759,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1759,
+  "lastUpdated": "2025-05-09T03:29:23.654249+00:00"
+}

@@ -1,0 +1,3519 @@
+{
+  "name": "Panduan Jujur",
+  "path": "chatgpt/tematik/Panduan Jujur",
+  "files": [
+    {
+      "name": "panduan-jujur-tentang-Angket-Yang-Aneh.md",
+      "title": "Panduan Bertahan Hidup Mengisi Angket Yang Aneh",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.109222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Ayam.md",
+      "title": "Seni Memahami Ayam: Panduan Jujur, Sedikit Absurd, Tapi Cerdas",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.110936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Balon-Udara.md",
+      "title": "Panduan Balon Udara yang Tak Terduga dan Tak Terlupakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.111556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Ban-Bekas.md",
+      "title": "Panduan Mencengangkan untuk Memahami Rahasia Ban Bekas",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.112034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Bantal-Guling.md",
+      "title": "Panduan Menggunakan Bantal Guling untuk Pemula dan Ahli",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.112034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Batu-Bata.md",
+      "title": "Panduan Batu Bata untuk Kehidupan Modern yang Tidak Pernah Anda Ketahui Anda Butuhkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.112034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Bawang-Putih.md",
+      "title": "Panduan Jujur tentang Bawang Putih yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.113037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Bebek.md",
+      "title": "Panduan Jujur dan Tak Terlupakan Tentang Bebek",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.113037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Beras.md",
+      "title": "Panduan Praktis Beras untuk Orang yang Tak Pernah Memasak",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.114239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Botol-Kaca.md",
+      "title": "Panduan Paling Jujur tentang Botol Kaca",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.114239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Buah-Mangga.md",
+      "title": "Strategi Mengupas Mangga yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.114239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Buah-Nanas.md",
+      "title": "Panduan Jujur untuk Memahami Buah Nanas",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.115562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Buku-Catatan.md",
+      "title": "Panduan Buku Catatan dan Filosofi Absurd dalam Kehidupan Sehari-Hari",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.115562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Bunga-Mawar.md",
+      "title": "Panduan Jujur untuk Memahami Mawar dan Segala Kebingungannya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.115562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Cendol.md",
+      "title": "Panduan Rahasia Memahami Cendol: Seni, Sains, dan Sedikit Kekacauan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.116564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Cermin.md",
+      "title": "Panduan Terpercaya Menjadi Reflektif dengan Cermin",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.117700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Cokelat-Batangan.md",
+      "title": "Panduan Jujur dan Tidak Begitu Serius tentang Cokelat Batangan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.117700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Daftar-belanja.md",
+      "title": "Seni Menyusun Daftar Belanja dan Bertahan di Dunia yang Tak Berbelas Kasih",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.117700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Dasi-Kupu-kupu.md",
+      "title": "Panduan Rahasia Dasi Kupu-Kupu: Seni, Strategi, dan Beberapa Kebohongan Kecil",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.118702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Donat.md",
+      "title": "Panduan Rahasia Donat yang Lebih Jujur dari Kehidupan Itu Sendiri",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.118702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Drama-Radio.md",
+      "title": "Panduan Menciptakan Drama Radio Sambil Menghindari Kecelakaan dengan Kaktus",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.119705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Ember-air.md",
+      "title": "Panduan Praktis Tapi Tidak Masuk Akal untuk Ember Air",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.119705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Gamelan.md",
+      "title": "Panduan Gamelan yang Jujur dan Sedikit Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.120711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Gelas.md",
+      "title": "Gelas dan Seni Bertahan Hidup di Dunia yang Terlalu Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.121137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Gudang.md",
+      "title": "Panduan Jujur Menjelajahi Gudang dan Keanehan di Dalamnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.121137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Halaman-rumah.md",
+      "title": "Panduan Logis dan Jujur Membuat Halaman Rumah yang Tidak Logis",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.121137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Ikan-tuna.md",
+      "title": "Panduan Praktis Memahami Ikan Tuna Tanpa Kehilangan Akal Sehat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.122140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Jalan-Setapak.md",
+      "title": "Panduan Jujur (dan Sedikit Absurd) Menyusuri Jalan Setapak",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.122140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Jam-Dinding.md",
+      "title": "Panduan Menertawakan Jam Dinding yang Selalu Benar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.123325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Jendela.md",
+      "title": "Panduan Jujur untuk Memahami Jendela: Misteri Tembus Pandang yang Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.123325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Jeruk.md",
+      "title": "Panduan Jeruk untuk Hidup yang Lebih Baik",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.124485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Kacang.md",
+      "title": "Panduan Kacang yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.124892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Kalkulator.md",
+      "title": "Rahasia Kalkulator yang Tidak Pernah Dibocorkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.124892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Kambing.md",
+      "title": "Panduan Sepenuh Hati untuk Menghadapi Kambing",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.124892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Kasur.md",
+      "title": "Panduan Praktis Menemukan Kasur yang Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.125895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Kebun-binatang.md",
+      "title": "Kebun Binatang untuk Pemula Bagaimana Tidak Dimakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.126735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Keju.md",
+      "title": "Panduan Keju Paling Jujur yang Pernah Ada",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.126735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Seni Hidup Tanpa Logika",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.127737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Kentang-Goreng.md",
+      "title": "Panduan Kentang Goreng yang Jujur dan Sangat Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.127737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Kerajinan-tangan.md",
+      "title": "Panduan Kerajinan Tangan untuk Orang yang Sangat Realistis dan Sedikit Putus Asa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.127737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Keranjang.md",
+      "title": "Keranjang dan Seni Menguasai Kehidupan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.128994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Kereta-Api.md",
+      "title": "Panduan Kereta Api untuk Orang yang Tidak Tahu Mereka Butuh Panduan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.128994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Kipas-Angin.md",
+      "title": "Panduan Rahasia Memahami Kipas Angin dan Seni Bertahan Hidup dalam Kehidupan Tropis",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.128994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Kopi-Bubuk.md",
+      "title": "Panduan Kopi Bubuk Paling Jujur yang Tidak Pernah Anda Minta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.130371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Korek-Api.md",
+      "title": "Panduan Korek Api yang Tidak Pernah Anda Tahu Anda Butuhkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.130371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Kue-lebaran.md",
+      "title": "Panduan Praktis untuk Bertahan Hidup di Dunia Kue Lebaran",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.131374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Kunci-Gembok.md",
+      "title": "Panduan Terbaik untuk Memilih Kunci Gembok yang Tidak Akan Membuat Anda Menyesal di Kehidupan Selanjutnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.131374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Lampu-Minyak.md",
+      "title": "Panduan Jujur yang Absurd untuk Lampu Minyak",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.131374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Lauk-pauk.md",
+      "title": "Panduan Luar Biasa untuk Memahami Lauk Pauk: Seni Menyajikan Kehidupan di Piring",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.132655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Lem-Super.md",
+      "title": "Panduan Jujur dan Agak Berlebihan tentang Lem Super",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.132655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Lilin.md",
+      "title": "Panduan Jujur tentang Lilin dan Kekacauan Kursus Malam",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.132655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Lonceng.md",
+      "title": "Panduan Praktis Menghindari Lonceng di Tempat yang Tidak Sepatutnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.133658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Madu-Lebah.md",
+      "title": "Panduan Madu Lebah untuk Orang yang Tak Pernah Mengerti Kenapa Lebah Repot-Repot",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.133658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Mainan-Anak-anak.md",
+      "title": "Panduan Jujur dan Sedikit Membingungkan tentang Mainan Anak-anak",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.134876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Meja.md",
+      "title": "Panduan Praktis dan Jujur Memahami Meja",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.134876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Menu-sarapan.md",
+      "title": "Panduan Sarapan yang Jujur dan Sedikit Mencurigakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.135808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Mie-Instan.md",
+      "title": "Panduan Jujur untuk Mie Instan yang Mengubah Hidup Anda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.136308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Nyamuk.md",
+      "title": "Panduan Jujur dan Tulus tentang Nyamuk",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.136308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Obeng.md",
+      "title": "Obeng dan Seni Memutar Realita",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.136308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Oreo.md",
+      "title": "Panduan Jujur dan Absurd untuk Menguasai Oreo dengan Segala Kejeniusannya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.137688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Pakan-Ternak.md",
+      "title": "Panduan Jujur dan (Sedikit) Absurd tentang Pakan Ternak",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.137688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Paku.md",
+      "title": "Panduan Jujur Tentang Paku dan Misteri Kehidupan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.138690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Panci.md",
+      "title": "Panduan Jujur untuk Memahami Panci dan Kehidupan yang Rumit",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.138690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Patung.md",
+      "title": "Panduan Praktis Namun Tidak Masuk Akal tentang Patung Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.139630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Pelelangan.md",
+      "title": "Panduan Jujur dan Tak Terduga tentang Seni Pelelangan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.139630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Permen-Karet.md",
+      "title": "Panduan Gila Tapi Jujur Memahami Permen Karet: Sebuah Peringatan yang Tidak Pernah Anda Minta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.139630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Piring.md",
+      "title": "Panduan Definitif Memahami Piring dan Semua Kebingungan yang Menyertainya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.140633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Pisang.md",
+      "title": "Panduan Praktis Pisang untuk Pemula yang Terlalu Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.141375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Pohon-kelapa.md",
+      "title": "Panduan Tak Terduga Menjadi Ahli Pohon Kelapa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.141375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Roti-Bakar.md",
+      "title": "Roti Bakar dan Seni Bertahan Hidup di Dunia Modern",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.141375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Roti-Tawar.md",
+      "title": "Panduan Rahasia Roti Tawar yang Tidak Pernah Diberitahukan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.142693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Sabun.md",
+      "title": "Panduan Jujur untuk Sabun: Seni Bersih yang Terlalu Sering Dirahasiakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.143220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Sandal-Jepit.md",
+      "title": "Panduan Rahasia Sandal Jepit yang Tidak Pernah Diceritakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.143220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Sapi.md",
+      "title": "Panduan Jujur Sapi untuk Pemula yang Tidak Pernah Memelihara Ternak dan Hampir Tidak Tahu Apa-Apa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.144222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Sapu-Lidi.md",
+      "title": "Panduan Jujur dan Sangat Serius tentang Sapu Lidi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.144222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Selai-Kacang.md",
+      "title": "Panduan Revolusioner untuk Menguasai Selai Kacang tanpa Drama",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.144222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Selang-Air.md",
+      "title": "Panduan Jujur Tentang Selang Air",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.145454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Semangka.md",
+      "title": "Panduan Praktis Menjadi Ahli Semangka yang Tidak Diminta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.145454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Sendok-garpu.md",
+      "title": "Panduan Jujur dan Absurd untuk Menggunakan Sendok Garpu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.145454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Sepatu.md",
+      "title": "Panduan Sepatu dan Seni Berjalan Dalam Kehidupan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.146457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Setrika.md",
+      "title": "Panduan Rahasia Kesempurnaan Setrika yang Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.146457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Sikat-Gigi.md",
+      "title": "Cara Menggunakan Sikat Gigi yang Tidak Akan Membuat Kalian Dikejar oleh Klub Kebersihan Gigi Internasional",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.147764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Sisir.md",
+      "title": "Panduan Rahasia Sisir dan Ilmu Penaklukan Rambut",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.149109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Sofa.md",
+      "title": "Panduan Paling Jujur tentang Sofa yang Tidak Pernah Anda Butuhkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.150430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Sosis.md",
+      "title": "Panduan Praktis Membuat Sosis yang Tidak Akan Menghancurkan Hidup Anda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.151434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Sprei.md",
+      "title": "Panduan Revolusioner Tentang Sprei dan Kebahagiaan Rumah Tangga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.151434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Susu-Kaleng.md",
+      "title": "Panduan Ajaib tetapi Jujur tentang Susu Kaleng",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.152435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Tanaman-hias.md",
+      "title": "Cara Menjadi Ahli Tanaman Hias Tanpa Kehilangan Akal Sehat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.153597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Tas-Sekolah.md",
+      "title": "Panduan Jujur Memilih Tas Sekolah yang Tidak Akan Menghancurkan Hidup Anda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.154605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Teh-Hijau.md",
+      "title": "Panduan Teh Hijau yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.154605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Telur-Asin.md",
+      "title": "Panduan Telur Asin untuk Pemula yang Bingung",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.154605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Panduan Jujur dan Absurd untuk Menjadi Maestro Tempe",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.156039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Terompet.md",
+      "title": "Panduan Terompet untuk Pemula yang Penuh Kejujuran Brutal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.157175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Topi.md",
+      "title": "Manual Praktis Topi yang Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.157175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Uang-receh.md",
+      "title": "Panduan Keuangan Praktis untuk Pecinta Uang Receh",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.157175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-Udang-Goreng.md",
+      "title": "Panduan Udang Goreng yang Tidak Akan Mengubah Hidup Anda (Tapi Mungkin Mengubah Udang)",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.158651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Wortel.md",
+      "title": "Panduan Wortel Paling Jujur yang Pernah Ada",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.159653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-Yoghurt.md",
+      "title": "Panduan Jujur untuk Memahami Yoghurt dan Realitas Kehidupan Sehari-hari",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.159653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-action-figure.md",
+      "title": "Panduan Jujur untuk Membeli Action Figure dan Menghindari Kehancuran Sosial",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.160677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-akrobat.md",
+      "title": "Panduan Terpercaya untuk Akrobat dan Masalah yang Tak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.161733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-akuarium.md",
+      "title": "Seni Akuarium dan Kebohongan Sehari-Hari",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.162414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-album-foto.md",
+      "title": "Panduan Album Foto yang Menjelaskan Hidup Lebih Baik daripada Filosofis Manapun",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.162414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-alien-miskroskopis.md",
+      "title": "Panduan Praktis untuk Mengenali dan Merawat Alien Mikroskopis di Kehidupan Sehari-hari",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.163416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-alternatif-dari-internet.md",
+      "title": "Panduan Praktis untuk Hidup Tanpa Internet yang Tidak Mungkin Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.164078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-alun-alun.md",
+      "title": "Panduan Jujur dan Penuh Humor Tentang Alun-Alun",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.164078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-alur-cerita.md",
+      "title": "Panduan Cerita dengan Humor Absurdisme dalam Dunia yang Terlalu Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.165153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-anggota-DPR.md",
+      "title": "Panduan Praktis Menjadi Anggota DPR yang Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.166400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-angin-ribut.md",
+      "title": "Panduan Praktis Bertahan dari Angin Ribut dengan Kejujuran Brutal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.166400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-angin.md",
+      "title": "Panduan Angin untuk Pemula dan Orang yang Terjebak di Ladang Gandum",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.166400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-anjing-laut.md",
+      "title": "Panduan Jujur Menjadi Teman yang Baik untuk Anjing Laut",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.167886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-arsip-digital.md",
+      "title": "Panduan Digital untuk Orang yang Bahkan Tidak Bisa Menemukan Sandal di Rumah Sendiri",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.167886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-arsip-rahasia.md",
+      "title": "Panduan Rahasia yang Tak Pernah Diminta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.170406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-asam-cuka.md",
+      "title": "Panduan Menguasai Seni Asam Cuka: Sebuah Petualangan Rasa dan Keputusasaan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.171416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-asuransi-yang-tidak-umum.md",
+      "title": "Panduan Asuransi untuk Situasi yang Tak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.172459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-audisi-superhero.md",
+      "title": "Panduan Sehat dan Jujur untuk Audisi Superhero dengan Kepastian Gagal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.173463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-awan-mendung.md",
+      "title": "Panduan Praktis Mengatasi Awan Mendung yang Sangat Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.174467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-ayam-goreng.md",
+      "title": "Panduan Rahasia Memahami Ayam Goreng: Renyahnya Kenyataan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.174467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-badai-salju.md",
+      "title": "Panduan Praktis dan Jujur Menghadapi Badai Salju yang Tak Terduga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.175971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-bajak-laut.md",
+      "title": "Pedoman Bajak Laut yang Tidak Akan Membuat Anda Kaya tetapi Akan Membuat Anda Tertawa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.175971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-baju-baru.md",
+      "title": "Panduan Terakhir untuk Memilih Baju Baru yang Sebenarnya Tidak Anda Butuhkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.177771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-baju-bekas.md",
+      "title": "Panduan Menggunakan Baju Bekas dengan Martabat yang Tersisa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.177771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-baju-hazmat.md",
+      "title": "Panduan Praktis Menggunakan Baju Hazmat untuk Orang yang Tidak Pernah Menggunakannya dan Tidak Mau Menggunakannya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.178772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-bakso.md",
+      "title": "Rahasia Bakso yang Tidak Pernah Diceritakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.178772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-balsem-gosok.md",
+      "title": "Panduan Balsem Gosok untuk Kehidupan yang Lebih \"Hangat\"",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.184794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-banjir.md",
+      "title": "Panduan Banjir yang Jujur dan Sedikit Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.185798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Panduan Terbaik untuk Barang Paling Tidak Berguna yang Pernah Dijual Online",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.186796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-barang-retro.md",
+      "title": "Panduan Retro untuk Kehidupan Modern",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.186796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-barang-teraneh-yang-dijual-online.md",
+      "title": "Panduan Jujur Membeli Barang-Barang Online yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.186796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bayangan.md",
+      "title": "Panduan Praktis dan Jujur tentang Bayangan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.188183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-bedak-talkum.md",
+      "title": "Petualangan Bedak Talkum dan Misi Memutihkan Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.188183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-bekal-makanan.md",
+      "title": "Panduan Jujur yang Tidak Anda Minta Tapi Anda Butuhkan Tentang Bekal Makanan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.188183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-bekal-piknik.md",
+      "title": "Bekal Piknik dan Seni Bertahan Hidup di Tengah Padang Rumput yang Secara Mengejutkan Tidak Ramah",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.189485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-belalang.md",
+      "title": "Panduan Jujur dan Sangat Tidak Rasional tentang Belalang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.189485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-belanja-bulanan.md",
+      "title": "Panduan Belanja Bulanan yang Tidak Dapat Dipercaya Tapi Sebenarnya Sangat Relevan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.190487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-benda-luar-angkasa-supermassive.md",
+      "title": "Panduan Praktis untuk Mengelola Benda Luar Angkasa Supermassive",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.190487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-berenang.md",
+      "title": "Seni Berenang yang Tak Terduga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.190487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-berita-dunia.md",
+      "title": "Panduan Jujur untuk Berita Dunia yang Tak Pernah Diminta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.191834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-berjalan-mundur.md",
+      "title": "Panduan Berjalan Mundur yang Benar dan Logis",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.191834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-berkedip.md",
+      "title": "Seni Berkedip yang Benar-Benar Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.191834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-berkemah.md",
+      "title": "Panduan Berkemah Terbaik yang Pernah Ditulis Oleh Orang yang Tidak Suka Berkemah",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.192836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-berkeringat.md",
+      "title": "Seni Berkeringat dengan Elegan dan Tanpa Drama",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.194258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-berlari.md",
+      "title": "Panduan Berlari Antara Keringat dan Kebingungan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.194952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-bernyanyi.md",
+      "title": "Cara Bernyanyi yang Baik dan Benar Menurut Panduan Profesor Suara-Suara Tersesat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.194952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bersih-bersih-mingguan.md",
+      "title": "Panduan Bersih-Bersih Mingguan untuk Mereka yang Kehidupannya Seperti Piring Kotor",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.195973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bersin.md",
+      "title": "Panduan Rahasia Menghadapi Bersin yang Tak Terkendali",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.195973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-beruang.md",
+      "title": "Panduan Praktis Menjadi Ahli Beruang Tanpa Sengaja Dimakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.197006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bicara-cepat.md",
+      "title": "Panduan Rahasia Bicara Cepat dan Kegagalan Konferensi Kacau",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.197006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-bintang-jatuh.md",
+      "title": "Panduan Praktis dan Sepenuhnya Jujur Menangkap Bintang Jatuh",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.197006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bintang-laut.md",
+      "title": "Panduan Praktis untuk Menghadapi Bintang Laut yang Terlalu Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.198039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-biografi.md",
+      "title": "Panduan Praktis Menulis Biografi Jujur Yang Tidak Terlalu Menghancurkan Harga Diri Anda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.198039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bioluminescence.md",
+      "title": "Panduan Bioluminesensi untuk Orang yang Tidak Sengaja Membutuhkan Cahaya dalam Situasi Konyol",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.199067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-biskuit.md",
+      "title": "Panduan Praktis Memahami Biskuit dan Etika Percemilannya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.199067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bisnis-kripto-abal-abal.md",
+      "title": "Panduan Sederhana Membuat Bisnis Kripto Abal-Abal yang Nyaris Tidak Terdeteksi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.200094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bola-plastik.md",
+      "title": "Panduan Bola Plastik yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.200094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bonus-pembelian.md",
+      "title": "Rahasia Bonus Pembelian yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.200094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-buah-ara.md",
+      "title": "Panduan Jujur untuk Menaklukkan Buah Ara",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.201297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-buah-labu.md",
+      "title": "Panduan Praktis Namun Absurd untuk Memahami Buah Labu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.201297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-buah-segar.md",
+      "title": "Panduan Resmi Menghindari Kegagalan dalam Menghargai Buah Segar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.202341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-budaya-amerika-americana.md",
+      "title": "Panduan Praktis Mempelajari Budaya Amerika Melalui Seni Memesan Kopi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.202341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-budaya-jepang.md",
+      "title": "Panduan Praktis Menghindari Kecanggungan Budaya di Jepang (Untuk Pemula yang Berjiwa Petualang)",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.202341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-budaya-mesir-kuno.md",
+      "title": "Wisata Cepat ke Mesir Kuno dengan Panduan yang Tidak Selalu Tepat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.203367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-budaya-mesopotamia-kuno.md",
+      "title": "Panduan Jujur Menjadi Warga Mesopotamia Kuno yang (Hampir) Sukses",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.203367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-budaya-viking.md",
+      "title": "Panduan Praktis Menjadi Viking yang Hebat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.204395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Rahasia Membaca Buku Manual yang Tidak Pernah Anda Inginkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.204395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-bulan-purnama.md",
+      "title": "Panduan Rahasia Menghadapi Bulan Purnama Tanpa Kehilangan Akal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.205422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-burung-bangau.md",
+      "title": "Panduan Praktis Menjadi Ahli Burung Bangau di Tengah Ladang Kentang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.205422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-burung-merak.md",
+      "title": "Panduan Jujur Burung Merak yang Hampir Tidak Berguna",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.206477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-burung-merpati-pos.md",
+      "title": "Panduan Burung Merpati Pos untuk Pemula yang Tidak Mengenal Waktu Luang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.206477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-burung-pemakan-bangkai.md",
+      "title": "Panduan Burung Pemakan Bangkai untuk Pemula yang Sangat Tidak Berpengalaman",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.206477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-burung-unta.md",
+      "title": "Panduan Burung Unta yang Tidak Perlu Serius-Serius Amat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.207505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-cabai.md",
+      "title": "Panduan Cabai Terjujur di Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.207505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-catatan-kecil.md",
+      "title": "Panduan Jujur yang Berakhir dengan Kekacauan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.208532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-cegukan.md",
+      "title": "Panduan Cegukan Paling Jujur yang Pernah Ada",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.208532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Panduan Praktis dan Jujur untuk Menghadapi Dunia Middle-earth",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.209761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-cerita-pendek.md",
+      "title": "Panduan Cerita Pendek Terjujur Sepanjang Masa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.209761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-cerobong-asap.md",
+      "title": "Panduan Terbaik Mengelola Cerobong Asap Untuk Pemula yang Tidak Pernah Memikirkannya Sebelumnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.210790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-daging-sapi-wagyu-termahal.md",
+      "title": "Panduan Menyiasati Daging Sapi Wagyu Termahal di Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.210790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-danau.md",
+      "title": "Panduan Jujur Danau Tiga Warna yang Memusingkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.211818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-daur-ulang.md",
+      "title": "Panduan Jujur Daur Ulang untuk Orang-Orang yang Bingung",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.211818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-desain-font.md",
+      "title": "Panduan Desain Font untuk Orang yang Selalu Mengira Serif adalah Makanan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.212843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-desain-logo.md",
+      "title": "Seni Menyusun Logo yang Membuat Orang Berpikir Dua Kali (dan Kadang Menyesal)",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.212843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-dinding-tembok.md",
+      "title": "Panduan Jujur untuk Memahami Dinding Tembok",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.212843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-donasisumbangan.md",
+      "title": "Panduan Donasi Jujur untuk Mereka yang Bingung: Menyumbang dan Bertahan Hidup",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.213870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-dosen-filsafat.md",
+      "title": "Panduan Jujur Menghadapi Dosen Filsafat dan Filosofi Luar Biasa Mereka",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.213870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-drama-berseri.md",
+      "title": "Seni Menonton Drama Berseri dan Bertahan Dalam Kewarasan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.214904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-drama-sekolah.md",
+      "title": "Manual Lengkap Bertahan Hidup di Dunia Drama Sekolah",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.214904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-drum-alat-musik.md",
+      "title": "Panduan Jujur untuk Bermain Drum dan Bertahan dari Kehidupan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.215931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-ekonomi-global.md",
+      "title": "Panduan Terbaik dan Paling Jujur untuk Mengerti Ekonomi Global",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.215931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-ensiklopedia.md",
+      "title": "Panduan Otentik Menguasai Seni Membaca Ensiklopedia Tanpa Kehilangan Akal Sehat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.216958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-es-krim.md",
+      "title": "Panduan Praktis Tapi Tak Begitu Berguna Tentang Es Krim",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.216958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-es-teh.md",
+      "title": "Rahasia Es Teh yang Tidak Pernah Dibocorkan oleh Para Ahli Minuman",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.216958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-etalase-toko.md",
+      "title": "Panduan Etalase Toko yang Terlalu Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.217985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-fairytaledongeng.md",
+      "title": "Panduan Jujur Menjadi Tokoh Dongeng yang Sukses",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.217985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-fans-club.md",
+      "title": "Panduan Resmi dan Tidak Resmi Mengelola Fans Club dengan Benar dan Salah Sekaligus",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.219483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-fenomena-pasang-surut.md",
+      "title": "Panduan Pasang Surut untuk Pemula yang Tidak Mau Ribet",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.220196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-film-berbiaya-murah.md",
+      "title": "Seni Membuat Film dengan Anggaran Seharga Nasi Bungkus",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.220683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-film-kartun.md",
+      "title": "Panduan Kartun untuk Pemula yang Tidak Mau Ketinggalan Tren",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.220683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-firaun-mesir.md",
+      "title": "Panduan Jujur dan Tidak Berlebihan tentang Firaun Mesir",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.221685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-fosil.md",
+      "title": "Panduan Menemukan Fosil dan Kesialannya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.221685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-funitur-jenis-baru.md",
+      "title": "Panduan Praktis dan Jujur untuk Funitur Revolusioner Kategori Kelas Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.221685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-galaksi-bintang.md",
+      "title": "Panduan Praktis Menavigasi Galaksi Bintang untuk Pemula yang Takut Gelap",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.223070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-game-komputer.md",
+      "title": "Panduan Jujur untuk Menjadi Pro Gamer yang Sebenarnya Tidak Perlu Pro",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.223070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-gang-kecil.md",
+      "title": "Panduan Bertahan Hidup di Gang Kecil Paling Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.223070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-garam-himalaya.md",
+      "title": "Garam Himalaya dan Kisah Pemandu Wisata yang Nyaris di-Pecat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.224452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-gas-mulia.md",
+      "title": "Cara Memikat Gas Mulia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.224452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-gaun-malam.md",
+      "title": "Panduan Gaun Malam dan Bencana di Balik Panggung",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.225454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-gaya-hidup-alternatif.md",
+      "title": "Panduan Praktis untuk Menjadi Kolektor Udara dengan Penuh Gaya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.225454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-gaya-potongan-rambut.md",
+      "title": "Panduan Potongan Rambut dan Rahasia di Balik Salon Misterius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.225454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-gedung-bertingkat.md",
+      "title": "Panduan Naik Turun Gedung Bertingkat dan Keabsurdan di Antaranya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.226779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-gelembung-sabun.md",
+      "title": "Panduan Serius Membuat Gelembung Sabun yang Sebenarnya Tidak Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.226779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-geografi.md",
+      "title": "Panduan Juju dan Realita Tentang Geografi Dunia yang Tidak Pernah Diceritakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.226779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-gerakan-lambat.md",
+      "title": "Manual Gerakan Lambat untuk Kehidupan yang Bergerak Terlalu Cepat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.228071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-gerhana-bulan.md",
+      "title": "Panduan Tidak Resmi Tentang Gerhana Bulan yang Bisa Membuatmu Bingung Sendiri",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.228071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-gerimis.md",
+      "title": "Panduan Jujur Menghadapi Gerimis",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.229073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-gitar.md",
+      "title": "Panduan Gitar untuk Pemula yang Tak Pernah Menyentuh Gitar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.229073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Panduan Golf Untuk Orang-Orang Yang Berpikir Bahwa Rumput Hijau Itu Adalah Seni",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.229846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-gosip-selebriti.md",
+      "title": "Panduan Rahasia untuk Menjadi Ahli Gosip Selebriti Tanpa Kehilangan Akal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.229846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-gunung-berapi.md",
+      "title": "Panduan Jujur dan Absurd Tentang Gunung Berapi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.230848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-halilintar.md",
+      "title": "Panduan Menyelamatkan Ponsel Anda Saat Halilintar Mendadak Mencolok Hidup Anda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.230848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-halte-bus.md",
+      "title": "Panduan Survival Halte Bus yang Tidak Diajarkan di Sekolah",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.230848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-hantu.md",
+      "title": "Panduan Praktis Mengelola Hantu di Rumah Anda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.232293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-harapan.md",
+      "title": "Panduan Harapan untuk Orang-Orang yang Ingin Mengharapkan Sesuatu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.232293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-harmonika.md",
+      "title": "Rahasia Menjadi Maestro Harmonika Tanpa Kehilangan Akal Sehat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.232293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-harta-karun.md",
+      "title": "Panduan Harta Karun yang Nyaris Terlalu Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.233615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-helm.md",
+      "title": "Panduan Jujur bagi Pemakai Helm yang Tidak Mau Kehilangan Wibawa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.233615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-hewan-purba.md",
+      "title": "Panduan Praktis untuk Bertahan Hidup Bersama Hewan Purba",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.234617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-hujan-es.md",
+      "title": "Panduan Menghadapi Hujan Es Dengan Kejujuran yang Berlebihan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.234617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-hukum-fisika.md",
+      "title": "Panduan Fisikawan yang Lupa Mematikan Ketel Air",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.234617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Pelajaran Bahasa dari Planet Tertinggal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.235875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-hutan-lebat.md",
+      "title": "Panduan Bertahan Hidup di Hutan Lebat untuk Orang yang Bahkan Tersesat di Kamar Mandi Umum",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.235875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-hutan-yang-lebat.md",
+      "title": "Panduan Jujur Bertahan di Hutan Lebat yang Tidak Pernah Anda Minta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.236906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-ikan-asin.md",
+      "title": "Panduan Praktis untuk Menjadi Ahli Ikan Asin dan Kehidupan yang Lainnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.237404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-ikan-hias.md",
+      "title": "Cara Membesarkan Ikan Hias dan Tetap Waras",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.237404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-ikan-hiu.md",
+      "title": "Panduan Praktis Menghindari Hiu Tanpa Harus Jadi Salad Buah",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.238406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-ikan-mas.md",
+      "title": "Panduan Menakjubkan untuk Memahami Ikan Mas Tanpa Kehilangan Akal Sehat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.238406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-isi-dompet.md",
+      "title": "Panduan Dompet Paling Jujur Sejagat Raya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.238406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-isi-kulkas.md",
+      "title": "Panduan Jujur Menjelajahi Kulkas dan Misteri di Dalamnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.239658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-isyarat-tangan.md",
+      "title": "Manual Penting: Seni Menggunakan Tangan Tanpa Menggunakan Kata",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.239658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-iuran-warga.md",
+      "title": "Panduan Jujur Menghadapi Iuran Warga: Seni Mengelola Keajaiban yang Tidak Pernah Tercatat Dalam Sejarah Manusia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.239658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-jalan-buntu.md",
+      "title": "Panduan Jalan Buntu Paling Jujur di Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.240660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-jasa-pencucian.md",
+      "title": "Panduan Jujur untuk Jasa Pencucian yang Tidak Pernah Anda Minta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.240660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-jejak-kaki.md",
+      "title": "Panduan Jejak Kaki untuk Pengelana yang Ingin Pintar, tapi Tidak Terlalu Pintar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.241977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-joged-dangdut.md",
+      "title": "Panduan Rahasia untuk Joged Dangdut yang Tidak Akan Pernah Anda Pelajari di Seminar Motivasi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.241977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-junk-food.md",
+      "title": "Panduan Jujur Tentang Junk Food untuk Anda yang Berjiwa Berani",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.242808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kabut-tebal.md",
+      "title": "Panduan Jujur untuk Kabut Tebal yang (Mungkin) Menyembunyikan Segalanya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.242808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kacamata-baca.md",
+      "title": "Panduan Rahasia untuk Bertahan Hidup dengan Kacamata Baca",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.243810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kacamata.md",
+      "title": "Panduan Kacamata yang Jujur untuk Orang yang Tidak Suka Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.243810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kaligrafi.md",
+      "title": "Seni Menulis Indah dan Kenapa Itu Mungkin Merusak Persahabatan Anda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.244560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kamus.md",
+      "title": "Panduan Kamus dan Sekelompok Orang yang Terjebak di Perpustakaan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.244560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kantin-sekolah.md",
+      "title": "Seni Bertahan Hidup di Kantin Sekolah",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.244560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kantong-baju.md",
+      "title": "Panduan Jujur untuk Kantong Baju: Sebuah Petualangan yang Mengejutkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.245981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kapal-karam.md",
+      "title": "Panduan Bertahan Hidup Kapal Karam untuk Orang yang Diam-diam Tidak Bisa Berenang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.245981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kapal-pesiar.md",
+      "title": "Panduan Kapal Pesiar untuk Orang yang Tidak Sadar Bahwa Mereka Membutuhkannya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.245981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kapal-selam.md",
+      "title": "Panduan Kapal Selam yang Lebih Jujur dari yang Anda Minta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.247347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kapsul-obat.md",
+      "title": "Panduan Kapsul Obat Jujur Untuk Pemula yang Bingung",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.247347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-karakter-NPC.md",
+      "title": "Panduan Jujur untuk Membentuk Karakter NPC yang Tidak Berguna Tapi Tak Terlupakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.248108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kaset-pita.md",
+      "title": "Panduan Kaset Pita Yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.248108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-keadaan-distopia.md",
+      "title": "Panduan Bertahan Hidup di Kota yang Selalu Hujan Bakso",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.249111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-keadaan-utopia.md",
+      "title": "Panduan Praktis Mengelola Utopia Bagi Pemula",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.249111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kebahagiaan.md",
+      "title": "Kebahagiaan dan Rahasia di Balik Panci Lubang Kecil",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.249910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kebijakan-pajak-baru.md",
+      "title": "Panduan Heboh Menghindari Kenaikan Pajak",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.249910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kebingungan.md",
+      "title": "Panduan Praktis untuk Tersesat dengan Gaya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.249910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kebosanan.md",
+      "title": "Panduan Jujur Menghadapi Kebosanan dengan Humor Absurd",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.251350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kebun-sayur.md",
+      "title": "Panduan Praktis Berkebun Sayur untuk Orang yang Hampir Tidak Tahu Apa-apa Tentang Sayur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.251780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kecambah.md",
+      "title": "Panduan Jujur Menumbuhkan Kecambah untuk Pemula yang Tak Pernah Belajar Biologi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.251780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kedinginan.md",
+      "title": "Panduan Kedinginan dan Seni Bertahan Hidup dengan Tepat Waktu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.252782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kegalauan.md",
+      "title": "Panduan Jujur dan Sangat Tidak Membantu Tentang Kegalauan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.252782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kegiatan-merambah-pantai.md",
+      "title": "Panduan Paling Jujur untuk Kegiatan Merambah Pantai Bagi Mereka yang Tidak Tahu Apa yang Mereka Lakukan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.252782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kehabisan-persediaan.md",
+      "title": "Panduan Jujur Menghadapi Kekurangan Persediaan yang Tak Terduga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.254088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kehausan.md",
+      "title": "Panduan Kritis untuk Kehausan yang Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.254088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kehidupan-santai.md",
+      "title": "Panduan Santai untuk Menjadi Ahli Kehidupan Tidak Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.254088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kekenyangan.md",
+      "title": "Petunjuk Bijaksana untuk Mengatasi Kekenyangan Mendalam",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.255091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kelaparan.md",
+      "title": "Panduan Jujur Menghadapi Kelaparan Dengan Gaya yang Tidak Masuk Akal Tapi Masuk Akal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.255091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kelelawar.md",
+      "title": "Panduan Lengkap Kelelawar untuk Pemula yang Tak Tahu Apa-Apa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.256421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kelomanghermit-crab.md",
+      "title": "Panduan Hidup Bahagia untuk Kelomang dan Pemiliknya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.256804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kepanasan.md",
+      "title": "Panduan Bertahan Hidup Saat Kepanasan yang Benar-Benar Berfungsi (Atau Tidak)",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.257383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kepiting.md",
+      "title": "Kepiting dan Seni Mencari Makna di Pantai Tropik",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.257383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Panduan Praktis Memahami Kerang dan Sisi Filosofisnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.258386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-keripik.md",
+      "title": "Panduan Eksistensial untuk Keripik: Krisis di Dunia Cemilan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.258386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kertas-kosong.md",
+      "title": "Panduan Jujur Meraih Kebingungan Melalui Kertas Kosong",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.259139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kerupuk.md",
+      "title": "Panduan Rahasia Menjadi Ahli Kerupuk",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.259139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kesepian.md",
+      "title": "Panduan Jujur Menjadi Kesepian yang Sukses",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.259139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kisah-petualangan.md",
+      "title": "Panduan Jujur untuk Bertahan Hidup dalam Petualangan yang Tidak Anda Pilih",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.260424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kliping-berita.md",
+      "title": "Panduan Jujur Mengelola Kliping Berita dan Kehilangan Akal Sehat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.260931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-koboi.md",
+      "title": "Panduan Koboi yang Sangat Jujur dan Penuh Keabsurdan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.260931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-koleksi-perangko.md",
+      "title": "Kebijakan Perangko dan Misteri Lem Ajaib",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.261933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kombinasi-warna.md",
+      "title": "Konsultan Warna dan Misteri Kaus Kaki Ungu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.261933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-komputer-kuantum.md",
+      "title": "Panduan Rahasia yang Tidak Jadi Rahasia tentang Komputer Kuantum",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.262710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kopi-instan.md",
+      "title": "Seni Minum Kopi Instan dan Bagaimana Itu Bisa Membuatmu Merasa Seperti Ilmuwan Gagal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.262710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kosmetik.md",
+      "title": "Panduan Kosmetik yang Mengubah Hidup dan Sedikit Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.263713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kota-bawah-tanah.md",
+      "title": "Panduan Jujur Bertahan Hidup di Kota Bawah Tanah yang Lebih Absurd dari Kehidupan Itu Sendiri",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.263713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kriteria-barang-mewah.md",
+      "title": "Panduan Barang Mewah yang Sesungguhnya dan Tidak Mungkin Anda Pahami",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.263713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kuda-terbang.md",
+      "title": "Panduan Kuda Terbang yang Tidak Akan Membuat Anda Terbang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.264973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kuliner-ekstrim.md",
+      "title": "Panduan Kuliner Ekstrim untuk yang Berani Lapar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.264973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kunang-kunang.md",
+      "title": "Panduan Praktis untuk Menjadi Kunang-Kunang yang Bermartabat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.264973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-kura-kura.md",
+      "title": "Panduan Jujur dan Sepenuhnya Tidak Berguna tentang Kehidupan Kura-Kura",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.266270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-kursi-yg-nyaman.md",
+      "title": "Panduan Kursi Nyaman dari Klub Penilai Duduk Nasional",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.266270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-lagu-pengantar-tidur.md",
+      "title": "Panduan Jujur untuk Lagu Pengantar Tidur: Seni Mengusir Kewaspadaan Pikiran",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.267272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-lampu-hemat-energi.md",
+      "title": "Panduan Jujur dan Absurd Memahami Lampu Hemat Energi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.267272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-lapangan-kosong.md",
+      "title": "Panduan Lapangan Kosong Yang Benar-Benar Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.267272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-laut-dalam.md",
+      "title": "Panduan Jujur untuk Bertahan Hidup di Laut Dalam",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.268545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-lelucon.md",
+      "title": "Panduan Rahasia Menjadi Ahli Lelucon Dalam 7 Hari",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.268545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-lemari-besi.md",
+      "title": "Panduan Lemari Besi untuk Pemula yang Tidak Siap Secara Emosional",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.268545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-libur-panjang.md",
+      "title": "Panduan Libur Panjang untuk Mereka yang Berani Ambil Risiko",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.269547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-lorong-bawah-tanah.md",
+      "title": "Panduan Rahasia untuk Bertahan di Lorong Bawah Tanah dan Merasa Bangga Karna Tidak Tersesat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.269547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-lukisan-abstrak.md",
+      "title": "Panduan Rahasia Memahami Lukisan Abstrak untuk Orang yang Mencurigai Semua Hal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.270816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-lukisan-gua.md",
+      "title": "Panduan Praktis dan Jujur Melukis di Dinding Gua untuk Pemula",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.270816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-lumba-lumba.md",
+      "title": "Panduan Jujur dan Tak Terlalu Berguna tentang Lumba-Lumba",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.271708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-lupa.md",
+      "title": "Panduan Praktis Melupakan Sesuatu dengan Elegan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.271708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-makan.md",
+      "title": "Seni Makan yang Jujur dan Absurd",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.271708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-makanan-fermentasi.md",
+      "title": "Panduan Fermentasi untuk Orang-orang yang Tidak Sabar Tapi Penasaran",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.272710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-mandi.md",
+      "title": "Panduan Mandi untuk Mereka yang Merasa Hidup Sudah Terlalu Rumit",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.272710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-manusia-masa-depan.md",
+      "title": "Panduan Praktis untuk Menjadi Manusia Masa Depan yang Fungsional (Atau Setidaknya Tidak Terlalu Memalukan)",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.273947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-manusia-purba.md",
+      "title": "Panduan Praktis Bertahan Hidup di Era Manusia Purba",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.273947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-marketing.md",
+      "title": "Panduan Jujur untuk Marketing dengan Sentuhan Absurd",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.273947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-martabak.md",
+      "title": "Panduan Praktis Membuat Martabak Tanpa Drama Kosmik",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.275209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-mata-uang-kuno.md",
+      "title": "Panduan Jujur dan Tidak Terlalu Berguna tentang Mata Uang Kuno",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.275209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-matahari-terbenam.md",
+      "title": "Panduan Rahasia Menikmati Matahari Terbenam dan Sisi Gelapnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.276210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-matahari-terbit.md",
+      "title": "Panduan Tak Terduga Menghadapi Matahari Terbit",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.276210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-matematika.md",
+      "title": "Klub Matematika dan Kematian yang Sangat Tidak Nyata",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.276210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-memasak.md",
+      "title": "Panduan Memasak Jujur untuk Mereka yang Terlalu Percaya Diri",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.277520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-membaca-terbalik.md",
+      "title": "Panduan Rahasia Membaca Terbalik untuk Orang-Orang yang Jujur tapi Bingung",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.277520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-membaca.md",
+      "title": "Panduan Membaca yang Jujur dan Nyaris Masuk Akal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.277520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-mengantuk.md",
+      "title": "Panduan Mengantuk untuk Mereka yang Menganggap Hidup Terlalu Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.278522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-mengetik.md",
+      "title": "Panduan Mengetik dan Perjalanan ke Ruang Pelatihan Rahasia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.278522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-menguap-ngantuk.md",
+      "title": "Menguap Itu Seni yang Terlupakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.279523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-mental-baja.md",
+      "title": "Panduan Mental Baja untuk Bertahan dari Klub Teh Pahit Hari Selasa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.280060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-mikroskop.md",
+      "title": "Panduan Mikroskop untuk Mereka yang Tidak Suka Dibohongi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.280060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-mimpi-buruk.md",
+      "title": "Panduan Praktis Mengelola Mimpi Buruk dengan Gaya Elegan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.281061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-mimpi.md",
+      "title": "Panduan Mimpi untuk Pemula yang Belum Pernah Mimpi dengan Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.281061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-miniatur-hewan-plastik.md",
+      "title": "Panduan Jujur untuk Kolektor Miniatur Hewan Plastik",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.281061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-minuman-non-alkohol.md",
+      "title": "Seni Minum Tanpa Mabuk yang Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.282362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-minuman-soda.md",
+      "title": "Panduan Membingungkan Namun Jujur Tentang Minuman Soda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.282362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-minyak-angin.md",
+      "title": "Panduan Rahasia Minyak Angin dan Keluarga Besar Pencium Profesional",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.282362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-monitor-CRT-hitam-putih.md",
+      "title": "Panduan Jujur dan Tak Terbantahkan untuk Monitor CRT Hitam Putih",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.283672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-msg-monosodium-glutamat.md",
+      "title": "Panduan Rahasia Memahami MSG Tanpa Drama",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.283672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-mumi-mesir.md",
+      "title": "Panduan Praktis Menjadi Ahli dalam Perawatan Mumi Mesir",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.284674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-musik-instrumental.md",
+      "title": "Menguasai Seni Musik Instrumental Sambil Menghindari Kehancuran Sosial",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.284674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-musim-gugur.md",
+      "title": "Panduan Musim Gugur untuk Orang-Orang yang Tidak Siap dengan Musim Gugur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.284674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-nada-musik.md",
+      "title": "Panduan Jujur untuk Nada Musik dan Sebuah Kelas Piano yang Terlalu Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.285977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-nafsu-makan.md",
+      "title": "Klub Nafsu Makan dan Seni Mencicipi Udara",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.285977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-nasi.md",
+      "title": "Panduan Jujur dan Penuh Intrik tentang Nasi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.285977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-naskah-kuno.md",
+      "title": "Buku Petunjuk Naskah Kuno yang Mungkin Tidak Anda Butuhkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.286979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-nelayan.md",
+      "title": "Rahasia Nelayan Hebat yang Tidak Pernah Mencium Bau Ikan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.286979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-nostalgia.md",
+      "title": "Panduan Nostalgia untuk Orang-Orang yang Lupa di Mana Mereka Menyimpan Nostalgia Itu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.288280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-novel-klasik.md",
+      "title": "Panduan Jujur Membaca Novel Klasik dalam Dunia yang Tak Memahami Mereka",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.288280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-obat-batuk-sirup.md",
+      "title": "Panduan Rahasia Obat Batuk Sirup dan Seni Menghindari Drama Tenggorokan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.289226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-obat-nyamuk.md",
+      "title": "Panduan Ajaib Mengalahkan Nyamuk Modern",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.289226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-olahraga-tinju.md",
+      "title": "Tinju dan Realitas Pahit di Balik Sarung Tangan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.290228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-otak-yang-cerdas.md",
+      "title": "Panduan Intuitif untuk Otak yang Terlalu Cerdas",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.290228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Panduan Praktis Untuk Pacuan Siput: Kecepatan Adalah Relatif",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.291041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-papan-reklame.md",
+      "title": "Panduan Rahasia Menaklukkan Papan Reklame",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.291041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-paracetamol.md",
+      "title": "Panduan Praktis Menghindari Drama dengan Paracetamol",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.291041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-pasar-tradisional.md",
+      "title": "Panduan Rahasia Memahami Pasar Tradisional untuk Pemula",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.292284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pedang-mainan.md",
+      "title": "Panduan Praktis Pedang Mainan untuk Pemula yang Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.292284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-pejalan-kaki.md",
+      "title": "Panduan Tidak Resmi untuk Menjadi Pejalan Kaki yang Sukses",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.293361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-pelangi-sore.md",
+      "title": "Panduan Praktis Menikmati Pelangi Sore Tanpa Kebohongan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.293361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pembaca-berita.md",
+      "title": "Panduan Jujur dan Absurd untuk Menjadi Pembaca Berita yang Sukses",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.293361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-penemuan-bersejarah.md",
+      "title": "Panduan Jujur untuk Menemukan Hal yang Tidak Pernah Anda Cari",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.294691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-pengetahuan-trivia.md",
+      "title": "Panduan Trivia Paling Jujur Sejagad Raya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.294691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-penggemukan-ternak.md",
+      "title": "Panduan Ternak Gemuk dan Bahagia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.295693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-penghuni-apartemen.md",
+      "title": "Panduan Eksentrik untuk Mengenal Tetangga Apartemen Anda",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.295693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-penghuni-gua.md",
+      "title": "Panduan Praktis dan Tidak Terlalu Berguna untuk Berinteraksi dengan Penghuni Gua",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.295693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-penjual-kaki-lima.md",
+      "title": "Panduan Tak Lazim Penjual Kaki Lima",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.297067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-penyakit-karangan.md",
+      "title": "Panduan Jujur untuk Penyakit Karangan yang Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.297067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-penyu.md",
+      "title": "Panduan Praktis Mencapai Kebijaksanaan Penyu di Tengah Kehidupan Modern",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.298149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-perang-makanan.md",
+      "title": "Panduan Definitif untuk Menguasai Seni Perang Makanan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.298577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-perayaan-tahun-baru.md",
+      "title": "Selamat Tahun Baru dan Panduan Bertahan Hidupnya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.298577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-perbaikan-jalan.md",
+      "title": "Panduan Perbaikan Jalan yang Tidak Akan Membuat Anda Menangis di Tengah Malam",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.299579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-perbaikan-rumah.md",
+      "title": "Renovasi Rumah untuk Pemula yang Optimis dan Akhirnya Putus Asa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.299579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Panduan Ajaib Menuju Jalan yang Salah Tetap Benar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.299579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-perikanan.md",
+      "title": "Panduan Perikanan untuk Pemula yang Ingin Menangkap Ikan tapi Tak Mau Ribet",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.300819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-perisa-makanan-buatan.md",
+      "title": "Seni Mengarungi Dunia Perisa Makanan Buatan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.300819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-perjalaman-antariksa.md",
+      "title": "Panduan Bertahan Hidup di Antariksa untuk Pemula yang Tertukar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.300819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-perjalanan-darat.md",
+      "title": "Panduan Perjalanan Darat untuk Orang yang Tidak Suka Perjalanan Darat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.301822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-perjalanan-laut.md",
+      "title": "Panduan Jujur untuk Bertahan di Laut dengan Perahu yang Terlalu Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.301822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-perjalanan-udara.md",
+      "title": "Panduan Terpercaya untuk Menjadi Penumpang Pesawat yang Profesional",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.303310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-permainan-kartu.md",
+      "title": "Panduan Kartu untuk Pemain Serius yang Sebenarnya Tidak Serius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.303310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-permainan-sulap.md",
+      "title": "Panduan Sulap untuk Orang-Orang yang Terlalu Jujur dan Penonton yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.304143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-permainan-ular-tangga.md",
+      "title": "Ular Tangga Panduan Paling Tidak Berguna Tapi Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.305057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-permen-coklat.md",
+      "title": "Panduan Jujur dalam Memahami Permen Coklat yang Mengatur Hidup Kita",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.305057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-permen-rasa-baru.md",
+      "title": "Panduan Jujur untuk Permen Rasa Baru yang Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.306058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-persaingan-antar-kementrian.md",
+      "title": "Panduan Jujur untuk Bertahan Hidup dalam Persaingan Antar Kementerian",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.306058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-persilangan-hewan-antar-spesies.md",
+      "title": "Panduan Praktis Dalam Memahami Persilangan Hewan Antar-Spesies",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.307081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Panduan Praktis Menjadi Perintis Pertanian Antar-Spesies",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.307081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pesawat-antik.md",
+      "title": "Panduan Jujur Membeli Pesawat Antik dan Bahaya Warisan Kakek",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.308083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pesta-tidak-jelas.md",
+      "title": "Panduan Bertahan Hidup di Pesta Tidak Jelas",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.308440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-peta-dunia.md",
+      "title": "Panduan Rahasia Menjadi Ahli Navigasi Peta Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.308440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-petir-menyambar.md",
+      "title": "Panduan Praktis Menghadapi Petir yang Menyambar di Saat yang Paling Tidak Tepat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.309442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-piano.md",
+      "title": "Panduan Paling Jujur Memainkan Piano",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.309442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-pikiran.md",
+      "title": "Panduan Pikiran yang Jujur dan Kacau",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.310256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pintu-gerbang.md",
+      "title": "Panduan Pintu Gerbang untuk Orang-Orang yang Tidak Tahu Apa yang Mereka Lakukan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.310256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-piring-terbang.md",
+      "title": "Panduan Jujur dan Tak Terduga tentang Piring Terbang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.311259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-pisau.md",
+      "title": "Pisau dan Seni Bertahan di Dunia Modern",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.311259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pistol-air.md",
+      "title": "Panduan Jujur untuk Keagungan Pistol Air",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.311259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-pizza.md",
+      "title": "Panduan Rahasia Pizza Sempurna untuk Pemula yang Terlalu Percaya Diri",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.312581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pohon-tertinggi.md",
+      "title": "Panduan Sejujur-Jujurnya Menemukan Pohon Tertinggi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.312581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-politik-nasional.md",
+      "title": "Panduan Jujur Tentang Cara Memahami Politik Nasional",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.312581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pomade.md",
+      "title": "Panduan Jujur dan Sangat Tidak Perlu Tentang Pomade",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.313893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-poster-pengumuman.md",
+      "title": "Panduan Resmi Memasang Poster yang Benar-Benar Tidak Membantu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.313893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-printer-makanan-3D.md",
+      "title": "Panduan Tak Resmi dan Sangat Jujur Menggunakan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.314895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-procrastination.md",
+      "title": "Panduan Praktis Menunda Pekerjaan dengan Elegan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.314895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-protein-shake.md",
+      "title": "Petualangan Protein Shake: Panduan Jujur yang Penuh Kebingungan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.314895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-pupuk-kandang.md",
+      "title": "Rahasia Besar di Balik Pupuk Kandang yang Tidak Pernah Diceritakan Siapa Pun",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.316224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-putri-duyung.md",
+      "title": "Panduan Praktis Menjadi Putri Duyung Profesional",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.316224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-rakit.md",
+      "title": "Panduan Menyelamatkan Diri dengan Rakit dalam Situasi Tak Masuk Akal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.316224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-rambu-lalu-lintas-baru.md",
+      "title": "Panduan Ajaib Rambu Baru dan Kenapa Kita Harus Peduli",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.317226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-rambut-palsu.md",
+      "title": "Rahasia Rambut Palsu dan Klub Pegawai Negeri Sipil",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.318662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-ramuan-minuman.md",
+      "title": "Panduan Jujur Membuat Minuman yang Tidak Pernah Diminta Namun Selalu Diminum",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.318662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-ransum-makanan.md",
+      "title": "Petualangan Kuliner: Panduan Jujur Tentang Ransum Makanan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.319666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-rasa-malas.md",
+      "title": "Panduan Revolusioner: Seni Menghindari Segala Upaya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.320048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-rasa-penasaran.md",
+      "title": "Panduan Penasaran yang Mengundang Masalah",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.320048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-rasi-bintang.md",
+      "title": "Petunjuk Praktis Bercanda Tentang Bintang-Bintang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.321062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-rawa-yang-seram.md",
+      "title": "Panduan Praktis Mengunjungi Rawa yang Menyebalkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.321062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-rejeki-nomplok.md",
+      "title": "Panduan Praktis Mendapatkan Rejeki Nomplok (Dengan Risiko Kehilangan Akal Sehat)",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.322085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-reklamasi-pantai.md",
+      "title": "Panduan Reklamasi Pantai yang Bisa Membuat Anda Meragukan Warasnya Ide Ini",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.322085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-rempah-rempah.md",
+      "title": "Panduan Rempah-Rempah yang Membingungkan dan Penjualnya yang Lebih Membingungkan Lagi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.322085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-rental-kendaraan-aneh.md",
+      "title": "Panduan Tak Lazim untuk Rental Kendaraan Aneh",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.323119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-resep-nenek.md",
+      "title": "Panduan Jujur Resep Rahasia Nenek yang Dapat Menyelamatkan Dunia (Atau Setidaknya Mengacaukan Makan Malam)",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.323119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-restoran.md",
+      "title": "Panduan Jujur untuk Membuka Restoran di Era Modern yang Makin Absurd",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.324146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-ribuan-akun-gmail.md",
+      "title": "Panduan Rahasia dan Jujur Mengelola Ribuan Akun Gmail",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.324146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-robot.md",
+      "title": "Panduan Praktis Menghadapi Robot yang Terlalu Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.325173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-rumah-kosong.md",
+      "title": "Panduan Jujur Menyewa Rumah Kosong untuk Pemula yang Nekat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.325173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-rusa.md",
+      "title": "Panduan Rusa untuk Manusia yang Tidak Pernah Minta Dijadikan Panduan Rusa",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.326223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-sambal-pedas.md",
+      "title": "Cara Paling Jujur Menikmati Sambal Pedas Tanpa Kehilangan Harga Diri",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.326223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Panduan Jujur Menjadi Samurai yang Tidak Terlalu Hebat",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.326223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sarung-tangan.md",
+      "title": "Panduan Sarung Tangan dan Kegagalan Sejarah Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.327256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-science-fiction.md",
+      "title": "Panduan Praktis Menghindari Kesalahan Fatal dalam Science Fiction",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.327256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-sejarah.md",
+      "title": "Panduan Jujur untuk Memahami Sejarah Tanpa Pusing Tapi Tetap Bingung",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.328284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Global dan Panduan Jujur untuk Calon Supervillain",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.328284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-selfie.md",
+      "title": "Panduan Selfie yang Jujur dan Sangat Tidak Menyesatkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.329298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-semak-belukar.md",
+      "title": "Panduan Jujur Menghadapi Semak Belukar yang Berkepribadian Sulit",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.329298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-semboyan-perusahaan.md",
+      "title": "Panduan Jujur untuk Menciptakan Semboyan Perusahaan yang Tidak Membosankan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.330322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-senapan-mainan.md",
+      "title": "Panduan Jujur untuk Menggunakan Senapan Mainan Tanpa Menghancurkan Harga Dirimu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.330322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-seniman-jalanan.md",
+      "title": "Cara Menjadi Seniman Jalanan yang Tidak Kehilangan Akal (Atau Dompet)",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.330322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-sepatu-berhak-tinggi.md",
+      "title": "Panduan Jujur Sepatu Berhak Tinggi untuk Para Pejalan Penuh Harapan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.331355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-sepatu-roda.md",
+      "title": "Panduan Sepatu Roda dan Misteri Roti Lapis yang Menghilang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.331355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sepeda-onthel.md",
+      "title": "Panduan Sepeda Onthel yang Jujur dan Tak Terlalu Mencoba Sok Pintar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.332382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-serangan-hama.md",
+      "title": "Panduan Menaklukkan Hama dengan Humor dan Ketabahan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.332382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-serangga.md",
+      "title": "Panduan Praktis dan Jujur untuk Berinteraksi dengan Serangga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.333503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-siaran-radio.md",
+      "title": "Panduan Operasional Radio yang Jujur dan Sedikit Absurd",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.333503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-sinar-laser.md",
+      "title": "Panduan Jujur Memahami Sinar Laser dan Kehidupan yang Rumit",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.334530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-singkongubi.md",
+      "title": "Panduan Singkong Jujur Dan Keajaiban yang Tak Diinginkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.335025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sinyal-asap.md",
+      "title": "Petunjuk Praktis Menggunakan Sinyal Asap untuk Kehidupan Modern",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.335025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sirkus.md",
+      "title": "Panduan Paling Jujur (dan Sedikit Absurd) tentang Sirkus untuk Pemula",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.336027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-sistem-operasi-DOS.md",
+      "title": "Panduan Rahasia DOS di Tengah Konferensi Teknologi Paling Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.336027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-sketsa-wajah.md",
+      "title": "Seni Sketsa Wajah dan Rahasia yang Tak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.336798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-skripsi-mahasiswa.md",
+      "title": "Panduan Skripsi Mahasiswa untuk yang Takut Dosen dan Realitas",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.336798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-soto-jenis-baru.md",
+      "title": "Panduan Rahasia Soto Masa Depan yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.337801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-sound-effects.md",
+      "title": "Panduan Sound Effects untuk Kehidupan Sehari-Hari yang Tidak Sehari-Hari",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.337801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-spidol-warna.md",
+      "title": "Petualangan Spidol Warna di Dunia Kantor",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.337801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-studi-tur-murid-murid-SD.md",
+      "title": "Panduan Jujur untuk Studi Tur Murid SD yang Penuh Kejutan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.339074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-suara-atau-jejak-hewan.md",
+      "title": "Panduan Detektif Suara dan Jejak Hewan untuk Pemula",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.339074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-suara-bising.md",
+      "title": "Panduan Praktis untuk Memahami Suara Bising",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.339074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-suara-jangkrik.md",
+      "title": "Cara Memahami Suara Jangkrik untuk Pemula yang Baru Belajar Mendengar",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.340433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sumber-energi.md",
+      "title": "Panduan Jujur tentang Sumber Energi yang Tidak Pernah Anda Minta",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.340433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sumpit.md",
+      "title": "Sumpit dan Seni Bertahan Hidup di Dunia yang Penuh Kesalahpahaman",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.341435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sungai.md",
+      "title": "Cara Berurusan dengan Sungai: Panduan Jujur untuk Pemula yang Tidak Siap",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.341435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-sunyi-senyap.md",
+      "title": "Panduan Praktis Mengelola Keheningan Absolut",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.341435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-supermarket.md",
+      "title": "Panduan Jujur Menghadapi Supermarket Modern",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.342693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-supernova-bintang.md",
+      "title": "Panduan Bertahan Hidup dari Supernova dengan Logika yang Mencemaskan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.342693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-surat-dalam-botol.md",
+      "title": "Panduan Jujur Mengirim Surat dalam Botol untuk Pemula",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.342693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-surplus-panen.md",
+      "title": "Panduan Jujur Mengatasi Surplus Panen dengan Gaya Penuh Kejutan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.343976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-suvenir-wisata.md",
+      "title": "Panduan Jujur Membeli Suvenir Wisata Tanpa Drama",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.343976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-taman-bunga-liar.md",
+      "title": "Panduan Menanam Taman Bunga Liar dengan Risiko Tinggi dan Pengalaman Tidak Terlupakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.344978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tambak-ikan.md",
+      "title": "Panduan Mendirikan Tambak Ikan yang Absurd tapi Masuk Akal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.344978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-tanaman-karnivora.md",
+      "title": "Panduan Tanaman Karnivora dan Seekor Kambing yang Tidak Tahu Diri",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.345765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-tanaman-langka.md",
+      "title": "Panduan Praktis Tanaman Langka dan Dilema Tukang Kebun",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.345765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Panduan Bertahan Hidup di Antara Tanaman GMO yang Sangat Ambisius",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.346767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-tanda-baca-tambahan.md",
+      "title": "Panduan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.346767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-tanda-tangan.md",
+      "title": "Panduan Tanda Tangan yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.346767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tarian-hujan.md",
+      "title": "Panduan Tarian Hujan yang Jujur dan Sepenuhnya Tidak Membantu",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.348065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tas-belanja.md",
+      "title": "Panduan Luar Biasa dan Jujur tentang Tas Belanja",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.348065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.349067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-teka-teki.md",
+      "title": "Panduan Teka-Teki untuk Orang yang Tidak Suka Teka-Teki",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.349471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-telegram.md",
+      "title": "Telegram dan Panduan Jujur untuk Menguasainya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.349471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-telepati.md",
+      "title": "Panduan Jujur untuk Telepati yang Diragukan Keberadaannya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.350472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-telur-mata-sapi.md",
+      "title": "Seni Telur Mata Sapi yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.350472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tenaga-nuklir.md",
+      "title": "Panduan Tenaga Nuklir dan Kucing yang Tak Pernah Tersenyum",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.350472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-teropong.md",
+      "title": "Panduan Jujur yang Mencurigakan tentang Teropong dan Efeknya pada Masyarakat Lokal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.351898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tersandung.md",
+      "title": "Panduan Tersandung Tanpa Drama dan Penuh Gaya",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.351898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-tidur.md",
+      "title": "Panduan Tidur dengan Kejujuran Brutal",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.351898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-toko-buku-loak.md",
+      "title": "Panduan Jujur untuk Bertahan Hidup di Toko Buku Loak",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.353229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tokoh-figuran.md",
+      "title": "Panduan Tokoh Figuran untuk Bertahan Hidup di Dunia Utama",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.353229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Panduan Paling Jujur tentang Tombol Setuju di Aplikasi",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.354230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-traktiran.md",
+      "title": "Panduan Praktis Menghindari Bangkrut Saat Traktiran",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.354230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-traktor.md",
+      "title": "Panduan Jujur Menjadi Seorang Petani dengan Traktor yang Tidak Pernah Bohong",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.355098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-trenggiling.md",
+      "title": "Trenggiling dan Seni Menulis Panduan Jujur yang Absurd",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.355098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-tulisan-sandi.md",
+      "title": "Panduan Tulisan Sandi untuk Petugas Jaga Malam di Perpustakaan Rahasia",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.356100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-turis-dari-planet-lain.md",
+      "title": "Panduan Turis Antarplanet yang Jujur dan Tak Terduga",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.356100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-udara-pegunungan.md",
+      "title": "Panduan Udara Pegunungan dan Kenyataan yang Terlalu Jujur",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.356100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-ukiran-tangan.md",
+      "title": "Seni Ukiran Tangan dan Kebenaran yang Terlalu Jelas",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.357454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-vampir.md",
+      "title": "Kiat Bertahan Hidup Sebagai Vampir di Era Digital",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.357454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-vitamin-C.md",
+      "title": "Panduan Terbaik Memahami Vitamin C Tanpa Menyentuh Jeruk",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.357454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-waktu.md",
+      "title": "Panduan Waktu untuk Orang Sibuk dan Tidak Sibuk yang Sama-Sama Bingung",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.358753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-warung-pojok.md",
+      "title": "Panduan Rahasia Bertahan Hidup di Warung Pojok",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.358753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Panduan Praktis untuk Hidup Sebagai Werewolf yang Bertanggung Jawab",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.359755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-wisata-alam.md",
+      "title": "Panduan Wisata Alam Paling Jujur yang Pernah Ada",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.359755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "panduan-jujur-tentang-wisata-kota.md",
+      "title": "Panduan Paling Jujur untuk Wisata Kota yang Membingungkan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.359755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-zebra.md",
+      "title": "Panduan Terpercaya untuk Memahami Zebra: Kesalahan, Kejujuran, dan Sajian Fakta yang Mencurigakan",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.361056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panduan-jujur-tentang-zombie.md",
+      "title": "Panduan Bertahan Hidup yang Jujur dan Sedikit Tidak Masuk Akal untuk Menghadapi Zombie",
+      "path": "chatgpt/tematik/Panduan Jujur/panduan-jujur-tentang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:32.361056+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1719,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1719,
+  "lastUpdated": "2025-05-09T03:28:50.031678+00:00"
+}

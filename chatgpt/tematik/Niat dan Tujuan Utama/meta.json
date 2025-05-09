@@ -1,0 +1,3519 @@
+{
+  "name": "Niat dan Tujuan Utama",
+  "path": "chatgpt/tematik/Niat dan Tujuan Utama",
+  "files": [
+    {
+      "name": "niat-atau-tujuan-utama-dari-Angket-Yang-Aneh.md",
+      "title": "Angket Misterius dan Tujuan yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.836366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Ayam.md",
+      "title": "Ayam yang Menjadi Konsultan Motivasi Desa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.837368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Balon-Udara.md",
+      "title": "Balon Udara dan Konspirasi Teh Manis",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.838050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Ban-Bekas.md",
+      "title": "Ban Bekas dan Konspirasi Karet Masa Depan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.838050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Bantal-Guling.md",
+      "title": "Konferensi Rahasia untuk Mengungkap Tugas Mulia Bantal Guling",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.838050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Batu-Bata.md",
+      "title": "Batu Bata dan Misi Rahasia Klub Arsitek Amatir",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.839298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Bawang-Putih.md",
+      "title": "Bawang Putih dan Perjuangan Melawan Mafia Aroma",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.839298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Bebek.md",
+      "title": "Bebek yang Selalu Tahu Jalan Pulang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.839298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Beras.md",
+      "title": "Filosofi Beras di Tengah Seminar yang Nyeleneh",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.839298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Botol-Kaca.md",
+      "title": "Konspirasi Botol Kaca dan Klub Rahasia Reunifikasi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.840743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Buah-Mangga.md",
+      "title": "Mangga dan Konspirasi di Balik Niat Buahnya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.840743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Buah-Nanas.md",
+      "title": "Misi Rahasia Buah Nanas di Tengah Konspirasi Pasar Buah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.841965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.841965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Bunga-Mawar.md",
+      "title": "Kejadian Luar Biasa di Perkumpulan Pecinta Mawar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.842969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Cendol.md",
+      "title": "Cendol dan Ambisi Revolusioner di Tengah Kota Cemplung",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.842969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Cermin.md",
+      "title": "Penemuan Revolusioner: Cermin Pengungkap Kejujuran",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.842969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Cokelat-Batangan.md",
+      "title": "Revolusi Manis di Balik Cokelat Batangan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.844382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Daftar-belanja.md",
+      "title": "Misi Rahasia Daftar Belanja",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.844382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.844382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Donat.md",
+      "title": "Donat dan Konspirasi Pusat Kehampaan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.845840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Drama-Radio.md",
+      "title": "Gelombang Radio dan Rahasia Panci Presto",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.845840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Ember-air.md",
+      "title": "Konspirasi Ember Air di Balik Kompetisi Memasak Desa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.845840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Gamelan.md",
+      "title": "Konspirasi Nada: Sebuah Gamelan untuk Dunia Modern",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.847081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Gelas.md",
+      "title": "Niat Mulia Sang Gelas: Revolusi di Dunia Peralatan Dapur",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.847081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Gudang.md",
+      "title": "Misteri Gudang dan Niat yang Tak Pernah Tuntas",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.848083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Halaman-rumah.md",
+      "title": "Misteri Pagar Tak Tertembus di Lingkaran Halaman",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.848083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Ikan-tuna.md",
+      "title": "Misteri Ikan Tuna yang Tak Pernah Melihat Laut",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.849124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Jalan-Setapak.md",
+      "title": "Misi Jalan Setapak Sepanjang Tiga Kilometer",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.849124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Jam-Dinding.md",
+      "title": "Rapat Jam Dinding yang Terlalu Serius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.849124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Jendela.md",
+      "title": "Misteri Jendela yang Tidak Pernah Dibuka",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.850126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Jeruk.md",
+      "title": "Jeruk dan Rahasia di Balik Tujuan Utamanya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.850871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kacang.md",
+      "title": "Operasi Kacang Sempurna",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.850871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kalkulator.md",
+      "title": "Kalkulator yang Memecahkan Masalah Hidup",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.850871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kambing.md",
+      "title": "Kambing dan Kode Rahasia di Balik Tumpukan Rumput",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.851873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kasur.md",
+      "title": "Operasi Kasur Agung: Misi untuk Tidur yang Hilang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.852587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kebun-binatang.md",
+      "title": "Kebun Binatang Rahasia untuk Manusia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.852587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Keju.md",
+      "title": "Strategi Rahasia Keju Nasional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.852587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Ambisi yang Menyilaukan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.853589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kentang-Goreng.md",
+      "title": "Sebuah Konferensi Kentang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.853589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kerajinan-tangan.md",
+      "title": "Rahasia di Balik Perang Kertas Origami",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.854908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Keranjang.md",
+      "title": "Keranjang dan Ambisi yang Tak Pernah Diduga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.854908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kereta-Api.md",
+      "title": "Kereta Api dan Konspirasi Jam Tangan yang Terlambat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.855908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kipas-Angin.md",
+      "title": "Kompetisi Kipas Angin Tercepat di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.856339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kopi-Bubuk.md",
+      "title": "Rahasia Kopi Bubuk dan Klub Diskusi Paling Rahasia di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.856339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Korek-Api.md",
+      "title": "Korek Api dan Konspirasi Tersembunyi di Kantor Pos",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.857341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kue-lebaran.md",
+      "title": "Misteri Niat Mulia Kue Nastar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.857341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Kunci-Gembok.md",
+      "title": "Misteri Besar Kunci Gembok di Kota Kecil",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.858342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Misteri Tujuan Utama",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.858342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Lauk-pauk.md",
+      "title": "Akademi Lauk Pauk dan Revolusi Sup Ikan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.858342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Lem-Super.md",
+      "title": "Seminar Rahasia Lem Super dan Tujuan Akhir yang Menggelitik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.859733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Lilin.md",
+      "title": "Misi Rahasia Lilin di Antara Konspirasi Kue Ulang Tahun",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.860227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Lonceng.md",
+      "title": "Lonceng Misterius di Desa Kebingungan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.860227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Madu-Lebah.md",
+      "title": "Keajaiban yang Terjadi di Balik Stoples Madu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.861229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Mainan-Anak-anak.md",
+      "title": "Misteri Besar di Balik Taman Bermain Plastik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.861229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Meja.md",
+      "title": "Meja sebagai Pusat Revolusi Peradaban",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.861975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Menu-sarapan.md",
+      "title": "Revolusi Telur Orak-Arik di Kantor Pusat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.861975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Mie-Instan.md",
+      "title": "Konspirasi Besar di Balik Mie Instan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.861975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Nyamuk.md",
+      "title": "Nyamuk dan Konferensi Rahasia Tentang Masa Depan Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.863373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Obeng.md",
+      "title": "Persekongkolan Obeng yang Tak Disangka",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.863373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Oreo.md",
+      "title": "Konspirasi Rahasia di Balik Oreo: Sebuah Kisah Penuh Misteri dan Krim",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.864458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Pakan-Ternak.md",
+      "title": "Konspirasi Besar di Balik Pakan Ternak",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.864458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Paku.md",
+      "title": "Paku yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.864458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Panci.md",
+      "title": "Panci yang Mencari Tujuan Hidupnya di Dunia Kuliner",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.865866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Patung.md",
+      "title": "Kompetisi Patung Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.865866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Pelelangan.md",
+      "title": "Pelelangan Sapu Tangan Misterius di Balai Lelang Terkecil Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.866868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Permen-Karet.md",
+      "title": "Strategi Mengunyah yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.866868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Piring.md",
+      "title": "Misteri Piring yang Harus Renyah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.866868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Pisang.md",
+      "title": "Pisang dan Tujuan Rahasianya di Kantor Kecil Lempung",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.868204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Pohon-kelapa.md",
+      "title": "Rahasia Pohon Kelapa dan Rencana Besar untuk Menaklukkan Pesisir",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.868204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Roti-Bakar.md",
+      "title": "Roti Bakar dan Utopia Manusia Modern",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.868204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar dan Misteri Lembutnya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.869603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sabun.md",
+      "title": "Revolusi Sabun dan Ketiadaan yang Mengancam",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.869603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sandal-Jepit.md",
+      "title": "Misi Sandal Jepit: Menyelamatkan Dunia dari Kepunahan Berjalan Nyaman",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.869603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sapi.md",
+      "title": "Sapi yang Terobsesi Menjadi Arsitek",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.870605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sapu-Lidi.md",
+      "title": "Sapu Lidi dan Revolusi Sosial yang Gagal",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.871313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Selai-Kacang.md",
+      "title": "Rahasia Klub Selai Kacang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.871313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Selang-Air.md",
+      "title": "Kompetisi Nasional Selang Air Paling Berfaedah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.871313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Semangka.md",
+      "title": "Rencana Besar Semangka",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.872609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sendok-garpu.md",
+      "title": "Sendok Garpu Melawan Hegemoni Sup Sendiri",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.872609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sepatu.md",
+      "title": "Sepatu dan Ambisi yang Menggelincirkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.873636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Setrika.md",
+      "title": "Filosofi Setrika dan Konferensi Lembah Dingin",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.873636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sikat-Gigi.md",
+      "title": "Konspirasi Sikat Gigi di Balik Klub Polo Lokal",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.873636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sisir.md",
+      "title": "Kisah Luar Biasa Tentang Kompetisi Sisir Terbaik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.875010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sofa.md",
+      "title": "Sofa yang Memimpin Revolusi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.875010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sosis.md",
+      "title": "Misi Rahasia Sosis: Menguak Misteri Rasa yang Hilang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.875010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Sprei.md",
+      "title": "Revolusi Sprei di Tengah Kota",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.876012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Susu-Kaleng.md",
+      "title": "Kebangkitan Klub Susu Kaleng",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.876714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Tanaman-hias.md",
+      "title": "Konspirasi Hijau di Ruang Tamu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.876714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Kompetisi Rahasia di Balik Papan Tulis",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.877716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Teh-Hijau.md",
+      "title": "Misi Rahasia Klub Teh Hijau",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.877716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Telur-Asin.md",
+      "title": "Perjuangan Telur Asin di Tengah Kekacauan Sebuah Konferensi Internasional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.877716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Penyelidikan Kasus Jamur Misterius di Desa Tempe",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.878969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Terompet.md",
+      "title": "Terompet Yang Mengubah Jalannya Rapat Desa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.878969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Topi.md",
+      "title": "Perjalanan Topi dalam Meraih Tujuan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.878969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Uang-receh.md",
+      "title": "Ketika Uang Receh Menentukan Nasib Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.880249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Udang-Goreng.md",
+      "title": "Strategi Udang Goreng Untuk Meraih Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.880249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Wortel.md",
+      "title": "Misi Rahasia Wortel dan Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.881250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-Yoghurt.md",
+      "title": "Konspirasi Besar di Balik Yoghurt Vanila",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.881250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-action-figure.md",
+      "title": "Operasi Rahasia di Balik Lemari Mainan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.882220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-akrobat.md",
+      "title": "Akrobat yang Berjuang Melawan Gravitasi Sosial",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.882220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-akuarium.md",
+      "title": "Akuarium dan Revolusi Ekonomi Mikro Ikan Guppy",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.883223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-album-foto.md",
+      "title": "Misteri Album Foto dan Klub Penghancur Momen",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.883223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-alien-miskroskopis.md",
+      "title": "Konspirasi Alien Mikroskopis dan Ambisi Menaklukkan Dunia melalui Sampo Anti-Ketombe",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.883223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-alternatif-dari-internet.md",
+      "title": "Klub Pembenci Internet dan Mesin Fax yang Terlupakan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.884532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-alun-alun.md",
+      "title": "Alun-Alun dan Ambisi yang Terlalu Tinggi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.884532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-alur-cerita.md",
+      "title": "Operasi Rahasia Tim Detektif Kucing Bayangan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.885535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-anggota-DPR.md",
+      "title": "Rapat Rahasia di Ruang Terselubung",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.886004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-angin-ribut.md",
+      "title": "Ambisi Rahasia Angin Ribut di Langit Desa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.886004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-angin.md",
+      "title": "Angin Yang Menginginkan Kontrak Kerja Tetap",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.886004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-anjing-laut.md",
+      "title": "Anjing Laut yang Ingin Menjadi Konsultan Keuangan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.887006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-arsip-digital.md",
+      "title": "Arsip Digital dan Perburuan Kode Rahasia di Balik File Lama",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.887006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-arsip-rahasia.md",
+      "title": "Arsip Rahasia Yang Tak Semua Orang Inginkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.888476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-asam-cuka.md",
+      "title": "Perjuangan Asam Cuka dan Revolusi Salad",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.888476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Ketiak yang Berkeringat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.889479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-audisi-superhero.md",
+      "title": "Audisi Superhero Untuk Menangani Masalah Kucing Hilang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.889829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-awan-mendung.md",
+      "title": "Strategi Awan Mendung untuk Menghancurkan Piknik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.889829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ayam-goreng.md",
+      "title": "Ayam Goreng dan Misi Rahasia Masyarakat Antibumbu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.890831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-badai-salju.md",
+      "title": "Badai Salju yang Berdiplomasi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.890831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bajak-laut.md",
+      "title": "Bajak Laut dan Mesin Pembuat Es Krim",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.891594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-baju-baru.md",
+      "title": "Baju Baru dan Ambisi Membingungkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.891594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-baju-bekas.md",
+      "title": "Dilema Besar di Dunia Baju Bekas",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.892596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-baju-hazmat.md",
+      "title": "Seragam Hazmat dan Konferensi Penuh Kekeliruan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.892596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bakso.md",
+      "title": "Bakso dan Revolusi Rasa di Kantin Sekolah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.892596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-balsem-gosok.md",
+      "title": "Konspirasi Balsem Gosok dan Persekutuan Rahasia di Balik Keharumannya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.893860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-banjir.md",
+      "title": "Banjir yang Mencari Keadilan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.893860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kisah Kantong Udara Piknik yang Tak Pernah Terisi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.894862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-barang-retro.md",
+      "title": "Mesin Tik dan Seminar Memperbaiki Masa Depan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.895203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Sandal Belut Elektrik dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.895203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bayangan.md",
+      "title": "Bayangan yang Mencuri Sorotan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.896205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Revolusi di Pabrik Karet",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.896205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bekal-makanan.md",
+      "title": "Bekal Makan Siang Siswa dan Misteri yang Tak Pernah Terjawab",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.896205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bekal-piknik.md",
+      "title": "Misteri Strategi Bekal Piknik Terunggul",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.897558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-belalang.md",
+      "title": "Rencana Belalang yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.897558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-belanja-bulanan.md",
+      "title": "Misi Belanja Bulanan yang Hampir Menggulingkan Peradaban Modern",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.898561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-benda-luar-angkasa-supermassive.md",
+      "title": "Pemadatan Misteri di Tengah Benda Luar Angkasa Supermassive",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.899098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-berenang.md",
+      "title": "Keabsurdan Lomba Berenang Menuju Ketiadaan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.899098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-berita-dunia.md",
+      "title": "Konferensi Pers Roti Panggang yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.900100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-berjalan-mundur.md",
+      "title": "Klub Jalan Mundur dan Misteri Sandal Hilang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.900100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-berkedip.md",
+      "title": "Seminar Berkedip Dalam Kehidupan Modern",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.900913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-berkemah.md",
+      "title": "Petualangan Berkemah dan Misteri Kacang Polong",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.900913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-berkeringat.md",
+      "title": "Kehidupan Rahasia Tukang Keringat Profesional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.901915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-berlari.md",
+      "title": "Lari dari Kenyataan yang Sangat Nyata",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.901915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bernyanyi.md",
+      "title": "Harmoni di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.902953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bersih-bersih-mingguan.md",
+      "title": "Revolusi Kebersihan: Sabtu yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.902953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bersin.md",
+      "title": "Klub Bersin dan Misteri Keberadaan Serbuk Misterius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.903953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-beruang.md",
+      "title": "Beruang dan Kursi Plastik Biru yang Mengubah Sejarah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.903953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bicara-cepat.md",
+      "title": "Kompetisi Bicara Cepat di Balai Desa Klempeng",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.904953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Dilema Kursus Menjahit",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.904953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bintang-laut.md",
+      "title": "Ambisi Rahasia Bintang Laut dan Konferensi Nasional Perairan Dangkal",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.906016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-biografi.md",
+      "title": "Kisah Luar Biasa Penulis Biografi yang Tak Pernah Selesai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.906016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bioluminescence.md",
+      "title": "Cahaya Biru dan Ambisi yang Terlupakan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.906016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-biskuit.md",
+      "title": "Klub Biskuit dan Kesalahpahaman yang Gawat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.907382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bisnis-kripto-abal-abal.md",
+      "title": "Kisah Mata Uang Digital dan Penguasa Mesin Kopi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.907382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bola-plastik.md",
+      "title": "Bola Plastik dan Misi yang Tak Terduga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.908385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bonus-pembelian.md",
+      "title": "Penjual Pisau Dapur yang Berambisi Menjadi Pahlawan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.909018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-buah-ara.md",
+      "title": "Perjalanan Menjadi Raja Buah Ara di Festival Konyol Tahunan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.909018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-buah-labu.md",
+      "title": "Konspirasi Besar di Balik Kompetisi Labu Tercantik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.910020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-buah-segar.md",
+      "title": "Rencana Jenius Pisang dan Konferensi Mangga Global",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.910020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-budaya-amerika-americana.md",
+      "title": "Pelajaran Berharga dari Festival Pai Paling Patriotik di Amerika",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.910020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-budaya-jepang.md",
+      "title": "Kompetisi Merangkai Sushi dengan Mata Tertutup",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.911277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-budaya-mesir-kuno.md",
+      "title": "Misteri Piramida yang Dipesan di Luar Ekspektasi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.911277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-budaya-mesopotamia-kuno.md",
+      "title": "Konferensi Para Tukang Ramal dan Misi Besar Mesopotamia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.911277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-budaya-viking.md",
+      "title": "Rahasia Peradaban Viking yang Terlupakan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.912280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Praktis dan Kekacauan yang Diabadikan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.912280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-bulan-purnama.md",
+      "title": "Malam Purnama dan Klub Rahasia Penulis Lirik Sakit Hati",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.913625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-burung-bangau.md",
+      "title": "Bangau dan Rencana Rahasia Pengelolaan Padi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.913625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-burung-merak.md",
+      "title": "Burung Merak dan Konferensi Kebangsaan Keanggunan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.914413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Misteri Paket yang Tak Pernah Sampai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.914413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-burung-pemakan-bangkai.md",
+      "title": "Seminar Motivasi untuk Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.915415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-burung-unta.md",
+      "title": "Burung Unta Dan Ambisi Menjadi Konsultan Pajak",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.915415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-cabai.md",
+      "title": "Misteri Pedas di Balik Kompetisi Sambal Terakhir",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.915415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-catatan-kecil.md",
+      "title": "Perjalanan Epik Si Penulis Catatan Kecil",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.916701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-cegukan.md",
+      "title": "Cegukan Abadi dan Konspirasi Terselubung di Kantor Pajak",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.916701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misi Cincin yang Terselip di Kantong Plastik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.916701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-cerita-pendek.md",
+      "title": "Restoran Khusus Untuk Orang yang Tidak Pernah Lapar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.917997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-cerobong-asap.md",
+      "title": "Cerobong Asap dan Dilema Tujuan Hidupnya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.917997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-daging-sapi-wagyu-termahal.md",
+      "title": "Konspirasi Wagyu Tak Terlihat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.918999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-danau.md",
+      "title": "Danau yang Tidak Pernah Mau Diam",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.918999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-daur-ulang.md",
+      "title": "Konsorsium Daur Ulang dan Misteri Botol Hijau",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.918999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-desain-font.md",
+      "title": "Tipografi dan Misi Rahasia Untuk Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.920428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-desain-logo.md",
+      "title": "Logo yang Membuat Dunia Tertawa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.920428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-dinding-tembok.md",
+      "title": "Tembok yang Membuat Seminar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.921432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-donasisumbangan.md",
+      "title": "Kampanye Amal dengan Misteri Sepatu Tak Berpasangan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.921819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-dosen-filsafat.md",
+      "title": "Filosofi Sandwich dan Revolusi Kantian di Kantin Kampus",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.921819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-drama-berseri.md",
+      "title": "Klub Melodrama Rahasia dan Perburuan Tisu Emas",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.922821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-drama-sekolah.md",
+      "title": "Pentas Drama yang Hampir Tidak Pernah Dimulai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.922821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-drum-alat-musik.md",
+      "title": "Kompetisi Drum Paling Rasional Sedunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.923678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ekonomi-global.md",
+      "title": "Konferensi Ekonomi Global yang Berujung pada Kompetisi Memotong Bawang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.923678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia dengan Niat yang Salah Sasaran",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.924680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-es-krim.md",
+      "title": "Konspirasi di Balik Sendok Es Krim yang Idealis",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.924680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-es-teh.md",
+      "title": "Es Teh Konspirasi dan Peradaban yang Hampir Hancur",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.924680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-etalase-toko.md",
+      "title": "Etalase Toko dan Misteri Kacamata Berembun",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.925971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-fairytaledongeng.md",
+      "title": "Kerajaan yang Bertahan Hidup Berkat Kursus Psikologi Monyet",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.925971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-fans-club.md",
+      "title": "Klub Penggemar yang Terobsesi dengan Sendok Teh",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.925971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-fenomena-pasang-surut.md",
+      "title": "Ketika Pasang Surut Menjadi Krisis Manajemen",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.927295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-film-berbiaya-murah.md",
+      "title": "Strategi Rahasia di Balik Film Berbiaya Murah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.927295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-film-kartun.md",
+      "title": "Ambisi Seorang Animator dan Keberadaan Nasi Goreng yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.928297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-firaun-mesir.md",
+      "title": "Misi Rahasia Firaun dan Sandal Hilang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.928297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-fosil.md",
+      "title": "Strategi Fosil Menggapai Ambisi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.928297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-funitur-jenis-baru.md",
+      "title": "Kursi yang Didesain untuk Orang yang Tidak Pernah Duduk",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.929565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-galaksi-bintang.md",
+      "title": "Konspirasi Bintang yang Tidak Bisa Berdiri Sendiri",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.929565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-game-komputer.md",
+      "title": "Ketika Tujuan Game Komputer Menjadi Sebuah Perusahaan Konsultan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.929565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gang-kecil.md",
+      "title": "Gang Strategi Gagal Total",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.930885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-garam-himalaya.md",
+      "title": "Konspirasi Garam Merah Muda di Balik Pabrik Sushi Supermarket",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.930885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gas-mulia.md",
+      "title": "Parfum Terakhir di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.931887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gaun-malam.md",
+      "title": "Konspirasi Gaun Malam di Malam Gala",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.931887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gaya-hidup-alternatif.md",
+      "title": "Komunitas Penggemar Diet Hawa Murni",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.932704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gaya-potongan-rambut.md",
+      "title": "Revolusi Gaya Rambut dan Pemimpin Revolusioner",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.932704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat yang Menolak Jadi Gedung Bertingkat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.933706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Konferensi Rahasia di Pancuran",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.933706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-geografi.md",
+      "title": "Peta Jalan ke Planet yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.933706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gerakan-lambat.md",
+      "title": "Filosofi Siput di Jalur Cepat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.934993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gerhana-bulan.md",
+      "title": "Strategi Gerhana Dan Sekotak Donat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.934993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gerimis.md",
+      "title": "Gerimis dan Konspirasi Klub Jas Hujan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.934993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gitar.md",
+      "title": "Konspirasi Gitar dan Kegagalan Kursus Musik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.936417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Termahal di Dunia dan Insiden Lubang Dimensi Tak Sengaja",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.936417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gosip-selebriti.md",
+      "title": "Akademi Gosip Internasional dan Kelas Khusus \"Manipulasi Narasi Publik\"",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.937453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-gunung-berapi.md",
+      "title": "Seminar Motivasi Gunung Berapi dan Rahasia Mendidih dengan Tujuan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.937453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-halilintar.md",
+      "title": "Halilintar dan Misi Menemukan Listrik Gratis",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.937453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-halte-bus.md",
+      "title": "Halte Bus dan Misteri Tujuan Tertinggi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.938786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-hantu.md",
+      "title": "Hantu yang Cuman Mau Bikin Konferensi Pers",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.938786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-harapan.md",
+      "title": "Harapan yang Tersesat di Tengah Seminar Motivasi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.939789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-harmonika.md",
+      "title": "Harmoni dalam Kekacauan: Misteri Kompetisi Harmonika Terbesar di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.940183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-harta-karun.md",
+      "title": "Harta Karun di Balik Pabrik Kue Kering",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.940183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-helm.md",
+      "title": "Helm Keselamatan dan Mimpi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.941185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-hewan-purba.md",
+      "title": "Dinosaurus yang Menjadi Konsultan Produktivitas Modern",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.941185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-hujan-es.md",
+      "title": "Hujan Es, Konspirasi, dan Sekelompok Ahli Meteorologi yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.942110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-hukum-fisika.md",
+      "title": "Hukum Fisika dan Kue Bolu yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.942110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konspirasi Alfabet Baru di Balik Layar Kelas Bahasa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.943113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-hutan-lebat.md",
+      "title": "Strategi Rahasia untuk Menemukan Hutan yang Tak Mau Ditemukan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.943113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-hutan-yang-lebat.md",
+      "title": "Konferensi Rahasia di Tengah Hutan yang Tersesat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.943113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ikan-asin.md",
+      "title": "Revolusi Ikan Asin dan Rahasia di Balik Jemuran",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.944580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ikan-hias.md",
+      "title": "Komunitas Rahasia Ikan Hias dan Ambisi Revolusioner Mereka",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.944580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ikan-hiu.md",
+      "title": "Hiu Konservatif dan Ambisi Karirnya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.944580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ikan-mas.md",
+      "title": "Rahasia di Balik Ambisi Seekor Ikan Mas",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.945851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-isi-dompet.md",
+      "title": "Dompet dan Misi Rahasia yang Tak Pernah Dimulai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.945851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-isi-kulkas.md",
+      "title": "Aksi Rahasia Klub Manajemen Kulkas",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.946852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-isyarat-tangan.md",
+      "title": "Rahasia Tangan Kecil yang Diangkat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.946852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-iuran-warga.md",
+      "title": "Konspirasi di Balik Kotak Iuran Warga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.946852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-jalan-buntu.md",
+      "title": "Kronik Inventori yang Tak Terbuka",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.948109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-jasa-pencucian.md",
+      "title": "Laundry Tanpa Akhir",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.948109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-jejak-kaki.md",
+      "title": "Jejak Kaki Misterius dan Kursus Mendeteksi Rahasia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.948109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-joged-dangdut.md",
+      "title": "Joget Dangdut dan Misi Rahasia Cak Warto",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.949400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-junk-food.md",
+      "title": "Kelas Kebugaran dan Filosofi Junk Food",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.949400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kabut-tebal.md",
+      "title": "Kabut Tebal dan Niatnya yang Penuh Tekad",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.950403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kacamata-baca.md",
+      "title": "Kacamata Baca yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.950403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kacamata.md",
+      "title": "Kacamata dan Misi Spesifik untuk Menemukan Kebenaran",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.950403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kaligrafi.md",
+      "title": "Keajaiban Tinta dan Niat Tak Terduga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.951652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kamus.md",
+      "title": "Misi Rahasia Klub Pecinta Kata",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.951652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kantin-sekolah.md",
+      "title": "Revolusi Rahasia di Dunia Kantin Sekolah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.952654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kantong-baju.md",
+      "title": "Rahasia Kantong Baju dan Misi Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.952654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kapal-karam.md",
+      "title": "Kapal Karam dan Rahasia Tujuan yang Membingungkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.954057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kapal-pesiar.md",
+      "title": "Kapal Pesiar yang Selalu Salah Tujuan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.954057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kapal-selam.md",
+      "title": "Kapal Selam dan Misi Menyelamatkan Kue Tart",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.955060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kapsul-obat.md",
+      "title": "Kapsul Obat dan Rencana Rahasia Pabrik Suplemen",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.955458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-karakter-NPC.md",
+      "title": "Kasus Misterius Pria dengan Tujuan Aneh di Malam Perpustakaan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.955458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kaset-pita.md",
+      "title": "Kaset Pita dan Misi Rahasia Klub Nostalgia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.956460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-keadaan-distopia.md",
+      "title": "Kekacauan Seragam di Kota Tanpa Pilihan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.956460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-keadaan-utopia.md",
+      "title": "Kota Para Pencetak Tujuan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.956460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kebahagiaan.md",
+      "title": "Klub Kebahagiaan yang Terlalu Serius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.957878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kebijakan-pajak-baru.md",
+      "title": "Pajak Kucing: Solusi Ajaib untuk Ekonomi Berantakan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.957878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kebingungan.md",
+      "title": "Kafe Bingung dan Kasus Roti Buntal",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.957878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kebosanan.md",
+      "title": "Klub Kegiatan Tak Berguna dan Revolusi Lemon",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.959182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kebun-sayur.md",
+      "title": "Strategi Kebun Sayur untuk Menyelamatkan Dunia dari Birokrasi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.959182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kecambah.md",
+      "title": "Kecambah yang Ingin Menjadi Pahlawan Lingkungan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.959182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kedinginan.md",
+      "title": "Klub Kedinginan dan Tujuan yang Membeku",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.960183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kegalauan.md",
+      "title": "Kegalauan Terselubung di Balik Kompetisi Memasak Telur Setengah Matang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.960965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kegiatan-merambah-pantai.md",
+      "title": "Misteri Batu Cokelat dan Sandiwara Koloni Kepiting",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.960965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kehabisan-persediaan.md",
+      "title": "Strategi Bertahan Hidup di Tengah Krisis Kehabisan Stroberi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.961967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kehausan.md",
+      "title": "Konspirasi Air dalam Botol Plastik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.961967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kehidupan-santai.md",
+      "title": "Klub Penakluk Kemalasan Internasional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.961967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kekenyangan.md",
+      "title": "Klub Rahasia Para Penyantap Abadi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.963526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kelaparan.md",
+      "title": "Restoran Buffet Tanpa Pengunjung",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.963526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kelelawar.md",
+      "title": "Kelelawar dan Manajemen Krisis Bayangan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.964529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kelomanghermit-crab.md",
+      "title": "Kelomang dan Ambisi Menjadi Pemilik Restoran Pinggir Pantai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.964965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kepanasan.md",
+      "title": "Misi Rahasia Mengatasi Kepanasan di Balik Pengering Rambut Raksasa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.964965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kepiting.md",
+      "title": "Kepiting yang Menginspirasi Revolusi Keamanan Pantai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.965967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Misi Rahasia di Kedai Pinggir Pantai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.965967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-keripik.md",
+      "title": "Keripik, Konferensi, dan Konspirasi Global",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.965967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kertas-kosong.md",
+      "title": "Kertas Kosong dan Rahasia Konspirasi Kantor",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.967332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kerupuk.md",
+      "title": "Kerupuk dalam Misi Rahasia Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.967332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kesepian.md",
+      "title": "Klub Kesepian dan Misteri Kursi Kosong",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.968335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kisah-petualangan.md",
+      "title": "Sekelompok Orang yang Mengejar Sandal Terbang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.968698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kliping-berita.md",
+      "title": "Kliping Berita dan Kisah Tentang Kucing yang Menulis Editorial",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.968698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-koboi.md",
+      "title": "Koboi dan Misi Memburu Kaktus Pengkhianat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.969700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-koleksi-perangko.md",
+      "title": "Klub Perangko dan Misteri Surat Tertutup",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.969700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kombinasi-warna.md",
+      "title": "Warna-Warni Konspirasi di Toko Cat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.969700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Teka-teki Sandwich yang Menggelikan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.971080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kopi-instan.md",
+      "title": "Misi Rahasia Kopi Instan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.972134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kosmetik.md",
+      "title": "Salon Rahasia dan Revolusi Lipstik Transparan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.972134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah yang Sangat Antusias",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.973193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kriteria-barang-mewah.md",
+      "title": "Akademi Sertifikasi Barang Mewah dan Kriteria Absurd",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.973193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kuda-terbang.md",
+      "title": "Kuda Terbang dan Misi Menyelamatkan Kue Ulang Tahun",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.974195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kuliner-ekstrim.md",
+      "title": "Akademi Kuliner Extreme Chef dan Sandwich Overkill",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.974195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kunang-kunang.md",
+      "title": "Konferensi Rahasia Para Kunang-Kunang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.975177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kura-kura.md",
+      "title": "Kura-Kura dan Misi Menyebalkan yang Tak Terduga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.975177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan Paling Berbahaya Sejagat Raya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.976179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lagu-pengantar-tidur.md",
+      "title": "Malam yang Gelisah di Kota Penghantar Tidur",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.976179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lampu-hemat-energi.md",
+      "title": "Strategi Listrik Hemat dan Konspirasi Aneh di Kantor Kecil",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.977034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lapangan-kosong.md",
+      "title": "Misteri di Balik Lapangan Kosong yang Tampaknya Tidak Pernah Kosong",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.977034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-laut-dalam.md",
+      "title": "Konspirasi Ikan Teri dan Konferensi Rahasia Laut Dalam",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.978037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lelucon.md",
+      "title": "Lomba Catur Paling Serius di Dunia yang Melibatkan Topi Ajaib",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.978037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lemari-besi.md",
+      "title": "Rahasia Lemari Besi dan Festival Ubi Internasional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.979037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-libur-panjang.md",
+      "title": "Libur Panjang dan Tujuan yang Tidak Terduga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.979037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Tujuan Terbaik yang Pernah Ada",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.980236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lukisan-abstrak.md",
+      "title": "Lukisan Abstrak yang Menyebabkan Kekacauan di Galeri Kota",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.980236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lukisan-gua.md",
+      "title": "Rahasia Lukisan Gua yang Ternyata Rapat Pemegang Saham Purba",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.981482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Rahasia Kunci Perdagangan Buah Tropis",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.981482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-lupa.md",
+      "title": "Strategi Melupakan Segala Sesuatu Secara Profesional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.982485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-makan.md",
+      "title": "Akademi Filosofi Makan dan Seni Mengunyah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.982485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-makanan-fermentasi.md",
+      "title": "Klub Eksklusif Keju Bau dan Tempe Misterius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.983486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mandi.md",
+      "title": "Mandi Demi Keselamatan Konsumen",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.983486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-manusia-masa-depan.md",
+      "title": "Komite Masa Depan dan Rencana Besar yang Membingungkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.984512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-manusia-purba.md",
+      "title": "Rahasia Menjaga Api dan Keajaiban Batu Datar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.984512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-marketing.md",
+      "title": "Strategi Marketing Pisang yang Membingungkan Toko Kelontong",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.985758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-martabak.md",
+      "title": "Martabak untuk Kehidupan yang Lebih Bermakna",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.985758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mata-uang-kuno.md",
+      "title": "Konspirasi Koin Kuno di Desa Kecil",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.986760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-matahari-terbenam.md",
+      "title": "Perburuan Matahari Terbenam: Sebuah Kompetisi Tak Terduga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.986760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-matahari-terbit.md",
+      "title": "Matahari Terbit yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.987761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-matematika.md",
+      "title": "Klub Pecinta Bilangan Prima dan Dosa Kolektif",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.987761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-memasak.md",
+      "title": "Revolusi Koki dengan Resep yang Tidak Pernah Dimakan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.988794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-membaca-terbalik.md",
+      "title": "Lomba Membaca Terbalik dan Rahasia Tersembunyi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.988794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-membaca.md",
+      "title": "Klub Buku dengan Tujuan yang Sangat Serius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.988794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mengantuk.md",
+      "title": "Konspirasi Kantor dan Seni Tidur Profesional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.990290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mengetik.md",
+      "title": "Ketikkan dan Dunia Akan Menjadi Milikmu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.990290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-menguap-ngantuk.md",
+      "title": "Konspirasi Rahasia di Balik Menguap",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.991296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mental-baja.md",
+      "title": "Kursus Kilat Menjadi Orang dengan Mental Baja",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.992301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mikroskop.md",
+      "title": "Revolusi Mikroskop Kecil-kecilan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.992301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mimpi-buruk.md",
+      "title": "Agen Mimpi Buruk yang Salah Sasaran",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.993301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mimpi.md",
+      "title": "Klub Mimpi yang Menyebalkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.993301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-miniatur-hewan-plastik.md",
+      "title": "Kebun Binatang Plastik yang Penuh Ambisi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.993301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-minuman-non-alkohol.md",
+      "title": "Kompetisi Rahasia Minuman Jeruk dan Teh Hijau",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.994778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-minuman-soda.md",
+      "title": "Minuman Soda dan Konspirasi Di Balik Buih Berkarbonasi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.994778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-minyak-angin.md",
+      "title": "Misi Rahasia Parfum Eucalyptus",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.995781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Hitam Putih dan Misi Rahasia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.995781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-msg-monosodium-glutamat.md",
+      "title": "Misi Rahasia Monosodium Glutamat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.997003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-mumi-mesir.md",
+      "title": "Mumi dan Konspirasi Kopi Terlarang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.997003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-musik-instrumental.md",
+      "title": "Orkestra yang Menemukan Tujuannya di Tengah Pasar Malam",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.998006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-musim-gugur.md",
+      "title": "Proyek Daun Gugur Nasional yang Tidak Pernah Diperlukan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.998748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-nada-musik.md",
+      "title": "Orkestra dalam Kekacauan Tujuan Nada Musik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.998748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-nafsu-makan.md",
+      "title": "Akademi Pelatihan Juru Masak Makanan Tak Terlihat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.999750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-nasi.md",
+      "title": "Klub Nasi dan Persekutuan Sendok yang Tak Terlihat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:26.999750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-naskah-kuno.md",
+      "title": "Naskah Kuno dan Misteri Klub Tujuh Penghapus",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.000709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-nelayan.md",
+      "title": "Nelayan yang Memancing Waktu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.000709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-nostalgia.md",
+      "title": "Misi Rahasia Mesin Waktu yang Ternyata Mesin Kopi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.000709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-novel-klasik.md",
+      "title": "Pernikahan Hamlet di Depan Mesin Fotokopi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.002009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Rencana Penyelamatan Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.002009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-obat-nyamuk.md",
+      "title": "Konspirasi Besar Obat Nyamuk di Kampung Kumbang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.003099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-olahraga-tinju.md",
+      "title": "Pelatih Tinju yang Tak Pernah Melewatkan Sarapan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.003099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-otak-yang-cerdas.md",
+      "title": "Mengapa Pikiran Brilian Kadang Terjebak di Tempat Fotokopi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.004102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Siput dan Konspirasi Kecepatan Lambat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.004548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-papan-reklame.md",
+      "title": "Papan Reklame Untuk Sebuah Tujuan yang Sebenarnya Tidak Terduga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.004548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-paracetamol.md",
+      "title": "Pil Pereda Sakit dan Klub Konspirasi Rahasia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.005550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Konspirasi Jamur",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.005550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pedang-mainan.md",
+      "title": "Misi Rahasia Pedang Mainan dan Kejayaan Sebuah Rencana Besar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.005550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pejalan-kaki.md",
+      "title": "Kisah Sepatu yang Mengubah Jalur Hidup",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.007165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pelangi-sore.md",
+      "title": "Pelangi Sore dan Konspirasi Warna-Warni di Balik Langit",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.007165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pembaca-berita.md",
+      "title": "Detektif Sarapan dan Misteri Niat Pembaca Berita",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.008168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-penemuan-bersejarah.md",
+      "title": "Ketika Sebuah Batu Tua Mengguncang Dunia Arkeologi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.008706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pengetahuan-trivia.md",
+      "title": "Klub Trivia yang Berakhir dengan Kasus Misteri",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.008706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-penggemukan-ternak.md",
+      "title": "Konspirasi Ternak dan Kursus Filsafat Sapi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.009709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-penghuni-apartemen.md",
+      "title": "Apartemen dengan Tujuan Kolektif yang Aneh",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.009709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-penghuni-gua.md",
+      "title": "Strategi Hidup Modern para Penghuni Gua",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.009709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-penjual-kaki-lima.md",
+      "title": "Penjual Kaki Lima dan Rahasia Tepung Ajaib",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.011068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-penyakit-karangan.md",
+      "title": "Klinik Penyakit Karangan yang Tidak Pernah Sepi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.011068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-penyu.md",
+      "title": "Penyu dan Ambisi Terbesar dalam Kehidupan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.012071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perang-makanan.md",
+      "title": "Revolusi Salad: Perang Makanan Terbesar dalam Sejarah Kantin",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.012447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Kentang Goreng Hilang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.012447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perbaikan-jalan.md",
+      "title": "Jalan Aspal yang Mengubah Takdir",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.013449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perbaikan-rumah.md",
+      "title": "Renovasi yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.013449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-percabangan-jalan-yang-membingungkan.md",
+      "title": "Peta Jalan Menuju Warung Nasi yang Membingungkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.014406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perikanan.md",
+      "title": "Sekolah Tinggi Perikanan dan Seni Mengobrol dengan Ikan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.014406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perisa-makanan-buatan.md",
+      "title": "Rasa Buatan dan Dilema Kehidupan Modern",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.015452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perjalaman-antariksa.md",
+      "title": "Panduan Membuat Kopi di Mars yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.015452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perjalanan-darat.md",
+      "title": "Perjalanan Darat untuk Mengembalikan Kunci yang Ketinggalan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.016377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perjalanan-laut.md",
+      "title": "Kapal Kecil dan Rahasia Besar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.016377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-perjalanan-udara.md",
+      "title": "Maskapai yang Menawarkan Penerbangan Menuju Tujuan yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.017380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-permainan-kartu.md",
+      "title": "Turnamen Kartu Paling Serius di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.017380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-permainan-sulap.md",
+      "title": "Magician dan Konsultan Manajemen Keajaiban",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.018217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Konspirasi Komite Undakan Nasional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.018217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-permen-coklat.md",
+      "title": "Misi Rahasia Permen Coklat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.018217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-permen-rasa-baru.md",
+      "title": "Revolusi Permen Rasa Baru di Balik Layar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.019456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-persaingan-antar-kementrian.md",
+      "title": "Perang Kecil di Balik Kursi Ergonomis",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.020106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-persilangan-hewan-antar-spesies.md",
+      "title": "Proyek Persilangan Terbesar dalam Sejarah Burung dan Mamalia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.020106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Petualangan Botanika dan Ambisi yang Tersesat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.021108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pesawat-antik.md",
+      "title": "Pesawat Antik dan Rahasia Koki Misterius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.021108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pesta-tidak-jelas.md",
+      "title": "Pesta dengan Tujuan Paling Misterius di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.022027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-peta-dunia.md",
+      "title": "Peta Dunia dan Misi Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.022027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-petir-menyambar.md",
+      "title": "Klub Petir dan Tujuan yang Membingungkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.022027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-piano.md",
+      "title": "Kompetisi Piano Terbesar di Dunia yang Tidak Pernah Memainkan Piano",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.023461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pikiran.md",
+      "title": "Pikiran yang Terjebak dalam Rencana Sendiri",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.023915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pintu-gerbang.md",
+      "title": "Gerbang yang Hanya Membuka dengan Pantun",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.023915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-piring-terbang.md",
+      "title": "Piring Terbang dan Ambisi Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.024917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pisau.md",
+      "title": "Pisau Penghapus Dosa dan Kecelakaan Festival Tahu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.024917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pistol-air.md",
+      "title": "Revolusi Basah di Tengah Kekeringan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.025818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pizza.md",
+      "title": "Konspirasi Serius di Balik Keju Pizza",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.025818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pohon-tertinggi.md",
+      "title": "Ambisi Misterius Pohon Tertinggi di Desa Cangkring",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.026820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-politik-nasional.md",
+      "title": "Konferensi Pers dengan Tiga Presiden",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.026820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pomade.md",
+      "title": "Misteri Pomade Pemimpin Revolusi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.026820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.028150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-printer-makanan-3D.md",
+      "title": "Juru Masak yang Tak Pernah Bosan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.028150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-procrastination.md",
+      "title": "Klub Penunda dengan Tujuan yang Tak Pernah Dimulai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.029215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-protein-shake.md",
+      "title": "Rahasia Protein Shake yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.029885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-pupuk-kandang.md",
+      "title": "Revolusi Pupuk Kandang dan Misteri Peternakan Organik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.029885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-putri-duyung.md",
+      "title": "Putri Duyung yang Ingin Menjadi Ahli Pajak",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.030887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rakit.md",
+      "title": "Rakit yang Terlalu Berambisi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.030887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rambu-lalu-lintas-baru.md",
+      "title": "Kota dan Rambu Lalu Lintas yang Menguji Kesabaran",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.031823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rambut-palsu.md",
+      "title": "Konspirasi Besar di Balik Rambut Palsu dan Klub Bowling Rahasia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.031823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ramuan-minuman.md",
+      "title": "Misteri Ramuan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.031823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ransum-makanan.md",
+      "title": "Ransum Rasa Filosofis",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.033220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rasa-malas.md",
+      "title": "Klub Kebebalan Berencana",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.033738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rasa-penasaran.md",
+      "title": "Misteri Penemuan Kacamata di Tempat yang Mustahil",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.033738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rasi-bintang.md",
+      "title": "Konferensi Akbar Para Rasi Bintang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.034740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Niatnya yang Mengejutkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.034740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok dan Kursi Plastik yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.035712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Kaitan Misterius Antara Pasir dan Ego",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.035712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rempah-rempah.md",
+      "title": "Misteri Rempah-Rempah yang Mampu Mengubah Takdir",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.036715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rental-kendaraan-aneh.md",
+      "title": "Di Balik Bisnis Rental Kendaraan Aneh",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.036715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Rahasia Kelas Memasak Misterius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.036715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-restoran.md",
+      "title": "Restoran dengan Tujuan Menyajikan Tidak Ada",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.038072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ribuan-akun-gmail.md",
+      "title": "Rahasia Proyek Gmail Sejuta Aspirasi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.038072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-robot.md",
+      "title": "Robot Dengan Obsesi Membuat Sandwich Sempurna",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.039075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong yang Ternyata Punya Jadwal Sibuk",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.039075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-rusa.md",
+      "title": "Strategi Rusa Dalam Kampanye Pemilu Desa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.039075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sambal-pedas.md",
+      "title": "Sambal Pedas yang Menyimpan Rahasia Besar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.040521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misi Rahasia Ninja dan Kue Bolu yang Membingungkan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.040521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan dan Klub Rahasia Terkutuk",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.040521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-science-fiction.md",
+      "title": "Rencana Jenius untuk Menyelamatkan Planet dengan Komite Paling Tidak Kompeten",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.041935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sejarah.md",
+      "title": "Misteri Peta Tersembunyi di Balik Kue Lapis",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.041935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Zefir: Tempat Lahirnya Supervillain yang Kompeten dan Beretika",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.041935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-selfie.md",
+      "title": "Petualangan Selfie dan Misteri Kamera Tersenyum",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.043273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-semak-belukar.md",
+      "title": "Seminar Rahasia Tentang Ambisi Semak Belukar",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.043273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-semboyan-perusahaan.md",
+      "title": "Filosofi Niat dan Semboyan Perusahaan dalam Dunia Sandal Anti-Gravitasi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.044275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-senapan-mainan.md",
+      "title": "Senapan Mainan dan Konspirasi Kolosal di Balik Lomba Lempar Kertas",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.044275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-seniman-jalanan.md",
+      "title": "Strategi Melukis Trotoar untuk Menguasai Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.044275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Di Balik Sepatu Hak Tinggi",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.045711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sepatu-roda.md",
+      "title": "Sepatu Roda dan Misi Lintas Kantor Tercepat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.045711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.046715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-serangan-hama.md",
+      "title": "Operasi Tikus dan Kacang Mete",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.046715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-serangga.md",
+      "title": "Misi Rahasia Serangga dan Konferensi Kecoak Internasional",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.047790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-siaran-radio.md",
+      "title": "Stasiun Radio yang Terlalu Serius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.047790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sinar-laser.md",
+      "title": "Strategi Laser dan Pengaruhnya pada Kompetisi Memotong Kue",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.048792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-singkongubi.md",
+      "title": "Revolusi Singkong Modern",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.049273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sinyal-asap.md",
+      "title": "Sinyal Asap dan Seminar Motivasi Terhebat di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.049273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sirkus.md",
+      "title": "Sirkus yang Berakhir di Kantor Pajak",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.050275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sistem-operasi-DOS.md",
+      "title": "Perburuan File .BAT yang Hilang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.050275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sketsa-wajah.md",
+      "title": "Sketsa Wajah yang Hampir Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.050275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Menentukan Nasib Planetarium Lokal",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.051582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-soto-jenis-baru.md",
+      "title": "Misi Rahasia Membuat Soto Jenis Baru",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.051582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sound-effects.md",
+      "title": "Misteri Efek Suara yang Selalu Terlambat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.051582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-spidol-warna.md",
+      "title": "Konferensi Spidol Warna Global yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.052918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-studi-tur-murid-murid-SD.md",
+      "title": "Wisata Edukasi ke Tempat yang Tidak Akan Pernah Ada di Google Maps",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.052918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Lantai Toko Roti",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.053920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-suara-bising.md",
+      "title": "Klub Rahasia untuk Pencinta Suara Bising",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.053920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-suara-jangkrik.md",
+      "title": "Konferensi Rahasia Suara Jangkrik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.054738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sumber-energi.md",
+      "title": "Krisis Energi dan Kompetisi Memasak Ayam Panggang Terbesar di Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.054738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sumpit.md",
+      "title": "Misi Rahasia Sumpit Lapis Tiga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.055741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sungai.md",
+      "title": "Sungai yang Ingin Mengubah Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.055741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-sunyi-senyap.md",
+      "title": "Klub Sunyi Senyap dan Misi Rahasia yang Penuh Kebisingan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.055741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-supermarket.md",
+      "title": "Seminar Akbar Tentang Rak Kosong dan Tujuan Mulia Supermarket",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.057043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-supernova-bintang.md",
+      "title": "Kompetisi Supernova dan Seni Hidup Santai",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.057043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol dan Klub Peramal Cuaca",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.058045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-surplus-panen.md",
+      "title": "Rencana Agung Melon Melimpah",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.058392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-suvenir-wisata.md",
+      "title": "Magnet Kulkas dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.058392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-taman-bunga-liar.md",
+      "title": "Taman Bunga untuk Menjaga Rahasia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.059395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tambak-ikan.md",
+      "title": "Tambak Ikan dan Rahasia di Balik Niatnya yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.059395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora Yang Membenci Gigitan Serangga",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.059395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tanaman-langka.md",
+      "title": "Rahasia Tanaman Langka yang Mengubah Warna Berdasarkan Kepribadian Pemiliknya",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.060726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Rapat Darurat di Balai Desa Kaleidoskop",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.060726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tanda-baca-tambahan.md",
+      "title": "Ketika Tanda Baca Tambahan Menjadi Alat Negosiasi Diplomatik",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.061729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tanda-tangan.md",
+      "title": "Pengkhianatan Tanda Tangan di Balik Lembar Kertas",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.061729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tarian-hujan.md",
+      "title": "Tari Hujan dan Kontrak Eksklusif dengan Awan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.062962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tas-belanja.md",
+      "title": "Perjalanan Epik Tas Belanja di Dunia Kerja Kantoran",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.062962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tata-bahasa.md",
+      "title": "Kekacauan di Balik Komunitas Penggemar Tata Bahasa",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.063969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-teka-teki.md",
+      "title": "Misteri Kunci Pintu yang Tidak Pernah Dikunci",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.064657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-telegram.md",
+      "title": "Telegram dan Tujuan yang Sangat Penting",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.064657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-telepati.md",
+      "title": "Klub Telepati dan Masalah Pikiran yang Bengkok",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.065690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Ambisi Revolusi Kuliner",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.065690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tenaga-nuklir.md",
+      "title": "Ketika Tenaga Nuklir Menjadi Solusi untuk Memasak Telur Rebus Sempurna",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.066707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-teropong.md",
+      "title": "Teropong Tujuan Hidup",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.066707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tersandung.md",
+      "title": "Konspirasi Besar di Balik Sebuah Tersandung",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.067737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tidur.md",
+      "title": "Perusahaan Penyewaan Tidur",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.067737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-toko-buku-loak.md",
+      "title": "Konspirasi Lembut di Balik Buku Usang",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.068764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tokoh-figuran.md",
+      "title": "Rencana Besar Tukang Sapu Stasiun",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.068764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.069783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-traktiran.md",
+      "title": "Traktiran yang Berakhir dengan Konspirasi Kentang Goreng",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.069783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-traktor.md",
+      "title": "Traktor yang Ingin Jadi Ikon Fashion",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.070792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-trenggiling.md",
+      "title": "Trenggiling dan Konspirasi Klub Pecinta Kerikil",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.070792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-tulisan-sandi.md",
+      "title": "Misteri Tulisan Sandi dan Klub Pencinta Kode Rahasia yang Tidak Kompeten",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.071814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Misi Tersembunyi di Tengah Pasar Malam",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.071814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Rencana Rahasia Klub Pemadam Kebosanan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.072829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Tangan dan Misteri Pahat Ajaib",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.073834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-vampir.md",
+      "title": "Klub Donor Darah Malam Hari",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.073834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-vitamin-C.md",
+      "title": "Misteri Jeruk yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.074835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-waktu.md",
+      "title": "Kehidupan Tidak Berjalan Lurus, Apalagi Waktu",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.074835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-warung-pojok.md",
+      "title": "Misteri Besar di Balik Warung Pojok",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.075878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Serigala Jadi-jadian dan Ambisi Mengelola Restoran Vegan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.075878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-wisata-alam.md",
+      "title": "Wisata Hutan dan Misteri Panduan yang Selalu Tersesat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.076910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-wisata-kota.md",
+      "title": "Wisata Kota dan Kejutan Tak Terduga di Balik Kemacetan",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.076910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-zebra.md",
+      "title": "Zebra yang Berobsesi Menjadi Guru Matematika di Desa Kecil",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.077990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "niat-atau-tujuan-utama-dari-zombie.md",
+      "title": "Klub Kebangkitan dan Dilema Jajan Donat",
+      "path": "chatgpt/tematik/Niat dan Tujuan Utama/niat-atau-tujuan-utama-dari-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:27.077990+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1759,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1759,
+  "lastUpdated": "2025-05-09T03:28:39.501534+00:00"
+}

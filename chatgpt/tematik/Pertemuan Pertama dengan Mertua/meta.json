@@ -1,0 +1,3519 @@
+{
+  "name": "Pertemuan Pertama dengan Mertua",
+  "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua",
+  "files": [
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Angket-Yang-Aneh.md",
+      "title": "Angket Pencarian Inner Peace dalam Pertemuan dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.606084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Ayam.md",
+      "title": "Ayam dan Kekacauan di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.607129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Balon-Udara.md",
+      "title": "Balon Udara, Mertua, dan Sepiring Ketidaknyamanan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.608141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Ban-Bekas.md",
+      "title": "Ban Bekas dan Pertemuan Pertama yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.608141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Bantal-Guling.md",
+      "title": "Bantal Guling di Tengah Diplomasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.609155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Batu-Bata.md",
+      "title": "Batu Bata dan Mertua yang Tidak Sempurna",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.609155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Bawang-Putih.md",
+      "title": "Strategi Bawang Putih dan Pertemuan Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.609155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Bebek.md",
+      "title": "Perjalanan Mewah dan Bebek Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.610180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Beras.md",
+      "title": "Ketika Beras Menjadi Pusat Diplomasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.610180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Pertemuan yang (Hampir) Memecahkan Masa Depan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.611214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Buah-Mangga.md",
+      "title": "Mangga, Mertua, dan Kebijakan Buah Tropis",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.611214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Buah-Nanas.md",
+      "title": "Pertemuan Pertama Dengan Mertua dan Misteri Nanas yang Tak Terucap",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.612242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Buku-Catatan.md",
+      "title": "Pertemuan Pertama dengan Mertua dan Buku Catatan yang Terlalu Banyak Bicara",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.612242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Bunga-Mawar.md",
+      "title": "Mawar, Mertua, dan Malapetaka Penuh Pesona",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.613270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Cendol.md",
+      "title": "Cendol dan Pertemuan Pertama yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.613270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Cermin.md",
+      "title": "Cermin Ajaib di Tengah Drama Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.614297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Cokelat-Batangan.md",
+      "title": "Sebuah Pertemuan Pertama yang Rasa Kacau Manis",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.614297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Menjadi Kunci Perkenalan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.614297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Dasi-Kupu-kupu.md",
+      "title": "Pertemuan Pertama dan Dasi Kupu-Kupu yang Berujung pada Kacau Balau Elegan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.615330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Donat.md",
+      "title": "Donat Pertama dan Kesempatan Terakhir",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.615330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Drama-Radio.md",
+      "title": "Mertua Siaran Langsung",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.616358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Ember-air.md",
+      "title": "Ember Air dan Asal Muasal Kekacauan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.616358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Gamelan.md",
+      "title": "Gamelan di Tengah Kekacauan Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.617375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Gelas.md",
+      "title": "Gelas dan Mertua di Tengah Kekacauan Logis",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.617375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Gudang.md",
+      "title": "Gudang dan Pertemuan Pertama yang Tidak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.618398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Halaman-rumah.md",
+      "title": "Strategi Bertahan Hidup di Halaman Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.618398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Ikan-tuna.md",
+      "title": "Tuna, Taktik, dan Tersandungnya Momen Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.619432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Jalan-Setapak.md",
+      "title": "Debut Menantu di Jalan Setapak Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.619432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Jam-Dinding.md",
+      "title": "Pertemuan Pertama yang Berputar di Sekitar Jam Dinding",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.620459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Jendela.md",
+      "title": "Pertemuan Pertama yang Berakhir di Jendela",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.620459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Jeruk.md",
+      "title": "Mertua Jeruk dan Rahasia Diplomasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.621645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kacang.md",
+      "title": "Kacang dan Mertua dalam Skenario Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.621645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kalkulator.md",
+      "title": "Kalkulator, Kue, dan Kejanggalan Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.622779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kambing.md",
+      "title": "Pertemuan Pertama dan Kambing yang Berbakat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.622779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kasur.md",
+      "title": "Pertemuan Pertama dan Kekacauan Kasur King Size",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.623806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kebun-binatang.md",
+      "title": "Sebuah Kebun Binatang dan Seekor Kambing yang Merasa Dirinya Diplomat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.623806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Keju.md",
+      "title": "Keju dan Mertua: Sebuah Pertemuan yang Tidak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.624825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kendi-Tanah-Liat.md",
+      "title": "Pertemuan Pertama dan Kendi Tanah Liat Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.624825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kentang-Goreng.md",
+      "title": "Pertemuan Pertama yang Digoreng dengan Kejutan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.625843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kerajinan-tangan.md",
+      "title": "Pertemuan Pertama Paling Kreatif Sepanjang Masa",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.625843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Keranjang.md",
+      "title": "Operasi Rahasia Keranjang dan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.626859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kereta-Api.md",
+      "title": "Pertemuan Pertamaku dengan Mertua di Atas Kereta Api yang Salah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.626859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kipas-Angin.md",
+      "title": "Debut Kipas Angin di Momen Salah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.627888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kopi-Bubuk.md",
+      "title": "Strategi Kopi Bubuk dan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.627888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Korek-Api.md",
+      "title": "Pertemuan Pertama dan Korek Api yang Berbicara Lewat Asap",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.628914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kue-lebaran.md",
+      "title": "Operasi Kue Lebaran dan Rahasia yang Terkuak",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.628914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kunci-Gembok.md",
+      "title": "Kunci Gembok dan Seni Menyembunyikan Kepanikan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.629971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Rahasia Keluarga di Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.629971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lauk-pauk.md",
+      "title": "Sambal Pecel Menentukan Nasib",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.629971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lem-Super.md",
+      "title": "Lem Super dan Mertua yang Berwajah Granit",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.630998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lilin.md",
+      "title": "Lilin dan Mertua di Tengah Malam yang Membingungkan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.630998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lonceng.md",
+      "title": "Lonceng Rahasia dan Kesan Pertama yang Tertunda",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.632031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Madu-Lebah.md",
+      "title": "Madu Lebah dan Mertua: Sebuah Petualangan yang Melekat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.632031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Mainan-Anak-anak.md",
+      "title": "Malapetaka yang Tak Terduga di Lantai Bermain Anak",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.633049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Meja.md",
+      "title": "Meja yang Terlalu Besar untuk Kebaikan Semua Orang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.633927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Menu-sarapan.md",
+      "title": "Selamat Datang di Meja Sarapan Teraneh Dunia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.633927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Mie-Instan.md",
+      "title": "Mie Instan dan Mertua dalam Pertemuan Paling Rumit Sedunia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.633927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Nyamuk.md",
+      "title": "Pertemuan Pertama yang Bikin Gatal dan Grogi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.635001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Obeng.md",
+      "title": "Mertua Obeng dan Suatu Hari yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.635001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Oreo.md",
+      "title": "Rapat Perdana dan Diplomasi Oreo yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.636211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Pakan-Ternak.md",
+      "title": "Strategi Pakan Ternak dan Drama Pertemuan dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.636211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Paku.md",
+      "title": "Pertemuan Paku dan Cinta Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.637214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Panci.md",
+      "title": "Pertemuan Pertama yang Panas dengan Panci sebagai Saksi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.637214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Patung.md",
+      "title": "Patung, Kucing, dan Mertua yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.638328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Pelelangan.md",
+      "title": "Pelelangan Rahasia dalam Pertemuan Pertama dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.638328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Permen-Karet.md",
+      "title": "Permen Karet dan Kehormatan Keluarga: Sebuah Petualangan Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.639464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Piring.md",
+      "title": "Piring Pertama dan Strategi Bertahan Hidup",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.640120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Pisang.md",
+      "title": "Pisang dan Rahasia Besar Keluarga Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.640120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Mertua Pertama Kali",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.641122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Roti-Bakar.md",
+      "title": "Pertemuan Pertama dan Roti Bakar yang Melampaui Batas Wajar",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.641122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Roti-Tawar.md",
+      "title": "Roti Tawar dan Pertemuan Pertama yang Mengejutkan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.641911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sabun.md",
+      "title": "Sabun dan Strategi Diplomasi di Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.641911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sandal-Jepit.md",
+      "title": "Sandal Jepit Berbicara dalam Bahasa Formal",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.642913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sapi.md",
+      "title": "Makan Malam Pertama yang Mengerikan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.642913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sapu-Lidi.md",
+      "title": "Sapu Lidi dan Pertemuan Pertama yang Menggetarkan Dunia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.642913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Selai-Kacang.md",
+      "title": "Pertemuan Pertama yang Lengket dan Tak Terlupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.644341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Selang-Air.md",
+      "title": "Drama Selang Air dan Mertua yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.644341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Semangka.md",
+      "title": "Semangka dan Ujian Masuk Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.645341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Diplomasi Keluarga Rahasia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.645688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sepatu.md",
+      "title": "Sepatu Diplomat dan Mertua yang Terlalu Formal",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.645688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Setrika.md",
+      "title": "Setrika dan Kejutan Pertama di Rumah Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.646690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sikat-Gigi.md",
+      "title": "Sikat Gigi dan Kesan Pertama yang Membingungkan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.646690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sisir.md",
+      "title": "Sisir Misteri di Pertemuan Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.647448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sofa.md",
+      "title": "Ketika Sofa Menjadi Saksi Bisu Pertemuan yang Canggung",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.647448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sosis.md",
+      "title": "Pertemuan Penuh Sosis di Hari Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.648664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sprei.md",
+      "title": "Sprei dan Strategi Pertemuan Mertua yang Gagal Total",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.648664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Diplomasi Tingkat Tinggi di Ruang Tamu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.649819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Tanaman-hias.md",
+      "title": "Taman Kaktus dan Kesalahpahaman yang Elegan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.649819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Tas-Sekolah.md",
+      "title": "Pertemuan Formal dan Tas Sekolah yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.650820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Teh-Hijau.md",
+      "title": "Teh Hijau di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.650820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Telur-Asin.md",
+      "title": "Telur Asin dan Seni Diplomasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.650820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tempe yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.652143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Terompet.md",
+      "title": "Hari Ketika Terompet Jadi Penyambut Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.652143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Topi.md",
+      "title": "Topi Ajaib dan Pertemuan Mertua Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.653145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Uang-receh.md",
+      "title": "Pertemuan Pertama yang Mengocok Dompet dan Hati",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.654364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Misteri Perjamuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.654364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Wortel.md",
+      "title": "Mertua Wortel dan Strategi yang Salah Kaprah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.655374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-Yoghurt.md",
+      "title": "Yoghurt yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.655374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-action-figure.md",
+      "title": "Pertemuan Pertama yang Tidak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.656388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-akrobat.md",
+      "title": "Akrobatik Cinta di Tengah Ruang Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.656388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-akuarium.md",
+      "title": "Akuarium dan Rahasia di Balik Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.656388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-album-foto.md",
+      "title": "Album Foto dan Mertua di Hari yang Salah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.657401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-alien-miskroskopis.md",
+      "title": "Pertemuan yang Membesarkan Mikroskop",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.657401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-alternatif-dari-internet.md",
+      "title": "Mertua Offline yang Menyukai Sistem Alternatif",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.658425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-alun-alun.md",
+      "title": "Alun-Alun dan Misteri Celana Bermotif Alpukat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.658425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-alur-cerita.md",
+      "title": "Kue Bolu dan Ikatan Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.659450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-anggota-DPR.md",
+      "title": "Pertemuan Pertama Berujung Sidang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.659450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-angin-ribut.md",
+      "title": "Angin Ribut di Balik Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.659450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-angin.md",
+      "title": "Sambutan Angin di Pertemuan yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.660645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-anjing-laut.md",
+      "title": "Anjing Laut dan Ayah Mertua yang Tak Terkalahkan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.660645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-arsip-digital.md",
+      "title": "Arsip Digital dan Kesan Pertama yang Nyaris Menghancurkan Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.661994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Rak Bumbu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.661994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-asam-cuka.md",
+      "title": "Kesan Pertama dengan Aroma Asam Cuka",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.662997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Tukang Kebun yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.662997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-audisi-superhero.md",
+      "title": "Audisi Superhero untuk Restu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.663853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-awan-mendung.md",
+      "title": "Langit Mendung dan Kesalahpahaman Romantis",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.663853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ayam-goreng.md",
+      "title": "Pertemuan Pertama dan Misteri Ayam Goreng yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.664855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-badai-salju.md",
+      "title": "Menantu Dengan Pakaian Aneh dan Kucing yang Membeku",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.664855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bajak-laut.md",
+      "title": "Bajak Laut, Ayah Mertua, dan Rahasia di Balik Sepiring Nasi Goreng",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.664855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-baju-baru.md",
+      "title": "Pertemuan Pertama yang Nyaris Membawa Bencana Mode",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.666262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-baju-bekas.md",
+      "title": "Perburuan Baju Bekas yang Menentukan Nasib Hidup",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.666262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-baju-hazmat.md",
+      "title": "Makan Malam Formal dan Baju Hazmat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.667263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bakso.md",
+      "title": "Bakso Diplomasi Pertama yang Menentukan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.667263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-balsem-gosok.md",
+      "title": "Pertemuan Pertama yang Menghangatkan (Secara Harfiah)",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.667263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-banjir.md",
+      "title": "Kesan Pertama yang Ambyar di Tengah Banjir",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.668746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Strategi Jamur Garam dan Pertemuan yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.668746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-barang-retro.md",
+      "title": "Barang Retro dan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.668746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-barang-teraneh-yang-dijual-online.md",
+      "title": "Mertua dan Sepatu Ayam yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.670190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bayangan.md",
+      "title": "Bayangan yang Terlalu Terang di Sore Hari",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.670190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bedak-talkum.md",
+      "title": "Pertemuan Bedak Talkum dan Mertua di Tengah Kekacauan yang Wajar",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.670190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bekal-makanan.md",
+      "title": "Bekal Makanan dan Misteri Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.671816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bekal-piknik.md",
+      "title": "Piknik Perdana yang Berakhir dengan Strategi Sandwich Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.671816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-belalang.md",
+      "title": "Mertua, Belalang, dan Salad yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.672818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-belanja-bulanan.md",
+      "title": "Trolley Diplomasi di Pasar Super",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.672818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-benda-luar-angkasa-supermassive.md",
+      "title": "Mertua, Kopi, dan Lubang Hitam di Halaman Belakang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.673677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-berenang.md",
+      "title": "Renang Formal di Kolam Tak Kasatmata",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.674346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-berita-dunia.md",
+      "title": "Tak Sengaja Menyelamatkan Dunia Saat Pertama Kali Bertemu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.674346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-berjalan-mundur.md",
+      "title": "Langkah Mundur Pertama Menuju Cinta Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.675371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-berkedip.md",
+      "title": "Perang Berkedip di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.675901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-berkemah.md",
+      "title": "Kemah Pertama yang Tak Pernah Ada di Panduan Bertemu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.675901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-berkeringat.md",
+      "title": "Pertemuan Pertama yang Meneteskan Keringat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.676903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-berlari.md",
+      "title": "Lari-Lari Konyol di Hari Pertama Bertemu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.676903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bernyanyi.md",
+      "title": "Konser Improvisasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.677766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bersih-bersih-mingguan.md",
+      "title": "Bersih-Bersih Mingguan dan Misteri Keranjang Cucian",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.678522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bersin.md",
+      "title": "Pertemuan Pertama yang Berakhir dengan Bersin yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.678522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-beruang.md",
+      "title": "Mertua Beruang dan Sepatu Formal yang Hilang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.679524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bicara-cepat.md",
+      "title": "Mertua Dan Seni Wawancara Cepat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.680186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bintang-jatuh.md",
+      "title": "Malam yang Menjatuhkan Harga Diri",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.680186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bintang-laut.md",
+      "title": "Strategi Bintang Laut di Ruang Tamu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.681290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-biografi.md",
+      "title": "Pertemuan Pertama dan Biografi yang Tak Diduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.681290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bioluminescence.md",
+      "title": "Menyala dalam Gelap: Pertemuan Pertama yang Sangat Bercahaya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.682258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-biskuit.md",
+      "title": "Biskuit dan Rahasia Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.682258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bisnis-kripto-abal-abal.md",
+      "title": "Makan Malam Pertama yang Berujung Seminar Blockchain",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.682258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bola-plastik.md",
+      "title": "Bola Plastik dan Strategi Diplomasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.683528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Dilema Restoran All-You-Can-Eat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.683528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-buah-ara.md",
+      "title": "Mertua dan Buah Ara yang Menentukan Takdir",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.684713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-buah-labu.md",
+      "title": "Pertemuan Penuh Labu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.684713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-buah-segar.md",
+      "title": "Pertemuan Pertama dan Perselisihan Filosofis tentang Buah Segar",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.685856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-amerika-americana.md",
+      "title": "Mertua, Kuda Kayu, dan Salad Kentang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.686462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-jepang.md",
+      "title": "Mertua Jepang dan Misteri Kitab Panduan Bonsai",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.686462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-mesir-kuno.md",
+      "title": "Mertua, Mumi, dan Kucing Firaun",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.687717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-mesopotamia-kuno.md",
+      "title": "Sebuah Malam yang Tak Terlupakan dengan Tablet Tanakh-Tanakh",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.687717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-viking.md",
+      "title": "Makan Malam dengan Helm Bertanduk",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.689031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Operasional Mertua Edisi Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.689031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-bulan-purnama.md",
+      "title": "Bulan Purnama dan Rahasia Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.690044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-bangau.md",
+      "title": "Bangau, Mertua, dan Reputasi yang Melayang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.690044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-merak.md",
+      "title": "Burung Merak dan Mertua yang Tidak Bisa Diprediksi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.691075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Mertua yang Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.692103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Kesan Pertama yang (Hampir) Sempurna",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.692103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-unta.md",
+      "title": "Rapat Pertama dengan Mertua dan Seekor Burung Unta",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.693139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-cabai.md",
+      "title": "Pertemuan Panas di Atas Piring",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.693139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-catatan-kecil.md",
+      "title": "Catatan Rahasia di Balik Hidangan Ayam",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.694165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-cegukan.md",
+      "title": "Pertemuan yang Tidak Terduga dengan Cegukan Penuh Drama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.694165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf, Sauron, dan Mertua di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.694165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-cerita-pendek.md",
+      "title": "Pertemuan Pertama dan Insiden Celana Paling Misterius di Dunia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.695193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-cerobong-asap.md",
+      "title": "Cerobong Asap dan Kejutan di Hari Bahagia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.695193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Keluarga, dan Kegagalan yang Mahal",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.696242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-danau.md",
+      "title": "Kencan di Danau dengan Misteri Terselubung",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.696242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-daur-ulang.md",
+      "title": "Daur Ulang Cinta di Hadapan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.697278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-desain-font.md",
+      "title": "Misteri Font Sans-Serif dan Pertemuan Malang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.697278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-desain-logo.md",
+      "title": "Pertemuan yang Nyaris Membawa Bencana Tipografi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.698305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-dinding-tembok.md",
+      "title": "Tembok Kebingungan di Rumah Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.698305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-donasisumbangan.md",
+      "title": "Pertemuan Mertua dan Donasi Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.698305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-dosen-filsafat.md",
+      "title": "Filosofi di Balik Sop Kaki Kambing",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.699331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-drama-berseri.md",
+      "title": "Ketika Kucing Tetangga Menjadi Saksi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.699331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-drama-sekolah.md",
+      "title": "Pertemuan Pertama yang Dramatis",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.700357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-drum-alat-musik.md",
+      "title": "Ketukan Pertama yang Salah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.700357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ekonomi-global.md",
+      "title": "Mertua, Meja Makan, dan Krisis Ekonomi Global",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.701587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ensiklopedia.md",
+      "title": "Ensiklopedia dan Tes Kewarasan di Ruang Tamu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.701587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-es-krim.md",
+      "title": "Es Krim Pistachio dan Misteri Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.702611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-es-teh.md",
+      "title": "Es Teh Dalam Perjamuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.702611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-etalase-toko.md",
+      "title": "Pertemuan Pertama di Balik Etalase",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.703639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-fairytaledongeng.md",
+      "title": "Kisah Mertua, Dongeng, dan Sepatu Emas yang Tidak Sengaja Terbawa",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.703639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-fans-club.md",
+      "title": "Pertemuan Pertama dan Klub Penggemar Sepatu Kulit",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.703639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang Pertama di Hati Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.704665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-film-berbiaya-murah.md",
+      "title": "Malam Pertama dan Film Berbiaya Murah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.704665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-film-kartun.md",
+      "title": "Kartun, Kacang Mede, dan Kebijakan Keluarga Rahasia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.705700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-firaun-mesir.md",
+      "title": "Mertua Firaun dan Sepatu Kulit Unta",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.705700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-fosil.md",
+      "title": "Fosil, Mertua, dan Kebetulan yang Paling Membingungkan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.706728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-funitur-jenis-baru.md",
+      "title": "Meja Makan yang Menentukan Nasib",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.706728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-galaksi-bintang.md",
+      "title": "Pertemuan Pertama yang Berkilauan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.707756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-game-komputer.md",
+      "title": "Turnamen Game Komputer Bersama Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.707756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gang-kecil.md",
+      "title": "Gang Sempit dan Misteri Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.708783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-garam-himalaya.md",
+      "title": "Garam Himalaya dan Pertemuan Aneh dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.708783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gas-mulia.md",
+      "title": "Pertemuan Pertama yang Berbau Helium",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.708783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gaun-malam.md",
+      "title": "Gaun Malam Penuh Intrik dan Sebuah Pertemuan yang Ganjil",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.709817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gaya-hidup-alternatif.md",
+      "title": "Mertua Veganisme dan Sepeda Lipat di Ruang Tamu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.709817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Kisah Kesan Pertama yang Sulit Dilupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.710845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gedung-bertingkat.md",
+      "title": "Mertua, Lift, dan Sepatu yang Salah Ukuran",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.710845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gelembung-sabun.md",
+      "title": "Saat Gelembung Sabun Menyelamatkan Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.711894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-geografi.md",
+      "title": "Peta Dunia dalam Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.711894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gerakan-lambat.md",
+      "title": "Mertua Gerakan Lambat dan Rahasia Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.712922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gerhana-bulan.md",
+      "title": "Malam Gerhana Bulan dan Rahasia Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.712922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gerimis.md",
+      "title": "Pertemuan yang Basah dan Memalukan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.713956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gitar.md",
+      "title": "Gitar, Mertua, dan Misteri Nada Ganjil",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.713956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Golf dan Mertua: Kombinasi yang Berpotensi Mematikan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.714984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gosip-selebriti.md",
+      "title": "Ketika Gosip Selebriti Menjadi Senjata Diplomasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.714984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-gunung-berapi.md",
+      "title": "Pertemuan Pertama dan Gunung Berapi yang Tidak Sengaja Aktif",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.714984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-halilintar.md",
+      "title": "Halilintar di Tengah Obrolan Tentang Sambal",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.716012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-halte-bus.md",
+      "title": "Halte Bus dan Misteri Kotak Bekal Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.716012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-hantu.md",
+      "title": "Makan Malam Pertama yang Berhantu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.717069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-harapan.md",
+      "title": "Harapan yang Terlalu Tinggi dan Keju yang Terlalu Banyak",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.718067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-harmonika.md",
+      "title": "Harmoni Harmonika dalam Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.718067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-harta-karun.md",
+      "title": "Rahasia Peti Pusaka Keluarga dan Ayam yang Melarikan Diri",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.718067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-helm.md",
+      "title": "Helm Cinta dan Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.719523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-hewan-purba.md",
+      "title": "Mertua, Bebek Purba, dan Kekacauan di Ruang Tamu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.719523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-hujan-es.md",
+      "title": "Es Batu dan Sebuah Restoran Cina",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.720546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-hukum-fisika.md",
+      "title": "Gravitasi Cinta dan Sepatu Hak Tinggi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.720546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Baru dan Mertua yang Terlalu Kreatif",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.721574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-hutan-lebat.md",
+      "title": "Mertua dan Hutan yang Menguji Kesabaran",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.721574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-hutan-yang-lebat.md",
+      "title": "Calon Mertua dan Hutan yang Tak Kenal Ampun",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.722608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ikan-asin.md",
+      "title": "Hari Pertama dan Aroma Ikan Asin",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.722608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ikan-hias.md",
+      "title": "Ketika Ikan Hias Menjadi Penentu Restu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.722608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ikan-hiu.md",
+      "title": "Pertemuan yang Tiba-Tiba Menjadi Ajang Hiu Nasional",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.723635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ikan-mas.md",
+      "title": "Undangan Makan Malam dan Ikan Mas yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.723635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-isi-dompet.md",
+      "title": "Dompet Misterius dan Mertua yang Terlalu Penasaran",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.724662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-isi-kulkas.md",
+      "title": "Kulkas dan Kesan Pertama yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.724662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-isyarat-tangan.md",
+      "title": "Ketika Bahasa Isyarat Jadi Strategi Diplomasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.725689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-iuran-warga.md",
+      "title": "Pertemuan Pertama yang Mengubah Definisi Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.725689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-jalan-buntu.md",
+      "title": "Pertemuan Keluarga dan Kebuntuan Filosofis di Jalan Raya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.726743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-jasa-pencucian.md",
+      "title": "Kekacauan Laundry Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.726743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-jejak-kaki.md",
+      "title": "Jejak Kaki Misterius di Hari Pertama Bertemu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.727770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-joged-dangdut.md",
+      "title": "Joged Dangdut dan Strategi Bertahan Hidup di Tengah Kekacauan Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.727770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-junk-food.md",
+      "title": "Siasat Burger dan Kentang Goreng Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.728796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kabut-tebal.md",
+      "title": "Kabut Tebal dan Cangkir Kopi Bermotif Kucing",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.728796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kacamata-baca.md",
+      "title": "Kacamata Baca dan Misteri di Balik Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.729817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kacamata.md",
+      "title": "Kacamata dan Rahasia Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.729817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kaligrafi.md",
+      "title": "Pertemuan Penuh Gaya Kaligrafi dan Kesalahpahaman di Ruang Tamu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.730850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kamus.md",
+      "title": "Kamus Sebagai Senjata Diplomasi Pertama dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.730850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kantin-sekolah.md",
+      "title": "Pertemuan Tak Terduga di Kantin Sekolah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.731873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kantong-baju.md",
+      "title": "Kantong Baju dan Rahasia Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.731873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kapal-karam.md",
+      "title": "Mertua dan Kapal Karam: Sebuah Pertemuan yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.733125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kapal-pesiar.md",
+      "title": "Kapal Pesiar, Mertua, dan Rahasia di Balik Salad Caesar",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.733125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kapal-selam.md",
+      "title": "Pertemuan Pertama yang Terjebak di Kapal Selam",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.734131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kapsul-obat.md",
+      "title": "Mertua, Kapsul Obat, dan Strategi Bertahan Hidup",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.735001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-karakter-NPC.md",
+      "title": "Pertemuan Pertama yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.735001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kaset-pita.md",
+      "title": "Kaset Pita dan Mertua di Balik Pintu Rahasia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.736020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-keadaan-distopia.md",
+      "title": "Mertua dan Undang-Undang: Panduan Bertahan Hidup di Kota Distopia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.736020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-keadaan-utopia.md",
+      "title": "Mertua di Tengah Peradaban Tanpa Kekurangan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.737046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebahagiaan.md",
+      "title": "Kebahagiaan di Balik Insiden Salad Buah dan Kursi Roda Berjalan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.737046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebijakan-pajak-baru.md",
+      "title": "Pajak Cinta dan Kejutan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.737046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebingungan.md",
+      "title": "Pertemuan Pertama yang Berakhir di Kursi Goyang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.738070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebosanan.md",
+      "title": "Strategi Menaklukkan Kebosanan di Depan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.738070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebun-sayur.md",
+      "title": "Kebun Sayur, Mertua, dan Misteri Kentang yang Hilang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.739094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kecambah.md",
+      "title": "Kecambah dan Diplomasi Dapur: Pertemuan Pertama dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.739094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kedinginan.md",
+      "title": "Kedinginan di Tengah Ritual Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.740126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kegalauan.md",
+      "title": "Galau di Ruang Tamu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.740126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kegiatan-merambah-pantai.md",
+      "title": "Perjalanan Absurd Menuju Kesan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.741170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kehabisan-persediaan.md",
+      "title": "Pertemuan Pertama yang Hampir Mengundang Kepanikan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.741170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kehausan.md",
+      "title": "Selamat Datang di Perjamuan Kehausan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.742215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kehidupan-santai.md",
+      "title": "Pertemuan Santai yang Hampir Menjadi Kompetisi Olimpiade",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.742215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kekenyangan.md",
+      "title": "Strategi Kekenyangan Pertama Bersama Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.742215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kelaparan.md",
+      "title": "Hidangan yang Tak Pernah Sampai di Meja",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.743259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kelelawar.md",
+      "title": "Serangan Kelelawar di Pertemuan Pertama dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.743259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kelomanghermit-crab.md",
+      "title": "Ketika Kelomang Menjadi Penentu Restu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.744289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kepanasan.md",
+      "title": "Ritual Ayam Panggang di Hari yang Salah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.744289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kepiting.md",
+      "title": "Kepiting di Antara Kita",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.745308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Dinner Pertama yang Terlalu Berbau Laut",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.745308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-keripik.md",
+      "title": "Keripik Ketegangan di Malam Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.746329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kertas-kosong.md",
+      "title": "Pertemuan Pertama yang Membingungkan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.746329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kerupuk.md",
+      "title": "Kerupuk Pertama dan Mertua yang Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.747353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kesepian.md",
+      "title": "Pertemuan Formal yang Tidak Sengaja Mengubah Hidup",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.747353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kisah-petualangan.md",
+      "title": "Ketika Mertua Adalah Detektif Rahasia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.748463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kliping-berita.md",
+      "title": "Pertemuan Pertama dan Kliping Berita Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.749488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-koboi.md",
+      "title": "Ketika Koboi dan Mertua Berbenturan di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.749488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-koleksi-perangko.md",
+      "title": "Misteri Perangko yang Memecah Keheningan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.750504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kombinasi-warna.md",
+      "title": "Teh Hijau dan Jas Ungu: Kisah Memalukan Pertama Kali Bertemu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.750504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-komputer-kuantum.md",
+      "title": "Pertemuan Pertama dan Logika Kuantum",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.751526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kopi-instan.md",
+      "title": "Pertemuan Pertama dan Misteri Kopi Instan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.751526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kosmetik.md",
+      "title": "Lipstik, Blush On, dan Kehancuran Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.752557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kota-bawah-tanah.md",
+      "title": "Makan Malam Pertama di Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.752557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kriteria-barang-mewah.md",
+      "title": "Pertemuan Pertama dan Kursi Emas Berlapis Drama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.753603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kuda-terbang.md",
+      "title": "Kuda Terbang Pertama yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.753603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kuliner-ekstrim.md",
+      "title": "Masalah Kuliner Paling Gila di Dunia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.753603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kunang-kunang.md",
+      "title": "Malam Pertama dengan Mertua dan Parade Kunang-Kunang yang Tidak Diundang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.754627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kura-kura.md",
+      "title": "Kura-Kura di Tengah Kecanggungan Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.754627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Kesalahan Strategis di Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.755651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lagu-pengantar-tidur.md",
+      "title": "Lagu Pengantar Tidur dan Mertua Pertama Kali",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.755651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lampu-hemat-energi.md",
+      "title": "Malam Penuh Cahaya dan Kesalahpahaman",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.756703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lapangan-kosong.md",
+      "title": "Ujian Besar di Lapangan Kosong",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.756703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-laut-dalam.md",
+      "title": "Mertua, Laut Dalam, dan Rahasia Ikan Paruh Pipa",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.757727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lelucon.md",
+      "title": "Pertemuan Pertama yang Tak Terlupakan di Balik Sekat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.757727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lemari-besi.md",
+      "title": "Lemari Besi, Sang Katalis Kesan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.758778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-libur-panjang.md",
+      "title": "Libur Panjang dan Rahasia Rahasia di Lemari Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.758778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lorong-bawah-tanah.md",
+      "title": "Mertua di Lorong Bawah Tanah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.758778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lukisan-abstrak.md",
+      "title": "Lukisan Abstrak dan Teori Mertua tentang Laba-Laba yang Melukis",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.759799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lukisan-gua.md",
+      "title": "Hari Pertama Bertemu Mertua dan Insiden Lukisan Gua yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.760852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lumba-lumba.md",
+      "title": "Lumba-Lumba, Mertua, dan Salad yang Terlalu Banyak Bawang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.760852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-lupa.md",
+      "title": "Pertemuan Pertama yang Terlupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.761855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-makan.md",
+      "title": "Makan Malam Pertama dan Misteri Sup Bayangan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.761855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-makanan-fermentasi.md",
+      "title": "Mertua, Makanan Fermentasi, dan Rasa Malu Seumur Hidup",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.761855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mandi.md",
+      "title": "Momen Mandi yang Mengubah Segalanya di Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.763261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-manusia-masa-depan.md",
+      "title": "Pertemuan Pertama yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.764444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-manusia-purba.md",
+      "title": "Mertua dan Manusia Purba di Malam Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.765552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-marketing.md",
+      "title": "Pemasaran Cinta di Tengah Ketidaknyamanan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.766065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-martabak.md",
+      "title": "Martabak dan Strategi Diplomasi Menantu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.766065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mata-uang-kuno.md",
+      "title": "Perjamuan Pertama dan Misteri Koleksi Koin Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.767103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-matahari-terbenam.md",
+      "title": "Pertemuan Pertama yang Dirasuki Matahari Terbenam",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.767103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-matahari-terbit.md",
+      "title": "Matahari Terbit, Kopi Hangus, dan Mertua Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.768109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-matematika.md",
+      "title": "Mertua Dan Matematika: Kombinasi yang Lebih Rumit Dari Persamaan Diferensial",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.768109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-memasak.md",
+      "title": "Mertua, Memasak, dan Cita Rasa dari Resep Seabad Lalu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.769130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-membaca-terbalik.md",
+      "title": "Pertemuan Pertama dan Seni Membaca Terbalik",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.769130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-membaca.md",
+      "title": "Membaca Kitab Rahasia Dalam Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.770160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mengantuk.md",
+      "title": "Rapat Perdana yang Terlalu Nyenyak",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.770160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mengetik.md",
+      "title": "Pertemuan Pemula yang Berakhir dengan Tuts",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.771204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-menguap-ngantuk.md",
+      "title": "Menguap di Tengah Diplomasi Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.771204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mental-baja.md",
+      "title": "Ketika Mental Baja Bertemu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.772228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mikroskop.md",
+      "title": "Mikroskop dan Misteri di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.772228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mimpi-buruk.md",
+      "title": "Jam Makan Malam dan Mimpi Buruk di Dunia Nyata",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.773253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mimpi.md",
+      "title": "Malam Mimpi dan Mertua yang Tidak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.773253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-miniatur-hewan-plastik.md",
+      "title": "Ketika Miniatur Hewan Plastik Menentukan Nasib Cinta",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.774283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-minuman-non-alkohol.md",
+      "title": "Teh Hijau, Jus Wortel, dan Mertua yang Berhati Baja",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.774283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-minuman-soda.md",
+      "title": "Soda yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.775308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-minyak-angin.md",
+      "title": "Kisah Minyak Angin dan Mertua Pertama Kali",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.775850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-monitor-CRT-hitam-putih.md",
+      "title": "Pertemuan Pertama yang Membawa Monitor CRT",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.776617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-msg-monosodium-glutamat.md",
+      "title": "Ketika Kesalahpahaman MSG Berujung pada Petaka Kuliner",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.776617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-mumi-mesir.md",
+      "title": "Mumi Mesir di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.777718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-musik-instrumental.md",
+      "title": "Simfoni Canggung di Ruang Tamu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.777718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Celana Berbulu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.777718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-nada-musik.md",
+      "title": "Serenade Kacau di Ruang Tamu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.779071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-nafsu-makan.md",
+      "title": "Lamaran dengan Lasagna Tak Kasatmata",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.779071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-nasi.md",
+      "title": "Nasi dan Pertemuan Pertama: Kisah Perjamuan Paling Absurd",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.780074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-naskah-kuno.md",
+      "title": "Naskah Kuno dan Kesan Pertama yang Hampir Membunuh",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.780935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-nelayan.md",
+      "title": "Nelayan, Mertua, dan Sepanci Sup Ikan yang Melampaui Ekspektasi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.780935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-nostalgia.md",
+      "title": "Menikah dan Misteri Nostalgia Ayam Panggang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.782074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-novel-klasik.md",
+      "title": "Pertemuan Pertama dan Kesalahpahaman Shakespearean",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.782074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-obat-batuk-sirup.md",
+      "title": "Pertemuan Sirup dan Kesalahan Kultural",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.783055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-obat-nyamuk.md",
+      "title": "Malam Pertama, Mertua, dan Obat Nyamuk yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.783055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-olahraga-tinju.md",
+      "title": "Sarung Tinju dan Teh Hangat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.784056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-otak-yang-cerdas.md",
+      "title": "Ketika Mertua Adalah Pemecah Teka-Teki Profesional",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.784056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Tikus dan Reputasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.784945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-papan-reklame.md",
+      "title": "Ketika Papan Reklame Jadi Perantara Cinta dan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.784945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-paracetamol.md",
+      "title": "Pil Cerita Canggung di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.784945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Mertua dalam Skenario Penuh Strategi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.786078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pedang-mainan.md",
+      "title": "Malam Yang Terlalu Bermain Pedang untuk Mertua Pertama Kali",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.786863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pejalan-kaki.md",
+      "title": "Mertua, Pejalan Kaki, dan Sepatu yang Terlalu Banyak",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.786863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pelangi-sore.md",
+      "title": "Warna-Warni Mertua dan Pelangi Sore",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.787865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pembaca-berita.md",
+      "title": "Mertua, Pembaca Berita, dan Ketegangan yang Berlebihan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.788335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-penemuan-bersejarah.md",
+      "title": "Pertemuan Formal dan Fosil Ayam Bersejarah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.788966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pengetahuan-trivia.md",
+      "title": "Pertemuan Trivia yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.788966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-penggemukan-ternak.md",
+      "title": "Strategi Tepat Menyambut Mertua dan Rahasia Bobot Sapi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.790081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-penghuni-apartemen.md",
+      "title": "Pertemuan Pertama dengan Mertua dan Penghuni Apartemen yang Absurd",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.790081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-penghuni-gua.md",
+      "title": "Makan Malam Bersama Mertua dan Penghuni Gua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.791193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-penjual-kaki-lima.md",
+      "title": "Strategi Baso Pertama dan Kesalahan Fatal",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.791193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-penyakit-karangan.md",
+      "title": "Tamu Malam dengan Sindrom Kaki-Terlalu-Jujur",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.792194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-penyu.md",
+      "title": "Mertua Penyu dan Skenario Konyol di Antara Kita",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.792194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perang-makanan.md",
+      "title": "Pertemuan Pertama yang Meledak dengan Saus Tomat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.793171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Kue Bolu yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.793171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perbaikan-jalan.md",
+      "title": "Pertemuan Pertama dan Lubang Misterius di Tengah Jalan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.794173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perbaikan-rumah.md",
+      "title": "Pertemuan Pertama dan Sekrup yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.794173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Jalan Menuju Hati Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.794173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perikanan.md",
+      "title": "Memancing Restu di Tengah Kecanggungan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.795618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perisa-makanan-buatan.md",
+      "title": "Aroma Mertua dan Misteri Perisa Buatan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.796722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perjalaman-antariksa.md",
+      "title": "Pertemuan di Ruang Tunggu Stasiun Antariksa Nyaris-Runtuh",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.797728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perjalanan-darat.md",
+      "title": "Perjalanan Darat Pertama yang Berakhir di Stasiun Api Ungu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.798286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perjalanan-laut.md",
+      "title": "Percakapan Berlayar dan Rahasia Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.798286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-perjalanan-udara.md",
+      "title": "Pertemuan Pertama yang Terlalu Mengudara",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.799315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-permainan-kartu.md",
+      "title": "Malam Pertama Bermain Kartu dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.800328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-permainan-sulap.md",
+      "title": "Sulap Rahasia dan Mertua yang Penuh Ekspektasi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.801068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-permainan-ular-tangga.md",
+      "title": "Pertemuan Pertama yang Licin Seperti Ular dan Tangga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.801068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-permen-coklat.md",
+      "title": "Permen Coklat dan Sang Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.802070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-permen-rasa-baru.md",
+      "title": "Karier Permen dan Bencana Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.802070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Mertua dalam Diplomasi Teh",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.802956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-persilangan-hewan-antar-spesies.md",
+      "title": "Malam Pertama Bertemu Mertua dan Seekor Ayamberuang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.802956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Hidangan Bertajuk Bunga Bayam dan Rahasia Botanikal",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.802956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pesawat-antik.md",
+      "title": "Pesawat Antik dan Ayah Mertua yang Terobsesi dengan Penerbangan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.804332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pesta-tidak-jelas.md",
+      "title": "Malam yang Tak Terlupakan di Pesta Tematik \"Suku Terkutuk\"",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.804883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-peta-dunia.md",
+      "title": "Peta Dunia dan Pertemuan Paling Canggung di Ruang Tamu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.805406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-petir-menyambar.md",
+      "title": "Sambaran Petir, Sup Ayam, dan Tragedi Jas Hujan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.805406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-piano.md",
+      "title": "Piano, Pakaian Formal, dan Seekor Kucing yang Tidak Diundang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.806408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pikiran.md",
+      "title": "Pikiran-Pikiran yang Membingungkan dalam Pertemuan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.807150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pintu-gerbang.md",
+      "title": "Gerbang Penghakiman Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.807150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-piring-terbang.md",
+      "title": "Piring Terbang Mertua dan Seni Hidup Berdamai dengan Kepanikan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.807150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pisau.md",
+      "title": "Pisau, Panci, dan Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.808336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pistol-air.md",
+      "title": "Pertemuan Basah Pertama dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.809071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pizza.md",
+      "title": "Pizza dan Mertua di Meja Drama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.809071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pohon-tertinggi.md",
+      "title": "Mertua, Pohon Tertinggi, dan Kebodohan yang Nyaris Epik",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.810072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-politik-nasional.md",
+      "title": "Ketika Politik Menjadi Menu Makan Malam Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.810072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pomade.md",
+      "title": "Pertemuan Pertama dan Pomade Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.810072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Pertemuan dengan Mertua yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.811446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-printer-makanan-3D.md",
+      "title": "Mertua, Printer Makanan 3D, dan Masalah Kue Tak Berdosa",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.811446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-procrastination.md",
+      "title": "Pertemuan Pertama yang Tertunda-Tunda",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.812450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-protein-shake.md",
+      "title": "Ketika Protein Shake Menjadi Penyelamat Cinta",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.813471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-pupuk-kandang.md",
+      "title": "Pertemuan Pertama yang Harum Tak Terlupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.814553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-putri-duyung.md",
+      "title": "Makan Malam Formal dan Seekor Putri Duyung",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.815560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rakit.md",
+      "title": "Rakit Penguji Kesabaran",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.815560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rambu-lalu-lintas-baru.md",
+      "title": "Pertemuan Pertama yang Dikuasai oleh Rambu Lalu Lintas",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.816682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rambut-palsu.md",
+      "title": "Mertua Rambut Palsu dan Rahasia Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.817719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Misteri Tumbukan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.817719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ransum-makanan.md",
+      "title": "Ransum Pertama dan Tulang Punggung Diplomasi Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.817719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rasa-malas.md",
+      "title": "Pertemuan Pertama yang Sangat Malas",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.818981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rasa-penasaran.md",
+      "title": "Misteri Keranjang Rotan dan Tatapan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.818981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rasi-bintang.md",
+      "title": "Malam Penuh Bintang dan Mertua yang Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.819993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rawa-yang-seram.md",
+      "title": "Rawa Pertemuan Pertama yang Penuh Keanehan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.820448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rejeki-nomplok.md",
+      "title": "Mertua, Rejeki Nomplok, dan Seekor Ayam yang Sangat Kaya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.820448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-reklamasi-pantai.md",
+      "title": "Perjalanan Menuju Kesempurnaan Ikan Bakar",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.821450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rempah-rempah.md",
+      "title": "Rempah Rempah dan Strategi Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.821450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rental-kendaraan-aneh.md",
+      "title": "Pertemuan Pertama dengan Mertua dan Kendaraan yang Menguji Kesabaran",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.822450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Kejutan di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.823195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-restoran.md",
+      "title": "Restoran dan Strategi Rahasia Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.823195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ribuan-akun-gmail.md",
+      "title": "Pertemuan Pertama yang Penuh Email",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.824196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-robot.md",
+      "title": "Robot Di Tengah Ketegangan Keluarga Baru",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.824196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rumah-kosong.md",
+      "title": "Pertemuan Pertama Yang Penuh Misteri dan Kursi Lipat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.825077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-rusa.md",
+      "title": "Rusa dan Cinta di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.825077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sambal-pedas.md",
+      "title": "Sambal Yang Meluluhkan Hati Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.825077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pedang Samurai dan Sop Buntut",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.826454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sarung-tangan.md",
+      "title": "Sarung Tangan dan Mertua dalam Pertemuan Paling Absurd",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.826454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-science-fiction.md",
+      "title": "Mertua Saya Seorang Insinyur Waktu yang Sangat Praktis",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.827494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sejarah.md",
+      "title": "Pertemuan Pertama yang Melibatkan Sejarah dan Sekotak Fosil Ayam",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.827494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sekolah-bagi-calon-supervillain.md",
+      "title": "Menantu Supervillain dan Sekolah yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.828496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-selfie.md",
+      "title": "Keanehan Pertama dalam Pertemuan dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.829103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-semak-belukar.md",
+      "title": "Semak Belukar Yang Hampir Menghancurkan Hubungan Keluarga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.829103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-semboyan-perusahaan.md",
+      "title": "Slogan Bukan Sekadar Omong Kosong",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.830174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-senapan-mainan.md",
+      "title": "Senapan Mainan dan Mertua yang Terlalu Serius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.830174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-seniman-jalanan.md",
+      "title": "Lukisan Jalanan, Martabak, dan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.831199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sepatu-berhak-tinggi.md",
+      "title": "Pertemuan Pertama dan Sepatu Berhak Tinggi yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.831199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sepatu-roda.md",
+      "title": "Sepatu Roda di Hari Pertama Bertemu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.831199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Kesan Pertama yang Nyaris Gagal Total",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.832216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-serangan-hama.md",
+      "title": "Serangan Semut dan Mertua yang Hampir Menjadi Korban",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.832216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-serangga.md",
+      "title": "Sandiwara Rayap dan Sesi Pertama dengan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.833491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-siaran-radio.md",
+      "title": "Tamu dengan Frekuensi yang Salah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.833491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sinar-laser.md",
+      "title": "Mertua, Sinar Laser, dan Kunci Keberuntungan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.834493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-singkongubi.md",
+      "title": "Pertemuan Ubi yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.834493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sinyal-asap.md",
+      "title": "Ketika Sinyal Asap Jadi Bahasa Cinta",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.835577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sirkus.md",
+      "title": "Sirkus Rahasia dan Mertua yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.835577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sistem-operasi-DOS.md",
+      "title": "Ayah Mertua, DOS, dan Kode Error di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.836579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sketsa-wajah.md",
+      "title": "Sketsa Pertemuan Pertama yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.837019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-skripsi-mahasiswa.md",
+      "title": "Skripsi di Meja Makan dan Mertua yang Tidak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.837019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-soto-jenis-baru.md",
+      "title": "Soto Revolusi Pertemuan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.838022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sound-effects.md",
+      "title": "Suara-Suara Takdir di Ruang Tamu Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.838022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-spidol-warna.md",
+      "title": "Spidol Warna dan Pertemuan yang Hampir Membuatku Diwariskan Anak Kucing",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.838022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-studi-tur-murid-murid-SD.md",
+      "title": "Ketika Mertua Bertemu Murid SD di Museum Fosil",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.839401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Karpet Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.839401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-suara-bising.md",
+      "title": "Pertemuan dengan Mertua dan Misteri Mesin Pengupas Kentang",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.840403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-suara-jangkrik.md",
+      "title": "Jangkrik dalam Perjamuan Malam yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.840403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sumber-energi.md",
+      "title": "Pertemuan Energi Tak Terduga di Ruang Tamu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.840403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sumpit.md",
+      "title": "Pertemuan Pertama yang Mengguncang Dunia (Sumpit, Stres, dan Secuil Keajaiban)",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.841799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sungai.md",
+      "title": "Sungai Rahasia dan Sepatu Formal",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.841799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-sunyi-senyap.md",
+      "title": "Pertemuan Pertama yang Heningnya Melebihi Kuburan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.841799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-supermarket.md",
+      "title": "Pertemuan Absurd dengan Mertua di Lorong Mie Instan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.843213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-supernova-bintang.md",
+      "title": "Pertemuan dengan Mertua dan Supernova yang Tidak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.843213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-surat-dalam-botol.md",
+      "title": "Pertemuan Pertama dan Botol Misterius yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.843213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-surplus-panen.md",
+      "title": "Rapat Keluarga dan Tumpukan Stroberi yang Mengancam",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.844651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-suvenir-wisata.md",
+      "title": "Suvenir Misterius dan Mertua yang Tak Terduga",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.845655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-taman-bunga-liar.md",
+      "title": "Pertemuan Aneh di Taman Bunga Liar",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.846214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tambak-ikan.md",
+      "title": "Debut di Tambak Ikan dan Strategi Bertahan Hidup",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.846214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Rapat Keluarga yang Nyaris Memakan Korban",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.847583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanaman-langka.md",
+      "title": "Tanaman Langka dan Mertua yang Suka Bertanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.847583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Malam Makan Malam dan Tanaman GMO yang Menyelamatkan Nama Baik",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.848586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanda-baca-tambahan.md",
+      "title": "Makan Malam Bersama Mertua dan Tanda Baca Tambahan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.848586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanda-tangan.md",
+      "title": "Tanda Tangan Perdamaian yang Menegangkan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.848586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tarian-hujan.md",
+      "title": "Tarian Hujan Pertama dan Mertua Kedua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.849962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tas-belanja.md",
+      "title": "Pertemuan Tas Belanja dan Mertua di Lorong Supermarket",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.849962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tata-bahasa.md",
+      "title": "Pertemuan Tatabahasa dengan Calon Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.850964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-teka-teki.md",
+      "title": "Teka-Teki di Balik Pintu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.851431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-telegram.md",
+      "title": "Telegram Pertama dan Mertua yang Misterius",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.851431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-telepati.md",
+      "title": "Pikiran Pertama yang Salah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.852432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Misteri di Balik Piring Porcelain",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.852432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tenaga-nuklir.md",
+      "title": "Reaktor Cinta dan Ketakutan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.852432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-teropong.md",
+      "title": "Teropong di Hari Pertama Bertemu Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.853776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tersandung.md",
+      "title": "Tersandung di Tangga Menuju Cinta",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.853776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tidur.md",
+      "title": "Malam Aneh di Rumah Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.854778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Misteri Mertua yang Terlalu Bersemangat",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.855180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tokoh-figuran.md",
+      "title": "Mertua dan Figuran yang Tak Pernah Dikontrak",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.855180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Mertua dan Tombol Setuju di Aplikasi",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.856181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-traktiran.md",
+      "title": "Traktiran yang Melibatkan Filosofi Nasi Goreng",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.856181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-traktor.md",
+      "title": "Traktor Impian dan Pertemuan yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.857108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-trenggiling.md",
+      "title": "Trenggiling dan Strategi Menyelamatkan Citra di Depan Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.857108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-tulisan-sandi.md",
+      "title": "Resepsi Keluarga dengan Tulisan Rahasia",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.858110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-turis-dari-planet-lain.md",
+      "title": "Mertua dan Turis Antarplanet di Meja Makan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.858110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Misteri Dasar Mertua",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.858110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-ukiran-tangan.md",
+      "title": "Seni Ukir yang Mengubah Segalanya di Pertemuan Pertama",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.859544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-vampir.md",
+      "title": "Makan Malam Bersama Mertua yang Sedikit Berdarah",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.860068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-vitamin-C.md",
+      "title": "Hari yang Terlalu Berwarna Oranye",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.860068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-waktu.md",
+      "title": "Jam Tangan, Mertua, dan Ilmu Penghitungan Waktu",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.861333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-warung-pojok.md",
+      "title": "Mertua dan Misteri Sate Kecap Warung Pojok",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.861333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Bagaimana Saya Bertemu Mertua dan Seekor Lumba-Lumba Jadi-Jadian",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.862335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-wisata-alam.md",
+      "title": "Pertemuan Pertama di Lembah Kupu-kupu yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.862335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-wisata-kota.md",
+      "title": "Wisata Kota yang Hampir Membinasakan Citra Diri",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.863347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-zebra.md",
+      "title": "Pertemuan Pertama yang Tak Direncanakan Melibatkan Zebra",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.863347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Pertemuan-pertama-dengan-mertua-yang-melibatkan-zombie.md",
+      "title": "Pertemuan Pertama yang Sulit Dilupakan",
+      "path": "chatgpt/tematik/Pertemuan Pertama dengan Mertua/Pertemuan-pertama-dengan-mertua-yang-melibatkan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:46.864359+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1724,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1724,
+  "lastUpdated": "2025-05-09T03:29:18.361301+00:00"
+}

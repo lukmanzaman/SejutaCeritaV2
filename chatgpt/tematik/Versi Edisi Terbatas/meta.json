@@ -1,0 +1,3519 @@
+{
+  "name": "Versi Edisi Terbatas",
+  "path": "chatgpt/tematik/Versi Edisi Terbatas",
+  "files": [
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Angket-Yang-Aneh.md",
+      "title": "Edisi Terbatas Angket Yang Menghancurkan Logika",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.258029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Ayam.md",
+      "title": "Ayam Edisi Terbatas dan Konspirasi Restoran Pinggiran Kota",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.259032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Balon-Udara.md",
+      "title": "Balon Udara yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.259032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Ban-Bekas.md",
+      "title": "Ban Bekas Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.260032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Bantal-Guling.md",
+      "title": "Bantal Guling Edisi Terbatas yang Membuat Pasar Gelisah",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.260032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Batu-Bata.md",
+      "title": "Batu Bata Premium yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.261269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Bawang-Putih.md",
+      "title": "Bawang Putih Spesial: Petualangan di Dunia Kuliner Kelas Atas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.261269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Bebek.md",
+      "title": "Bebek Eksklusif dan Perburuan Tak Terduga",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.262271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Beras.md",
+      "title": "Beras Edisi Terbatas dan Konspirasi di Balik Nasi Goreng Termahal",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.262271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Botol-Kaca.md",
+      "title": "Kehebohan Kolektor Botol Kaca Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.263299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Buah-Mangga.md",
+      "title": "Mangga Edisi Terbatas dan Konsultan Rasa Global",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.263299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Buah-Nanas.md",
+      "title": "Misteri Nanaspocalypse Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.263299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan Edisi Terbatas yang Terlalu Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.264311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Bunga-Mawar.md",
+      "title": "Mawar yang Menyebabkan Kekacauan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.264311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Cendol.md",
+      "title": "Cita Rasa Terlarang dari Cendol Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.265833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Cermin.md",
+      "title": "Cermin Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.265833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Cokelat-Batangan.md",
+      "title": "Rahasia Cokelat Batangan Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.265833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Daftar-belanja.md",
+      "title": "Daftar Belanja Edisi Terbatas: Sebuah Komedi Tragis",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.267251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Dasi-Kupu-kupu.md",
+      "title": "Perburuan Dasi Kupu-Kupu Edisi Terbatas Teraneh di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.267251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Donat.md",
+      "title": "Donat Legendaris dengan Taburan Misteri",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.267251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Drama-Radio.md",
+      "title": "Misteri di Balik Drama Radio Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.268253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Ember-air.md",
+      "title": "Strategi Ember Air Edisi Terbatas yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.268253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Gamelan.md",
+      "title": "Edisi Terbatas Gamelan dan Misteri Nada Hilang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.269651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Gelas.md",
+      "title": "Gelas Edisi Terbatas dengan Kisah Tak Terduga",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.269651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Gudang.md",
+      "title": "Gudang Edisi Terbatas dan Misteri Karton Kosong",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.269651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Halaman-rumah.md",
+      "title": "Perburuan Halaman Rumah Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.270838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Ikan-tuna.md",
+      "title": "Ikan Tuna Edisi Terbatas dan Konspirasi Restoran Sushi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.271354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Jalan-Setapak.md",
+      "title": "Jalan Setapak Edisi Terbatas dan Masalah Jeda Semesta",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.271354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Jam-Dinding.md",
+      "title": "Jam Dinding yang Menentukan Takdir",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.271354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Jendela.md",
+      "title": "Jendela Edisi Terbatas dan Ilusi Kebahagiaan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.272356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Jeruk.md",
+      "title": "Jeruk yang Hanya Ada Satu",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.272356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kacang.md",
+      "title": "Kacang Premium dan Konspirasi Rahasia Klub Kacang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.273668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kalkulator.md",
+      "title": "Kalkulator Edisi Terbatas dan Misteri Angka yang Hilang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.273668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kambing.md",
+      "title": "Kambing Edisi Terbatas dan Konspirasi Susu Tanpa Busa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.274502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kasur.md",
+      "title": "Kasur Edisi Terbatas dan Rahasia Besar di Baliknya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.274502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kebun-binatang.md",
+      "title": "Kebun Binatang Eksklusif dengan Tiket yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.274502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Keju.md",
+      "title": "Keju Langka yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.275548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat yang Mengubah Sejarah",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.276490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kentang-Goreng.md",
+      "title": "Kentang Goreng Edisi Terbatas yang Membuat Sejarah",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.276490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kerajinan-tangan.md",
+      "title": "Kerajinan Tangan Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.277556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Keranjang.md",
+      "title": "Keranjang Eksklusif Klub Empat Puluh Delapan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.277556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kereta-Api.md",
+      "title": "Kereta Api Edisi Terbatas yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.278598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kipas-Angin.md",
+      "title": "Kisah Kipas Angin Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.278598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk Edisi Terbatas dan Misteri di Balik Labelnya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.278598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Korek-Api.md",
+      "title": "Korek Api Edisi Terbatas dan Klub Rahasia Penyulut",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.279615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kue-lebaran.md",
+      "title": "Kue Lebaran Edisi Terbatas dan Insiden di Pasar Tumpah",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.279615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Kunci-Gembok.md",
+      "title": "Kunci Gembok Edisi Terbatas Yang Mengubah Dunia (Tapi Tidak Dengan Cara yang Anda Harapkan)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.280636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Lampu-Minyak.md",
+      "title": "Rahasia Perlawanan Lampu Minyak Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.280636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Lauk-pauk.md",
+      "title": "Strategi Rahasia Lauk Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.281661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Lem-Super.md",
+      "title": "Misteri Lem Super Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.281661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Lilin.md",
+      "title": "Lilin Edisi Terbatas yang Mengubah Nasib",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.282685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Lonceng.md",
+      "title": "Lonceng Edisi Terbatas dan Keagungan yang Tersisa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.282685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Madu-Lebah.md",
+      "title": "Madu Lebah Eksklusif dan Kegilaan Pasar Super",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.283715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Mainan-Anak-anak.md",
+      "title": "Rahasia Mainan Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.283715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Meja.md",
+      "title": "Kehebohan Meja Edisi Terbatas di Tengah Kota Tertinggal",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.283715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Menu-sarapan.md",
+      "title": "Keajaiban Menu Sarapan Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.284740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Mie-Instan.md",
+      "title": "Kehebohan Mie Instan Rasa Kosmos yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.284740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Nyamuk.md",
+      "title": "Nyamuk Edisi Terbatas dan Konspirasi Gigitan Logis",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.285764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Obeng.md",
+      "title": "Obeng Edisi Terbatas dan Kebohongan Terbesar di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.285764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Oreo.md",
+      "title": "Biskuit Rahasia yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.286789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Pakan-Ternak.md",
+      "title": "Pakan Ternak Premium dan Revolusi Peternakan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.286789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Paku.md",
+      "title": "Paku Edisi Terbatas dan Kekacauan di Toko Besi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.287819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Panci.md",
+      "title": "Panci Edisi Terbatas dan Misteri di Balik Kompetisi Memasak Desa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.287819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Patung.md",
+      "title": "Kolektor Patung yang Terjebak dalam Seminar MLM",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.288844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Pelelangan.md",
+      "title": "Pelelangan Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.288844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Permen-Karet.md",
+      "title": "Kehebohan Permen Karet Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.289868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Piring.md",
+      "title": "Piring Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.289868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Pisang.md",
+      "title": "Pisang Eksklusif yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.290893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Pohon-kelapa.md",
+      "title": "Pohon Kelapa Premium dan Drama di Pantai Tropis",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.290893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Roti-Bakar.md",
+      "title": "Roti Bakar Premium yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.291877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Roti-Tawar.md",
+      "title": "Roti Tawar Edisi Terbatas dan Konspirasi Klub Sandwich Rahasia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.291877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sabun.md",
+      "title": "Sabun Edisi Terbatas dan Misteri di Balik Buihnya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.292936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sandal-Jepit.md",
+      "title": "Sandal Jepit yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.292936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sapi.md",
+      "title": "Sapi Terbatas Edisi Kolektor: Revolusi di Ladang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.293975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sapu-Lidi.md",
+      "title": "Sapu Lidi Terbatas yang Mengubah Nasib",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.293975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Selai-Kacang.md",
+      "title": "Selai Kacang Terlangka di Dunia dan Drama Supermarket Paling Absurd",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.294988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Selang-Air.md",
+      "title": "Selang Air Edisi Terbatas dan Pertarungan Hidup-Mati di Taman",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.294988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Semangka.md",
+      "title": "Rahasia di Balik Semangka Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.296011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sendok-garpu.md",
+      "title": "Persekongkolan di Dunia Peralatan Makan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.296011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sepatu.md",
+      "title": "Sepatu yang Hanya Bisa Dipakai di Hari Selasa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.297036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Setrika.md",
+      "title": "Setrika Edisi Terbatas yang Membawa Kekacauan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.297036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sikat-Gigi.md",
+      "title": "Perburuan Sikat Gigi Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.297036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sisir.md",
+      "title": "Sisir Edisi Terbatas dan Konspirasi Rambut Tak Tertata",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.298060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sofa.md",
+      "title": "Sofa Edisi Terbatas dan Konspirasi Keabadian",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.298060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sosis.md",
+      "title": "Sosis Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.299084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Sprei.md",
+      "title": "Sprei Edisi Terbatas yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.299084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.300114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Tanaman-hias.md",
+      "title": "Tanaman Hias yang Menentukan Nasib Dunia Perbankan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.300114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Tas-Sekolah.md",
+      "title": "Tas Sekolah yang Mengubah Dunia (Secara Kebetulan)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.301139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau Edisi Terbatas di Desa Tehujan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.301139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Telur-Asin.md",
+      "title": "Telur Asin Sekali Seumur Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.302163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Edisi Terbatas Tahu Sultan yang Menghebohkan Pasar Tradisional",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.302163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Terompet.md",
+      "title": "Terompet Edisi Terbatas yang Menyebabkan Kekacauan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.302163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Topi.md",
+      "title": "Misteri Topi Edisi Terbatas dalam Kehidupan Sehari-hari",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.303188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Uang-receh.md",
+      "title": "Koleksi Uang Receh Edisi Terbatas yang Mengubah Hidup Pak Suparjo",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.303188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Udang-Goreng.md",
+      "title": "Udang Goreng Edisi Terbatas dan Konspirasi Klub Rahasia Penggorengan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.304217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Wortel.md",
+      "title": "Wortel Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.304217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-Yoghurt.md",
+      "title": "Yoghurt dan Persaingan Mematikan di Dunia Kuliner",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.305242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-action-figure.md",
+      "title": "Perburuan Action Figure Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.305242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-akrobat.md",
+      "title": "Akrobat Edisi Terbatas dan Misteri yang Tidak Perlu",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.305242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-akuarium.md",
+      "title": "Akuarium Premium yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.306282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-album-foto.md",
+      "title": "Album Foto Edisi Terbatas dan Misteri Terkutuknya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.306282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-alien-miskroskopis.md",
+      "title": "Koleksi Alien Mikroskopis Edisi Terbatas dan Kacamata Pembesar Palsu",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.307518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-alternatif-dari-internet.md",
+      "title": "Alternatif dari Internet yang Lebih Lambat dan Lebih Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.307518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-alun-alun.md",
+      "title": "Misteri Edisi Terbatas Alun-Alun yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.308583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-alur-cerita.md",
+      "title": "Alur Cerita yang Sangat Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.309179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-anggota-DPR.md",
+      "title": "Saat Anggota DPR Menjadi Koleksi Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.309179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-angin-ribut.md",
+      "title": "Kolektor Angin Ribut Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.310181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-angin.md",
+      "title": "Lelang Angin Premium",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.310181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-anjing-laut.md",
+      "title": "Anjing Laut Edisi Terbatas dan Kehebohan di Pusat Perbelanjaan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.310181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-arsip-digital.md",
+      "title": "Arsip Digital Paling Langka dan Pertemuan di Kafe Pinggir Kota",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.311500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Membingungkan dan Sangat Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.311500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-asam-cuka.md",
+      "title": "Asam Cuka Premium dan Rahasia Dunia Kuliner",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.312502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-asuransi-yang-tidak-umum.md",
+      "title": "Program Asuransi untuk Skenario yang Sangat Tidak Mungkin",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.312934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-audisi-superhero.md",
+      "title": "Audisi Superhero Dengan Seleksi Khusus Untuk Yang Tidak Khusus",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.312934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-awan-mendung.md",
+      "title": "Koleksi Awan Mendung Premium",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.313936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ayam-goreng.md",
+      "title": "Ayam Goreng yang Mengubah Takdir Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.313936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-badai-salju.md",
+      "title": "Badai Salju Edisi Terbatas dan Kesalahpahaman yang Membekukan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.314768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bajak-laut.md",
+      "title": "Bajak Laut Edisi Terbatas dan Misteri Rum Botol Kembar",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.314768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-baju-baru.md",
+      "title": "Baju Baru yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.315770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-baju-bekas.md",
+      "title": "Baju Bekas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.315770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-baju-hazmat.md",
+      "title": "Baju Hazmat Edisi Terbatas dan Konspirasi Pasar Gelap Parfum",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.315770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bakso.md",
+      "title": "Bakso Edisi Terbatas dan Klub Rahasia dengan Aturan Aneh",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.317080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-balsem-gosok.md",
+      "title": "Balsem Gosok dan Rahasia Perburuan Mahakarya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.317080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-banjir.md",
+      "title": "Banjir Premium dengan Fitur Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.317080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Edisi Terbatas Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.318384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-barang-retro.md",
+      "title": "Sepatu Roller dengan Formula Rahasia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.318384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-barang-teraneh-yang-dijual-online.md",
+      "title": "Penemuan Hebat yang Menenggelamkan Logika",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.319387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bayangan.md",
+      "title": "Bayangan Premium dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.319387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bedak-talkum.md",
+      "title": "Bedak Talkum Edisi Terbatas yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.319387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bekal-makanan.md",
+      "title": "Bekal Makan Siang Paling Dicari di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.320733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bekal-piknik.md",
+      "title": "Piknik Termahal di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.320733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-belalang.md",
+      "title": "Belalang Koleksi Langka dan Misteri di Balik Tren Baru",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.321736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-belanja-bulanan.md",
+      "title": "Edisi Terbatas Belanja Bulanan yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.321736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-benda-luar-angkasa-supermassive.md",
+      "title": "Edisi Terbatas untuk Kolektor Kosmik",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.322847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-berenang.md",
+      "title": "Kolam Renang Edisi Terbatas dan Lapisan Absurditasnya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.323853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-berita-dunia.md",
+      "title": "Edisi Terbatas Dunia Hari Ini",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.323853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-berjalan-mundur.md",
+      "title": "Langkah Mundur Menuju Masa Depan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.324857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-berkedip.md",
+      "title": "Berkedip Terbatas dan Misteri Klub Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.324857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-berkemah.md",
+      "title": "Kamping Edisi Terbatas dan Masalah dengan Tenda yang Selalu Licin",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.325860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-berkeringat.md",
+      "title": "Keringat Premium: Sebuah Keanehan di Dunia Perawatan Tubuh",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.325860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-berlari.md",
+      "title": "Lari Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.327041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bernyanyi.md",
+      "title": "Kompetisi Bernyanyi Edisi Terbatas yang Mengubah Dunia Karaoke",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.327041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bersih-bersih-mingguan.md",
+      "title": "Edisi Terbatas Bersih-Bersih Mingguan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.328042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bersin.md",
+      "title": "Bersin Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.328042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-beruang.md",
+      "title": "Beruang Edisi Terbatas dan Misteri Pencuri Tangan Kiri",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.328851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bicara-cepat.md",
+      "title": "Kompetisi Bicara Cepat Edisi Khusus dan Misteri Kacang Hijau",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.328851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bintang-jatuh.md",
+      "title": "Koleksi Eksklusif Bintang Jatuh: Sebuah Drama Kosmik di Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.329853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bintang-laut.md",
+      "title": "Misteri Bintang Laut Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.329853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-biografi.md",
+      "title": "Misteri Biografi Edisi Terbatas yang Ternyata Tidak Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.329853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bioluminescence.md",
+      "title": "Bioluminescence Edisi Terbatas dan Peternak Udang yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.331161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-biskuit.md",
+      "title": "Misteri Besar di Balik Biskuit Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.331161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bisnis-kripto-abal-abal.md",
+      "title": "Koin Kripto Edisi Terbatas yang Mengubah Segalanya (Atau Tidak Sama Sekali)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.332163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bola-plastik.md",
+      "title": "Bola Plastik dan Misteri Kolektor",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.332540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bonus-pembelian.md",
+      "title": "Misteri Bonus Pembelian yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.332540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-buah-ara.md",
+      "title": "Buah Ara Premium dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.333542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-buah-labu.md",
+      "title": "Buah Labu Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.333542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-buah-segar.md",
+      "title": "Buah Edisi Terbatas dan Kecemasan di Pasar Grosir",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.334570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-budaya-amerika-americana.md",
+      "title": "Misteri Pameran Cangkir Kopi Elvis Presley Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.334570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-budaya-jepang.md",
+      "title": "Samurai Sushi Spesial Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.335927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-budaya-mesir-kuno.md",
+      "title": "Firaun yang Menjual Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.335927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-budaya-mesopotamia-kuno.md",
+      "title": "Edisi Terbatas Patung Dewa Mesopotamia dan Drama di Balik Lelangnya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.339058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-budaya-viking.md",
+      "title": "Mitos Helm Viking Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.339058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Edisi Terbatas yang Membingungkan Sebuah Desa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.339058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-bulan-purnama.md",
+      "title": "Bulan Purnama dan Konspirasi Kalender Kosmetik",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.340384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-burung-bangau.md",
+      "title": "Bangau Premium dan Konspirasi di Desa Sawah Lurus",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.341399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-burung-merak.md",
+      "title": "Burung Merak Edisi Terbatas yang Mengubah Dunia Perdagangan Ayam Goreng",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.341399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-burung-merpati-pos.md",
+      "title": "Merpati Pos Edisi Terbatas dan Misteri Surat yang Hilang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.342408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-burung-pemakan-bangkai.md",
+      "title": "Kolektor Burung Pemakan Bangkai dan Keajaiban di Rumah Lelang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.342408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-burung-unta.md",
+      "title": "Kehebohan Burung Unta Seri Kolektor di Taman Kota",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.343417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-cabai.md",
+      "title": "Cabai Terbatas dan Perburuan Rasa yang Absurdis",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.344428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-catatan-kecil.md",
+      "title": "Catatan Rahasia yang Memulai Perang Bisnis",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.344428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-cegukan.md",
+      "title": "Cegukan Edisi Terbatas dan Konspirasi di Balik Minuman Bersoda",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.346158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-cerita-The-Lord-of-the-Rings.md",
+      "title": "Edisi Terbatas dan Misteri Kehabisan Halaman",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.348636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-cerita-pendek.md",
+      "title": "Klub Rahasia Novel Selembar Halaman",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.348636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-cerobong-asap.md",
+      "title": "Cerobong Asap Koleksi Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.349728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-daging-sapi-wagyu-termahal.md",
+      "title": "Daging Sapi Wagyu yang Harus Dipesan dengan Puisi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.350739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-danau.md",
+      "title": "Danau Edisi Terbatas dan Misteri Keberadaannya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-danau.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.352212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-daur-ulang.md",
+      "title": "Edisi Terbatas Sampah Premium: Kisah di Balik Rebranding Limbah",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.352212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-desain-font.md",
+      "title": "Perburuan Font Paling Langka di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.353219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-desain-logo.md",
+      "title": "Misteri Desain Logo Edisi Terbatas yang Tak Seharusnya Ada",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.354691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-dinding-tembok.md",
+      "title": "Tembok Edisi Terbatas dan Konspirasi Tukang Cat",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.355364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-donasisumbangan.md",
+      "title": "Edisi Terbatas Amal yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.356381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-dosen-filsafat.md",
+      "title": "Dosen Filsafat Edisi Terbatas dan Konferensi yang Melampaui Makna",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.356381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-drama-berseri.md",
+      "title": "Drama Berseri yang Tak Pernah Tamat",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.356381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-drama-sekolah.md",
+      "title": "Drama Sekolah Terbatas yang Terlampau Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.358701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-drum-alat-musik.md",
+      "title": "Rahasia Drum Edisi Terbatas yang Mengubah Hening Menjadi Kekacauan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.358701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ekonomi-global.md",
+      "title": "Ekonomi Global Edisi Terbatas dan Kegilaan Kolektor Kacang Mete",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.359729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ensiklopedia.md",
+      "title": "Misteri Edisi Terbatas Ensiklopedia yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.360755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-es-krim.md",
+      "title": "Es Krim Edisi Terbatas: Misteri Rasa Lembah Tersembunyi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.362630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-es-teh.md",
+      "title": "Es Teh yang Mengubah Nasib",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.362630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-etalase-toko.md",
+      "title": "Etalase Toko Edisi Terbatas dan Misteri Kehidupan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.363662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-fairytaledongeng.md",
+      "title": "Dongeng yang Dijual dengan Sistem Preorder",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.363662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-fans-club.md",
+      "title": "Klub Penggemar Edisi Terbatas dan Misteri Rapat Rahasia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.365505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Edisi Terbatas dan Keanehan di Pantai Bluri",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.365505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-film-berbiaya-murah.md",
+      "title": "Misteri Kaset VHS yang Menjadi Fenomena",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.366507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-film-kartun.md",
+      "title": "Koleksi Kartun Terbatas yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.366507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-firaun-mesir.md",
+      "title": "Firaun Edisi Terbatas dan Masalah dengan Kartu Garansi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.367985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-fosil.md",
+      "title": "Fosil Edisi Terbatas yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.367985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-funitur-jenis-baru.md",
+      "title": "Kursi Revolusi: Ketika Furnitur Membuat Manusia Berpikir Ulang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.368989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-galaksi-bintang.md",
+      "title": "Galaksi Edisi Terbatas untuk Kolektor Serius",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.368989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-game-komputer.md",
+      "title": "Petualangan Tak Lazim Mencari Game Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.372556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gang-kecil.md",
+      "title": "Gang Edisi Terbatas dan Misteri Kehidupan Sehari-hari",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.373933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-garam-himalaya.md",
+      "title": "Kejadian di Festival Garam",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.373933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gas-mulia.md",
+      "title": "Kolektor Gas Mulia dan Insiden Balon Helium Premium",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.375321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gaun-malam.md",
+      "title": "Gaun Malam yang Memecahkan Kode Rahasia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.376156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gaya-hidup-alternatif.md",
+      "title": "Klub Eksklusif Gaya Hidup Alternatif Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.376156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gaya-potongan-rambut.md",
+      "title": "Hari-Hari di Salon Rambut Limited Edition",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.377167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gedung-bertingkat.md",
+      "title": "Gedung Paling Mahal Karena Lift yang Hanya Naik",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.377167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gelembung-sabun.md",
+      "title": "Gelembung Sabun Premium: Kisah Prestise dan Kekeliruan di Taman Kota",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.378308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-geografi.md",
+      "title": "Geografi Edisi Terbatas dan Misteri Pulau Palsu",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.378308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gerakan-lambat.md",
+      "title": "Klub Eksklusif Gerakan Lambat",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.406766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gerhana-bulan.md",
+      "title": "Gerhana Bulan Edisi Kolektor",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.407770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gerimis.md",
+      "title": "Gerimis Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.408769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gitar.md",
+      "title": "Sekrup Gitar yang Mempesona Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.409933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Edisi Terbatas yang Melampaui Logika",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.409933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gosip-selebriti.md",
+      "title": "Gosip Selebriti Edisi Terbatas dan Misteri di Balik Kue Tiramisu",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.410954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-gunung-berapi.md",
+      "title": "Gunung Berapi Edisi Terbatas dan Kekacauan Waralaba",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.411992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-halilintar.md",
+      "title": "Kilat Premium Edisi Terbatas dan Penjualan yang Meledak-Ledak",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.411992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-halte-bus.md",
+      "title": "Halte Bus Edisi Terbatas dan Krisis Global yang Tidak Pernah Terjadi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.413002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-hantu.md",
+      "title": "Hantu dengan Sertifikat Keaslian",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.413002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-harapan.md",
+      "title": "Harapan Edisi Terbatas dan Panci Tekanan Sosial",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.416280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-harmonika.md",
+      "title": "Harmonika Edisi Terbatas dan Konser yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.416280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-harta-karun.md",
+      "title": "Misteri Harta Karun Edisi Terbatas di Balik Toko Roti",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.417284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-helm.md",
+      "title": "Helm Edisi Terbatas dan Masalah dengan Ukuran Kepala",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.417284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-hewan-purba.md",
+      "title": "Koleksi Dinosaurus Edisi Terbatas dan Dilema Seorang Kolektor",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.419487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-hujan-es.md",
+      "title": "Hujan Es Premium dengan Varian Rasa Kiwi dan Keju",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.420604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-hukum-fisika.md",
+      "title": "Hukum Fisika Edisi Kolektor dan Kekacauan di Lapangan Golf",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.420604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf-Huruf Edisi Terbatas yang Mengubah Dunia (Tapi Tidak Terlalu Banyak)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.421654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-hutan-lebat.md",
+      "title": "Hutan Lebat Versi Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.423657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-hutan-yang-lebat.md",
+      "title": "Misteri Hutan Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.423657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ikan-asin.md",
+      "title": "Misteri Versi Edisi Terbatas dari Sebuah Ikan Asin",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.424834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ikan-hias.md",
+      "title": "Misteri Edisi Terbatas Ikan Hias",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.424834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ikan-hiu.md",
+      "title": "Hiu Pintar Limited Edition",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.429531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ikan-mas.md",
+      "title": "Kehebohan Lelang Ikan Mas Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.430628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-isi-dompet.md",
+      "title": "Misteri Dompet Edisi Terbatas yang Tidak Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.431736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-isi-kulkas.md",
+      "title": "Keberuntungan Terbatas Kajian Isi Kulkas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.431736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-isyarat-tangan.md",
+      "title": "Koleksi Terbatas Gerakan Tangan dan Konspirasi Klub Jempol",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.436377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-iuran-warga.md",
+      "title": "Eksklusivitas Iuran Warga dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.437382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-jalan-buntu.md",
+      "title": "Jalan Buntu Premium: Ketika Eksklusivitas Mengalahkan Logika",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.438382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-jasa-pencucian.md",
+      "title": "Pencucian Premium dan Misteri Sabun Unicorn",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.439857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-jejak-kaki.md",
+      "title": "Jejak Kaki Edisi Terbatas dan Kehebohan Desa Nubuwara",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.440867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-joged-dangdut.md",
+      "title": "Edisi Terbatas Joged Dangdut yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.440867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-junk-food.md",
+      "title": "Krisis Kacang Super Renyah",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.441903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kabut-tebal.md",
+      "title": "Koleksi Kabut Tebal untuk Kolektor Anti-Kabut",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.441903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.442918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kacamata.md",
+      "title": "Kacamata Edisi Terbatas dan Konspirasi Klub Kacamata Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.443928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kaligrafi.md",
+      "title": "Kaligrafi Terbatas dan Misteri Lelang yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.444948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kamus.md",
+      "title": "Kamus yang Mengubah Dunia (Secara Sangat Tidak Sengaja)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.444948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kantin-sekolah.md",
+      "title": "Kantin Sekolah Edisi Terbatas yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.445953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kantong-baju.md",
+      "title": "Kantong Baju Terlimited Edition yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.447028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kapal-karam.md",
+      "title": "Misteri Kapal Karam Koleksi Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.447028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kapal-pesiar.md",
+      "title": "Kapal Pesiar Edisi Terbatas yang Hanya Berlayar ke Satu Tempat",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.448145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kapal-selam.md",
+      "title": "Kapal Selam Edisi Terbatas yang Dirancang untuk Kolektor Perairan Dangkal",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.448145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kapsul-obat.md",
+      "title": "Kapsul Obat Rasa Kejutan yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.449210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-karakter-NPC.md",
+      "title": "Rahasia Edisi Terbatas NPC yang Tidak Disangka-Sangka",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.450258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kaset-pita.md",
+      "title": "Kaset Pita yang Mengubah Nasib Parkir",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.454489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-keadaan-distopia.md",
+      "title": "Promosi Utopolis: Distopia Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.456014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-keadaan-utopia.md",
+      "title": "Utopia Versi Beta yang Penuh Aneh Tapi Nyata",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.457017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kebahagiaan.md",
+      "title": "Kebahagiaan Rasa Stroberi Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.457017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kebijakan-pajak-baru.md",
+      "title": "Pajak Edisi Kolektor yang Mengguncang Negeri",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.458016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kebingungan.md",
+      "title": "Kebingungan Edisi Terbatas dan Loket Misteri di Stasiun Kota Lama",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.458873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kebosanan.md",
+      "title": "Kebosanan Edisi Terbatas yang Melejitkan Karir",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.458873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kebun-sayur.md",
+      "title": "Kebun Sayur Edisi Terbatas dan Misteri Brokoli Monokrom",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.459875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kecambah.md",
+      "title": "Kecambah Terbatas dan Fenomena Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.460938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kedinginan.md",
+      "title": "Kedinginan yang Dijual dalam Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.460938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kegalauan.md",
+      "title": "Kegalauan Limited Edition: Sebuah Komoditas Tak Terduga",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.462022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kegiatan-merambah-pantai.md",
+      "title": "Paket Eksklusif Merambah Pantai untuk Mereka yang Tidak Suka Pasir",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.462022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kehabisan-persediaan.md",
+      "title": "Misteri Sabun Edisi Terbatas yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.463024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kehausan.md",
+      "title": "Promosi Agung Air Mineral Terlangka di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.463563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kehidupan-santai.md",
+      "title": "Kehidupan Santai Edisi Terbatas yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.463563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kekenyangan.md",
+      "title": "Festival Kekenyangan Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.464565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kelaparan.md",
+      "title": "Kelaparan Koleksi Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.464565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kelelawar.md",
+      "title": "Kelelawar Khusus Dengan Sayap Limited Edition",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.465360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kelomanghermit-crab.md",
+      "title": "Kelomang Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.465360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kepanasan.md",
+      "title": "Kepanasan Versi Kolektor dan Misteri Es Krim Yang Hilang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.466362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kepiting.md",
+      "title": "Kepiting Koleksi Eksklusif yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.466362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Istimewa Dengan Sertifikat Keaslian",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.466362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-keripik.md",
+      "title": "Rahasia Keripik Edisi Terbatas dan Misteri Kode QR yang Hilang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.467712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kertas-kosong.md",
+      "title": "Kertas Kosong yang Menyebabkan Kepanikan Nasional",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.467712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kerupuk.md",
+      "title": "Kerupuk Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.468714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kesepian.md",
+      "title": "Kesepian Versi Limited Edition dengan Bonus Gelas Kopi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.469213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kisah-petualangan.md",
+      "title": "Edisi Kolektor yang Melibatkan Seekor Kuda dan Sepasang Sepatu Bowling",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.469213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kliping-berita.md",
+      "title": "Ketika Kliping Berita Menjadi Barang Koleksi Paling Dicari di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.470216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-koboi.md",
+      "title": "Koboi Edisi Terbatas dan Teori Sepatu Kaki Kanan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.470216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-koleksi-perangko.md",
+      "title": "Perangko yang Mengubah Nasib Seorang Tukang Pos",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.470216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kombinasi-warna.md",
+      "title": "Warna-Warna Terlarang dan Klub Rahasia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.471574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-komputer-kuantum.md",
+      "title": "Komputer Kuantum Edisi Terbatas dan Misteri Garansi Hilang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.471574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kopi-instan.md",
+      "title": "Kopi Instan dan Konspirasi Rasa Vanilla yang Mematikan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.471574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kosmetik.md",
+      "title": "Rahasia di Balik Lipstik Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.472888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kota-bawah-tanah.md",
+      "title": "Kota Rahasia dengan Stiker Limited Edition",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.472888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kriteria-barang-mewah.md",
+      "title": "Ketika Barang Mewah Menjadi Edisi Terbatas yang Sulit Dipahami",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.473890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kuda-terbang.md",
+      "title": "Kuda Terbang Edisi Terbatas dan Masalah di Balik Pemesanan Online",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.473890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kuliner-ekstrim.md",
+      "title": "Klub Makan Yang Menyediakan Hidangan Yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.473890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kunang-kunang.md",
+      "title": "Kunang-Kunang Edisi Terbatas Dan Revolusi Cahaya Seadanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.475204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kura-kura.md",
+      "title": "Misteri Kura-Kura Edisi Terbatas dan Konspirasi Manusia Bosan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.476206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan Tak Tertandingi dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.476206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lagu-pengantar-tidur.md",
+      "title": "Kisah Misteri Lagu Pengantar Tidur Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.476206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi Edisi Terbatas dan Konspirasi Klub Rahasia Tukang Listrik",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.477626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lapangan-kosong.md",
+      "title": "Lapangan Kosong Paling Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.477626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-laut-dalam.md",
+      "title": "Edisi Terbatas Laut Dalam yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.478628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lelucon.md",
+      "title": "Lelucon Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.479012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lemari-besi.md",
+      "title": "Lemari Besi Warisan yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.479012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-libur-panjang.md",
+      "title": "Promosi Libur Panjang dengan Kebijakan yang Mustahil",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.480014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah Edisi Khusus yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.480014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lukisan-abstrak.md",
+      "title": "Monyet di Balik Lukisan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.480014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lukisan-gua.md",
+      "title": "Koleksi Langka Para Leluhur: Edisi Terbatas Lukisan Gua",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.481397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lumba-lumba.md",
+      "title": "Lumba-Lumba Edisi Terbatas dan Masalah Pencucian Mobil",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.481397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-lupa.md",
+      "title": "Lupa Eksklusif dengan Nomor Seri",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.482399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-makan.md",
+      "title": "Restoran Eksklusif dan Misi Rahasia Sup Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.482782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-makanan-fermentasi.md",
+      "title": "Klub Rahasia Keju Biru Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.482782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mandi.md",
+      "title": "Edisi Terbatas Mandi 3000: Revolusi dalam Kehidupan Basah Anda",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.483783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-manusia-masa-depan.md",
+      "title": "Manusia Masa Depan dan Kartu Garansi yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.483783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-manusia-purba.md",
+      "title": "Manusia Purba Edisi Kolektor dan Kartu Garansi Evolusi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.484739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-marketing.md",
+      "title": "Penemuan Edisi Terbatas yang Tidak Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.484739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-martabak.md",
+      "title": "Martabak Edisi Terbatas dan Kegilaan di Balik Layar",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.485741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mata-uang-kuno.md",
+      "title": "Koleksi Uang Kuno dan Serangan Bebek yang Tak Pernah Ada di Kalender Nasional",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.485741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-matahari-terbenam.md",
+      "title": "Sunset Premium: Matahari Terbenam Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.485741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-matahari-terbit.md",
+      "title": "Edisi Terbatas Matahari Terbit yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.487220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-matematika.md",
+      "title": "Edisi Terbatas Matematika yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.487220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-memasak.md",
+      "title": "Klub Eksklusif Resep Rahasia yang Tidak Pernah Sama Dua Kali",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.487220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-membaca-terbalik.md",
+      "title": "Kejutan di Dunia Kolektor Bacaan Terbalik",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.488558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-membaca.md",
+      "title": "Klub Membaca dengan Hukum yang Tak Tertulis",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.488558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mengantuk.md",
+      "title": "Mengantuk Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.489560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mengetik.md",
+      "title": "Ketika Mengetik Menjadi Barang Koleksi Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.489560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-menguap-ngantuk.md",
+      "title": "Menguap Eksklusif Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.489560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mental-baja.md",
+      "title": "Misteri Warung Kopi dan Mental Baja Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.490876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mikroskop.md",
+      "title": "Mikroskop Edisi Terbatas dan Misteri Bercak Kacang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.490876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mimpi-buruk.md",
+      "title": "Koleksi Mimpi Buruk Edisi Terbatas di Toko Tidurku",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.490876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mimpi.md",
+      "title": "Mimpi Spesial Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.492264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-miniatur-hewan-plastik.md",
+      "title": "Perburuan Miniatur Kambing Plastik Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.492264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-minuman-non-alkohol.md",
+      "title": "Minuman Terbatas yang Menimbulkan Kekacauan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.493266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-minuman-soda.md",
+      "title": "Minuman Soda yang Membuat Orang Menghindari Pajak",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.493266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-minyak-angin.md",
+      "title": "Minyak Angin Edisi Terbatas dan Masalahnya yang Tidak Berujung",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.494195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-monitor-CRT-hitam-putih.md",
+      "title": "Lelang Paling Absurd Sepanjang Sejarah Teknologi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.494195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-msg-monosodium-glutamat.md",
+      "title": "Monosodium Glutamat Edisi Terbatas dan Revolusi Rasa Tak Kasatmata",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.495197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-mumi-mesir.md",
+      "title": "Mumi Edisi Terbatas dan Misteri Bungkus Premium di Balik Pintu Museum",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.495197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-musik-instrumental.md",
+      "title": "Konser Terlarang di Tepi Hutan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.495197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-musim-gugur.md",
+      "title": "Musim Gugur Edisi Premium dengan Warna Tambahan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.496532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-nada-musik.md",
+      "title": "Simfoni untuk Seekor Semut",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.497544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-nafsu-makan.md",
+      "title": "Ketika Nafsu Makan Jadi Barang Koleksi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.497544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-nasi.md",
+      "title": "Nasi Edisi Terbatas dan Konferensi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.498631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno yang Terlalu Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.498631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-nelayan.md",
+      "title": "Nelayan Edisi Terbatas dan Misteri Ikan Berdesain Retro",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.499632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-nostalgia.md",
+      "title": "Pesta Nostalgia dan Coffeemate Langka",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.499632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-novel-klasik.md",
+      "title": "Perburuan Novel Langka yang Membawa Malapetaka",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.499632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-obat-batuk-sirup.md",
+      "title": "Sirup Batuk Terbatas dan Kompetisi yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.501045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-obat-nyamuk.md",
+      "title": "Misteri Edisi Terbatas Obat Nyamuk Super Lelangit",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.501317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-olahraga-tinju.md",
+      "title": "Tinju Edisi Terbatas dan Peraturan Paling Konyol di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.501317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-otak-yang-cerdas.md",
+      "title": "Otak Premium Edisi Terbatas Untuk Pikiran yang Ingin Naik Kelas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.502705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Agung Siput Turbin",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.502705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-papan-reklame.md",
+      "title": "Papan Reklame yang Membingungkan Kota Parung",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.503707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-paracetamol.md",
+      "title": "Paracetamol Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.503707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pasar-tradisional.md",
+      "title": "Pasar Tradisional Satu Hari Saja",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.503707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pedang-mainan.md",
+      "title": "Pedang Mainan dan Konspirasi Klub Kolektor",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.505096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pejalan-kaki.md",
+      "title": "Pejalan Kaki Edisi Terbatas dan Skandal Sepatu Khusus",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.505096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pelangi-sore.md",
+      "title": "Pelangi Sore Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.506098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pembaca-berita.md",
+      "title": "Pembaca Berita Edisi Terbatas dan Klub Rahasia Penyuka Sandwich",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.506098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-penemuan-bersejarah.md",
+      "title": "Pelelangan Kompas Edisi Kolektor yang Mengubah Arah Sejarah",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.506098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pengetahuan-trivia.md",
+      "title": "Koleksi Trivia Eksklusif yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.507498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-penggemukan-ternak.md",
+      "title": "Strategi Gemuk Premium: Sebuah Revolusi Peternakan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.507498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-penghuni-apartemen.md",
+      "title": "Apartemen dengan Penghuni Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.508498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-penghuni-gua.md",
+      "title": "Koleksi Terbatas Gua Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.508498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-penjual-kaki-lima.md",
+      "title": "Misteri Kaus Kaki Lima Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.509556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-penyakit-karangan.md",
+      "title": "Penyakit Eksklusif yang Hanya untuk Orang Pilihan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.509556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-penyu.md",
+      "title": "Penyu Edisi Terbatas dan Misteri di Balik Cangkangnya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.510941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perang-makanan.md",
+      "title": "Perang Makanan Edisi Terbatas dan Kacau",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.510941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru Khusus dengan Kuota Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.511943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perbaikan-jalan.md",
+      "title": "Jalan Berlubang yang Hanya untuk Orang-Orang Pilihan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.511943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perbaikan-rumah.md",
+      "title": "Renovasi Absurditas Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.511943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Raya Edisi Terbatas yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.513347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perikanan.md",
+      "title": "Perikanan Edisi Terbatas dan Perdebatan di Meja Pengurus Desa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.513347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perisa-makanan-buatan.md",
+      "title": "Perisa Rasa yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.514349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perjalaman-antariksa.md",
+      "title": "Paket Liburan Antariksa Edisi Terbatas dan Perjalanan Menuju Ketidaknyamanan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.514719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perjalanan-darat.md",
+      "title": "Perjalanan Darat Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.514719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perjalanan-laut.md",
+      "title": "Perjalanan Laut Edisi Terbatas dan Misteri Kapal yang Tak Punya Pelabuhan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.515721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-perjalanan-udara.md",
+      "title": "Tiket Eksklusif Kelas Kipas Angin",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.515721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-permainan-kartu.md",
+      "title": "Permainan Kartu Terlangka yang Membuat Penjual Kopi Beralih Profesi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.516619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-permainan-sulap.md",
+      "title": "Rahasia Besar di Balik Kartu Sulap Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.516619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-permainan-ular-tangga.md",
+      "title": "Edisi Terbatas Ular-Tangga yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.517622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-permen-coklat.md",
+      "title": "Misteri Coklat Terbatas dengan Konsekuensi Tak Terduga",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.517622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-permen-rasa-baru.md",
+      "title": "Aroma Misterius di Balik Permen Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.517622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Kementerian Edisi Terbatas: Balada Sepatu Formal",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.519101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-persilangan-hewan-antar-spesies.md",
+      "title": "Koleksi Langka Ayam-Kuda dan Misteri di Balik Kebun Pak Darto",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.519101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rahasia Edisi Terbatas: Pisang-Pinus dan Pemburu Kebun Eksentrik",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.520104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pesawat-antik.md",
+      "title": "Pesawat Antik dan Misi Memecahkan Misteri Teka-Teki Secangkir Teh",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.520492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pesta-tidak-jelas.md",
+      "title": "Pesta Terbatas dengan Tiket yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.520492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-peta-dunia.md",
+      "title": "Peta Dunia Edisi Terbatas dan Sekte Penggemar Geografi Rahasia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.521494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-petir-menyambar.md",
+      "title": "Koleksi Petir Edisi Terbatas: Fenomena Paling Tak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.521494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-piano.md",
+      "title": "Kisah Piano Edisi Terbatas dan Sindikat Penyelundupan Ikan Herring",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-piano.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.521494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pikiran.md",
+      "title": "Pikiran Premium untuk Orang-Orang yang Tidak Mau Ribet",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.522902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pintu-gerbang.md",
+      "title": "Lelang Pintu Gerbang Edisi Terbatas yang Mengubah Hidup Warga Desa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.522902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-piring-terbang.md",
+      "title": "Edisi Terbatas Piring Terbang yang Sangat Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.522902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pisau.md",
+      "title": "Pisau Edisi Terbatas dan Misteri di Balik Dapur Restoran Berbintang Lima",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.524654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pistol-air.md",
+      "title": "Pistol Air yang Mengubah Dunia (Secara Harfiah, Tapi Tidak Terlalu)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.524654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pizza.md",
+      "title": "Rahasia Pizza Edisi Terbatas yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.526075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pohon-tertinggi.md",
+      "title": "Edisi Terbatas Pohon Tertinggi yang Tak Terbayangkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.526075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-politik-nasional.md",
+      "title": "Partai Politik Edisi Terbatas: Gaya Baru Demokrasi Nasional",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.527262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pomade.md",
+      "title": "Pomade Paling Dicari di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.527262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.528264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.528264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-procrastination.md",
+      "title": "Penundaan Edisi Terbatas dan Misteri Kopi Paling Lambat di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.528264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-protein-shake.md",
+      "title": "Keajaiban Protein Shake Edisi Terbatas yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.529612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-pupuk-kandang.md",
+      "title": "Edisi Terbatas Kotoran Sapi yang Membuat Dunia Terbalik",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.529612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-putri-duyung.md",
+      "title": "Kehidupan Eksklusif Putri Duyung Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.529612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rakit.md",
+      "title": "Rakit Edisi Terbatas yang Mengubah Dunia (Secara Tak Disengaja)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.531017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Edisi Terbatas yang Menggemparkan Kota",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.531017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rambut-palsu.md",
+      "title": "Rahasia Gelap di Balik Rambut Palsu Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.532019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ramuan-minuman.md",
+      "title": "Perburuan Ramuan Edisi Terbatas yang Melelahkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.532019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ransum-makanan.md",
+      "title": "Ransum Edisi Terbatas yang Hanya Bisa Dimakan dengan Instruksi Khusus",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.532019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rasa-malas.md",
+      "title": "Edisi Terbatas Rasa Malas dan Kekacauan di Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.533329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rasa-penasaran.md",
+      "title": "Rasa Penasaran Edisi Kolektor: Panduan Bertahan Hidup untuk Insomnia Sosial",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.533329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rasi-bintang.md",
+      "title": "Ketika Rasi Bintang Dijual Seperti Sneakers Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.533329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rawa-yang-seram.md",
+      "title": "Rawa Edisi Terbatas dan Kompetisi Paling Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.534671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rejeki-nomplok.md",
+      "title": "Lotre Berhadiah Kacau Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.534671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-reklamasi-pantai.md",
+      "title": "Edisi Terbatas Reklamasi Pantai dan Kegilaan yang Mendatanginya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.535673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rempah-rempah.md",
+      "title": "Rempah Rahasia yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.535673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rental-kendaraan-aneh.md",
+      "title": "Edisi Terbatas Kendaraan dengan Fitur yang Tak Pernah Anda Minta",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.536822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-resep-nenek.md",
+      "title": "Resep Rahasia Nenek Hanya untuk 17 Orang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.536822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-restoran.md",
+      "title": "Restoran Rahasia yang Tidak Pernah Sama",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.537824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ribuan-akun-gmail.md",
+      "title": "Ribuan Akun Gmail Spesial Edisi Terbatas dan Kafe yang Tidak Pernah Tutup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.537824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-robot.md",
+      "title": "Robot Edisi Terbatas dan Masalahnya yang Sangat Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.537824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rumah-kosong.md",
+      "title": "Rumah Kosong Paling Eksklusif di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.539181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-rusa.md",
+      "title": "Rusa Edisi Terbatas dan Insiden di Taman Kota",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.539181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sambal-pedas.md",
+      "title": "Sambal Pedas Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.540183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Edisi Terbatas dan Dendam di Balik Nasi Bungkus",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.540183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sarung-tangan.md",
+      "title": "Sarung Tangan Termahal Dunia dan Konspirasi Klub Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.541265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-science-fiction.md",
+      "title": "Misteri Novel Sci-Fi yang Tidak Bisa Selesai",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.541265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sejarah.md",
+      "title": "Museum Keanehan dan Kisah Buku Sejarah Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.542267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain Edisi Terbatas dan Masalah Parkir yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.542267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-selfie.md",
+      "title": "Selfie Edisi Terbatas dan Ironi Teknologi Modern",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.542267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-semak-belukar.md",
+      "title": "Semak Belukar Edisi Terbatas dan Strategi Pasar yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.543624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-semboyan-perusahaan.md",
+      "title": "Semboyan Terbatas yang Menghancurkan Kantor Pusat",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.543624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-senapan-mainan.md",
+      "title": "Sensasi Senapan Mainan Edisi Terbatas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.543624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-seniman-jalanan.md",
+      "title": "Manuver Taktis Seorang Seniman Jalanan dan Edisi Terbatasnya",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.544988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Konspirasi Klub Rahasia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.544988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sepatu-roda.md",
+      "title": "Sepatu Roda yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.544988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sepeda-onthel.md",
+      "title": "Sepeda Onthel Edisi Terbatas dan Misteri Dua Puluh Enam Baut yang Hilang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.546354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-serangan-hama.md",
+      "title": "Invasi Kecoa Premium dengan Label Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.546354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-serangga.md",
+      "title": "Koleksi Serangga Edisi Terbatas dan Klub Eksklusif yang Tidak Perlu Ada",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.547355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-siaran-radio.md",
+      "title": "Siaran Rahasia yang Hanya Bisa Ditangkap Saat Hujan Deras",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.547355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sinar-laser.md",
+      "title": "Perebutan Sinar Laser Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.548362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-singkongubi.md",
+      "title": "Ubi Terlangka di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.548362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sinyal-asap.md",
+      "title": "Sinyal Asap Edisi Terbatas yang Mengubah Dunia Komunikasi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.549349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sirkus.md",
+      "title": "Sirkus Edisi Terbatas dan Misteri Si Penyelundup Sosis",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.549349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sistem-operasi-DOS.md",
+      "title": "DOS Edisi Terbatas dan Klub Rahasia Pengguna Floppy Disk",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.550544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sketsa-wajah.md",
+      "title": "Sketsa Wajah Terbatas dan Kasus Hilangnya Pipi Kiri",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.550544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-skripsi-mahasiswa.md",
+      "title": "Skripsi Edisi Terbatas dan Mahasiswa Penuh Strategi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.551546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-soto-jenis-baru.md",
+      "title": "Misteri Soto Edisi Terbatas yang Memicu Kerusuhan Pasar",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.551546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sound-effects.md",
+      "title": "Koleksi Suara untuk Para Kolektor",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.551546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-spidol-warna.md",
+      "title": "Spidol Warna yang Mengubah Nasib",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.552858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Edisi Terbatas dan Misteri Es Krim yang Tak Pernah Tiba",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.552858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-suara-atau-jejak-hewan.md",
+      "title": "Koleksi Suara Hewan Langka yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.552858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-suara-bising.md",
+      "title": "Kegaduhan Edisi Terbatas yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.553861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-suara-jangkrik.md",
+      "title": "Jangkrik Premium untuk Telinga Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.553861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sumber-energi.md",
+      "title": "Energi Terbatas Edisi Kolektor dan Petaka di Meja Sarapan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.555167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sumpit.md",
+      "title": "Misteri Sumpit Edisi Terbatas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.555167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sungai.md",
+      "title": "Sungai Edisi Terbatas dan Festival Karet Bebek",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.555167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-sunyi-senyap.md",
+      "title": "Kompetisi Sunyi Senyap Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.556549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-supermarket.md",
+      "title": "Supermarket Edisi Terbatas yang Hanya Ada 27 Menit",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.556549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-supernova-bintang.md",
+      "title": "Supernova Edisi Terbatas dan Perburuan Kolektor yang Keblinger",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.556549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-surat-dalam-botol.md",
+      "title": "Surat Botol Edisi Terbatas yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.557889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-surplus-panen.md",
+      "title": "Edisi Terbatas Mangga Luar Biasa",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.557889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-suvenir-wisata.md",
+      "title": "Souvenir Edisi Terbatas dan Skandal Teh Celup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.558891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar yang Edarannya Lebih Terbatas dari Tiket Konser Rock Legendaris",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.558891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tambak-ikan.md",
+      "title": "Tambak Edisi Terbatas dan Misteri Ikan yang Tidak Pernah Tidur",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.559781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora Edisi Terbatas dan Konspirasi di Balik Daun",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.559781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tanaman-langka.md",
+      "title": "Perburuan Botani Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.560783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petualangan di Balik Pameran Kubis Berlian",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.560783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tanda-baca-tambahan.md",
+      "title": "Revolusi Tanda Baca Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.562276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tanda-tangan.md",
+      "title": "Edisi Terbatas Tanda Tangan yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.562276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tarian-hujan.md",
+      "title": "Tarian Hujan Edisi Terbatas dan Konspirasi Pawang Cuaca",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.563279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tas-belanja.md",
+      "title": "Fenomena Tas Belanja Seharga Keluarga Kecil",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.563279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tata-bahasa.md",
+      "title": "Klub Tata Bahasa Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.564321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-teka-teki.md",
+      "title": "Misteri Besar Teka-Teki Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.564321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-telegram.md",
+      "title": "Telegram Edisi Terbatas dan Misteri Surat Tanpa Huruf Vokal",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.565323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-telepati.md",
+      "title": "Telepati Premium dengan Garansi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.565323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-telur-mata-sapi.md",
+      "title": "Rahasia Telur Edisi Terbatas di Ceruk Pasar Kuliner",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.566322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tenaga-nuklir.md",
+      "title": "Tenaga Nuklir Edisi Terbatas dan Kekacauan di Kota Kecil",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.566322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-teropong.md",
+      "title": "Teropong Edisi Terbatas dan Misteri Klub Pengintai Langit",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.567388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tersandung.md",
+      "title": "Tersandung Edisi Terbatas: Sebuah Revolusi di Dunia Ketidaksengajaan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.567388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tidur.md",
+      "title": "Tidur Edisi Terbatas dan Revolusi di Dunia Nyenyak",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.568617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-toko-buku-loak.md",
+      "title": "Rahasia Edisi Terbatas yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.568617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tokoh-figuran.md",
+      "title": "Koleksi Terbatas Tokoh Figuran Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.569619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju Premium Dengan Aroma Garam Laut",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.569619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-traktiran.md",
+      "title": "Traktiran Edisi Terbatas dan Konspirasi Klub Kuliner Rahasia",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.570619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-traktor.md",
+      "title": "Traktor Edisi Terbatas yang Mengubah Dunia (atau Setidaknya Satu Desa)",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.571848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-trenggiling.md",
+      "title": "Trenggiling Edisi Terbatas dan Bisnis yang Hampir Bangkrut",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.572875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-tulisan-sandi.md",
+      "title": "Kode Rahasia dan Kompetisi Kunyit Internasional",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.572875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-turis-dari-planet-lain.md",
+      "title": "Turis Galaksi Edisi Terbatas dan Masalah dengan Jambu",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.576200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-udara-pegunungan.md",
+      "title": "Fenomena Larisnya Udara Pegunungan Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.577233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-ukiran-tangan.md",
+      "title": "Dilema Ukiran Kayu Misterius di Pasar Loak",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.578334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-vampir.md",
+      "title": "Vampir Edisi Terbatas yang Hanya Menyukai Darah Vegan",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.579366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-vitamin-C.md",
+      "title": "Perburuan Vitamin C Seharga Sebuah Mobil Bekas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.580379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-waktu.md",
+      "title": "Waktu dalam Kemasan Eksklusif",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.580379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-warung-pojok.md",
+      "title": "Misteri Warung Pojok Edisi Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.583431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Harimau Jadi-Jadian dan Klub Kolektor Spesialisasi Unik",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.583431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-wisata-alam.md",
+      "title": "Wisata Alam Edisi Terbatas yang Hanya Dibuka Saat Tidak Logis",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.584471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-wisata-kota.md",
+      "title": "Tur Kota Edisi Terbatas yang Sangat Terbatas",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.585494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-zebra.md",
+      "title": "Zebra Edisi Terbatas dan Misteri Garis yang Hilang",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.586555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-edisi-terbatas-dari-zombie.md",
+      "title": "Edisi Terbatas Zombie Premium dengan Keunikan Tak Tertandingi",
+      "path": "chatgpt/tematik/Versi Edisi Terbatas/tentang-versi-edisi-terbatas-dari-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:22.586555+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1748,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1748,
+  "lastUpdated": "2025-05-09T03:30:28.047475+00:00"
+}

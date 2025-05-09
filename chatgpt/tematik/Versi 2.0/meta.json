@@ -1,0 +1,3519 @@
+{
+  "name": "Versi 2.0",
+  "path": "chatgpt/tematik/Versi 2.0",
+  "files": [
+    {
+      "name": "gara2-versi-20-dari-Angket-Yang-Aneh.md",
+      "title": "Angket yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.435169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Ayam.md",
+      "title": "Ayam Pintar dan Revolusi di Peternakan Ayam",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.436269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Balon-Udara.md",
+      "title": "Revolusi Balon Udara dan Kebetulan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.436269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Ban-Bekas.md",
+      "title": "Ban Bekas 2.0 dan Konspirasi Lingkaran Jalanan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.437182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Bantal-Guling.md",
+      "title": "Revolusi Bantal Guling dan Kebangkitan Dunia Tidur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.437182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Batu-Bata.md",
+      "title": "Revolusi Bata 2.0 dan Malapetaka di Desa Buncit",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.438119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Bawang-Putih.md",
+      "title": "Bawang Putih 2.0 dan Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.438119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Bebek.md",
+      "title": "Revolusi Bebek Digital",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.438119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Beras.md",
+      "title": "Revolusi Beras Pintar dan Konspirasi di Desa Tani Digital",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.439122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Botol-Kaca.md",
+      "title": "Botol Kaca 2.0 dan Perburuan Tisu Holografik",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.440044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Buah-Mangga.md",
+      "title": "Mangga 2.0 dan Revolusi Tropis yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.440044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Buah-Nanas.md",
+      "title": "Revolusi Buah Nanas 2.0 dan Kekacauan Pasar Buah Lokal",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.440044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Buku-Catatan.md",
+      "title": "Sebuah Buku Catatan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.441185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Bunga-Mawar.md",
+      "title": "Bunga Mawar 2.0 dan Sindikat Tukang Kebun",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.441832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Cendol.md",
+      "title": "Revolusi Cendol 2.0 di Dunia Teknologi Minuman",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.441832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Cermin.md",
+      "title": "Cermin Pintar Versi 2.0 dan Malapetaka di Salon Pinggir Jalan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.442758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Cokelat-Batangan.md",
+      "title": "Revolusi Cokelat Batangan yang Hampir Membawa Kehancuran Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.442758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Daftar-belanja.md",
+      "title": "Evolusi Daftar Belanja dan Akibatnya yang Tak Pernah Diprediksi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.443705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Mode yang Tidak Diinginkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.443705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Donat.md",
+      "title": "Revolusi Donat dan Konspirasi Lubang Kosong",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.443705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Drama-Radio.md",
+      "title": "Drama Radio Versi Dua Nol dan Kehidupan yang Tidak Sengaja Mengudara",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.443705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Ember-air.md",
+      "title": "Ember Air Generasi Kedua dan Kekacauan Teknologi Keseharian",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.445189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Gamelan.md",
+      "title": "Revolusi Gamelan yang Mengubah Dunia (dan Menyebabkan Kepanikan di Kantor Kecamatan)",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.445189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Gelas.md",
+      "title": "Gelas Pintar 2.0 dan Kemelut Air Mineral",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.446410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Gudang.md",
+      "title": "Gudang 2.0 dan Hari-Hari Penuh Kekacauan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.446410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Halaman-rumah.md",
+      "title": "Ketika Pembaruan Halaman Rumah Membawa Kekacauan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.447263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Ikan-tuna.md",
+      "title": "Revolusi Tuna dan Kesalahan Teknologi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.447263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Jalan-Setapak.md",
+      "title": "Jalan Setapak Versi 2.0 dan Misteri Luar Biasa di Desa Mungil",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.448265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Jam-Dinding.md",
+      "title": "Revolusi Waktu Makan Siang di Kantor",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.448265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Jendela.md",
+      "title": "Jendela 2.0 Menyebabkan Kekacauan di Lingkungan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.449122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Jeruk.md",
+      "title": "Jeruk 2.0 dan Revolusi Perkebunan yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.449122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kacang.md",
+      "title": "Revolusi Kacang Pintar dan Kekacauan di Pasar Malam",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.449122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kalkulator.md",
+      "title": "Kalkulator 2.0 dan Kekacauan di Kantor Akuntansi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.450414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kambing.md",
+      "title": "Kambing 2.0 dan Revolusi Peternakan Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.451550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kasur.md",
+      "title": "Kasur Pintar yang Hampir Membuat Revolusi Tidur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.451550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kebun-binatang.md",
+      "title": "Kebun Binatang 2.0 dan Kambing yang Memainkan Saxophone",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.452604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Keju.md",
+      "title": "Keju Pintar Versi 2.0 dan Konspirasi Supermarket",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.452604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Kendi Tanah Liat 2.0 yang Mengguncang Pasar Kerajinan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.453715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kentang-Goreng.md",
+      "title": "Kentang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.453715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Kerajinan-tangan.md",
+      "title": "Revolusi Kerajinan Tangan versi 2.0 yang Mengacaukan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.453715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Keranjang.md",
+      "title": "Revolusi Keranjang dan Kekacauan di Supermarket",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.454715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Kereta-Api.md",
+      "title": "Revolusi Kereta Api dan Insiden Celana Khaki",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.455484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kipas-Angin.md",
+      "title": "Revolusi Angin di Konvensi Teknologi Tropikal",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.455484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Kopi-Bubuk.md",
+      "title": "Revolusi Kopi Bubuk 2.0 dan Kekacauan Kafe Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.456443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Korek-Api.md",
+      "title": "Korek Api 2.0 Dan Revolusi Tak Terduga di Konferensi Api Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.456443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kue-lebaran.md",
+      "title": "Kekacauan di Balik Kue Lebaran Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.457354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Kunci-Gembok.md",
+      "title": "Revolusi Kunci Gembok dan Dilema Taman Sepeda",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.457354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Lampu-Minyak.md",
+      "title": "Revolusi Lampu Minyak dan Kegagalan yang Terang-benderang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.457354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Lauk-pauk.md",
+      "title": "Revolusi Nasi Goreng Teknologi Tinggi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.458720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Lem-Super.md",
+      "title": "Lem Super 2.0 Dan Lubang yang Mustahil",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.458720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Lilin.md",
+      "title": "Lilin 2.0 dan Revolusi Tak Terduga di Dunia Penerangan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.458720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Lonceng.md",
+      "title": "Lonceng Generasi Dua dan Kekacauan di Balik Dentangnya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.460068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Madu-Lebah.md",
+      "title": "Madu yang Membuat Galaksi Iri",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.460068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Mainan-Anak-anak.md",
+      "title": "Revolusi Mainan yang Menjerumuskan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.460854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Meja.md",
+      "title": "Meja yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.460854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Menu-sarapan.md",
+      "title": "Revolusi Menu Sarapan dan Kekacauan di Kafe Pagi Ceria",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.460854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Mie-Instan.md",
+      "title": "Revolusi Mie Instan yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.461856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Nyamuk.md",
+      "title": "Nyamuk 2.0 dan Revolusi yang Tak Sengaja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.462713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Obeng.md",
+      "title": "Obeng 2.0 yang Mengubah Takdir Tukang Ledeng",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.462713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Oreo.md",
+      "title": "Revolusi Krim Cokelat yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.464072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Pakan-Ternak.md",
+      "title": "Pakan Ternak 2.0 dan Revolusi di Peternakan Pak Gunarto",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.464072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Paku.md",
+      "title": "Evolusi Paku dan Kekacauan di Toko Bangunan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.465336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Panci.md",
+      "title": "Revolusi Panci Pintar dan Kekacauan di Dapur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.465336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Patung.md",
+      "title": "Revolusi Patung dan Kaca Pembesar Kecil",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.465336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Pelelangan.md",
+      "title": "Pelelangan 2.0 dan Misteri Tisu Daur Ulang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.466338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Permen-Karet.md",
+      "title": "Revolusi Permen Karet dan Kekacauan di Kota Kecil",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.467059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Piring.md",
+      "title": "Revolusi Piring yang Tak Disangka",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.467059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Pisang.md",
+      "title": "Pisang Pintar dan Revolusi di Toko Buah",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.468139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Pohon-kelapa.md",
+      "title": "Revolusi Kelapa Pintar yang Hampir Membunuh Tukang Kebun",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.468139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Roti-Bakar.md",
+      "title": "Revolusi Roti Bakar dan Kejutan Teknologi Pagi Hari",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.469158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Roti-Tawar.md",
+      "title": "Roti Tawar 2.0 dan Kekacauan di Toko Roti",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.469158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Sabun.md",
+      "title": "Sabun 2.0 dan Konspirasi Lantai Licin",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.470171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.470171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Sapi.md",
+      "title": "Revolusi Pertanian: Sapi 2.0 dan Krisis Keju Nasional",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.471419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi 2.0 dan Konspirasi Pembersih Kota",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.471419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Selai-Kacang.md",
+      "title": "Selai Kacang 2.0 dan Revolusi Sarapan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.471419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Selang-Air.md",
+      "title": "Revolusi Selang Air dan Kekacauan Kebun yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.472422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Semangka.md",
+      "title": "Semangka 2.0 dan Misteri Toko Buah Pak Badrun",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.473379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Sendok-garpu.md",
+      "title": "Revolusi Sendok Garpu di Era 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.473379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Sepatu.md",
+      "title": "Sepatu Versi 2.0 yang Membuat Segalanya Berjalan Mundur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.474381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Setrika.md",
+      "title": "Setrika Pintar yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.474381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.475195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Sisir.md",
+      "title": "Sisir Cerdas dan Revolusi Gaya Hidup",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.475195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Sofa.md",
+      "title": "Sofa 2.0 dan Misteri Penghilangannya yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.476197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Sosis.md",
+      "title": "Revolusi Sosis Pintar 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.476197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Sprei.md",
+      "title": "Revolusi Sprei Pintar dan Malapetaka di Dunia Tidur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.477042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Susu-Kaleng.md",
+      "title": "Revolusi Susu Kaleng yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.477042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Tanaman-hias.md",
+      "title": "Tanaman Hias dengan Fitur Pembaruan yang Membingungkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.477042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Tas-Sekolah.md",
+      "title": "Tas Sekolah yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.478385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Teh-Hijau.md",
+      "title": "Revolusi Teh Hijau dan Klub Pencicip Rahasia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.479113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Telur-Asin.md",
+      "title": "Revolusi Telur Asin Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.479113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Revolusi Tahu 2.0 dan Misteri Seorang Dokter Gizi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.479113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Terompet.md",
+      "title": "Revolusi Terompet 2.0 di Festival Pawai Kota Tindakan Kecil",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.480115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Topi.md",
+      "title": "Revolusi Topi dan Kekacauan di Balik Kepala",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.480115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Uang-receh.md",
+      "title": "Revolusi Receh 2.0 di Tangan Para Akuntan Pemberontak",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.481345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Udang-Goreng.md",
+      "title": "Udang Goreng Versi 2.0 dan Konferensi Riset Kuliner",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.481345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-Wortel.md",
+      "title": "Wortel 2.0 dan Kekacauan di Pasar Minggu",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.482347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-Yoghurt.md",
+      "title": "Yoghurt 2.0 dan Revolusi Kulkas Pintar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.482347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-action-figure.md",
+      "title": "Evolusi Action Figure dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.482347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-akrobat.md",
+      "title": "Akrobat Versi 2.0 dan Masalah Loncat di Dunia Nyata",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.483802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-akuarium.md",
+      "title": "Revolusi Akuarium 2.0 dan Kekacauan di Ruang Tamu",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.483802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-album-foto.md",
+      "title": "Album Foto yang Membuat Surut dan Pasang di Kehidupan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.485104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-alien-miskroskopis.md",
+      "title": "Invasi Mikro yang Salah Sasaran",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.485104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-alternatif-dari-internet.md",
+      "title": "Persekutuan Rahasia dan Revolusi Teknologi yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.486136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-alun-alun.md",
+      "title": "Revolusi Alun-Alun Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.486136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-alur-cerita.md",
+      "title": "Gara-Gara Versi 2.0 dari Alur Cerita",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.487159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-anggota-DPR.md",
+      "title": "Sidang Paripurna dan Revolusi Mesin Kopi Pintar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.487159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-angin-ribut.md",
+      "title": "Revolusi Angin Ribut dan Kekacauan di Lapangan Golf",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.487159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-angin.md",
+      "title": "Revolusi Angin yang Tidak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.488186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-anjing-laut.md",
+      "title": "Revolusi Anjing Laut Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.488887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-arsip-digital.md",
+      "title": "Ketika Arsip Digital Menjadi Versi 2.0 dan Dunia Jadi Kacau Balau",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.488887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-arsip-rahasia.md",
+      "title": "Arsip Rahasia Versi 2.0 dan Kacaunya Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.489848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-asam-cuka.md",
+      "title": "Revolusi Rasa di Tangan Asam Cuka 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.489848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-asuransi-yang-tidak-umum.md",
+      "title": "Revolusi Asuransi Versi 2.0 yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.491040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-audisi-superhero.md",
+      "title": "Superhero Audisi dengan Sistem Pemeringkatan yang Menghancurkan Ego",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.491040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-awan-mendung.md",
+      "title": "Awan Mendung yang Mendaftarkan Hak Paten",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.491040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-ayam-goreng.md",
+      "title": "Ayam Goreng Versi 2.0 dan Revolusi yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.492191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-badai-salju.md",
+      "title": "Salju Cerdas dan Kopi yang Tak Pernah Panas",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.492870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bajak-laut.md",
+      "title": "Bajak Laut Teknologi Tinggi dan Masalah dengan Kode QR",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.492870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-baju-baru.md",
+      "title": "Revolusi Baju Pintar yang Membuat Orang Bingung",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.492870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-baju-bekas.md",
+      "title": "Baju Bekas 2.0 yang Membuat Revolusi Closet",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.493872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-baju-hazmat.md",
+      "title": "Revolusi Baju Hazmat dan Kekacauan di Laboratorium",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.494662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-bakso.md",
+      "title": "Bakso 2.0 dan Konferensi Pers yang Tidak Jadi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.494662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-balsem-gosok.md",
+      "title": "Balsem Gosok dan Krisis Nasional yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.495664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-banjir.md",
+      "title": "Banjir Versi 2.0 dan Klub Diskusi Pemadam Kebosanan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.495664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Keanehan di Balik Penemuan Penjepit Pisang Elektrik 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.495664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-barang-retro.md",
+      "title": "Retro 2.0 dan Revolusi Panci Tekanan Pintar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.496914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-barang-teraneh-yang-dijual-online.md",
+      "title": "Ketika Piyama Berbulu Menyebabkan Kekacauan di Pasar Malam",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.496914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-bayangan.md",
+      "title": "Ketika Bayangan Memutuskan untuk Upgrade",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.497917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bedak-talkum.md",
+      "title": "Revolusi Bedak Talkum di Tengah Pesona Pabrik Kosmetik",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.497917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-bekal-makanan.md",
+      "title": "Revolusi Bekal Makan Siang Digital",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.499008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bekal-piknik.md",
+      "title": "Piknik Versi 2.0 dan Kekacauan Global yang Sepenuhnya Lokal",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.500012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-belalang.md",
+      "title": "Revolusi Teknologi Belalang dan Dampaknya pada Kehidupan Pedesaan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.500012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-belanja-bulanan.md",
+      "title": "Evolusi Belanja Bulanan dan Kekacauan yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.501015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Lubang Hitam Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.501015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-berenang.md",
+      "title": "Revolusi Berenang untuk Masa Depan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.502023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-berita-dunia.md",
+      "title": "Kebenaran Versi 2.0 dan Kehancuran Mesin Kopi Kantor",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.503022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-berjalan-mundur.md",
+      "title": "Inovasi yang Membingungkan di Dunia Jalan Mundur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.503517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-berkedip.md",
+      "title": "Teknologi Berkedip 2.0 dan Kesedihan yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.503517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-berkemah.md",
+      "title": "Kemah Pintar Dan Misteri Senter yang Tidak Menyala",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.504434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-berkeringat.md",
+      "title": "Revolusi Keringat dan Kesalahpahaman Teknologi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.504434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-berlari.md",
+      "title": "Sepatu Lari yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.505436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-bernyanyi.md",
+      "title": "Upgrade Nyanyian dan Kebingungan Universal",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.505436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bersih-bersih-mingguan.md",
+      "title": "Revolusi Bersih-Bersih Mingguan yang Hampir Membelah Lingkungan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.506593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-bersin.md",
+      "title": "Ketika Bersin Menjadi Teknologi Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.506593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-beruang.md",
+      "title": "Beruang Gagal Teknologi di Taman Nasional",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.507443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bicara-cepat.md",
+      "title": "Edisi Spesial Kursus Bicara Cepat 2.0 dan Efek Sampingnya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.507443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-bintang-jatuh.md",
+      "title": "Bintang Jatuh Edisi Upgrade dan Krisis Komunitas Pengamat Langit",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.508446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bintang-laut.md",
+      "title": "Revolusi Bintang Laut dan Masalah Manajemen Versi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.508446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-biografi.md",
+      "title": "Biografi Versi 2.0 yang Membawa Malapetaka",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.509214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-bioluminescence.md",
+      "title": "Revolusi Cahaya Pendar dan Warung Nasi Goreng",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.509214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-biskuit.md",
+      "title": "Revolusi Biskuit dan Kekacauan di Kantin Kantor",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.509214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bisnis-kripto-abal-abal.md",
+      "title": "Bisnis Kripto yang Mengguncang Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.510597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bola-plastik.md",
+      "title": "Revolusi Bola Plastik dan Dosa di Sebuah Lapangan Tenis",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.510597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-bonus-pembelian.md",
+      "title": "Ketika Bonus Pembelian Versi 2.0 Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.510597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-buah-ara.md",
+      "title": "Ara-Ara Versi 2.0 dan Kekacauan di Pasar Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.512000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-buah-labu.md",
+      "title": "Revolusi Labu dan Keajaiban yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.512000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-buah-segar.md",
+      "title": "Revolusi Buah Segar 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.513102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-budaya-amerika-americana.md",
+      "title": "Ketika Pemilu Kota Dijalankan Seperti Reality Show",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.513102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-budaya-jepang.md",
+      "title": "Sushi AI dan Samurai Tiktok",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.514104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-budaya-mesir-kuno.md",
+      "title": "Firaun dan Startup Teknologi Piramida 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.514104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-budaya-mesopotamia-kuno.md",
+      "title": "Revolusi Unta dan Tablet Digital di Pasar Mesopotamia Baru",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.515051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-budaya-viking.md",
+      "title": "Bangkitnya Startup Viking 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.515051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Bencana Panduan Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.516013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-bulan-purnama.md",
+      "title": "Bulan Purnama dan Konferensi Teknologi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.516013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-burung-bangau.md",
+      "title": "Revolusi Burung Bangau Digital",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.517047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-burung-merak.md",
+      "title": "Ketika Burung Merak Versi 2.0 Mengubah Dunia Peragaan Busana",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.517047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-burung-merpati-pos.md",
+      "title": "Upgrade Burung Merpati Pos yang Membawa Bencana",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.518068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-burung-pemakan-bangkai.md",
+      "title": "Revolusi Burung Pemakan Bangkai Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.518068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-burung-unta.md",
+      "title": "Evolusi Burung Unta yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.519093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-cabai.md",
+      "title": "Revolusi Cabai 2.0 dan Kekacauan di Dapur Nasional",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.519731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-catatan-kecil.md",
+      "title": "Revolusi Catatan Kecil yang Merusak Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.519731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-cegukan.md",
+      "title": "Cegukan Generasi 2.0: Kisah Absurd di Balik Sebuah Fenomena",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.520733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kisah Cincin Sempurna dan Kompetisi Terselubung di Kedai Kopi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.520733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-cerita-pendek.md",
+      "title": "Gara-Gara Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.521813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-cerobong-asap.md",
+      "title": "Revolusi Cerobong Asap dan Hidup Bertetangga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.521813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu 2.0 dan Kegemparan di Meja Makan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.522816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-danau.md",
+      "title": "Danau Versi 2.0 dan Kejeniusan Seorang Insinyur Kecil",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-danau.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.523180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-daur-ulang.md",
+      "title": "Revolusi Sampah dan Kekacauan di Balik Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.523180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-desain-font.md",
+      "title": "Revolusi Font yang Terlalu Jenius",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.524182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-desain-logo.md",
+      "title": "Logo Baru Perusahaan dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.524182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-dinding-tembok.md",
+      "title": "Revolusi Besar Versi 2.0 dari Dinding Tembok",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.524182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-donasisumbangan.md",
+      "title": "Donasi 2.0 Revolusi Amal yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.525518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-dosen-filsafat.md",
+      "title": "Universitas Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.525518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-drama-berseri.md",
+      "title": "Drama Berseri dan Kucing yang Suka Meramal Masa Lalu",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.526520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-drama-sekolah.md",
+      "title": "Drama Modernisasi dan Revolusi Panggung Sekolah",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.526520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-drum-alat-musik.md",
+      "title": "Revolusi Drum Tanpa Suara dan Kekacauan yang Mengikutinya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.526520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-ekonomi-global.md",
+      "title": "Keajaiban Ekonomi 2.0 dan Dilema Tuan Seno",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.527864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-ensiklopedia.md",
+      "title": "Ensiklopedia yang Menggantikan Pemiliknya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.527864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-es-krim.md",
+      "title": "Revolusi Es Krim dan Malapetaka Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.528938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-es-teh.md",
+      "title": "Revolusi Es Teh dan Masalah di Balik Sedotan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.528938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-etalase-toko.md",
+      "title": "Etalase 2.0 dan Revolusi Kacau di Jalan Mangga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.529942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-fairytaledongeng.md",
+      "title": "Versi 2.0 Pangeran Bersepatu Kaca dan Konsekuensi Kebijakan Mode Kerajaan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.529942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-fans-club.md",
+      "title": "Klub Penggemar yang Menjadi Terlalu Pintar untuk Kebaikannya Sendiri",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.531258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Versi 2.0 dan Kekacauan di Pantai Glombok",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.531258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-film-berbiaya-murah.md",
+      "title": "Kisah Sutradara yang Terjebak di Tengah Kebuntuan Kreatif",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.532271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-film-kartun.md",
+      "title": "Kartun yang Membuat Kota Jadi Kekacauan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.532271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-firaun-mesir.md",
+      "title": "Firaun Upgrade dan Masalah Restorasi Piramida",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.533261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-fosil.md",
+      "title": "Penemuan Fosil yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.533261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-funitur-jenis-baru.md",
+      "title": "Ketika Sofa Cerdas Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.534264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-galaksi-bintang.md",
+      "title": "Upgrade Bintang yang Mengguncang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.534264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-game-komputer.md",
+      "title": "Versi 2.0 Game yang Menghancurkan Hidup Seseorang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.534264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gang-kecil.md",
+      "title": "Gang Kecil Versi 2.0 dan Kekacauan Logis yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.535532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-garam-himalaya.md",
+      "title": "Revolusi Garam Himalaya yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.535532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gas-mulia.md",
+      "title": "Revolusi Gas Mulia 2.0 dan Kompetisi Masak Terheboh Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.536535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gaun-malam.md",
+      "title": "Gaun Versi 2.0 dan Masalah yang Mengikuti",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.536943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gaya-hidup-alternatif.md",
+      "title": "Klub Diet Pikiran dan Kecelakaan Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.536943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Versi 2.0 yang Mengubah Tatanan Sosial",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.537945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gedung-bertingkat.md",
+      "title": "Gedung Baru Yang Membingungkan Semua Orang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.537945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-gelembung-sabun.md",
+      "title": "Revolusi Gelembung: Kisah Sabun 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.537945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-geografi.md",
+      "title": "Peta Dunia yang Memutuskan untuk Reorganisasi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.539325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gerakan-lambat.md",
+      "title": "Sekolah Gerakan Lambat dan Keajaiban Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.539325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-gerhana-bulan.md",
+      "title": "Gerhana Bulan Versi 2.0 dan Kebijakan Langit",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.539325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gerimis.md",
+      "title": "Gerimis Versi 2.0 yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.540728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gitar.md",
+      "title": "Gitar 2.0 dan Konser yang Berakhir dengan Resensi Sate",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.540728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-golf-atau-olahraga-mahal-lain.md",
+      "title": "Revolusi Golf Versi 2.0 yang Mengguncang Dunia Olahraga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.541730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-gosip-selebriti.md",
+      "title": "Skandal Mie Instan dan Daging Buaya Vegan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.541730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-gunung-berapi.md",
+      "title": "Gunung Berapi 2.0 Dan Masalah Asap yang Tidak Tertulis di Manual",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.541730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-halilintar.md",
+      "title": "Halilintar 2.0 Dan Penemuan Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.542993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-halte-bus.md",
+      "title": "Halte Bus 2.0 dan Kekacauan Berteknologi Tinggi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.542993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-hantu.md",
+      "title": "Hantu Digital dan Kontrak Jasa Paling Aneh",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.543996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-harapan.md",
+      "title": "Harapan 2.0 dan Fenomena Mesin Kopi Kantor",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.543996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-harmonika.md",
+      "title": "Revolusi Harmoni di Balik Kebisingan Kafetaria",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.545020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-harta-karun.md",
+      "title": "Harta Karun Generasi Kedua",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.545020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-helm.md",
+      "title": "Helm Pintar dan Masalah yang Tidak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.545020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-hewan-purba.md",
+      "title": "Kecelakaan Fosil Digital dan Kembalinya Peliharaan Purba",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.546405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-hujan-es.md",
+      "title": "Hujan Es 2.0 dan Masalah Sebuah Parkiran Supermarket",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.546405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-hukum-fisika.md",
+      "title": "Hukum Gravitasi yang Hanya Bekerja di Hari Selasa",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.547407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Baru dan Revolusi Ejaan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.547407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-hutan-lebat.md",
+      "title": "Ketika Hutan Memutakhirkan Diri",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.547407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-hutan-yang-lebat.md",
+      "title": "Hutan Lebat Versi 2.0 dan Masalah Peluncuran yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.548696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-ikan-asin.md",
+      "title": "Revolusi Kuliner: Ketika Ikan Asin Menjadi Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.548696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-ikan-hias.md",
+      "title": "Revolusi Akuarium dan Ikan Hias Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.548696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-ikan-hiu.md",
+      "title": "Hiu Versi 2.0 Itu Bukan Lagi Tentang Gigi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.550178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-ikan-mas.md",
+      "title": "Revolusi Teknologi Akuarium dan Ikan Mas 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.550178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-isi-dompet.md",
+      "title": "Dompet Baru dan Dilema Pribadi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.551180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-isi-kulkas.md",
+      "title": "Konspirasi Versi 2.0 dari Isi Kulkas",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.551180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-isyarat-tangan.md",
+      "title": "Dunia Baru di Balik Isyarat Tangan 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.552051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-iuran-warga.md",
+      "title": "Ketika Iuran Warga Versi 2.0 Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.552051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-jalan-buntu.md",
+      "title": "Jalan Buntu Versi 2.0 dan Revolusi Logistik yang Mengejutkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.553053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-jasa-pencucian.md",
+      "title": "Revolusi Cuci 2.0 yang Berakhir dengan Busa di Hidung",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.553053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-jejak-kaki.md",
+      "title": "Kebingungan Jejak Kaki Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.553053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-joged-dangdut.md",
+      "title": "Joged Dangdut 2.0 dan Revolusi di Balai Desa",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.554325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-junk-food.md",
+      "title": "Revolusi Snek 2.0 dan Perang Melawan Kalori yang Tak Kalah Cerdik",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.554325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kabut-tebal.md",
+      "title": "Kabut Pintar Versi 2.0 dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.555327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kacamata-baca.md",
+      "title": "Petualangan Orang-Orang yang Terlalu Pintar untuk Kacamata Baru",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.555696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kacamata.md",
+      "title": "Penemuan Kacamata 2.0 dan Kekacauan Optik di Kantor Pos",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.555696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kaligrafi.md",
+      "title": "Revolusi Kaligrafi Digital yang Menyesatkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.556699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kamus.md",
+      "title": "Kamus Baru dan Krisis Nasional",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.556699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kantin-sekolah.md",
+      "title": "Revolusi Kantin Sekolah yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.556699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kantong-baju.md",
+      "title": "Revolusi Mode Kantong Baju 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.557969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kapal-karam.md",
+      "title": "Kecelakaan Kapal Versi 2.0 yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.557969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kapal-pesiar.md",
+      "title": "Peluncuran Kapal Pesiar dan Kacamatanya Sang Kapten",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.558971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kapal-selam.md",
+      "title": "Revolusi Kapal Selam dan Masalah di Kedalaman yang Dangkal",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.558971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kapsul-obat.md",
+      "title": "Revolusi Kapsul dan Kehebohan Apotek Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.560081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-karakter-NPC.md",
+      "title": "Revolusi NPC dan Turnamen Catur yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.561088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kaset-pita.md",
+      "title": "Revolusi Kaset Pita dan Peramal Masa Depan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.562092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-keadaan-distopia.md",
+      "title": "Kekacauan Keseimbangan Optimal",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.563115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-keadaan-utopia.md",
+      "title": "Utopia Versi 2.0 dan Pesawat Kertas yang Menentukan Nasib",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.564135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kebahagiaan.md",
+      "title": "Kebahagiaan Versi 2.0 dan Ujian Nasional Keseimbangan Emosi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.565242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kebijakan-pajak-baru.md",
+      "title": "Pajak Empati dan Revolusi Kepiting Plastik",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.565242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kebingungan.md",
+      "title": "Upgrade Kebingungan di Toko Serba Ada",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.566329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kebosanan.md",
+      "title": "Pesta Kebosanan Terorganisir",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.566329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kebun-sayur.md",
+      "title": "Revolusi Kebun Sayur 2.0 yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.567332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kecambah.md",
+      "title": "Kecambah Canggih dan Persekongkolan Di Balik Salad",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.567332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kedinginan.md",
+      "title": "Kedinginan Versi 2.0 dan Revolusi Jaket Pintar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.568991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kegalauan.md",
+      "title": "Kegalauan 2.0 dan Kursi Kosong di Kafe Nomor 7",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.568991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kegiatan-merambah-pantai.md",
+      "title": "Ketika Merambah Pantai Beralih ke Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.569993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kehabisan-persediaan.md",
+      "title": "Revolusi Tisu Toilet di Kantor Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.569993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kehausan.md",
+      "title": "Kehausan Versi 2.0 dan Kompetisi Minum Air Paling Dramatis di Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.570851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kehidupan-santai.md",
+      "title": "Hidup Santai Versi 2.0 dan Masalah Kursus \"Kehidupan\"",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.570851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kekenyangan.md",
+      "title": "Kekenyangan Versi 2.0 dan Klub Perut Melilit",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.571853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kelaparan.md",
+      "title": "Revolusi Kelaparan Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.571853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kelelawar.md",
+      "title": "Kelelawar Versi 2.0 dan Insiden di Taman Botani",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.571853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kelomanghermit-crab.md",
+      "title": "Revolusi Rumah Siput Kelomang 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.573207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kepanasan.md",
+      "title": "Teknologi Kepanasan Versi 2.0 yang Mengubah Dunia (Sayangnya, Tidak ke Arah yang Lebih Baik)",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.573207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kepiting.md",
+      "title": "Kepiting 2.0 dan Kudeta di Pantai Serasa",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.574210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Kerang 2.0 dan Kekacauan di Pasar Seafood",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.574210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-keripik.md",
+      "title": "Inovasi Keripik yang Membingungkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.574210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kertas-kosong.md",
+      "title": "Revolusi Kertas Kosong 2.0 dan Seminar yang Hampir Membawa Kehancuran Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.575703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kerupuk.md",
+      "title": "Revolusi Kerupuk dan Konferensi Gawat Darurat di Warung Bu Tini",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.575703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kesepian.md",
+      "title": "Kesepian yang Membutuhkan Manual Pengguna",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.576707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kisah-petualangan.md",
+      "title": "Petualangan Kartu Identitas yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.576707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kliping-berita.md",
+      "title": "Revolusi Kliping Berita dan Kegemparan di Desa Ngingas",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.577924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-koboi.md",
+      "title": "Koboi Digital dan Revolusi Peternakan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.577924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-koleksi-perangko.md",
+      "title": "Revolusi Perangko dan Kekacauan di Kantor Pos",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.578900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kombinasi-warna.md",
+      "title": "Revolusi Warna di Kantor Kecil yang Tak Pernah Sepi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.578900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-komputer-kuantum.md",
+      "title": "Revolusi Terkendali yang Tak Terkendali",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.579903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kopi-instan.md",
+      "title": "Revolusi Kopi Instan dan Kejadian di Warung Pak Darto",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.579903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kosmetik.md",
+      "title": "Revolusi Riasan Tak Kasat Mata",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.580794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Kegagalan Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.580794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kriteria-barang-mewah.md",
+      "title": "Perburuan Sofa yang Memenuhi Kriteria Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.580794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kuda-terbang.md",
+      "title": "Revolusi Kuda Terbang yang Kebetulan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.581927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kuliner-ekstrim.md",
+      "title": "Revolusi Kuliner Ekstrem dan Dilema Sup Tak Kasatmata",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.582760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kunang-kunang.md",
+      "title": "Revolusi Kunang-Kunang di Taman Kota",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.582760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-kura-kura.md",
+      "title": "Revolusi Kura-Kura dan Misteri Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.583762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-kursi-yg-nyaman.md",
+      "title": "Kursi yang Mengubah Dunia (Secara Berlebihan)",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.583762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-lagu-pengantar-tidur.md",
+      "title": "Revolusi Lagu Pengantar Tidur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.584554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-lampu-hemat-energi.md",
+      "title": "Revolusi Lampu Hemat Energi dan Insiden Kantor Paling Ajaib Tahun Ini",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.584554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-lapangan-kosong.md",
+      "title": "Revolusi Lapangan Kosong 2.0 yang Membingungkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.584554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-laut-dalam.md",
+      "title": "Revolusi Laut Dalam yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.585931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-lelucon.md",
+      "title": "Kursus Humor 2.0 untuk Para Komedian Putus Asa",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.585931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-lemari-besi.md",
+      "title": "Lemari Besi 2.0 dan Tragedi Si Tukang Kunci",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.585931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-libur-panjang.md",
+      "title": "Libur Panjang yang Jenius dan Sedikit Mengganggu",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.587377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-lorong-bawah-tanah.md",
+      "title": "Revolusi Lorong Bawah Tanah yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.587377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-lukisan-abstrak.md",
+      "title": "Eksibisi Seni yang Tidak Sengaja Menjadi Simulasi Keributan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.588266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-lukisan-gua.md",
+      "title": "Revolusi Lukisan Gua dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.588266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-lumba-lumba.md",
+      "title": "Lumba-Lumba 2.0 dan Seminar Kesejahteraan Laut",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.588266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-lupa.md",
+      "title": "Perusahaan Teknologi yang Melupakan Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.589381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-makan.md",
+      "title": "Revolusi Meja Makan 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.590728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-makanan-fermentasi.md",
+      "title": "Fermentasi Revolusi dan Kecelakaan di Lab Kimia Kuliner",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.590728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-mandi.md",
+      "title": "Mandi 2.0 dan Konspirasi Keseimbangan Sabun",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.591727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-manusia-masa-depan.md",
+      "title": "Evolusi yang Bikin Pusing Kepala",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.591727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-manusia-purba.md",
+      "title": "Evolusi yang Salah Fokus",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.592647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-marketing.md",
+      "title": "Kisah Marketing Versi 2.0 yang Mengguncang Dunia Serbet Kertas",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.592647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-martabak.md",
+      "title": "Revolusi Martabak 2.0 dan Kekacauan Kuliner di Kota Senja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.593649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-mata-uang-kuno.md",
+      "title": "Perjuangan Epik Penjual Kerupuk Melawan Koin 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.593649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-matahari-terbenam.md",
+      "title": "Matahari Terbenam Versi 2.0 yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.594483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-matahari-terbit.md",
+      "title": "Ketika Matahari Menawarkan Update Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.594483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-matematika.md",
+      "title": "Ketika Matematika 2.0 Mengubah Hidup Tukang Jahit Desa",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.594483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-memasak.md",
+      "title": "Revolusi Memasak dan Drama Sup yang Menghilang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.595730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-membaca-terbalik.md",
+      "title": "Revolusi Membaca Dari Belakang 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.596425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-membaca.md",
+      "title": "Revolusi Membaca yang Membaca",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.596425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-mengantuk.md",
+      "title": "Kantuk 2.0 yang Mengubah Dunia Kerja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.597427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-mengetik.md",
+      "title": "Ketika Mengetik Versi 2.0 Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.597427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-menguap-ngantuk.md",
+      "title": "Evolusi Menguap yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.598262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-mental-baja.md",
+      "title": "Kompetisi Mental Baja dan Keajaiban Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.598262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-mikroskop.md",
+      "title": "Mikroskop Versi 2.0 dan Misteri Bulu Kelinci yang Hilang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.598262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-mimpi-buruk.md",
+      "title": "Mimpi Buruk Versi 2.0 dan Kejadian yang Tak Terduga di Toko Kelontong",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.599735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-mimpi.md",
+      "title": "Mimpi Versi 2.0 yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.599735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-miniatur-hewan-plastik.md",
+      "title": "Revolusi Miniatur Plastik yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.599735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-minuman-non-alkohol.md",
+      "title": "Revolusi Rasa dan Kebingungan Sehari-hari",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.601187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-minuman-soda.md",
+      "title": "Revolusi Soda dan Insiden di Warung Pak Ojang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.601187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-minyak-angin.md",
+      "title": "Inovasi Menyegarkan yang Membingungkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.602035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT 2.0 dan Revolusi Mie Instan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.602035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-msg-monosodium-glutamat.md",
+      "title": "Revolusi Rasa di Warung Bakso Pak Mardi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.603037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-mumi-mesir.md",
+      "title": "Mumi Mesir 2.0 dan Konspirasi Kain Linen",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.603037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-musik-instrumental.md",
+      "title": "Konser yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.603037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-musim-gugur.md",
+      "title": "Kejatuhan Dedalu dan Musim Gugur Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.604306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-nada-musik.md",
+      "title": "Konser Komedi Nada Musik Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.605333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-nafsu-makan.md",
+      "title": "Revolusi Menu: Nafsu Makan 2.0 dan Resep Absurditas Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.606333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-nasi.md",
+      "title": "Nasi Pintar dan Revolusi Meja Makan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.606760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-naskah-kuno.md",
+      "title": "Naskah Kuno yang Menawarkan Langganan Premium",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.606760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-nelayan.md",
+      "title": "Nelayan Versi 2.0 dan Revolusi Pancing Digital",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.607763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-nostalgia.md",
+      "title": "Nostalgia Digital dan Kacau Balau yang Mengikuti",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.607763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-novel-klasik.md",
+      "title": "Sekolah Revisi dan Kasus Novel Klasik Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.607763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-obat-batuk-sirup.md",
+      "title": "Revolusi Sirup Batuk dan Krisis Kulkas Nasional",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.608802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-obat-nyamuk.md",
+      "title": "Revolusi Obat Nyamuk dan Nyamuk yang Menjadi Konsumen",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.608802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-olahraga-tinju.md",
+      "title": "Tinju 2.0 dan Revolusi Sarung Tangan Pintar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.609815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-otak-yang-cerdas.md",
+      "title": "Kelinci Uji Coba di Lab dan Masalah Versi Otak",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.610471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Hamster Berbulu Basah dan Revolusi Teknologi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.610471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-papan-reklame.md",
+      "title": "Revolusi Papan Reklame yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.611473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-paracetamol.md",
+      "title": "Pil Paracetamol yang Mengubah Dunia (Hampir)",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.611473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-pasar-tradisional.md",
+      "title": "Pasar Tradisional 2.0 dan Eksistensi Mencurigakan Seorang Pedagang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.612357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pedang-mainan.md",
+      "title": "Kejadian Tak Terduga di Kompetisi Pedang Mainan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.612357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pejalan-kaki.md",
+      "title": "Ketika Pejalan Kaki Menjadi Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.612357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pelangi-sore.md",
+      "title": "Sore yang Diperbarui dan Warna yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.612357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pembaca-berita.md",
+      "title": "Ketika Pembaca Berita Mengumumkan Hujan Kucing dan Anjing",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.614171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-penemuan-bersejarah.md",
+      "title": "Revolusi Sendok Garpu 2.0 dan Kegagalan Besar di Kantin Internasional",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.614171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pengetahuan-trivia.md",
+      "title": "Kuis Pengetahuan yang Berakhir Membingungkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.615174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-penggemukan-ternak.md",
+      "title": "Peternakan Pintar dan Revolusi Pakan Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.615174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-penghuni-apartemen.md",
+      "title": "Apartemen Versi 2.0 dan Masalahnya yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.616002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-penghuni-gua.md",
+      "title": "Revolusi Batu 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.616002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-penjual-kaki-lima.md",
+      "title": "Revolusi Teknologi Kaki Lima",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.617004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-penyakit-karangan.md",
+      "title": "Epidemi yang Membuat Orang Memalsukan Epidemi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.617004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-penyu.md",
+      "title": "Penyu Pintar dan Misteri Kecepatan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.617004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-perang-makanan.md",
+      "title": "Revolusi Sambel dan Strategi Nasi Goreng",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.618361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru dan Spanduk Tak Berujung",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.618361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-perbaikan-jalan.md",
+      "title": "Revolusi Perbaikan Jalan dan Lubang yang Tidak Mau Hilang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.618361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-perbaikan-rumah.md",
+      "title": "Renovasi Rumah yang Menyebabkan Perang Dingin Antar Tetangga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.619363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Pintas Menuju Kekacauan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.619363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-perikanan.md",
+      "title": "Revolusi Perikanan 2.0 dan Kegaduhan Kolam Ceria",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.620636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-perisa-makanan-buatan.md",
+      "title": "Rasa Ayam yang Tidak Pernah Menjadi Ayam",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.620636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-perjalaman-antariksa.md",
+      "title": "Tamasya Luar Angkasa dan Insiden Sandwich Paling Mahal di Alam Semesta",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.621661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-perjalanan-darat.md",
+      "title": "Perjalanan Darat Generasi Dua yang Menghancurkan Segala Harapan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.622664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-perjalanan-laut.md",
+      "title": "Pelayaran Canggih dan Masalah Kelebihan Fitur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.622664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-perjalanan-udara.md",
+      "title": "Perjalanan Udara Versi 2.0 dan Kekacauan Tanpa Batas",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.623665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-permainan-kartu.md",
+      "title": "Revolusi Kartu yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.623665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-permainan-sulap.md",
+      "title": "Sulap Versi 2.0 dan Kiamat Kopi Gratis",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.624789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-permainan-ular-tangga.md",
+      "title": "Kegilaan di Balik Ular-Tangga 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.624789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-permen-coklat.md",
+      "title": "Revolusi Manis dan Kekacauan di Balik Kemasan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.625789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-permen-rasa-baru.md",
+      "title": "Permen yang Membuat Orang Menulis Puisi Tanpa Sengaja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.625789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-persaingan-antar-kementrian.md",
+      "title": "Perang Kursi: Kementerian dan Kekacauan Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.625789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-persilangan-hewan-antar-spesies.md",
+      "title": "Persilangan Genetik dan Kegagalan Kelinci-Buaya yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.627230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Botani dan Dilema Burung Walet",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.627230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pesawat-antik.md",
+      "title": "Pesawat Antik Versi 2.0 dan Klub Penerbangan Penuh Masalah",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.627230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pesta-tidak-jelas.md",
+      "title": "Pesta Versi 2.0 yang Hampir Menghancurkan Lingkungan Hidup",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.628572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-peta-dunia.md",
+      "title": "Ketika Dunia Disusun Ulang Karena Peta Baru",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.628572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-petir-menyambar.md",
+      "title": "Petir 2.0 dan Revolusi Gorengan Pinggir Jalan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.629576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-piano.md",
+      "title": "Piano Versi 2.0 dan Konser yang Hampir Membawa Kiamat Lokal",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-piano.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.629576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pikiran.md",
+      "title": "Pikiran 2.0 dan Kacau Balau di Kantor Pengembangan Ide",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.629576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pintu-gerbang.md",
+      "title": "Ketika Gerbang Versi 2.0 Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.630928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-piring-terbang.md",
+      "title": "Piring Terbang 2.0 dan Masalah Parkir di Kompleks Pak Gino",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.630928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-pisau.md",
+      "title": "Pisau Pintar dan Masalah di Rumah Tangga Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.630928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pistol-air.md",
+      "title": "Revolusi Pistol Air yang Mengubah Kompetisi Antar Tetangga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.632215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-pizza.md",
+      "title": "Pizza 2.0 dan Kekacauan di Restoran Gigitan Geni",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.632215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pohon-tertinggi.md",
+      "title": "Revolusi Pohon Tertinggi Model 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.632215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-politik-nasional.md",
+      "title": "Politik Nasional dan Revolusi Mesin Fotokopi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.633541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-pomade.md",
+      "title": "Pomade Revolusi dan Kekacauan di Salon Harapan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.633541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-poster-pengumuman.md",
+      "title": "Skandal Poster Pengumuman Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.634543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-printer-makanan-3D.md",
+      "title": "Revolusi Rasa di Tangan Printer Makanan 3D Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.634543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-procrastination.md",
+      "title": "Kebiasaan Menunda Yang Menciptakan Teknologi yang Tidak Diminta",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.634543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-protein-shake.md",
+      "title": "Protein Shake 2.0 dan Revolusi Kacau di Pusat Kebugaran",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.635865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-pupuk-kandang.md",
+      "title": "Revolusi Pupuk Kandang 2.0 dan Misteri Bau yang Tak Pernah Hilang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.635865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-putri-duyung.md",
+      "title": "Putri Duyung Versi 2.0 dan Masalah Teknologi Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.637010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-rakit.md",
+      "title": "Revolusi Rakit dan Rahasia Pulau Eksperimen",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.637010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Kacau Balau Kota",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.638231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-rambut-palsu.md",
+      "title": "Teknologi Rambut Palsu yang Mengubah Dunia (Secara Harfiah)",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.638231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-ramuan-minuman.md",
+      "title": "Revolusi Minuman Rasanya Terlalu Jujur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.639275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-ransum-makanan.md",
+      "title": "Revolusi Ransum dan Ayam yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.640055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-rasa-malas.md",
+      "title": "Revolusi Kemalasan dan Kursi Pintar yang Mencurigakan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.640055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-rasa-penasaran.md",
+      "title": "Ketika Rasa Penasaran Berevolusi Menjadi Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.641058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-rasi-bintang.md",
+      "title": "Ketika Rasi Bintang Mendapat Upgrade Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.641058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-rawa-yang-seram.md",
+      "title": "Rawa Seram 2.0 dan Kesalahpahaman Besar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.642030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-rejeki-nomplok.md",
+      "title": "Ketika Keberuntungan Menjadi Paket Langganan Premium",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.642030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-reklamasi-pantai.md",
+      "title": "Revolusi Reklamasi Pantai dan Perang Kepiting Bermata Satu",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.642030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-rempah-rempah.md",
+      "title": "Masalah Serius di Dunia Kuliner: Rempah-Rempah 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.643130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-rental-kendaraan-aneh.md",
+      "title": "Revolusi Sepeda Lipat Kuda-Kuda 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.643987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-resep-nenek.md",
+      "title": "Resep Rahasia yang Membuat Keluarga Hampir Bangkrut",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.643987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-restoran.md",
+      "title": "Restoran Dengan Menu Yang Tidak Ada",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.643987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-ribuan-akun-gmail.md",
+      "title": "Revolusi Gmail yang Hampir Menghancurkan Pernikahan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.645061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-robot.md",
+      "title": "Robot yang Terlalu Logis dan Keju yang Terlalu Lunak",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.645061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-rumah-kosong.md",
+      "title": "Rumah Kosong dengan Pembaruan Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.646318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-rusa.md",
+      "title": "Rusa 2.0 dan Konspirasi di Kota Kecil",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.646318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sambal-pedas.md",
+      "title": "Sambal 2.0 dan Kompetisi Menguras Air Mata",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.646318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Listrik Yang Takut Kabel Putus",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.647627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan yang Membingungkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.647627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-science-fiction.md",
+      "title": "Insiden Kopi Antigravitasi di Kantin Kampus",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.648629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sejarah.md",
+      "title": "Revolusi Roti Panggang Napoleon",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.648629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Akar Kejahatan: Versi 2.0 dan Kekacauan yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.648629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-selfie.md",
+      "title": "Revolusi Selfie dan Kiamat Kecil di Kantin Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.649957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-semak-belukar.md",
+      "title": "Semak Belukar Versi 2.0 dan Perkara Kebun Tetangga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.649957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-semboyan-perusahaan.md",
+      "title": "Semboyan 2.0 yang Membawa Malapetaka",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.649957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-senapan-mainan.md",
+      "title": "Revolusi Senapan Mainan dan Kekacauan di Taman Kota",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.650959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-seniman-jalanan.md",
+      "title": "Revolusi Seni Jalanan Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.650959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi yang Mengubah Dunia (Secara Tak Sengaja)",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.652283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-sepatu-roda.md",
+      "title": "Revolusi Sepatu Roda yang Memecahkan Masalah yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.652283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sepeda-onthel.md",
+      "title": "Revolusi Onthel 2.0 yang Tidak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.653385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-serangan-hama.md",
+      "title": "Revolusi Kecoak Versi 2.0: Ketika Evolusi Jadi Masalah",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.653385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-serangga.md",
+      "title": "Serangga 2.0 dan Kebingungan Koloni Manusia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.654493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-siaran-radio.md",
+      "title": "Revolusi Siaran Radio dengan Teknologi Tersedih di Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.654493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-sinar-laser.md",
+      "title": "Lintasan Laser dan Kebijakan Parkir Kota",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.654493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-singkongubi.md",
+      "title": "Revolusi Singkong 2.0 dan Kekacauan Desa Kacanglumpur",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.655799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sinyal-asap.md",
+      "title": "Strategi Asap Versi 2.0 yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.655799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sirkus.md",
+      "title": "Sirkus 2.0 yang Membuat Kepala Berputar Lebih Cepat dari Komidi Putar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.656839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sistem-operasi-DOS.md",
+      "title": "Konspirasi di Balik DOS Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.657435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sketsa-wajah.md",
+      "title": "Detektif dan Sketsa Wajah yang Naik Pangkat",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.657435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-skripsi-mahasiswa.md",
+      "title": "Skripsi Versi 2.0 dan Drama di Balik Layar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.658438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-soto-jenis-baru.md",
+      "title": "Revolusi Soto Versi 2.0 yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.658438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sound-effects.md",
+      "title": "Inovasi Tak Terduga di Dunia Efek Suara",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.658438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-spidol-warna.md",
+      "title": "Spidol Warna Versi 2.0 dan Revolusi Keliruan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.659770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur SD 2.0 dan Kekacauan Panduan yang Tidak Pandai",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.659770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-suara-atau-jejak-hewan.md",
+      "title": "Ketika Jejak dan Suara Hewan Menjadi Teknologi Revolusioner",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.660772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-suara-bising.md",
+      "title": "Kebisingan Super Modern dan Pemberontakan Earplug",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.661151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-suara-jangkrik.md",
+      "title": "Revolusi Teknologi Jangkrik dan Kekacauan Desa",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.661151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sumber-energi.md",
+      "title": "Revolusi Energi dan Kucing yang Bingung",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.662153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sumpit.md",
+      "title": "Revolusi Sumpit dan Konspirasi Sup Udang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.662153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-sungai.md",
+      "title": "Sungai Versi 2.0 dan Revolusi Pengairan yang Tak Sengaja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.662985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-sunyi-senyap.md",
+      "title": "Keheningan Terprogram dan Kecelakaan di Tengah Seminar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.662985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-supermarket.md",
+      "title": "Supermarket Versi 2.0 yang Membingungkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.663987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-supernova-bintang.md",
+      "title": "Ledakan Luar Biasa di Sudut Kota",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.663987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-surat-dalam-botol.md",
+      "title": "Botol Pintar dan Dilema Teknologi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.663987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-surplus-panen.md",
+      "title": "Revolusi Panen dan Ayam Berhelm Plastik",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.665273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-suvenir-wisata.md",
+      "title": "Antara Magnet Kulkas dan Kisah Kucing Tak Terlihat",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.665273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-taman-bunga-liar.md",
+      "title": "Evolusi Taman Bunga Liar dan Dilema Teknologi yang Aneh",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.665273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tambak-ikan.md",
+      "title": "Ketika Tambak Ikan 2.0 Menjadi Revolusi yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.666671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora Versi 2.0 dan Revolusi Taman Kota",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.666671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tanaman-langka.md",
+      "title": "Revolusi Botani yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.667673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Bawang Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.667673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tanda-baca-tambahan.md",
+      "title": "Revolusi Tanda Baca Tambahan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.668678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tanda-tangan.md",
+      "title": "Revolusi Tanda Tangan di Balik Kekacauan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.668678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tarian-hujan.md",
+      "title": "Tarian Hujan Versi 2.0 dan Revolusi Cuaca Tak Sengaja",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.669683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tas-belanja.md",
+      "title": "Revolusi Konsumsi dan Tas Belanja yang Tak Terlalu Berguna",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.669683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-tata-bahasa.md",
+      "title": "Revolusi Tata Bahasa dan Kerusuhan di Kantor Pos",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.671165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-teka-teki.md",
+      "title": "Teka-teki Versi 2.0 yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.671165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-telegram.md",
+      "title": "Telegram 2.0 dan Fenomena Kucing yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.672179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-telepati.md",
+      "title": "Ketika Pikiran Seseorang Bisa Tertukar di Pasar Malam",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.672179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-telur-mata-sapi.md",
+      "title": "Gara-Gara Telur Mata Sapi Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.673203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tenaga-nuklir.md",
+      "title": "Versi Dua Titik Nol dan Kiamat yang Sangat Terorganisir",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.673203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-teropong.md",
+      "title": "Revolusi Optik yang Mengacaukan Kota",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.673203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tersandung.md",
+      "title": "Revolusi Teknologi dan Sepatu Anti-Tersandung 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.674231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-tidur.md",
+      "title": "Tidur Versi Dua Titik Nol dan Konspirasi di Balik Bantal",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.674958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-toko-buku-loak.md",
+      "title": "Revolusi Toko Buku Loak dan Kegemparan Teknologi",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.674958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-tokoh-figuran.md",
+      "title": "Kasus Misterius Tukang Parkir Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.675959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kegagalan Epik Tombol Setuju Versi 2.0",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.675959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-traktiran.md",
+      "title": "Revolusi Traktiran 2.0 dan Insiden Cangkir Kopi yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.676893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-traktor.md",
+      "title": "Petualangan Tak Terduga di Ladang Kecerdasan Buatan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.676893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-trenggiling.md",
+      "title": "Trenggiling 2.0 dan Konspirasi Keripik Jagung",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.676893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-tulisan-sandi.md",
+      "title": "Instruksi Rahasia dan Sandwich Berbahaya",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.678235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet Versi 2.0 dan Masalah Pemandu Wisata",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.678779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-udara-pegunungan.md",
+      "title": "Udara Pegunungan 2.0 dan Revolusi Paru-Paru Modern",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.678779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-ukiran-tangan.md",
+      "title": "Revolusi Ukiran Tangan yang Tidak Diinginkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.679781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-vampir.md",
+      "title": "Vampir Teknologi dan Darah Buatan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.679781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-vitamin-C.md",
+      "title": "Revolusi Jeruk yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.680548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-waktu.md",
+      "title": "Revolusi Jam Pintar dan Kehebohan Pengaturan Waktu",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.680548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gara2-versi-20-dari-warung-pojok.md",
+      "title": "Revolusi Kuliner Warung Pojok 2.0 yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.681550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Rahasia Pengubah Bentuk dan Kisah Seekor Kucing yang Salah Paham",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.681550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-wisata-alam.md",
+      "title": "Wisata Alam 2.0 dan Dilema Semut Eksekutif",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.681550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-wisata-kota.md",
+      "title": "Tur Kota 2.0 dan Kejadian yang Membingungkan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.682823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-zebra.md",
+      "title": "Zebra Versi 2.0 dan Pertarungan di Ladang Kentang",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.682823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gara2-versi-20-dari-zombie.md",
+      "title": "Revolusi Zombie 2.0 di Toko Swalayan",
+      "path": "chatgpt/tematik/Versi 2.0/gara2-versi-20-dari-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.682823+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1768,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1768,
+  "lastUpdated": "2025-05-09T03:30:23.375352+00:00"
+}

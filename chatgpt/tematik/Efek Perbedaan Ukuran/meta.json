@@ -1,0 +1,3519 @@
+{
+  "name": "Efek Perbedaan Ukuran",
+  "path": "chatgpt/tematik/Efek Perbedaan Ukuran",
+  "files": [
+    {
+      "name": "efek-perbedaan-ukuran-dari-Angket-Yang-Aneh.md",
+      "title": "Angket Yang Membesar dan Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.358762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Ayam.md",
+      "title": "Ayam Raksasa dan Misteri Festival Ayam Goreng",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.359949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Balon-Udara.md",
+      "title": "Balon Udara dan Drama Ukuran yang Mengubah Desa Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.360528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Ban-Bekas.md",
+      "title": "Konspirasi Ban Bekas Raksasa di Pasar Tepi Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.360528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Bantal-Guling.md",
+      "title": "Kompetisi Bantal Guling Teraneh di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.361417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Batu-Bata.md",
+      "title": "Batu Bata dan Misteri Ukuran yang Tak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.361417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih Raksasa di Pasar Kaget",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.362288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Bebek.md",
+      "title": "Bebek yang Membesar di Tengah Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.362751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Beras.md",
+      "title": "Konspirasi Beras Raksasa Dan Misteri yang Menggantung",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.362751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Botol-Kaca.md",
+      "title": "Botol Kaca dan Kompetisi Minuman yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.363753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Buah-Mangga.md",
+      "title": "Misteri Mangga Raksasa dan Mangga Super Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.363753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Buah-Nanas.md",
+      "title": "Misteri Buah Nanas Raksasa dan Dilema Tukang Kebun",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.365174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan Gajah dan Tikus",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.365663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Bunga-Mawar.md",
+      "title": "Misteri Bunga Mawar yang Tumbuh Lintas Skala",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.365663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Cendol.md",
+      "title": "Misteri Cendol Raksasa di Pesta RT 07",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.366631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Cermin.md",
+      "title": "Rahasia Cermin Supermarket dan Misteri Ukuran Tubuh yang Absurditasnya Mendekati Seni",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.367131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan Raksasa dan Fobia Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.367639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Jadi Masalah Nasional",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.367639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Dasi-Kupu-kupu.md",
+      "title": "Pengaruh Dasi Kupu-Kupu Terhadap Politik Lokal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.368642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Donat.md",
+      "title": "Donat Misterius di Tepi Peradaban",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.368642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Drama-Radio.md",
+      "title": "Misteri Panggung Miniatur Radio Drama",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.368642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Ember-air.md",
+      "title": "Ember Air dan Revolusi Mikrohidraulik di Desa Sepi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.369972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Gamelan.md",
+      "title": "Misteri Gong Besar dan Kenyataan yang Terbalik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.369972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Gelas.md",
+      "title": "Konspirasi Gelas Minum dan Ukuran yang Menipu",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.369972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Gudang.md",
+      "title": "Gudang yang Mengatur Ukuran dengan Filosofi Buruk",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.371239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Halaman-rumah.md",
+      "title": "Misteri Halaman yang Tak Pernah Sama",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.371809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Ikan-tuna.md",
+      "title": "Tuna Terbesar di Dunia yang Tak Sengaja Dikembalikan ke Laut",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.371809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Jalan-Setapak.md",
+      "title": "Ketika Jalan Setapak Menjadi Pembatas Kehidupan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.371809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding Raksasa di Lobi Kantor",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.372811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Jendela.md",
+      "title": "Jendela Misterius di Kamar 404",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.372811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Jeruk.md",
+      "title": "Jeruk yang Membesar di Tengah Pasar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.374004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kacang.md",
+      "title": "Rapat Darurat di Pabrik Kacang Paling Inovatif",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.374004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kalkulator.md",
+      "title": "Misteri Kalkulator Raksasa di Meja Dapur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.374004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kambing.md",
+      "title": "Kambing Raksasa di Tengah Pasar, dan Seorang Penjaga Parkir yang Bingung",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.375007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kasur.md",
+      "title": "Kasur yang Berukuran Salah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.375007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kebun-binatang.md",
+      "title": "Kera Kecil, Jerapah Besar, dan Kebun Binatang yang Kebalik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.376290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Keju.md",
+      "title": "Keju yang Membesar dan Mengecil di Toko Kelontong Pak Darto",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.376290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat yang Terlalu Besar untuk Masuk ke Rumah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.377396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kentang-Goreng.md",
+      "title": "Kentang Goreng Sebagai Ancaman Global yang Tidak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.377976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kerajinan-tangan.md",
+      "title": "Kerajinan Tangan, Kertas Berukuran Salah, dan Kompetisi Seni yang Kacau",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.377976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Keranjang.md",
+      "title": "Perkara Keranjang Ajaib di Toko Serba Murah Pak Giyono",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.379025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kereta-Api.md",
+      "title": "Kereta Api yang Terlalu Besar untuk Stasiun yang Terlalu Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.379025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin Raksasa dan Kipas Angin Mini di Kantor Pak Darto",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.379025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Tragedi Sendok Supernova",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.380026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Korek-Api.md",
+      "title": "Korek Api Raksasa dan Misteri Kecil Kota Pendekar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.380806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran Raksasa di Lapangan Badminton",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.380806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok Raksasa di Pintu Gudang Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.381718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.381718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Lauk-pauk.md",
+      "title": "Perburuan Ikan Asin Gergasi di Warung Sebelah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.381718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Lem-Super.md",
+      "title": "Hari Lem Super yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.383028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Lilin.md",
+      "title": "Lilin Raksasa dan Misteri Pesta Ulang Tahun yang Dibatalkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.383028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Lonceng.md",
+      "title": "Misteri Lonceng Raksasa dan Miniatur di Balai Desa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.383028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Madu-Lebah.md",
+      "title": "Petualangan Rahasia Klub Peminum Madu",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.384492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Mainan-Anak-anak.md",
+      "title": "Kejadian Luar Biasa di Toko Mainan Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.384946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Meja.md",
+      "title": "Perdebatan Ukuran Meja di Kantor Konsultasi Arbitrase Meja",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.384946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Menu-sarapan.md",
+      "title": "Pancake Terbesar di Dunia dan Kopi Terkecil yang Pernah Ada",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.384946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Mie-Instan.md",
+      "title": "Misteri Mie Instan dan Fenomena Mangkok Tak Berujung",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.386331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Nyamuk.md",
+      "title": "Nyamuk dan Teori Besar yang Tak Sengaja",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.386331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Obeng.md",
+      "title": "Misteri Ukuran Obeng dan Tukang Reparasi Paling Dicari",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.386331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Oreo.md",
+      "title": "Misteri Oreo Raksasa di Pusat Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.387333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Pakan-Ternak.md",
+      "title": "Pakan Ternak Raksasa dan Misteri Sapi yang Hilang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.387333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Paku.md",
+      "title": "Paku Raksasa di Tengah Lapangan Golf",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.388554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Panci.md",
+      "title": "Misteri Panci Ajaib dan Kegilaan Ukurannya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.389237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Patung.md",
+      "title": "Sejarah Kecil Dari Patung yang Terlalu Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.389237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Pelelangan.md",
+      "title": "Pelelangan yang Membesar-besarkan Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.390219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Permen-Karet.md",
+      "title": "Sekolah Memperbesar Segala Hal Kecuali Logika",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.390219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Piring.md",
+      "title": "Lomba Piring Terbesar di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.391222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Pisang.md",
+      "title": "Pisang Terbesar di Dunia yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.391222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Pohon-kelapa.md",
+      "title": "Pohon Kelapa Raksasa dan Komunitas Pinggir Pantai yang Panik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.392234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Roti-Bakar.md",
+      "title": "Teori Relativitas Roti Bakar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.393274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar Raksasa di Taman Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.394279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sabun.md",
+      "title": "Sabun dan Misteri Ukuran yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.394279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit Raksasa di Kota Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.395169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sapi.md",
+      "title": "Sapi-Sapi dan Misteri Ladang Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.396202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi Raksasa yang Menghantui Kompetisi Kebersihan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.397215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Selai-Kacang.md",
+      "title": "Masalah Besar dari Selai Kacang Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.397215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Selang-Air.md",
+      "title": "Selang Air Raksasa yang Membelah Desa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.398242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Semangka.md",
+      "title": "Misteri Semangka yang Membingungkan Penduduk Desa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.398242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sendok-garpu.md",
+      "title": "Perang Dingin di Kafe Sendok dan Garpu",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.398242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sepatu.md",
+      "title": "Klub Sepatu yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.399279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Setrika.md",
+      "title": "Setrika Kolosal dan Misteri Pelapis Teflon",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.399279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi Raksasa di Kota Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.400295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sisir.md",
+      "title": "Konspirasi Sisir Megalomaniak",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.400295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sofa.md",
+      "title": "Sofa yang Melawan Logika",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.401316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sosis.md",
+      "title": "Sosis-Sosis dan Paradoks Ukuran di Festival Kuliner Desa Bungkus",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.401316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Sprei.md",
+      "title": "Sprei dan Misteri Ukuran yang Tidak Sesuai",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.402341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Susu-Kaleng.md",
+      "title": "Petualangan Susu Kaleng Raksasa di Toko Kelontong Pinggir Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.402842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Tanaman-hias.md",
+      "title": "Perusahaan Tanaman Hias yang Salah Menghitung Skala",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.402842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Misteri Ukuran yang Tidak Sesuai",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.403738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Teh-Hijau.md",
+      "title": "Perihal Teh Hijau yang Secara Tak Sengaja Membesar dan Menciutkan Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.404381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Telur-Asin.md",
+      "title": "Misteri Skala Telur Asin di Desa Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.404381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tempe Raksasa dan Pertanyaan Hidup yang Terlanjur Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.404381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Terompet.md",
+      "title": "Kompetisi Terompet Perbedaan Ukuran yang Menghebohkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.405383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Topi.md",
+      "title": "Rahasia Topi yang Selalu Salah Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.405383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Uang-receh.md",
+      "title": "Koin Raksasa di Tengah Kegaduhan Kota Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.406753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Udang-Goreng.md",
+      "title": "Udang Goreng Raksasa dan Kecemasan Seorang Chef",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.406753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Wortel.md",
+      "title": "Misteri Wortel Yang Tidak Proporsional",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.407753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-Yoghurt.md",
+      "title": "Insiden Yogurt Supernova di Desa Cempluk",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.408776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-action-figure.md",
+      "title": "Petualangan Besar di Dunia yang Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.409782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-akrobat.md",
+      "title": "Akrobat Mini di Tengah Kompetisi Sirkus Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.409782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-akuarium.md",
+      "title": "Akuarium yang Terlalu Serius",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.411238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-album-foto.md",
+      "title": "Masalah Album Foto dan Ukuran yang Tak Pernah Sepakat",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.411238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-alien-miskroskopis.md",
+      "title": "Perang Dingin di Meja Laboratorium",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.411238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-alternatif-dari-internet.md",
+      "title": "Perpustakaan Mikro dan Gigantisme Digital",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.412239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-alun-alun.md",
+      "title": "Misteri Alun-Alun yang Tumbuh dan Menyusut",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.412972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-alur-cerita.md",
+      "title": "Misteri Kejadian Panci Raksasa di Pasar Minggu",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.412972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-anggota-DPR.md",
+      "title": "Sidang Akbar dan Kursi yang Tidak Seimbang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.412972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-angin-ribut.md",
+      "title": "Pabrik Kipas Angin dan Angin Ribut yang Pilih Kasih",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.413974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-angin.md",
+      "title": "Klub Angin dan Misteri Perbedaan Ukuran Tiupannya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.413974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-anjing-laut.md",
+      "title": "Misteri Anjing Laut Raksasa dan Tukang Reparasi Panci",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.415296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-arsip-digital.md",
+      "title": "Misteri Ukuran Arsip Digital yang Mengacaukan Dunia Kantor",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.415652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Terlalu Besar untuk Dunia Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.416192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-asam-cuka.md",
+      "title": "Perbedaan Ukuran Botol Asam Cuka dan Kekacauan yang Tidak Diharapkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.416192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Kaktus yang Tumbuh Tidak Terkendali",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.417195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-audisi-superhero.md",
+      "title": "Sang Superhero Miniatur dan Casting Penuh Kekacauan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.417646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-awan-mendung.md",
+      "title": "Awan Mendung Raksasa di Atas Warung Kopi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.417646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng Raksasa dan Si Kecil Renyah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.417646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-badai-salju.md",
+      "title": "Perbedaan Dramatis dalam Ukuran Badai Salju di Kota Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.418648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bajak-laut.md",
+      "title": "Bajak Laut dan Gagalnya Revolusi Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.418648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-baju-baru.md",
+      "title": "Drama di Balik Baju Baru",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.420022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-baju-bekas.md",
+      "title": "Petualangan Celana Panjang yang Berpindah Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.420022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-baju-hazmat.md",
+      "title": "Misteri Luar Biasa dari Seragam Hazmat yang Salah Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.421199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bakso.md",
+      "title": "Misteri Bakso Super dan Kompetisi Kuliner Tak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.421199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-balsem-gosok.md",
+      "title": "Balsem Gosok dan Konspirasi Pecel Ayam",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.422201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-banjir.md",
+      "title": "Banjir Mini dan Kecemasan Nasional",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.422201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perbedaan Ukuran dan Masalah Gajah Miniatur Berbahan Plastik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.422201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-barang-retro.md",
+      "title": "Mesin Tik Raksasa di Tengah Pasar Malam",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.423504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Kotak Sepatu Gajah dan Gunting Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.423504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bayangan.md",
+      "title": "Ketika Bayangan Menjadi Masalah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.423504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bedak-talkum.md",
+      "title": "Bedak Talkum dan Misteri Klub Ukuran Sempurna",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.424919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bekal-makanan.md",
+      "title": "Bekal Misteri di Dunia yang Tak Seimbang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.424919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bekal-piknik.md",
+      "title": "Piknik di Lembah Sandwich Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.425777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-belalang.md",
+      "title": "Petualangan Kecil Besar di Dunia Belalang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.425777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-belanja-bulanan.md",
+      "title": "Keranjang Belanja yang Menguasai Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.426780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-benda-luar-angkasa-supermassive.md",
+      "title": "Ketika Lubang Hitam Menjadi Objek Wisata",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.427191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-berenang.md",
+      "title": "Petualangan Kolam Renang Paling Rumit di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.427679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-berita-dunia.md",
+      "title": "Ketika Berita Dunia Menjadi Masalah Pribadi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.427679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-berjalan-mundur.md",
+      "title": "Misteri Jalan Mundur dan Sepatu yang Tak Sepadan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.427679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-berkedip.md",
+      "title": "Misteri Kota yang Berkedip",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.429033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-berkemah.md",
+      "title": "Tenda Kecil dan Raksasa yang Malang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.429033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-berkeringat.md",
+      "title": "Misteri Keringat Raksasa di Lapangan Badminton",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.430035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-berlari.md",
+      "title": "Lari Lintasan Supermarket dan Hukum Kecepatan yang Kacau",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.430035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bernyanyi.md",
+      "title": "Konser Ajaib di Aula Mikro-Makro",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.430822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bersih-bersih-mingguan.md",
+      "title": "Perang Besar Mingguan di Lantai Keramik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.430822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bersin.md",
+      "title": "Efek Bersin dan Misteri Ukuran yang Menggila",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.431823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-beruang.md",
+      "title": "Mengapa Beruang di Taman Miniatur Selalu Jadi Masalah?",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.431823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bicara-cepat.md",
+      "title": "Dialog Semut dan Kesalahan Skala",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.431823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bintang-jatuh.md",
+      "title": "Ketika Bintang Jatuh Salah Memesan Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.433096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bintang-laut.md",
+      "title": "Ketika Bintang Laut Menjadi Masalah Nasional",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.433096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-biografi.md",
+      "title": "Biografi Pria yang Terlalu Kecil untuk Dunia yang Terlalu Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.433096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bioluminescence.md",
+      "title": "Petualangan Misterius di Pantai Bioluminescent",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.434367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-biskuit.md",
+      "title": "Misteri Biskuit yang Meninggi dan Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.434367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bisnis-kripto-abal-abal.md",
+      "title": "Kantor Kecil, Keuntungan Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.435370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Kebun Miniatur yang Terancam",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.435370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bonus-pembelian.md",
+      "title": "Peradaban di Balik Bonus Blender",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.435370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-buah-ara.md",
+      "title": "Buah Ara yang Menentukan Takdir Kehidupan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.436676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-buah-labu.md",
+      "title": "Misteri Labu Raksasa di Pertanian Pak Jono",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.436676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-buah-segar.md",
+      "title": "Ketika Jeruk Sebesar Bola Bowling Mengubah Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.437678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-budaya-amerika-americana.md",
+      "title": "Festival Pancake Terbesar di Dunia dan Masalah Sendok Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.437678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-budaya-jepang.md",
+      "title": "Petualangan Sushi Terbesar di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.437678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-budaya-mesir-kuno.md",
+      "title": "Misteri Sphinx Mini dan Piramida Jumbo",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.439115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-budaya-mesopotamia-kuno.md",
+      "title": "Rahasia Bangunan Mini Mesopotamia dan Tikus Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.439847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-budaya-viking.md",
+      "title": "Rahasia Viking dan Roti Panggang Terbang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.439847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Memasak Paling Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.440848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-bulan-purnama.md",
+      "title": "Malam Dimana Bulan Purnama Menjadi Alasan Hutang Kopi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.440848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-burung-bangau.md",
+      "title": "Bangau dan Kompetisi Antar Desa: Sebuah Kebodohan yang Epik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.441943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-burung-merak.md",
+      "title": "Misteri Perbedaan Ukuran Burung Merak di Taman Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.441943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-burung-merpati-pos.md",
+      "title": "Pos Merpati Raksasa dan Masalah Logistik Lainnya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.442946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-burung-pemakan-bangkai.md",
+      "title": "Ketika Burung Pemakan Bangkai Menjadi Masalah Logistik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.442946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-burung-unta.md",
+      "title": "Petualangan Burung Unta Raksasa di Jalan Raya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.444113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-cabai.md",
+      "title": "Komedi Panas di Pasar Cabai",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.444113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-catatan-kecil.md",
+      "title": "Misteri Kertas Kecil Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.445116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-cegukan.md",
+      "title": "Cegukan Yang Mengancam Kedamaian Perkotaan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.445116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-cerita-The-Lord-of-the-Rings.md",
+      "title": "Masalah Sepatu Raksasa di Kampung Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.446310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-cerita-pendek.md",
+      "title": "Petualangan di Antara Dua Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.446878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-cerobong-asap.md",
+      "title": "Kompetisi Cerobong Asap Termegah di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.446878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Steak Wagyu yang Mengecil dan Membesar di Restoran Mewah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.447880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-danau.md",
+      "title": "Danau yang Tidak Pernah Sama Dua Kali",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.447880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-daur-ulang.md",
+      "title": "Petualangan Mesin Daur Ulang dan Efek Sampingnya yang Tak Diinginkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.449125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-desain-font.md",
+      "title": "Misteri Font yang Membesar Sendiri di Kota Tipografi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.449125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-desain-logo.md",
+      "title": "Perusahaan Logo dan Misteri Ukuran yang Tak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.449125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-dinding-tembok.md",
+      "title": "Misteri Tembok yang Membesar dan Menyusut di Jalan Buntu",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.450314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-donasisumbangan.md",
+      "title": "Donasi Mikro yang Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.450314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-dosen-filsafat.md",
+      "title": "Filsafat Cangkir Kopi dan Dosen Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.451742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-drama-berseri.md",
+      "title": "Masalah Serius Seekor Kucing dan Seekor Planet",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.452408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-drama-sekolah.md",
+      "title": "Drama Raksasa dan Mikrofon Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.452408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-drum-alat-musik.md",
+      "title": "Kompetisi Drum Terbesar dalam Sejarah Desa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.453410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ekonomi-global.md",
+      "title": "Ekonomi Global dan Fenomena Biskuit Supermarket Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.453410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia yang Mengubah Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.453410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-es-krim.md",
+      "title": "Misteri Mesin Es Krim Pembesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.454730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-es-teh.md",
+      "title": "Fenomena Es Teh dan Perubahan Skala yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.454730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-etalase-toko.md",
+      "title": "Misteri Etalase yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.455666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-fairytaledongeng.md",
+      "title": "Peri Kecil dan Sang Ogre yang Salah Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.455666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-fans-club.md",
+      "title": "Perang Dingin Fans Club: Bajigur vs. Matcha Latte",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.456668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-fenomena-pasang-surut.md",
+      "title": "Misteri Kursi Pantai yang Menghilang Saat Pasang Naik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.456668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-film-berbiaya-murah.md",
+      "title": "Sang Raja Miniatur di Dunia yang Kebesaran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.457475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-film-kartun.md",
+      "title": "Ketika Puding Menjadi Terlalu Besar untuk Dunia Ini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.457475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-firaun-mesir.md",
+      "title": "Rahasia Sandal Firaun yang Terlalu Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.457475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-fosil.md",
+      "title": "Ketika Fosil Menjadi Ukuran Masalah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.458734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-funitur-jenis-baru.md",
+      "title": "Perabotan yang Menipu Mata",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.458734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-galaksi-bintang.md",
+      "title": "Perdebatan Kosmis di Kafe Bintang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.459761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-game-komputer.md",
+      "title": "Kebingungan Besar Si Tukang Cincang Pixel",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.459761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gang-kecil.md",
+      "title": "Misteri Gang yang Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.460656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya yang Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.460656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gas-mulia.md",
+      "title": "Misteri Perbedaan Ukuran Balon Helium di Konferensi Gas Mulia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.461659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gaun-malam.md",
+      "title": "Gaun Malam dan Konspirasi Klub Mode Rahasia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.462017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gaya-hidup-alternatif.md",
+      "title": "Petualangan Mikro-Makro di Komunitas Gaya Hidup Alternatif",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.462017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gaya-potongan-rambut.md",
+      "title": "Salon Kecil, Masalah Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.463019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gedung-bertingkat.md",
+      "title": "Menara yang Tak Bisa Memutuskan Tingginya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.463019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gelembung-sabun.md",
+      "title": "Kompetisi Gelembung Sabun Terbesar Dunia yang Hampir Membelah Desa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.463019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-geografi.md",
+      "title": "Koper Emas dan Desa yang Tidak Pernah Tetap",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.464313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gerakan-lambat.md",
+      "title": "Misteri Gerakan Lambat di Restoran Mewah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.464313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gerhana-bulan.md",
+      "title": "Misteri Gerhana Bulan yang Terlalu Besar untuk Dilihat",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.465316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gerimis.md",
+      "title": "Masalah Gerimis dan Ukuran yang Tak Pernah Sepakat",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.465825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gitar.md",
+      "title": "Misteri Gitar Terbalik dan Ukuran yang Tak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.465825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Miniatur yang Benar-Benar Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.466827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gosip-selebriti.md",
+      "title": "Skandal Selebriti dan Misteri Ukuran yang Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.467188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-gunung-berapi.md",
+      "title": "Hari Ketika Gunung Berapi Memutuskan untuk Berdiet",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.467188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-halilintar.md",
+      "title": "Kilat Kecil dan Kilat Raksasa di Tengah Ladang Kentang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.468316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-halte-bus.md",
+      "title": "Halte Bus dan Rahasia Layanan Rahasia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.468316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-hantu.md",
+      "title": "Hantu Kecil di Dunia yang Terlalu Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.468316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-harapan.md",
+      "title": "Petualangan Besar di Dunia Sepatu Ukuran 43",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.469610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-harmonika.md",
+      "title": "Harmonikapokalips: Sebuah Petualangan Suara dan Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.469610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-harta-karun.md",
+      "title": "Misteri Koin Selebar Lapangan Tenis",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.470613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-helm.md",
+      "title": "Helm Helm Revolution",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.471007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-hewan-purba.md",
+      "title": "Insiden Fosil Ayam Raksasa di Desa Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.471007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-hujan-es.md",
+      "title": "Ketika Hujan Es Menjadi Alasan Revolusi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.472009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-hukum-fisika.md",
+      "title": "Ketika Kucing Tetangga Menjadi Ilmuwan Gravitasi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.472409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-huruf-huruf-baru-di-alfabet.md",
+      "title": "Perubahan Huruf-Huruf Baru yang Merubah Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.472409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-hutan-lebat.md",
+      "title": "Hutan Kecil Penuh Masalah Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.473411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-hutan-yang-lebat.md",
+      "title": "Hutan Lebat dan Kemalangan Sepatu Ukuran Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.473411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ikan-asin.md",
+      "title": "Misteri Besar di Balik Ikan Asin Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.473411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ikan-hias.md",
+      "title": "Kacau Balau di Kompetisi Ikan Hias Terbesar Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.474785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ikan-hiu.md",
+      "title": "Hiu dan Masalah Ukuran yang Tidak Pernah Berakhir",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.474785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ikan-mas.md",
+      "title": "Misteri Ikan Mas Raksasa yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.475786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-isi-dompet.md",
+      "title": "Dompet Misterius yang Bermasalah dengan Gravitasi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.476416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-isi-kulkas.md",
+      "title": "Kulkas dan Perubahan Ukuran yang Meresahkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.476416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-isyarat-tangan.md",
+      "title": "Tangan Kecil dan Masalah Besar di Kelas Bahasa Isyarat",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.477419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-iuran-warga.md",
+      "title": "Kekacauan Iuran Warga dan Perdebatan Panas Tentang Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.477419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-jalan-buntu.md",
+      "title": "Jalan Buntu dan Misteri Perbedaan Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.477419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-jasa-pencucian.md",
+      "title": "Mesin Cuci Raksasa dan Konspirasi Pakaian Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.478728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-jejak-kaki.md",
+      "title": "Misteri Jejak Raksasa di Taman Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.478728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-joged-dangdut.md",
+      "title": "Joged Dangdut Raksasa di Tengah Pasar Minggu",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.478728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-junk-food.md",
+      "title": "Perjalanan Epik Sebuah Kentang Goreng Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.480028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kabut-tebal.md",
+      "title": "Kabut Tebal dan Roti Kecil yang Tak Terlihat",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.480028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kacamata-baca.md",
+      "title": "Kacamata Ajaib yang Merusak Pertemanan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.481030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kacamata.md",
+      "title": "Misteri Kacamata Dan Masalah Optik Yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.481030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kaligrafi.md",
+      "title": "Misteri Besar Lomba Kaligrafi dan Ukuran Aneh yang Mengacaukan Desa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.481887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kamus.md",
+      "title": "Kamus Raksasa dan Efek Domino di Tepi Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.481887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Misteri Ukuran yang Tak Pernah Masuk Akal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.482889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kantong-baju.md",
+      "title": "Perbedaan Ukuran Kantong Baju dan Misteri Kehidupan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.482889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kapal-karam.md",
+      "title": "Kapal Karam Terbesar di Dunia dan Masalah dengan Pemukulan Paku",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.482889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kapal-pesiar.md",
+      "title": "Kapal Pesiar Miniatur dan Masalah Parkir yang Nyaris Fatal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.484217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kapal-selam.md",
+      "title": "Kapal Selam yang Salah Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.484217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kapsul-obat.md",
+      "title": "Farmasi dan Misteri Kapsul Tak Sengaja Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.484217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-karakter-NPC.md",
+      "title": "Misteri Keju Raksasa dan Tukang Pos Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.485566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kaset-pita.md",
+      "title": "Misteri Kaset Pita yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.485566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-keadaan-distopia.md",
+      "title": "Revolusi Kacang Tanah dan Raksasa di Kota Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.486568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-keadaan-utopia.md",
+      "title": "Kota Kecil yang Terlampau Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.486946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kebahagiaan.md",
+      "title": "Kebahagiaan dalam Ukuran XL, M, dan S",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.486946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak dan Keajaiban Celana Panjang XXL",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.487948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kebingungan.md",
+      "title": "Efek Samping dari Kopi Terlalu Kuat di Sebuah Konferensi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.487948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kebosanan.md",
+      "title": "Klub Kebosanan dan Efek Domino Kebosanan Kolosal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.489044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kebun-sayur.md",
+      "title": "Misteri Wortel dan Zucchini Raksasa di Desa Sayurinda",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.489044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kecambah.md",
+      "title": "Misteri Kecambah Supermarket",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.490047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kedinginan.md",
+      "title": "Teori Baru Tentang Kedinginan dan Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.490047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kegalauan.md",
+      "title": "Galau Besar Galau Kecil dan Teori Sandwich Sempurna",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.490852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kegiatan-merambah-pantai.md",
+      "title": "Perdebatan Kolosal tentang Ember Mini dan Sekop Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.490852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kehabisan-persediaan.md",
+      "title": "Perbedaan Ukuran dan Krisis Persediaan di Toko Roti Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.491854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kehausan.md",
+      "title": "Masalah Minum dan Ukuran Kehausan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.491854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kehidupan-santai.md",
+      "title": "Ketika Liburan Santai Menjadi Masalah Logistik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.491854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kekenyangan.md",
+      "title": "Fenomena Kantong Kekenyangan dan Misteri Ukuran yang Menggelikan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.493157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kelaparan.md",
+      "title": "Peradaban yang Tergelincir Karena Sandwich",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.493157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kelelawar.md",
+      "title": "Kompetisi Kelelawar Terbesar vs Terkecil di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.493157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kelomanghermit-crab.md",
+      "title": "Pertarungan Epik di Pantai untuk Rumah Ideal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.494467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kepanasan.md",
+      "title": "Misteri Es Krim Raksasa dan Ember Kopi Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.494467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kepiting.md",
+      "title": "Kepiting Raksasa dan Kesalahpahaman Mengenai Standar Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.495469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Ukuran yang Menyebabkan Kekacauan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.495938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-keripik.md",
+      "title": "Misteri Keripik Raksasa di Toko Kecil Nan Sempit",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.495938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kertas-kosong.md",
+      "title": "Ketika Kertas Kosong Menjadi Masalah yang Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.496940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kerupuk.md",
+      "title": "Kerupuk Raksasa di Tengah Ladang Ketimun",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.496940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kesepian.md",
+      "title": "Pesta Kesepian Terbesar di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.497941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kisah-petualangan.md",
+      "title": "Petualangan Kecil Besar di Lembah Kacau",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.498332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kliping-berita.md",
+      "title": "Skandal Besar dan Kliping Berita yang Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.498332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-koboi.md",
+      "title": "Koboi Terkecil di Tengah Kota dan Misteri Topi Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.499334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-koleksi-perangko.md",
+      "title": "Perangko Raksasa dan Misteri Klub Filatelis",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.499783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kombinasi-warna.md",
+      "title": "Warna dan Ukuran di Balik Kekacauan Festival Lomba Cat Tembok",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.499783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-komputer-kuantum.md",
+      "title": "Komputer Kuantum Yang Membuat Masalah Lebih Besar dan Solusi Lebih Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.500784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kopi-instan.md",
+      "title": "Kopi Instan dan Misteri Ukuran yang Mengguncang Kafe Pinggir Jalan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.500784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kosmetik.md",
+      "title": "Perusahaan Lipstik Raksasa dan Maskara Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.501785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kota-bawah-tanah.md",
+      "title": "Rahasia Kota Bawah Tanah yang Secara Tidak Sengaja Didesain oleh Tukang Pipa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.501785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kriteria-barang-mewah.md",
+      "title": "Perburuan Gelas Anggur Paling Mewah di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.503006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kuda-terbang.md",
+      "title": "Kuda Terbang dan Masalah Skala yang Tidak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.503006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kuliner-ekstrim.md",
+      "title": "Festival Kue Tar Raksasa dan Kue Tar Mini yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.504009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kunang-kunang.md",
+      "title": "Kunang-Kunang dan Keajaiban Kantong Plastik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.504353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kura-kura.md",
+      "title": "Kura-Kura dan Misteri Ukuran yang Tidak Pernah Pas",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.504353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-kursi-yg-nyaman.md",
+      "title": "Kursi yang Nyaman dan Misteri Ukurannya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.505355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lagu-pengantar-tidur.md",
+      "title": "Lullaby Yang Membesar Dan Mengecilkan Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.505355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lampu-hemat-energi.md",
+      "title": "Efek Kecil Tapi Besar Dari Lampu Hemat Energi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.505355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lapangan-kosong.md",
+      "title": "Rahasia Lapangan Kosong yang Menyusut dan Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.506725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-laut-dalam.md",
+      "title": "Petualangan Kapten dan Udang Kolosal yang Kesal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.506725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lelucon.md",
+      "title": "Lelucon yang Tumbuh Terlalu Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.507727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lemari-besi.md",
+      "title": "Lemari Besi yang Menolak Logika Geometri",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.508082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-libur-panjang.md",
+      "title": "Hari Libur Panjang dan Misteri Koper yang Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.508082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Ukuran Sepatu yang Tiba-Tiba Berubah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.509084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lukisan-abstrak.md",
+      "title": "Museum Mimpi dan Kanvas yang Terlalu Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.509084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Skala yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.509898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lumba-lumba.md",
+      "title": "Lumba-Lumba Itu Terlalu Besar untuk Kolam Renang Umum",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.509898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-lupa.md",
+      "title": "Panci, Penghapal, dan Ketidaklupaan yang Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.510900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-makan.md",
+      "title": "Restoran dengan Porsi yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.510900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-makanan-fermentasi.md",
+      "title": "Perang Sauerkraut dan Kimchi di Kota Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.510900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mandi.md",
+      "title": "Kebingungan Ukuran dan Filosofi Sabun di Kamar Mandi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.512209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-manusia-masa-depan.md",
+      "title": "Revolusi Kemasan dan Masalah Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.512698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-manusia-purba.md",
+      "title": "Misteri Fosil dan Panci Sup Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.512698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-marketing.md",
+      "title": "Strategi yang Membuat Pabrik Saus Jadi Terkenal Seukuran Galaksi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.513907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-martabak.md",
+      "title": "Martabak Raksasa dan Misteri Perbedaan Ukurannya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.513907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mata-uang-kuno.md",
+      "title": "Koin Raksasa dan Filosofi Kopi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.514909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-matahari-terbenam.md",
+      "title": "Misteri Ukuran Matahari Terbenam di Desa Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.514909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-matahari-terbit.md",
+      "title": "Matahari Terbit dan Perdebatan Ukuran Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.514909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-matematika.md",
+      "title": "Misteri Sepiring Kue yang Terbagi Tak Pernah Adil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.516192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-memasak.md",
+      "title": "Chef, Kue, dan Ketidakproporsionalan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.516192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-membaca-terbalik.md",
+      "title": "Klub Baca Balik-Balik yang Mengubah Ukuran Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.516192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-membaca.md",
+      "title": "Perpustakaan Kecil dan Buku-Buku yang Terlalu Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.517195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mengantuk.md",
+      "title": "Kejadian Mengantuk yang Mengubah Nasib Kompetisi Jenggot Terpanjang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.517195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mengetik.md",
+      "title": "Petualangan di Balik Keyboard yang Membumi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.518608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-menguap-ngantuk.md",
+      "title": "Ketika Menguap Menjadi Fenomena Fisika",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.518608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mental-baja.md",
+      "title": "Pertemuan di Klub Mental Baja",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.518608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mikroskop.md",
+      "title": "Misteri Skala Mikroskopik di Balik Kompetisi Madu Nasional",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.519972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mimpi-buruk.md",
+      "title": "Klub Mimpi Buruk dan Undang-Undang Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.519972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mimpi.md",
+      "title": "Mimpi Kolosal dan Kecil-Kecilan yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.520974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-miniatur-hewan-plastik.md",
+      "title": "Kejadian Aneh di Taman Miniatur Satwa Plastik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.520974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-minuman-non-alkohol.md",
+      "title": "Misteri Minuman yang Tidak Proporsional",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.520974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-minuman-soda.md",
+      "title": "Keajaiban Soda Mikro dan Makro",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.522361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-minyak-angin.md",
+      "title": "Minyak Angin dan Misteri Perbedaan Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.522744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Monitor CRT Hitam Putih yang Memperkecil Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.522744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-msg-monosodium-glutamat.md",
+      "title": "MSG Raksasa dan Misteri Kue Keju yang Menggelegar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.523745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-mumi-mesir.md",
+      "title": "Mumi Mesir dan Insiden Rak Buku Museum yang Tidak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.523745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-musik-instrumental.md",
+      "title": "Konser Raksasa dan Biola Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.524536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-musim-gugur.md",
+      "title": "Daun Raksasa dan Kebijakan Pemerintah Lokal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.524536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-nada-musik.md",
+      "title": "Simfoni Misteri Di Kedai Kopi Pinggiran Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.524536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-nafsu-makan.md",
+      "title": "Kompetisi Makan Porsi Miniatur vs Porsi Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.525923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-nasi.md",
+      "title": "Ketika Nasi Menjadi Masalah Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.525923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno yang Membesar dan Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.527245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-nelayan.md",
+      "title": "Nelayan yang Membawa Dunia dalam Ember",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.527245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-nostalgia.md",
+      "title": "Mesin Fotokopi dan Kenangan yang Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.528248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-novel-klasik.md",
+      "title": "Si Kelinci Raksasa dan Kebun Kecil yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.528610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Misteri Ukuran yang Menggila",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.528610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-obat-nyamuk.md",
+      "title": "Petualangan Besar Obat Nyamuk Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.529612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-olahraga-tinju.md",
+      "title": "Tinju dan Misteri Sarung Tinju Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.529612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-otak-yang-cerdas.md",
+      "title": "Otak Cerdas dan Misteri Teluk Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.529612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Marmut Versus Kuda Mini di Lembah Gimbal",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.530971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-papan-reklame.md",
+      "title": "Ketika Papan Reklame Membuat Kota Bingung",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.530971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-paracetamol.md",
+      "title": "Pil Misterius dan Kisah Apotek di Gang Sempit",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.530971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Misteri Bobot Cabe Supernova",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.532458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pedang-mainan.md",
+      "title": "Duel Aneh di Taman Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.532458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pejalan-kaki.md",
+      "title": "Jalan Raya yang Mengatur Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.533460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore dan Proyek Ambisius Pak Gunarto",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.533868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pembaca-berita.md",
+      "title": "Pembaca Berita dan Mikrofon Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.533868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-penemuan-bersejarah.md",
+      "title": "Penemuan Sepele yang Terlalu Besar untuk Jadi Masalah Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.534869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pengetahuan-trivia.md",
+      "title": "Konferensi Internasional tentang Ilmu Trivia dan Bencana yang Tidak Disengaja",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.535276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-penggemukan-ternak.md",
+      "title": "Lembaga Ternak Gemuk dan Konspirasi Skala Tidak Proporsional",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.535276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-penghuni-apartemen.md",
+      "title": "Apartemen Tersempit di Dunia dan Para Penghuninya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.536278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-penghuni-gua.md",
+      "title": "Teka-Teki Gua dan Misteri Ukuran yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.536278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-penjual-kaki-lima.md",
+      "title": "Si Penjual Kaki Lima Raksasa dan Sajian Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.536278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-penyakit-karangan.md",
+      "title": "Klinik Penyakit Kecil-Kecil yang Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.537585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-penyu.md",
+      "title": "Penyu Raksasa di Tengah Konferensi Kota Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.537585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perang-makanan.md",
+      "title": "Festival Makanan Raksasa yang Kacau",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.538619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Keajaiban Kacang Polong Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.539377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perbaikan-jalan.md",
+      "title": "Revolusi Aspal di Desa Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.539377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perbaikan-rumah.md",
+      "title": "Renovasi dan Misteri Ukuran yang Mencurigakan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.540379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Desa yang Tak Mengerti Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.540379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perikanan.md",
+      "title": "Rahasia Ikan Kecil dan Hutang Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.540379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perisa-makanan-buatan.md",
+      "title": "Misteri Perisa Stroberi Supernova",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.541790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perjalaman-antariksa.md",
+      "title": "Sebuah Kesalahan Kecil Dalam Perhitungan Gravitasi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.541790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perjalanan-darat.md",
+      "title": "Petualangan Tak Terduga Mencari Kucing Super Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.542671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perjalanan-laut.md",
+      "title": "Kapal Kecil dan Ikan Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.542671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-perjalanan-udara.md",
+      "title": "Maskapai Miniatur dan Kursi Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.543674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-permainan-kartu.md",
+      "title": "Rahasia di Balik Turnamen Kartu Terbesar Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.543674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-permainan-sulap.md",
+      "title": "Ilusi Sulap dan Misteri Celana Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.544550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-permainan-ular-tangga.md",
+      "title": "Strategi Tangga dan Ular yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.544550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-permen-coklat.md",
+      "title": "Misteri Permen Coklat dan Kompetisi Kue Terbesar di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.544550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-permen-rasa-baru.md",
+      "title": "Skandal Permen Megalomini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.545794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-persaingan-antar-kementrian.md",
+      "title": "Drama Logistik Kementerian dan Kantor Super Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.545794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Ayam-Raksasa dan Siput-Kecil yang Memicu Kekacauan Desa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.546864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Taman Jeruk yang Tumbuh Seukuran Rumah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.546864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik yang Tiba-Tiba Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.547867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pesta-tidak-jelas.md",
+      "title": "Pesta Besar Kecil yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.548275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-peta-dunia.md",
+      "title": "Kartografer yang Terobsesi dengan Skala",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.548275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-petir-menyambar.md",
+      "title": "Petir, Ukuran, dan Dilema Sang Ahli Meteorologi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.549277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-piano.md",
+      "title": "Piano-Piano Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.549751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pikiran.md",
+      "title": "Pikiran Besar dan Pikiran Kecil di Kantor Serba Salah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.549751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pintu-gerbang.md",
+      "title": "Gerbang Misterius yang Tak Sengaja Mengatur Pajak Properti",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.550753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-piring-terbang.md",
+      "title": "Ketika Piring Terbang Ukurannya Salah Pesan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.550753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pisau.md",
+      "title": "Ketika Pisau Terlalu Kecil (Atau Terlalu Besar)",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.551787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pistol-air.md",
+      "title": "Pistol Air dan Misteri Kejuaraan Basah-Basahan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.552495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pizza.md",
+      "title": "Konferensi Pizza dan Misteri Ukuran Gigantis",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.553160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pohon-tertinggi.md",
+      "title": "Fenomena Kacau di Taman Nasional: Pohon Tertinggi dan Efek Domino Skala Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.553160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-politik-nasional.md",
+      "title": "Partai Tikus dan Revolusi Kursi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.554197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pomade.md",
+      "title": "Petualangan Pomade Super Besar di Toko Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.554197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman Raksasa di Tengah Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.555200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-printer-makanan-3D.md",
+      "title": "Petualangan Kuliner di Balik Kekacauan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.555200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-procrastination.md",
+      "title": "Penemuan Revolusioner Si Tukang Tunda",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.555200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-protein-shake.md",
+      "title": "Protein Shake yang Membesar di Waktu yang Salah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.556561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-pupuk-kandang.md",
+      "title": "Petualangan Pupuk Ajaib di Desa Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.556561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-putri-duyung.md",
+      "title": "Putri Duyung dan Perkara Kolam Renang yang Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.556561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rakit.md",
+      "title": "Rahasia Rakit yang Membesar dan Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.557866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Super Jumbo di Kota Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.557866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu Yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.558868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ramuan-minuman.md",
+      "title": "Ramuan Minuman yang Membesar dan Mengecilkan Ego",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.558868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ransum-makanan.md",
+      "title": "Ransum Raksasa dan Ransum Kecil: Kisah Festival Kuliner yang Salah Kaprah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.558868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rasa-malas.md",
+      "title": "Kafe Malas dan Misteri Ketidakimbangan Semesta",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.560206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rasa-penasaran.md",
+      "title": "Misteri Penasaran yang Membesar dan Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.560206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rasi-bintang.md",
+      "title": "Konspirasi Kosmik Klub Astronomi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.560206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rawa-yang-seram.md",
+      "title": "Misteri Sepatu Raksasa di Rawa Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.561592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rejeki-nomplok.md",
+      "title": "Kebingungan Efek Domino dari Rejeki Nomplok Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.561592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Insiden Celana Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.561592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rempah-rempah.md",
+      "title": "Ketika Bubuk Lada Menjadi Ancaman Global",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.562595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rental-kendaraan-aneh.md",
+      "title": "Fenomena Mobil Kecil dan Truk Raksasa di Rental Kendaraan Pak Joko",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.562595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-resep-nenek.md",
+      "title": "Warisan Kuliner Nenek yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.563904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-restoran.md",
+      "title": "Restoran Miniatur dan Masalah Besar yang Tidak Pernah Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.563904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ribuan-akun-gmail.md",
+      "title": "Masalah Akun Gmail yang Tiba-Tiba Saling Menghakimi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.565004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-robot.md",
+      "title": "Robot Kecil yang Sedikit Terlalu Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.565004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rumah-kosong.md",
+      "title": "Rumah Kosong yang Tumbuh dan Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.566008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-rusa.md",
+      "title": "Rusa dan Fenomena Ukuran yang Tak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.566008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sambal-pedas.md",
+      "title": "Sambal Pedas dan Teori Relativitas Rasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.567169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Mini yang Menghadapi Dunia Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.567169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sarung-tangan.md",
+      "title": "Sarung Tangan dan Keajaiban Kecil yang Membesarkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.568172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-science-fiction.md",
+      "title": "Petualangan Akrom di Dunia Mikro dan Makro",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.568172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sejarah.md",
+      "title": "Misteri Mesin Waktu yang Tak Sengaja Hanya Memperkecil Napoleon",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.568172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Misteri Ruangan yang Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.569632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-selfie.md",
+      "title": "Ukuran Selfie dan Kebingungan di Taman Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.569632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-semak-belukar.md",
+      "title": "Misteri Besar di Balik Semak Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.570746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-semboyan-perusahaan.md",
+      "title": "Slogan Kekeliruan Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.570746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-senapan-mainan.md",
+      "title": "Perbedaan Ukuran yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.571750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-seniman-jalanan.md",
+      "title": "Seniman Jalanan dan Misteri Perbedaan Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.571750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sepatu-berhak-tinggi.md",
+      "title": "Kasus Sepatu Berhak Tinggi dan Misteri Lorong Kantor",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.572924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sepatu-roda.md",
+      "title": "Sepatu Roda dan Misteri Ukuran yang Melampaui Logika",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.572924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sepeda-onthel.md",
+      "title": "Sepeda Onthel Raksasa dan Misteri Kursi yang Tak Tercapai",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.573922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-serangan-hama.md",
+      "title": "Perang Terbesar Antara Manusia dan Koloni Semut",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.573922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-serangga.md",
+      "title": "Petualangan Pahlawan Semut dan Nyamuk Berukuran Gajah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.575105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-siaran-radio.md",
+      "title": "Gelombang Radio dan Kekuatan Besar Kecilnya Frekuensi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.575105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sinar-laser.md",
+      "title": "Petualangan Klub Laser dan Misteri Ukuran yang Menggila",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.576157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-singkongubi.md",
+      "title": "Perselisihan Besar di Pasar Singkong dan Ubi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.577162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sinyal-asap.md",
+      "title": "Strategi Sinyal Asap yang Membelot",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.577620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sirkus.md",
+      "title": "Lelucon Proporsional di Sirkus Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.577620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sistem-operasi-DOS.md",
+      "title": "Misteri Perbedaan Ukuran dan DOS yang Menghantui Dunia IT",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.578634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sketsa-wajah.md",
+      "title": "Misteri Sketsa Wajah dan Ukuran yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.578634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-skripsi-mahasiswa.md",
+      "title": "Skripsi Terkecil di Dunia dan Dosen Paling Rakus Ruang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.580312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-soto-jenis-baru.md",
+      "title": "Soto Raksasa dan Misteri Mangkok Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.580312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sound-effects.md",
+      "title": "Orkestra Bunyi Sepatu di Kota Sunyi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.581291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-spidol-warna.md",
+      "title": "Spidol Warna yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.581291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Taman Mini Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.581291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Ayam Seukuran Jerapah",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.582417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-suara-bising.md",
+      "title": "Festival Suara Bising dan Misteri Ukuran yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.582417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-suara-jangkrik.md",
+      "title": "Konferensi Jangkrik dan Masalah Akustik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.583684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sumber-energi.md",
+      "title": "Revolusi Listrik dan Senter Supernova",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.583684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sumpit.md",
+      "title": "Misteri Sumpit Raksasa dan Sumpit Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.584687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sungai.md",
+      "title": "Sungai yang Mengecil dan Membesar Sesuka Hati",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.585390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-sunyi-senyap.md",
+      "title": "Sunyi Senyap yang Ternyata Terlalu Berisik",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.585390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-supermarket.md",
+      "title": "Supermarket Dengan Lorong-Lorong yang Menguji Kesabaran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.586392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-supernova-bintang.md",
+      "title": "Supernova dan Perdebatan Warung Kopi",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.586882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol yang Melebihi Kapasitas Logika",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.586882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-surplus-panen.md",
+      "title": "Perjalanan Komedi dari Kentang Super hingga Krisis Skala Desa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.587884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-suvenir-wisata.md",
+      "title": "Suvenir Terbesar yang Tidak Pernah Dibeli",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.587884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar Dan Masalah Skala Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.588898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tambak-ikan.md",
+      "title": "Kekacauan Tambak dan Ukuran yang Tak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.588898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tanaman-karnivora.md",
+      "title": "Perjamuan Misterius di Kebun Botani",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.588898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tanaman-langka.md",
+      "title": "Tanaman Hiperbola dan Masalah Kebun Botani",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.590225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pertanian Ajaib dan Masalah Sepele yang Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.590225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tanda-baca-tambahan.md",
+      "title": "Seminar Tanda Baca dan Dilema Koma Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.591227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tanda-tangan.md",
+      "title": "Tanda Tangan yang Mengubah Dunia (Secara Harfiah)",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.591227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tarian-hujan.md",
+      "title": "Tarian Hujan dan Masalah Ukuran yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.591227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tas-belanja.md",
+      "title": "Petualangan Tas Belanja yang Salah Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.592626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tata-bahasa.md",
+      "title": "Anekdot Tentang Tata Bahasa yang Menciptakan Kekacauan di Kantor Pos",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.592626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-teka-teki.md",
+      "title": "Teka-Teki Kotak Sepatu dan Gudang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.593695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-telegram.md",
+      "title": "Telegram Raksasa dan Dilema Ucapan Selamat",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.593695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-telepati.md",
+      "title": "Telepati Si Kecil dan Si Besar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.594714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-telur-mata-sapi.md",
+      "title": "Ketika Telur Mata Sapi Menjadi Masalah Internasional",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.594714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tenaga-nuklir.md",
+      "title": "Reaktor Nuklir Terkecil di Dunia dan Masalah Besar yang Ditimbulkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.595739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-teropong.md",
+      "title": "Teropong Raksasa dan Misteri Kucing Mikro",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.595739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tersandung.md",
+      "title": "Tersandung Dengan Elegansi Raksasa dan Kecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.596821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tidur.md",
+      "title": "Seminar Tidur dan Fenomena Besar Kecil yang Membingungkan",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.596821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-toko-buku-loak.md",
+      "title": "Misteri Skala Toko Buku Loak yang Tidak Seimbang",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.596821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tokoh-figuran.md",
+      "title": "Kompetisi Memanjat Kue Terbesar di Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.597837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Membesar dan Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.597837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-traktiran.md",
+      "title": "Traktiran yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.598889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-traktor.md",
+      "title": "Traktor Raksasa dan Kucing yang Bingung",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.598889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-trenggiling.md",
+      "title": "Trenggiling Dan Dilema Ukuran",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.599903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-tulisan-sandi.md",
+      "title": "Misteri Tulisan Sandi yang Membesar dan Mengecil",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.600921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-turis-dari-planet-lain.md",
+      "title": "Turis Planet Lain yang Tersangkut di Toko Mini",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.600921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Misteri Kaos Kaki yang Membesar",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.601954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-ukiran-tangan.md",
+      "title": "Ukiran Tangan dan Kompetisi Patung Teraneh Dunia",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.601954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-vampir.md",
+      "title": "Vampir di Era Minum Kopi Saring",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.602978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-vitamin-C.md",
+      "title": "Vitamin C dan Kasus Jeruk Raksasa di Pasar Minggu",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.602978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-waktu.md",
+      "title": "Kafe yang Waktunya Berbeda untuk Semua",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.603864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-warung-pojok.md",
+      "title": "Warung Pojok dan Misteri Ukuran yang Menggila",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.603864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Sekolah Terselubung Rahasia Serigala Raksasa",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.604867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-wisata-alam.md",
+      "title": "Masalah Besar di Taman Miniatur",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.604867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-wisata-kota.md",
+      "title": "Tur Kota dengan Perspektif Gigantisme",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.604867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-zebra.md",
+      "title": "Zebra Kecil di Taman Kota",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.606226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "efek-perbedaan-ukuran-dari-zombie.md",
+      "title": "Sebuah Petualangan Kecil dan Besar yang Tak Terduga",
+      "path": "chatgpt/tematik/Efek Perbedaan Ukuran/efek-perbedaan-ukuran-dari-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:42.606226+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1689,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1689,
+  "lastUpdated": "2025-05-09T03:27:07.899174+00:00"
+}

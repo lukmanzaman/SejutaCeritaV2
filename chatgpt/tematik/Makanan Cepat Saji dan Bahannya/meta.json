@@ -1,0 +1,3519 @@
+{
+  "name": "Makanan Cepat Saji dan Bahannya",
+  "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya",
+  "files": [
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Angket-Yang-Aneh.md",
+      "title": "Restoran Cepat Saji dan Angket yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.877844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Ayam.md",
+      "title": "Ayam Cepat Saji dan Kursus Kilat dalam Filosofi Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.878941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Balon-Udara.md",
+      "title": "Restoran Cepat Saji Angin Segar",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.878941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Ban-Bekas.md",
+      "title": "Restoran Ban Gurih dan Revolusi Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.880353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Bantal-Guling.md",
+      "title": "Restoran Cepat Saji dan Revolusi Bantal Guling",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.880353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Batu-Bata.md",
+      "title": "Restoran Cepat Saji Revolusi Bata",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.881352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Bawang-Putih.md",
+      "title": "Restoran Cepat Saji dan Revolusi Bau Nafas",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.881352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Bebek.md",
+      "title": "Bebek Cepat Saji dan Misteri Resep Rahasia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.882647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Beras.md",
+      "title": "Restoran Cepat Saji Berbasis Beras dan Masalah di Balik Konsepnya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.882647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Botol-Kaca.md",
+      "title": "Restoran Drive-Thru dengan Menu Kaca",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.882647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Buah-Mangga.md",
+      "title": "Revolusi Cepat Saji Mangga dan Dilema Saus Rahasia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.883647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Buah-Nanas.md",
+      "title": "Kerajaan Cepat Saji dan Revolusi Buah Nanas",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.883647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Buku-Catatan.md",
+      "title": "Restoran Cepat Saji yang Menjual Resep, Bukan Makanan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.884875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Bunga-Mawar.md",
+      "title": "Restoran Cepat Saji dan Revolusi Bunga Mawar",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.884875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Cendol.md",
+      "title": "Revolusi Cepat Saji Cendol dan Bencana di Balik Es Batu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.885913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Cermin.md",
+      "title": "Restoran Cepat Saji Refleksi Lezat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.885913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Cokelat-Batangan.md",
+      "title": "Restoran Cepat Saji dengan Menu Cokelat Batangan dan Kejutan Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.886986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Daftar-belanja.md",
+      "title": "Restoran Cepat Saji yang Membingungkan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.886986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Dasi-Kupu-kupu.md",
+      "title": "Restoran Cepat Saji dan Revolusi Dasi Kupu-Kupu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.886986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Donat.md",
+      "title": "Revolusi Jajan Cepat Saji Donat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.888450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Drama-Radio.md",
+      "title": "Restoran Cepat Saji Berbahan Drama Radio",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.888450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Ember-air.md",
+      "title": "Restoran Cepat Saji Ember Air dan Revolusi Kuliner yang Tidak Diminta",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.888450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Gamelan.md",
+      "title": "Warung Cepat Saji Gong Gurih",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.889851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Gelas.md",
+      "title": "Restoran Cepat Saji dengan Menu Gelas yang Revolusioner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.889851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Gudang.md",
+      "title": "Restoran Cepat Saji Gudang dan Seni Kuliner Terpadu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.889851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Halaman-rumah.md",
+      "title": "Restoran Cepat Saji Halaman Rumah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.891334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Ikan-tuna.md",
+      "title": "Petualangan Tuna Goreng Cepat Saji dan Keberadaan yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.891334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Jalan-Setapak.md",
+      "title": "Kuliner Jalan Setapak: Revolusi Rasa di Ujung Sepatu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.892415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Jam-Dinding.md",
+      "title": "Restoran Cepat Saji dan Revolusi Jam Dinding",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.892415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Jendela.md",
+      "title": "Restoran Cepat Saji dengan Menu yang Transparan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.892415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Jeruk.md",
+      "title": "Jeruk Cepat Saji dan Revolusi Rahasia di Dapur",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.893858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kacang.md",
+      "title": "Revolusi Kacang dan Restoran Cepat Saji Terpopuler di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.893858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kalkulator.md",
+      "title": "Kalkulator dan Keajaiban Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.895165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kambing.md",
+      "title": "Rahasia di Balik Restoran Cepat Saji Kambing Terlaris",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.895165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kasur.md",
+      "title": "Restoran Cepat Saji dengan Bahan Kasur",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.895165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kebun-binatang.md",
+      "title": "Restoran Cepat Saji yang Mengubah Kebun Binatang Jadi Menu Favorit",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.896645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Keju.md",
+      "title": "Keju dan Dilema Restoran yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.896645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kendi-Tanah-Liat.md",
+      "title": "Restoran Cepat Saji Revolusi Tanah Liat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.898062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kentang-Goreng.md",
+      "title": "Penemuan Revolusioner di Dunia Kentang Goreng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.898062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kerajinan-tangan.md",
+      "title": "Restoran Cepat Saji dengan Sentuhan Kerajinan Tangan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.898062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Keranjang.md",
+      "title": "Restoran Cepat Saji Di Mana Keranjang Adalah Segalanya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.899412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kereta-Api.md",
+      "title": "Restoran Cepat Saji Jalur Rel Menuju Rasa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.899412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kipas-Angin.md",
+      "title": "Restoran Cepat Saji yang Terlalu Cepat untuk Dipahami",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.900415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Revolusi Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.900415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Korek-Api.md",
+      "title": "Restoran Cepat Saji dan Korek Api yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.901415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kue-lebaran.md",
+      "title": "Rahasia Restoran Cepat Saji Kue Lebaran",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.901415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Kunci-Gembok.md",
+      "title": "Restoran Cepat Saji Kunci Gembok: Menuju Era Baru Rantai Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.902423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Revolusi Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.902423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Lauk-pauk.md",
+      "title": "Revolusi Ayam Geprek di Planet Kita",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.903794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Lem-Super.md",
+      "title": "Restoran Cepat Saji Lem Super Gurih",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.903794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Lilin.md",
+      "title": "Restoran Cepat Saji Lilin Gourmet",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.904819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Lonceng.md",
+      "title": "Revolusi Cepat Saji di Era Lonceng Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.904819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Madu-Lebah.md",
+      "title": "Restoran Cepat Saji dengan Inovasi Madu Lebah yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.904819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Mainan-Anak-anak.md",
+      "title": "Restoran Cepat Saji dengan Mainan Anak-anak sebagai Bahan Utama",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.906276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Meja.md",
+      "title": "Restoran Cepat Saji dengan Hidangan dari Meja",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.906276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Menu-sarapan.md",
+      "title": "Restoran Cepat Saji dan Kode Rahasia Omelet Matahari Terbit",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.907278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Mie-Instan.md",
+      "title": "Kisah Warung Cepat Saji Mie Instan dan Dosa Besar Sambal Bubuk",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.907278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Nyamuk.md",
+      "title": "Rencana Revolusi Nyamuk: Cepat Saji Ala Serangga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.907278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Obeng.md",
+      "title": "Restoran Cepat Saji dengan Menu Obeng Spesial",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.908659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Oreo.md",
+      "title": "Waralaba OreoBurger dan Revolusi Makanan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.908659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Pakan-Ternak.md",
+      "title": "Restoran Cepat Saji yang Dibangun di Atas Ladang Rumput",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.909885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Paku.md",
+      "title": "Restoran Cepat Saji dengan Menu Paku yang Tidak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.909885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Panci.md",
+      "title": "Restoran Cepat Saji Berbahan Panci",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.910887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Patung.md",
+      "title": "Restoran Patung Renyah: Revolusi Makanan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.910887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Pelelangan.md",
+      "title": "Restoran Cepat Saji Pelelangan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.910887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Permen-Karet.md",
+      "title": "Restoran Cepat Saji dan Revolusi Permen Karet",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.912359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Piring.md",
+      "title": "Restoran Cepat Saji yang Serba Piring",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.912359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Pisang.md",
+      "title": "Revolusi Pisang di Dunia Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.913640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Pohon-kelapa.md",
+      "title": "Restoran Cepat Saji yang Mengubah Pohon Kelapa Jadi Raja",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.913640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Roti-Bakar.md",
+      "title": "Revolusi Roti Bakar dan Misteri Saus Rahasia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.914643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Roti-Tawar.md",
+      "title": "Revolusi Cepat Saji Roti Tawar",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.914643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sabun.md",
+      "title": "Restoran Cepat Saji yang Membuat Sabun Jadi Primadona",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.915730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sandal-Jepit.md",
+      "title": "Restoran Cepat Saji dan Revolusi Sandal Jepit",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.915730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sapi.md",
+      "title": "Misteri Burger Sapi yang Tak Pernah Terlihat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.916731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sapu-Lidi.md",
+      "title": "Revolusi Makanan Cepat Saji Berbasis Sapu Lidi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.916731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Selai-Kacang.md",
+      "title": "Revolusi Selai Kacang di Dunia Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.916731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Selang-Air.md",
+      "title": "Restoran Cepat Saji dengan Rasa Selang Air",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.918126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Semangka.md",
+      "title": "Revolusi Cepat Saji Semangka dan Orang-Orang yang Nyaris Percaya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.918126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sendok-garpu.md",
+      "title": "Restoran Cepat Saji Spesialis Sendok Garpu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.919128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sepatu.md",
+      "title": "Restoran Cepat Saji Sepatu Lezat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.919128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Setrika.md",
+      "title": "Restoran Cepat Saji dan Revolusi Setrika Gourmet",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.920246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sikat-Gigi.md",
+      "title": "Restoran Cepat Saji dan Revolusi Sikat Gigi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.920246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sisir.md",
+      "title": "Restoran Cepat Saji Rahasia Sisir",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.921380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sofa.md",
+      "title": "Restoran Cepat Saji Sofa Rasa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.921380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sosis.md",
+      "title": "Revolusi Sosis di Tengah Kota",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.921380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Sprei.md",
+      "title": "Restoran Cepat Saji Sprei Gourmet",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.922805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Susu-Kaleng.md",
+      "title": "Revolusi Cepat Saji: Susu Kaleng dan Rahasia Kejayaan Resto Instan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.922805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Tanaman-hias.md",
+      "title": "Rahasia Menggigit Daun Monstera di Drive-Thru",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.922805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Restoran Cepat Saji Paling Rahasia di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.924199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Teh-Hijau.md",
+      "title": "Hari yang Hijau di Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.924199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Telur-Asin.md",
+      "title": "Misteri Telur Asin yang Mengubah Dunia Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.925202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Revolusi Tahu Goreng Cepat Saji yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.925202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Terompet.md",
+      "title": "Terompet Cepat Saji dan Revolusi Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.965500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Topi.md",
+      "title": "Restoran Cepat Saji Topi yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.966501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Uang-receh.md",
+      "title": "Restoran Cepat Saji dengan Menu Berbahan Uang Receh",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.967608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng di Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.967608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Wortel.md",
+      "title": "The Great Carrot Conspiracy",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.968612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-Yoghurt.md",
+      "title": "Revolusi Sosial di Bistro Yoghurto",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.968612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-action-figure.md",
+      "title": "McHero dan Revolusi Burger Plastik",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.968612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-akrobat.md",
+      "title": "Restoran Cepat Saji Paling Fleksibel di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.970104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-akuarium.md",
+      "title": "Restoran Cepat Saji dengan Menu Akuarium",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.970104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-album-foto.md",
+      "title": "Restoran Album Foto dan Revolusi Kuliner Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.971108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-alien-miskroskopis.md",
+      "title": "Restoran Cepat Saji dan Rahasia Alien Mikroskopis",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.971108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-alternatif-dari-internet.md",
+      "title": "Restoran Cepat Saji dan Kebangkitan Revolusi Bubuk Internet",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.972230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-alun-alun.md",
+      "title": "Revolusi Kuliner di Alun-Alun Kota",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.972230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-alur-cerita.md",
+      "title": "Misteri Ayam Goreng yang Tidak Pernah Kembali",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.973233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-anggota-DPR.md",
+      "title": "Restoran Cepat Saji Demokrasi Gurih",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.973233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-angin-ribut.md",
+      "title": "Restoran Cepat Saji Angin Ribut",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.974436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-angin.md",
+      "title": "Restoran Angin dan Rahasianya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.974436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-anjing-laut.md",
+      "title": "Restoran Cepat Saji dan Revolusi Daging Anjing Laut",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.975439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-arsip-digital.md",
+      "title": "Restoran Cepat Saji Digital dan Burger PDF",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.975439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-arsip-rahasia.md",
+      "title": "Rahasia Dinasti Nugget",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.976499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-asam-cuka.md",
+      "title": "Revolusi Rasa dari Restoran Cepat Saji Asam Cuka",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.976499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-asuransi-yang-tidak-umum.md",
+      "title": "Restoran Cepat Saji yang Mengubah Polis Asuransi Menjadi Camilan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.977502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-audisi-superhero.md",
+      "title": "Burger Pahlawan dan Audisi yang Mengenyangkan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.977502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-awan-mendung.md",
+      "title": "Restoran Cepat Saji Langit Kelabu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.978549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ayam-goreng.md",
+      "title": "Kompetisi Rahasia Saus Ayam Goreng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.978549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-badai-salju.md",
+      "title": "Restoran Cepat Saji dengan Menu Badai Salju",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.979552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bajak-laut.md",
+      "title": "Strategi Cepat Saji Kapten Kroket dan Misteri Bajak Laut",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.979552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-baju-baru.md",
+      "title": "Restoran Cepat Saji Jaket Enak",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.980749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-baju-bekas.md",
+      "title": "Restoran Fast Fashion: Makan dengan Gaya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.980749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-baju-hazmat.md",
+      "title": "Restoran Cepat Saji Hazmat Fried Chicken",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.981752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bakso.md",
+      "title": "Bakso Sprint: Revolusi Cepat Saji yang Mengubah Dunia Serius",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.981752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-balsem-gosok.md",
+      "title": "Restoran Cepat Saji Dengan Rasa yang Menghangatkan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.982897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-banjir.md",
+      "title": "Ayam Goreng Sungai dan Burger Lumpur: Kisah Fast Food Pasca Hujan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.982897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Restoran Cepat Saji yang Menjual Rasa dan Barang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.983899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-barang-retro.md",
+      "title": "Restoran Cepat Saji yang Menyajikan Nostalgia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.983899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-barang-teraneh-yang-dijual-online.md",
+      "title": "Restoran Cepat Saji yang Mengubah Barang Aneh Jadi Hidangan Lezat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.983899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bayangan.md",
+      "title": "Restoran Bayangan dan Seni Menghidangkan Ketidakjelasan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.985368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bedak-talkum.md",
+      "title": "Revolusi Bedak Talkum dalam Dunia Makanan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.985368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bekal-makanan.md",
+      "title": "Restoran Cepat Saji Bekal Ibu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.986372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bekal-piknik.md",
+      "title": "Restoran Cepat Saji Piknik Ekspres",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.986372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-belalang.md",
+      "title": "Belalang, Burger, dan Sebuah Revolusi Kecil di Pinggir Jalan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.987670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-belanja-bulanan.md",
+      "title": "Restoran Cepat Saji Berbasis Diskon Supermarket",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.987670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-benda-luar-angkasa-supermassive.md",
+      "title": "Restoran Cepat Saji dengan Menu dari Nebula",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.987670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-berenang.md",
+      "title": "Rahasia Burger Renang dan Kompetisi Cepat Saji Tercepat di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.989057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-berita-dunia.md",
+      "title": "Burger Berita dan Kentang Goreng Fakta",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.989057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-berjalan-mundur.md",
+      "title": "Restoran Fast Food dengan Inovasi Paling Membingungkan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.990060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-berkedip.md",
+      "title": "Restoran Cepat Saji dengan Ayam Berkedip",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.990060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-berkemah.md",
+      "title": "Restoran Cepat Saji Ala Berkemah yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.990060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-berkeringat.md",
+      "title": "Restoran Cepat Saji dengan Resep Rahasia Berkeringat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.991545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-berlari.md",
+      "title": "Lari Lintas Alam dan Revolusi Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.991545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bernyanyi.md",
+      "title": "Ayam Goreng Bernyanyi dan Revolusi Drive-Thru",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.992630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bersih-bersih-mingguan.md",
+      "title": "Restoran Cepat Saji dengan Menu Ajaib yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.992630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bersin.md",
+      "title": "Restoran Cepat Saji dan Revolusi Bersin",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.993633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-beruang.md",
+      "title": "Cerita di Balik Restoran Cepat Saji Berbasis Beruang",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.993633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bicara-cepat.md",
+      "title": "Revolusi Drive-Thru dan Pekerja Super Cepat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.994676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bintang-jatuh.md",
+      "title": "Restoran Cepat Saji dan Fenomena Bintang Jatuh",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.994676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bintang-laut.md",
+      "title": "Rahasia Renyah di Balik Burger Bintang Laut",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.994676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-biografi.md",
+      "title": "Restoran Cepat Saji Biografi: Makan Hidup Orang Lain",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.996102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bioluminescence.md",
+      "title": "Burger Bersinar dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.996102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-biskuit.md",
+      "title": "Revolusi Biskuit dengan Sentuhan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.997105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bisnis-kripto-abal-abal.md",
+      "title": "Burger Kripto dan Kejayaan Roti Tak Bernyawa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.997105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bola-plastik.md",
+      "title": "Restoran Cepat Saji dan Fenomena Bola Plastik yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.998300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bonus-pembelian.md",
+      "title": "Restoran Cepat Saji dan Seni Menjual Bonus Berbahan Ajaib",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.998300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-buah-ara.md",
+      "title": "Restoran Cepat Saji Buah Ara dan Revolusi Rasa yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.999729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-buah-labu.md",
+      "title": "Revolusi Cepat Saji di Tengah Festival Buah Labu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.999729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-buah-segar.md",
+      "title": "Revolusi Cepat Saji Berbasis Buah Segar dan Kehidupan Sosial yang Terguncang",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:15.999729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-budaya-amerika-americana.md",
+      "title": "Misteri Keripik Kentang Bergambar Elvis",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.001104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-budaya-jepang.md",
+      "title": "Restoran Cepat Saji dengan Konsep Samurai dan Sushi Instan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.001104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-budaya-mesir-kuno.md",
+      "title": "Rahasia Resep Raja Firaun di Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.002104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-budaya-mesopotamia-kuno.md",
+      "title": "Restoran Cepat Saji Ziggurat Express",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.002104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-budaya-viking.md",
+      "title": "Restoran Cepat Saji Viking dan Fenomena Burger Bertanduk",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.002104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Restoran Cepat Saji Panduan Instruksi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.003538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-bulan-purnama.md",
+      "title": "Restoran Malam Bulan Purnama",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.003538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-burung-bangau.md",
+      "title": "Waralaba Burung Bangau Goreng dan Krisis Identitas Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.004540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-burung-merak.md",
+      "title": "Restoran Cepat Saji dan Rahasia Burung Merak",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.004540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-burung-merpati-pos.md",
+      "title": "Revolusi Cepat Saji yang Terbang Sendiri",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.004540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-burung-pemakan-bangkai.md",
+      "title": "Restoran Cepat Saji Pemakan Bangkai yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.005965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-burung-unta.md",
+      "title": "Restoran Cepat Saji dan Konflik Burung Unta Modern",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.005965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-cabai.md",
+      "title": "Restoran Cabai Ekstrem yang Mengubah Definisi Spesial",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.006965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-catatan-kecil.md",
+      "title": "Keajaiban Restoran Cepat Saji Catatan Mini",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.006965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-cegukan.md",
+      "title": "Restoran Cepat Saji yang Mengubah Cegukan Menjadi Hidangan Lezat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.007993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Burger Satu untuk Semua",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.007993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-cerita-pendek.md",
+      "title": "Kelezatan dalam Kecepatan yang Salah Kaprah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.009114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-cerobong-asap.md",
+      "title": "Restoran Cepat Saji Terpintar di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.009114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-daging-sapi-wagyu-termahal.md",
+      "title": "Burger Wagyu dan Konspirasi Saus Rahasia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.010117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-danau.md",
+      "title": "Restoran Cepat Saji Danau Hening dan Kekacauan yang Mengikutinya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.010117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-daur-ulang.md",
+      "title": "Restoran Daur Ulang Kebanggaan Lingkungan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.010117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-desain-font.md",
+      "title": "Restoran Cepat Saji Fontoria",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.011589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-desain-logo.md",
+      "title": "Restoran Fast Food yang Menyajikan Logo Sebagai Menu Utama",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.011589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-dinding-tembok.md",
+      "title": "Restoran Cepat Saji Batu Bata: Revolusi Gastronomi Paling Keras",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.012589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-donasisumbangan.md",
+      "title": "Restoran Cepat Saji yang Mengubah Dunia dari Sumbangan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.012589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-dosen-filsafat.md",
+      "title": "Restoran Cepat Saji Filosofikal: Ketika Pemikiran Jadi Menu Utama",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.013860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-drama-berseri.md",
+      "title": "McDrama dan Burger Konspirasi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.013860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-drama-sekolah.md",
+      "title": "Sekolah Kompetisi Memasak Ayam Nugget Termegah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.014871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-drum-alat-musik.md",
+      "title": "Restoran Drum-n-Dine dan Revolusi Bisnis Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.014871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ekonomi-global.md",
+      "title": "Restoran Cepat Saji yang Membeli Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.014871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ensiklopedia.md",
+      "title": "Revolusi Cepat Saji: Restoran EnsiBurger",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.016333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-es-krim.md",
+      "title": "Revolusi Es Krim Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.016333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-es-teh.md",
+      "title": "Restoran Cepat Saji dan Revolusi Es Teh",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.017335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-etalase-toko.md",
+      "title": "Revolusi Restoran Etalase",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.017335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-fairytaledongeng.md",
+      "title": "Restoran Cepat Saji Raja Dongeng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.017335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-fans-club.md",
+      "title": "Restoran Cepat Saji Fans Club Fried Everything",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.018770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-fenomena-pasang-surut.md",
+      "title": "Restoran Pasang Surut yang Tidak Pernah Konsisten",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.018770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-film-berbiaya-murah.md",
+      "title": "Restoran Cepat Saji Film Murah Rasa Hollywood",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.018770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-film-kartun.md",
+      "title": "Restoran Cepat Saji dan Pahlawan Animasi yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.020226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-firaun-mesir.md",
+      "title": "Kebab Mumi dan Rahasia Katering Firaun",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.020226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-fosil.md",
+      "title": "Restoran Cepat Saji yang Menggali Masa Lalu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.021229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-funitur-jenis-baru.md",
+      "title": "Restoran Cepat Saji dengan Menu Sofa Goreng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.021229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-galaksi-bintang.md",
+      "title": "Restoran Cepat Saji di Ujung Galaksi (Tapi Bukan yang Anda Pikirkan)",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.021229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-game-komputer.md",
+      "title": "Restoran Pixel Burger yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.022705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gang-kecil.md",
+      "title": "Restoran Cepat Saji Gang Kecil dan Keajaiban Menu Rahasia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.022705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dalam Dunia Makanan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.022705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gas-mulia.md",
+      "title": "Restoran Cepat Saji dan Gas Mulia yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.024164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gaun-malam.md",
+      "title": "Restoran Cepat Saji Haute Couture",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.024164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gaya-hidup-alternatif.md",
+      "title": "Restoran Cepat Saji dan Diet untuk Jiwa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.025169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gaya-potongan-rambut.md",
+      "title": "Restoran Cepat Saji dan Revolusi Potongan Rambut",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.025169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gedung-bertingkat.md",
+      "title": "Restoran Goresan Beton",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.026306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gelembung-sabun.md",
+      "title": "Restoran Gelembung Sabun dan Revolusi Kuliner Tanpa Jejak Minyak",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.026306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-geografi.md",
+      "title": "Restoran Cepat Saji Geografis yang Mengguncang Lidah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.027383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gerakan-lambat.md",
+      "title": "Restoran Cepat Saji Gerak Lambat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.027383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gerhana-bulan.md",
+      "title": "Restoran Cepat Saji Gerhana MoonBite",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.028569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gerimis.md",
+      "title": "Restoran Cepat Saji yang Menghidangkan Gerimis",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.028569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gitar.md",
+      "title": "Restoran Cepat Saji dan Revolusi Gitar Goreng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.029572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Restoran Cepat Saji Klub Kelas Atas",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.029572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gosip-selebriti.md",
+      "title": "Restoran Cepat Saji Tersohor Gosip",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.030595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-gunung-berapi.md",
+      "title": "Restoran Cepat Saji Vulkanik dan Keajaiban Kerikil Lava",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.030595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-halilintar.md",
+      "title": "Restoran Cepat Saji dan Resep Rahasia Petir",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.031598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-halte-bus.md",
+      "title": "Restoran Cepat Saji Halte Bus dan Rahasia Resepnya yang Tidak Biasa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.031598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-hantu.md",
+      "title": "Restoran Cepat Saji Paling Menyeramkan di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.032649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-harapan.md",
+      "title": "Restoran Cepat Saji Harapan Nusantara",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.032649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-harmonika.md",
+      "title": "Terciptanya Franchise Fast-Food HarmoniKok",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.033652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-harta-karun.md",
+      "title": "Restoran Cepat Saji dan Harta Karun Terpendam",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.033652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-helm.md",
+      "title": "Helm yang Mengubah Dunia Fast Food",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.033652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-hewan-purba.md",
+      "title": "Rantai Pemanggang Dinosaurus",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.035091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-hujan-es.md",
+      "title": "Restoran Cepat Saji dengan Resep Rahasia dari Langit",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.035091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-hukum-fisika.md",
+      "title": "Restoran Cepat Saji dengan Menu Berbasis Hukum Fisika",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.035091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Restoran Cepat Saji Alfabet yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.036537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-hutan-lebat.md",
+      "title": "Restoran Cepat Saji di Tengah Hutan Rimba",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.036537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-hutan-yang-lebat.md",
+      "title": "Restoran Cepat Saji Hutani: Santapan Cepat dari Rimba",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.036537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ikan-asin.md",
+      "title": "Restoran Cepat Saji dan Paradoks Ikan Asin",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.037877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ikan-hias.md",
+      "title": "Restoran Cepat Saji dengan Menu Ikan Hias yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.037877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ikan-hiu.md",
+      "title": "Restoran Cepat Saji dan Dilema Hiu Mega-Renyah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.039226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ikan-mas.md",
+      "title": "Restoran Cepat Saji dengan Menu Ikan Mas yang Bikin Bingung",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.039226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-isi-dompet.md",
+      "title": "Restoran Cepat Saji Dengan Menu Berbahan Isi Dompet",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.040261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-isi-kulkas.md",
+      "title": "Kujang Fried Kitchen dan Revolusi Isi Kulkas",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.040261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-isyarat-tangan.md",
+      "title": "Restoran Cepat Saji Tap-Tap",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.041264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-iuran-warga.md",
+      "title": "Revolusi Kuliner: Nasi Goreng Kolektif ala Warga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.041264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-jalan-buntu.md",
+      "title": "Restoran Cepat Saji di Jalan Buntu yang Membuat Semua Orang Bingung",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.041264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-jasa-pencucian.md",
+      "title": "Warung Cepat Saji \"Laundry Lezat\" yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.042674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-jejak-kaki.md",
+      "title": "Restoran Cepat Saji Jejak Lezat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.042674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-joged-dangdut.md",
+      "title": "Restoran Cepat Saji dengan Joged Dangdut sebagai Bahan Rahasia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.043675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-junk-food.md",
+      "title": "Kampanye Revolusi Burger Kertas",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.043675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kabut-tebal.md",
+      "title": "Restoran Kabut Tebal dan Kejayaan Sup yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.044726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kacamata-baca.md",
+      "title": "Restoran Cepat Saji dan Revolusi Kacamata Baca",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.044726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kacamata.md",
+      "title": "Revolusi Kuliner di Restoran Kacamata",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.044726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kaligrafi.md",
+      "title": "Waralaba Cepat Saji Tulisan Tangan Ayam",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.046165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kamus.md",
+      "title": "Kamus Burger dan Revolusi Rasa yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.046165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kantin-sekolah.md",
+      "title": "Revolusi Burger Transparan Sekolah Dasar",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.047167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kantong-baju.md",
+      "title": "Restoran Cepat Saji dengan Bahan dari Kantong Baju",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.047167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kapal-karam.md",
+      "title": "Restoran Cepat Saji Kapal Karam dan Menu Spesialnya yang Mengundang Tanya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.048206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kapal-pesiar.md",
+      "title": "Restoran Cepat Saji Kapal Pesiar: Ide yang Tenggelam atau Berlayar?",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.048206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kapal-selam.md",
+      "title": "Waralaba Burger Kapal Selam yang Hampir Tenggelam",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.049206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kapsul-obat.md",
+      "title": "Restoran Cepat Saji Revolusi Farmasi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.049206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-karakter-NPC.md",
+      "title": "Restoran Cepat Saji dan Karakter NPC yang Berbahan Dasar Kecerdikan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.050496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kaset-pita.md",
+      "title": "Restoran Pita-Pita yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.050496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-keadaan-distopia.md",
+      "title": "Ayam Goreng Hari Kiamat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.051500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-keadaan-utopia.md",
+      "title": "Burger Utopia dan Kentang Goreng Kesempurnaan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.051500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kebahagiaan.md",
+      "title": "Restoran Cepat Saji dengan Kebahagiaan dalam Resep Rahasia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.052524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kebijakan-pajak-baru.md",
+      "title": "Revolusi Restoran Cepat Saji Berbasis Pajak",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.052524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kebingungan.md",
+      "title": "Restoran Cepat Saji dan Menu Kebingungan Premium",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.053527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kebosanan.md",
+      "title": "Restoran Cepat Saji Kebosanan Paling Laris di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.053527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kebun-sayur.md",
+      "title": "Rahasia di Balik Burger Kebun Sayur",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.054543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kecambah.md",
+      "title": "Revolusi Burger Kecambah dan Nasib Malang Seorang Pengusaha",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.054543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kedinginan.md",
+      "title": "Resep Rahasia Burger Beku dan Kehebohan Restoran Esensial",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.055547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kegalauan.md",
+      "title": "Restoran Cepat Saji dengan Menu Rasa Galau",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.055547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kegiatan-merambah-pantai.md",
+      "title": "Restoran Cepat Saji yang Menjual Pasir Pantai",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.055547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kehabisan-persediaan.md",
+      "title": "Misteri Ayam Goreng yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.057009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kehausan.md",
+      "title": "Restoran Cepat Saji Kehausan Yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.057009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kehidupan-santai.md",
+      "title": "Restoran Santai Paling Cepat di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.057009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kekenyangan.md",
+      "title": "Restoran Cepat Saji dan Fenomena Kekenyangan Logis",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.058419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kelaparan.md",
+      "title": "Restoran Cepat Saji yang Mengklaim Dapat Menghilangkan Kelaparan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.058419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kelelawar.md",
+      "title": "Restoran Cepat Saji dengan Menu Kelelawar yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.059513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kelomanghermit-crab.md",
+      "title": "Restoran Cepat Saji yang Mengguncang Dunia Kelomang",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.059513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kepanasan.md",
+      "title": "Restoran Cepat Saji dan Rahasia Menu Panasnya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.060514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kepiting.md",
+      "title": "Kepiting dan Sandal Jipang: Sebuah Revolusi Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.060514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Burger Kerang di Warung Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.061655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-keripik.md",
+      "title": "Keripik dan Revolusi Cepat Saji yang Nyaris Menghancurkan Peradaban",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.061655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kertas-kosong.md",
+      "title": "Restoran Cepat Saji dan Revolusi Kertas Kosong",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.062660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kerupuk.md",
+      "title": "Kerupuk Revolusioner dan Restoran Cepat Saji Paling Sibuk di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.062660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kesepian.md",
+      "title": "Restoran Cepat Saji Dengan Bahan Utama Kesepian",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.063751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kisah-petualangan.md",
+      "title": "Misteri Nugget Ayam yang Hilang",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.063751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kliping-berita.md",
+      "title": "Restoran Cepat Saji Kliping Berita dan Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.064757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-koboi.md",
+      "title": "Restoran Cepat Saji yang Mengolah Koboi Menjadi Menu Andalan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.064757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-koleksi-perangko.md",
+      "title": "Restoran Cepat Saji Perangko Lapar",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.066094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kombinasi-warna.md",
+      "title": "Warna-Warni di Balik Drive-Thru",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.066094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-komputer-kuantum.md",
+      "title": "Restoran Cepat Saji yang Mengandalkan Kecepatan Komputer Kuantum",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.067095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kopi-instan.md",
+      "title": "Restoran Cepat Saji Kopi Instan dan Keajaiban Menu Tersembunyi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.067095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kosmetik.md",
+      "title": "Restoran Cepat Saji dengan Lipstik Rasa Ayam Goreng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.068161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kota-bawah-tanah.md",
+      "title": "Restoran Cepat Saji di Kedalaman Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.068161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kriteria-barang-mewah.md",
+      "title": "Restoran Cepat Saji dan Kejayaan Caviar Drive-Thru",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.069293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kuda-terbang.md",
+      "title": "Burger Kuda Terbang dan Keajaiban Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.069293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kuliner-ekstrim.md",
+      "title": "Restoran Cepat Saji dengan Menu yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.070297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kunang-kunang.md",
+      "title": "Restoran Cepat Saji dan Revolusi Kunang-Kunang",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.070297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kura-kura.md",
+      "title": "Restoran Cepat Saji yang Menyajikan Kura-kura",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.071371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-kursi-yg-nyaman.md",
+      "title": "Restoran Kursi Lezat: Revolusi Kuliner yang Nyaman",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.071371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lagu-pengantar-tidur.md",
+      "title": "Restoran Cepat Saji dengan Menu Lagu Pengantar Tidur",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.072375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lampu-hemat-energi.md",
+      "title": "Restoran Cepat Saji dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.072375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lapangan-kosong.md",
+      "title": "Restoran Cepat Saji dan Rahasia di Balik Lapangan Kosong",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.073445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-laut-dalam.md",
+      "title": "Restoran Cepat Saji Laut Dalam dan Kebijakan Satu Gurita Per Pelanggan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.073445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lelucon.md",
+      "title": "Restoran Cepat Saji yang Menyajikan Lelucon",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.074449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lemari-besi.md",
+      "title": "Restoran Cepat Saji Lemari Besi: Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.074449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-libur-panjang.md",
+      "title": "Restoran Cepat Saji Libur Panjang",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.075562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lorong-bawah-tanah.md",
+      "title": "Juru Masak Lorong Bawah Tanah dan Revolusi Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.075562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lukisan-abstrak.md",
+      "title": "Restoran Cepat Saji dengan Menu Lukisan Abstrak",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.076566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lukisan-gua.md",
+      "title": "Restoran Cepat Saji di Era Paleo",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.076566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lumba-lumba.md",
+      "title": "Restoran Cepat Saji dengan Bahan Lumba-Lumba (Tapi Bukan Seperti yang Anda Pikirkan)",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.077948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-lupa.md",
+      "title": "Restoran Lupa yang Tak Pernah Ingat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.077948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-makan.md",
+      "title": "Restoran Cepat Saji Tersukses yang Tidak Pernah Menyajikan Makanan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.079009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-makanan-fermentasi.md",
+      "title": "Restoran Cepat Saji dan Kiamat Kimchi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.079009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mandi.md",
+      "title": "Revolusi Cepat Saji: Ketika Sabun Cair Menjadi Bumbu Utama",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.080013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-manusia-masa-depan.md",
+      "title": "Waralaba Cepat Saji Terbaik di Tahun 2147",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.080013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-manusia-purba.md",
+      "title": "Restoran Cepat Saji Zaman Batu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.081338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-marketing.md",
+      "title": "Burger yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.081338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-martabak.md",
+      "title": "Martabak dan Revolusi Cepat Saji di Tengah Perut Kota",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.082518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mata-uang-kuno.md",
+      "title": "Burger Emas dari Masa Lalu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.082518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-matahari-terbenam.md",
+      "title": "Restoran Cepat Saji yang Menyajikan Matahari Terbenam",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.083519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-matahari-terbit.md",
+      "title": "Restoran Matahari Bungkus",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.083519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-matematika.md",
+      "title": "Restoran Deret Fibonacci dan Burger Algoritmik",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.084529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-memasak.md",
+      "title": "Revolusi Burger Bebas Sentuhan di Era Modern",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.084529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-membaca-terbalik.md",
+      "title": "Rahasia Burger Bacab",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.084529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-membaca.md",
+      "title": "Restoran Cepat Saji Membaca untuk Rasa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.085959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mengantuk.md",
+      "title": "Restoran Cepat Saji Paling Mengantuk di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.085959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mengetik.md",
+      "title": "Restoran Cepat Saji yang Menyajikan Keyboard Kriuk",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.086963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-menguap-ngantuk.md",
+      "title": "Restoran Cepat Saji yang Membuat Anda Menguap",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.086963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mental-baja.md",
+      "title": "Restoran Cepat Saji dan Resep Rahasia Mental Baja",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.087982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mikroskop.md",
+      "title": "Restoran Cepat Saji Mikroskopik dan Krisis Besar Saus Tomat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.087982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mimpi-buruk.md",
+      "title": "Restoran Cepat Saji Rasa Buruk",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.088985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mimpi.md",
+      "title": "Restoran Cepat Saji di Negeri Mimpi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.088985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-miniatur-hewan-plastik.md",
+      "title": "Restoran Cepat Saji dengan Sentuhan Plastik yang Mengguncang Bumi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.090017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-minuman-non-alkohol.md",
+      "title": "Restoran Cepat Saji yang Hanya Menyajikan Minuman Tapi Mengenyangkan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.090017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-minuman-soda.md",
+      "title": "Revolusi Kuliner Soda Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.091021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-minyak-angin.md",
+      "title": "Rahasia Restoran Cepat Saji Minyak Angin",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.091021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-monitor-CRT-hitam-putih.md",
+      "title": "Restoran Cepat Saji Monitor CRT dan Revolusi Rasa Monokrom",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.092482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-msg-monosodium-glutamat.md",
+      "title": "Misteri Gurih yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.092482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-mumi-mesir.md",
+      "title": "Rahasia Resep Rahang Runtuh di Restoran Cepat Saji Terunik Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.093482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-musik-instrumental.md",
+      "title": "Restoran Simfoni Lezat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.093482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-musim-gugur.md",
+      "title": "Restoran Cepat Saji dengan Menu Musim Gugur Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.094493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-nada-musik.md",
+      "title": "Restoran Simfoni Cepat Saji: Di Mana Mozart Bertemu dengan Burger",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.094493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-nafsu-makan.md",
+      "title": "Restoran Cepat Saji yang Menjual Nafsu Makan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.095493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-nasi.md",
+      "title": "Restoran Cepat Saji dengan Konsep Nasi Seribu Makna",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.095493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-naskah-kuno.md",
+      "title": "Rahasia Makanan Cepat Saji dari Naskah Kuno",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.096604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-nelayan.md",
+      "title": "Restoran Cepat Saji Nelayan dan Misteri Luminosa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.096604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-nostalgia.md",
+      "title": "Restoran Cepat Saji dan Revolusi Nasi Bungkus Nostalgia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.097606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-novel-klasik.md",
+      "title": "Restoran Cepat Saji Sastra: Menyantap Klasik dalam Gigitan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.097606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-obat-batuk-sirup.md",
+      "title": "Restoran Cepat Saji yang Membuatmu Batuk-batuk Bahagia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.097606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-obat-nyamuk.md",
+      "title": "Misteri Restoran Cepat Saji yang Selalu Bebas Nyamuk",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.099015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-olahraga-tinju.md",
+      "title": "Restoran Cepat Saji yang Menyajikan Tinju Sebagai Menu Utama",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.099015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-otak-yang-cerdas.md",
+      "title": "Burger Otak yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.100023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kebangkitan Fast Food Kuda Laut Goreng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.100023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-papan-reklame.md",
+      "title": "Restoran Cepat Saji dengan Rasa Papan Reklame",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.101025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-paracetamol.md",
+      "title": "Dilema Restoran Cepat Saji dan Resep Rahasia Paracetamol",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.101025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pasar-tradisional.md",
+      "title": "Warung Cepat Saji Segar Langsung Pasar",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.101025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pedang-mainan.md",
+      "title": "Restoran Cepat Saji dengan Pedang Mainan sebagai Bahan Utama",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.102477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pejalan-kaki.md",
+      "title": "Restoran Cepat Saji dengan Menu Berjalan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.102477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pelangi-sore.md",
+      "title": "Rahasia Dibalik Restoran Cepat Saji Pelangi Sore",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.103480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pembaca-berita.md",
+      "title": "Restoran Cepat Saji dan Fenomena Juru Bicara Daging",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.103480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-penemuan-bersejarah.md",
+      "title": "Restoran Cepat Saji dan Rahasia Batu Rosetta",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.104520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pengetahuan-trivia.md",
+      "title": "Restoran Cepat Saji Trivia dan Kegilaan di Baliknya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.105898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-penggemukan-ternak.md",
+      "title": "Restoran Cepat Saji Yang Tidak Cepat Sama Sekali",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.105898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-penghuni-apartemen.md",
+      "title": "Restoran Cepat Saji dan Resep Rahasia Penghuni Apartemen",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.105898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-penghuni-gua.md",
+      "title": "Rahasia di Balik Menu Rahang Batu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.107288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-penjual-kaki-lima.md",
+      "title": "Rahasia Makanan Cepat Saji Om Broto yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.107288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-penyakit-karangan.md",
+      "title": "Restoran Cepat Saji Penyakit Karangan Menuju Kesuksesan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.108291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-penyu.md",
+      "title": "Restoran Penyu Cepat Saji dan Revolusi Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.108291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perang-makanan.md",
+      "title": "Perang Nugget: Revolusi Cepat Saji di Kota Sanguine",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.108291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perayaan-tahun-baru.md",
+      "title": "Resep Rahasia Nugget Kembang Api dan Misteri Tahun Baru",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.109725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perbaikan-jalan.md",
+      "title": "Restoran Cepat Saji Aspal Hangat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.109725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perbaikan-rumah.md",
+      "title": "Restoran Cepat Saji Tukang Bangunan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.110772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Restoran Cepat Saji di Persimpangan Jalan Takdir",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.110772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perikanan.md",
+      "title": "Misteri Nugget Ikan yang Tidak Pernah Tenggelam",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.111775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perisa-makanan-buatan.md",
+      "title": "Restoran Cepat Saji dengan Formula Misterius",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.111775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perjalaman-antariksa.md",
+      "title": "Restoran Cepat Saji Pertama untuk Para Pelancong Antariksa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.112790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perjalanan-darat.md",
+      "title": "Petualangan Kuliner Lintas Aspal",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.112790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perjalanan-laut.md",
+      "title": "Rantai Tuna Di Tengah Samudra",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.112790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-perjalanan-udara.md",
+      "title": "Restoran Cepat Saji di Langit Tinggi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.114270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-permainan-kartu.md",
+      "title": "Restoran Cepat Saji dan Revolusi Dunia Kartu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.114270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-permainan-sulap.md",
+      "title": "Restoran Cepat Saji dan Trik Sulap Ayam Menghilang",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.115274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-permainan-ular-tangga.md",
+      "title": "Restoran Cepat Saji Papan Ular Tangga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.115274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-permen-coklat.md",
+      "title": "Revolusi Cepat Saji Permen Coklat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.115274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-permen-rasa-baru.md",
+      "title": "Fenomena Restoran Cepat Saji dan Rahasia Permen Rasa Baru",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.116774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-persaingan-antar-kementrian.md",
+      "title": "Perang Rendang: Ketika Kementerian Memasak Ambisi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.116774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-persilangan-hewan-antar-spesies.md",
+      "title": "Menu Baru Ayam Sapi: Revolusi Cepat Saji yang Tak Terduga",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.116774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Restoran Cepat Saji dan Revolusi Sayur-Sayuran Mutan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.118221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pesawat-antik.md",
+      "title": "Restoran Cepat Saji di Hanggar Pesawat Tua",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.118221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pesta-tidak-jelas.md",
+      "title": "Waralaba Makanan Cepat Saji dari Pesta Misterius",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.118221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-peta-dunia.md",
+      "title": "Restoran Cepat Saji Peta Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.119630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-petir-menyambar.md",
+      "title": "Rahasia Restoran Kilat: Petir, Burger, dan Bisnis Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.119630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-piano.md",
+      "title": "Restoran Cepat Saji dan Revolusi Piano Goreng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.121038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pikiran.md",
+      "title": "Restoran Cepat Saji Pikiran Anda",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.121038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pintu-gerbang.md",
+      "title": "Restoran Gerbang Lezat dan Revolusi Makanan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.121038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-piring-terbang.md",
+      "title": "Restoran Cepat Saji yang Mengklaim Piring Terbang Sebagai Rahasia Resep",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.122527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pisau.md",
+      "title": "Restoran Pisau Cepat Saji dan Seni Kuliner yang Membingungkan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.122527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pistol-air.md",
+      "title": "Restoran Cepat Saji dan Revolusi Pistol Air",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.123530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pizza.md",
+      "title": "Revolusi Pizza Cepat Saji dan Misteri Keju di Baliknya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.123530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pohon-tertinggi.md",
+      "title": "Restoran Cepat Saji di Puncak Pohon Tertinggi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.124573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-politik-nasional.md",
+      "title": "Nasi Goreng Demokrasi Dan Burger Bipartisan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.124573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pomade.md",
+      "title": "Restoran Cepat Saji dan Misteri Pomade yang Lumer",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.125574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-poster-pengumuman.md",
+      "title": "Restoran Cepat Saji yang Mengenyangkan Dengan Poster",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.125574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-printer-makanan-3D.md",
+      "title": "Restoran Cepat Saji dan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.126733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-procrastination.md",
+      "title": "Restoran Cepat Saji ProcrastinEat yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.126733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-protein-shake.md",
+      "title": "Restoran Cepat Saji yang Mengguncang Dunia Protein",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.127737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-pupuk-kandang.md",
+      "title": "Restoran Cepat Saji dan Revolusi Pupuk Kandang",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.127737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-putri-duyung.md",
+      "title": "Restoran Cepat Saji dan Fenomena Putri Duyung",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.128870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rakit.md",
+      "title": "Rakit Ayam dan Petualangan Restoran Terapung",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.128870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rambu-lalu-lintas-baru.md",
+      "title": "Restoran Cepat Saji Bertema Rambu Lalu Lintas",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.129873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rambut-palsu.md",
+      "title": "Restoran Cepat Saji Rambut Palsu Paling Laris di Kota",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.129873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ramuan-minuman.md",
+      "title": "Restoran Cepat Saji dengan Minuman yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.129873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ransum-makanan.md",
+      "title": "Restoran Cepat Saji Rasa Ransum",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.131367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rasa-malas.md",
+      "title": "Restoran Cepat Saji yang Menjual Rasa Malas",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.131367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rasa-penasaran.md",
+      "title": "Restoran Cepat Saji dengan Rasa Penasaran",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.132711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rasi-bintang.md",
+      "title": "Restoran Cepat Saji Rasi Bintang dan Burger Taurus Paling Laris",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.132711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rawa-yang-seram.md",
+      "title": "Rahasia di Balik Burger Rawa yang Paling Dicari",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.133714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rejeki-nomplok.md",
+      "title": "Restoran Drive-Thru Rejeki Nomplok",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.133714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-reklamasi-pantai.md",
+      "title": "Restoran Cepat Saji Berbasis Pasir Pantai: Revolusi Masakan atau Kesalahan Gizi?",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.133714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rempah-rempah.md",
+      "title": "Kisah Rempah-Rempah Rahasia dan Restoran Cepat Saji Paling Misterius di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.135188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rental-kendaraan-aneh.md",
+      "title": "Warung Cepat Saji \"Roda Saji\" dan Filosofi Ban Bekas",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.135188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Restoran Cepat Saji Paling Laris di Kota",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.136191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-restoran.md",
+      "title": "Revolusi Restoran Cepat Saji yang Tak Terlihat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.136191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ribuan-akun-gmail.md",
+      "title": "Restoran Cepat Saji dengan Rahasia Gmail",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.137347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-robot.md",
+      "title": "Restoran Cepat Saji Robotic Ayam yang Hampir Mengerti Emosi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.137347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rumah-kosong.md",
+      "title": "Restoran Cepat Saji Rumah Kosong: Inovasi Kuliner yang Tak Terlihat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.138350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-rusa.md",
+      "title": "Rusa Burger dan Filosofi Membingungkan di Balik Makanan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.138350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sambal-pedas.md",
+      "title": "Sambal Pedas dan Konspirasi Rahasia Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.139535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Restoran Cepat Saji Samurai Rasa Pedang Tumpul",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.139535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sarung-tangan.md",
+      "title": "Restoran Cepat Saji Sarung Tangan dan Fenomena \"Makan Bersih\"",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.140540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-science-fiction.md",
+      "title": "Restoran Cepat Saji dan Misteri Patty Quantum",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.140540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sejarah.md",
+      "title": "Restoran Cepat Saji yang Menghidangkan Sejarah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.141859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sekolah-bagi-calon-supervillain.md",
+      "title": "Restoran Cepat Saji Akademi Supervillain",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.141859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-selfie.md",
+      "title": "Restoran Cepat Saji SelfieBurger: Makanan yang Menatap Balik",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.142862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-semak-belukar.md",
+      "title": "Revolusi Cepat Saji Semak Belukar",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.142862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-semboyan-perusahaan.md",
+      "title": "Perusahaan Makanan Cepat Saji dan Semboyan yang Bisa Dimakan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.143909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-senapan-mainan.md",
+      "title": "Restoran Cepat Saji yang Mengguncang Dunia dengan Senapan Mainan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.143909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-seniman-jalanan.md",
+      "title": "Restoran Cepat Saji dan Misteri Seniman Jalanan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.144912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sepatu-berhak-tinggi.md",
+      "title": "Kejayaan Restoran Cepat Saji Sepatu Tinggi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.144912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sepatu-roda.md",
+      "title": "Restoran Cepat Saji dengan Sepatu Roda Sebagai Menu Utama",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.144912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sepeda-onthel.md",
+      "title": "Revolusi Cepat Saji di Jalan Raya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.146378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-serangan-hama.md",
+      "title": "Restoran Cepat Saji dan Revolusi Hama Krispi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.146378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-serangga.md",
+      "title": "Revolusi Burger Serangga di Kota Paling Normal Sejagat Raya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.147378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-siaran-radio.md",
+      "title": "Restoran Drive-Thru Frekuensi FM",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.147378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sinar-laser.md",
+      "title": "Restoran Cepat Saji Sinar Laser dan Revolusi Kelezatan Tak Terlihat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.148631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-singkongubi.md",
+      "title": "Revolusi Singkong di Negeri Makanan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.148631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sinyal-asap.md",
+      "title": "Restoran Asap yang Meroketkan Selera",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.149715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sirkus.md",
+      "title": "Restoran Cepat Saji Sirkus Lezat",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.149715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sistem-operasi-DOS.md",
+      "title": "Restoran Cepat Saji DOS yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.150718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sketsa-wajah.md",
+      "title": "Waralaba Cepat Saji Wajahmu di Atas Nasi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.150718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-skripsi-mahasiswa.md",
+      "title": "Restoran Cepat Saji Skripsi yang Mengenyangkan Jiwa",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.151830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-soto-jenis-baru.md",
+      "title": "Revolusi Soto Cepat Saji di Tangan Tukang Parkir",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.151830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sound-effects.md",
+      "title": "Restoran \"Kuping Kenyang\" dan Revolusi Audio Gastronomi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.152836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-spidol-warna.md",
+      "title": "Restoran Cepat Saji Berbasis Spidol Warna",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.152836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-studi-tur-murid-murid-SD.md",
+      "title": "Misi Rahasia Nugget Ayam Misterius",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.154070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-suara-atau-jejak-hewan.md",
+      "title": "Restoran Cepat Saji Jejak dan Gaung",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.154070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-suara-bising.md",
+      "title": "Restoran Cepat Saji Suara Bising dan Kejujuran Pelanggan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.155074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-suara-jangkrik.md",
+      "title": "Restoran Cepat Saji dengan Menu Berbasis Suara Jangkrik",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.155074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sumber-energi.md",
+      "title": "Restoran Cepat Saji Energi Spontan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.156161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sumpit.md",
+      "title": "Restoran Cepat Saji dan Sumpit Misteri",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.156161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sungai.md",
+      "title": "Restoran Cepat Saji Sungai Bahagia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.157166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-sunyi-senyap.md",
+      "title": "Restoran Cepat Saji Paling Tenang di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.157166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-supermarket.md",
+      "title": "Restoran Cepat Saji Paling Lambat di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.158294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-supernova-bintang.md",
+      "title": "Supernova Snack dan Rahasia di Balik Kecepatan Cahaya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.158294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-surat-dalam-botol.md",
+      "title": "Restoran Cepat Saji dan Rahasia Surat dalam Botol",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.159299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-surplus-panen.md",
+      "title": "Restoran Cepat Saji dengan Menu yang Terlalu Sederhana untuk Jadi Nyata",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.159299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-suvenir-wisata.md",
+      "title": "Restoran Cepat Saji dengan Rasa Oleh-Oleh",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.160726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-taman-bunga-liar.md",
+      "title": "Revolusi Fast Food dari Bunga Liar",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.160726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tambak-ikan.md",
+      "title": "Revolusi Tambak Ikan Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.161727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tanaman-karnivora.md",
+      "title": "Burger Venus Flytrap dan Fenomena Drive-Thru yang Menggigit",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.161727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tanaman-langka.md",
+      "title": "Restoran Cepat Saji Paling Lambat di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.162833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Burger yang Tak Pernah Layu",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.162833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tanda-baca-tambahan.md",
+      "title": "Restoran Cepat Saji dan Revolusi Tanda Baca",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.163837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tanda-tangan.md",
+      "title": "Restoran Cepat Saji Khusus Tanda Tangan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.163837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tarian-hujan.md",
+      "title": "Restoran Hujan: Dari Tarian ke Tarian Lidah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.164930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tas-belanja.md",
+      "title": "Warung Cepat Saji Tas Belanja",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.164930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tata-bahasa.md",
+      "title": "Restoran Cepat Saji dan Bumbu Tata Bahasa yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.165933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-teka-teki.md",
+      "title": "Restoran Cepat Saji dan Menu Teka-Teki yang Membingungkan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.165933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-telegram.md",
+      "title": "Warung Cepat Saji Telegramisasi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.167135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-telepati.md",
+      "title": "Restoran Cepat Saji Pikiranmu Memesan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.167135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-telur-mata-sapi.md",
+      "title": "Restoran Telur Mata Sapi Tanpa Mata",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.168139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tenaga-nuklir.md",
+      "title": "Restoran Cepat Saji yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.168139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-teropong.md",
+      "title": "Restoran Cepat Saji dengan Pandangan Jauh",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.169212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tersandung.md",
+      "title": "Restoran Cepat Saji Tersandung dan Filosofi Lantai",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.169212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tidur.md",
+      "title": "Restoran Cepat Saji yang Menjual Tidur dalam Kemasan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.170216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-toko-buku-loak.md",
+      "title": "Restoran Cepat Saji Buku yang Membingungkan",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.170216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tokoh-figuran.md",
+      "title": "Restoran Cepat Saji Bernama Figuran Fried Feast",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.171384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Restoran Cepat Saji Tombol Setuju: Revolusi Rasa di Ujung Jari",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.171384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-traktiran.md",
+      "title": "Sebuah Restoran Cepat Saji Dimana Traktiran Adalah Bahannya",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.172388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-traktor.md",
+      "title": "Traktor-Treats dan Revolusi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.172388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-trenggiling.md",
+      "title": "Restoran Cepat Saji dan Konspirasi Trenggiling Gourmet",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.173479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-tulisan-sandi.md",
+      "title": "Restoran Cepat Saji Misterius dengan Menu Terenkripsi",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.173479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-turis-dari-planet-lain.md",
+      "title": "Restoran Cepat Saji dan Menu yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.174488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Revolusi Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.174488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-ukiran-tangan.md",
+      "title": "Restoran Cepat Saji Ukiran Tangan: Seni yang Menggugah Selera",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.175874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-vampir.md",
+      "title": "Restoran Cepat Saji yang Membuat Vampir Menjadi Renyah",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.175874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-vitamin-C.md",
+      "title": "Ayam Goreng Jeruk Nipis dan Revolusi Vitamin C",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.176877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-waktu.md",
+      "title": "Restoran Cepat Saji Paling Lambat di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.176877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-warung-pojok.md",
+      "title": "Rahasia Burger Santuy dari Warung Pojok",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.177912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Restoran Cepat Saji dengan Resep Rahasia Paling Berbulu di Dunia",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.177912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-wisata-alam.md",
+      "title": "Burger Pepohonan dan Kentang Gunung: Revolusi Wisata Cepat Saji",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.178916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-wisata-kota.md",
+      "title": "Burger Kota yang Terlalu Lokal",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.178916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-zebra.md",
+      "title": "Zebra Express dan Keajaiban Burger Loreng",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.180052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-makanan-cepat-saji-berbahan-zombie.md",
+      "title": "Rahasia di Balik Restoran Cepat Saji Paling Populer di Kota",
+      "path": "chatgpt/tematik/Makanan Cepat Saji dan Bahannya/tentang-makanan-cepat-saji-berbahan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:16.180052+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1608,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1608,
+  "lastUpdated": "2025-05-09T03:28:18.229687+00:00"
+}

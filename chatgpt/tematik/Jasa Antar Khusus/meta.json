@@ -1,0 +1,3519 @@
+{
+  "name": "Jasa Antar Khusus",
+  "path": "chatgpt/tematik/Jasa Antar Khusus",
+  "files": [
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Angket-Yang-Aneh.md",
+      "title": "Misteri Angket yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.725187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Ayam.md",
+      "title": "Ketika Ayam Menjadi Raja Logistik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.725187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Balon-Udara.md",
+      "title": "Balon Udara dan Kesalahpahaman Logistik yang Mengudara",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.726380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Ban-Bekas.md",
+      "title": "Ban Bekas dan Filosofi Antar-Jemput",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.726380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Bantal-Guling.md",
+      "title": "Bisnis Bantal Guling dan Konspirasi Kantor Pajak",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.726380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Batu-Bata.md",
+      "title": "Batu Bata Ekspres dan Misteri di Balik Layanan Monoton",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.727733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Bawang-Putih.md",
+      "title": "Bawang Putih Adalah Bisnis Serius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.727733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Bebek.md",
+      "title": "Bebek Ekspres dan Keajaiban Transportasi Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.727733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Beras.md",
+      "title": "Beras Ekspres dan Misteri di Balik Nasi yang Hilang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.728736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Botol-Kaca.md",
+      "title": "Pengantar Botol Kaca dan Misi Rahasia yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.728736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Buah-Mangga.md",
+      "title": "Kurir Mangga dan Filosofi Pengiriman yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.730142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Buah-Nanas.md",
+      "title": "Misteri Jasa Antar Nanas Eksklusif",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.730142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Buku-Catatan.md",
+      "title": "Layanan Antar Buku Catatan Saja dan Sedikit Kepanikan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.730142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Bunga-Mawar.md",
+      "title": "Konspirasi Mawar Merah dan Misteri Nomor 13",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.731335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Cendol.md",
+      "title": "Ketika Jasa Antar Cendol Menjadi Titik Balik Peradaban",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.731835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Cermin.md",
+      "title": "Cermin dan Kurir yang Tidak Pernah Melihat Wajah Sendiri",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.731835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Cokelat-Batangan.md",
+      "title": "Ketika Cokelat Menjadi Bisnis Serius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.732837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Daftar-belanja.md",
+      "title": "Perusahaan Daftar Belanja yang Luar Biasa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.733229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Logistik Tingkat Tinggi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.733229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Donat.md",
+      "title": "Donat ke Mana-Mana Tanpa Basa-Basi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.733229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Drama-Radio.md",
+      "title": "Pengantar Paket Penuh Drama",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.734231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Ember-air.md",
+      "title": "Kejayaan Bisnis Ember Air Antar Jemput",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.734231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Gamelan.md",
+      "title": "Jasa Antar Gamelan dan Misteri Kehilangan Gong Besar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.735450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Gelas.md",
+      "title": "Gelas Delivery dan Misteri Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.735450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Gudang.md",
+      "title": "Perusahaan Pengantar yang Tidak Pernah Mengantar Pulang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.735450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Halaman-rumah.md",
+      "title": "Layanan Pengiriman Halaman Rumah yang Membingungkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.736736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Ikan-tuna.md",
+      "title": "Tuna Ekspres dan Misteri Kenapa Hanya Tuna",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.737252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Jalan-Setapak.md",
+      "title": "Pengantar Jalan Setapak dan Keajaiban Sehari-Hari",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.737252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Jam-Dinding.md",
+      "title": "Pengantar Jam Dinding: Sebuah Bisnis yang Menggelitik Logika",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.737252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Jendela.md",
+      "title": "Jasa Antar Jendela dan Klien yang Penuh Misteri",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.738255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Jeruk.md",
+      "title": "Jeruk Ekspres dan Misteri Pengiriman yang Luar Biasa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.738255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kacang.md",
+      "title": "Perusahaan Kacang dan Filosofi Logistik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.739573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kalkulator.md",
+      "title": "Kalkulator dan Keajaiban Logistik yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.739573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kambing.md",
+      "title": "Kambing Ekspres: Ketika Logistik Bertemu Bulu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.740520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kasur.md",
+      "title": "Kasur Ekspres dan Misteri Pelanggan Tak Pernah Tidur",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.741111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kebun-binatang.md",
+      "title": "Pengemudi Taksi Kebun Binatang dan Misteri Penumpang Aneh",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.741111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Keju.md",
+      "title": "Keju yang Selalu Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.741111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat Terakhir",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.742112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng dan Filosofi Layanan Tunggal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.743231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kerajinan-tangan.md",
+      "title": "Perusahaan Antar Kerajinan Tangan yang Hampir Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.743231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Keranjang.md",
+      "title": "Keranjang Misterius yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.744267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kereta-Api.md",
+      "title": "Pengantar Kereta Api dan Masalah Logistik yang Menggelikan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.744995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kipas-Angin.md",
+      "title": "Bisnis Angin Lalu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.744995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk Ekspres dan Revolusi yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.744995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Korek-Api.md",
+      "title": "Korek Api Ekspres dan Rahasia di Balik Layanan yang Terbakar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.745996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kue-lebaran.md",
+      "title": "Perusahaan Kue Lebaran Khusus Antar Kue Saja",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.746733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Kunci-Gembok.md",
+      "title": "Kisah Sebuah Kunci Gembok dan Jasa Antar yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.746733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Lampu-Minyak.md",
+      "title": "Bisnis Lampu Minyak yang Membakar Logika",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.746733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Lauk-pauk.md",
+      "title": "Lauk Pauk dan Paradoks Sosial yang Menggugah Selera",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.747735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Lem-Super.md",
+      "title": "Layanan Antar Lem Super: Solusi Lengket untuk Dunia yang Absurd",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.747735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Lilin.md",
+      "title": "Lilin Ekspres dan Kekacauan di Baliknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.749049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Lonceng.md",
+      "title": "Jasa Antar Lonceng dan Misteri Suara yang Tak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.749049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Madu-Lebah.md",
+      "title": "Perusahaan Madu Lebah dan Dilema Logistik yang Konyol",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.750050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Mainan-Anak-anak.md",
+      "title": "Layanan Antar Mainan Anak-Anak dan Misteri di Balik Senyumnya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.750050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Meja.md",
+      "title": "Meja yang Mengubah Dunia (Tapi Tetap Hanya Meja)",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.751123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Menu-sarapan.md",
+      "title": "Kurir Sarapan dan Filosofi Telat Makan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.751123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Mie-Instan.md",
+      "title": "Ketika Mie Instan Menjadi Monopoli Logistik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.751123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Nyamuk.md",
+      "title": "Layanan Nyamuk Ekspres dan Kisah Pelanggan yang Bingung",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.752580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Obeng.md",
+      "title": "Obeng dan Revolusi Ekonomi Mikro",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.752580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Oreo.md",
+      "title": "Pengantar Oreo dan Filosofi Hidup",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.752580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Pakan-Ternak.md",
+      "title": "Panduan Jasa Antar Pakan Ternak dan Sebuah Kesalahpahaman Nasional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.753870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Paku.md",
+      "title": "Pengantar Sehari-Hari untuk Paku dan Keajaiban yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.753870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Panci.md",
+      "title": "Panci Ekspres dan Revolusi Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.754819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Patung.md",
+      "title": "Layanan Pengiriman Patung Seumur Hidup",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.754819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Pelelangan.md",
+      "title": "Layanan Antar yang Mengubah Dunia Pelelangan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.755807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Permen-Karet.md",
+      "title": "Permen Karet Ekspres dan Konspirasi Nasional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.755807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Piring.md",
+      "title": "Pengantar Piring dan Dilema Kemanusiaan Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.756809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Pisang.md",
+      "title": "Pisang Ekspres dan Dilema Pisang Tersesat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.756809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Pohon-kelapa.md",
+      "title": "Pengantar Pohon Kelapa dan Mimpi Buruk Logistik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.756809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Roti-Bakar.md",
+      "title": "Roti Bakar dan Revolusi Logistik yang Tertunda",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.758089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Roti-Tawar.md",
+      "title": "Roti Tawar dan Rahasia Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.758089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sabun.md",
+      "title": "Sabun Ekspres dan Misteri Pengiriman yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.759091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sandal-Jepit.md",
+      "title": "Layanan Ekspres Sandal Jepit dan Fenomena Pengiriman Tercepat di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.759505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sapi.md",
+      "title": "Sapi Ekspres: Petualangan Logistik yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.759505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sapu-Lidi.md",
+      "title": "Pengantar Sapu Lidi dan Filosofi Ketepatan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.760506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Selai-Kacang.md",
+      "title": "Perusahaan Selai Kacang dan Logika yang Menyertainya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.760506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Selang-Air.md",
+      "title": "Perusahaan Selang Air Saja",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.761507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Semangka.md",
+      "title": "Semangka Ekspress dan Perjalanan yang Aneh Namun Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.761507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sendok-garpu.md",
+      "title": "Perusahaan Sendok Garpu dan Kenapa Mereka Selalu Datang Terlambat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.762663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sepatu.md",
+      "title": "Sepatu yang Selalu Sampai di Tujuan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.762663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Setrika.md",
+      "title": "Setrika Ekspres dan Kehidupan yang Tidak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.763688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sikat-Gigi.md",
+      "title": "Sebuah Sikat Gigi dalam Misi Penting",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.763688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sisir.md",
+      "title": "Pengantar Sisir dan Konspirasi Rambut Tak Tertata",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.764690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sofa.md",
+      "title": "Perjalanan Sofa yang Berliku dan Penuh Drama",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.764690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sosis.md",
+      "title": "Misteri Sosis dan Jasa Antar yang Tidak Pernah Salah Alamat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.765756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Sprei.md",
+      "title": "Misteri Sprei Antar Kota",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.765756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Susu-Kaleng.md",
+      "title": "Logistik Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.766759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Tanaman-hias.md",
+      "title": "Tanaman Hias dan Keajaiban Logistik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.767759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Tas-Sekolah.md",
+      "title": "Tas Sekolah dalam Misi Rahasia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.767759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Teh-Hijau.md",
+      "title": "Layanan Antar yang Terjebak dalam Monopoli Teh Hijau",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.768806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Telur-Asin.md",
+      "title": "Telur Asin: Revolusi Logistik yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.769810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perusahaan Antar Tempe yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.769810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Terompet.md",
+      "title": "Kisah Terompet dan Kurir yang Tak Tahu Diri",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.770813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Topi.md",
+      "title": "Petualangan Jasa Antar Topi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.770813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Uang-receh.md",
+      "title": "Jasa Antar Receh dan Sebuah Dunia yang Tak Butuh Koin",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.771832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Udang-Goreng.md",
+      "title": "Udang Goreng dan Keajaiban Logistik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.771832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Wortel.md",
+      "title": "Perusahaan Wortel Ekspres dan Filosofi Pengantaran Tunggal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.772888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-Yoghurt.md",
+      "title": "Yoghurtius: Jasa Antar Terabsurd di Kota",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.772888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-action-figure.md",
+      "title": "Kurir Plastik yang Berharga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.773889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-akrobat.md",
+      "title": "Akrobat Antar Jemput dan Masalah Gravitasi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.773889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-akuarium.md",
+      "title": "Akuarium Express dan Misteri Pengiriman Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.774642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-album-foto.md",
+      "title": "Jasa Pengantar Foto dan Misteri Album yang Terlupakan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.774642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-alien-miskroskopis.md",
+      "title": "Pengantar Alien Mikroskopis Serta Kekacauan yang Mengikutinya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.774642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-alternatif-dari-internet.md",
+      "title": "Ketika Dunia Mengirimkan Semua Hal Kecuali Data",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.775836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-alun-alun.md",
+      "title": "Alun-Alun Express dan Rahasia Logistik yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.776454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-alur-cerita.md",
+      "title": "Perusahaan Antar-Antar yang Anti Kepo",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.776454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-anggota-DPR.md",
+      "title": "Ekspedisi Politikus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.777457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-angin-ribut.md",
+      "title": "Angin Ribut Ekspres Dan Kekacauan yang Disengaja",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.777457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-angin.md",
+      "title": "Bisnis Angin dan Paradoks Udara",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.778239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-anjing-laut.md",
+      "title": "Pengantar Anjing Laut Terbaik di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.779252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-arsip-digital.md",
+      "title": "Jasa Antar Arsip Digital dan Dilema Sotong Virtual",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.779252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dan Kurir yang Tidak Pernah Bertanya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.780277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-asam-cuka.md",
+      "title": "Jasa Antar Asam Cuka dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.780754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-asuransi-yang-tidak-umum.md",
+      "title": "Pengantar Asuransi Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.780754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-audisi-superhero.md",
+      "title": "Pengantar Pahlawan dengan Sepeda Motor: Sebuah Bisnis yang Tak Terkalahkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.781756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-awan-mendung.md",
+      "title": "Pengantar Awan Mendung dan Drama Logistiknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.781756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ayam-goreng.md",
+      "title": "Ayam Goreng dan Perjalanan Menuju Pikiran Jernih",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.781756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-badai-salju.md",
+      "title": "Badai Salju Ekspres dan Pelanggan yang Selalu Bingung",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.783088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bajak-laut.md",
+      "title": "Pengantar Bajak Laut Nusantara",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.783088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-baju-baru.md",
+      "title": "Pengantar Baju Baru dan Filosofi Gengsi Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.784091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-baju-bekas.md",
+      "title": "Bisnis Pengantar Baju Bekas dan Rahasia di Balik Keanehannya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.784091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-baju-hazmat.md",
+      "title": "Pengantar Panduan Hazmat Express",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.784091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bakso.md",
+      "title": "Misteri Bakso yang Tak Pernah Tiba dengan Utuh",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.785515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-balsem-gosok.md",
+      "title": "Balsem Ekspres dan Konspirasi Nyeri Punggung Nasional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.785515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-banjir.md",
+      "title": "Banjir Ekspres: Solusi Cepat untuk Genangan Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.786421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Paket Tidak Berguna yang Mengecoh Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.786421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-barang-retro.md",
+      "title": "Ketika Barang Retro Menentukan Hidup dan Mati",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.787423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-barang-teraneh-yang-dijual-online.md",
+      "title": "Pengantar Barang Aneh dan Pergulatan Seorang Kurir",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.787423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bayangan.md",
+      "title": "Pengantar Bayangan: Sebuah Revolusi Logistik yang Absurd",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.788211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bedak-talkum.md",
+      "title": "Bedak Talkum dan Revolusi Antar-antar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.788211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bekal-makanan.md",
+      "title": "Kurir Bekal Paling Eksklusif di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.788211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bekal-piknik.md",
+      "title": "Piknik dan Paradoks Bekal Antar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.789518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-belalang.md",
+      "title": "Belalang Ekspres dan Pelajaran dari Logistik yang Terlalu Spesifik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.790026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-belanja-bulanan.md",
+      "title": "Pengiriman Paling Penting di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.790026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-benda-luar-angkasa-supermassive.md",
+      "title": "Layanan Antar Bintang yang Tidak Bisa Mengantar Apa yang Tidak Bisa Dipindahkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.791028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-berenang.md",
+      "title": "Layanan Antar Berenang dan Kebingungan Nasional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.791028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-berita-dunia.md",
+      "title": "Kantor Berita Berjalan dan Dilema Paket yang Tidak Diminta",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.792267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-berjalan-mundur.md",
+      "title": "Layanan Antar Mundur yang Membingungkan Logika tapi Tetap Laris",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.792267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-berkedip.md",
+      "title": "Jasa Antar Berkedip, Solusi Cepat untuk Masalah yang Tidak Anda Pahami",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.792267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-berkemah.md",
+      "title": "Petualangan Antar Kemah dengan Logika yang Terselip di Celah Absurd",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.793521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-berkeringat.md",
+      "title": "Layanan Antar Keringat Express",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.793521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-berlari.md",
+      "title": "Ketika Dunia Mengandalkan Layanan Antar Lari Tercepat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.794594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bernyanyi.md",
+      "title": "Layanan Antar Lagu Si Budi Nyanyi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.794594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bersih-bersih-mingguan.md",
+      "title": "Keajaiban Logistik Layanan Antar Bersih-Bersih",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.794594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bersin.md",
+      "title": "Layanan Bersin dan Keajaiban Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.795873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-beruang.md",
+      "title": "Layanan Logistik dan Misi Beruang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.795873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bicara-cepat.md",
+      "title": "Pengantar Paket dengan Filosofi Cepat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.796875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bintang-jatuh.md",
+      "title": "Pengantar Bintang Jatuh dan Kebaikan yang Salah Alamat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.796875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bintang-laut.md",
+      "title": "Bintang Laut Ekspres dan Pelanggan yang Tak Tahu Diri",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.796875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-biografi.md",
+      "title": "Kehidupan Luar Biasa Bapak Pengantar Saja",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.798200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bioluminescence.md",
+      "title": "Pengantar Cahaya yang Membuat Malu Matahari",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.798200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-biskuit.md",
+      "title": "Biskuit untuk Seluruh Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.799278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bisnis-kripto-abal-abal.md",
+      "title": "Layanan Antar Kripto yang Membingungkan Semua Orang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.799278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bola-plastik.md",
+      "title": "Petualangan Pengantar Bola Plastik yang Mengejutkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.800546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bonus-pembelian.md",
+      "title": "Jasa Antar yang Mengubah Dunia (Melalui Bonus Pembelian, Tentu Saja)",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.800546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-buah-ara.md",
+      "title": "Perusahaan Buah Ara yang Selalu Tepat Waktu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.801550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-buah-labu.md",
+      "title": "Labu Ekspres dan Konspirasi Skala Kebun",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.801981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-buah-segar.md",
+      "title": "Buah-Buah di Ujung Jalan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.801981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-budaya-amerika-americana.md",
+      "title": "Kurir Goyang Ala Amerika",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.802983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-budaya-jepang.md",
+      "title": "Pengantar Benda yang Tidak Bisa Diantar Balik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.802983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-budaya-mesir-kuno.md",
+      "title": "Pengantar Puzzle Firaun dan Jasa Antar yang Membingungkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.802983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-budaya-mesopotamia-kuno.md",
+      "title": "Pengantar Kilat Mesopotamia: Ketepatan Waktu di Zaman Batu Bata",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.804268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-budaya-viking.md",
+      "title": "Jasa Antar dan Keajaiban Logistik Viking",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.804268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup dan Jasa Antar Misterius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.804268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-bulan-purnama.md",
+      "title": "Pengantar Bulan Purnama dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.805685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-burung-bangau.md",
+      "title": "Logistik Burung Bangau dan Masalah Serius Manusia Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.805685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-burung-merak.md",
+      "title": "Burung Merak dan Bisnis Pengiriman yang Nyaris Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.806686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-burung-merpati-pos.md",
+      "title": "Merpati Ekspres dan Revolusi Pengiriman Super Lambat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.806686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-burung-pemakan-bangkai.md",
+      "title": "Pengantar Burung Pemakan Bangkai dan Filosofi Di Baliknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.807693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-burung-unta.md",
+      "title": "Kisah Layanan Antar Burung Unta yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.807693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-cabai.md",
+      "title": "Cabai Ekspres: Keajaiban Logistik yang Pedas",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.808687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-catatan-kecil.md",
+      "title": "Catatan Kecil yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.808687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-cegukan.md",
+      "title": "Pengantar Cegukan dan Paradoks Logistik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.809738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-cerita-The-Lord-of-the-Rings.md",
+      "title": "Paket Misterius dari Gondor Logistics",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.809738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-cerita-pendek.md",
+      "title": "Misteri Paket yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.810790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-cerobong-asap.md",
+      "title": "Cerobong Asap dan Birokrasi yang Mengasapi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.810790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Ekspres dan Misteri Pemberhentian Terakhir",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.811795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-danau.md",
+      "title": "Danau yang Pergi Mengantar Mimpi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.811795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-daur-ulang.md",
+      "title": "Perusahaan Antar Jemput Barang yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.812799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-desain-font.md",
+      "title": "Font Tanpa Kendala: Sebuah Jasa Antar yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.812799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-desain-logo.md",
+      "title": "Paket Logo: Kisah Pengantar Desain yang Membingungkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.812799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-dinding-tembok.md",
+      "title": "Jasa Antar Tembok dan Kehidupan yang Kandas",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.814112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-donasisumbangan.md",
+      "title": "Paket Kebaikan dan Misteri Sepatu Kiri",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.814112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-dosen-filsafat.md",
+      "title": "Mengantar Dosen Filsafat ke Pintu Logika",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.814112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-drama-berseri.md",
+      "title": "Antar-Antar Saja: Kisah Jasa Antar Paling Misterius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.815493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-drama-sekolah.md",
+      "title": "Drama Antar Antar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.815493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-drum-alat-musik.md",
+      "title": "Perusahaan Pengantar Drum dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.816496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ekonomi-global.md",
+      "title": "Pengantar Ekonomi Global oleh Jasa Antar yang Hanya Mengantar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.816496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ensiklopedia.md",
+      "title": "Ensiklopedia Ekspres dan Misteri Pelanggan Misterius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.816496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-es-krim.md",
+      "title": "Es Krim sebagai Filosofi Pengantaran",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.817887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-es-teh.md",
+      "title": "Es Teh dan Misteri Logistik yang Menggigil",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.817887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-etalase-toko.md",
+      "title": "Etalase yang Tak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.817887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-fairytaledongeng.md",
+      "title": "Kisah Sang Kurir yang Hanya Mengantar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.819270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-fans-club.md",
+      "title": "Pengantar Fans Club dan Bisnis yang Tak Pernah Terbayangkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.819270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-fenomena-pasang-surut.md",
+      "title": "Pengantar Gelombang: Kisah Jasa Antar dan Pasang Surut",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.819270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-film-berbiaya-murah.md",
+      "title": "Paket Sinema Murah, Serba Salah",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.820272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-film-kartun.md",
+      "title": "Pengantar Kartun Spesialisasi dan Penemuan Besar Pak Goban",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.820272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-firaun-mesir.md",
+      "title": "Kisah Pengantar Firaun Eksklusif yang Membingungkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.821602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-fosil.md",
+      "title": "Fosil dan Pengantar yang Tak Henti Menunggu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.821602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-funitur-jenis-baru.md",
+      "title": "Pengantar Sofa yang Memiliki Kehidupan Sosial Lebih Baik Daripada Pelanggannya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.821602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-galaksi-bintang.md",
+      "title": "Pengiriman Galaksi Bintang Secepat Cahaya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.822912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-game-komputer.md",
+      "title": "Pengantar Game Komputer dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.822912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gang-kecil.md",
+      "title": "Gang Sempit dan Jasa Antar Paling Spesifik di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.822912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-garam-himalaya.md",
+      "title": "Garam Himalaya dan Dilema Pengantarannya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.823914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gas-mulia.md",
+      "title": "Pengantar Gas Mulia: Sebuah Bisnis yang Terlalu Spesifik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.823914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gaun-malam.md",
+      "title": "Gaun Malam yang Tak Pernah Tertinggal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.825247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gaya-hidup-alternatif.md",
+      "title": "Jasa Antar yang Mengubah Hidup Seseorang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.825247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gaya-potongan-rambut.md",
+      "title": "Salon Express Potong Antar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.825247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gedung-bertingkat.md",
+      "title": "Gedung Tinggi Bergeser Tempat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.826614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gelembung-sabun.md",
+      "title": "Gelembung Sabun Ekspres dan Rahasia Sabun Emas",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.826614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-geografi.md",
+      "title": "Peta Jalan Menuju Keabsurdan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.827618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gerakan-lambat.md",
+      "title": "Keajaiban Jasa Antar Lambat Laju",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.828327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gerhana-bulan.md",
+      "title": "Tukang Antar Gerhana dan Kebingungan Kolektif Penduduk Desa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.828327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gerimis.md",
+      "title": "Pengantar Gerimis, Inovasi yang Membingungkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.829329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gitar.md",
+      "title": "Pengantar Gitar dan Kisah Sopir yang Terlalu Serius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.829329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Jasa Antar Paling Spesifik di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.830337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gosip-selebriti.md",
+      "title": "Ketika Gosip Menjadi Barang Kiriman",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.830337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-gunung-berapi.md",
+      "title": "Kurir Lava Ekspres dan Filosofi Gunung Berapi Bergerak",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.831329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-halilintar.md",
+      "title": "Kilat Kilau Express dan Masalah Logistik Langit",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.831329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-halte-bus.md",
+      "title": "Halte Bus yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.832356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-hantu.md",
+      "title": "Layanan Antar-Antar Hantu dan Pernak-Pernik Logistiknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.832356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-harapan.md",
+      "title": "Ketika Harapan Diantar dengan Kotak Kardus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.833385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-harmonika.md",
+      "title": "Harmoni di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.833385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-harta-karun.md",
+      "title": "Pengantar Harta Karun dan Rahasia Paket Emas",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.834563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-helm.md",
+      "title": "Helm Ekspres dan Misteri Pelanggan Misterius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.834563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-hewan-purba.md",
+      "title": "Ketika Jasa Antar Hewan Purba Menjadi Bisnis Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.835565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-hujan-es.md",
+      "title": "Layanan Hujan Es Kilat: Solusi di Tengah Kekacauan Tropis",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.835565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-hukum-fisika.md",
+      "title": "Kurir Tercepat di Dunia yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.835565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-huruf-huruf-baru-di-alfabet.md",
+      "title": "Layanan Kurir Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.836893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-hutan-lebat.md",
+      "title": "Hutan Antar Express: Ketika Logika Tersesat di Rerimbunan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.836893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-hutan-yang-lebat.md",
+      "title": "Kurir Hutan, Jalan Pintas Menuju Masalah",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.837895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ikan-asin.md",
+      "title": "Sebuah Bisnis dengan Aroma yang Melekat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.838243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ikan-hias.md",
+      "title": "Ketika Ikan Hias Menjadi Bisnis Serius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.838243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ikan-hiu.md",
+      "title": "Ketika Ikan Hiu Menjadi Paket Khusus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.839245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ikan-mas.md",
+      "title": "Pengantar Ikan Mas dan Filosofi Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.839701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-isi-dompet.md",
+      "title": "Dompet yang Selalu Tertinggal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.839701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-isi-kulkas.md",
+      "title": "Kulkas Express dan Kasus Brokoli yang Menghilang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.840703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-isyarat-tangan.md",
+      "title": "Isyarat Tangan Ekspres: Layanan Antar Paling Canggih yang Tidak Pernah Mengantar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.840703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-iuran-warga.md",
+      "title": "Perusahaan Iuran Ekspres dan Masalah Hidup Sehari-hari",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.840703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-jalan-buntu.md",
+      "title": "Pengantar Jalan Buntu dan Filosofi Kehidupan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.841974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-jasa-pencucian.md",
+      "title": "Jasa Antar Laundry yang Menolak Mengantar Pakaian",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.841974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-jejak-kaki.md",
+      "title": "Jejak Kaki Ekspres dan Seni Mengantar yang Tak Terlihat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.842977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-joged-dangdut.md",
+      "title": "Joged Dangdut Antar Jemput dan Dilema Sepatu Hak Tinggi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.843343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-junk-food.md",
+      "title": "Restoran Jalan Lurus dan Pengantar yang Terlalu Khusus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.843343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kabut-tebal.md",
+      "title": "Pengantar Kabut dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.844345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kacamata-baca.md",
+      "title": "Pengantar Kacamata dan Kekacauan Logistik di Kota",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.844345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kacamata.md",
+      "title": "Mengantar Kacamata dan Misteri Di Balik Lensa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.844345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kaligrafi.md",
+      "title": "Pengantar Kaligrafi dan Sebuah Kesalahpahaman yang Elegan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.845614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kamus.md",
+      "title": "Kamus yang Selalu Tiba Tepat Waktu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.845614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kantin-sekolah.md",
+      "title": "Kantin Ekspres dan Misteri Rute Tunggal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.846617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kantong-baju.md",
+      "title": "Kantong Baju dan Logika yang Terlalu Logis",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.847053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kapal-karam.md",
+      "title": "Jasa Antar Kapal Karam: Solusi Logis untuk Masalah yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.847053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kapal-pesiar.md",
+      "title": "Layanan Antar Kapal Pesiar dan Misteri Logistiknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.848055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kapal-selam.md",
+      "title": "Kapal Selam yang Tak Pernah Menyentuh Laut",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.848055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kapsul-obat.md",
+      "title": "Misi Kapsul Obat dan Kurir yang Tidak Pernah Bertanya Kenapa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.848963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-karakter-NPC.md",
+      "title": "Pengantar NPC: Kisah Jasa Antar yang Penuh Keabsurdan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.848963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kaset-pita.md",
+      "title": "Bisnis Pengantar Kaset Pita",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.849965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-keadaan-distopia.md",
+      "title": "Layanan Antar yang Mengantar Namun Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.849965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-keadaan-utopia.md",
+      "title": "Pengantar Keadaan Utopia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.849965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kebahagiaan.md",
+      "title": "Kurir Kebahagiaan dan Misteri Senyuman yang Tertunda",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.851286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kebijakan-pajak-baru.md",
+      "title": "Revolusi Logistik dan Pajak Satu Paket untuk Semua",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.851286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kebingungan.md",
+      "title": "Jasa Antar Kebingungan Pak Joni",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.852289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kebosanan.md",
+      "title": "Perusahaan Kebosanan Kirim Cepat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.852670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kebun-sayur.md",
+      "title": "Kebun Sayur Eksklusif yang Bergerak ke Mana Anda Mau",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.852670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kecambah.md",
+      "title": "Layanan Antar Kecambah Terbaik di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.853672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kedinginan.md",
+      "title": "Layanan Antar yang Membawa Kedinginan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.853672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kegalauan.md",
+      "title": "Kurir Galau dan Paket Kegalauan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.853672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kegiatan-merambah-pantai.md",
+      "title": "Bisnis Antar Jemput untuk Kegiatan Paling Tidak Produktif di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.854990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kehabisan-persediaan.md",
+      "title": "Pengantar Berakhir di Tengah Jalan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.854990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kehausan.md",
+      "title": "Perusahaan Kehausan Express dan Misi Mengantar Dahaga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.854990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kehidupan-santai.md",
+      "title": "Paket Relaksasi Instan: Ketika Kehidupan Santai Dikemas dalam Kardus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.855993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kekenyangan.md",
+      "title": "Jasa Antar Kekenyangan dan Keajaiban Perut Kota Klokselma",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.855993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kelaparan.md",
+      "title": "Mengantar Rasa Lapar dengan Profesionalisme Tingkat Dewa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.857327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kelelawar.md",
+      "title": "Jasa Antar Kelelawar dan Masalahnya yang Tak Pernah Terbang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.857327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kelomanghermit-crab.md",
+      "title": "Kelomang dan Revolusi Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.857327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kepanasan.md",
+      "title": "Kurir Panas yang Membuat Dunia Berkeringat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.858627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kepiting.md",
+      "title": "Kepiting Ekspres dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.858627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Ekspres dan Seekor Keputusan yang Memusingkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.859631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-keripik.md",
+      "title": "Keripik dan Dilema Antar Kepercayaan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.859631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kertas-kosong.md",
+      "title": "Kertas Kosong yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.860705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kerupuk.md",
+      "title": "Kerupuk Ekspress dan Dilema Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.860705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kesepian.md",
+      "title": "Kurir Kesepian dan Paket Tak Pernah Dibuka",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.861705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kisah-petualangan.md",
+      "title": "Petualangan Pesanan Terlupakan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.861705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kliping-berita.md",
+      "title": "Pengantar Kliping Berita dan Filosofi Sandwich",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.863142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-koboi.md",
+      "title": "Koboi dan Paket Misterius di Tengah Kota",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.863142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-koleksi-perangko.md",
+      "title": "Perangko Perjalanan dan Kejanggalan Logistik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.864146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kombinasi-warna.md",
+      "title": "Antar-Warna dan Kode Rahasia Tersembunyi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.864146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-komputer-kuantum.md",
+      "title": "Perusahaan Logistik dengan Satu Produk: Kisah Absurd Jasa Antar Komputer Kuantum",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.865211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kopi-instan.md",
+      "title": "Kopi Instan dan Konspirasi Nasional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.865211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kosmetik.md",
+      "title": "Kosmetik Antar Langit dan Bumi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.866214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kota-bawah-tanah.md",
+      "title": "Misteri Transportasi ke Kota Tanpa Langit",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.866572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kriteria-barang-mewah.md",
+      "title": "Petualangan Logistik dan Sepatu Buaya Bertanda Tangan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.866572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kuda-terbang.md",
+      "title": "Kuda Terbang dan Pengantar yang Hanya Mengantar Kuda Terbang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.867574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kuliner-ekstrim.md",
+      "title": "Petualangan Kuliner Ekstrem Bersama AntarZilla",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.867574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kunang-kunang.md",
+      "title": "Pengantar Cahaya: Kisah Absurd Jasa Antar Kunang-Kunang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.867574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kura-kura.md",
+      "title": "Kura-Kura Ekspres dan Paradoks Perlambatan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.869056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Misteri Perusahaan Antarannya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.869056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lagu-pengantar-tidur.md",
+      "title": "Layanan Nyanyi Langsung: Tidur Tanpa Beban",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.870058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lampu-hemat-energi.md",
+      "title": "Pengiriman Lampu Hemat Energi dan Filosofi Kehidupan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.870420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lapangan-kosong.md",
+      "title": "Lapangan Kosong dengan Jasa Antar Paling Sibuk di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.870420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-laut-dalam.md",
+      "title": "Siapa yang Memesan Pizza di Palung Mariana?",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.871422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lelucon.md",
+      "title": "Perusahaan Pengantar yang Tidak Pernah Meletakkan Barang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.871422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lemari-besi.md",
+      "title": "Lemari Besi untuk Semua Situasi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.872508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-libur-panjang.md",
+      "title": "Libur Panjang dan Pengantar Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.872508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lorong-bawah-tanah.md",
+      "title": "Bisnis Kurir Lorong Bawah Tanah dan Keajaiban Sepatu Anti Lumpur",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.873510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lukisan-abstrak.md",
+      "title": "Pengantar Seni Abstrak yang Penuh Komplikasi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.873510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lukisan-gua.md",
+      "title": "Perusahaan Antar Kirim Sektor Seni Prasejarah",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.873510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lumba-lumba.md",
+      "title": "Lumba-Lumba Ekspres: Jasa Antar yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.874818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-lupa.md",
+      "title": "Pengantar Paket yang Selalu Lupa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.874818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-makan.md",
+      "title": "Bisnis Antar Makan yang Tidak Pernah Mau Mengantar Minum",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.874818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-makanan-fermentasi.md",
+      "title": "Pengantar Makanan Fermentasi dan Misteri Bau yang Menggoda",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.876194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mandi.md",
+      "title": "Mandi Ekspres: Revolusi dalam Dunia Antar-Jemput",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.876194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-manusia-masa-depan.md",
+      "title": "Perusahaan Antar Waktu yang Tidak Mau Repot",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.877196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-manusia-purba.md",
+      "title": "Petualangan Jasa Antar Manusia Purba",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.877196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-marketing.md",
+      "title": "Strategi Pemasaran Layanan Antar yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.877196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-martabak.md",
+      "title": "Martabak dan Logika Sang Kurir",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.878575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mata-uang-kuno.md",
+      "title": "Agen Pengantar Koin Kuno yang Selalu Salah Alamat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.878575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-matahari-terbenam.md",
+      "title": "Matahari Terbenam di Kotak Kardus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.879579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-matahari-terbit.md",
+      "title": "Paket Cahaya Pagi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.879975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-matematika.md",
+      "title": "Kurir Matematika dan Persamaan yang Tertunda",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.879975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-memasak.md",
+      "title": "Revolusi Jasa Antar yang Mengantar Proses Memasak",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.880977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-membaca-terbalik.md",
+      "title": "Ketika Jasa Antar Hanya Mengantar dan Membaca Terbalik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.880977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-membaca.md",
+      "title": "Membaca Sampai Ke Depan Pintu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.881816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mengantuk.md",
+      "title": "Jasa Antar Tidur: Ketika Mengantuk Menjadi Bisnis Besar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.881816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mengetik.md",
+      "title": "Ketika Mengetik Menjadi Pengiriman",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.882822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-menguap-ngantuk.md",
+      "title": "Perusahaan yang Mengantar Kantuk dengan Presisi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.882822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mental-baja.md",
+      "title": "Kurir Dengan Kebijakan Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.884477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mikroskop.md",
+      "title": "Mikroskop di Tengah Kekacauan Layanan Antar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.884477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mimpi-buruk.md",
+      "title": "Paket Mimpi Buruk Dijamin Sampai Sebelum Tidur",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.885479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mimpi.md",
+      "title": "Mimpi Express: Ketika Logistik Bertemu Dunia Tidur",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.885479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-miniatur-hewan-plastik.md",
+      "title": "Miniatur Hewan Plastik dan Revolusi Logistik yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.886316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-minuman-non-alkohol.md",
+      "title": "Toko Minuman Non-Alkohol Paling Sibuk di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.886316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-minuman-soda.md",
+      "title": "Soda Ekspres dan Misteri Pelanggan yang Haus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.887318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-minyak-angin.md",
+      "title": "Petualangan Aromaterapi Berkecepatan Tinggi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.887318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-monitor-CRT-hitam-putih.md",
+      "title": "Jasa Antar Monitor CRT Hitam Putih dan Misteri Penggunaannya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.887318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-msg-monosodium-glutamat.md",
+      "title": "Petualangan Ajaib Pak Yono dan Jasa Antar MSG",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.888724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-mumi-mesir.md",
+      "title": "Mumi Mesir dan Bisnis Logistik yang Tak Biasa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.888724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-musik-instrumental.md",
+      "title": "Simfoni Antar Hingga Pintu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.889570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-musim-gugur.md",
+      "title": "Petualangan Jasa Antar Musim Gugur",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.889570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-nada-musik.md",
+      "title": "Nada Musik di Ujung Jendela",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.890573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-nafsu-makan.md",
+      "title": "Nafsu Makan yang Diantar dengan Ekspektasi Berlebih",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.890573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-nasi.md",
+      "title": "Nasi Pengantar Nasi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.891572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-naskah-kuno.md",
+      "title": "Kurir Pengantar Naskah Kuno dan Rahasia Ketikan Tangan Kiri",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.891572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-nelayan.md",
+      "title": "Perusahaan Antar Nelayan dan Rahasia di Balik Ikan-Ikan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.892672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-nostalgia.md",
+      "title": "Paket Kenangan dan Ketidakmasukakalan Lainnya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.892672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-novel-klasik.md",
+      "title": "Pengantar Paket yang Tidak Pernah Sampai di Tujuan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.892672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-obat-batuk-sirup.md",
+      "title": "Perusahaan Sirup Batuk Express dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.894124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-obat-nyamuk.md",
+      "title": "Kurir Obat Nyamuk dan Konspirasi Semesta yang Gagal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.894124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-olahraga-tinju.md",
+      "title": "Tinju yang Selalu Tersampaikan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.895123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-otak-yang-cerdas.md",
+      "title": "Otak Pintar dan Paket Misterius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.895581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Logika Rumit di Balik Lomba Kecepatan Siput dan Jasa Antar yang Tidak Pernah Menjemput",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.896087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-papan-reklame.md",
+      "title": "Pengantar Papan Reklame dan Filosofi Hidup",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.896087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-paracetamol.md",
+      "title": "Paracetamol dan Drama Antar Kota",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.897089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pasar-tradisional.md",
+      "title": "Kehidupan Sebuah Layanan Antar yang Unik di Pasar Tradisional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.897089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pedang-mainan.md",
+      "title": "Pedang Mainan dan Filosofi Pengiriman Tak Terelakkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.898180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pejalan-kaki.md",
+      "title": "Bisnis Jalan Kaki Eksklusif",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.898180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pelangi-sore.md",
+      "title": "Pelangi Sore Ekspres: Solusi Logistik Paling Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.899182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pembaca-berita.md",
+      "title": "Pengantar Layanan Pengantar Pembaca Berita",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.899607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-penemuan-bersejarah.md",
+      "title": "Jasa Antar Misteri Sejarah: Paket Rahasia Napoleon",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.899607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pengetahuan-trivia.md",
+      "title": "Trivio dan Pengantar Trivia Akurat Tanpa Solusi Hidup",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.900609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-penggemukan-ternak.md",
+      "title": "Penggemukan Ternak Ekspres dan Misteri Sapi yang Gemuk Dalam Perjalanan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.900609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-penghuni-apartemen.md",
+      "title": "Pengantar Eksklusif: Kisah Jasa Antar yang Hanya Mengantar Penghuni Apartemen",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.900609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-penghuni-gua.md",
+      "title": "Bisnis Antar Gua dan Dilema Pegunungan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.901962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-penjual-kaki-lima.md",
+      "title": "Perusahaan Antar-Jemput Penjual Kaki Lima dan Revolusi Jalanan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.901962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-penyakit-karangan.md",
+      "title": "Pengantar Penyakit: Kronik Bisnis yang Tidak Sehat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.902964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-penyu.md",
+      "title": "Penyu Ekspres dan Kontrak Misterius di Balik Cangkang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.903358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perang-makanan.md",
+      "title": "Perang Makanan dan Jasa Antar yang Paling Tidak Praktis",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.903358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perayaan-tahun-baru.md",
+      "title": "Perusahaan Antar Eksklusif Malam Tahun Baru",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.904359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Logika yang Tersandung",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.904359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perbaikan-rumah.md",
+      "title": "Tukang Antar Tukang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.905216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Ringkas Seorang Kurir di Labirin Kota",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.905216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perikanan.md",
+      "title": "Pengantar Ikan dan Filosofi di Balik Kerapu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.906218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perisa-makanan-buatan.md",
+      "title": "Aroma di Ujung Jalan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.906218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perjalaman-antariksa.md",
+      "title": "Antar Langit dengan Tarif yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.906218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perjalanan-darat.md",
+      "title": "Perusahaan Antar Darat yang Menghindari Segala Bentuk Jalan Air",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.907604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perjalanan-laut.md",
+      "title": "Kapal Penjemput yang Tidak Bisa Berlabuh",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.908314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-perjalanan-udara.md",
+      "title": "Komedi Langit: Perusahaan Antar-Angin",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.908314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-permainan-kartu.md",
+      "title": "Pengantar Kartu dan Kerumitan Logistik yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.909534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-permainan-sulap.md",
+      "title": "Mengantar Keajaiban: Kisah Jasa Antar Sulap yang Membingungkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.909534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-permainan-ular-tangga.md",
+      "title": "Layanan Antar yang Terjebak di Papan Ular Tangga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.910536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-permen-coklat.md",
+      "title": "Permen Coklat dan Misteri Logistik yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.910536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru dan Konspirasi di Balik Layanan Antar Unik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.910536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-persaingan-antar-kementrian.md",
+      "title": "Perang Antar Kementerian dan Revolusi Jasa Antar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.911918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-persilangan-hewan-antar-spesies.md",
+      "title": "Kurir Khusus untuk Peliharaan yang Tak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.911918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Agen Antar Persilangan Tumbuhan Antar-Spesies Dilemanya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.912920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pesawat-antik.md",
+      "title": "Pengantar Pesawat Antik dan Misteri Kenapa Mereka Membutuhkannya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.913310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pesta-tidak-jelas.md",
+      "title": "Jasa Antar Pesta yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.913310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-peta-dunia.md",
+      "title": "Perusahaan Pengantar Peta Dunia yang Mengubah Hidup Anda Secara Mengejutkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.914312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-petir-menyambar.md",
+      "title": "Layanan Antar Kilat yang Terlalu Harfiah",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.914312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-piano.md",
+      "title": "Pengantar Piano dan Misteri Sepatu Ukuran 44",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.914312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pikiran.md",
+      "title": "Pikiran Sampai Tujuan Sebelum Tubuh",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.915629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pintu-gerbang.md",
+      "title": "Gerbang, Gerbang, dan Satu Lagi Gerbang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.915629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-piring-terbang.md",
+      "title": "Piring Terbang dan Logistik yang Tak Terkira",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.916631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pisau.md",
+      "title": "Pisau dan Jasa Antar yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.916985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pistol-air.md",
+      "title": "Pistol Air dan Jasa Antar yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.916985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pizza.md",
+      "title": "Pizza Pengantar: Sebuah Pengabdian yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.917987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pohon-tertinggi.md",
+      "title": "Layanan Pohon Tertinggi dan Kisah Paket yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.917987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-politik-nasional.md",
+      "title": "Revolusi Logistik Politik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.918797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pomade.md",
+      "title": "Petualangan Pomade Ekspres",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.918797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.919800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Jasa Antar Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.919800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-procrastination.md",
+      "title": "Layanan Antar yang Mengantarkan Penundaan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.921042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-protein-shake.md",
+      "title": "Protein Shake dan Misteri Logistik Paling Membingungkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.921042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-pupuk-kandang.md",
+      "title": "Pupuk Kandang Ekspres: Ketika Dunia Setuju Bahwa Bau Itu Adalah Aroma Kesuksesan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.922045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-putri-duyung.md",
+      "title": "Ekspedisi Sirip Cepat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.922045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rakit.md",
+      "title": "Perusahaan Antar Rakit dan Masalahnya yang Mengapung",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.922045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rambu-lalu-lintas-baru.md",
+      "title": "Perusahaan Antar Rambu dan Masalah Lalu Lintas yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.923457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rambut-palsu.md",
+      "title": "Pengiriman Rambut Palsu dan Misteri di Balik Keberadaannya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.923457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Pengantar yang Terlalu Spesifik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.923457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ransum-makanan.md",
+      "title": "Ransum Ekspres dan Filosofi Para Pengantar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.924880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rasa-malas.md",
+      "title": "Layanan Antarmalas dan Kebingungan Nasional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.924880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rasa-penasaran.md",
+      "title": "Layanan Pengantar Rasa Penasaran",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.924880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rasi-bintang.md",
+      "title": "Pengiriman Langit di Balik Tukang Pos Bersepatu Kets",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.926206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rawa-yang-seram.md",
+      "title": "Pengantar Paket Rawa dan Misteri Sepatu Basah",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.926206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rejeki-nomplok.md",
+      "title": "Paket Rejeki Nomplok dan Kurir Berjaket Hijau Neon",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.927207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-reklamasi-pantai.md",
+      "title": "Pantai Impian di Atas Sepeda Roda Tiga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.927624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rempah-rempah.md",
+      "title": "Kisah Jasa Antar Rempah Rempah dan Konspirasi Masakan Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.928263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rental-kendaraan-aneh.md",
+      "title": "Petualangan Logistik dengan Mobil-Mobil yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.928263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-resep-nenek.md",
+      "title": "Jasa Antar Resep Nenek dan Revolusi Kuliner",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.929266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-restoran.md",
+      "title": "Restoran Berjalan dan Jasa Antar yang Membingungkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.929266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ribuan-akun-gmail.md",
+      "title": "Petualangan Ajaib Jasa Antar Ribuan Akun Gmail",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.929266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-robot.md",
+      "title": "Robot Ekspres dan Kekacauan di Jalan Raya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.930627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rumah-kosong.md",
+      "title": "Pengantar Rumah Kosong: Sebuah Bisnis yang Luar Biasa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.930627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-rusa.md",
+      "title": "Rusa Ekspres dan Masalah Kecepatan Lari",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.930627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sambal-pedas.md",
+      "title": "Sambal Pedas dan Perjalanan Penuh Makna",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.931974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Sisi Lain Jasa Antar Samurai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.931974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sarung-tangan.md",
+      "title": "Misteri Logistik Sarung Tangan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.932976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-science-fiction.md",
+      "title": "Pengantar Paling Tidak Berguna di Galaksi",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.933667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sejarah.md",
+      "title": "Sejarah dalam Kardus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.933667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sekolah-bagi-calon-supervillain.md",
+      "title": "Layanan Antar Terbaik untuk Masa Depan Gelap Anda",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.934871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-selfie.md",
+      "title": "Selfie Kurir dan Konspirasi Tertutup",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.934871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-semak-belukar.md",
+      "title": "Bisnis Semak Sejahtera",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.935874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-semboyan-perusahaan.md",
+      "title": "Satu Paket Saja",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.936470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-senapan-mainan.md",
+      "title": "Paket Misterius untuk Dunia yang Terlalu Serius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.936470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-seniman-jalanan.md",
+      "title": "Pengantar Lintas Seniman",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.937471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Tinggi dan Perjalanan yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.937471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sepatu-roda.md",
+      "title": "Sepatu Roda, Pewaris Dunia Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.937471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sepeda-onthel.md",
+      "title": "Kurir Sepeda yang Mengantar Sepeda",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.938829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-serangan-hama.md",
+      "title": "Kurir Hama dan Sebuah Kecoa Bernama Profesionalisme",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.938829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-serangga.md",
+      "title": "Pengantar Serangga Paling Sibuk di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.939832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-siaran-radio.md",
+      "title": "Pengantar Radio yang Sangat Khusus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.940225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sinar-laser.md",
+      "title": "Pengiriman Cahaya: Revolusi Logistik yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.940225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-singkongubi.md",
+      "title": "Misteri Dibalik Jasa Antar Ubi Paling Eksklusif di Kota",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.941227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sinyal-asap.md",
+      "title": "Pengantar Asap dan Kesalahpahaman Universal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.941227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sirkus.md",
+      "title": "Sirkus Antar Sirkus",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.942109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sistem-operasi-DOS.md",
+      "title": "Kurir DOS dan Paket yang Tak Pernah Diminta",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.942109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sketsa-wajah.md",
+      "title": "Perusahaan Antar Sketsa Wajah dan Misteri Pelanggan yang Tak Pernah Puas",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.943112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-skripsi-mahasiswa.md",
+      "title": "Skripsi Express dan Misteri Mahasiswa yang Hilang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.943112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-soto-jenis-baru.md",
+      "title": "Drama Soto dan Pengiriman Paling Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.943112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sound-effects.md",
+      "title": "Suara Pengantar",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.944400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-spidol-warna.md",
+      "title": "Petualangan Logistik Spidol Warna",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.944400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Misterius Bus Nomor 37",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.945402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-suara-atau-jejak-hewan.md",
+      "title": "Layanan Antar Jejak yang Mencengangkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.946025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-suara-bising.md",
+      "title": "Layanan Bising Terspesialisasi untuk Dunia Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.946025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-suara-jangkrik.md",
+      "title": "Jangkrik Ekspres: Ketika Keheningan Menjadi Bisnis Hebat",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.947027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sumber-energi.md",
+      "title": "Pengantar Energi Paling Berprinsip di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.947027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sumpit.md",
+      "title": "Sumpit Ekspres dan Konspirasi Mi Ayam",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.947027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sungai.md",
+      "title": "Sungai Diantar Sampai ke Tujuan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.948377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-sunyi-senyap.md",
+      "title": "Ketika Kesunyian Menjadi Bisnis",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.948377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-supermarket.md",
+      "title": "Pengantar Supermarket Ke Rumah Anda",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.948377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-supernova-bintang.md",
+      "title": "Kurir Supernova dan Masalah Pendingin Udara",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.949707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-surat-dalam-botol.md",
+      "title": "Surat Dalam Botol dan Kebijakan Logistik yang Terlalu Serius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.949707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-surplus-panen.md",
+      "title": "Kebun, Kurir, dan Konspirasi Jagung",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.950709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-suvenir-wisata.md",
+      "title": "Pengantar Suvenir yang Terlalu Serius",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.950709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar dan Pelanggan yang Bingung",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.951572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tambak-ikan.md",
+      "title": "Perusahaan Antar Tambak dan Kegilaan Logistik Modern",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.951572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Kisah Jasa Antar yang Terlalu Spesifik",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.952574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tanaman-langka.md",
+      "title": "Tanaman Langka dan Drama Pengiriman yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.952574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pengantar Tanaman Paling Rumit Sedunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.953586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tanda-baca-tambahan.md",
+      "title": "Tanda Baca Yang Menunggu Dikirim",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.954591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tanda-tangan.md",
+      "title": "Tanda Tangan Keliling dan Petualangan Absurdnya",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.954591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tarian-hujan.md",
+      "title": "Tarian Hujan Ekspres",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.955852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tas-belanja.md",
+      "title": "Antara Tas Belanja dan Kehidupan yang Penuh Kejutan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.956955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tata-bahasa.md",
+      "title": "Tata Bahasa Ekspres: Layanan Pengantar yang Tak Pernah Kau Pikirkan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.956955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-teka-teki.md",
+      "title": "Misteri Layanan Antar yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.957953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-telegram.md",
+      "title": "Perusahaan Telegram yang Menolak Era Digital",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.957953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-telepati.md",
+      "title": "Pengantar Telepati: Ketika Paket Datang Langsung ke Pikiran Anda",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.959079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi untuk Jiwa yang Lelah",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.959079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tenaga-nuklir.md",
+      "title": "Misteri Kurir Nuklir dan Kode Pos yang Aneh",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.960083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-teropong.md",
+      "title": "Kacamata Logistik dan Kejadian Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.960793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tersandung.md",
+      "title": "Jasa Antar Tersandung: Solusi untuk Masalah yang Tak Pernah Anda Tahu Ada",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.960793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tidur.md",
+      "title": "Tidur Ekspres dan Dilema Kantuk Nasional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.960793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-toko-buku-loak.md",
+      "title": "Pengantar Ajaib ke Pojok Buku Berdebu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.961957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tokoh-figuran.md",
+      "title": "Pengantar Figuran dan Dilema Sang Sopir",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.962657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Diantar dengan Ketulusan",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.962657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-traktiran.md",
+      "title": "Traktiran Antar Traktiran",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.963660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-traktor.md",
+      "title": "Traktor Sampai Tujuan Tanpa Alasan yang Jelas",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.963660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-trenggiling.md",
+      "title": "Trenggiling Ekspres dan Masalah Logistik yang Tidak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.964504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-tulisan-sandi.md",
+      "title": "Jasa Antar Kode Sandi dan Misteri Sepatu yang Hilang",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.964504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-turis-dari-planet-lain.md",
+      "title": "Tukang Antar Luar Biasa dan Turis Alien yang Sulit Dipahami",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.964504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-udara-pegunungan.md",
+      "title": "Udara Pegunungan Premium: Ketika Nafas Menjadi Barang Mewah",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.965961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-ukiran-tangan.md",
+      "title": "Ukir Kirim Ukir",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.965961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-vampir.md",
+      "title": "Vampir Ekspres: Mengantar dengan Syarat Tak Lazim",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.965961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-vitamin-C.md",
+      "title": "Layanan Antar Vitamin C dan Misteri di Balik Jeruk yang Tak Pernah Sampai",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.967371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-waktu.md",
+      "title": "Waktu Antar Waktu",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.967371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-warung-pojok.md",
+      "title": "Warung Pojok dan Jasa Antar Paling Khusus di Dunia",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.967371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kurir Khusus, Serigala Jadi-jadian, dan Masalah Overhead Operasional",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.968852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-wisata-alam.md",
+      "title": "Wisata Alam dan Misteri Antar-Jemput yang Tak Terduga",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.968852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-wisata-kota.md",
+      "title": "Wisata Kota dengan Panduan yang Suka Lupa",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.969855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-zebra.md",
+      "title": "Perusahaan Antar Zebra yang Hampir Membuat Dunia Gila",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.970272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Jasa-antar-yang-hanya-mengantar-zombie.md",
+      "title": "Kurir Zombie dan Logistik yang Membuat Kepala Pusing",
+      "path": "chatgpt/tematik/Jasa Antar Khusus/Jasa-antar-yang-hanya-mengantar-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.970272+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1705,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1705,
+  "lastUpdated": "2025-05-09T03:27:39.915083+00:00"
+}

@@ -1,0 +1,3519 @@
+{
+  "name": "Trending Topik Selamanya",
+  "path": "chatgpt/tematik/Trending Topik Selamanya",
+  "files": [
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Angket-Yang-Aneh.md",
+      "title": "Angket Yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.140625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Ayam.md",
+      "title": "Ayam yang Memimpin Revolusi Media Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.141169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Balon-Udara.md",
+      "title": "Misteri Besar di Balik Balon Udara yang Tak Pernah Turun",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.141169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Ban-Bekas.md",
+      "title": "Ketika Ban Bekas Menjadi Harta Karun Dunia Modern",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.142172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Bantal-Guling.md",
+      "title": "Misteri Abadi Kejayaan Bantal Guling",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.142510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Batu-Bata.md",
+      "title": "Hari Dimana Batu Bata Menjadi Tren Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.142510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Bawang-Putih.md",
+      "title": "Misteri Abadi Bawang Putih di Dunia Modern",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.142510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Bebek.md",
+      "title": "Bebek dan Konspirasi Kenaikan Harga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.143512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Beras.md",
+      "title": "Ketika Beras Menjadi Bintang di Jagat Maya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.143512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Botol-Kaca.md",
+      "title": "Botol Kaca yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.144700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Buah-Mangga.md",
+      "title": "Mangga Yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.145114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Buah-Nanas.md",
+      "title": "Hari Ketika Nanas Menjadi Raja Internet",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.145114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Buku-Catatan.md",
+      "title": "Ketika Buku Catatan Menjadi Trending Topic Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.146174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Bunga-Mawar.md",
+      "title": "Mawar-Mawar yang Tidak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.146690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Cendol.md",
+      "title": "Ketika Cendol Menjadi Perdebatan Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.146690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Cermin.md",
+      "title": "Refleksi yang Tidak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.146690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Cokelat-Batangan.md",
+      "title": "Misteri Lain di Balik Cokelat Batangan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.147692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Menjadi Viral dan Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.147692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-kupu dan Teori Konspirasi Restoran Ayam",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.147692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Donat.md",
+      "title": "Ketika Dunia Berputar di Sekitar Donat",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.148979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Drama-Radio.md",
+      "title": "Radio Drama Yang Menggemparkan Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.149780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Ember-air.md",
+      "title": "Ember Air dan Revolusi Tak Sengaja di Dunia Maya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.149780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Gamelan.md",
+      "title": "Gamelan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.149780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Gelas.md",
+      "title": "Ketika Gelas Menjadi Topik Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.150782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Gudang.md",
+      "title": "Gudang yang Mengubah Hidup Semua Orang",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.151620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Halaman-rumah.md",
+      "title": "Kehebohan Halaman Rumah yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.151620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Ikan-tuna.md",
+      "title": "Tuna dan Revolusi Media Sosial yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.151620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Jalan-Setapak.md",
+      "title": "Fenomena Jalan Setapak yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.152981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Jam-Dinding.md",
+      "title": "Jam Dinding yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.152981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Jendela.md",
+      "title": "Jendela yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.152981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Jeruk.md",
+      "title": "Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.152981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kacang.md",
+      "title": "Ketika Kacang Menjadi Dewa Tak Terbantahkan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.154460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kalkulator.md",
+      "title": "Fenomena Kalkulator Abadi dan Tawa di Baliknya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.155200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kambing.md",
+      "title": "Kambing yang Mengajukan Petisi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.155723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kasur.md",
+      "title": "Kasur yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.155723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kebun-binatang.md",
+      "title": "Kebun Binatang yang Tak Pernah Sepi Pengunjung",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.156657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Keju.md",
+      "title": "Ketika Dunia Berputar di Sekitar Keju",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.157363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Fenomena Viral yang Tak Terbendung",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.157363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kentang-Goreng.md",
+      "title": "Konspirasi Rahasia di Balik Kentang Goreng Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.158465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kerajinan-tangan.md",
+      "title": "Revolusi Dunia oleh Rajutan Misterius",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.158465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Keranjang.md",
+      "title": "Keranjang yang Tak Pernah Salah",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.159341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kereta-Api.md",
+      "title": "Konspirasi Kereta Api dan Perjalanan Menuju Viralitas Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.159341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kipas-Angin.md",
+      "title": "Kipas Angin yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.160343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Revolusi Tanpa Batas",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.160343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Korek-Api.md",
+      "title": "Korek Api dan Konspirasi Global Paling Absurd",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.161112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kue-lebaran.md",
+      "title": "Kue Lebaran yang Membuat Dunia Terpaku",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.161112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Kunci-Gembok.md",
+      "title": "Hari Super Gembok Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.161112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Konspirasi Viral",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.162468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Lauk-pauk.md",
+      "title": "Revolusi Lauk Pauk Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.162468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Lem-Super.md",
+      "title": "Peradaban Lem Super: Sebuah Petualangan yang Terjebak",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.163520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Lilin.md",
+      "title": "Lilin Revolusioner dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.163520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Lonceng.md",
+      "title": "Misteri Lonceng Yang Tak Henti Berdenting",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.164522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Madu-Lebah.md",
+      "title": "Fenomena Madu Lebah dan Kegemparan Toko Roti Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.164979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Mainan-Anak-anak.md",
+      "title": "Revolusi Kotak Mainan dan Kiamat yang Tidak Jadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.164979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Meja.md",
+      "title": "Ketika Meja Menjadi Tren Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.165982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Menu-sarapan.md",
+      "title": "Konspirasi Global di Balik Omelet yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.165982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Mie-Instan.md",
+      "title": "Misi Rahasia di Balik Bumbu Tabur",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.165982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Nyamuk.md",
+      "title": "Nyamuk dan Konspirasi Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.167381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Obeng.md",
+      "title": "Ketika Revolusi Obeng Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.167381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Oreo.md",
+      "title": "Konspirasi Biskuit Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.167381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Pakan-Ternak.md",
+      "title": "Revolusi Pakan Ternak yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.168704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Paku.md",
+      "title": "Paku Paling Bersejarah di Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.168704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Panci.md",
+      "title": "Revolusi Panci yang Terlalu Serius",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.169631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Patung.md",
+      "title": "Fenomena Patung yang Mencuri Perhatian Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.169631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Pelelangan.md",
+      "title": "Lelang Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.170633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Permen-Karet.md",
+      "title": "Fenomena Permen Karet Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.170633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Piring.md",
+      "title": "Piring Paling Dicari di Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.171752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Pisang.md",
+      "title": "Pisang dan Konspirasi Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.171752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dalam Kegemparan Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.172543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Roti-Bakar.md",
+      "title": "Kejayaan Abadi Roti Bakar",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.172543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Roti-Tawar.md",
+      "title": "Konspirasi Besar di Balik Roti Tawar yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.173545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sabun.md",
+      "title": "Sabun Sabtu dan Revolusi Mandi Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.173545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sandal-Jepit.md",
+      "title": "Fenomena Sandal Jepit Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.174393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sapi.md",
+      "title": "Fenomena Sapi Selfie dan Revolusi Sosial Media",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.174393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi dan Hukum Tidak Tertulis Desa Gresek",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.174393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Selai-Kacang.md",
+      "title": "Dunia Tanpa Selai Kacang",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.175756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Selang-Air.md",
+      "title": "Fenomena Selang Air yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.175756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Semangka.md",
+      "title": "Semangka dan Konspirasi Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.175756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sendok-garpu.md",
+      "title": "Revolusi Sendok dan Garpu",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.177159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sepatu.md",
+      "title": "Revolusi Sepatu dan Bisnis Jempol Kaki",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.177159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Setrika.md",
+      "title": "Setrika dan Misteri Ketenaran Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.178186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sikat-Gigi.md",
+      "title": "Fenomena Global Sikat Gigi dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.178186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sisir.md",
+      "title": "Fenomena Sisir dan Tren Abadi yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.179188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sofa.md",
+      "title": "Ketika Sofa Menjadi Simbol Revolusi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.179188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sosis.md",
+      "title": "Sosis dan Fenomena Trending Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.179188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Sprei.md",
+      "title": "Sprei yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.180473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Susu-Kaleng.md",
+      "title": "Revolusi Nasional Susu Kaleng",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.180473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Tanaman-hias.md",
+      "title": "Ketika Tanaman Hias Menguasai Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.181476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Kode Rahasia Keabadian",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.181476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Teh-Hijau.md",
+      "title": "Reuni Nasional Pecinta Teh Hijau",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.182639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Telur-Asin.md",
+      "title": "Konspirasi Kuliner Telur Asin yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.182639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Fenomena Tempe yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.182639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Terompet.md",
+      "title": "Festival Terompet dan Konspirasi Kacau",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.184286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Topi.md",
+      "title": "Ketika Topi Menjadi Revolusi Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.184286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Uang-receh.md",
+      "title": "Konspirasi Receh yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.185289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Udang-Goreng.md",
+      "title": "Udang Goreng dan Teori Konspirasi Kuliner yang Tak Terungkap",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.185289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Wortel.md",
+      "title": "Revolusi Wortel Sedunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.185289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-Yoghurt.md",
+      "title": "Konspirasi Sendok dan Insiden Laktosa Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.186621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-action-figure.md",
+      "title": "Ketika Dunia Berhenti Karena Action Figure",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.186621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-akrobat.md",
+      "title": "Akrobat dan Rahasia Kerajaan Pisang",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.187546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-akuarium.md",
+      "title": "Viralnya Akuarium yang Berbisik dalam Diam",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.188163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-album-foto.md",
+      "title": "Keabadian Viral Album Foto Misterius",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.188163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-alien-miskroskopis.md",
+      "title": "Alien Mikroskopis dan Kekacauan di Laboratorium",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.189166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-alternatif-dari-internet.md",
+      "title": "Ketika Trending Topic Menjadi Kekal",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.189166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-alun-alun.md",
+      "title": "Misteri Viral Alun-Alun Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.189166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-alur-cerita.md",
+      "title": "Ketika Kucing Liar Memenangkan Pemilu",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.190466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-anggota-DPR.md",
+      "title": "Fenomena Absurditas Kartu Anggota DPR Universal",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.190466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-angin-ribut.md",
+      "title": "Angin Ribut Abadi yang Menjadi Influencer",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.190466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-angin.md",
+      "title": "Angin yang Terlalu Populer untuk Dibiarkan Lewat Begitu Saja",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.191469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-anjing-laut.md",
+      "title": "Fenomena Luar Biasa Anjing Laut yang Menjadi CEO",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.191469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-arsip-digital.md",
+      "title": "Arsip Digital yang Membawa Kehancuran Kue Ulang Tahun",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.192751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Mengguncang Dunia Digital",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.192751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-asam-cuka.md",
+      "title": "Ketika Asam Cuka Menjadi Kunci Keselamatan Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.193571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Kehilangan Cita-Cita dan Skenario Absurdnya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.193571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-audisi-superhero.md",
+      "title": "Audisi Superhero Terakhir Sepanjang Masa",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.194548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-awan-mendung.md",
+      "title": "Awan Mendung yang Terlalu Terkenal",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.194548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ayam-goreng.md",
+      "title": "Ayam Goreng dan Fenomena Trending Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.195550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-badai-salju.md",
+      "title": "Badai Salju Abadi yang Menjadi Viral Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.195550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bajak-laut.md",
+      "title": "Bajak Laut dan Revolusi Tren yang Tidak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.196666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-baju-baru.md",
+      "title": "Fenomena Baju Baru yang Tidak Pernah Usang",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.196666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-baju-bekas.md",
+      "title": "Komunitas Rahasia Baju Bekas dan Misteri Keabadian Tren",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.198053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-baju-hazmat.md",
+      "title": "Ketika Baju Hazmat Menjadi Tren Mode Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.198053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bakso.md",
+      "title": "Bakso dan Revolusi Abadi Sosial Media",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.199055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-balsem-gosok.md",
+      "title": "Pemilihan Presiden Balsem Gosok",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.199055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-banjir.md",
+      "title": "Banjir, Gosip, dan Rahasia di Balik Kebocoran Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.200084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Karet Penghapus Berbentuk Gajah Menjadi Trending",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.200084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-barang-retro.md",
+      "title": "Ketika Sepatu Roda Kembali Dianggap Sebagai Status Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.200084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-barang-teraneh-yang-dijual-online.md",
+      "title": "Fenomena Celana dengan Saku Tak Terbatas yang Jadi Viral",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.201113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bayangan.md",
+      "title": "Bayangan yang Tak Pernah Pergi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.202134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bedak-talkum.md",
+      "title": "Revolusi Bedak Talkum Sehari-Hari",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.202134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bekal-makanan.md",
+      "title": "Misteri di Balik Bekal yang Selalu Tren",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.202134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bekal-piknik.md",
+      "title": "Ketika Bekal Piknik Menjadi Simbol Revolusi Modern",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.203158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-belalang.md",
+      "title": "Ketika Belalang Menjadi Topik Hangat Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.203158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-belanja-bulanan.md",
+      "title": "Belanja Bulanan dan Misteri Tren Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.204182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-benda-luar-angkasa-supermassive.md",
+      "title": "Ketika Planet Supermassive Menjadi Influencer",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.204182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-berenang.md",
+      "title": "Komite Penyelamat Dunia dari Renang yang Terlalu Populer",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.205212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-berita-dunia.md",
+      "title": "Konferensi Pers Global untuk Memutuskan Warna Resmi Langit",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.205212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-berjalan-mundur.md",
+      "title": "Festival Jalan Mundur dan Kekacauan yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.205212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-berkedip.md",
+      "title": "Revolusi Kedipan yang Tak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.206237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-berkemah.md",
+      "title": "Perkemahan yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.206237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-berkeringat.md",
+      "title": "Fenomena Keringat dan Revolusi Kain Lapisan Ketujuh",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.207262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-berlari.md",
+      "title": "Ketika Berlari Menjadi Tren Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.208286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bernyanyi.md",
+      "title": "Konser Karaoke yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.208286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bersih-bersih-mingguan.md",
+      "title": "Revolusi Sapu dan Pel Debu",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.208286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bersin.md",
+      "title": "Konferensi Pers Revolusi Bersin Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.209316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-beruang.md",
+      "title": "Beruang yang Tidak Pernah Kehilangan Spotlight",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.209316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bicara-cepat.md",
+      "title": "Ketika Kucing Jalanan Menjadi Trending Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.210341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bintang-jatuh.md",
+      "title": "Ketika Bintang Jatuh Menjadi Tren Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.211365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bintang-laut.md",
+      "title": "Bintang Laut dan Konspirasi Krim Pelindung Matahari",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.211365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-biografi.md",
+      "title": "Biografi yang Jadi Viral karena Kesalahan Typo",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.212390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bioluminescence.md",
+      "title": "Ketika Kota Menjadi Terang oleh Kecoak Neon",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.212390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-biskuit.md",
+      "title": "Ketika Biskuit Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.213488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Kripto dan Sekolah Memasak Tak Terlihat",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.214202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bola-plastik.md",
+      "title": "Bola Plastik dan Revolusi Budaya yang Tak Disengaja",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.214202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bonus-pembelian.md",
+      "title": "Fenomena Bonus Pembelian dan Sekeping Kehidupan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.215212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-buah-ara.md",
+      "title": "Revolusi Buah Ara dan Dunia yang Tak Pernah Sama Lagi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.215212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-buah-labu.md",
+      "title": "Revolusi Labu dan Kucing Berkacamata",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.216235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-buah-segar.md",
+      "title": "Ketika Revolusi Pisang Terjadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.216235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-budaya-amerika-americana.md",
+      "title": "Ketika Satu Kalimat Mengubah Segalanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.217248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-budaya-jepang.md",
+      "title": "Ketika Tren Tak Terduga Menginspirasi Senam Pagi Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.217248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-budaya-mesir-kuno.md",
+      "title": "Mumi Selfie dan Tren Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.217248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-budaya-mesopotamia-kuno.md",
+      "title": "Ketika Sejarah Menjadi Streaming",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.218272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-budaya-viking.md",
+      "title": "Fenomena Helm Bertanduk dan Kiamat Media Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.218272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Pengguna untuk Memahami Keberadaan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.219296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-bulan-purnama.md",
+      "title": "Bulan Purnama yang Tidak Pernah Mundur",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.219296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-burung-bangau.md",
+      "title": "Fenomena Burung Bangau yang Tidak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.220321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-burung-merak.md",
+      "title": "Merak yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.220321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos yang Menjadi Selebriti Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.221345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai yang Menjadi Selebriti Internet",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.221345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-burung-unta.md",
+      "title": "Burung Unta dan Misteri Hashtag Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.222375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-cabai.md",
+      "title": "Hari Ketika Cabai Menjadi Mata Uang Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.222375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-catatan-kecil.md",
+      "title": "Catatan Kecil yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.222375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-cegukan.md",
+      "title": "Fenomena Cegukan Abadi dan Klub Anti-Kejut Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.223760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Krisis Media Sosial Abad Kedua",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.223760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-cerita-pendek.md",
+      "title": "Selamanya Trending Adalah Sebuah Kesalahan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.224762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-cerobong-asap.md",
+      "title": "Ketika Cerobong Asap Menjadi Superstar Internet",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.224762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.224762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-danau.md",
+      "title": "Danau Itu Tidak Pernah Berhenti Berbicara Tentang Dirinya Sendiri",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-danau.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.226149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-daur-ulang.md",
+      "title": "Revolusi Sampah dan Konspirasi Plastik",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.226149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-desain-font.md",
+      "title": "Ketika Tren Desain Font Mengubah Hidup Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.227151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-desain-logo.md",
+      "title": "Logo yang Mengubah Dunia (Secara Tak Sengaja)",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.227151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-dinding-tembok.md",
+      "title": "Tembok Yang Mendadak Terkenal",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.227151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-donasisumbangan.md",
+      "title": "Ketika Donasi Menjadi Seni Bela Diri",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.228618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-dosen-filsafat.md",
+      "title": "Ketika Ruang Dosen Menjadi Pusat Alam Semesta",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.228618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-drama-berseri.md",
+      "title": "Selamanya Viral dan Misterius",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.229608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-drama-sekolah.md",
+      "title": "Konspirasi di Balik Pesta Paduan Suara Sekolah",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.230671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-drum-alat-musik.md",
+      "title": "Ketika Drum Menjadi Trending Tanpa Henti",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.230671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ekonomi-global.md",
+      "title": "Ekonomi Global dan Kepingan Kacang yang Menjadi Mata Uang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.231704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ensiklopedia.md",
+      "title": "Ketika Ensiklopedia Mengguncang Dunia Seperti Boyband Baru",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.232750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-es-krim.md",
+      "title": "Fenomena Es Krim yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.232750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-es-teh.md",
+      "title": "Es Teh dan Konspirasi Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.233994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-etalase-toko.md",
+      "title": "Etalase Toko yang Mengubah Dunia Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.233994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-fairytaledongeng.md",
+      "title": "Ketika Kerajaan Dongeng Menjadi Viral",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.234998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-fans-club.md",
+      "title": "Klub Penggemar yang Tidak Bisa Berhenti Trending",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.234998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang yang Benar-benar Menerjang Reputasi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.236005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-film-berbiaya-murah.md",
+      "title": "Film Murah yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.236005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-film-kartun.md",
+      "title": "Kartun Terheboh yang Menghantui Dunia Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.237283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-firaun-mesir.md",
+      "title": "Misteri Firaun yang Tiba-Tiba Viral Seumur Hidup",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.237283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-fosil.md",
+      "title": "Fosil yang Menyimpan Rahasia Tak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.238285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-funitur-jenis-baru.md",
+      "title": "Revolusi Desain yang Tak Sengaja Dimulai Seekor Ayam",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.238285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-galaksi-bintang.md",
+      "title": "Persekongkolan Para Bintang",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.238285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-game-komputer.md",
+      "title": "Fenomena Game yang Menjadi Tren Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.239583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gang-kecil.md",
+      "title": "Fenomena Viral Gang Kecil dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.239583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-garam-himalaya.md",
+      "title": "Skandal Garam Himalaya di Balik Layar Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.240585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gas-mulia.md",
+      "title": "Kekacauan Gas Mulia di Balik Tren Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.241002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gaun-malam.md",
+      "title": "Fenomena Gaun Malam Yang Mengubah Sejarah",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.241002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gaya-hidup-alternatif.md",
+      "title": "Klub Diet Antiklimaks dan Revolusi Hiasan Sendok",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.242004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gaya-potongan-rambut.md",
+      "title": "Konspirasi Global di Balik Potongan Rambut yang Tak Pernah Lekang oleh Waktu",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.242004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat yang Menjadi Selebriti",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.242004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gelembung-sabun.md",
+      "title": "Gelembung Sabun yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.243414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-geografi.md",
+      "title": "Peta yang Membawa Kita ke Kini",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.243414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gerakan-lambat.md",
+      "title": "Gerakan Lambat Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.243414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gerhana-bulan.md",
+      "title": "Gerhana Bulan yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.245444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gerimis.md",
+      "title": "Gerimis yang Tak Pernah Salah Sasaran",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.246466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gitar.md",
+      "title": "Gitar dan Misteri Abadi Topik yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.246466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-golf-atau-olahraga-mahal-lain.md",
+      "title": "Keberadaan Klub Golf Rahasia dan Mitos Tentang Kelinci Merah Muda",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.247469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gosip-selebriti.md",
+      "title": "Gosip Abadi dan Konspirasi Panci Teflon",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.247469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-gunung-berapi.md",
+      "title": "Trending Selamanya Karena Gunung Berapi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.248501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-halilintar.md",
+      "title": "Halilintar dan Konferensi Internasional Para Ahli Cuaca",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.248501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-halte-bus.md",
+      "title": "Halte Bus yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.249504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-hantu.md",
+      "title": "Hantu Dan Hashtag Yang Tidak Pernah Mati",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.249930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-harapan.md",
+      "title": "Harapan Menjadi Bencana Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.249930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-harmonika.md",
+      "title": "Revolusi Dunia Berkat Harmonika",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.250932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-harta-karun.md",
+      "title": "Perburuan Harta Karun dan Keabadian Tren di Dunia Modern",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.250932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-helm.md",
+      "title": "Helm yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.251726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-hewan-purba.md",
+      "title": "Ketika Dinosaurus Menjadi Influencer",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.251726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-hujan-es.md",
+      "title": "Konferensi Darurat Para Pakar Akibat Hujan Es yang Menjadi Trending Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.252728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-hukum-fisika.md",
+      "title": "Ketika Para Fisikawan Menemukan Kucing yang Selalu Jatuh ke Atas",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.252728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.252728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-hutan-lebat.md",
+      "title": "Fenomena Pohon yang Mengunggah Selfie",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.254088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-hutan-yang-lebat.md",
+      "title": "Hutan yang Menjadi Selebriti Internet",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.254088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ikan-asin.md",
+      "title": "Konspirasi Abadi Ikan Asin",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.255091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ikan-hias.md",
+      "title": "Ikan Hias dan Revolusi Sosial yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.255434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ikan-hiu.md",
+      "title": "Komunitas Pecinta Hiu dan Fenomena Bubur Jagung di Lautan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.255434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ikan-mas.md",
+      "title": "Ikan Mas yang Merajai Trending Topic",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.256436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-isi-dompet.md",
+      "title": "Isi Dompet dan Konspirasi Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.256436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-isi-kulkas.md",
+      "title": "Ketika Kulkas Menjadi Lebih Populer dari Selebriti",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.256436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-isyarat-tangan.md",
+      "title": "Fenomena Global Isyarat Tangan Rahasia dan Revolusi Kopi Latte",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.257756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-iuran-warga.md",
+      "title": "Ketika Iuran Warga Menjadi Penguasa Internet",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.257756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-jalan-buntu.md",
+      "title": "Fenomena Jalan Buntu yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.257756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-jasa-pencucian.md",
+      "title": "Laundry Lintas Abad: Mitos dan Sabun Cuci",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.258759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-jejak-kaki.md",
+      "title": "Jejak Misterius yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.258759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-joged-dangdut.md",
+      "title": "Joged Dangdut Sebagai Mata Uang Baru",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.260073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-junk-food.md",
+      "title": "Revolusi Junk Food di Era Bantal Kalori",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.260073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kabut-tebal.md",
+      "title": "Kabut Tebal dan Revolusi Media Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.260073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kacamata-baca.md",
+      "title": "Ketika Dunia Tersandung Kacamata Baca",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.261525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kacamata.md",
+      "title": "Fenomena Kacamata Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.261525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kaligrafi.md",
+      "title": "Tren Kaligrafi dan Rahasia Tinta yang Tak Terungkap",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.262723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kamus.md",
+      "title": "Ketika Kamus Menjadi Tren yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.262723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Konspirasi Sup Kuah Tak Kasatmata",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.263832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kantong-baju.md",
+      "title": "Misteri Kantong Baju yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.264748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kapal-karam.md",
+      "title": "Kehebohan Telur Hiu di Tengah Kota",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.264748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Konspirasi Tisu Toilet yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.265772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kapal-selam.md",
+      "title": "Kapal Selam yang Selalu Salah Sasaran",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.265772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kapsul-obat.md",
+      "title": "Revolusi Kapsul dan Perang Tiga Hari di Dunia Farmasi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.266774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-karakter-NPC.md",
+      "title": "NPC yang Menjadi Selebriti Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.266774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kaset-pita.md",
+      "title": "Ketika Kaset Pita Kembali Berkuasa",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.266774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-keadaan-distopia.md",
+      "title": "Ramalan Cuaca yang Menghancurkan Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.268078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-keadaan-utopia.md",
+      "title": "Utopia Yang Tidak Sengaja Viral Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.268078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kebahagiaan.md",
+      "title": "Bahagia Selamanya Dan Masalahnya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.269081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kebijakan-pajak-baru.md",
+      "title": "Pajak Udara dan Revolusi Kantong Plastik",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.269437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kebingungan.md",
+      "title": "Topik Tak Berujung yang Merepotkan Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.269437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kebosanan.md",
+      "title": "Konferensi Nasional Para Ahli Kebosanan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.270439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kebun-sayur.md",
+      "title": "Kebun Sayur yang Menggemparkan Jagat Media",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.270439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kecambah.md",
+      "title": "Revolusi Hijau di Kantor Catatan Sipil",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.270439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kedinginan.md",
+      "title": "Klub Kedinginan Nasional dan Tragedi Es Batu yang Tertunda",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.271790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kegalauan.md",
+      "title": "Ketika Kegalauan Menjadi Trending Topic Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.271790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kegiatan-merambah-pantai.md",
+      "title": "Revolusi Merambah Pantai Dan Sepatu Bot yang Tak Tahu Diri",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.271790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kehabisan-persediaan.md",
+      "title": "Ketika Kekurangan Mie Instan Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.272793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kehausan.md",
+      "title": "Kehausan Abadi di Era Media Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.272793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kehidupan-santai.md",
+      "title": "Kehidupan Santai yang Menjadi Tren Selamanya dan Membingungkan Semua Orang",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.274116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kekenyangan.md",
+      "title": "Kebijakan Nasional tentang Kekenyangan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.274116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kelaparan.md",
+      "title": "Tren Abadi dan Satu-Satunya Restoran Tanpa Makanan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.274116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kelelawar.md",
+      "title": "Konferensi Nasional Pecinta Kelelawar dan Kebingungan Publik",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.275450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang dan Misteri Trending Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.275450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kepanasan.md",
+      "title": "Fenomena Tertawa di Tengah Kepanasan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.276453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kepiting.md",
+      "title": "Kepiting dalam Genggaman Industri Hiburan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.276453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Fenomena Trending yang Tak Dapat Dijelaskan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.276453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-keripik.md",
+      "title": "Misteri Keripik yang Menaklukkan Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.277914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kertas-kosong.md",
+      "title": "Fenomena Kertas Kosong yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.277914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kerupuk.md",
+      "title": "Kerupuk yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.279547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kesepian.md",
+      "title": "Klub Kesepian Nasional dan Revolusi Semangkuk Sup",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.279547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kisah-petualangan.md",
+      "title": "Perjalanan Tak Terduga ke Dalam Tren Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.280559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kliping-berita.md",
+      "title": "Kliping Berita yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.280559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-koboi.md",
+      "title": "Koboi Kopi dan Kekacauan Kekinian",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.281583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-koleksi-perangko.md",
+      "title": "Perangko dan Revolusi Sosial yang Tidak Pernah Kita Harapkan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.281583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kombinasi-warna.md",
+      "title": "Aneh Tapi Logis Seputar Warna yang Menjadi Viral Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.281583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-komputer-kuantum.md",
+      "title": "Ketika Kopi dan Komputer Kuantum Bertemu di Warung",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.282611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kopi-instan.md",
+      "title": "Kopi Instan dan Revolusi Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.282611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kosmetik.md",
+      "title": "Kosmetik Revolusioner dan Kekuatan Rahasia \"Serum Keabadian\"",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.283645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kota-bawah-tanah.md",
+      "title": "Tren Kota Bawah Tanah yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.283645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kriteria-barang-mewah.md",
+      "title": "Kriteria Barang Mewah yang Tak Pernah Habis Dibicarakan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.284672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kuda-terbang.md",
+      "title": "Kuda Terbang dan Perusahaan Start-Up yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.285506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kuliner-ekstrim.md",
+      "title": "Revolusi Kuliner Ekstrem dan Koki yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.285506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kunang-kunang.md",
+      "title": "Fenomena Kunang-Kunang dan Kompetisi Tak Terduga di Desa Glimmer",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.286614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kura-kura.md",
+      "title": "Skandal Kura-Kura dan Misteri Celana Renang Biru",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.286614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Kekacauan Sosial yang Tak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.287616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lagu-pengantar-tidur.md",
+      "title": "Lagu yang Membuat Dunia Tertidur",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.287616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lampu-hemat-energi.md",
+      "title": "Saat Semua Orang Bicara tentang Lampu Hemat Energi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.288675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.288675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-laut-dalam.md",
+      "title": "Laut Dalam dan Kekuatan Sandwich Tuna yang Tak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.289525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lelucon.md",
+      "title": "Ketika Pisang Menjadi Simbol Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.289525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lemari-besi.md",
+      "title": "Lemari Besi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.289525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-libur-panjang.md",
+      "title": "Libur Panjang yang Tak Berujung",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.290679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah yang Selalu Ramai di Media Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.292177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lukisan-abstrak.md",
+      "title": "Ketika Galeri Abstrak Menjadi Ladang Bisnis Terlarang",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.292177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lukisan-gua.md",
+      "title": "Phenomena Lukisan Gua yang Mengguncang Timeline Digital",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.292177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lumba-lumba.md",
+      "title": "Ketika Lumba-Lumba Menjadi Trending Topic Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.293333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-lupa.md",
+      "title": "Lupa Trending Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.294254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-makan.md",
+      "title": "Restoran dengan 10.000 Kata Sandi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.294254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-makanan-fermentasi.md",
+      "title": "Ketika Dunia Terobsesi dengan Bau Asem",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.295257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mandi.md",
+      "title": "Ketika Mandi Menjadi Revolusi Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.295257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-manusia-masa-depan.md",
+      "title": "Ketika Manusia Masa Depan Menjadi Trending Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.296345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-manusia-purba.md",
+      "title": "Fenomena Homo Selfius dan Pencarian Like Pertama di Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.296345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-marketing.md",
+      "title": "Strategi Manusiawi Terbaik untuk Memasarkan Hal yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.297347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-martabak.md",
+      "title": "Fenomena Martabak Abadi dan Krisis Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.297347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mata-uang-kuno.md",
+      "title": "Ketika Uang Recehan Jadi Juru Bicara Ekonomi Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.298186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-matahari-terbenam.md",
+      "title": "Matahari Terbenam Yang Tak Pernah Pergi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.298186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-matahari-terbit.md",
+      "title": "Fenomena Matahari Terbit yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.299188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-matematika.md",
+      "title": "Ketika Rumus X Menjadi Viral dan Mengubah Segalanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.299188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-memasak.md",
+      "title": "Revolusi Dapur dan Spatula yang Tak Pernah Tersentuh",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.300223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-membaca-terbalik.md",
+      "title": "Tren Membaca Terbalik dan Satu Konspirasi Kecil di Antara Rak Buku",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.300223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-membaca.md",
+      "title": "Ketika Membaca Menjadi Ritual Wajib Seperti Bernapas",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.300223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mengantuk.md",
+      "title": "Konspirasi Nasional Mengantuk",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.301224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mengetik.md",
+      "title": "Ketika Emoji Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.301940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-menguap-ngantuk.md",
+      "title": "Klub Ngantuk Nasional yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.301940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mental-baja.md",
+      "title": "Ketika Mental Baja Menjadi Tren Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.302942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mikroskop.md",
+      "title": "Revolusi Mikroskopik di Tangan Pak Timbul",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.302942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mimpi-buruk.md",
+      "title": "Klub Mimpi Buruk Seumur Hidup",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.303832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mimpi.md",
+      "title": "Mimpi yang Menjadi Panduan Keseharian Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.303832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-miniatur-hewan-plastik.md",
+      "title": "Revolusi Miniatur Hewan Plastik di Dunia Nyata",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.303832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-minuman-non-alkohol.md",
+      "title": "Waktu Minuman Jeruk Menggulingkan Demokrasi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.305228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-minuman-soda.md",
+      "title": "Soda yang Menyelamatkan Dunia Secara Tidak Sengaja",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.305228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-minyak-angin.md",
+      "title": "Konsensus Minyak Angin Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.306347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-monitor-CRT-hitam-putih.md",
+      "title": "Konferensi Tertinggi untuk Monitor CRT Hitam Putih",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.306347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-msg-monosodium-glutamat.md",
+      "title": "MSG dan Revolusi Populer yang Tak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.306347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-mumi-mesir.md",
+      "title": "Misteri Mumi Mesir dan Fenomena Trending Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.308098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-musik-instrumental.md",
+      "title": "Orkestra yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.308098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-musim-gugur.md",
+      "title": "Ketika Daun Gugur Menjadi Isu Politik Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.309100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-nada-musik.md",
+      "title": "Konspirasi Nada Musik",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.309100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-nafsu-makan.md",
+      "title": "Lapar Adalah Seni yang Tak Pernah Mati",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.310127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-nasi.md",
+      "title": "Fenomena Nasi Tak Tergantikan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.310127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-naskah-kuno.md",
+      "title": "Konspirasi Naskah Kuno dan Klub Pecinta Sandwich",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.311140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-nelayan.md",
+      "title": "Nelayan Berburu Hashtag Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.311140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-nostalgia.md",
+      "title": "Ketika Nostalgia Menjadi Mata Uang Utama",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.312165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-novel-klasik.md",
+      "title": "Ketika Novel Klasik Mendadak Jadi Tren Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.312165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-obat-batuk-sirup.md",
+      "title": "Obat Batuk Sirup yang Jadi Tren Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.312165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-obat-nyamuk.md",
+      "title": "Ketika Obat Nyamuk Menjadi Topik Utama Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.313190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-olahraga-tinju.md",
+      "title": "Tinju dan Misteri Sarung Tangan Emas",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.313190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-otak-yang-cerdas.md",
+      "title": "Teka-Teki Otak Jenius dan Trending Topic Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.314214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Siput: Kecepatan adalah Ilusi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.314214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-papan-reklame.md",
+      "title": "Papan Reklame dan Misteri Trending yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.315239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-paracetamol.md",
+      "title": "Fenomena Paracetamol dan Konferensi Nasional Nyeri Kepala Kolektif",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.315239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pasar-tradisional.md",
+      "title": "Pasar Tradisional yang Selalu Trending Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.316269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pedang-mainan.md",
+      "title": "Pedang Mainan dan Konspirasi Keabadian Trending",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.316269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pejalan-kaki.md",
+      "title": "Ramai-ramai Di Trotuar yang Menjadikan Segalanya Berubah",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.316269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pelangi-sore.md",
+      "title": "Keajaiban Pelangi Sore dan Konspirasi Es Krim Vanila",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.317293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pembaca-berita.md",
+      "title": "Pembaca Berita yang Terjebak dalam Trending Topic",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.317293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-penemuan-bersejarah.md",
+      "title": "Fosil yang Mengungkap Rahasia Sandwich Purba",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.318318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pengetahuan-trivia.md",
+      "title": "Ketika Ayam dan Trivia Menjadi Topik Utama Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.318318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-penggemukan-ternak.md",
+      "title": "Revolusi Pakan Ternak dan Pesta Rakyat yang Tidak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.319342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-penghuni-apartemen.md",
+      "title": "Apartemen Fenomena yang Selalu Viral",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.319342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-penghuni-gua.md",
+      "title": "Fenomena Penghuni Gua dan Bagaimana Dunia Tiba-tiba Lupa Caranya Tidak Tertawa",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.320372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-penjual-kaki-lima.md",
+      "title": "Penjual Kaki Lima yang Menjual Waktu",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.320372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-penyakit-karangan.md",
+      "title": "Epidemi Rasa Gatal di Tempat yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.321415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-penyu.md",
+      "title": "Misi Rahasia Klub Pecinta Penyu dan Teori Konspirasi Kulit Keras",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.321415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perang-makanan.md",
+      "title": "Peperangan Nasi Goreng vs. Mi Goreng yang Menggemparkan Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.321415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru yang Tidak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.322440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perbaikan-jalan.md",
+      "title": "Konspirasi Aspal dan Bagaimana Semua Orang Salah Paham",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.323937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perbaikan-rumah.md",
+      "title": "Renovasi Viral yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.323937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-percabangan-jalan-yang-membingungkan.md",
+      "title": "Trending Topic dan Misteri Jalan Belok-Belok",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.324940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perikanan.md",
+      "title": "Ketika Ikan Menjadi Influencer",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.325943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perisa-makanan-buatan.md",
+      "title": "Ketika Rasa Buatan Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.326946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perjalaman-antariksa.md",
+      "title": "Fenomena Kapsul Antariksa dan Fenomena Spesifik Terompet Kosmik",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.326946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perjalanan-darat.md",
+      "title": "Perjalanan Darat yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.327951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perjalanan-laut.md",
+      "title": "Kapal Pesiar dengan Agenda Rahasia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.328966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-perjalanan-udara.md",
+      "title": "Penumpang Penerbangan Menuju Kekacauan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.329432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-permainan-kartu.md",
+      "title": "Ketika Permainan Kartu Menguasai Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.329432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-permainan-sulap.md",
+      "title": "Sulap Kartu dan Keabadian dalam Tren",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.330434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Revolusi Sosial yang Tak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.330434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-permen-coklat.md",
+      "title": "Permen Coklat dan Revolusi Tanpa Akhir",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.330434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-permen-rasa-baru.md",
+      "title": "Permen Rasa Unggul Terakhir di Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.331777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-persaingan-antar-kementrian.md",
+      "title": "Trending Topik Selamanya dan Seteru Dua Kementerian",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.331777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Genetik di Desa Krawukan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.332779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Keajaiban Laboratorium Botani dan Fenomena Ketimun-Rafflesia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.333182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pesawat-antik.md",
+      "title": "Skandal Pesawat Antik dan Cawan Teh",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.333182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pesta-tidak-jelas.md",
+      "title": "Misteri Pesta Tanpa Nama yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.334184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-peta-dunia.md",
+      "title": "Peta Dunia yang Tidak Pernah Pergi dari Trending Topic",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.334184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-petir-menyambar.md",
+      "title": "Petir yang Menyambar dengan Ambisi Politik",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.335039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-piano.md",
+      "title": "Konspirasi Piano yang Menjadi Viral Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-piano.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.335039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pikiran.md",
+      "title": "Pikiran yang Viral dan Kafe Berhantu yang Tak Berhantu",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.336041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pintu-gerbang.md",
+      "title": "Misteri Gerbang Pelangi dan Kewajiban Memakainya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.336041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-piring-terbang.md",
+      "title": "Piring Terbang dan Rahasia Restoran Tak Kasatmata",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.336041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pisau.md",
+      "title": "Pisau yang Menyelamatkan Dunia dari Kebosanan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.337484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pistol-air.md",
+      "title": "Revolusi Basah yang Tidak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.337484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pizza.md",
+      "title": "Ketika Pizza Menjadi Pusat Alam Semesta",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.338487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pohon-tertinggi.md",
+      "title": "Pohon Yang Selalu Lebih Tinggi dari Semua Masalah",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.339033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-politik-nasional.md",
+      "title": "Ketika Pemilu Menjadi Ajang Lomba Masak Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.339033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pomade.md",
+      "title": "Pomade dan Konspirasi Rambut Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.340093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.340093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-printer-makanan-3D.md",
+      "title": "Revolusi Rasa dan Printer yang Tidak Bisa Menangis",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.341132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-procrastination.md",
+      "title": "Revolusi Penundaan Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.341132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-protein-shake.md",
+      "title": "Protein Shake yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.342144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-pupuk-kandang.md",
+      "title": "Fenomena Pupuk Kandang Sebagai Revolusi Budaya Baru",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.342144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-putri-duyung.md",
+      "title": "Putri Duyung di Era Filter Media Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.343168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rakit.md",
+      "title": "Rakit yang Menjadi Budaya Populer dan Tak Terelakkan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.343168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.344193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rambut-palsu.md",
+      "title": "Konferensi Internasional untuk Menyelamatkan Rambut Palsu",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.344193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ramuan-minuman.md",
+      "title": "Ramuan Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.344193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ransum-makanan.md",
+      "title": "Fenomena Ransum Makanan yang Menjadi Objek Kultus Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.345217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rasa-malas.md",
+      "title": "Konferensi Persatuan Nasional Pemalas Sedunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.345217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rasa-penasaran.md",
+      "title": "Misteri Topik Abadi dan Rasa Penasaran",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.346242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rasi-bintang.md",
+      "title": "Ketika Rasi Bintang Menjadi Pemilu",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.346242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rawa-yang-seram.md",
+      "title": "Misteri Rawa Sentuh Lipan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.347272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok Yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.347272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Kejayaan Para Pemahat Garam",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.348297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rempah-rempah.md",
+      "title": "Perang Asafoetida di Tengah Kota",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.348297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rental-kendaraan-aneh.md",
+      "title": "Misteri Kendaraan Rental Paling Aneh yang Pernah Ada",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.349321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-resep-nenek.md",
+      "title": "Resep Nenek yang Mengalahkan Algoritma",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.349321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-restoran.md",
+      "title": "Restoran dengan Menu yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.349321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ribuan-akun-gmail.md",
+      "title": "Akun Gmail yang Tidak Sengaja Membentuk Peradaban Baru",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.350346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-robot.md",
+      "title": "Robot yang Mengelola Antrian Kehidupan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.350346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rumah-kosong.md",
+      "title": "Rumah Kosong dan Kegaduhan Viral yang Tidak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.351393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-rusa.md",
+      "title": "Rusa yang Hampir Menguasai Algoritma Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.351393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sambal-pedas.md",
+      "title": "Sambal Pedas yang Mengubah Nasib Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.352418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ketika Ninja Memutuskan Jadi Viral Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.352418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan Global yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.353449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-science-fiction.md",
+      "title": "Ketika Semua Orang Menjadi Ahli Fisika Kuantum Karena Tren",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.353449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sejarah.md",
+      "title": "Misteri Sendok Perak Napoleon yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.354468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Tingkat Lanjut yang Terlalu Populer untuk Ukurannya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.354468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-selfie.md",
+      "title": "Selfie Yang Menyelamatkan Dunia (Atau Tidak)",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.355646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-semak-belukar.md",
+      "title": "Fenomena Semak Belukar yang Tak Tertahankan",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.355646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-semboyan-perusahaan.md",
+      "title": "Kampanye Slogan Yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.356819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-senapan-mainan.md",
+      "title": "Ketika Senapan Mainan Menjadi Ikon Revolusi Digital",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.356819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-seniman-jalanan.md",
+      "title": "Parade Aneh yang Mengubah Dunia Semenjak Trotoar",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.357833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Revolusi Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.357833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sepatu-roda.md",
+      "title": "Sepatu Roda dan Revolusi Kehidupan Modern",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.358879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sepeda-onthel.md",
+      "title": "Fenomena Sepeda Onthel dan Teori Konspirasi Roda Ketiga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.358879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-serangan-hama.md",
+      "title": "Misteri Besar Serangan Hama dan Keajaiban Trending Topic",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.359997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-serangga.md",
+      "title": "Serangga Sempurna dan Fenomena yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.359997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-siaran-radio.md",
+      "title": "Kasus Aneh Siaran Radio yang Tidak Pernah Berhenti Viral",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.359997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sinar-laser.md",
+      "title": "Kongres Sinar Laser dan Ayam Goreng yang Tidak Terduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.361028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-singkongubi.md",
+      "title": "Revolusi Singkong dan Ubi yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.361028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sinyal-asap.md",
+      "title": "Ketika Dunia Memutuskan Kembali ke Sinyal Asap",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.362053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sirkus.md",
+      "title": "Sirkus Tak Berujung di Tengah Kehidupan Modern",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.362053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sistem-operasi-DOS.md",
+      "title": "DOS dan Revolusi Kuis Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.363077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Revolusi Dunia Perbincangan Online",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.363077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Melampaui Zaman",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.364167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-soto-jenis-baru.md",
+      "title": "Revolusi Soto Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.364167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sound-effects.md",
+      "title": "Ketika Dunia Tak Bisa Lepas dari Efek Suara",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.365192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-spidol-warna.md",
+      "title": "Fenomena Spidol Warna dan Kegilaan Nasional",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.365192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-studi-tur-murid-murid-SD.md",
+      "title": "Fenomena Misterius Studi Tur yang Menjadi Trending Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.365192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-suara-atau-jejak-hewan.md",
+      "title": "Kemegahan Jejak Tapir yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.366235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-suara-bising.md",
+      "title": "Persekongkolan Rahasia di Balik Suara Bising",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.366235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-suara-jangkrik.md",
+      "title": "Jangkrik dan Revolusi Media Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.367260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sumber-energi.md",
+      "title": "Energi Viral yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.367260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sumpit.md",
+      "title": "Ketika Dunia Dikuasai Oleh Sumpit",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.368349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sungai.md",
+      "title": "Sungai yang Tidak Pernah Cukup",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.368349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-sunyi-senyap.md",
+      "title": "Ketika Sunyi Senyap Jadi Tren yang Tak Pernah Padam",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.369374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-supermarket.md",
+      "title": "Ketika Supermarket Menjadi Pusat Alam Semesta",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.369374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-supernova-bintang.md",
+      "title": "Ketika Supernova Menjadi Sensasi Seperti Kopi Dalgona",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.370399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-surat-dalam-botol.md",
+      "title": "Ketika Surat Dalam Botol Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.371462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-surplus-panen.md",
+      "title": "Panen Abadi dan Kompetisi Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.371462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-suvenir-wisata.md",
+      "title": "Tren Abadi: Magnet Kulkas dari Desa Plokor",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.372552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.372552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tambak-ikan.md",
+      "title": "Keajaiban Tambak Ikan yang Menjadi Topik Abadi",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.373566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tanaman-karnivora.md",
+      "title": "Ketika Tanaman Karnivora Menjadi Selebriti Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.373566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tanaman-langka.md",
+      "title": "Perburuan Tanaman Langka dan Kompetisi Selfie Terbesar di Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.374587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ketika Brokoli Berpikir Bahwa Ia Adalah Bintang Pop",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.374587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tanda-baca-tambahan.md",
+      "title": "Ketika Tanda Baca Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.375611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tanda-tangan.md",
+      "title": "Tanda Tangan yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.375611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tarian-hujan.md",
+      "title": "Fenomena Viral Tarian Hujan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.376712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tas-belanja.md",
+      "title": "Tas Belanja dan Revolusi Sosial yang Tak Diduga",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.376712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tata-bahasa.md",
+      "title": "Revolusi Tata Bahasa di Kafe Kusut",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.377737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-teka-teki.md",
+      "title": "Misteri Teka-Teki yang Menjadi Viral Selamanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.377737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-telegram.md",
+      "title": "Ketika Telegram Menjadi Kunci Menyelamatkan Dunia (Atau Setidaknya, Warung Kopi)",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.378761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-telepati.md",
+      "title": "Telepati dan Perebutan Kue di Meja Kantin",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.378761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-telur-mata-sapi.md",
+      "title": "Fenomena Abadi Telur Mata Sapi yang Mendadak Tak Pernah Usang",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.379786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tenaga-nuklir.md",
+      "title": "Hari Ketika Tenaga Nuklir Menjadi Tren Mode Musiman",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.379786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-teropong.md",
+      "title": "Perang Teropong dan Kebangkitan Klub Pencinta Horizon",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.379786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tersandung.md",
+      "title": "Fenomena Tersandung yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.380876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tidur.md",
+      "title": "Tidur yang Menjadi Revolusi Global",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.380876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-toko-buku-loak.md",
+      "title": "Misteri Buku yang Selalu Hilang di Toko Buku Loak",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.381919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tokoh-figuran.md",
+      "title": "Kehebohan Figuran yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.381919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.382943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-traktiran.md",
+      "title": "Traktiran yang Menghancurkan Peradaban",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.382943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-traktor.md",
+      "title": "Traktor dan Fenomena #Traktorisme",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.383968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-trenggiling.md",
+      "title": "Trenggiling dan Teka-Teki Abadi Timeline Media Sosial",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.383968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-tulisan-sandi.md",
+      "title": "Tulisan Sandi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.385057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-turis-dari-planet-lain.md",
+      "title": "Wisatawan Antarplanet dan Fenomena Selfie Kosmik",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.385057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-udara-pegunungan.md",
+      "title": "Ketika Pegunungan Menjadi Viral dan Dunia Kehilangan Napas",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.385057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-ukiran-tangan.md",
+      "title": "Keajaiban Ukiran Tangan yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.386082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-vampir.md",
+      "title": "Pemilu Vampir Pertama di Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.387156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-vitamin-C.md",
+      "title": "Konspirasi Jeruk di Balik Vitamin C",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.387156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-waktu.md",
+      "title": "Waktu yang Selalu Terlambat",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.388180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-warung-pojok.md",
+      "title": "Warung Pojok dan Misteri Kehebohan yang Tak Kunjung Usai",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.388180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Werewolf dan Fenomena Hashtag yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.389296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-wisata-alam.md",
+      "title": "Hutan Misterius dan Panduan Wisata yang Terlalu Bersemangat",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.389296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-wisata-kota.md",
+      "title": "Wisata Kota Abadi: Fenomena Kota dengan Slogan Paling Jujur",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.390614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-zebra.md",
+      "title": "Zebra Itu Adalah Aku (Atau Mungkin Kamu)",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.390614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-trending-topic-selamanya-zombie.md",
+      "title": "Ketika Zombi Menjadi Influencer",
+      "path": "chatgpt/tematik/Trending Topik Selamanya/ketika-ini-menjadi-trending-topic-selamanya-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:16.391618+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1665,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1665,
+  "lastUpdated": "2025-05-09T03:30:15.640010+00:00"
+}

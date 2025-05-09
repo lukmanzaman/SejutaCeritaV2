@@ -1,0 +1,3519 @@
+{
+  "name": "Salah Mengartikan",
+  "path": "chatgpt/tematik/Salah Mengartikan",
+  "files": [
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Angket-Yang-Aneh.md",
+      "title": "Angket Kebahagiaan yang Membingungkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.883130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Ayam.md",
+      "title": "Ayam yang Salah Dimengerti",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.884452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Balon-Udara.md",
+      "title": "Balon Udara dan Misteri Papan Iklan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.884452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Ban-Bekas.md",
+      "title": "Ban Bekas dan Filosofi Kehidupan Nan Absurd",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.885572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Bantal-Guling.md",
+      "title": "Perjalanan Menyelamatkan Bantal Guling yang Hilang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.886125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Batu-Bata.md",
+      "title": "Batu Bata dan Seminar Nasional Solusi Kreatif",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.886125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Bawang-Putih.md",
+      "title": "Misteri Besar di Balik Bawang Putih",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.886125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Bebek.md",
+      "title": "Bebek, Bangau, dan Kekacauan di Tepi Danau",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.887127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Beras.md",
+      "title": "Salah Kaprah di Festival Beras Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.887926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Kejadian di Balik Rak Dapur",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.887926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Buah-Mangga.md",
+      "title": "Kesalahan Fatal dalam Memahami Mangga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.888929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Buah-Nanas.md",
+      "title": "Misteri Besar Nanas dan Surat Cinta yang Hilang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.888929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Buku-Catatan.md",
+      "title": "Buku Catatan yang Mengubah Takdir Angkutan Umum",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.888929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Bunga-Mawar.md",
+      "title": "Sebuah Kesalahan Romantis yang Terlalu Harfiah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.890307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Cendol.md",
+      "title": "Misi Rahasia Cendol di Tengah Konspirasi Pasar Malam",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.891309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Cermin.md",
+      "title": "Refleksi yang Tidak Refleksi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.891309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Cokelat-Batangan.md",
+      "title": "Konspirasi di Balik Cokelat Batangan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.892454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja dan Petualangan di Supermarket",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.892454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Dasi-Kupu-kupu.md",
+      "title": "Konferensi Kupu-Kupu dan Keajaiban Dasi yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.893458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Donat.md",
+      "title": "Donat Revolusi dan Kejadian Luar Biasa di Kantor Pajak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.893458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Drama-Radio.md",
+      "title": "Siaran Radio dan Misteri Lupa Pakai Kacamata",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.893458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Ember-air.md",
+      "title": "Kesalahpahaman Ember Air",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.894715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Gamelan.md",
+      "title": "Penyewaan Gamelan dan Misteri Kode Rahasia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.894715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Gelas.md",
+      "title": "Kaca yang Memecah Logika",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.895718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Gudang.md",
+      "title": "Gudang dan Kebingungan yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.895718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Halaman-rumah.md",
+      "title": "Halaman Rumah yang Salah Diartikan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.895718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Ikan-tuna.md",
+      "title": "Kesalahpahaman Tuna dan Konferensi Ikan Terbesar di Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.897047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Bencana Piknik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.897047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Kebingungan Penuh Logika",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.897047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Jendela.md",
+      "title": "Insiden di Konferensi Para Ahli: Jendela yang Disalahartikan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.898348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Jeruk.md",
+      "title": "Jeruk dan Kesalahan yang Paling Logis",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.898348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kacang.md",
+      "title": "Insiden Kacang yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.898348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kalkulator.md",
+      "title": "Kalkulator yang Membingungkan dan Seminar Nasional tentang Nomor 5318008",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.899350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kambing.md",
+      "title": "Goatonomics dan Kesalahpahaman Global",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.899350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kasur.md",
+      "title": "Kasur yang Membawa Malapetaka Logistik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.900667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kebun-binatang.md",
+      "title": "Kebun Binatang, Kesalahpahaman, dan Seekor Zebra yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.900667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Keju.md",
+      "title": "Keju yang Membuat Kota Geger",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.901730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Kesalahpahaman yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.901730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Konferensi Pangan Dunia yang Hampir Meledak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.902732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kerajinan-tangan.md",
+      "title": "Kerajinan Tangan yang Membuat Negara Hampir Bangkrut",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.902732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Keranjang.md",
+      "title": "Kesalahan Besar dalam Dunia Keranjang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.902732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kereta-Api.md",
+      "title": "Kesalahpahaman Kereta Api yang Tidak Terduga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.903975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kipas-Angin.md",
+      "title": "Kesalahpahaman Teknologi Kipas Angin yang Membawa Bencana",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.903975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kopi-Bubuk.md",
+      "title": "Masalah Filosofis Kopi Bubuk",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.904978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Korek-Api.md",
+      "title": "Korek Api dan Revolusi yang Gagal Romantis",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.904978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kue-lebaran.md",
+      "title": "Kesalahan Kue Lebaran Yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.904978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Kebodohan Kolektif",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.906312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Konspirasi Birokrasi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.906312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Lauk-pauk.md",
+      "title": "Lauk Pauk dan Teori Konspirasi yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.907312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Lem-Super.md",
+      "title": "Ramuan Misterius yang Mengubah Hari Hujan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.907312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Lilin.md",
+      "title": "Lilin Yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.908499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Lonceng.md",
+      "title": "Lonceng yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.908499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Madu-Lebah.md",
+      "title": "Kesalahpahaman Madu dan Lebah yang Membawa Malapetaka",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.909584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Mainan-Anak-anak.md",
+      "title": "Misteri Besar di Balik Kastil Plastik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.910597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Meja.md",
+      "title": "Kekacauan di Balik Interpretasi Meja",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.910597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Menu-sarapan.md",
+      "title": "Pagi yang Rumit di Restoran Dilema",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.911613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Mie-Instan.md",
+      "title": "Mie Instan dan Teori Konspirasi Absurd Sebuah Malam di Warung Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.911613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Nyamuk.md",
+      "title": "Seminar Nyamuk dan Kesalahpahaman yang Luar Biasa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.912636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Obeng.md",
+      "title": "Ketika Obeng Menjadi Inti Konflik Politik Lokal",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.912636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Oreo.md",
+      "title": "Misi Rahasia dan Kode Oreo",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.913669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Pakan-Ternak.md",
+      "title": "Petualangan Absurd di Dunia Pakan Ternak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.914534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Paku.md",
+      "title": "Kebijakan Paku yang Menyesatkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.914534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Panci.md",
+      "title": "Kegilaan di Balik Panci",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.915536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Patung.md",
+      "title": "Patung yang Tidak Bisa Dilewati",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.915536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Pelelangan.md",
+      "title": "Rugikan Pemenang Lelang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.915536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Permen-Karet.md",
+      "title": "Sebuah Kesalahan Besar di Balik Sebuah Permen Karet",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.917037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Piring.md",
+      "title": "Ketika Piring Menjadi Masalah Filosofis",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.917037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Pisang.md",
+      "title": "Pisang Sebagai Lambang Kesuksesan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.918039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Ilusi Besar di Tepi Pantai",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.918039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Roti-Bakar.md",
+      "title": "Roti Bakar yang Membakar Ambisi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.919151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Roti-Tawar.md",
+      "title": "Ketika Roti Tawar Menjadi Simbol Revolusi Perdagangan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.919151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sabun.md",
+      "title": "Sabun Sabun Dimanakah Kau?",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.920154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Misteri Peraturan Kantor",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.920154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sapi.md",
+      "title": "Sapi yang Tidak Pernah Sebenarnya Sapi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.921479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sapu-Lidi.md",
+      "title": "Kejadian Sapu Lidi dan Ilusi Kebersamaan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.921479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Selai-Kacang.md",
+      "title": "Kesalahpahaman Selai Kacang di Rapat Darurat Komunitas",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.922482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Selang-Air.md",
+      "title": "Selang Air dan Teori Konspirasi Kebocoran",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.923186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Semangka.md",
+      "title": "Kesalahpahaman Semangka yang Mengubah Kehidupan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.923186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sendok-garpu.md",
+      "title": "Seminar Sendok Garpu yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.924199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sepatu.md",
+      "title": "Sepatu dan Kesalahpahaman yang Membawa Bencana Festival",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.924199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Setrika.md",
+      "title": "Kisah Setrika dan Kesalahpahaman yang Menyetrum",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.925219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sikat-Gigi.md",
+      "title": "Manual Penggunaan Sikat Gigi yang Tidak Pernah Dibaca",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.925219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sisir.md",
+      "title": "Kesalahpahaman Sisir yang Berujung Pada Revolusi Kecil di Kantor",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.926233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sofa.md",
+      "title": "Sofa dan Seni Interpretasi yang Memusingkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.926233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sosis.md",
+      "title": "Petualangan Filosofis di Warung Sosis",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.927054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Sprei.md",
+      "title": "Sprei Yang Menyebabkan Kekacauan di Kantor Desa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.927054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Susu-Kaleng.md",
+      "title": "Perburuan Besar di Lorong Supermarket",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.928056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Tanaman-hias.md",
+      "title": "Misteri Besar di Balik Tanaman Hias Milik Pak Tarmuji",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.928056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Tas-Sekolah.md",
+      "title": "Tas Sekolah yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.928902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Teh-Hijau.md",
+      "title": "Perdebatan Teh Hijau dan Rahasia Klub Detoksifikasi Rahasia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.928902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Telur-Asin.md",
+      "title": "Kegemparan Telur Asin di Tengah Rapat Penting",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.928902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kekacauan di Seminar Tahu",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.930236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Terompet.md",
+      "title": "Konser Terompet yang Ternyata Bukan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.930236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Topi.md",
+      "title": "Ketika Topi Menjadi Simbol Revolusi Tak Terduga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.931271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Uang-receh.md",
+      "title": "Ketika Uang Receh Menjadi Lebih Berharga dari Perak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.931790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Udang-Goreng.md",
+      "title": "Ketika Udang Goreng Menjadi Simbol Revolusi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.931790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Wortel.md",
+      "title": "Misteri Wortel yang Disalahartikan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.932776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-Yoghurt.md",
+      "title": "Yoghurt dan Konferensi Kebingungan Besar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.932776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-action-figure.md",
+      "title": "Kegagalan Logis di Balik Sebuah Action Figure",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.933778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-akrobat.md",
+      "title": "Kesalahan Fatal Akrobatik di Kantor Kecil",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.933778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-akuarium.md",
+      "title": "Kebingungan Besar di Balik Akuarium",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.933778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-album-foto.md",
+      "title": "Album Foto dan Rahasia Keluarga yang Salah Paham",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.935129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-alien-miskroskopis.md",
+      "title": "Eksperimen Terakhir Dr. Jaminus",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.935129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-alternatif-dari-internet.md",
+      "title": "Alternatif Internet, Sebuah Kesalahpahaman Epik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.936132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-alun-alun.md",
+      "title": "Alun-Alun dan Ambiguitas yang Menggelitik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.936132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-alur-cerita.md",
+      "title": "Kekacauan di Klub Diskusi Buku",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.936132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-anggota-DPR.md",
+      "title": "Rapat Paripurna di Kelas Yoga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.937584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-angin-ribut.md",
+      "title": "Kekeliruan Angin Ribut dan Konspirasi Topi Jerami",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.937584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-angin.md",
+      "title": "Sebuah Kesalahpahaman Tentang Angin Dan Kue Ulang Tahun",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.938696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-anjing-laut.md",
+      "title": "Anjing Laut dan Es Krim Vanila yang Hilang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.939894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-arsip-digital.md",
+      "title": "Kesalahan Arsip Digital dan Kucing yang Hilang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.939894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kesalahan yang Sangat Tidak Rahasia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.939894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-asam-cuka.md",
+      "title": "Ketika Dunia Diperbaiki dengan Asam Cuka",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.943053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi yang Menjamin Ketidakmungkinan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.944126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-audisi-superhero.md",
+      "title": "Audisi Terburuk yang Pernah Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.945146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-awan-mendung.md",
+      "title": "Langit Mendung dan Konferensi Cuaca yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.945146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ayam-goreng.md",
+      "title": "Ayam Goreng yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.951463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-badai-salju.md",
+      "title": "Badai Salju dan Dilema Layanan Antar Pizza",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.952467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bajak-laut.md",
+      "title": "Bajak Laut di Seminar Keamanan Siber",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.953467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-baju-baru.md",
+      "title": "Keajaiban Interpretasi Baju Baru Pak Gino",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.954560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-baju-bekas.md",
+      "title": "Perang Baju Bekas di Toko Amal",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.954948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-baju-hazmat.md",
+      "title": "Baju Hazmat dan Kesalahan Fatal Seorang Pejalan Kaki",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.954948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bakso.md",
+      "title": "Bakso Sebagai Akibat Kesalahpahaman yang Paling Berbahaya",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.955950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-balsem-gosok.md",
+      "title": "Kebingungan di Antara Aroma Balsem Gosok",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.955950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-banjir.md",
+      "title": "Banjir yang Ternyata Bukan Banjir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.956936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kesalahpahaman yang Mengubah Dunia Belanja Online",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.956936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-barang-retro.md",
+      "title": "Retro yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.957938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-barang-teraneh-yang-dijual-online.md",
+      "title": "Kegilaan di Balik Keranjang Belanja Online",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.957938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bayangan.md",
+      "title": "Bayangan yang Tak Pernah Memesan Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.958831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bedak-talkum.md",
+      "title": "Kesalahpahaman Bedak Talkum dan Konferensi Internasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.958831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bekal-makanan.md",
+      "title": "Bekal Misterius dan Kesalahpahaman yang Mengenyangkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.959834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bekal-piknik.md",
+      "title": "Piknik Penuh Kesalahpahaman",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.959834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-belalang.md",
+      "title": "Belalang yang Mengubah Takdir Seminar Perkotaan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.960652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-belanja-bulanan.md",
+      "title": "Kalender, Lumbung, dan Kekacauan di Supermarket",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.960652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-benda-luar-angkasa-supermassive.md",
+      "title": "Seminar Astrofisika Paling Membingungkan dalam Sejarah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.960652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-berenang.md",
+      "title": "Klub Renang dan Kompetisi Meluncur Paling Licin",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.961942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-berita-dunia.md",
+      "title": "Kekacauan Bermula di Kedai Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.961942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-berjalan-mundur.md",
+      "title": "Logika yang Tersandung di Trotoar Kehidupan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.963167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-berkedip.md",
+      "title": "Misteri Besar di Balik Kompetisi Berkedip Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.963167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-berkemah.md",
+      "title": "Petualangan Berkemah yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.964170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-berkeringat.md",
+      "title": "Kesalahpahaman yang Berkeringat",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.964652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-berlari.md",
+      "title": "Lari Lari Kenapa Kamu Berjalan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.964652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bernyanyi.md",
+      "title": "Kelas Paduan Suara Dan Kesalahpahaman Yang Melodius",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.965655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bersih-bersih-mingguan.md",
+      "title": "Operasi Kebersihan yang Berubah Menjadi Misi Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.965655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bersin.md",
+      "title": "Ketika Bersin Menjadi Konspirasi Global",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.965655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-beruang.md",
+      "title": "Beruang Itu Bukan untuk Dipeluk",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.967067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bicara-cepat.md",
+      "title": "Perselisihan di Kedai Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.967067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bintang-jatuh.md",
+      "title": "Harapan, Bintang Jatuh, dan Kecelakaan di Lapangan Parkir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.968069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bintang-laut.md",
+      "title": "Ketika Bintang Laut Menjadi Masalah Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.968069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-biografi.md",
+      "title": "Biografi yang Salah dan Kursi Kuliah yang Hilang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.968069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bioluminescence.md",
+      "title": "Cahaya Ajaib dan Pesta Pantai yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.969453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-biskuit.md",
+      "title": "Kekacauan Konferensi Biskuit",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.969453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bisnis-kripto-abal-abal.md",
+      "title": "Bisnis Kripto Abal-Abal dan Kegagalan Memahami Konsep",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.970457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bola-plastik.md",
+      "title": "Bola Plastik dan Keabsurdan di Lapangan Parkir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.970457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.971461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-buah-ara.md",
+      "title": "Kesalahan Fatal dalam Dunia Buah-Buahan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.971461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-buah-labu.md",
+      "title": "Kekacauan Festival Labu dan Misteri Buku Resep",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.971461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-buah-segar.md",
+      "title": "Kesalahan Fatal di Balik Label Buah Segar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.972880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-budaya-amerika-americana.md",
+      "title": "Pameran Americana Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.972880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-budaya-jepang.md",
+      "title": "Samurai Sushi dan Konvensi Cosplay Malang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.973882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-budaya-mesir-kuno.md",
+      "title": "Piramida Terbalik dan Misteri Kepala Kucing",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.974602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-budaya-mesopotamia-kuno.md",
+      "title": "Mitos Kunyit dan Kecelakaan Budaya",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.974602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-budaya-viking.md",
+      "title": "Seminar Budaya Viking dan Helm dengan Tanduk",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.975604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Perjalanan di Dunia yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.975604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-bulan-purnama.md",
+      "title": "Kesalahpahaman Bulan Purnama dan Kalender Peramal Desa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.975604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-burung-bangau.md",
+      "title": "Bangau yang Bukan Bangau",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.976940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-burung-merak.md",
+      "title": "Burung Merak di Balik Konspirasi Perpustakaan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.976940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-burung-merpati-pos.md",
+      "title": "Klub Burung Merpati dan Surat Misterius",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.977942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.978337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-burung-unta.md",
+      "title": "Burung Ajaib yang Ternyata Biasa Saja",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.978337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-cabai.md",
+      "title": "Petualangan Suram Si Cabai Lintas Pasar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.979340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil dan Kopi Tanpa Gula",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.979840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-cegukan.md",
+      "title": "Cegukan yang Salah Diartikan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.979840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perburuan Cincin Emas di Pasar Loak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.980944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-cerita-pendek.md",
+      "title": "Strategi Cerdas untuk Membeli Semangka",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.980944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-cerobong-asap.md",
+      "title": "Cerobong Asap dan Kesalahpahaman yang Membakar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.981947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Kesalahpahaman yang Berharga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.982573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-danau.md",
+      "title": "Danau yang Bukan Danau",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.982573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-daur-ulang.md",
+      "title": "Petualangan Tong Sampah Berwarna",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.983575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-desain-font.md",
+      "title": "Komedi Tipografi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.983575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-desain-logo.md",
+      "title": "Logo Kentang yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.983575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-dinding-tembok.md",
+      "title": "Kesalahpahaman Epik Antara Dinding dan Tembok",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.984896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-donasisumbangan.md",
+      "title": "Hari Ketika Donasi Jadi Bencana Logistik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.984896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-dosen-filsafat.md",
+      "title": "Paradoks Teh dan Filosofi Terbalik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.986019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-drama-berseri.md",
+      "title": "Drama yang Salah Dimengerti",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.986664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-drama-sekolah.md",
+      "title": "Salah Paham di Panggung Fantasi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.987669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-drum-alat-musik.md",
+      "title": "Kesalahpahaman yang Berdentum Hebat",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.987669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ekonomi-global.md",
+      "title": "Ekonomi Global dan Kesalahan yang Mendunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.988667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ensiklopedia.md",
+      "title": "Kisah Ensiklopedia dan Konser Kucing yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.988667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-es-krim.md",
+      "title": "Misteri Es Krim dan Perburuan Bermakna",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.988667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-es-teh.md",
+      "title": "Es Teh dan Drama Kantin yang Absurditasnya Menginspirasi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.990047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-etalase-toko.md",
+      "title": "Sang Pencari Sepatu dan Etalase Misterius",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.991074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-fairytaledongeng.md",
+      "title": "Kacau Balau di Festival Dongeng Desa Kembang Gading",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.991549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-fans-club.md",
+      "title": "Klub Penggemar Angin",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.991549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-fenomena-pasang-surut.md",
+      "title": "Teori Pasang Surut dan Kambing Berkacamata",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.992552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-film-berbiaya-murah.md",
+      "title": "Kesalahpahaman Epik di Festival Film Murah Meriah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.992552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-film-kartun.md",
+      "title": "Kesalahpahaman Kartun yang Membingungkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.992552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-firaun-mesir.md",
+      "title": "Kesalahpahaman Firaun dan Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.993879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-fosil.md",
+      "title": "Fosil yang Terlalu Dimaknai",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.993879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-funitur-jenis-baru.md",
+      "title": "Ketika Sofa Baru Menjadi Revolusi Gerakan Yoga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.994988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-galaksi-bintang.md",
+      "title": "Insiden di Taman Observatorium",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.995451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-game-komputer.md",
+      "title": "Kesalahpahaman Fatal Seputar Game Strategi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.995451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gang-kecil.md",
+      "title": "Kesalahan Interpretasi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.996454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-garam-himalaya.md",
+      "title": "Perdebatan Garam Himalaya di Tengah Festival Kuliner Desa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.996454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gas-mulia.md",
+      "title": "Gas Mulia dan Kesalahpahaman yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.997324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gaun-malam.md",
+      "title": "Malam Gaun yang Menggelikan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.997324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gaya-hidup-alternatif.md",
+      "title": "Klub Vegan yang Tertukar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.998326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gaya-potongan-rambut.md",
+      "title": "Salon Keabadian dan Kesalahpahaman yang Fatal",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.998326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat dan Kesalahpahaman yang Menanjak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.998326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Kesalahpahaman di Balik Kejayaan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.999641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-geografi.md",
+      "title": "Peta yang Membingungkan dan Kebun Rahasia di Lokasi yang Salah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.999641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gerakan-lambat.md",
+      "title": "Strategi Gerakan Lambat di Turnamen Catur Antarwarung",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.000643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Perburuan Sandwich Misterius",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.000643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gerimis.md",
+      "title": "Gerimis yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.001811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gitar.md",
+      "title": "Konspirasi Gitar dan Perang Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.001811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Sabuk Pengaman",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.002815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gosip-selebriti.md",
+      "title": "Rahasia Besar di Balik Sang Penyanyi dan Seekor Alpaka",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.002815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-gunung-berapi.md",
+      "title": "Hari yang Menyala di Desa Cinderamata",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.003988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-halilintar.md",
+      "title": "Halilintar di Tengah Kelas Yoga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.003988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-halte-bus.md",
+      "title": "Revolusi Halte yang Tak Pernah Terjadi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.004992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-hantu.md",
+      "title": "Misteri Hantu Tukang Ledeng",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.004992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-harapan.md",
+      "title": "Kursi Pijat dan Salah Paham yang Epik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.006132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-harmonika.md",
+      "title": "Harmoni di Antara Kekacauan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.006132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-harta-karun.md",
+      "title": "Misteri Peta Harta yang Ternyata adalah Denah Pipa Ledeng",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.007137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-helm.md",
+      "title": "Helm yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.007137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-hewan-purba.md",
+      "title": "Dinosaurus Plastik Dan Kebodohan Arkeolog Modern",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.008390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-hujan-es.md",
+      "title": "Langit yang Salah Paham",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.008390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-hukum-fisika.md",
+      "title": "Ketika Gravitasi Menjadi Masalah Pribadi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.008390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Baru dan Kekacauan yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.009883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-hutan-lebat.md",
+      "title": "Kesalahan Logis di Balik Hutan Lebat",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.009883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-hutan-yang-lebat.md",
+      "title": "Petualangan di Hutan yang Sangat \"Lebat\"",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.011324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ikan-asin.md",
+      "title": "Kesalahpahaman Ikan Asin dan Konferensi Rahasia yang Kacau",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.011324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ikan-hias.md",
+      "title": "Akuarium yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.012552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ikan-hiu.md",
+      "title": "Ketika Hiu yang Dimaksud Ternyata Bukan Hiu",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.012552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ikan-mas.md",
+      "title": "Kisah Absurd Seorang Pecinta Akuarium Dan Restoran Seafood",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.013555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-isi-dompet.md",
+      "title": "Dompet Misterius dan Keanehan Logika Sepulang Kerja",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.013555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-isi-kulkas.md",
+      "title": "Misteri Ayam Beku yang Ternyata Bukan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.014609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-isyarat-tangan.md",
+      "title": "Tanda Tangan yang Membingungkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.014609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-iuran-warga.md",
+      "title": "Ketika Iuran Warga Berubah Jadi Pertemuan Rahasia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.015610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-jalan-buntu.md",
+      "title": "Petualangan Jalan Buntu yang Tidak Disangka",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.015610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-jasa-pencucian.md",
+      "title": "Kesalahan Fatal di Toko Cuci Segalanya",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.015610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-jejak-kaki.md",
+      "title": "Jejak Misterius di Taman Bungkus Nasi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.017032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-joged-dangdut.md",
+      "title": "Joged Dangdut dan Kesalahan Fatal Seorang Ahli Linguistik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.017032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-junk-food.md",
+      "title": "Junk Food dan Revolusi Bangunan Miniatur",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.018223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kabut-tebal.md",
+      "title": "Kabut Adalah Sup Raksasa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.018223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kacamata-baca.md",
+      "title": "Kacamata Ajaib yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.018223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kacamata.md",
+      "title": "Pria yang Menyewa Kacamata",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.019619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kaligrafi.md",
+      "title": "Misteri Kaligrafi di Warung Kopi Pinggir Jalan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.019619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kamus.md",
+      "title": "Kamus dan Bencana di Kantor Distrik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.019619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Kesalahan Fatal yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.021026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kantong-baju.md",
+      "title": "Insiden Kantong Misterius di Toko Serba Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.021026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kapal-karam.md",
+      "title": "Kesalahan Kapal Karam yang Berakhir pada Kompetisi Memasak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.022029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kapal-pesiar.md",
+      "title": "Salah Kaprah Kapal Pesiar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.022538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kapal-selam.md",
+      "title": "Kesalahpahaman yang Menenggelamkan Diri",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.022538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kapsul-obat.md",
+      "title": "Kapsul Ajaib dan Logika yang Tersandung",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.023540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-karakter-NPC.md",
+      "title": "Panduan Hidup dari NPC Paling Bijak di Toko Kelontong",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.023540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kaset-pita.md",
+      "title": "Kaset Pita dan Konspirasi yang Memusingkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.024427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-keadaan-distopia.md",
+      "title": "Sebuah Kesalahan Distopia yang Tak Termaafkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.024427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-keadaan-utopia.md",
+      "title": "Kota yang Terlalu Sempurna",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.025429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kebahagiaan.md",
+      "title": "Kebahagiaan Adalah Kucing yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.025429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Pajak dan Kekacauan di Toko Roti Samping Kantor Pajak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.026498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kebingungan.md",
+      "title": "Kekacauan di Antara Dua Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.027071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kebosanan.md",
+      "title": "Kebosanan Adalah Sebuah Kejahatan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.027071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kebun-sayur.md",
+      "title": "Kisah Kebun Sayur yang Terlalu Logis Sampai Melenceng",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.028073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kecambah.md",
+      "title": "Kompetisi Nasional Penangkar Kecambah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.028519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kedinginan.md",
+      "title": "Memahami Kedinginan dengan Cara yang Paling Salah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.028519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kegalauan.md",
+      "title": "Ketika Kegalauan Diterjemahkan Menjadi Sebuah Proyek Seni Publik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.029522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kegiatan-merambah-pantai.md",
+      "title": "Perjalanan Epik Mencari Makna Merambah Pantai",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.029522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kehabisan-persediaan.md",
+      "title": "Persatuan Orang-Orang yang Kehilangan Gula",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.029522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kehausan.md",
+      "title": "Petualangan Seorang Lelaki yang Haus Akan Jawaban",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.030931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kehidupan-santai.md",
+      "title": "Liburan Santai di Rumah yang Ternyata Bencana Logistik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.030931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kekenyangan.md",
+      "title": "Kekenyangan yang Membingungkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.031934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kelaparan.md",
+      "title": "Kelaparan dan Logika yang Nyaris Membakar Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.031934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kelelawar.md",
+      "title": "Malam di Balai Pertemuan Kelelawar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.031934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kelomanghermit-crab.md",
+      "title": "Kelomang dan Insiden di Pusat Informasi Laut",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.033343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kepanasan.md",
+      "title": "Kepanasan yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.033343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kepiting.md",
+      "title": "Kepiting yang Hilang Tapi Tidak Benar-benar Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.034500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Kuliner Kerang Yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.035520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-keripik.md",
+      "title": "Kegagalan Epik di Festival Keripik Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.035520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kertas-kosong.md",
+      "title": "Bencana Diplomatik Akibat Kertas Kosong",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.036526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kerupuk.md",
+      "title": "Kerupuk yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.037209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kesepian.md",
+      "title": "Seminar Kesepian dan Kursi yang Saling Membenci",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.037209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kisah-petualangan.md",
+      "title": "Petualangan Botol Saus yang Hampir Mengubah Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.038243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kliping-berita.md",
+      "title": "Kliping Berita dan Kucing yang Tidak Pernah Hilang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.038243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-koboi.md",
+      "title": "Koboi di Tengah Kota yang Salah Paham",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.039266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-koleksi-perangko.md",
+      "title": "Perangko dan Misteri Surat Cinta yang Tak Pernah Sampai",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.039266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kombinasi-warna.md",
+      "title": "Warna Hijau yang Mengubah Takdir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.039266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-komputer-kuantum.md",
+      "title": "Komputer Kuantum yang Mencetak Mie",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.040293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kopi-instan.md",
+      "title": "Kopi Instan dan Misteri yang Tak Terduga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.041122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kosmetik.md",
+      "title": "Kegagalan Kosmetik yang Berujung Pada Kompetisi Masak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.041122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kota-bawah-tanah.md",
+      "title": "Kekeliruan Arkeolog Amatir dan Mitos Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.042124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kriteria-barang-mewah.md",
+      "title": "Malapetaka Lelang Barang Mewah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.042124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kuda-terbang.md",
+      "title": "Kuda-Kuda Melawan Langit",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.043027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kuliner-ekstrim.md",
+      "title": "Menu Rahasia yang Hampir Memusnahkan Sebuah Kota Kecil",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.043027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kunang-kunang.md",
+      "title": "Perburuan Kunang-Kunang yang Ternyata Bukan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.043027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kura-kura.md",
+      "title": "Hari Ketika Kura-Kura Menjadi Topik Konferensi Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.044297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman yang Mendefinisikan Hidup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.044937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lagu-pengantar-tidur.md",
+      "title": "Nyanyian Rahasia di Balik Jendela",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.044937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi dan Revolusi Kamar Gelap",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.045940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lapangan-kosong.md",
+      "title": "Kejadian di Lapangan Kosong yang Tidak Kosong",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.045940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-laut-dalam.md",
+      "title": "Laut Dalam dan Misteri Kursus Memasak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.046791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lelucon.md",
+      "title": "Klub Humor dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.046791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lemari-besi.md",
+      "title": "Lemari Besi yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.047793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-libur-panjang.md",
+      "title": "Salah Mengartikan Libur Panjang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.047793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.047793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Misteri Salad Warna-Warni",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.049212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Rahasia Mesin Penjual Otomatis",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.049212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lumba-lumba.md",
+      "title": "Malam Panjang di Klub Lumba-Lumba",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.050215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-lupa.md",
+      "title": "Misteri Lupa Lupa yang Membingungkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.050215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-makan.md",
+      "title": "Kesalahan Makan yang Menelan Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.051390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-makanan-fermentasi.md",
+      "title": "Kompetisi Kimchi Paling Aneh di Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.051390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mandi.md",
+      "title": "Kekacauan Soap Opera di Pagi Hari",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.052391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-manusia-masa-depan.md",
+      "title": "Pria dan Mesin Waktu Kecap",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.052391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-manusia-purba.md",
+      "title": "Misteri Fosil yang Memesan Latte",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.053549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-marketing.md",
+      "title": "Strategi Marketing Terbaik yang Melibatkan Seekor Kuda",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.053549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-martabak.md",
+      "title": "Martabak dan Pengertian yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.054552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mata-uang-kuno.md",
+      "title": "Kekacauan di Balai Lelang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.055037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Kebingungan yang Epik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.055037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-matahari-terbit.md",
+      "title": "Mitos Terbitnya Matahari dan Teori Orang yang Terlalu Pagi Bangun",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.056040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-matematika.md",
+      "title": "Seminar Akbar untuk Menyelesaikan Masalah Lima Sama dengan Dua",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.056040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-memasak.md",
+      "title": "Memasak Sempurna ala Buku Manual Mesin Cuci",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.056040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-membaca-terbalik.md",
+      "title": "Kesalahan Fatal di Kedai Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.057437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-membaca.md",
+      "title": "Bacaan yang Salah dan Kehidupan yang Berubah Selamanya",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.057437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mengantuk.md",
+      "title": "Konspirasi Mengantuk di Balik Rapat Rahasia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.058440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mengetik.md",
+      "title": "Kode Rahasia yang Salah Paham",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.058901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-menguap-ngantuk.md",
+      "title": "Menguap dan Konferensi Rahasia yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.058901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mental-baja.md",
+      "title": "Mental Baja yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.059903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mikroskop.md",
+      "title": "Mikroskop dan Drama Paling Tidak Diperlukan di Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.059903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mimpi-buruk.md",
+      "title": "Mimpi Buruk di Balik Kesalahan Memasak Sup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.061233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mimpi.md",
+      "title": "Tafsir Mimpi dan Kucing yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.061233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-miniatur-hewan-plastik.md",
+      "title": "Kejadian di Pameran Miniatur Hewan Plastik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.062235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-minuman-non-alkohol.md",
+      "title": "Klub Teh Tanpa Kandungan Alkohol",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.062235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-minuman-soda.md",
+      "title": "Gelas Soda dan Kesalahpahaman yang Menggelegak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.063337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-minyak-angin.md",
+      "title": "Minyak Angin dan Konspirasi Kesejukan yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.063337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Hitam Putih dan Kesalahan Paling Brilian di Abad Ini",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.064339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-msg-monosodium-glutamat.md",
+      "title": "Masalah MSG yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.064339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-mumi-mesir.md",
+      "title": "Petualangan Konyol di Balik Kesalahpahaman Mumi Mesir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.065340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-musik-instrumental.md",
+      "title": "Konser Klarinet yang Ternyata Bukan Klarinet",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.065340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-musim-gugur.md",
+      "title": "Kehebohan di Festival Daun Jatuh",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.066391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-nada-musik.md",
+      "title": "Nada Musik dan Kekacauan di Konferensi Internasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.066391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-nafsu-makan.md",
+      "title": "Nafsu Makan Yang Salah Tafsir di Sebuah Restoran Fusion",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.067391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-nasi.md",
+      "title": "Pertanyaan Filosofis Tentang Nasi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.067391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-naskah-kuno.md",
+      "title": "Buku Tua dan Ramalan yang Salah Paham",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.068428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-nelayan.md",
+      "title": "Nelayan yang Tidak Pernah Menyentuh Air",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.068428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-nostalgia.md",
+      "title": "Klub Nostalgia dan Kue Lapis Misterius",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.069361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-novel-klasik.md",
+      "title": "Klub Buku dan Kejadian yang Memalukan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.069361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-obat-batuk-sirup.md",
+      "title": "Kesalahpahaman Sirup Batuk dan Revolusi Kecil di Apotek",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.070363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-obat-nyamuk.md",
+      "title": "Perjalanan Lintas Desa untuk Mencari Obat Nyamuk",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.070363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-olahraga-tinju.md",
+      "title": "Tinju dan Kesalahpahaman Besar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.071332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-otak-yang-cerdas.md",
+      "title": "Kesalahan Fatal di Balik Otak Cerdas",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.071332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Siput dan Perdebatan Filosofis di Tribun",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.072432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-papan-reklame.md",
+      "title": "Kesalahpahaman dan Semangkuk Sup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.072432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-paracetamol.md",
+      "title": "Ketika Paracetamol Membawa Perubahan Hidup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.073361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Pertukaran yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.073361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pedang-mainan.md",
+      "title": "Perkara Pedang Mainan dan Kekacauan yang Tak Disengaja",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.074364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pejalan-kaki.md",
+      "title": "Kesalahpahaman Pejalan Kaki yang Meledakkan Pilates Komunitas",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.074364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pelangi-sore.md",
+      "title": "Kesalahpahaman Pelangi Sore dan Kegagalan Logistik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.075218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pembaca-berita.md",
+      "title": "Pembaca Berita yang Terjebak dalam Putaran Kata-Kata",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.075218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-penemuan-bersejarah.md",
+      "title": "Konspirasi Sendok Perunggu Kuno di Museum Kota",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.075218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pengetahuan-trivia.md",
+      "title": "Dilema Pengetahuan Trivia di Tengah Kuis Malam",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.076436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-penggemukan-ternak.md",
+      "title": "Penggemukan Ternak dan Kesalahpahaman Spektakuler",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.076436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-penghuni-apartemen.md",
+      "title": "Kisah Tentang Penghuni Apartemen yang Disalahartikan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.077631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-penghuni-gua.md",
+      "title": "Kekeliruan Logis dalam Pertemuan dengan \"Penghuni Gua\"",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.077631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-penjual-kaki-lima.md",
+      "title": "Kesalahan Fatal yang Membawa Kebingungan tentang Kaki Lima",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.078634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-penyakit-karangan.md",
+      "title": "Penyakit Karangan dan Kegilaan di Klinik Harapan Makmur",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.078634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-penyu.md",
+      "title": "Penyu yang Tidak Pernah Berlibur",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.078634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perang-makanan.md",
+      "title": "Perang Makanan yang Salah Tafsir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.080134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru yang Salah Tafsir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.080134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perbaikan-jalan.md",
+      "title": "Jalan yang Salah Tapi Tetap Diperbaiki",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.081135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perbaikan-rumah.md",
+      "title": "Renovasi yang Kebablasan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.081135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Tikungan Misterius dan Pengembara yang Bingung",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.082327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perikanan.md",
+      "title": "Kesalahan Fatal dalam Mengartikan Perikanan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.082327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perisa-makanan-buatan.md",
+      "title": "Misteri Tersembunyi di Balik Rasa Es Krim Stroberi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.094204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perjalaman-antariksa.md",
+      "title": "Strategi Perjalanan Antariksa Paling Mengguncang Kantin Desa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.095339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perjalanan-darat.md",
+      "title": "Perjalanan Darat yang Sangat Tidak Masuk Akal (Tapi Tetap Logis)",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.096343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perjalanan-laut.md",
+      "title": "Ketika Mencari Pulau Impian, Justru Bertemu Warga yang Salah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.096343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-perjalanan-udara.md",
+      "title": "Petualangan Konyol di Terminal Bandara",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.097548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-permainan-kartu.md",
+      "title": "Turnamen Kartu dan Kekacauan Logika",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.097548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-permainan-sulap.md",
+      "title": "Ilusi Sulap dan Huru-Hara di Balai Desa",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.098550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-permainan-ular-tangga.md",
+      "title": "Strategi Baru Naik Tangga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.098550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-permen-coklat.md",
+      "title": "Insiden Coklat dan Sepatu Hak Tinggi di Kantor Pajak",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.098550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-permen-rasa-baru.md",
+      "title": "Permen Rasa Waktu dan Kekacauan di Toko Kelontong",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.099915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-persaingan-antar-kementrian.md",
+      "title": "Sebuah Kompetisi yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.099915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-persilangan-hewan-antar-spesies.md",
+      "title": "Kebingungan di Balik Persilangan Hewan yang Salah Diartikan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.100917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan Misterius di Balik Kebun Rahasia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.101725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik yang Ternyata Setrika Uap",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.101725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pesta-tidak-jelas.md",
+      "title": "Sebuah Undangan yang Memusingkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.102727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-peta-dunia.md",
+      "title": "Peta Dunia yang Tersesat di Dunia Nyata",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.102727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-petir-menyambar.md",
+      "title": "Petir Dan Pengakuan Yang Menggemparkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.103616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-piano.md",
+      "title": "Kesalahan Fatal dalam Kursus Piano",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.103616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pikiran.md",
+      "title": "Pikiran yang Tak Pernah Tertangkap Basah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.103616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pintu-gerbang.md",
+      "title": "Gerbang Misteri Klub Penggemar Bonsai",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.104921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-piring-terbang.md",
+      "title": "Piring Terbang dan Koloni Bebek yang Marah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.104921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pisau.md",
+      "title": "Pisau untuk Mengiris Waktu",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.105977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pistol-air.md",
+      "title": "Insiden Pistol Air di Pertemuan Rahasia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.105977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pizza.md",
+      "title": "Pizza yang Menjadi Instruksi Keselamatan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.106979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pohon-tertinggi.md",
+      "title": "Kompetisi Pohon Tertinggi yang Berujung Malapetaka",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.107418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-politik-nasional.md",
+      "title": "Partai Ayam Goreng dan Revolusi yang Salah Sasaran",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.107418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pomade.md",
+      "title": "Salah Kaprah Pomade dan Kekacauan di Sore Hari",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.108420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Menuntun pada Kekacauan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.108420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-printer-makanan-3D.md",
+      "title": "Printer yang Membingungkan dan Roti yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.108420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-procrastination.md",
+      "title": "Proyek Penyelamatan Dunia yang Terlalu Ditunda",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.109775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-protein-shake.md",
+      "title": "Protein Shake dan Kesalahpahaman yang Berotot",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.109775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-pupuk-kandang.md",
+      "title": "Pupuk Kandang dan Misteri di Balik Taman Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.110777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-putri-duyung.md",
+      "title": "Putri Duyung dan Kursus Renang untuk Pemula",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.110777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rakit.md",
+      "title": "Operasi Penyelamatan Rakit yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.111966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru dan Kepanikan Kota Kecil",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.111966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rambut-palsu.md",
+      "title": "Salah Paham yang Berbulu",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.111966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ramuan-minuman.md",
+      "title": "Ramuan Minuman dan Kekeliruan yang Berbuah Bencana",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.113467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ransum-makanan.md",
+      "title": "Masalah Ransum dan Kue Stroberi yang Tak Kunjung Habis",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.114471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rasa-malas.md",
+      "title": "Akademi Pelatihan untuk Para Pemalas Profesional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.114471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rasa-penasaran.md",
+      "title": "Pengusaha Kolak dan Misteri Rasa Penasaran yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.115471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rasi-bintang.md",
+      "title": "Klub Prakiraan Cuaca Berdasar Rasi Bintang yang Kurang Tepat",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.116166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rawa-yang-seram.md",
+      "title": "Rawa yang Sebenarnya Restoran Vegan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.116166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok di Atas Kepala",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.117169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-reklamasi-pantai.md",
+      "title": "Ketika Reklamasi Pantai Dianggap Sebagai Perlombaan Reklamasi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.117169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rempah-rempah.md",
+      "title": "Bumbu Rahasia dan Kesalahpahaman yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.118151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rental-kendaraan-aneh.md",
+      "title": "Misteri Rent-A-Kendaraan dan Kelelawar Plastik yang Memesona",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.118151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-resep-nenek.md",
+      "title": "Resep Nenek dan Misteri Lada Tiga Belas",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.118151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-restoran.md",
+      "title": "Restoran yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.119474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ribuan-akun-gmail.md",
+      "title": "Kejadian Tak Terduga di Balik Ribuan Gmail",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.119474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-robot.md",
+      "title": "Robot yang Salah Paham Jadi Tukang Kebun",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.120594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rumah-kosong.md",
+      "title": "Kekacauan di Rumah Kosong",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.120594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-rusa.md",
+      "title": "Kekeliruan Rusa yang Berujung pada Seminar Tak Terduga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.121596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sambal-pedas.md",
+      "title": "Sambal Pedas yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.122070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Masalah Ninja di Restoran Sushi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.122070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sarung-tangan.md",
+      "title": "Kisah Sarung Tangan dan Kesalahpahaman yang Mengubah Perjalanan Hidup",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.123072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-science-fiction.md",
+      "title": "Kesalahpahaman Antara Rocket Science dan Rocket Salad",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.123072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sejarah.md",
+      "title": "Sejarah yang Salah Tafsir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.123072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Rahasia dan Kesalahpahaman Paling Besar di Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.124449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-selfie.md",
+      "title": "Ketika Selfie Menjadi Ritual Keberhasilan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.124449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-semak-belukar.md",
+      "title": "Kekacauan Besar Lomba Botani Desa Miranti",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.125452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-semboyan-perusahaan.md",
+      "title": "Slogan yang Mengguncang Kantor",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.125452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-senapan-mainan.md",
+      "title": "Kekacauan di Toko Peralatan Olahraga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.125452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-seniman-jalanan.md",
+      "title": "Pertukaran Aneh di Jalanan Kota",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.126902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Kesalahpahaman yang Melompat-Lompat",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.126902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sepatu-roda.md",
+      "title": "Sepatu Roda dan Insiden Kecelakaan di Pameran Seni",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.127903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel Terakhir di Kampung Cempaka",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.128381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-serangan-hama.md",
+      "title": "Invasi Kucing di Gudang Kentang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.129394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-serangga.md",
+      "title": "Seminar Kebangkitan Serangga dan Kekacauan di Balik Layar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.129394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-siaran-radio.md",
+      "title": "Siaran Radio dan Sandwich yang Mengubah Nasib",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.130653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sinar-laser.md",
+      "title": "Panduan Laser untuk Kulit Kering dan Hati yang Bingung",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.130653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-singkongubi.md",
+      "title": "Misteri Toko Oleh-Oleh dan Perdebatan Epik Singkong vs Ubi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.131666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sinyal-asap.md",
+      "title": "Dilema Sinyal Asap di Festival Barbeku Tahunan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.131666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sirkus.md",
+      "title": "Kesalahpahaman Besar di Balik Tenda",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.132694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sistem-operasi-DOS.md",
+      "title": "Manual DOS dan Insiden Cangkir Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.132694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sketsa-wajah.md",
+      "title": "Sketsa yang Membawa Malapetaka di Kantor Polisi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.132694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-skripsi-mahasiswa.md",
+      "title": "Skripsi Mahasiswa dan Misteri Terjemahan Buruk",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.133862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-soto-jenis-baru.md",
+      "title": "Soto Ayam yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.133862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sound-effects.md",
+      "title": "Suara Misterius di Balik Kotak Sereal",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.135177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-spidol-warna.md",
+      "title": "Kejadian di Balik Spidol Warna",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.135177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur yang Membingungkan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.136179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Misterius di Taman Kota",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.136680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-suara-bising.md",
+      "title": "Ketika Alarm Mesin Cuci Menjadi Kode Rahasia Antar Tetangga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.136680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-suara-jangkrik.md",
+      "title": "Jangkrik yang Hampir Membawa Revolusi Teknologi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.137681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sumber-energi.md",
+      "title": "Kesalahan Besar di Kantor Kecil Energi Alternatif",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.137681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sumpit.md",
+      "title": "Kekacauan Filosofis di Tengah Restoran Kebingungan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.137681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sungai.md",
+      "title": "Ketika Sungai Itu Ternyata Nama Orang",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.139063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-sunyi-senyap.md",
+      "title": "Masalah Filosofis di Kedai Kopi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.139063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-supermarket.md",
+      "title": "Ketika Supermarket Menjadi Surga Pelatihan Atlet Lari",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.140065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-supernova-bintang.md",
+      "title": "Ketika Supernova Ternyata Diskon Besar-Besaran",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.141083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-surat-dalam-botol.md",
+      "title": "Surat Botol yang Mengubah Hidup Pak Sarman",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.142084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-surplus-panen.md",
+      "title": "Drama Panen dan Insiden Surplus yang Keliru",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.142084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-suvenir-wisata.md",
+      "title": "Ketika Suvenir Menjadi Sumber Kekacauan Diplomatik",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.143084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga yang Sangat Liar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.143084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tambak-ikan.md",
+      "title": "Kekacauan Tambak Ikan dan Impian Restoran",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.144106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Insiden Salad Paling Tidak Masuk Akal di Sejarah Perkebunan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.144106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tanaman-langka.md",
+      "title": "Tumbuhan Yang Hampir Membawa Bencana Kopi Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.145393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kehebohan di Pasar Minggu",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.146125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tanda-baca-tambahan.md",
+      "title": "Tanda Titik Dua yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.146125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tanda-tangan.md",
+      "title": "Tanda Tangan yang Mengubah Takdir",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.147161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tarian-hujan.md",
+      "title": "Hari Ketika Tarian Hujan Mengubah Ekonomi Lokal",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.147161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tas-belanja.md",
+      "title": "Tas Belanja dan Kesalahpahaman yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.148123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tata-bahasa.md",
+      "title": "Klub Tata Bahasa yang Hampir Membawa Bencana",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.148123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-teka-teki.md",
+      "title": "Pria yang Memecahkan Teka-Teki dengan Cara Paling Salah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.149125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-telegram.md",
+      "title": "Telegram yang Salah Kaprah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.149125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-telepati.md",
+      "title": "Pikiran yang Salah Tersambung",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.150143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-telur-mata-sapi.md",
+      "title": "Malapetaka Kuliner Telur Mata Sapi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.150143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tenaga-nuklir.md",
+      "title": "Menjual Energi Nuklir Dalam Botol",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.151144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-teropong.md",
+      "title": "Masalah Besar di Balik Teropong Kecil",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.151144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tersandung.md",
+      "title": "Ketika Tersandung Jadi Sebuah Kompetisi",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.152081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tidur.md",
+      "title": "Tidur Itu Konsep yang Menipu",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.152081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-toko-buku-loak.md",
+      "title": "Misteri Toko Buku Loak yang Tidak Jual Buku",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.153083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tokoh-figuran.md",
+      "title": "Kesalahan Fatal pada Figuran yang Tidak Pernah Berniat Menjadi Penting",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.153083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kesalahan Menekan Tombol dan Insiden Restoran Tak Terduga",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.153083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-traktiran.md",
+      "title": "Pertemuan Rahasia Klub Traktir Nasional",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.154477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-traktor.md",
+      "title": "Traktor Dan Tragedi di Tengah Kota",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.154477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-trenggiling.md",
+      "title": "Trenggiling dan Kesalahpahaman di Kantor Pemerintah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.155480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-tulisan-sandi.md",
+      "title": "Misteri Tulisan Sandi yang Ternyata Resep Kue",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.155948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-turis-dari-planet-lain.md",
+      "title": "Turis dengan Sepatu Berkilau",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.155948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Kesalahpahaman yang Mengudara",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.156951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan yang Tidak Nyaman",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.156951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-vampir.md",
+      "title": "Drama di Klinik Gigitan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.158049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-vitamin-C.md",
+      "title": "Salah Paham Vitamin C di Pusat Pelatihan Kebugaran Tropis",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.158049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-waktu.md",
+      "title": "Jadwal Seminar yang Mengundang Kekacauan",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.159136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-warung-pojok.md",
+      "title": "Misteri Warung Pojok yang Ternyata Bukan Pojok Sama Sekali",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.159136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Pak Agus yang Tiba-tiba Menyukai Daging Mentah",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.160417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-wisata-alam.md",
+      "title": "Wisata Alam dan Kebingungan Besar di Taman Kaktus",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.160417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-wisata-kota.md",
+      "title": "Wisata Kota dan Kesalahpahaman yang Mahal",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.161428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-zebra.md",
+      "title": "Zebra yang Tertukar",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.161428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-seseorang-salah-dalam-mengartikan-zombie.md",
+      "title": "Ketika Seminar Kesehatan Berakhir dengan Pemburu Zombie",
+      "path": "chatgpt/tematik/Salah Mengartikan/Ketika-seseorang-salah-dalam-mengartikan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:59.162441+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1663,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1663,
+  "lastUpdated": "2025-05-09T03:29:42.140923+00:00"
+}

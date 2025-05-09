@@ -1,0 +1,3519 @@
+{
+  "name": "Restoran Yang Hanya Menyajikan Ini",
+  "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini",
+  "files": [
+    {
+      "name": "restoran-yang-hanya-menyajikan-Angket-Yang-Aneh.md",
+      "title": "Restoran dengan Menu Paling Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.876599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Ayam.md",
+      "title": "Restoran Ayam Satu Menu Satu Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.877432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Balon-Udara.md",
+      "title": "Restoran Balon Udara dan Seni Memasak yang Melayang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.877432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Ban-Bekas.md",
+      "title": "Restoran Ban Bekas dan Filosofi Kuliner Karet",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.878335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Bantal-Guling.md",
+      "title": "Restoran Bantal Guling dan Seni Kuliner Tidur Lezat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.878335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Batu-Bata.md",
+      "title": "Restoran Hanya Menyajikan Batu Bata",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.878335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Bawang-Putih.md",
+      "title": "Restoran Bawang Putih dan Filosofi Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.879337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Bebek.md",
+      "title": "Restoran Bebek Bebek Bebek",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.879337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Beras.md",
+      "title": "Restoran Padi dengan Filosofi Terlalu Tinggi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.880497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Botol-Kaca.md",
+      "title": "Restoran yang Mengguncang Dunia Kuliner dengan Botol Kaca",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.880497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Buah-Mangga.md",
+      "title": "Restoran Mangga dan Masalah Filosofi Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.880497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Buah-Nanas.md",
+      "title": "Misteri Restoran Nanas Tunggal",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.881750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Buku-Catatan.md",
+      "title": "Restoran Buku Catatan dan Revolusi Kuliner Yang Tak Terlihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.881750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Bunga-Mawar.md",
+      "title": "Restoran Mawar dan Seni Mengelak Pertanyaan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.881750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Cendol.md",
+      "title": "Restoran Cendol Tunggal dan Misteri Rasa yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.883070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Cermin.md",
+      "title": "Restoran yang Memukul Selera dengan Refleksi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.883070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Cokelat-Batangan.md",
+      "title": "Restoran Eksklusif Cokelat yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.884072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Daftar-belanja.md",
+      "title": "Restoran Eksklusif dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.884072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Dasi-Kupu-kupu.md",
+      "title": "Restoran Dasi Kupu-Kupu dan Seni Menggoda Lidah Tanpa Makanan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.884072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Donat.md",
+      "title": "Donat dan Manusia yang Tidak Bisa Diam",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.885072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Drama-Radio.md",
+      "title": "Restoran Piring Kosong dan Drama Penuh",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.885072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Ember-air.md",
+      "title": "Restoran Eksklusif Air Ember dan Seni Minum yang Tidak Disangka",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.886435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Gamelan.md",
+      "title": "Restoran dengan Menu Paling Nyaring di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.886435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Gelas.md",
+      "title": "Gelas-Gelas dan Filosofi Restoran yang Tak Pernah Membosankan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.887448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Gudang.md",
+      "title": "Restoran Gudang dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.887448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Halaman-rumah.md",
+      "title": "Restoran Halaman Rumah yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.888459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Ikan-tuna.md",
+      "title": "Restoran Tuna Tunggal",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.888459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Jalan-Setapak.md",
+      "title": "Rahasia Menu Restoran yang Dilarang untuk Dilihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.889472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Jam-Dinding.md",
+      "title": "Restoran Jam Dinding dan Logika Gizi yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.889472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Jendela.md",
+      "title": "Restoran Jendela Rasa yang Membuka Dunia Baru",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.889472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Jeruk.md",
+      "title": "Jeruk dan Filosofi Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.890498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kacang.md",
+      "title": "Restoran Kacang dan Rahasia di Balik Kulitnya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.890498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kalkulator.md",
+      "title": "Restoran dengan Menu Kalkulator",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.891522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kambing.md",
+      "title": "Restoran Kambing Satu Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.891522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kasur.md",
+      "title": "Restoran Kasur dan Seni Tidur Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.892534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kebun-binatang.md",
+      "title": "Restoran Safari Satu Gigitan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.892534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Keju.md",
+      "title": "Restoran Keju dan Kode Rahasia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.893559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kendi-Tanah-Liat.md",
+      "title": "Restoran Kendi Tanah Liat dan Seni Mengolah Ketidakmasukakalan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.893559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Revolusi Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.893559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kerajinan-tangan.md",
+      "title": "Restoran Kerajinan Tangan dan Filosofi Mangkok Kosong",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.894589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Keranjang.md",
+      "title": "Restoran Keranjang dan Seni Menjual Kekosongan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.894589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kereta-Api.md",
+      "title": "Restoran Kereta Api dan Filosofi Rantai Makanan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.895614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kipas-Angin.md",
+      "title": "Restoran Angin Segar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.895614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kopi-Bubuk.md",
+      "title": "Restoran Bubuk Kopi dan Filosofi Hidup yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.896657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Korek-Api.md",
+      "title": "Restoran Korek Api dan Paradigma Baru Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.896657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kue-lebaran.md",
+      "title": "Restoran Kue Lebaran dan Filosofi Tersembunyi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.897681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Kunci-Gembok.md",
+      "title": "Restoran Kunci Gembok dan Seni Kuliner yang Mengunci Perhatian",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.897681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Lampu-Minyak.md",
+      "title": "Restoran Cahaya Gurih",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.897681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Lauk-pauk.md",
+      "title": "Misteri Restoran Tanpa Nasi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.898711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Lem-Super.md",
+      "title": "Restoran Lem Super dan Seni Kuliner yang Tidak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.898711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Lilin.md",
+      "title": "Kejutan di Restoran Cahaya Lilin",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.899736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Lonceng.md",
+      "title": "Restoran Lonceng dan Seni Menggoyang Imaginasi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.900760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Madu-Lebah.md",
+      "title": "Restoran Eksklusif Madu Lebah dan Filosofi Dibaliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.900760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Mainan-Anak-anak.md",
+      "title": "Restoran Mainan dan Filosofi Sendok Karet",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.901979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Meja.md",
+      "title": "Restoran Eksklusif Meja dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.901979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Menu-sarapan.md",
+      "title": "Restoran Sarapan Sepanjang Hari Itu Ide yang Brilian, Katanya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.903274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Mie-Instan.md",
+      "title": "Warung Mie dan Filosofi Hidup",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.903274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Nyamuk.md",
+      "title": "Restoran dengan Menu yang Menggigit",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.904284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Obeng.md",
+      "title": "Restoran Obeng dan Filosofi Makan Sejati",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.904284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Oreo.md",
+      "title": "Restoran Eksklusif Serba Oreo dan Sebuah Revolusi Krim Hitam Putih",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.905297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Pakan-Ternak.md",
+      "title": "Restoran Terbaik di Dunia untuk Konsumen Berkaki Empat (dan Dua)",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.905297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Paku.md",
+      "title": "Restoran Paku Paku dan Kisah Makan Malam Paling Keras Sedunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.906318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Panci.md",
+      "title": "Restoran Panci Dan Filosofi Mengunyah Yang Baru",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.906318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Patung.md",
+      "title": "Restoran Patung dan Filosofi Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.907347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Pelelangan.md",
+      "title": "Restoran Lelang Lezat Penuh Intrik",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.907347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Permen-Karet.md",
+      "title": "Restoran Dengan Menu yang Mengunyah Imajinasi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.908372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Piring.md",
+      "title": "Restoran dengan Menu Piring Saja",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.908372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Pisang.md",
+      "title": "Pisang dan Filosofi Restoran Tunggal",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.909396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Pohon-kelapa.md",
+      "title": "Restoran Khusus Pohon Kelapa dan Filosofi Pelanggan yang Terkelupas",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.909396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Roti-Bakar.md",
+      "title": "Restoran Roti Bakar dan Filosofi Kehidupan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.910421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Roti-Tawar.md",
+      "title": "Restoran Roti Tawar dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.910421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sabun.md",
+      "title": "Restoran Perintis Sabun dan Seni Gastronomi Eksperimental",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.910421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sandal-Jepit.md",
+      "title": "Restoran Sandal Jepit dan Filosofi Kejepit",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.911468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sapi.md",
+      "title": "Restoran Eksklusif yang Hanya Menyajikan Sapi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.911468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sapu-Lidi.md",
+      "title": "Restoran Eksklusif Sapu Lidi dan Seni Memanipulasi Ekspektasi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.912493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Selai-Kacang.md",
+      "title": "Restoran Rahasia Selai Kacang dan Dilema Pelanggan yang Terlalu Serius",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.912493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Selang-Air.md",
+      "title": "Restoran Selang Air dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.913517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Semangka.md",
+      "title": "Restoran Semangka dan Rahasia Pelanggannya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.913517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sendok-garpu.md",
+      "title": "Restoran Sendok Garpu dan Filosofi Makan Tanpa Makan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.914541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sepatu.md",
+      "title": "Restoran Sepatu dan Filosofi Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.914541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Setrika.md",
+      "title": "Restoran Setrika dan Seni Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.914541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sikat-Gigi.md",
+      "title": "Restoran Eksklusif yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.915571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sisir.md",
+      "title": "Restoran Rasa Sisir",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.915571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sofa.md",
+      "title": "Restoran Sofa-Phoria dan Seni Duduk yang Mengenyangkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.916856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sosis.md",
+      "title": "Misteri Restoran Sosis Tunggal",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.916856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Sprei.md",
+      "title": "Restoran Sprei dan Revolusi Kuliner yang Tidak Diminta",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.917858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Susu-Kaleng.md",
+      "title": "Restoran Kaleng dan Filosofi Cita Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.917858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Tanaman-hias.md",
+      "title": "Restoran yang Membuat Tanaman Hias Jadi Hidangan Utama",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.918901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Tas-Sekolah.md",
+      "title": "Dunia Kuliner dan Misteri Tas Sekolah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.918901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Teh-Hijau.md",
+      "title": "Teh Hijau dan Restoran yang Tidak Pernah Mengerti Konsep Menu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.918901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Telur-Asin.md",
+      "title": "Restoran Telur Asin dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.919933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Restoran Tahu Tanpa Ampun",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.920546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Terompet.md",
+      "title": "Restoran Terompet dan Filosofi Kesempurnaan Nada",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.920546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Topi.md",
+      "title": "Restoran Topi dan Rahasia di Balik Menunya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.921547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Uang-receh.md",
+      "title": "Restoran Dengan Menu Kembalian",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.921547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Udang-Goreng.md",
+      "title": "Restoran Udang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.921547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Wortel.md",
+      "title": "Restoran Tobat di Tengah Ladang Wortel",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.922847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-Yoghurt.md",
+      "title": "Restoran Tersukses di Dunia yang Hanya Menyajikan Yoghurt",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.922847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-action-figure.md",
+      "title": "Restoran yang Mengubah Dunia Dengan Action Figure",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.922847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-akrobat.md",
+      "title": "Restoran yang Membuat Anda Kenyang dengan Keheranan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.924180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-akuarium.md",
+      "title": "Restoran Akuarium dan Seni Makan yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.924180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-album-foto.md",
+      "title": "Restoran Tersembunyi di Balik Lensa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.925182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-alien-miskroskopis.md",
+      "title": "Restoran Piring Nano dan Tantangan Kuliner Alien Mikroskopis",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.925182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-alternatif-dari-internet.md",
+      "title": "Restoran Menu Alternatif Klik dan Pesan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.926064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-alun-alun.md",
+      "title": "Restoran Persegi-Persegi Misterius",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.926064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-alur-cerita.md",
+      "title": "Restoran yang Menyajikan Plot",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.927066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-anggota-DPR.md",
+      "title": "Restoran Khusus Pemimpin Rakyat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.927066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-angin-ribut.md",
+      "title": "Restoran yang Membawa Angin Ribut ke Meja Anda",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.927066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-angin.md",
+      "title": "Restoran Angin dan Seni Kuliner Tak Kasatmata",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.928448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-anjing-laut.md",
+      "title": "Restoran Anjing Laut dan Keajaiban Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.928448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-arsip-digital.md",
+      "title": "Restoran Arsip Digital dan Seni Makan yang Tak Terlihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.929448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-arsip-rahasia.md",
+      "title": "Restoran Arsip Rahasia dan Pelanggan yang Terlalu Ingin Tahu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.929834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-asam-cuka.md",
+      "title": "Restoran yang Mengubah Dunia dengan Satu Sendok Cuka",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.929834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi A La Carte",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.930836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-audisi-superhero.md",
+      "title": "Restoran Audisi Superhero dan Resep Rahasia Pahlawan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.930836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-awan-mendung.md",
+      "title": "Restoran Awan Mendung dan Seni Kuliner yang Tak Terlihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.930836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ayam-goreng.md",
+      "title": "Restoran yang Menyajikan Ayam Goreng dengan Filosofi Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.932122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-badai-salju.md",
+      "title": "Restoran Spesialisasi Cuaca Ekstrem",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.932122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bajak-laut.md",
+      "title": "Restoran Bajak Laut dan Misteri Sup Hari Selasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.933208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-baju-baru.md",
+      "title": "Restoran yang Mengubah Penjahit Menjadi Juru Masak",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.934423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-baju-bekas.md",
+      "title": "Restoran dengan Menu Fashion Bekas",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.934423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-baju-hazmat.md",
+      "title": "Restoran Hazmat dan Seni Kuliner Paling Aman Sedunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.935433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bakso.md",
+      "title": "Restoran Bakso Sempurna dan Teori Ketidakpuasan Abadi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.935433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-balsem-gosok.md",
+      "title": "Restoran Paling Mengilap di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.936446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-banjir.md",
+      "title": "Restoran Banjir dan Pelanggan dengan Selera yang Tenggelam",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.936446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Restoran Barang Tak Berguna dan Pelanggan yang Terlalu Sopan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.936446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-barang-retro.md",
+      "title": "Restoran Retro dan Misteri Piring Vinyl",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.937467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-barang-teraneh-yang-dijual-online.md",
+      "title": "Restoran Fantasi Belanja Online",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.937467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bayangan.md",
+      "title": "Restoran Bayangan yang Membingungkan Indra",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.938497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bedak-talkum.md",
+      "title": "Bedak Talkum yang Bisa Dimakan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.938497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bekal-makanan.md",
+      "title": "Restoran Bekal Berkelas",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.939522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bekal-piknik.md",
+      "title": "Restoran Piknik di Tengah Kota",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.939522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-belalang.md",
+      "title": "Restoran Belalang dan Filosofi Piring Kosong",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.940546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-belanja-bulanan.md",
+      "title": "Sebuah Restoran yang Membingungkan Indra dan Dompet",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.940546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-benda-luar-angkasa-supermassive.md",
+      "title": "Restoran Supermassive dan Pelanggan Superbingung",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.940546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-berenang.md",
+      "title": "Restoran Kolam Renang dan Seni Menunggu Basah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.941590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-berita-dunia.md",
+      "title": "Restoran Update Dunia yang Tak Pernah Sepi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.941590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-berjalan-mundur.md",
+      "title": "Restoran Makan Mundur yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.942620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-berkedip.md",
+      "title": "Restoran Dengan Menu Tersulit di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.942620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-berkemah.md",
+      "title": "Restoran Tenda dan Filosofi Garpu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.943644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-berkeringat.md",
+      "title": "Restoran Keringat Rasa Surgawi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.943644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-berlari.md",
+      "title": "Restoran Lari dan Filosofi Kecepatan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.944668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bernyanyi.md",
+      "title": "Restoran Suara Suapan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.944668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bersih-bersih-mingguan.md",
+      "title": "Restoran dengan Aroma Pel",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.944668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bersin.md",
+      "title": "Restoran Bersin dan Seni Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.945693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-beruang.md",
+      "title": "Restoran Beruang dan Filosofi Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.945693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bicara-cepat.md",
+      "title": "Restoran Bicara Cepat dan Seni Mengunyah Kata-Kata",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.946723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bintang-jatuh.md",
+      "title": "Restoran di Bawah Langit",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.946723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bintang-laut.md",
+      "title": "Restoran Bintang Lima yang Punya Lima Kaki",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.947747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-biografi.md",
+      "title": "Restoran Satu-Satunya yang Menyajikan Hidangan Biografi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.948856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bioluminescence.md",
+      "title": "Restoran Cahaya yang Mengenyangkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.949938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-biskuit.md",
+      "title": "Biskuitologi Sebagai Seni Kuliner Tertinggi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.950952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bisnis-kripto-abal-abal.md",
+      "title": "Restoran yang Hanya Menyajikan Kriptokurensi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.951957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bola-plastik.md",
+      "title": "Restoran Plastik dan Filosofi Rasa yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.953107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bonus-pembelian.md",
+      "title": "Misteri Restoran Bonus Saja",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.954155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-buah-ara.md",
+      "title": "Restoran Buah Ara dan Konspirasi Tersembunyi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.955218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-buah-labu.md",
+      "title": "Restoran Labu dan Misteri Saus Rahasia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.956259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-buah-segar.md",
+      "title": "Buah Segar dan Konspirasi Restoran Tersembunyi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.957290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-budaya-amerika-americana.md",
+      "title": "Restoran Patriotik dan Setangkup Roti Panggang Berbendera",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.958295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-budaya-jepang.md",
+      "title": "Restoran Jepang Tanpa Sushi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.960358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-budaya-mesir-kuno.md",
+      "title": "Restoran Firaun dan Dilema Kucing Sphinx",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.961369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-budaya-mesopotamia-kuno.md",
+      "title": "Restoran dengan Menu Mesopotamia dan Masalah Sopir Ojek Online",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.962372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-budaya-viking.md",
+      "title": "Restoran Viking dengan Menu Tanpa Ikan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.963441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Restoran Panduan Kuliner yang Membingungkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.964477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-bulan-purnama.md",
+      "title": "Restoran Bulan Purnama dan Seni Kuliner Paling Cemerlang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.964477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-burung-bangau.md",
+      "title": "Restoran Bangau yang Benar-Benar Bangau",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.965525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-burung-merak.md",
+      "title": "Restoran Merak dan Filosofi Di Balik Bulu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.965525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-burung-merpati-pos.md",
+      "title": "Restoran Burung Merpati Pos dan Seni Kuliner yang Mengundang Tanya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.966528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-burung-pemakan-bangkai.md",
+      "title": "Restoran Eksklusif yang Menyajikan Hidangan untuk Pecinta Keberanian",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.967535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-burung-unta.md",
+      "title": "Burung Ompong di Restoran Burung Ompong",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.967535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-cabai.md",
+      "title": "Keajaiban Cabai dan Restoran Paling Pedas di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.968579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-catatan-kecil.md",
+      "title": "Restoran dengan Menu yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.969610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-cegukan.md",
+      "title": "Restoran Cegukan dan Seni Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.970635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Restoran di Mana Makan Malam Adalah Petualangan Menuju Mordor",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.970635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-cerita-pendek.md",
+      "title": "Restoran dengan Menu Plot Twist",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.971654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-cerobong-asap.md",
+      "title": "Restoran Asap dan Logika di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.972843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Rahasia di Balik Tirai Emas",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.973845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-danau.md",
+      "title": "Restoran Danau Paling Dicari di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.973845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-daur-ulang.md",
+      "title": "Restoran dengan Rasa Daur Ulang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.974878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-desain-font.md",
+      "title": "Restoran Fontografi: Hidangan Lezat dalam Bentuk Huruf",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.975929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-desain-logo.md",
+      "title": "Restoran Paling Lapar di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.975929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-dinding-tembok.md",
+      "title": "Restoran Tembok untuk Jiwa yang Lapar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.976940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-donasisumbangan.md",
+      "title": "Restoran Sumbangsih Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.976940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-dosen-filsafat.md",
+      "title": "Restoran yang Menyajikan Filosofi dalam Piring",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.977943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-drama-berseri.md",
+      "title": "Restoran Episode Demi Episode",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.978946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-drama-sekolah.md",
+      "title": "Restoran Layar Perut: Hidangan Drama Sekolah yang Mengenyangkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.980011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-drum-alat-musik.md",
+      "title": "Restoran Gendang Rasa: Ketukan yang Mengenyangkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.980011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ekonomi-global.md",
+      "title": "Restoran Menuju Globalisasi: Selamat Datang di Ekonomi Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.981403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ensiklopedia.md",
+      "title": "Restoran Ensiklopedia dan Seni Memesan Hidangan Berbentuk Kata",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.981403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-es-krim.md",
+      "title": "Restoran Es Krim dan Manusia yang Terlalu Sabar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.982406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-es-teh.md",
+      "title": "Restoran Es Teh dan Filosofi Keajaiban Sederhana",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.982406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-etalase-toko.md",
+      "title": "Restoran Eksklusif yang Menyajikan Etalase",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.983410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-fairytaledongeng.md",
+      "title": "Restoran Dongeng Chef Agung dan Konsep \"Makan dengan Imajinasi\"",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.983410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-fans-club.md",
+      "title": "Klub Makan Malam yang Tak Terlihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.983410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-fenomena-pasang-surut.md",
+      "title": "Restoran Gelombang Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.984417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-film-berbiaya-murah.md",
+      "title": "Restoran dan Film dengan Rasa Murah Meriah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.985142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-film-kartun.md",
+      "title": "Restoran Terbaik untuk Menonton Makanan yang Tidak Pernah Bisa Dimakan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.985142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-firaun-mesir.md",
+      "title": "Restoran Firaun dan Masalah Reservasi yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.986144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-fosil.md",
+      "title": "Restoran Ini Hanya Menyajikan Fosil",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.986144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-funitur-jenis-baru.md",
+      "title": "Restoran Konsep Makan Furnitur yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.986144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-galaksi-bintang.md",
+      "title": "Restoran dengan Menu Bintang yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.987502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-game-komputer.md",
+      "title": "Restoran Tempat Makan Controller",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.987502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gang-kecil.md",
+      "title": "Restoran Tersempit di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.988504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-garam-himalaya.md",
+      "title": "Restoran Dengan Menu Paling Minimalis di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.988929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gas-mulia.md",
+      "title": "Restoran Gas Mulia dan Seni Menyantap Ketidakmungkinan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.988929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gaun-malam.md",
+      "title": "Gaun Malam dan Saus Rahasia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.989930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gaya-hidup-alternatif.md",
+      "title": "Restoran Gaya Hidup Alternatif yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.989930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Steak yang Tak Pernah Bertemu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.989930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gedung-bertingkat.md",
+      "title": "Restoran Spesialisasi Gedung Bertingkat dan Seni Kuliner Arsitektur",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.991247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gelembung-sabun.md",
+      "title": "Restoran Gelembung Sabun dan Misteri Rasa yang Tidak Terdefinisikan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.991247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-geografi.md",
+      "title": "Restoran Khusus untuk Pecinta Peta",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.991247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gerakan-lambat.md",
+      "title": "Restoran Lambat Laju dan Filosofi Menunggu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.992575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gerhana-bulan.md",
+      "title": "Restoran dengan Menu Cahaya Bulan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.992575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gerimis.md",
+      "title": "Restoran Gerimis dan Rahasia di Balik Payung",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.993577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gitar.md",
+      "title": "Restoran Gitar dan Filosofi Rasa Berdawai",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.993577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Restoran Santapan Putt Putt",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.993577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gosip-selebriti.md",
+      "title": "Restoran Rahasia yang Menghidangkan Gosip Paling Panas",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.994931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-gunung-berapi.md",
+      "title": "Restoran Lava dan Dilema Chef Arti",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.994931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-halilintar.md",
+      "title": "Restoran Paling Menggelegar di Kota",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.995934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-halte-bus.md",
+      "title": "Restoran Halte dan Hidangan yang Berhenti",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.995934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-hantu.md",
+      "title": "Warung Hantu dan Kejujuran dalam Hidangan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.995934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-harapan.md",
+      "title": "Restoran Harapan di Tengah Kota",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.997375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-harmonika.md",
+      "title": "Restoran dengan Sajian yang Tidak Bisa Dimakan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.997375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-harta-karun.md",
+      "title": "Restoran Harta Karun dan Kasus Pelanggan yang Takut Logam Mulia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.998381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-helm.md",
+      "title": "Restoran Helm dan Seni Kuliner yang Tidak Pernah Terbayangkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.998381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-hewan-purba.md",
+      "title": "Restoran yang Menawarkan Masa Lampau dalam Piring",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.999382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-hujan-es.md",
+      "title": "Restoran Hujan Es Satu-Satunya di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:53.999382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-hukum-fisika.md",
+      "title": "Restoran Bernama \"Konstanta Kulinari\"",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.000348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Restoran Abjad Baru yang Membingungkan Lidah dan Logika",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.000348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-hutan-lebat.md",
+      "title": "Hutan di Atas Piring",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.001379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-hutan-yang-lebat.md",
+      "title": "Restoran di Mana Salad Adalah Sebuah Ekosistem",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.001379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ikan-asin.md",
+      "title": "Restoran Ikan Asin Terhebat yang Pernah Ada",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.001379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ikan-hias.md",
+      "title": "Restoran Dimana Ikan Hias Menjadi Pahlawan Utama",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.002726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ikan-hiu.md",
+      "title": "Rahasia Dapur Restoran Hiu-Hiu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.002726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ikan-mas.md",
+      "title": "Restoran Dengan Menu Yang Tidak Bisa Dielakkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.003728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-isi-dompet.md",
+      "title": "Restoran Isi Dompet dan Filosofi Pelanggan Bingung",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.004576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-isi-kulkas.md",
+      "title": "Restoran Kulkas dan Seni Bertahan Hidup di Dunia Modern",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.004576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-isyarat-tangan.md",
+      "title": "Restoran Tangan Lezat dan Drama di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.005578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-iuran-warga.md",
+      "title": "Restoran dengan Menu Iuran yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.005578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-jalan-buntu.md",
+      "title": "Restoran Jalan Buntu dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.005578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-jasa-pencucian.md",
+      "title": "Restoran Busa dan Logika yang Tersesat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.006965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-jejak-kaki.md",
+      "title": "Jejak Rasa Restoran dan Filosofi Lapar yang Menawan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.006965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-joged-dangdut.md",
+      "title": "Restoran Joged Dangdut: Ketika Hidangan Digantikan oleh Goyangan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.006965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-junk-food.md",
+      "title": "Rahasia di Balik Restoran Junk Food Paling Eksklusif di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.008290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kabut-tebal.md",
+      "title": "Restoran Kabut Tebal dan Seni Mengenyangkan Udara",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.008290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kacamata-baca.md",
+      "title": "Restoran di Mana Hidangan Utamanya Adalah Kebingungan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.009292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kacamata.md",
+      "title": "Restoran Kacamata dan Seni Menipu Selera",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.009292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kaligrafi.md",
+      "title": "Sebuah Restoran di Mana Kata-Kata Lebih Lezat dari Makanan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.009292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kamus.md",
+      "title": "Restoran Kata-Kata dan Dilema Lidah Lapar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.010671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kantin-sekolah.md",
+      "title": "Restoran dengan Cita Rasa Nostalgia Kantin",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.010671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kantong-baju.md",
+      "title": "Restoran Kantong Baju dan Seni Kuliner Paling Membingungkan Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.011673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kapal-karam.md",
+      "title": "Restoran Kapal Karam dan Menu yang Selalu Basah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.012234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kapal-pesiar.md",
+      "title": "Restoran Kapal Pesiar dan Seni Makan yang Membingungkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.012234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kapal-selam.md",
+      "title": "Kapal Selam di Piring",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.013236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kapsul-obat.md",
+      "title": "Restoran Pilihan Kapsul Gourmet",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.013236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-karakter-NPC.md",
+      "title": "Restoran Dengan Menu Karakter yang Selalu Mengulang Dialog",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.014104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kaset-pita.md",
+      "title": "Selamat Datang di Restoran Kaset Pita: \"Pita Gourmet\"",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.014104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-keadaan-distopia.md",
+      "title": "Menunya Hanya Keadaan Distopia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.015106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-keadaan-utopia.md",
+      "title": "Restoran Dimana Mimpi Menjadi Hidangan Utama",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.015106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kebahagiaan.md",
+      "title": "Restoran Bahagia Tanpa Cacat Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.015106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kebijakan-pajak-baru.md",
+      "title": "Restoran Terselubung dan Menu Pajak yang Mengenyangkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.016479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kebingungan.md",
+      "title": "Restoran Yang Membingungkan Namun Penuh Pelanggan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.016479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kebosanan.md",
+      "title": "Restoran yang Membuatmu Menguap: Sebuah Pengalaman Kuliner Revolusioner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.017781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kebun-sayur.md",
+      "title": "Restoran Kebun Sayur dan Masalah Filosofi Bayam",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.019405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kecambah.md",
+      "title": "Restoran Kecambah dan Revolusi Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.019405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kedinginan.md",
+      "title": "Restoran untuk Para Pecinta Kedinginan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.022258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kegalauan.md",
+      "title": "Restoran dengan Menu Paling Menguras Perasaan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.022258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kegiatan-merambah-pantai.md",
+      "title": "Restoran Dengan Menu Pasir dan Kerang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.024095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kehabisan-persediaan.md",
+      "title": "Ketika Menu Restoran Hanya Berisi Udara",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.024095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kehausan.md",
+      "title": "Restoran yang Membawa Dahaga ke Level Lebih Tinggi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.024095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kehidupan-santai.md",
+      "title": "Restoran Santai Itu Bernama Tirta Tenang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.025534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kekenyangan.md",
+      "title": "Restoran Kekenyangan dan Seni Mengolah Ketidakberwujudan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.026554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kelaparan.md",
+      "title": "Restoran Rasa Lapar dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.026554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kelelawar.md",
+      "title": "Restoran Kelelawar dan Filosofi Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.026554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kelomanghermit-crab.md",
+      "title": "Pilihan Hidup Kelomang dan Restoran yang Membingungkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.027808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kepanasan.md",
+      "title": "Restoran Kepanasan dan Filosofi Pelanggan yang Berkeringat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.028763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kepiting.md",
+      "title": "Restoran Kepiting dengan Kebijakan Paling Nyeleneh di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.030048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Restoran Kerang dan Dilema Filosofis Seorang Pelanggan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.030048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-keripik.md",
+      "title": "Restoran Keripik dan Rahasia Renyahnya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.030048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kertas-kosong.md",
+      "title": "Restoran Kertas dan Seni Menggoyang Imajinasi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.033013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kerupuk.md",
+      "title": "Misteri Rahasia Kerupuk Sejagat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.033013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kesepian.md",
+      "title": "Restoran Kesepian dan Seni Memesan Hidangan yang Tidak Anda Inginkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.033013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kisah-petualangan.md",
+      "title": "Restoran Petualangan: Menu Hari Ini Adalah Keterkejutan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.034201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kliping-berita.md",
+      "title": "Restoran Kliping Berita dan Hidangan Penuh Tinta",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.036238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-koboi.md",
+      "title": "Restoran Koboi yang Membingungkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.036238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-koleksi-perangko.md",
+      "title": "Restoran dengan Menu Koleksi Perangko",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.037240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kombinasi-warna.md",
+      "title": "Restoran Warna-Warna dan Keajaiban di Balik Salad Jingga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.037240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-komputer-kuantum.md",
+      "title": "Restoran Khas dengan Menu Komputer Kuantum",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.038652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kopi-instan.md",
+      "title": "Restoran Kopi Instan dan Teka-Teki Kehidupan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.038652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kosmetik.md",
+      "title": "Restoran Bernama Lipstik dan Lulur",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.039654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kota-bawah-tanah.md",
+      "title": "Restoran di Tengah Kota yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.039654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kriteria-barang-mewah.md",
+      "title": "Restoran dengan Menu yang Tidak Bisa Dimakan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.041909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kuda-terbang.md",
+      "title": "Restoran dengan Menu Paling Terbang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.041909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kuliner-ekstrim.md",
+      "title": "Kuliner Ekstrem dan Restoran yang Menantang Batas Logika",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.042957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kunang-kunang.md",
+      "title": "Restoran Cahaya di Piring",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.042957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kura-kura.md",
+      "title": "Restoran dengan Menu Tunggal yang Sulit Ditolak",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.045225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-kursi-yg-nyaman.md",
+      "title": "Restoran Kursi Terbaik di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.045225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lagu-pengantar-tidur.md",
+      "title": "Restoran dengan Konsep Tidur yang Lezat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.046227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lampu-hemat-energi.md",
+      "title": "Cahaya Rasa di Restoran Hemat Energi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.046227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lapangan-kosong.md",
+      "title": "Restoran Lapangan Kosong dan Seni Tingkat Tinggi Dalam Pengalaman Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.047613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-laut-dalam.md",
+      "title": "Restoran di Dasar Laut yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.047613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lelucon.md",
+      "title": "Restoran Tawa Selamanya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.047613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lemari-besi.md",
+      "title": "Restoran Berkelas dengan Hidangan Lemari Besi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.048616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-libur-panjang.md",
+      "title": "Restoran Libur Panjang untuk Jiwa yang Haus Istirahat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.049584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lorong-bawah-tanah.md",
+      "title": "Restoran Lorong Bawah Tanah dan Filosofi Hidup yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.049584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lukisan-abstrak.md",
+      "title": "Restoran Terbaik di Dunia di Mana Tidak Ada yang Bisa Dimakan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.050586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lukisan-gua.md",
+      "title": "Restoran Seni Kuliner Gua Prasejarah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.050586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Dilema Restoran Eksklusif",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.050586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-lupa.md",
+      "title": "Restoran Lupa Yang Mengubah Cara Kita Mengingat Makan Siang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.051903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-makan.md",
+      "title": "Resto Makan Saja dan Filosofi Menelan Kehidupan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.051903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-makanan-fermentasi.md",
+      "title": "Restoran Rasa Asam yang Membingungkan Lidah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.052906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mandi.md",
+      "title": "Restoran Mandi dan Revolusi Kuliner yang Basah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.053670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-manusia-masa-depan.md",
+      "title": "Restoran Masa Depan dan Masalah Makan Malam yang Canggung",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.053670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-manusia-purba.md",
+      "title": "Restoran dengan Menu Manusia Purba",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.054672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-marketing.md",
+      "title": "Restoran Konsep: Rasa Marketing Tanpa Batas",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.054672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-martabak.md",
+      "title": "Restoran Martabak yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.056123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mata-uang-kuno.md",
+      "title": "Restoran Koin Kuno dan Sepiring Kehidupan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.057133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-matahari-terbenam.md",
+      "title": "Restoran Matahari Terbenam di Tepi Keabadian",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.057133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-matahari-terbit.md",
+      "title": "Restoran Paling Eksklusif di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.058134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-matematika.md",
+      "title": "Restoran di Mana Pi Adalah Menu Spesial",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.060088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-memasak.md",
+      "title": "Restoran Tempat Memasak Adalah Hidangan Utama",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.060088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-membaca-terbalik.md",
+      "title": "Restoran Terbalik yang Menguji Logika dan Lidah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.061121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-membaca.md",
+      "title": "Restoran Membaca dan Seni Menyantap Kata-Kata",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.062123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mengantuk.md",
+      "title": "Restoran Mengantuk dan Menu yang Membuat Bingung",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.096094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mengetik.md",
+      "title": "Restoran yang Menyajikan Mengetik",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.097290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-menguap-ngantuk.md",
+      "title": "Restoran Ngantuk dan Seni Menguap yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.098308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mental-baja.md",
+      "title": "Restoran Paling Tenang di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.099315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mikroskop.md",
+      "title": "Restoran Mikroskop dan Filosofi Makan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.099315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mimpi-buruk.md",
+      "title": "Restoran Malam Tanpa Tidur",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.100331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mimpi.md",
+      "title": "Restoran yang Menghidangkan Hidangan dari Alam Bawah Sadar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.100331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-miniatur-hewan-plastik.md",
+      "title": "Restoran Miniatur dan Seni Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.101357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-minuman-non-alkohol.md",
+      "title": "Restoran dengan Menu Minuman yang Tak Pernah Mabuk",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.102407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-minuman-soda.md",
+      "title": "Restoran Soda dan Filosofi Buih",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.102407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-minyak-angin.md",
+      "title": "Restoran Rahasia Minyak Angin",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.102407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-monitor-CRT-hitam-putih.md",
+      "title": "Restoran Layar Monokrom dan Filosofi Kuliner Modern",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.103428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-msg-monosodium-glutamat.md",
+      "title": "Restoran Rasa Murni: MSG dan Revolusi Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.104441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-mumi-mesir.md",
+      "title": "Restoran Antik yang Membekukan Selera",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.105638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-musik-instrumental.md",
+      "title": "Restoran Sonata Senyap dan Kunci Mayor yang Hilang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.105638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-musim-gugur.md",
+      "title": "Restoran Yang Menyajikan Musim Gugur",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.105638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-nada-musik.md",
+      "title": "Restoran Sonata di Lidah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.107824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-nafsu-makan.md",
+      "title": "Restoran Nafsu Makan: Sebuah Revolusi Kuliner Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.108870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-nasi.md",
+      "title": "Restoran Nasi Tanpa Basa-Basi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.108870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-naskah-kuno.md",
+      "title": "Restoran di Mana Anda Makan Kata-Kata, Bukan Kalori",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.109949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-nelayan.md",
+      "title": "Restoran Nelayan dan Menu yang Penuh Misteri",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.111318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-nostalgia.md",
+      "title": "Restoran Rasa Masa Lalu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.123272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-novel-klasik.md",
+      "title": "Restoran Dengan Menu Penuh Karakter",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.124278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-obat-batuk-sirup.md",
+      "title": "Restoran Dengan Menu Tersedak",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.125282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-obat-nyamuk.md",
+      "title": "Restoran dengan Menu Anti-Gigitan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.126285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-olahraga-tinju.md",
+      "title": "Restoran Pukul Lidah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.127287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-otak-yang-cerdas.md",
+      "title": "Restoran Otak Cerdas dan Masalah Garpu yang Menyebalkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.127287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Restoran Lari Cepat dan Menu yang Mengejutkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.128293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-papan-reklame.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Bisa Dimakan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.128293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-paracetamol.md",
+      "title": "Restoran Paracetamol dan Seni Kuliner yang Hilang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.129297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pasar-tradisional.md",
+      "title": "Restoran yang Menyajikan Pasar Tradisional",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.130300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pedang-mainan.md",
+      "title": "Restoran Pedang Plastik dan Fenomena Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.130300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pejalan-kaki.md",
+      "title": "Restoran Jalan Kaki dan Filosofi Sepatu yang Lapar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.131312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pelangi-sore.md",
+      "title": "Restoran yang Mengubah Warna Langit",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.131312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pembaca-berita.md",
+      "title": "Restoran Satu-Satunya yang Menyajikan Pembaca Berita",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.132325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-penemuan-bersejarah.md",
+      "title": "Misteri di Balik Restoran Penemuan Bersejarah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.132325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pengetahuan-trivia.md",
+      "title": "Restoran Tempat Lapar Terkalahkan oleh Pengetahuan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.133694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-penggemukan-ternak.md",
+      "title": "Restoran Gemuk Sapi dan Domba",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.133694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-penghuni-apartemen.md",
+      "title": "Restoran dengan Syarat Alamat Unik",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.134696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-penghuni-gua.md",
+      "title": "Menu Rahasia di Restoran Batu dan Tulang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.134696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-penjual-kaki-lima.md",
+      "title": "Restoran Lima Kaki Dan Satu Kejutan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.134696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-penyakit-karangan.md",
+      "title": "Restoran Diagnosis Kuliner dan Menu Aneh Nan Menggugah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.135996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-penyu.md",
+      "title": "Restoran Penyu dan Misteri Rasa yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.135996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perang-makanan.md",
+      "title": "Perang Makanan dan Restoran Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.136999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perayaan-tahun-baru.md",
+      "title": "Restoran yang Membuat Tahun Baru Setiap Hari",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.137550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perbaikan-jalan.md",
+      "title": "Restorasi Jalan dan Restoran: Kombinasi yang Mustahil Namun Menguntungkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.137550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perbaikan-rumah.md",
+      "title": "Restoran Perbaikan Rumah yang Mengubah Dunia Tukang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.138553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Restoran Belok Kiri Sebelum Belok Kanan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.138553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perikanan.md",
+      "title": "Restoran Ikan dan Konspirasi Skala Besar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.139395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perisa-makanan-buatan.md",
+      "title": "Restoran Rasa Tapi Tanpa Makanannya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.139395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perjalaman-antariksa.md",
+      "title": "Restoran Antariksa Paling Absurd di Galaksi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.140398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perjalanan-darat.md",
+      "title": "Restoran yang Membuat Anda Mengunyah Kilometer",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.140398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perjalanan-laut.md",
+      "title": "Petualangan Gastronomi di Lautan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.140398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-perjalanan-udara.md",
+      "title": "Restoran Tempat Anda Makan Angin Secara Harfiah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.141751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-permainan-kartu.md",
+      "title": "Restoran Kartu yang Mengubah Cara Dunia Melihat Makan Malam",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.141751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-permainan-sulap.md",
+      "title": "Restoran Sulap dan Kegalauan Selera",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.141751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-permainan-ular-tangga.md",
+      "title": "Restoran Ular Tangga dan Seni Keseimbangan Sempurna",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.143101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-permen-coklat.md",
+      "title": "Permen Coklat dan Restoran dengan Peraturan Paling Kaku di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.143101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-permen-rasa-baru.md",
+      "title": "Restoran Permen dan Rahasia di Balik Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.144103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-persaingan-antar-kementrian.md",
+      "title": "Restoran yang Hidup dari Persaingan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.144103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-persilangan-hewan-antar-spesies.md",
+      "title": "Restoran Fluffy & Scaly: Keajaiban Kuliner atau Mimpi Buruk Biologi?",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.144103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Restoran Tumbuhan Hibrida yang Mengubah Dunia (atau Setidaknya, Meja Makan Anda)",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.145422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pesawat-antik.md",
+      "title": "Restoran Rasa Aviasi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.145422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pesta-tidak-jelas.md",
+      "title": "Restoran Paling Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.146424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-peta-dunia.md",
+      "title": "Restoran Kartografi Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.146872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-petir-menyambar.md",
+      "title": "Restoran Kilat: Petir dalam Hidangan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.146872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-piano.md",
+      "title": "Hidangan Sonata untuk Perut Lapar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.147874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pikiran.md",
+      "title": "Pikiran Sebagai Hidangan Spesial Hari Ini",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.147874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pintu-gerbang.md",
+      "title": "Restoran Pintu Gerbang yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.148746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-piring-terbang.md",
+      "title": "Restoran Piring Terbang dan Kelezatan yang Menantang Gravitasi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.149748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pisau.md",
+      "title": "Pisau dan Filosofi Makan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.149748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pistol-air.md",
+      "title": "Restoran Air Tembak yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.150748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pizza.md",
+      "title": "Pizza dan Filosofi Keju Universal",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.150748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pohon-tertinggi.md",
+      "title": "Restoran Paling Tinggi yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.150748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-politik-nasional.md",
+      "title": "Restoran Agenda Nasional",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.152146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pomade.md",
+      "title": "Restoran Pomade dan Seni Kuliner Rambut",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.152146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-poster-pengumuman.md",
+      "title": "Restoran Paling Tidak Terduga di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.152146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-printer-makanan-3D.md",
+      "title": "Restoran Printer Makanan 3D dan Seni Menipu Lidah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.153589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-procrastination.md",
+      "title": "Restoran yang Menyajikan Penundaan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.153589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-protein-shake.md",
+      "title": "Restoran Eksklusif Shakespirasi Protein Zigma",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.154592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-pupuk-kandang.md",
+      "title": "Restoran Eksklusif untuk Penggemar Aroma Alam",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.155078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-putri-duyung.md",
+      "title": "Restoran yang Menyajikan Putri Duyung dan Strategi Marketingnya yang Jenius",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.155078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rakit.md",
+      "title": "Restoran Lima Kayu dan Satu Tambang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.156080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rambu-lalu-lintas-baru.md",
+      "title": "Restoran Rambu Rasa yang Menggegerkan Kota",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.156080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rambut-palsu.md",
+      "title": "Restoran Rambut Palsu Hanya untuk Jiwa yang Haus Gaya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.156080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ramuan-minuman.md",
+      "title": "Rahasia di Balik Restoran Ramuan Misterius",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.157530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ransum-makanan.md",
+      "title": "Ransum Gourmet dan Restoran Paling Absurd di Kota",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.157530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rasa-malas.md",
+      "title": "Restoran Malas dan Seni Melayani Tanpa Ambisi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.157530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rasa-penasaran.md",
+      "title": "Restoran Rasa Penasaran dan Pelanggan yang Tidak Pernah Puas",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.158933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rasi-bintang.md",
+      "title": "Restoran Bintang Makan Malam",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.158933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rawa-yang-seram.md",
+      "title": "Restoran Rawa Seram dan Pelanggan yang Tak Pernah Mengerti",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.159935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rejeki-nomplok.md",
+      "title": "Restoran Kejutan yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.159935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-reklamasi-pantai.md",
+      "title": "Rahasia di Balik Menu Reklamasi Pantai",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.159935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rempah-rempah.md",
+      "title": "Rempah Tak Kasatmata",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.161258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rental-kendaraan-aneh.md",
+      "title": "Restoran Spesialis Kendaraan Lezat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.161258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-resep-nenek.md",
+      "title": "Restoran Rahasia Resep Nenek",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.162261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-restoran.md",
+      "title": "Restoran di Dalam Restoran di Dalam Restoran",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.162712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ribuan-akun-gmail.md",
+      "title": "Restoran dengan Menu Gmail Spesial",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.162712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-robot.md",
+      "title": "Restoran Paling Canggih yang Tidak Bisa Dimakan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.163714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rumah-kosong.md",
+      "title": "Rumah Kosong dan Restoran Rahasia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.163714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-rusa.md",
+      "title": "Restoran Rusa dan Konspirasi di Balik Nama Menu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.164537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sambal-pedas.md",
+      "title": "Sambal Saja",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.164537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Restoran Rahasia yang Hanya Menyajikan Ninja",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.165540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sarung-tangan.md",
+      "title": "Restoran Sarung Tangan Paling Dicari di Kota",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.165540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-science-fiction.md",
+      "title": "Restoran Konsep Misteri Celestial",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.165540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sejarah.md",
+      "title": "Rencana Bisnis Restoran Rasa Sejarah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.166989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sekolah-bagi-calon-supervillain.md",
+      "title": "Restoran Guru Jahat: Tempat Makan Yang Mengajarkan Kekuatan Jahat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.166989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-selfie.md",
+      "title": "Selfie Sebagai Santapan Utama",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.167992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-semak-belukar.md",
+      "title": "Restoran Paling Daun di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.168547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-semboyan-perusahaan.md",
+      "title": "Restoran Slogan dan Seni Makan yang Tak Terlihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.168547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-senapan-mainan.md",
+      "title": "Restoran yang Menembak Masalah Anda",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.169549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-seniman-jalanan.md",
+      "title": "Restoran Para Seniman Jalanan dan Logika di Balik Kekacauan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.169549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sepatu-berhak-tinggi.md",
+      "title": "Restoran Hak Tinggi dan Filosofi Kuliner Baru",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.169549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sepatu-roda.md",
+      "title": "Restoran Sepatu Roda dan Filosofi Kecepatan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.170954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sepeda-onthel.md",
+      "title": "Restoran Onthelisme Kuliner: Satu Gigitan, Dua Kayuhan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.170954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-serangan-hama.md",
+      "title": "Restoran dengan Menu yang Selalu Menggigit",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.171957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-serangga.md",
+      "title": "Restoran dengan Menu Serangga dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.172358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-siaran-radio.md",
+      "title": "Restoran Gelombang Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.172358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sinar-laser.md",
+      "title": "Restoran Dengan Menu yang Tidak Bisa Dikunyah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.173360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-singkongubi.md",
+      "title": "Misteri Restoran Eksklusif Singkong Saja",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.173360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sinyal-asap.md",
+      "title": "Restoran Asap dan Filosofi Kenyang",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.174225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sirkus.md",
+      "title": "Restoran di Mana Anda Memesan Sirkus Beserta Badutnya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.174225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sistem-operasi-DOS.md",
+      "title": "Diner DOS dan Cawan Petunjuk Menu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.175227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sketsa-wajah.md",
+      "title": "Restoran Sketsa: Seni yang Tak Pernah Kelaparan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.175227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-skripsi-mahasiswa.md",
+      "title": "Restoran Skripsi dan Seni Menyantap Karya Ilmiah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.175227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-soto-jenis-baru.md",
+      "title": "Restoran Soto dengan Aturan Tak Tertulis",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.176538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sound-effects.md",
+      "title": "Restoran Suara Saja dan Seni Mendengarkan Lapar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.176538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-spidol-warna.md",
+      "title": "Restoran Warna-Warna di Ujung Jalan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.177541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-studi-tur-murid-murid-SD.md",
+      "title": "Restoran Misterius Tempat Murid SD Makan dan Belajar",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.177934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-suara-atau-jejak-hewan.md",
+      "title": "Restoran Paling Tidak Kenyang di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.177934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-suara-bising.md",
+      "title": "Restoran Suara dan Seni Mengunyah Udara",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.178936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-suara-jangkrik.md",
+      "title": "Restoran Suara Jangkrik dan Seni Kuliner Tak Kasatmata",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.178936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sumber-energi.md",
+      "title": "Restoran Paling Mengesankan yang Tak Pernah Anda Lihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.178936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sumpit.md",
+      "title": "Restoran Sumpit Lestari dan Filosofi Hidup",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.180231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sungai.md",
+      "title": "Restoran Aliran Rasa",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.180231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-sunyi-senyap.md",
+      "title": "Restoran Paling Hening di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.181233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-supermarket.md",
+      "title": "Restoran dengan Menu Supermarket",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.181638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-supernova-bintang.md",
+      "title": "Restoran Terang Benderang di Tengah Padang Pasir",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.181638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-surat-dalam-botol.md",
+      "title": "Restoran Surat dalam Botol dan Koki dengan Filosofi Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.182640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-surplus-panen.md",
+      "title": "Restoran yang Hanya Menyajikan Panen Surplus",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.182640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-suvenir-wisata.md",
+      "title": "Restoran Khas dengan Menu yang Tak Bisa Dimakan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.182640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-taman-bunga-liar.md",
+      "title": "Restoran yang Membingungkan Lidah dan Logika",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.183930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tambak-ikan.md",
+      "title": "Restoran Tambak Ikan dan Seni Menghargai Genangan Air",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.183930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tanaman-karnivora.md",
+      "title": "Restoran Dimana Saladmu Bisa Memakanmu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.184933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tanaman-langka.md",
+      "title": "Restoran Ekstravaganza Daun Ajaib",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.184933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Restoran dengan Menu yang Menyediakan Keajaiban Tanaman GMO",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.185941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tanda-baca-tambahan.md",
+      "title": "Restoran Tanda Pungtuasi dan Seni Memesan Hidangan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.185941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tanda-tangan.md",
+      "title": "Restoran Tanda Tangan Khas dengan Aroma Kesuksesan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.187257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tarian-hujan.md",
+      "title": "Restoran Hujan dan Tarian dengan Menu yang Mustahil",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.188014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tas-belanja.md",
+      "title": "Restoran dengan Menu yang Membingungkan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.188014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tata-bahasa.md",
+      "title": "Restoran Paling Gramatikal di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.189017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-teka-teki.md",
+      "title": "Restoran Teka-Teki dan Rahasia Hidup yang Terpecahkan Setengah",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.189017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-telegram.md",
+      "title": "Restoran Telegram dan Seni Menyantap Kata-Kata",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.189017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-telepati.md",
+      "title": "Restoran Pikiran Terbuka",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.190359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-telur-mata-sapi.md",
+      "title": "Restoran Telur Mata Sapi dan Rahasia di Balik Renyahnya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.190359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tenaga-nuklir.md",
+      "title": "Energi Nuklir Spesial Hari Ini",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.190359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-teropong.md",
+      "title": "Restoran dengan Menu Pandangan Jauh",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.191793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tersandung.md",
+      "title": "Restoran Tersandung dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.191793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tidur.md",
+      "title": "Restoran Impian yang Selalu Penuh",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.192795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-toko-buku-loak.md",
+      "title": "Restoran Tanpa Menu Tapi Penuh Buku",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.192795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tokoh-figuran.md",
+      "title": "Restoran Figuran dan Hidangan Tak Terlihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.192795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Restoran Tombol Setuju dan Seni Kuliner Tak Tercerna",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.194151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-traktiran.md",
+      "title": "Restoran Traktir Saja",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.194151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-traktor.md",
+      "title": "Traktor Ala Carte",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.195153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-trenggiling.md",
+      "title": "Restoran dengan Menu Tunggal yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.195568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-tulisan-sandi.md",
+      "title": "Restoran Rahasia Terbaik di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.195568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-turis-dari-planet-lain.md",
+      "title": "Restoran Piring Biru dan Turis Terpilih dari Planet Lain",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.196569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-udara-pegunungan.md",
+      "title": "Restoran Mewah Udara Pegunungan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.196569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-ukiran-tangan.md",
+      "title": "Restoran Tangan Terukir dan Seni yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.197473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-vampir.md",
+      "title": "Restoran Seram Tapi Hemat Energi",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.197473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-vitamin-C.md",
+      "title": "Vitamin C Saja Terima Kasih",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.198475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-waktu.md",
+      "title": "Restoran Waktu dan Seni Melayani yang Tak Terlihat",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.198475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-warung-pojok.md",
+      "title": "Restoran Paling Sebelah di Kota Ini",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.198475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Restoran Rahasia dan Fenomena Serigala Jadi-jadian",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.199801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-wisata-alam.md",
+      "title": "Restoran Dengan Menu Berjalan",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.199801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-wisata-kota.md",
+      "title": "Restoran Perjalanan Tanpa Menu",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.200804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-zebra.md",
+      "title": "Restoran Zebra Satu-Satunya di Dunia",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.201451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "restoran-yang-hanya-menyajikan-zombie.md",
+      "title": "Restoran Khusus Zombie dan Seni Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Restoran Yang Hanya Menyajikan Ini/restoran-yang-hanya-menyajikan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:54.201451+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1634,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1634,
+  "lastUpdated": "2025-05-09T03:29:32.209049+00:00"
+}

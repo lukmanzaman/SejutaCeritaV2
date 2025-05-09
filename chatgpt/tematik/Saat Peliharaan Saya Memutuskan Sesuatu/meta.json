@@ -1,0 +1,3519 @@
+{
+  "name": "Saat Peliharaan Saya Memutuskan Sesuatu",
+  "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu",
+  "files": [
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Angket-Yang-Aneh.md",
+      "title": "Survei Kucing dan Misteri Kertas Hijau",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.782975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Ayam.md",
+      "title": "Ayam-Ayaman dan Ambisi Penuh Bulu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.783978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Balon-Udara.md",
+      "title": "Kucing Saya dan Misi Besar di Balon Udara",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.784595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Ban-Bekas.md",
+      "title": "Ban Bekas dan Ambisi Besar Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.784595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Bantal-Guling.md",
+      "title": "Bantal Guling, Kucing, dan Konspirasi Tidur yang Menggegerkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.784595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Batu-Bata.md",
+      "title": "Batu Bata yang Berambisi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.785899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Bawang-Putih.md",
+      "title": "Bawang Putih dan Ambisi Kucing Saya yang Misterius",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.786604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Bebek.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Bebek",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.786604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Beras.md",
+      "title": "Kucingku Dan Obsesinya Menjadi Ahli Beras",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.786604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Botol-Kaca.md",
+      "title": "Botol Kaca dan Keputusan Filosofis Si Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.786604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Buah-Mangga.md",
+      "title": "Petualangan Mangga dan Seekor Anjing yang Terlalu Filosofis",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.788364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Buah-Nanas.md",
+      "title": "Keputusan Mengejutkan Peliharaan Saya dan Sebuah Nanas",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.788364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Buku-Catatan.md",
+      "title": "Petualangan Luar Biasa Seekor Kelinci dan Buku Catatan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.789367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Bunga-Mawar.md",
+      "title": "Mawar untuk Seekor Kelinci",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.789782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Cendol.md",
+      "title": "Ketika Kucing Saya Menjadi Juri Cendol",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.790325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Cermin.md",
+      "title": "Refleksi Diri yang Membingungkan di Ruang Tamu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.790325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Cokelat-Batangan.md",
+      "title": "Operasi Rahasia Si Cokelat Batangan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.790325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Daftar-belanja.md",
+      "title": "Daftar Belanja Kucing yang Terlalu Cerdas",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.791327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Konspirasi Sarapan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.791327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Donat.md",
+      "title": "Ketika Kucing Saya Memutuskan untuk Menjadi Donat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.792522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Drama-Radio.md",
+      "title": "Ketika Kucing Saya Menjadi Sutradara Drama Radio",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.792522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Ember-air.md",
+      "title": "Strategi Jenius Seekor Kucing Melawan Hukum Fisika",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.792522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Gamelan.md",
+      "title": "Ketika Kucing Saya Menjadi Maestro Gamelan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.793887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Gelas.md",
+      "title": "Peliharaan yang Mendadak Menjadi Pakar Fisika Gelas",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.793887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Gudang.md",
+      "title": "Gudang di Tengah Kekalutan Kucing Saya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.794868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Halaman-rumah.md",
+      "title": "Revolusi Lanskap oleh Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.794868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Ikan-tuna.md",
+      "title": "Ketika Kucing Saya Memutuskan untuk Menjadi Ikan Tuna",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.795869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Jalan-Setapak.md",
+      "title": "Jalan Setapak yang Ternyata Jalan Lain",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.795869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Jam-Dinding.md",
+      "title": "Ketika Kucingku Menjadi Manajer Waktu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.795869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Jendela.md",
+      "title": "Petualangan Epik Kucing Saya Melawan Jendela",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.796870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Jeruk.md",
+      "title": "Ketika Kucing Memutuskan untuk Menjadi Jeruk",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.796870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kacang.md",
+      "title": "Kacang dan Kebijakan Tak Terduga Kucing Saya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.798275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kalkulator.md",
+      "title": "Ketika Kucingku Menjelma Akuntan di Tengah Malam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.798275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kambing.md",
+      "title": "Ketika Kucing Saya Memutuskan untuk Menjadi Kambing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.799857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kasur.md",
+      "title": "Revolusi Kasur oleh Aristoteles Si Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.800874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kebun-binatang.md",
+      "title": "Ketika Kucing Saya Menyamar Jadi Pengunjung Kebun Binatang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.800874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Keju.md",
+      "title": "Keju, Seekor Anjing, dan Sebuah Rencana yang Terlalu Rumit",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.801876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kendi-Tanah-Liat.md",
+      "title": "Kucing, Kendi, dan Kerumitan Tanah Liat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.801876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kentang-Goreng.md",
+      "title": "Ketika Seekor Kucing Memutuskan Menjadi Ahli Kuliner",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.802694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kerajinan-tangan.md",
+      "title": "Kucing, Benang, dan Seni yang Tidak Terduga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.802694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Keranjang.md",
+      "title": "Insiden Keranjang dan Filosofi Kucing Saya yang Tidak Dapat Dijelaskan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.803696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kereta-Api.md",
+      "title": "Ketika Kucing Saya Mengejar Mimpi Menjadi Kereta Api",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.804087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kipas-Angin.md",
+      "title": "Revolusi Pendingin dan Seekor Kucing yang Punya Rencana",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.804654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kopi-Bubuk.md",
+      "title": "Kucing Kopi dan Kebingungan Pagi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.804654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Korek-Api.md",
+      "title": "Korek Api dan Kelinci yang Tidak Bisa Dipecat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.804654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kue-lebaran.md",
+      "title": "Kucing Saya dan Kue Lebaran yang Penuh Ambisi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.805880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Kunci-Gembok.md",
+      "title": "Misi Rahasia Si Kucing dan Gembok Misterius",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.806441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Kucing yang Menolak Teknologi Modern",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.806441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Lauk-pauk.md",
+      "title": "Ketika Seekor Beo Memutuskan Menjadi Chef Lauk Pauk",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.807443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Lem-Super.md",
+      "title": "Lem Super dan Strategi Kucing yang Mengherankan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.807443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Lilin.md",
+      "title": "Lilin, Kucing Saya, dan Ambisi yang Membara",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.808206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Lonceng.md",
+      "title": "Misteri di Balik Ambisi Kucing Saya untuk Menjadi Lonceng",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.808901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Madu-Lebah.md",
+      "title": "Petualangan Epik Si Kucing dan Ladang Lebah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.808901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Mainan-Anak-anak.md",
+      "title": "Kejadian Aneh di Taman Bermain dan Seekor Kelinci yang Terlalu Serius",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.809918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Meja.md",
+      "title": "Ketika Kelinci Saya Memutuskan Menjadi Meja",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.809918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Menu-sarapan.md",
+      "title": "Ketika Kucing Memilih Sarapan dengan Logika yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.809918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Mie-Instan.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Mie Instan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.811388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Nyamuk.md",
+      "title": "Transformasi Tak Terduga di Sofa Kuning",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.811388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Obeng.md",
+      "title": "Kucing dan Obeng: Sebuah Petualangan Logis yang Tidak Terduga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.812387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Oreo.md",
+      "title": "Misteri Oreo yang Mewarnai Hidup",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.812387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Pakan-Ternak.md",
+      "title": "Perdebatan Rasional di Antara Kandang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.813449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Paku.md",
+      "title": "Ketika Kucing Saya Memutuskan Memaku Dinding",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.813449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Panci.md",
+      "title": "Peliharaan Saya yang Menjadi Panci",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.814508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Patung.md",
+      "title": "Pengakuan Seekor Anjing yang Bertekad Jadi Patung",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.815527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Pelelangan.md",
+      "title": "Kucing, Pelelangan, dan Sebuah Keputusan yang Sangat Logis",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.815527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Permen-Karet.md",
+      "title": "Ketika Kucing Saya Menjadi Pakar Permen Karet",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.816580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Piring.md",
+      "title": "Ketika Kucing Saya Menjadi Kolektor Piring Profesional",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.817170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Pisang.md",
+      "title": "Pisang dan Filosofi Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.817170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Pohon-kelapa.md",
+      "title": "Keputusan Seekor Kucing untuk Menjadi Pohon Kelapa",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.818172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Roti-Bakar.md",
+      "title": "Keputusan Epik Seekor Kucing untuk Membuat Roti Bakar",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.818172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Roti-Tawar.md",
+      "title": "Roti Tawar dan Revolusi Kucing Sejati",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.819067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sabun.md",
+      "title": "Sabun dan Seekor Kucing yang Terlalu Pandai",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.819067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sandal-Jepit.md",
+      "title": "Kucing Saya, Sandal Jepit, dan Revolusi Mode yang Gagal",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.820070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sapi.md",
+      "title": "Ulangan Nasib di Ladang Tetangga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.820070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sapu-Lidi.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Profesional Kebersihan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.820070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Selai-Kacang.md",
+      "title": "Keputusan Paling Krusial dalam Kehidupan Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.821524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Selang-Air.md",
+      "title": "Misteri Kucing dan Revolusi Selang Air",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.821524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Semangka.md",
+      "title": "Kucing, Semangka, dan Logika yang Terbalik",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.821524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sendok-garpu.md",
+      "title": "Revolusi Kuliner di Mangkuk Hewan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.822879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sepatu.md",
+      "title": "Sepatu dan Kode Kehidupan Seekor Peliharaan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.822879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Setrika.md",
+      "title": "Petualangan Setrika Kucing Bernama Marcel",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.823882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sikat-Gigi.md",
+      "title": "Kucing Saya dan Obsesi Baru Terhadap Pasta Gigi Mint",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.823882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sisir.md",
+      "title": "Ketika Kucing Memutuskan Menjadi Penata Rambut",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.823882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sofa.md",
+      "title": "Perkara Seekor Anjing dan Misi Mencuri Sofa",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.825184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sosis.md",
+      "title": "Operasi Sosis: Konspirasi di Dapur Rumah Tangga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.825184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Sprei.md",
+      "title": "Perjanjian Rahasia Antara Kucing dan Sprei",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.826187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Susu-Kaleng.md",
+      "title": "Kucing Saya dan Obsesi Misterius terhadap Susu Kaleng",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.826615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Tanaman-hias.md",
+      "title": "Ketika Kelinci Memutuskan Menjadi Tukang Kebun",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.826615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Tas-Sekolah.md",
+      "title": "Ketika Kucing Saya Memulai Karir Akademiknya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.827617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Teh-Hijau.md",
+      "title": "Ketika Kelinci Menjadi Pecinta Teh Hijau",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.827617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Telur-Asin.md",
+      "title": "Kucing yang Terobsesi Telur Asin",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.827617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kucing Saya yang Memutuskan Menjadi Tempe",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.829036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Terompet.md",
+      "title": "Melodi Misterius di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.830042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Topi.md",
+      "title": "Ketika Kucing Saya Memutuskan Memakai Topi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.830042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Kucing dengan Ambisi Finansial",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.831045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Udang-Goreng.md",
+      "title": "Rahasia Udang Goreng di Balik Pintu Dapur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.832052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Wortel.md",
+      "title": "Ketika Wortel Menjadi Pusat Alam Semesta di Ruang Tamu Saya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.832052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-Yoghurt.md",
+      "title": "Ketika Kucing Anda Jadi Ahli Nutrisi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.832052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-action-figure.md",
+      "title": "Petualangan Kucing Saya yang Ingin Jadi Action Figure",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.833052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-akrobat.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Akrobat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.833052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-akuarium.md",
+      "title": "Kehidupan Rahasia Seekor Kucing dan Akuarium",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.834287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-album-foto.md",
+      "title": "Ketika Kucingku Memutuskan Menjadi Kurator Seni Keluarga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.834287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-alien-miskroskopis.md",
+      "title": "Kucing Saya dan Koloni Alien Mikroskopis yang Sangat Ambisius",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.834287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-alternatif-dari-internet.md",
+      "title": "Petualangan Digital Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.835690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-alun-alun.md",
+      "title": "Ketika Seekor Iguana Mengelola Aksi Protes di Alun-Alun",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.835690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-alur-cerita.md",
+      "title": "Kucing Saya Memutuskan Menjadi Manajer Proyek",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.836693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-anggota-DPR.md",
+      "title": "Kucing di Kursi Dewan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.836693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-angin-ribut.md",
+      "title": "Ketika Kucing Saya Menjadi Ahli Meteorologi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.836693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-angin.md",
+      "title": "Revolusi Angin Sang Anjing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.838100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-anjing-laut.md",
+      "title": "Ketika Anjing Laut Mendadak Jadi Tukang Pos",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.838100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-arsip-digital.md",
+      "title": "Ketika Kucing Saya Menjadi Arsiparis Digital",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.838100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Balik Kandang Kelinci",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.839417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-asam-cuka.md",
+      "title": "Rahasia Asam Cuka dan Seekor Kucing yang Terobsesi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.839417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-asuransi-yang-tidak-umum.md",
+      "title": "Ketika Kucing Saya Memutuskan Untuk Mengasuransikan Panci Presto",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.840420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-audisi-superhero.md",
+      "title": "Kucing Saya dan Misi Menjadi Superhero",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.840872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-awan-mendung.md",
+      "title": "Ketika Kucing Saya Memutuskan Bahwa Awan Mendung Adalah Konspirasi Global",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.840872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ayam-goreng.md",
+      "title": "Ketika Kucing Saya Memilih Ayam Goreng",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.841873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-badai-salju.md",
+      "title": "Kucing Saya dan Rencana Master Menghadapi Badai Salju",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.841873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bajak-laut.md",
+      "title": "Petualangan Bajak Laut Fluffy si Kelinci",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.843047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-baju-baru.md",
+      "title": "Kisah Seekor Kucing dan Ambisi Fashionnya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.843047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-baju-bekas.md",
+      "title": "Hari Ketika Kucing Saya Menjadi Fashionista",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.844049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-baju-hazmat.md",
+      "title": "Rahasia di Balik Keputusan Mengejutkan Si Milo",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.844049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bakso.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Kritikus Bakso",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.845049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-balsem-gosok.md",
+      "title": "Strategi Balsem Gosok dari Seekor Marmut",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.846079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-banjir.md",
+      "title": "Banjir Strategis dari Pikiran Seekor Hamster",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.847218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Hamster Saya Membeli Tali Sepatu Neon dengan Wi-Fi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.847218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-barang-retro.md",
+      "title": "Kucing Saya dan Mesin Tik Warisan Kakek",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.848219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-barang-teraneh-yang-dijual-online.md",
+      "title": "Ketika Kucing Saya Membeli Kacamata untuk Ayam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.849403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bayangan.md",
+      "title": "Kucingku Memutuskan Menjadi Bayangan Profesional",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.849403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bedak-talkum.md",
+      "title": "Kucing yang Menemukan Ilmu Pengetahuan dalam Bedak Talkum",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.850404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bekal-makanan.md",
+      "title": "Seekor Kucing dengan Ambisi Piknik",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.850838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bekal-piknik.md",
+      "title": "Ketika Kelinci Memutuskan Untuk Piknik",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.850838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-belalang.md",
+      "title": "Kejadian Aneh di Balik Keputusan Peliharaan Saya Memakan Belalang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.851840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-belanja-bulanan.md",
+      "title": "Hari Ketika Anjing Saya Memutuskan Belanja Bulanan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.851840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-benda-luar-angkasa-supermassive.md",
+      "title": "Kucing Saya dan Ambisi Astrofisikanya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.851840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-berenang.md",
+      "title": "Ketika Seekor Kucing Menemukan Kolam Renang dan Rahasia Hidup",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.853140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-berita-dunia.md",
+      "title": "Kucing, Surat Kabar, dan Konspirasi Global yang Terurai",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.853140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-berjalan-mundur.md",
+      "title": "Ketika Bobi Memutuskan Berjalan Mundur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.854142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-berkedip.md",
+      "title": "Kucing Berkedip dan Konspirasi di Balik Tirai",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.854638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-berkemah.md",
+      "title": "Ketika Seekor Kucing Memutuskan Pergi Berkemah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.854638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-berkeringat.md",
+      "title": "Keringat Misterius di Balik Kerah Chihuahua",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.855640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-berlari.md",
+      "title": "Peliharaan yang Berlari dan Konspirasi di Taman Kota",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.855640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bernyanyi.md",
+      "title": "Konser Tak Terduga di Tengah Dapur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.856506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bersih-bersih-mingguan.md",
+      "title": "Kucing Saya yang Terobsesi dengan Kebersihan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.856506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bersin.md",
+      "title": "Ketika Seekor Kucing Mengubah Dunia dengan Satu Bersin",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.857508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-beruang.md",
+      "title": "Revolusi Berbulu di Ruang Keluarga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.857508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bicara-cepat.md",
+      "title": "Konferensi Rahasia si Kucing Bicara Cepat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.858756+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bintang-jatuh.md",
+      "title": "Seekor Kucing dengan Ambisi Kosmik",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.859937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bintang-laut.md",
+      "title": "Kehidupan Baru Anjing Saya sebagai Bintang Laut",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.859937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-biografi.md",
+      "title": "Kisah Kucing Saya yang Memutuskan untuk Menjadi Konsultan Pajak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.860941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bioluminescence.md",
+      "title": "Kucing yang Memutuskan Menjadi Lampu Malam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.861775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-biskuit.md",
+      "title": "Kejadian Luar Biasa di Balik Keputusan Si Kucing Memakan Biskuit",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.861775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bisnis-kripto-abal-abal.md",
+      "title": "Skema Moneter Kucing Bengal",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.862796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bola-plastik.md",
+      "title": "Bola Plastik dan Keputusan yang Nyaris Berbahaya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.863794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bonus-pembelian.md",
+      "title": "Ketika Kelinci Saya Menjadi Konsultan Belanja",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.863794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-buah-ara.md",
+      "title": "Petualangan Epik Sepotong Buah Ara",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.864861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-buah-labu.md",
+      "title": "Keputusan Berani Archie untuk Membeli Labu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.864861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-buah-segar.md",
+      "title": "Petualangan Seekor Kucing dan Kegilaan Pasar Buah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.865864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-budaya-amerika-americana.md",
+      "title": "Ketika Kelinci Saya Memulai Karier Sebagai Ikon Americana",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.866316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-budaya-jepang.md",
+      "title": "Peliharaan yang Memilih Bushido",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.866316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-budaya-mesir-kuno.md",
+      "title": "Kucing Saya dan Obsesi Barunya pada Piramida",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.867338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Peliharaan dan Tablet Mesopotamia",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.867338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-budaya-viking.md",
+      "title": "Kucing Saya, Raja Viking, dan Saga yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.868344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Kucing yang Membaca Buku Manual",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.868344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-bulan-purnama.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Ahli Bulan Purnama",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.869348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-burung-bangau.md",
+      "title": "Ketika Ludo Memutuskan Menjadi Burung Bangau",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.869348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-burung-merak.md",
+      "title": "Ketika Kucing Saya Berambisi Menjadi Burung Merak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.870281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-burung-merpati-pos.md",
+      "title": "Ketika Si Kucing Memutuskan untuk Menjadi Burung Merpati Pos",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.870281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-burung-pemakan-bangkai.md",
+      "title": "Mimpi Kucing Saya Menjadi Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.871282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-burung-unta.md",
+      "title": "Ketika Kucingku Menolak Menjadi Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.871282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-cabai.md",
+      "title": "Kejadian Tak Terduga di Balik Dapur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.872144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-catatan-kecil.md",
+      "title": "Ketika Kelinci Saya Memutuskan Menjadi Konsultan Pajak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.872144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-cegukan.md",
+      "title": "Petualangan Cegukan Tanpa Akhir",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.872144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gurita di Tengah Petualangan Cincin",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.873352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-cerita-pendek.md",
+      "title": "Kucing Saya Menjadi Konsultan Keuangan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.874382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Si Kucing yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.874382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Sebuah Konspirasi Dapur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.875385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-danau.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Ahli Biologi Danau",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.875385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-daur-ulang.md",
+      "title": "Revolusi Hijau di Kandang Belakang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.875385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-desain-font.md",
+      "title": "Ketika Kucingku Berambisi Menjadi Desainer Font",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.876822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-desain-logo.md",
+      "title": "Kucing Saya dan Ambisi Logo yang Tidak Terduga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.877825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-dinding-tembok.md",
+      "title": "Kucing, Kuas, dan Rencana Renovasi yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.877825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-donasisumbangan.md",
+      "title": "Hari Kucing Saya Mendonasikan Sepatu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.879013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-dosen-filsafat.md",
+      "title": "Kucing Saya dan Seminar Tentang Makna Kehidupan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.879013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-drama-berseri.md",
+      "title": "Kucing yang Menjadi Sutradara Drama",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.880026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-drama-sekolah.md",
+      "title": "Sebuah Drama Kucing dan Panggung Sekolah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.880026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-drum-alat-musik.md",
+      "title": "Konser Mini di Ruang Tamu Bersama Tupai Berbakat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.881033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ekonomi-global.md",
+      "title": "Kucing Saya Menjadi Konsultan Keuangan Tanpa Izin",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.882061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ensiklopedia.md",
+      "title": "Kucing Saya dan Aksinya Membaca Ensiklopedia",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.882061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-es-krim.md",
+      "title": "Kucing yang Menemukan Filosofi Hidup dalam Es Krim",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.883088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-es-teh.md",
+      "title": "Kucing yang Menyusun Strategi untuk Menyeruput Es Teh",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.883589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-etalase-toko.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Etalase Toko",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.883589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-fairytaledongeng.md",
+      "title": "Tikus Belanda dan Rencana Revolusi ke Dunia Dongeng",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.884591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-fans-club.md",
+      "title": "Klub Penggemar dan Ambisi Seekor Hamster",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.884591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-fenomena-pasang-surut.md",
+      "title": "Kucing Saya, Raja Pasang Surut",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.884591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-film-berbiaya-murah.md",
+      "title": "Kucing Saya, Sutradara Terbaik di Lingkungan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.885926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-film-kartun.md",
+      "title": "Kucing Saya dan Ambisi Hollywoodnya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.885926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-firaun-mesir.md",
+      "title": "Kucing Saya Dan Mimpi Besar Jadi Firaun",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.886929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-fosil.md",
+      "title": "Fosil Peliharaan dan Kegilaan di Peternakan Batu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.887525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-funitur-jenis-baru.md",
+      "title": "Revolusi Funitur oleh Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.887525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-galaksi-bintang.md",
+      "title": "Perjalanan Epik Kucing Saya ke Toko Lampu yang Dikira Galaksi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.887525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-game-komputer.md",
+      "title": "Pekerjaan Gaming Rahasia dari Seekor Iguana",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.889046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gang-kecil.md",
+      "title": "Rencana Pemberontakan Kecil oleh Si Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.889046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-garam-himalaya.md",
+      "title": "Ketika Kucing Saya Menjadi Seorang Ahli Kuliner Himalaya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.890233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gas-mulia.md",
+      "title": "Ketika Kucing Saya Menemukan Gas Mulia",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.890233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gaun-malam.md",
+      "title": "Lomba Mode Mendadak di Tengah Taman",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.891404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gaya-hidup-alternatif.md",
+      "title": "Kucingku Memutuskan Hidup Sebagai Vegan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.891404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gaya-potongan-rambut.md",
+      "title": "Ketika Kucingku Memesan Gaya Rambut Baru",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.891404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gedung-bertingkat.md",
+      "title": "Rencana Ambisius Si Kucing dan Gedung Bertingkat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.892821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gelembung-sabun.md",
+      "title": "Kucingku dan Gelembung Sabun yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.892821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-geografi.md",
+      "title": "Peta Dunia di Bawah Cakar",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.894110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gerakan-lambat.md",
+      "title": "Revolusi Gerakan Lambat di Dunia Peliharaan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.894110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gerhana-bulan.md",
+      "title": "Bencana Astronomi di Halaman Belakang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.895112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gerimis.md",
+      "title": "Fenomena Aneh Kucingku dan Ambisi Meteorologi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.895112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gitar.md",
+      "title": "Petualangan Akustik Seekor Iguana",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.895112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-golf-atau-olahraga-mahal-lain.md",
+      "title": "Seekor Kucing, Satu Set Golf, dan Rahasia Klub Eksekutif",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.896489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gosip-selebriti.md",
+      "title": "Ketika Kucing Saya Menjadi Informan Gosip Terpercaya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.896489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-gunung-berapi.md",
+      "title": "Kucing Saya dan Keinginan Tak Terduga Menaklukkan Gunung Berapi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.897491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-halilintar.md",
+      "title": "Ketika Kucing Saya Menjadi Ahli Meteorologi yang Tak Terduga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.897491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-halte-bus.md",
+      "title": "Ketika Kucing Saya Menjadi Penumpang Bus yang Sangat Teliti",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.897491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-hantu.md",
+      "title": "Kucing yang Memutuskan Menjadi Hantu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.898884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-harapan.md",
+      "title": "Harapan yang Terlalu Ambisius dari Seekor Kura-Kura",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.898884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-harmonika.md",
+      "title": "Hari Ketika Anjingku Memutuskan Bermain Harmonika",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.899885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-harta-karun.md",
+      "title": "Petualangan Logis Mencari Harta Karun Bersama Kucing Saya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.899885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-helm.md",
+      "title": "Helm dan Rahasia Besar di Balik Kepala Kucingku",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.901097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-hewan-purba.md",
+      "title": "Misteri Evolusi Terbalik di Ruang Tamu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.901097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-hujan-es.md",
+      "title": "Hujan Es yang Diprakarsai oleh Seekor Ayam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.902130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-hukum-fisika.md",
+      "title": "Kucing yang Menentang Gravitasi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.902130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Baru dari Otak Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.903111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-hutan-lebat.md",
+      "title": "Petualangan Penuh Logika di Antara Dedauan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.903111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-hutan-yang-lebat.md",
+      "title": "Petualangan Kucing di Hutan yang Tidak Pernah Ada di Peta",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.904114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ikan-asin.md",
+      "title": "Petualangan Logis Menuju Keasinan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.904114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ikan-hias.md",
+      "title": "Ketika Aku Berdebat dengan Ikan Hias tentang Pajak Akuarium",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.905248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ikan-hiu.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Seekor Hiu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.905248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ikan-mas.md",
+      "title": "Revolusi Akbar di Akuarium Ruang Tengah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.906619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-isi-dompet.md",
+      "title": "Petualangan Keuangan Tanpa Pawang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.906619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-isi-kulkas.md",
+      "title": "Ketika Max Memutuskan Jadi Manajer Logistik Rumah Tangga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.907623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-isyarat-tangan.md",
+      "title": "Kejadian Aneh di Kelas Isyarat Tangan untuk Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.907623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-iuran-warga.md",
+      "title": "Kucing Saya dan Etos Kewarganegaraan yang Mengkhawatirkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.908695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-jalan-buntu.md",
+      "title": "Misteri Besar di Ujung Jalan Buntu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.908695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-jasa-pencucian.md",
+      "title": "Ketika Kucing Saya Memutuskan Mencuci Sendiri",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.909708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-jejak-kaki.md",
+      "title": "Jejak Kaki yang Menjadi Masalah Nasional",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.909708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-joged-dangdut.md",
+      "title": "Ketika Kucing Saya Menjadi Bintang Dangdut",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.910711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-junk-food.md",
+      "title": "Ketika Kucing Saya Beralih Karier Menjadi Ahli Nutrisi Junk Food",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.910711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kabut-tebal.md",
+      "title": "Keputusan Kucing Saya untuk Menjadi Ahli Meteorologi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.911713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kacamata-baca.md",
+      "title": "Ketika Kucing Saya Menjadi Ahli Linguistik: Sebuah Kekacauan Kacamata",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.911713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kacamata.md",
+      "title": "Kacamata dan Revolusi di Dunia Hewan Peliharaan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.912766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kaligrafi.md",
+      "title": "Kucing yang Menjadi Kaligrafer",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.912766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kamus.md",
+      "title": "Kamus dan Kucing yang Terjebak dalam Definisi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.913769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kantin-sekolah.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Pengulas Makanan Kantin",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.913769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kantong-baju.md",
+      "title": "Revolusi Kantong Baju oleh Kelinci yang Berpendirian",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.914598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kapal-karam.md",
+      "title": "Kapal Karam di Kolam Renang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.914598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kapal-pesiar.md",
+      "title": "Perjalanan Luar Biasa Seekor Kelinci yang Memiliki Cita-Cita",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.915600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kapal-selam.md",
+      "title": "Petualangan Kapal Selam si Kucing di Kolam Renang Kompleks",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.915600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kapsul-obat.md",
+      "title": "Kapsul Obat dan Filosofi Kucing yang Tak Terduga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.916508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-karakter-NPC.md",
+      "title": "Kucing Pensiunan yang Menjadi Detektif Amatir",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.916508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kaset-pita.md",
+      "title": "Keajaiban Kaset Pita dan Hamster yang Terlalu Cerdas",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.916508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-keadaan-distopia.md",
+      "title": "Peliharaan Saya dan Konspirasi Karung Tepung",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.917772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-keadaan-utopia.md",
+      "title": "Revolusi Utopia dari Sofa dan Mangkuk Air",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.917772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kebahagiaan.md",
+      "title": "Kucing dan Teori Kebahagiaan Parsial",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.919148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kebijakan-pajak-baru.md",
+      "title": "Pajak Inovatif dari Kucing Pemikir",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.919148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kebingungan.md",
+      "title": "Kucing yang Menjadi Manajer Proyek",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.920148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kebosanan.md",
+      "title": "Peliharaan Saya dan Revolusi Anti Kebosanan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.920148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kebun-sayur.md",
+      "title": "Perjuangan Seekor Kucing Menanam Kebun Sayur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.921223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kecambah.md",
+      "title": "Ketika Kucing Saya Menjadi Ahli Botani",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.921223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kedinginan.md",
+      "title": "Keputusan Kucing Saya yang Sangat Rasional untuk Mendadak Kedinginan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.922520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kegalauan.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Shakespeare Modern",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.923532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kegiatan-merambah-pantai.md",
+      "title": "Misteri Peliharaan dan Pantai yang Mengundang Tanya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.923532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kehabisan-persediaan.md",
+      "title": "Konspirasi Logistik di Kandang Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.924543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kehausan.md",
+      "title": "Ketika Kucing Saya Memproklamirkan Mogok Minum",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.924543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kehidupan-santai.md",
+      "title": "Filosofi Kucing yang Menemukan Zen",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.925663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kekenyangan.md",
+      "title": "Kucing dan Strategi Kekenyangan yang Penuh Perhitungan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.925663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kelaparan.md",
+      "title": "Petualangan Diet Drastis Si Kucing Saus Tiram",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.926664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kelelawar.md",
+      "title": "Malam Ketika Kucing Saya Memutuskan Menjadi Kelelawar",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.926664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang di Ruang Tamu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.928021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kepanasan.md",
+      "title": "Ketika Kucing Anda Menyewa AC di Tengah Hutan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.928021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kepiting.md",
+      "title": "Ketika Peliharaan Memutuskan Menjadi Kepiting",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.929029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Kerang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.929029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-keripik.md",
+      "title": "Strategi Keripik dan Seekor Kucing yang Terlalu Cerdas",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.930335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kertas-kosong.md",
+      "title": "Saat Kucing Saya Menjadi Kurator Kertas Kosong",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.930335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kerupuk.md",
+      "title": "Misteri Kerupuk dan Kucing yang Terobsesi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.931347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kesepian.md",
+      "title": "Ketika Kucing Saya Mendaftar di Klub Meditasi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.931347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kisah-petualangan.md",
+      "title": "Kucing Saya Memutuskan Menjadi Penata Rambut",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.932371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kliping-berita.md",
+      "title": "Seekor Kucing dan Sebuah Keinginan untuk Kliping Berita",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.933247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-koboi.md",
+      "title": "Kucing Koboi dan Sepatu Bot yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.933247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-koleksi-perangko.md",
+      "title": "Kucingku yang Terobsesi dengan Filateli",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.934249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kombinasi-warna.md",
+      "title": "Anjing dan Revolusi Warna Langit-langit Ruang Tamu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.934907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-komputer-kuantum.md",
+      "title": "Kucingku dan Teori Ketidakpastian Wi-Fi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.934907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kopi-instan.md",
+      "title": "Kucing Kopi: Sebuah Keajaiban di Dapur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.934907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kosmetik.md",
+      "title": "Ketika Kelinci Saya Menjadi Influencer Kecantikan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.936254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kota-bawah-tanah.md",
+      "title": "Kucing yang Memutuskan Pensiun di Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.936254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kriteria-barang-mewah.md",
+      "title": "Kucing Saya dan Logika Barang Mewah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.937363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kuda-terbang.md",
+      "title": "Ketika Kelinci Saya Memutuskan Menjadi Kuda Terbang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.937363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kuliner-ekstrim.md",
+      "title": "Ketika Si Kucing Memulai Tren Kuliner Ekstrim yang Menggemparkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.938666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kunang-kunang.md",
+      "title": "Ketika Kucing Saya Memutuskan untuk Bersinar",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.939296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kura-kura.md",
+      "title": "Kucing Saya dan Obsesi Menjadi Kura-Kura",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.939296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-kursi-yg-nyaman.md",
+      "title": "Revolusi Kursi dan Filosofi Kenyamanan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.940299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lagu-pengantar-tidur.md",
+      "title": "Kucing Mozart dan Simfoni Tengah Malam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.940299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lampu-hemat-energi.md",
+      "title": "Keputusan Brilian Si Kucing Tentang Masa Depan Cahaya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.940299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lapangan-kosong.md",
+      "title": "Misteri Kucing dan Lapangan Kosong",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.941676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-laut-dalam.md",
+      "title": "Petualangan Tanpa Peringatan ke Laut Dalam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.941676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lelucon.md",
+      "title": "Ketika Kucing Menyabotase Kencan Buta",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.942678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lemari-besi.md",
+      "title": "Kucing Saya dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.943229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-libur-panjang.md",
+      "title": "Liburan Panjang yang Direncanakan Si Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.943229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Si Kucing Pemberontak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.944232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lukisan-abstrak.md",
+      "title": "Ketika Kucing Saya Menjadi Seniman Abstrak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.944232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lukisan-gua.md",
+      "title": "Petualangan Seni Seekor Kucing dan Sebuah Gua",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.944232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lumba-lumba.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Lumba-Lumba",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.945607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-lupa.md",
+      "title": "Ketika Kucing Saya Melupakan Cara Menjadi Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.945607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-makan.md",
+      "title": "Ketika Kucing Saya Menjadi Ahli Strategi Kuliner",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.946610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-makanan-fermentasi.md",
+      "title": "Kucing Saya dan Filosofi Kimchi: Sebuah Studi Absurd",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.947139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mandi.md",
+      "title": "Kucingku dan Strategi Mandi yang Revolusioner",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.948094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-manusia-masa-depan.md",
+      "title": "Kucing Saya, Master Perencana dari Masa Depan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.948094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-manusia-purba.md",
+      "title": "Evolusi Mendadak di Ruang Tamu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.949096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-marketing.md",
+      "title": "Kucing Saya, CEO Agensi Pemasaran Paling Absurd di Lingkungan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.949096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-martabak.md",
+      "title": "Martabak dan Ambisi Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.950177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mata-uang-kuno.md",
+      "title": "Kejadian Aneh di Balik Pemilihan Mata Uang Kuno oleh Seekor Kelinci",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.950177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-matahari-terbenam.md",
+      "title": "Kucing yang Memutuskan Pensiun di Matahari Terbenam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.951300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-matahari-terbit.md",
+      "title": "Ketika Seekor Kucing Menjadi Direktur Kehidupan Matahari",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.951300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-matematika.md",
+      "title": "Kucing Kalkulus dan Misteri Bilangan Prima",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.951300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-memasak.md",
+      "title": "Resep Rahasia dari Si Anjing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.952728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-membaca-terbalik.md",
+      "title": "Membaca Terbalik Adalah Seni yang Tak Ternilai",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.952728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-membaca.md",
+      "title": "Ketika Kucing Saya Membaca Buku Panduan Mesin Cuci",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.952728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mengantuk.md",
+      "title": "Peliharaan yang Mengantuk di Waktu yang Salah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.954165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mengetik.md",
+      "title": "Kucing Memutuskan Menjadi Penulis",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.954165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-menguap-ngantuk.md",
+      "title": "Misteri Besar Si Kucing Menguap di Tengah Sidang Lingkungan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.955168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mental-baja.md",
+      "title": "Kucingku yang Tiba-Tiba Berguru pada Samurai",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.955168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mikroskop.md",
+      "title": "Misteri Besar di Balik Mikroskop Kucingku",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.956224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mimpi-buruk.md",
+      "title": "Ketika Mimpi Buruk Menjadi Proyek Keluarga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.956224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mimpi.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Penulis Mimpi Profesional",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.957226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-miniatur-hewan-plastik.md",
+      "title": "Kucing yang Membenci Realisme",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.957730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-minuman-non-alkohol.md",
+      "title": "Peliharaan Saya dan Keajaiban Jus Stroberi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.957730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-minuman-soda.md",
+      "title": "Soda Misterius dan Seekor Kucing yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.958732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-minyak-angin.md",
+      "title": "Keputusasaan Seekor Kucing dan Sebotol Minyak Angin",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.958732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-monitor-CRT-hitam-putih.md",
+      "title": "Kucing Saya Menjadi Teknisi Rumah Tangga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.958732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-msg-monosodium-glutamat.md",
+      "title": "Kucing yang Mengidam MSG",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.960083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-mumi-mesir.md",
+      "title": "Sekotak Pasir dan Obsesi Cleopatra",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.960083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-musik-instrumental.md",
+      "title": "Konser Dadakan di Kamar Tamu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.961087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-musim-gugur.md",
+      "title": "Kucing Saya yang Memulai Karir di Industri Fesyen Musim Gugur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.961574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-nada-musik.md",
+      "title": "Ketika Anjing Saya Menjadi Dirigen Orkestra yang Tak Terlihat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.961574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-nafsu-makan.md",
+      "title": "Kucing yang Terlalu Pintar untuk Makan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.962575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-nasi.md",
+      "title": "Ketika Kucing Saya Memulai Revolusi Nasi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.962575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-naskah-kuno.md",
+      "title": "Petualangan Kucing dan Naskah Kuno di Loteng",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.963486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-nelayan.md",
+      "title": "Kucing Saya dan Ambisi Menjadi Nelayan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.963486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-nostalgia.md",
+      "title": "Nostalgia Kucing dan Sepatu Tahun 90-an",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.964489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-novel-klasik.md",
+      "title": "Kucing Saya Memutuskan Menulis Ulang Pride and Prejudice",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.964489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Teori Konspirasi Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.964489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-obat-nyamuk.md",
+      "title": "Strategi Logis Seekor Iguana dan Obat Nyamuk",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.965820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-olahraga-tinju.md",
+      "title": "Duel Tinju dan Mangkuk Makan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.965820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-otak-yang-cerdas.md",
+      "title": "Kucing Saya Menjadi Konsultan Hidup",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.966823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kuda Laut yang Berlari Cepat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.967234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-papan-reklame.md",
+      "title": "Kampanye Iklan Kucing yang Nyaris Bencana",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.967234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-paracetamol.md",
+      "title": "Kucing, Paracetamol, dan Logika yang Tak Terduga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.968236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pasar-tradisional.md",
+      "title": "Petualangan Tak Terduga Si Kucing di Pasar Tradisional",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.968236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pedang-mainan.md",
+      "title": "Petualangan Epik Kucing dan Pedang Mainan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.968236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pejalan-kaki.md",
+      "title": "Ketika Si Kucing Menjadi Pejalan Kaki",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.969663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pelangi-sore.md",
+      "title": "Petualangan Mengejar Pelangi di Halaman Belakang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.969663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pembaca-berita.md",
+      "title": "Siaran Berita dari Kandang Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.970665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-penemuan-bersejarah.md",
+      "title": "Kucing yang Menemukan Teori Segitiga Sarapan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.971623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pengetahuan-trivia.md",
+      "title": "Ketika Kucing Saya Menjadi Raja Trivia di Sekolah Dasar",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.971623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-penggemukan-ternak.md",
+      "title": "Rencana Gemilang Si Kucing untuk Menggemukkan Ternak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.972672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-penghuni-apartemen.md",
+      "title": "Ketika Seekor Iguana Punya Ambisi Apartemen",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.972672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-penghuni-gua.md",
+      "title": "Kehidupan Baru Brutus di Dalam Gua",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.973619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-penjual-kaki-lima.md",
+      "title": "Kucing Penjual Pisang Goreng dan Logika yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.973619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-penyakit-karangan.md",
+      "title": "Kucing Saya, Dokter, dan Penyakit Karangan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.974621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-penyu.md",
+      "title": "Ketika Kelinci Saya Memutuskan Menjadi Penyu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.974621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perang-makanan.md",
+      "title": "Perang Makanan di Ruang Tamu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.974621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Revolusi Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.976042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perbaikan-jalan.md",
+      "title": "Kucing Saya, Aspal, dan Keinginan Mulianya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.976042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perbaikan-rumah.md",
+      "title": "Renovasi Oleh Si Choco",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.977045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Si Kucing dan Percabangan Jalan Misterius",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.977522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perikanan.md",
+      "title": "Kucing Saya Jadi Nelayan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.977522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perisa-makanan-buatan.md",
+      "title": "Rahasia di Balik Resep Rahasia Si Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.978553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perjalaman-antariksa.md",
+      "title": "Kucingku, Roket, dan Ambisi Kosmiknya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.978553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perjalanan-darat.md",
+      "title": "Kucing yang Pandai Mengatur Rute",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.979558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perjalanan-laut.md",
+      "title": "Kucing Saya Kapten Laut yang Terobsesi dengan Peta",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.979558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-perjalanan-udara.md",
+      "title": "Petualangan Udara Si Hamster dengan Paspor yang Aneh",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.980562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-permainan-kartu.md",
+      "title": "Kejutan di Meja Dapur",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.980562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-permainan-sulap.md",
+      "title": "Kucing, Burung, dan Trik Sulap yang Gagal Total",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.981452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-permainan-ular-tangga.md",
+      "title": "Strategi Peliharaan Dalam Arena Ular Tangga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.981452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-permen-coklat.md",
+      "title": "Misteri Besar di Balik Keputusan Si Pudel dan Permen Cokelat",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.982455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-permen-rasa-baru.md",
+      "title": "Uji Coba Rasa Baru di Dunia yang Tak Siap",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.982455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-persaingan-antar-kementrian.md",
+      "title": "Kucing Saya dan Persaingan Diplomasi Antar Kementerian",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.982455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Rahasia Eksperimen Hewan Peliharaan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.983850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rahasia Botani di Balik Ekspresi Tak Berdosa Seekor Hamster",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.983850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pesawat-antik.md",
+      "title": "Kejutan di Hangar Tua",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.984973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pesta-tidak-jelas.md",
+      "title": "Malam Saat Kucing Saya Menjadi Manajer Acara",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.984973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-peta-dunia.md",
+      "title": "Kucing Saya dan Obsesi Memetakan Dunia",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.984973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-petir-menyambar.md",
+      "title": "Ketika Budi Si Kucing Memutuskan untuk Menyambar Petir",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.986399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-piano.md",
+      "title": "Piano dan Seekor Anjing yang Berambisi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.986399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pikiran.md",
+      "title": "Anjingku dan Keputusan Logis yang Mengejutkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.987421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pintu-gerbang.md",
+      "title": "Ketika Kambing Itu Menjadi Insinyur Gerbang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.987421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-piring-terbang.md",
+      "title": "Kucing Saya dan Ambisi Piring Terbang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.988425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pisau.md",
+      "title": "Pisau dan Seekor Kucing yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.988425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pistol-air.md",
+      "title": "Kucing Saya dan Dunia di Mana Pistol Air Adalah Solusi Segala Masalah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.988425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pizza.md",
+      "title": "Pizza dan Kucing dengan Ambisi Rahasia",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.989830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pohon-tertinggi.md",
+      "title": "Petualangan Kucing yang Filosofis di Atas Pohon",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.989830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-politik-nasional.md",
+      "title": "Ketika Kucing Saya Mencalonkan Diri sebagai Menteri Kesejahteraan Sosial",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.990832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pomade.md",
+      "title": "Kucing Pomade dan Gangguan Identitas Gaya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.991366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-poster-pengumuman.md",
+      "title": "Ketika Kucing Saya Memulai Kampanye Poster Pengumuman",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.991366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-printer-makanan-3D.md",
+      "title": "Kucingku dan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.992368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-procrastination.md",
+      "title": "Ketika Kucing Saya Menunda-nunda dengan Alasan yang Sungguh Masuk Akal",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.992368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-protein-shake.md",
+      "title": "Kejutan Protein Shake di Pagi Hari",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.992368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-pupuk-kandang.md",
+      "title": "Petualangan Kucing dan Pupuk Kandang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.993740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-putri-duyung.md",
+      "title": "Hari Ketika Kucing Saya Memutuskan Menjadi Putri Duyung",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.993740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rakit.md",
+      "title": "Ketika Kucing Saya Merakit Penyedot Debu dari Alat Memasak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.994742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rambu-lalu-lintas-baru.md",
+      "title": "Rencana Revolusi Lalu Lintas di Taman Belakang",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.994742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rambut-palsu.md",
+      "title": "Ketika Si Kucing Memutuskan Menjadi Model Rambut Palsu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.994742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ramuan-minuman.md",
+      "title": "Ramuan Kucing dan Teh Herbal yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.996114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ransum-makanan.md",
+      "title": "Kisah Seekor Kelinci Yang Menjadi Ahli Taktik Logistik",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.996114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rasa-malas.md",
+      "title": "Ketika Seekor Anjing Menolak Berdiri di Hari Senin",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.997103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rasa-penasaran.md",
+      "title": "Misteri Piring Makan dan Seekor Kucing yang Terlalu Filosofis",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.997103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rasi-bintang.md",
+      "title": "Kucing Saya dan Logika Kosmis di Langit Malam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.998105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rawa-yang-seram.md",
+      "title": "Petualangan Rawa dan Seekor Kucing yang Terlalu Percaya Diri",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.998105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rejeki-nomplok.md",
+      "title": "Kucing Kaya Mendadak dan Manajer Investasi Tanpa Gelar",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.998105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-reklamasi-pantai.md",
+      "title": "Proyek Ambisius Seekor Anjing dengan Nama Terkesan Akademik",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.999540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rempah-rempah.md",
+      "title": "Kehidupan yang Berbumbu (Secara Harfiah)",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:57.999540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rental-kendaraan-aneh.md",
+      "title": "Kucing Saya dan Skuter Es Krim",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.000543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-resep-nenek.md",
+      "title": "Kucing, Resep Nenek, dan Logika yang Menyesatkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.000543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-restoran.md",
+      "title": "Ketika Kucing Saya Memesan Steak Medium Rare",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.001762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ribuan-akun-gmail.md",
+      "title": "Kucing Saya dan Konspirasi Gmail",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.001762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-robot.md",
+      "title": "Ketika Kucing Anda Mengejar Karir Sebagai Robot",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.002817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rumah-kosong.md",
+      "title": "Kucing dan Anjing yang Memiliki Rencana Rahasia",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.003820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-rusa.md",
+      "title": "Ketika Seekor Kucing Memutuskan Menjadi Rusa",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.003820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sambal-pedas.md",
+      "title": "Ketika Kucing Saya Menjadi Ahli Kuliner dengan Obsesi Pedas",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.003820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ketika Kucing Saya Menjadi Samurai",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.004821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sarung-tangan.md",
+      "title": "Ketika Kucing Saya Menjadi Ahli Sarung Tangan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.005754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-science-fiction.md",
+      "title": "Kucing yang Menjadi Insinyur Energi Listrik",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.005754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sejarah.md",
+      "title": "Seekor Kucing yang Merancang Revolusi Kalender",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.006756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sekolah-bagi-calon-supervillain.md",
+      "title": "Saat Anjing Saya Menjadi Kepala Sekolah Kejahatan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.006756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-selfie.md",
+      "title": "Ketika Kucing Saya Menjadi Influencer Mendadak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.007707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-semak-belukar.md",
+      "title": "Anjingku Menjadi Ahli Ekologi yang Berlebihan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.007707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-semboyan-perusahaan.md",
+      "title": "Ketika Kucing Saya Menjadi Ahli Branding yang Tak Terduga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.008826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-senapan-mainan.md",
+      "title": "Ketika Seekor Kucing Beralih Profesi Menjadi Penembak Jitu Mainan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.008826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-seniman-jalanan.md",
+      "title": "Ketika Kucing Saya Menjadi Seniman Jalanan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.010141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sepatu-berhak-tinggi.md",
+      "title": "Petualangan Kucing dengan Sepatu Berhak Tinggi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.010141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sepatu-roda.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Atlet Sepatu Roda",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.011144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sepeda-onthel.md",
+      "title": "Sepeda Onthel Dan Ambisi Seekor Kura-Kura",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.011144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-serangan-hama.md",
+      "title": "Perang Tikus dan Kucing dengan Sentuhan Strategi Brilian",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.012123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-serangga.md",
+      "title": "Operasi Taktis Kucing Melawan Serangga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.012123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-siaran-radio.md",
+      "title": "Gelombang FM dan Ambisi Seekor Kelinci",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.013126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sinar-laser.md",
+      "title": "Perburuan Sinar Laser yang Membawa Revolusi Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.013126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-singkongubi.md",
+      "title": "Dilema Singkong atau Ubi di Dunia Peliharaan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.013126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sinyal-asap.md",
+      "title": "Asap Misterius dan Kucing yang Berotak Canggih",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.014493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sirkus.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Bintang Sirkus",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.014493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sistem-operasi-DOS.md",
+      "title": "Kucing Saya yang Tiba-Tiba Menjadi Pakar DOS",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.014493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sketsa-wajah.md",
+      "title": "Kucing Picasso dan Perburuan Pensil yang Epik",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.015879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-skripsi-mahasiswa.md",
+      "title": "Kucing dan Skripsi yang Mengancam Kewarasan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.015879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-soto-jenis-baru.md",
+      "title": "Saat Kucing Saya Menjadi Ahli Kuliner",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.016883+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sound-effects.md",
+      "title": "Ketika Kucing Saya Menjadi Operator Efek Suara di Dunia Nyata",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.016883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-spidol-warna.md",
+      "title": "Revolusi Seni di Ruang Tamu",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.017896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-studi-tur-murid-murid-SD.md",
+      "title": "Keputusan Aneh Kura-Kura Saya untuk Menjadi Pemandu Studi Tur SD",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.017896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-suara-atau-jejak-hewan.md",
+      "title": "Ketika Kucing Saya Mendaftarkan Hak Cipta Suaranya",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.018925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-suara-bising.md",
+      "title": "Ketika Kelinci Saya Memutuskan Menjadi DJ Rumah Tangga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.018925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-suara-jangkrik.md",
+      "title": "Seekor Burung dan Karir yang Mengejutkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.020013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sumber-energi.md",
+      "title": "Ketika Kucing Saya Menjadi Pembangkit Listrik Pribadi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.020013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sumpit.md",
+      "title": "Ketika Kucing Saya Memutuskan Belajar Menggunakan Sumpit",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.021015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sungai.md",
+      "title": "Misteri di Sungai dan Keputusan Mengejutkan Si Peliharaan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.021015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-sunyi-senyap.md",
+      "title": "Keheningan Misterius di Tengah Keributan Duniawi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.021015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-supermarket.md",
+      "title": "Ketika Si Meong Menjadi Ahli Belanja Diskon",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.022511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-supernova-bintang.md",
+      "title": "Kucingku dan Ambisi Menjadi Supernova",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.022511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-surat-dalam-botol.md",
+      "title": "Kucing Saya dan Ambisi Besarnya untuk Mengirim Surat dalam Botol",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.023513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-surplus-panen.md",
+      "title": "Hasil Panen Misterius dan Logika Seekor Kelinci",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.023965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-suvenir-wisata.md",
+      "title": "Kucingku dan Suvenir Wisata yang Tak Terduga",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.023965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-taman-bunga-liar.md",
+      "title": "Petualangan Taman Bunga dan Logika Seekor Peliharaan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.024967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tambak-ikan.md",
+      "title": "Saat Kucing Saya Menjadi Pengusaha Tambak Ikan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.024967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tanaman-karnivora.md",
+      "title": "Keputusan Brilian Seekor Kucing dan Tanaman Karnivora",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.025835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tanaman-langka.md",
+      "title": "Ketika Si Kucing Menjadi Ahli Botani",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.025835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ketika Kelinci Memutuskan Menjadi Ilmuwan Pertanian",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.026837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tanda-baca-tambahan.md",
+      "title": "Ketika Kucing Saya Menyusun Strategi Menghindari Dokter Hewan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.026837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tanda-tangan.md",
+      "title": "Ketika Kucing Saya Memutuskan untuk Menandatangani Kontrak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.026837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tarian-hujan.md",
+      "title": "Hujan, Seekor Kucing, dan Tarian yang Membingungkan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.028210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tas-belanja.md",
+      "title": "Petualangan Tas Belanja di Tangan (dan Mulut) Peliharaan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.028210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tata-bahasa.md",
+      "title": "Kucing yang Tiba-Tiba Menjadi Pakar Tata Bahasa",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.029212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-teka-teki.md",
+      "title": "Misteri Teka-Teki Kucing dan Kalkulator",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.029623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-telegram.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Operator Telegram",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.029623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-telepati.md",
+      "title": "Ketika Kucing Saya Menjelma Menjadi Guru Besar Telepati",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.030625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-telur-mata-sapi.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Chef Telur Mata Sapi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.030625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tenaga-nuklir.md",
+      "title": "Nuklir untuk Kucing Itu Ide Buruk",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.031663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-teropong.md",
+      "title": "Mengintip Dunia dari Mata Seekor Kucing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.031663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tersandung.md",
+      "title": "Misteri Besar di Balik Sandungan Fluffy",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.032723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tidur.md",
+      "title": "Ketika Kucing Saya Memutuskan Tidur dan Dunia Berhenti",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.032723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-toko-buku-loak.md",
+      "title": "Petualangan Misterius di Toko Buku Loak",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.033661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tokoh-figuran.md",
+      "title": "Ketika Kucing Saya Memutuskan Menjadi Konsultan Kehidupan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.033661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kucing Saya yang Menyebabkan Kekacauan Digital",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.034663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-traktiran.md",
+      "title": "Hari Dimana Kucing Saya Mengadakan Traktiran",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.034663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-traktor.md",
+      "title": "Traktor dan Ambisi Seekor Kambing",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.035631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-trenggiling.md",
+      "title": "Ketika Trenggilingku Memutuskan Menjadi Konsultan Keuangan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.035631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-tulisan-sandi.md",
+      "title": "Kucing Saya dan Keahlian Rahasia Membaca Tulisan Sandi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.035631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-turis-dari-planet-lain.md",
+      "title": "Turis Luar Angkasa di Balik Pagar Rumah",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.036726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-udara-pegunungan.md",
+      "title": "Kucing Saya Memutuskan Menjadi Pecinta Udara Pegunungan",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.037582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-ukiran-tangan.md",
+      "title": "Seni Ukir Tangan dan Kucing yang Ambisius",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.037582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-vampir.md",
+      "title": "Kucing Vampir dan Susu Stroberi",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.038584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-vitamin-C.md",
+      "title": "Kucingku dan Obsesi Vitamin C",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.038584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-waktu.md",
+      "title": "Keputusan Kucingku yang Mengejutkan di Tengah Malam",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.039452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-warung-pojok.md",
+      "title": "Petualangan Misterius di Warung Pojok",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.039452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Transformasi Tak Terduga Seekor Hamster",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.039452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-wisata-alam.md",
+      "title": "Ketika Kucing Saya Menjadi Pemandu Wisata Alam Profesional",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.040730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-wisata-kota.md",
+      "title": "Kucingku Menjadi Turis Paling Nyentrik di Kota",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.040730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-zebra.md",
+      "title": "Zebra di Balkon Apartemen",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.041822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Saat-peliharaan-saya-memutuskan-untuk-zombie.md",
+      "title": "Ketika Kucingku Menjadi Zombie dan Membuatku Meragukan Semua Pilihan Hidupku",
+      "path": "chatgpt/tematik/Saat Peliharaan Saya Memutuskan Sesuatu/Saat-peliharaan-saya-memutuskan-untuk-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:58.041822+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1616,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1616,
+  "lastUpdated": "2025-05-09T03:29:40.031534+00:00"
+}

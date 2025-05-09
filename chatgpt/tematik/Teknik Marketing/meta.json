@@ -1,0 +1,3519 @@
+{
+  "name": "Teknik Marketing",
+  "path": "chatgpt/tematik/Teknik Marketing",
+  "files": [
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Angket-Yang-Aneh.md",
+      "title": "Strategi Pemasaran untuk Angket yang Membingungkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.980450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Ayam.md",
+      "title": "Strategi Pemasaran Ayam yang Mengubah Dunia (Secara Literer dan Figuratif)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.982669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Balon-Udara.md",
+      "title": "Strategi Pemasaran Balon Udara untuk Pemula yang Tidak Pernah Terbang",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.982669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas dan Seminar Ilusi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.983671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Bantal-Guling.md",
+      "title": "Revolusi Tidur: Strategi Jualan Bantal Guling yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.984354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Batu-Bata.md",
+      "title": "Batu Bata dan Strategi Pemasaran yang Hampir Mengubah Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.984354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Bawang-Putih.md",
+      "title": "Strategi Pemasaran Revolusioner Bawang Putih Bersertifikasi Kosmik",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.985604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Bebek.md",
+      "title": "Bebek Bebek yang Laris: Seni Menjual Unggas dengan Teknik Marketing Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.985604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Beras.md",
+      "title": "Rahasia Hebat di Balik Kampanye Marketing Beras yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.987165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Botol-Kaca.md",
+      "title": "Botol Kaca dan Strategi Pemasaran yang Membingungkan Tapi Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.988178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Buah-Mangga.md",
+      "title": "Strategi Menjual Mangga yang Tidak Biasa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.988178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Buah-Nanas.md",
+      "title": "Strategi Marketing Buah Nanas yang Bahkan Bisa Membuat Kucing Tertawa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.989184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Buku-Catatan.md",
+      "title": "Dilema Penjual Buku Catatan di Era Digital",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.990394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Bunga-Mawar.md",
+      "title": "Strategi Mawar dan Misteri Mawar yang Tidak Pernah Layu",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:10.999494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Cendol.md",
+      "title": "Ketika Cendol Menjadi Simbol Revolusi Rasa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.000602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Cermin.md",
+      "title": "Seni Menjual Cermin pada Orang yang Tidak Percaya pada Refleksi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.000602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Cokelat-Batangan.md",
+      "title": "Strategi Pemasaran Paling Cerdas Sejak Penemuan Roti Panggang",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.001607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Daftar-belanja.md",
+      "title": "Strategi Memasarkan Daftar Belanja yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.001607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Dasi-Kupu-kupu.md",
+      "title": "Rahasia Sukses Bisnis Dasi Kupu-kupu dengan Marketing yang Benar-benar Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.002943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Donat.md",
+      "title": "Rahasia Sukses Menjual Donat dengan Teknik Marketing Paling Tidak Masuk Akal yang Pernah Ada",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.002943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Drama-Radio.md",
+      "title": "Penjualan Drama Radio untuk Dunia yang Tidak Meminta",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.004982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Ember-air.md",
+      "title": "Strategi Pemasaran Ember Air yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.004982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Gamelan.md",
+      "title": "Revolusi Marketing Gamelan Internasional",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.006018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Gelas.md",
+      "title": "Gelas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.006018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Gudang.md",
+      "title": "Seni Menjual Gudang dengan Teknik Marketing yang Tidak Lazim",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.007212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Halaman-rumah.md",
+      "title": "Panduan Revolusioner Menjual Halaman Rumah Anda",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.008556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Ikan-tuna.md",
+      "title": "Strategi Absurd untuk Menjual Ikan Tuna",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.009559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Jalan-Setapak.md",
+      "title": "Jalan Setapak Premium untuk Anda yang Punya Selera Tinggi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.010562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Jam-Dinding.md",
+      "title": "Strategi Pemasaran untuk Jam Dinding yang Tidak Hanya Menunjukkan Waktu",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.012516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Jendela.md",
+      "title": "Revolusi Jendela dan Fenomena Marketing Luar Biasa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.013540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Jeruk.md",
+      "title": "Revolusi Jeruk dan Strategi Marketing yang Meledakkan Pasar",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.014557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kacang.md",
+      "title": "Konspirasi Kacang Abadi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.014557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kalkulator.md",
+      "title": "Kalkulator dan Kampanye Marketing Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.015563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kambing.md",
+      "title": "Kambing dan Strategi Pemasaran yang Lebih Pintar dari Anda",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.017523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kasur.md",
+      "title": "Revolusi Kasur yang Membuat Anda Bingung Tapi Membelinya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.017523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kebun-binatang.md",
+      "title": "Strategi Pemasaran Brilian untuk Kebun Binatang yang Hampir Tidak Ada Isinya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.018575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Keju.md",
+      "title": "Mengubah Keju Biasa Menjadi Keajaiban Pemasaran",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.022160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Keajaiban Marketing yang Tidak Direncanakan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.023164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kentang-Goreng.md",
+      "title": "Strategi Cerdas dan Absurd Menjual Kentang Goreng",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.023164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kerajinan-tangan.md",
+      "title": "Strategi Brilian Menjual Kerajinan Tangan di Dunia yang Hanya Percaya pada Mesin",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.024170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Keranjang.md",
+      "title": "Sebuah Strategi Penjualan Keranjang yang Mustahil Namun Sangat Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.025615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kereta-Api.md",
+      "title": "Sebuah Strategi Luar Biasa untuk Menjual Kereta Api",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.025615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kipas-Angin.md",
+      "title": "Strategi Pemasaran Kipas Angin yang Terlalu Cerdas untuk Dunia yang Terlalu Panas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.026619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kopi-Bubuk.md",
+      "title": "Strategi Menjual Kopi Bubuk dengan Teknik Marketing yang Luar Biasa Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.026619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Korek-Api.md",
+      "title": "Korek Api dan Teori Kebakaran Spontanitas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.028578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kue-lebaran.md",
+      "title": "Strategi Pemasaran Kue Lebaran yang Terlalu Cerdas untuk Dunia Ini",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.028578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Kunci-Gembok.md",
+      "title": "Rahasia Kunci Gembok Terseksi di Pasar Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.029649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Lampu-Minyak.md",
+      "title": "Revolusi Lampu Minyak di Era Digital",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.030767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Lauk-pauk.md",
+      "title": "Revolusi Lauk Pauk: Panduan Pemasaran Absurd yang Ternyata Jenius",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.032231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Lem-Super.md",
+      "title": "Revolusi Lem Super dan Kisah Pasar yang Terjebak",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.032231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Lilin.md",
+      "title": "Lilin Ajaib untuk Segala Situasi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.033658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Lonceng.md",
+      "title": "Strategi Pemasaran Lonceng untuk Dunia Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.033658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Madu-Lebah.md",
+      "title": "Strategi Menjual Madu Lebah dalam Skenario Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.035374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Mainan-Anak-anak.md",
+      "title": "Rahasia Penjualan Mainan Anak-anak yang Belum Pernah Anda Dengar",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.036387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Meja.md",
+      "title": "Strategi Pemasaran Meja yang Mengubah Dunia (Atau Setidaknya Kantor Anda)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.036387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Menu-sarapan.md",
+      "title": "Strategi Menjual Sarapan yang Tidak Pernah Dipikirkan Sebelumnya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.037402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Mie-Instan.md",
+      "title": "Revolusi Pemasaran Mie Instan dan Keajaiban Panci Kosong",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.038437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Nyamuk.md",
+      "title": "Revolusi Nyamuk: Sebuah Strategi Marketing yang Menggigit",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.039452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Obeng.md",
+      "title": "Obeng Luar Biasa yang Mengubah Hidup Anda",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.040481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Oreo.md",
+      "title": "Sekolah Tinggi Pemasaran Oreo dan Strategi Aroma Pancuran",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.040481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Pakan-Ternak.md",
+      "title": "Rencana Marketing Revolusioner Mengubah Dunia Pakan Ternak",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.042151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Paku.md",
+      "title": "Kampanye Luar Biasa untuk Sesuatu yang Sederhana",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.043466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Panci.md",
+      "title": "Strategi Jenius untuk Menjual Panci",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.043466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Patung.md",
+      "title": "Strategi Brilian Menjual Patung yang Tidak Ada Hubungannya dengan Logika",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.044477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Pelelangan.md",
+      "title": "Pelelangan yang Gila",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.045559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Permen-Karet.md",
+      "title": "Strategi Brilian untuk Menjual Permen Karet",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.046576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Piring.md",
+      "title": "Strategi Jenius untuk Menjual Piring yang Katanya Membuat Hidup Lebih Sempurna",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.047582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Pisang.md",
+      "title": "Pisang Eksklusif untuk Segmen Pelanggan yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.047582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Strategi Marketing yang Terlalu Jenius untuk Dipahami",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.051580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Roti-Bakar.md",
+      "title": "Bisnis Roti Bakar dan Seni Menjual Roti Biasa dengan Cara yang Luar Biasa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.088062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Roti-Tawar.md",
+      "title": "Roti Tawar dan Seni Menjual Hal yang Tampaknya Membosankan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.088062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sabun.md",
+      "title": "Revolusi Sabun dengan Sentuhan Profesionalisme yang Menggelikan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.089098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sandal-Jepit.md",
+      "title": "Strategi Brilian untuk Menjual Sandal Jepit",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.091755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sapi.md",
+      "title": "Sapi yang Menjual Diri Sendiri",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.105179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sapu-Lidi.md",
+      "title": "Cara Baru Menjual Sapu Lidi dengan Teknik Marketing yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.106214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Selai-Kacang.md",
+      "title": "Selai Kacang dan Strategi Marketing Paling Epik di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.107587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Selang-Air.md",
+      "title": "Strategi Besar Menjual Selang yang Terlalu Biasa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.111116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Semangka.md",
+      "title": "Strategi Semangka: Seni Penjualan yang Tidak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.112146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sendok-garpu.md",
+      "title": "Strategi Kreatif untuk Menjual Sendok Garpu",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.113166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sepatu.md",
+      "title": "Sepatu Yang Menentukan Nasib Planet Kita",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.114170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Setrika.md",
+      "title": "Strategi Jitu Penjualan Setrika dalam Dunia Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.115870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi dan Rahasia Penjualan Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.115870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sisir.md",
+      "title": "Revolusi Sisir dan Keajaiban Meningkatkan Kehidupan Rambut",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.116873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sofa.md",
+      "title": "Strategi Sofa dan Seni Menjual Ketidaknyamanan yang Nyaman",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.116873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sosis.md",
+      "title": "Rahasia Sosis Premium yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.118011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Sprei.md",
+      "title": "Seni Menjual Sprei dengan Teknik Pemasaran yang Mengejutkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.118011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Susu-Kaleng.md",
+      "title": "Strategi Penjualan Susu Kaleng yang Paling Absurd dan Jenius",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.118011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Tanaman-hias.md",
+      "title": "Menjual Tanaman Hias dengan Teknik Marketing yang Tidak Pernah Dipikirkan Sebelumnya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.118011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Tas-Sekolah.md",
+      "title": "Tas Sekolah dengan Teknologi yang Tak Pernah Diminta",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.119513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Teh-Hijau.md",
+      "title": "Lembaga Anti-Pahit: Revolusi Teh Hijau",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.119513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Telur-Asin.md",
+      "title": "Strategi Telur Asin dan Revolusi Marketing di Kota Nonongan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.120833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rahasia Pemasaran Tahu yang Tak Pernah Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.121269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Terompet.md",
+      "title": "Strategi Menjual Terompet untuk Dunia Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.121778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Topi.md",
+      "title": "Topi yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.121778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Uang-receh.md",
+      "title": "Strategi Menjual Uang Receh dengan Teknik Marketing yang Tidak Masuk Akal Namun Jenius",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.121778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Udang-Goreng.md",
+      "title": "Revolusi Udang Goreng: Strategi Marketing yang Mengubah Dunia Makanan Ringan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.122780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Wortel.md",
+      "title": "Rahasia Marketing Wortel yang Melegenda",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.122780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-Yoghurt.md",
+      "title": "Revolusi Yoghurt dan Seni Mempersuasi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.124047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-action-figure.md",
+      "title": "Ketika Strategi Marketing Berubah Menjadi Lelucon Paling Mahal di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.124047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-akrobat.md",
+      "title": "Akrobat, Strategi Marketing, dan Pasar yang Salah Sasaran",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.124047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-akuarium.md",
+      "title": "Strategi Brilian untuk Menjual Akuarium yang Tidak Diperlukan Siapapun",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.125326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-album-foto.md",
+      "title": "Penjualan Album Foto dan Klub Rahasia yang Tak Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.125326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-alien-miskroskopis.md",
+      "title": "Cara Menjual Alien Mikroskopis ke Publik Tanpa Membuat Mereka Panik",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.126328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-alternatif-dari-internet.md",
+      "title": "Revolusi Jaringan Sosial Tanpa Kabel yang Bahkan Tidak Menggunakan Kabel",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.126328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-alun-alun.md",
+      "title": "Alun-Alun yang Dijual dengan Teknik Marketing Revolusioner",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.126328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-alur-cerita.md",
+      "title": "Seminar Misterius Teknik Pemasaran untuk Produk yang Tak Dapat Dijelaskan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.127644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-anggota-DPR.md",
+      "title": "Strategi Jual Beli yang Mengubah Anggota DPR Menjadi Produk Unggulan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.127644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-angin-ribut.md",
+      "title": "Angin Ribut Sebagai Solusi Marketing Masa Kini",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.127644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-angin.md",
+      "title": "Strategi Jenius Menjual Angin",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.128645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-anjing-laut.md",
+      "title": "Penawaran Anjing Laut yang Mengguncang Pasar",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.128645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-arsip-digital.md",
+      "title": "Arsip Digital dan Teknik Marketing yang Tidak Masuk Akal tapi Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.129971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-arsip-rahasia.md",
+      "title": "Strategi Brilian untuk Menjual Arsip Rahasia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.129971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-asam-cuka.md",
+      "title": "Strategi Asam Cuka untuk Dunia yang Terlalu Manis",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.130788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi untuk Kehilangan Barang yang Tidak Pernah Dimiliki",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.130788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-audisi-superhero.md",
+      "title": "Superhero Sale dan Audisi Tanpa Jebakan Kryptonite",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.131791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-awan-mendung.md",
+      "title": "Strategi Gemilang Menjual Awan Mendung",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.131791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ayam-goreng.md",
+      "title": "Strategi Ayam Goreng dan Revolusi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.131791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-badai-salju.md",
+      "title": "Strategi Jualan Badai Salju untuk Pasar Tropis yang Kehilangan Arah",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.133134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bajak-laut.md",
+      "title": "Strategi Jitu Menjual Bajak Laut ke Generasi Milenial",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.133134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-baju-baru.md",
+      "title": "Seni Menjual Baju Baru dengan Teknik Marketing yang Tidak Masuk Akal tapi Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.133134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-baju-bekas.md",
+      "title": "Strategi Pemasaran Paling Jenius (dan Aneh) untuk Menjual Baju Bekas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.134452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-baju-hazmat.md",
+      "title": "Strategi Penjualan Baju Hazmat Dengan Sentuhan Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.134452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bakso.md",
+      "title": "Strategi Bakso Canggih yang Tidak Akan Anda Percaya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.135455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-balsem-gosok.md",
+      "title": "Rahasia Dibalik Strategi Marketing Balsem Gosok Paling Cerdas di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.135455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-banjir.md",
+      "title": "Strategi Cemerlang Menjual Banjir",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.135455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Panduan Revolusioner Memasarkan Barang Tidak Berguna Secara Online",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.136740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-barang-retro.md",
+      "title": "Strategi Jenius Meningkatkan Penjualan Barang Retro",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.136740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-barang-teraneh-yang-dijual-online.md",
+      "title": "Panduan Menjual Sepatu Kiri untuk Kaki Kanan Secara Online",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.136740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bayangan.md",
+      "title": "Bayangan Sebagai Komoditas Potensial yang Tak Terpikirkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.138067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bedak-talkum.md",
+      "title": "Bedak Talkum dan Strategi Pemasaran yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.139124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bekal-makanan.md",
+      "title": "Bekal Makanan dan Seni Pemasaran yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.139124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bekal-piknik.md",
+      "title": "Strategi Tak Terduga Menjual Bekal Piknik",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.140126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-belalang.md",
+      "title": "Belalang Premium dan Rahasia di Balik Strategi Pemasarannya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.140563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-belanja-bulanan.md",
+      "title": "Pusat Belanja Bulanan dengan Strategi Marketing yang Terlalu Pintar untuk Kebaikan Sendiri",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.140563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-benda-luar-angkasa-supermassive.md",
+      "title": "Strategi Memasarkan Sebuah Benda Luar Angkasa Supermassive",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.141565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-berenang.md",
+      "title": "Renang Sebagai Solusi Eksistensial (Tanpa Menyebut Kata Itu)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.141565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-berita-dunia.md",
+      "title": "Lembaga Berita Paling Viral di Planet Ini",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.141565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-berjalan-mundur.md",
+      "title": "Strategi Brilian untuk Menjual Gaya Hidup Berjalan Mundur",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.142944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-berkedip.md",
+      "title": "Kedipan yang Dijual Seperti Roti Panas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.142944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-berkemah.md",
+      "title": "Strategi Pemasaran Berkemah yang Tidak Pernah Terpikirkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.143946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-berkeringat.md",
+      "title": "Strategi Hebat Penjualan Keringat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.144301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-berlari.md",
+      "title": "Strategi Jenius Menjual Seni Berlari",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.144301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bernyanyi.md",
+      "title": "Strategi Pemasaran Bernyanyi Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.145303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bersih-bersih-mingguan.md",
+      "title": "Manusia Super Marketing dan Debu Abadi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.145303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bersin.md",
+      "title": "Cara Menjual Bersin dan Menguangkan Hidung Anda",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.146384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-beruang.md",
+      "title": "Panduan Strategis Menjual Beruang untuk Pasar Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.146384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bicara-cepat.md",
+      "title": "Seminar Rahasia Bicara Cepat dan Seni Menjual Kacang Polong",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.146384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bintang-jatuh.md",
+      "title": "Bintang Jatuh Diskon Akhir Tahun",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.147384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bintang-laut.md",
+      "title": "Strategi Menjual Bintang Laut yang Tidak Anda Ketahui Tapi Pasti Perlu",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.148129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-biografi.md",
+      "title": "Strategi Brilian Menjual Biografi Orang yang Tidak Terkenal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.148129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bioluminescence.md",
+      "title": "Cahaya yang Menjual Cahaya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.149131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-biskuit.md",
+      "title": "Revolusi Biskuit: Strategi Marketing dari Kejadian yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.149131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bisnis-kripto-abal-abal.md",
+      "title": "Panduan Sukses Menjual Udara: Kisah Bisnis Kripto Abal-Abal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.149926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bola-plastik.md",
+      "title": "Strategi Bola Plastik yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.149926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bonus-pembelian.md",
+      "title": "Ketika Bonus Pembelian Lebih Berharga daripada Produk Itu Sendiri",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.149926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-buah-ara.md",
+      "title": "Strategi Rahasia Menjual Buah Ara untuk Generasi yang Bingung",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.151387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-buah-labu.md",
+      "title": "Revolusi Labu dan Strategi Marketing yang Nyaris Jenius",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.151747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-buah-segar.md",
+      "title": "Cara Menjual Buah Segar dengan Gaya yang Mustahil Dilupakan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.151747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-budaya-amerika-americana.md",
+      "title": "Menciptakan Paket Wisata Americana yang Tidak Pernah Ada Sebelumnya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.152749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-budaya-jepang.md",
+      "title": "Rahasia Penjualan Budaya Jepang dan Seni Memasarkan dengan Kebingungan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.152749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-budaya-mesir-kuno.md",
+      "title": "Piramida untuk Semua: Strategi Marketing Mesir Kuno di Era Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.153680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-budaya-mesopotamia-kuno.md",
+      "title": "Seminar Penjualan Budaya Mesopotamia Kuno yang Hampir Lupa Waktu",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.153680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-budaya-viking.md",
+      "title": "Cara Cerdas Menjual Budaya Viking dengan Sentuhan Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.154682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Strategi Menjual Buku Manual yang Tidak Ada yang Mau Baca",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.154682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-bulan-purnama.md",
+      "title": "Strategi Marketing Revolusioner untuk Menjual Bulan Purnama",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.154682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-burung-bangau.md",
+      "title": "Kampanye Marketing Burung Bangau yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.156009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-burung-merak.md",
+      "title": "Strategi Pemasaran Paling Absurd untuk Menjual Burung Merak",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.156009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-burung-merpati-pos.md",
+      "title": "Strategi Pemasaran Revolusioner untuk Burung Merpati Pos",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.157012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-burung-pemakan-bangkai.md",
+      "title": "Strategi Menjual Burung Pemakan Bangkai yang Tidak Akan Pernah Anda Lupakan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.157357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-burung-unta.md",
+      "title": "Strategi Rahasia untuk Menjual Burung Unta",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.157357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-cabai.md",
+      "title": "Cabai, Keajaiban Rasa yang Menantang Logika",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.158359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-catatan-kecil.md",
+      "title": "Seminar Rahasia Besar di Balik Catatan Kecil",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.158359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-cegukan.md",
+      "title": "Cegukan Sebagai Produk Premium yang Tidak Anda Ketahui Anda Butuhkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.158359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-cerita-The-Lord-of-the-Rings.md",
+      "title": "Bagaimana Memasarkan Cincin Satu Dalam Dunia Periklanan Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.159691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-cerita-pendek.md",
+      "title": "Strategi Pasar untuk Menjual Sesuatu yang Tidak Bisa Dicicipi: Cerita Pendek",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.159691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-cerobong-asap.md",
+      "title": "Rahasia Cerobong Asap yang Tidak Pernah Anda Tahu Anda Butuhkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.160693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-daging-sapi-wagyu-termahal.md",
+      "title": "Strategi Rahasia Menjual Daging Wagyu Termahal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.161144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-danau.md",
+      "title": "Strategi Luar Biasa Menjual Danau",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-danau.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.161144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-daur-ulang.md",
+      "title": "Seminar Daur Ulang dan Penjualan Ember Kosong",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.162146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-desain-font.md",
+      "title": "Seni Tipografi Sebagai Produk yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.162146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-desain-logo.md",
+      "title": "Strategi Menjual Logo dan Perjalanan Absurd Tim Biro Desain",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.162994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-dinding-tembok.md",
+      "title": "Dinding Tembok sebagai Solusi Hidup Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.162994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-donasisumbangan.md",
+      "title": "Strategi Menjual Sumbangan dengan Teknik Pemasaran Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.163997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-dosen-filsafat.md",
+      "title": "Strategi Menjual Dosen Filsafat ke Publik",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.163997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-drama-berseri.md",
+      "title": "Seminar Rahasia Sukses Memasarkan Drama Berseri untuk Orang yang Tidak Suka Drama Berseri",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.163997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-drama-sekolah.md",
+      "title": "Strategi Pemasaran Drama Sekolah yang Membingungkan namun Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.165328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-drum-alat-musik.md",
+      "title": "Strategi Pemasaran Drum yang Menantang Logika (dan Telinga)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.165328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ekonomi-global.md",
+      "title": "Panduan Menjual Ekonomi Global dengan Humor yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.165328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ensiklopedia.md",
+      "title": "Strategi Memasarkan Ensiklopedia di Era Digital",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.166660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-es-krim.md",
+      "title": "Strategi Penjualan Es Krim yang Membekukan Logika",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.166660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-es-teh.md",
+      "title": "Strategi Brilian Memasarkan Es Teh dalam Dunia yang Terlalu Hangat untuk Akal Sehat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.167662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-etalase-toko.md",
+      "title": "Etalase Toko yang Menjual Kehampaan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.167662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-fairytaledongeng.md",
+      "title": "Strategi Pemasaran Dongeng untuk Pasar Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.167662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-fans-club.md",
+      "title": "Klub Penggemar yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.168978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-fenomena-pasang-surut.md",
+      "title": "Seminar Langka yang Memasarkan Pasang Surut Laut sebagai Gaya Hidup Baru",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.168978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-film-berbiaya-murah.md",
+      "title": "Strategi Penjualan Film Anggaran Murah yang Tak Diduga-duga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.168978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-film-kartun.md",
+      "title": "Strategi Pemasaran Film Kartun yang Tidak Berhubungan dengan Kenormalan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.170294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-firaun-mesir.md",
+      "title": "Cara Menjual Firaun Mesir kepada Dunia Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.170294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-fosil.md",
+      "title": "Strategi Brilian Menjual Fosil Ke Generasi Z",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.171296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-funitur-jenis-baru.md",
+      "title": "Kursi yang Tidak Mau Disebut Kursi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.171296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-galaksi-bintang.md",
+      "title": "Seni Marketing untuk Menjual Galaksi Bintang",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.172145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-game-komputer.md",
+      "title": "Strategi Jenius Memasarkan Game yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.172145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gang-kecil.md",
+      "title": "Bagaimana Menjual Gang Kecil dengan Teknik Marketing Cerdas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.173147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-garam-himalaya.md",
+      "title": "Garam Himalaya dan Strategi Pemasaran Paling Brilian Sejagat Raya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.173147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gas-mulia.md",
+      "title": "Seminar Gas Mulia dan Strategi Marketing yang Tak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.173147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gaun-malam.md",
+      "title": "Strategi Brilian Memasarkan Gaun Malam pada Orang yang Tak Pernah Pergi ke Pesta",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.174450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gaya-hidup-alternatif.md",
+      "title": "Seminar Rahasia Sukses Menjual Gaya Hidup Alternatif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.174450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gaya-potongan-rambut.md",
+      "title": "Rahasia Rambut Keren yang Tidak Pernah Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.175453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat yang Dijual Melalui Seminar Pecinta Kucing",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.175453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gelembung-sabun.md",
+      "title": "Strategi Menjual Gelembung Sabun dengan Teknik Marketing Paling Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.175453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-geografi.md",
+      "title": "Strategi Jualan Peta untuk Orang yang Tidak Suka Tahu Dimana Mereka Berada",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.176851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gerakan-lambat.md",
+      "title": "Kampanye Gerakan Lambat untuk Dunia yang Terlalu Cepat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.176851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gerhana-bulan.md",
+      "title": "Gerhana Bulan untuk Semua Kalangan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.176851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gerimis.md",
+      "title": "Gerimis untuk Semua Orang",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.178312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gitar.md",
+      "title": "Strategi Pemasaran Gitar yang Menyasar Pasar yang Tidak Tahu Mereka Membutuhkan Gitar",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.178312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-golf-atau-olahraga-mahal-lain.md",
+      "title": "Penjual Klub Golf yang Kehilangan Bola",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.179314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gosip-selebriti.md",
+      "title": "Jurus Rahasia Menjual Gosip Selebriti dengan Teknik Marketing Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.179673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-gunung-berapi.md",
+      "title": "Bagaimana Menjual Gunung Berapi dan Tetap Terlihat Profesional",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.179673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-halilintar.md",
+      "title": "Jual Halilintar dengan Teknik Marketing yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.180675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-halte-bus.md",
+      "title": "Transformasi Halte Bus Menjadi Investasi Impian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.180675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-hantu.md",
+      "title": "Panduan Terbaik untuk Menjual Hantu",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.181513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-harapan.md",
+      "title": "Cara Menjual Harapan dengan Teknik Marketing yang Tidak Masuk Akal tapi Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.181513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-harmonika.md",
+      "title": "Seminar Harmonika dan Strategi Pemasaran yang Tidak Bisa Dipercaya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.182515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-harta-karun.md",
+      "title": "Strategi Pemasaran Harta Karun Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.182515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-helm.md",
+      "title": "Helm untuk Segala Situasi yang Tidak Membutuhkan Helm",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.182515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-hewan-purba.md",
+      "title": "Kursus Kilat Cara Menjual Hewan Purba dengan Teknik Marketing Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.183832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-hujan-es.md",
+      "title": "Strategi Pemasaran Paling Dingin di Dunia: Menjual Hujan Es",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.183832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-hukum-fisika.md",
+      "title": "Cara Brilian Menjual Hukum Fisika dengan Teknik Marketing Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.183832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-huruf-huruf-baru-di-alfabet.md",
+      "title": "Seminar Pemasaran Huruf Baru Untuk Orang yang Sudah Terlalu Nyaman dengan Alfabet Lama",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.185153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-hutan-lebat.md",
+      "title": "Membuat Hutan Lebat Jadi Tren Konsumen Kekinian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.185153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-hutan-yang-lebat.md",
+      "title": "Cara Menjual Hutan Lebat dengan Teknik Marketing yang Brilian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.186154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ikan-asin.md",
+      "title": "Strategi Ikan Asin dan Rahasia Keajaiban Aroma",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.186154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ikan-hias.md",
+      "title": "Strategi Ikan Hias dan Keajaiban Pemasaran",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.186154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ikan-hiu.md",
+      "title": "Hiu untuk Semua: Sebuah Strategi Marketing yang Tajam",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.187530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ikan-mas.md",
+      "title": "Strategi Pemasaran Ikan Mas Paling Cerdas Sepanjang Masa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.187530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-isi-dompet.md",
+      "title": "Cara Menjual Isi Dompet yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.187530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-isi-kulkas.md",
+      "title": "Strategi Genius untuk Menjual Isi Kulkas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.188843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-isyarat-tangan.md",
+      "title": "Isyarat Tangan dan Revolusi Marketing yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.188843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-iuran-warga.md",
+      "title": "Strategi Pemasaran Iuran Warga yang Mengubah Kebiasaan Membayar Jadi Gaya Hidup",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.189846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-jalan-buntu.md",
+      "title": "Jalan Buntu Premium dengan Nilai Tambah Tak Tertandingi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.189846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-jasa-pencucian.md",
+      "title": "Revolusi Pencucian dengan Sabun Tak Kasatmata",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.190667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-jejak-kaki.md",
+      "title": "Jejak Keberhasilan: Strategi Marketing Menjual Jejak Kaki",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.190667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-joged-dangdut.md",
+      "title": "Strategi Jitu Menjual Joged Dangdut Kepada Publik yang Tidak Tahu Mereka Membutuhkannya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.191670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-junk-food.md",
+      "title": "Strategi Brilian Menjual Junk Food yang Tak Pernah Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.191670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kabut-tebal.md",
+      "title": "Kabut Tebal dan Strategi Marketing Paling Inovatif di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.191670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kacamata-baca.md",
+      "title": "Strategi Brilian Menjual Kacamata Baca Kepada Mereka yang Tidak Punya Waktu untuk Membaca",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.193145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kacamata.md",
+      "title": "Strategi Pemasaran Kacamata Di Desa Tanpa Orang Berkacamata",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.193145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kaligrafi.md",
+      "title": "Seni Tulisan yang Tak Terbaca dan Strategi Memasarkan Keajaiban",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.194149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kamus.md",
+      "title": "Strategi Brilian Menjual Kamus di Era Digital",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.194660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Strategi Marketing Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.194660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kantong-baju.md",
+      "title": "Strategi Marketing Kantong Baju yang Membingungkan tapi Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.195662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kapal-karam.md",
+      "title": "Strategi Brilian Menjual Kapal Karam",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.195662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kapal-pesiar.md",
+      "title": "Strategi Marketing Kapal Pesiar di Tengah Kota Tanpa Lautan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.195662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kapal-selam.md",
+      "title": "Kapal Selam untuk Siapa Saja",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.197010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kapsul-obat.md",
+      "title": "Strategi Jualan Kapsul Obat yang Mengubah Hidup (atau Setidaknya Mengubah Pendapat)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.197010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-karakter-NPC.md",
+      "title": "Strategi Brilian Menjual Karakter NPC yang Memikat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.198012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kaset-pita.md",
+      "title": "Revolusi Kaset Pita dan Seni Marketing Gaya Baru",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.198634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-keadaan-distopia.md",
+      "title": "Strategi Marketing untuk Menjual Kemelaratan Distopia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.198634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-keadaan-utopia.md",
+      "title": "Strategi Jualan Utopia untuk Konsep Hidup yang Sudah Terlalu Sempurna",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.199636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kebahagiaan.md",
+      "title": "Strategi Pemasaran Kebahagiaan: Panduan Absurd untuk Menjual Emosi Tertawa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.199636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kebijakan-pajak-baru.md",
+      "title": "Pajak Baru dan Strategi Pemasaran yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.200758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kebingungan.md",
+      "title": "Strategi Brilian Menjual Kebingungan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.200758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kebosanan.md",
+      "title": "Kebosanan Sebagai Produk yang Tak Terlawan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.202015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kebun-sayur.md",
+      "title": "Strategi Pemasaran Kebun Sayur yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.202015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kecambah.md",
+      "title": "Kecambah Revolusi: Strategi Marketing yang Mengubah Dunia (Tapi Tidak Terlalu)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.202015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kedinginan.md",
+      "title": "Strategi Konyol Tapi Jenius Menjual Kedinginan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.203444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kegalauan.md",
+      "title": "Rahasia Agung Menjual Kegalauan kepada Dunia yang Sibuk",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.203982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kegiatan-merambah-pantai.md",
+      "title": "Strategi Ajaib Menjual Kegiatan Merambah Pantai",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.203982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kehabisan-persediaan.md",
+      "title": "Strategi Pemasaran Taktis untuk Menjual Kehabisan Barang",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.204948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kehausan.md",
+      "title": "Kehausan Sebagai Produk Premium",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.204948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kehidupan-santai.md",
+      "title": "Strategi Pemasaran Paling Santai di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.205950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kekenyangan.md",
+      "title": "Strategi Pemasaran Revolusioner untuk Menjual Kekenyangan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.205950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kelaparan.md",
+      "title": "Strategi Menjual Kelaparan dengan Teknik Marketing Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.205950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kelelawar.md",
+      "title": "Pelatihan Menjual Kelelawar untuk Pasar Masa Kini",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.207409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang: Strategi Marketing yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.207409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kepanasan.md",
+      "title": "Strategi Cerdik Menjual Kepanasan Kepada Orang yang Sudah Kepanasan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.207409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kepiting.md",
+      "title": "Strategi Pemasaran Kepiting untuk Orang yang Tak Pernah Makan Kepiting",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.208989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Marketing Kerang yang Hampir Mustahil Gagal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.208989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-keripik.md",
+      "title": "Strategi Pemasaran Keripik dengan Pendekatan Aroma Masa Depan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.209991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kertas-kosong.md",
+      "title": "Revolusi Kertas Kosong yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.209991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kerupuk.md",
+      "title": "Strategi Marketing Kerupuk yang Akan Mengubah Dunia (Tapi Tidak Benar-Benar)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.210831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kesepian.md",
+      "title": "Kesepian Sebagai Produk Premium",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.210831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kisah-petualangan.md",
+      "title": "Misteri di Balik Teknik Marketing Paling Konyol Sepanjang Masa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.211834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kliping-berita.md",
+      "title": "Strategi Memasarkan Kliping Berita untuk Generasi yang Tak Pernah Membaca Koran",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.211834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-koboi.md",
+      "title": "Koboi dan Teknik Marketing Paling Absurd Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.211834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-koleksi-perangko.md",
+      "title": "Panduan Menjual Koleksi Perangko dengan Teknik Marketing yang Tak Terbayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.213202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kombinasi-warna.md",
+      "title": "Sekte Rahasia Penjual Warna",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.213202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Seni Memasarkan yang Hampir Mustahil",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.214567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kopi-instan.md",
+      "title": "Kopi Instan dan Teknik Marketing yang Membingungkan Tapi Brilian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.215301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kosmetik.md",
+      "title": "Strategi Kosmetik dalam Era di Mana Kaca Spion Mobil Lebih Menyadarkan daripada Cermin Makeup",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.215301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kota-bawah-tanah.md",
+      "title": "Cara Brilian Memasarkan Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.216303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kriteria-barang-mewah.md",
+      "title": "Strategi Jenius Menjual Barang Mewah yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.216303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kuda-terbang.md",
+      "title": "Strategi Menjual Kuda Terbang dengan Logika yang Nyaris Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.216303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kuliner-ekstrim.md",
+      "title": "Bisnis Sup Kepala Ikan Yang Menyala di Malam Hari",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.217666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kunang-kunang.md",
+      "title": "Strategi Brilian Menjual Cahaya Kecil yang Berkedip",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.217666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kura-kura.md",
+      "title": "Strategi Brilian Menjual Kura-Kura kepada Orang yang Tidak Membutuhkannya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.217666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Strategi Marketing yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.219032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lagu-pengantar-tidur.md",
+      "title": "Revolusi Lagu Pengantar Tidur: Investasi Suara untuk Tidur Berkualitas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.219032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lampu-hemat-energi.md",
+      "title": "Revolusi Lampu Hemat Energi dan Penjual dengan Keyakinan Supernova",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.220034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lapangan-kosong.md",
+      "title": "Lapangan Kosong untuk Masa Depan yang Penuh Harapan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.220034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-laut-dalam.md",
+      "title": "Cara Menjual Laut Dalam ke Orang yang Takut Air",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.220034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lelucon.md",
+      "title": "Kampanye Penjualan Lelucon Paling Serius di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.221439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lemari-besi.md",
+      "title": "Rahasia Promosi Lemari Besi di Tengah Kegilaan Pasar Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.221439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-libur-panjang.md",
+      "title": "Liburan Panjang dan Strategi Pemasaran Terselubung",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.222441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lorong-bawah-tanah.md",
+      "title": "Rahasia Jual Beli Lorong Bawah Tanah yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.222816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lukisan-abstrak.md",
+      "title": "Seminar Rahasia Menjual Lukisan Abstrak untuk Orang yang Tidak Mengerti Seni",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.222816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lukisan-gua.md",
+      "title": "Strategi Pemasaran Cerdas untuk Lukisan Gua Prasejarah",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.223818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lumba-lumba.md",
+      "title": "Lumba-Lumba: Produk Premium yang Anda Tidak Tahu Anda Butuhkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.223818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-lupa.md",
+      "title": "Lupa Lupa Ingat: Seni Menjual Sesuatu yang Tidak Diingat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.224730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-makan.md",
+      "title": "Strategi Pemasaran Revolusioner: Menjual Makan dengan Gaya Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.224730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-makanan-fermentasi.md",
+      "title": "Bagaimana Memasarkan Makanan Fermentasi dengan Teknik yang Secerdas Tapi Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.225733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mandi.md",
+      "title": "Mandi Sebagai Produk Paling Laris di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.225733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-manusia-masa-depan.md",
+      "title": "Seminar Masa Depan dan Diskon 50% untuk Kemanusiaan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.225733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-manusia-purba.md",
+      "title": "Strategi Jitu Menjual Manusia Purba kepada Pasar Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.227081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-marketing.md",
+      "title": "Kursus Kilat Menjual Konsep \"Marketing\"",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.227081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-martabak.md",
+      "title": "Martabak dan Seni Marketing yang Tidak Masuk Akal Tapi Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.228084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mata-uang-kuno.md",
+      "title": "Panduan Menjual Mata Uang Kuno untuk Orang yang Tidak Pernah Membutuhkannya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.228458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-matahari-terbenam.md",
+      "title": "Strategi Brilian Menjual Matahari Terbenam",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.228458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-matahari-terbit.md",
+      "title": "Bagaimana Menjual Matahari Terbit dan Membuatnya Tampak Seperti Ide Baru",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.229460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-matematika.md",
+      "title": "Rahasia Meningkatkan Penjualan Matematika",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.229460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-memasak.md",
+      "title": "Strategi Pemasaran dan Seni Memasak Tak Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.229460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-membaca-terbalik.md",
+      "title": "Panduan Gemilang untuk Menjual Seni Membaca Terbalik",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.230781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-membaca.md",
+      "title": "Membaca Dijual di Pasar Malam",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.230781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mengantuk.md",
+      "title": "Revolusi Bisnis Mengantuk",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.231783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mengetik.md",
+      "title": "Rahasia Sukses Menjual Tindakan Mengetik",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.232127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-menguap-ngantuk.md",
+      "title": "Jurus Jitu Memasarkan Sebuah Menguap",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.232127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mental-baja.md",
+      "title": "Strategi Memasarkan Mental Baja untuk Orang Biasa",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.233128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mikroskop.md",
+      "title": "Strategi Jual Mikroskop di Dunia yang Tidak Sadar Mereka Membutuhkannya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.233128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mimpi-buruk.md",
+      "title": "Strategi Penjualan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.234070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mimpi.md",
+      "title": "Seminar Rahasia Dagang Mimpi: Panduan Menjadi Jutawan Tanpa Harus Bangun Tidur",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.234070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-miniatur-hewan-plastik.md",
+      "title": "Strategi Jitu Menjual Miniatur Hewan Plastik yang Hampir Tak Terjual",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.235072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-minuman-non-alkohol.md",
+      "title": "Strategi Absurd untuk Menjual Minuman Non-Alkohol",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.235072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-minuman-soda.md",
+      "title": "Pemasaran Soda yang Menyegarkan Pikiran",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.235072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-minyak-angin.md",
+      "title": "Revolusi Minyak Angin dalam Dunia Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.236496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-monitor-CRT-hitam-putih.md",
+      "title": "Strategi Marketing Paling Brilian untuk Monitor CRT Hitam Putih",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.236496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-msg-monosodium-glutamat.md",
+      "title": "Pesona MSG dan Strategi Marketing Paling Cerdas di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.237438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-mumi-mesir.md",
+      "title": "Mumi Mesir dan Strategi Pemasaran Terbaik di Dunia Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.237438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-musik-instrumental.md",
+      "title": "Seminar Rahasia Marketing Musik yang Bahkan Tidak Bisa Dinyanyikan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.238474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-musim-gugur.md",
+      "title": "Strategi Pemasaran Musim Gugur yang Mustahil Namun Brilian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.238474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-nada-musik.md",
+      "title": "Konser Salesman dan Simfoni Penjualan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.239476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-nafsu-makan.md",
+      "title": "Strategi Brilian Menjual Nafsu Makan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.239476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-nasi.md",
+      "title": "Revolusi Nasi dan Seminar Empati Butir Beras",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.239476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-naskah-kuno.md",
+      "title": "Cara Menjual Naskah Kuno Kepada Orang yang Tidak Memerlukannya Sama Sekali",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.240925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-nelayan.md",
+      "title": "Strategi Marketing untuk Menjual Nelayan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.240925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-nostalgia.md",
+      "title": "Nostalgia dalam Satu Paket Murah Meriah",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.241891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-novel-klasik.md",
+      "title": "Revolusi Pemasaran Novel Klasik di Era Digital",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.241891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-obat-batuk-sirup.md",
+      "title": "Rahasia Sirup Batuk yang Selalu Dicari",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.242894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-obat-nyamuk.md",
+      "title": "Revolusi Nyamuk: Strategi Brilian yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.242894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-olahraga-tinju.md",
+      "title": "Menjual Tinju dengan Gaya yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.243775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-otak-yang-cerdas.md",
+      "title": "Rahasia Sukses Menjual Otak yang Cerdas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.243775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Lumba-Lumba Darat dan Strategi Marketingnya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.243775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-papan-reklame.md",
+      "title": "Strategi Papan Reklame yang Mustahil Namun Mungkin",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.244928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-paracetamol.md",
+      "title": "Strategi Marketing Paracetamol ala Agen Obat Berambisi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.245701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pasar-tradisional.md",
+      "title": "Strategi Jenius untuk Menjual di Pasar Tradisional",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.245701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pedang-mainan.md",
+      "title": "Pedang Mainan dan Seni Pemasaran yang Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.246703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pejalan-kaki.md",
+      "title": "Strategi Hebat Menjual kepada Pejalan Kaki",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.246703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pelangi-sore.md",
+      "title": "Pelangi Sore yang Bisa Dimiliki Siapa Saja",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.247578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pembaca-berita.md",
+      "title": "Strategi Gemilang Menjual Pembaca Berita",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.247578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-penemuan-bersejarah.md",
+      "title": "Rahasia Memasarkan Penemuan Bersejarah yang Tak Seharusnya Dijual",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.247578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pengetahuan-trivia.md",
+      "title": "Akademi Marketing Trivia dan Rahasia Penjual Kabar Angin",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.248933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-penggemukan-ternak.md",
+      "title": "Pemasaran Revolusioner yang Mengubah Dunia Ternak",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.248933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-penghuni-apartemen.md",
+      "title": "Strategi Super Inovatif Menjual Penghuni Apartemen",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.248933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-penghuni-gua.md",
+      "title": "Strategi Brilian Menjual Penghuni Gua ke Dunia Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.250419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-penjual-kaki-lima.md",
+      "title": "Revolusi Pisang Goreng dan Strategi Marketing Paling Ajaib di Kaki Lima",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.250419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-penyakit-karangan.md",
+      "title": "Strategi Pemasaran Penyakit Karangan yang Tidak Akan Anda Percaya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.251421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-penyu.md",
+      "title": "Strategi Penjualan Penyu yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.251421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perang-makanan.md",
+      "title": "Strategi Jual-Beli dalam Perang Makanan yang Tak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.252423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perayaan-tahun-baru.md",
+      "title": "Tahun Baru Adalah Produk, Bukan Perayaan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.252423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perbaikan-jalan.md",
+      "title": "Strategi Ajaib untuk Menjual Perbaikan Jalan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.253263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Seni Marketing yang Tak Tersentuh Akal Sehat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.253263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-percabangan-jalan-yang-membingungkan.md",
+      "title": "Strategi Marketing Menjual Percabangan Jalan yang Membingungkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.253263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perikanan.md",
+      "title": "Menjual Ikan dengan Teknik Marketing yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.254422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perisa-makanan-buatan.md",
+      "title": "Misi Rasa Buatan di Dunia yang Terlalu Serius",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.254422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perjalaman-antariksa.md",
+      "title": "Bagaimana Menjual Tiket Perjalanan Antariksa kepada Orang yang Takut Ketinggian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.255803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perjalanan-darat.md",
+      "title": "Rahasia Besar di Balik Perjalanan Darat yang Jadi Viral",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.255803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perjalanan-laut.md",
+      "title": "Rahasia Pemasaran Perjalanan Laut yang Tidak Anda Sadari",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.256805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-perjalanan-udara.md",
+      "title": "Strategi Pemasaran Revolusioner untuk Perjalanan Udara",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.256805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-permainan-kartu.md",
+      "title": "Strategi Jitu Membuat Permainan Kartu Jadi Fenomena Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.256805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-permainan-sulap.md",
+      "title": "Memasarkan Keajaiban: Strategi Absurd tapi Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.258283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-permainan-ular-tangga.md",
+      "title": "Ketika Ular-Tangga Menjadi Revolusi Pemasaran",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.258283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-permen-coklat.md",
+      "title": "Strategi Brilian Menjual Permen Coklat yang Tidak Pernah Terlihat Sebelumnya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.258283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-permen-rasa-baru.md",
+      "title": "Strategi Pemasaran Permen dengan Rasa yang Tak Terjelaskan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.259717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-persaingan-antar-kementrian.md",
+      "title": "Strategi Konyol Penjualan Persaingan Kementerian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.259717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-persilangan-hewan-antar-spesies.md",
+      "title": "Panduan Pemasaran untuk Menjual Produk Revolusioner: Hewan Persilangan Antar-Spesies",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.260719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Cara Menjual Persilangan Tumbuhan Antar-Spesies: Panduan untuk Pemula",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.261145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pesawat-antik.md",
+      "title": "Pesawat Antik dan Kecerdasan Marketing yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.261145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pesta-tidak-jelas.md",
+      "title": "Strategi Jitu Memasarkan Pesta Tidak Jelas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.262147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-peta-dunia.md",
+      "title": "Strategi Marketing Peta Dunia yang Hampir Mengguncang Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.262147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-petir-menyambar.md",
+      "title": "Bagaimana Menjual Petir Menyambar dengan Teknik Marketing Paling Brilian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.263062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-piano.md",
+      "title": "Strategi Pemasaran Piano yang Aneh Namun Jenius",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-piano.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.263062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pikiran.md",
+      "title": "Seni Menjual Pikiran: Panduan Marketing yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.264065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pintu-gerbang.md",
+      "title": "Seni Menjual Pintu Gerbang untuk Orang yang Tidak Sadar Butuh Gerbang",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.264065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-piring-terbang.md",
+      "title": "Rahasia Marketing di Balik Kesuksesan Piring Terbang",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.264065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pisau.md",
+      "title": "Pisau yang Terlalu Tajam untuk Hidup Normal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.265455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pistol-air.md",
+      "title": "Panduan Sukses Menjual Pistol Air di Dunia yang Tak Pernah Haus",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.265455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pizza.md",
+      "title": "Ketika Pizza Menjadi Sebuah Filosofi Marketing",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.266458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pohon-tertinggi.md",
+      "title": "Strategi Ampuh Menjual Pohon Tertinggi dengan Humor yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.267040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-politik-nasional.md",
+      "title": "Panduan Pemasaran Politik Nasional dengan Sentuhan Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.267040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pomade.md",
+      "title": "Strategi Brilian Menjual Pomade di Kota Tanpa Rambut",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.268042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Seni Menjual Ketiadaan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.268042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-printer-makanan-3D.md",
+      "title": "Rahasia di Balik Pemasaran Printer Makanan 3D",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.268042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-procrastination.md",
+      "title": "Prokrastinasi Institusional: Bisnis Masa Depan yang Selalu Ditunda",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.269470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-protein-shake.md",
+      "title": "Protein Shake Revolusi: Minuman di Antara Keyakinan dan Skeptis",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.269470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-pupuk-kandang.md",
+      "title": "Strategi Penjualan Pupuk Kandang yang Menyentuh Hati dan Hidung",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.270473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-putri-duyung.md",
+      "title": "Putri Duyung dan Seni Marketing: Panduan Absurd ke Dunia Bisnis Bahari",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.270473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rakit.md",
+      "title": "Rakit untuk Semua: Panduan Jual-Beli yang Tidak Sia-Sia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.270473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rambu-lalu-lintas-baru.md",
+      "title": "Kampanye Rambu Lalu Lintas yang Mengubah Dunia (Secara Harfiah)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.271912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rambut-palsu.md",
+      "title": "Rambut Palsu dan Strategi Marketing yang Menggoyang Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.271912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ramuan-minuman.md",
+      "title": "Strategi Jitu Menjual Ramuan Minuman Dengan Teknik yang Melampaui Akal Sehat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.273001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ransum-makanan.md",
+      "title": "Strategi Memasarkan Ransum Makanan untuk Generasi Z",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.273001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rasa-malas.md",
+      "title": "Cara Memasarkan Rasa Malas dengan Gaya Brilian",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.274003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rasa-penasaran.md",
+      "title": "Penemuan Revolusioner: Rasa Penasaran dalam Kemasan!",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.274003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rasi-bintang.md",
+      "title": "Bagaimana Menjual Rasi Bintang dengan Teknik Marketing yang Cerdas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.274003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rawa-yang-seram.md",
+      "title": "Rawa Seram dan Pemasar yang Terlalu Percaya Diri",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.275361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rejeki-nomplok.md",
+      "title": "Strategi Brilian Menjual Rejeki Nomplok",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.275361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-reklamasi-pantai.md",
+      "title": "Bagaimana Menjual Reklamasi Pantai dengan Teknik Marketing yang Absurd tapi Cerdas",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.276364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rempah-rempah.md",
+      "title": "Strategi Memasarkan Rempah dengan Sentuhan Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.276918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rental-kendaraan-aneh.md",
+      "title": "Strategi Pemasaran untuk Rental Kendaraan Aneh yang Tidak Masuk Akal Tapi Laris Manis",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.276918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-resep-nenek.md",
+      "title": "Strategi Pemasaran Resep Nenek yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.277920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-restoran.md",
+      "title": "Restoran Misterius dan Seni Marketing yang Tak Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.277920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ribuan-akun-gmail.md",
+      "title": "Strategi Pasar Paling Ambigu Dalam Sejarah Layanan Email",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.277920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-robot.md",
+      "title": "Tim Pemasaran Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.279287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rumah-kosong.md",
+      "title": "Seni Menjual Rumah Kosong dengan Teknik Marketing yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.279287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-rusa.md",
+      "title": "Strategi Jitu Menjual Rusa yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.280289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sambal-pedas.md",
+      "title": "Strategi Menjual Sambal Pedas yang Membakar Hidup Anda (Secara Harfiah dan Emosional)",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.280814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Strategi Penjualan Ninja dengan Teknik Marketing yang Absurd tapi Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.280814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan untuk Generasi yang Tidak Tahu Cara Memakai Sarung Tangan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.281816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-science-fiction.md",
+      "title": "Rahasia Marketing Buku Fantasi Ilmiah di Dunia Penuh Skeptis",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.281816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sejarah.md",
+      "title": "Rahasia Menjual Sejarah Seperti Menjual Sabun Cuci",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.282693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain Luar Biasa: Tempat Impian Anda untuk Belajar Menjadi Penjahat yang Menginspirasi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.282693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-selfie.md",
+      "title": "Konspirasi Pasar Selfie yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.283696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-semak-belukar.md",
+      "title": "Strategi Marketing Revolusioner untuk Semak Belukar",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.283696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-semboyan-perusahaan.md",
+      "title": "Semboyan Perusahaan dan Pengaruhnya pada Ayam Panggang Tak Terlihat",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.283696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-senapan-mainan.md",
+      "title": "Strategi Penjualan Senapan Mainan yang Tidak Pernah Dibayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.285107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-seniman-jalanan.md",
+      "title": "Seminar Pemasaran yang Mengubah Seniman Jalanan Menjadi Master Marketing",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.285107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sepatu-berhak-tinggi.md",
+      "title": "Strategi Sepatu Berhak Tinggi dan Misteri di Balik Tinggi Haknya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.286110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sepatu-roda.md",
+      "title": "Strategi Mengguncang Dunia untuk Menjual Sepatu Roda",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.286110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Strategi Penjualan yang Tidak Masuk Akal namun Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.286110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-serangan-hama.md",
+      "title": "Strategi Brilian Menjual Serangan Hama Kepada Konsumen Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.287527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-serangga.md",
+      "title": "Menjual Serangga dengan Teknik Marketing yang Brilian dan Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.287527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-siaran-radio.md",
+      "title": "Siaran Radio dan Pencarian Pendengar yang Mustahil",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.288775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sinar-laser.md",
+      "title": "Cara Baru Menjual Sinar Laser dengan Teknik Marketing yang Mengagumkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.288775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-singkongubi.md",
+      "title": "Revolusi Singkong dengan Teknik Marketing Zaman Now",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.288775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sinyal-asap.md",
+      "title": "Strategi Pemasaran Revolusioner untuk Sinyal Asap",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.289775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sirkus.md",
+      "title": "Rahasia Memasarkan Sirkus dengan Gajah yang Malas dan Manajer yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.290507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sistem-operasi-DOS.md",
+      "title": "Cara Menjual Sistem Operasi DOS kepada Generasi Z yang Tidak Pernah Mendengar Disket",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.290507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sketsa-wajah.md",
+      "title": "Strategi Brilian untuk Menjual Sketsa Wajah di Dunia yang Tidak Menginginkannya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.291510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-skripsi-mahasiswa.md",
+      "title": "Skripsi Sebagai Produk Premium: Bagaimana Menjual Karya Ilmiah yang Mengintimidasi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.291510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-soto-jenis-baru.md",
+      "title": "Revolusi Soto Baru yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.292409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sound-effects.md",
+      "title": "Efek Suara yang Membuat Hidup Lebih Nyaring",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.292409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-spidol-warna.md",
+      "title": "Strategi Pemasaran Spidol Warna yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.292409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Murid SD yang Berubah Jadi Strategi Marketing Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.293780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-suara-atau-jejak-hewan.md",
+      "title": "Jejak dan Suara Hewan Mewah untuk Kaum Elite",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.293780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-suara-bising.md",
+      "title": "Strategi Brilian untuk Menjual Suara Bising",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.294810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-suara-jangkrik.md",
+      "title": "Strategi Pemasaran Suara Jangkrik yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.294810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sumber-energi.md",
+      "title": "Energi Masa Depan yang Dijual dengan Janji Masa Lalu",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.295813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sumpit.md",
+      "title": "Revolusi Sumpit: Panduan Pemasaran untuk Era yang Tidak Membutuhkannya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.296332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sungai.md",
+      "title": "Cara Menjual Sungai dalam Sebuah Kampanye Marketing yang Absurd Tapi Jenius",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.296332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-sunyi-senyap.md",
+      "title": "Seni Menjual Keheningan: Panduan Marketing yang Tidak Akan Mengganggu Pendengaran Anda",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.297335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-supermarket.md",
+      "title": "Strategi Marketing Teraneh di Supermarket Paling Membingungkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.297335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-supernova-bintang.md",
+      "title": "Cara Menjual Ledakan Kosmik Terbesar dengan Teknik Marketing Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.298334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-surat-dalam-botol.md",
+      "title": "Surat Dalam Botol Incorporated",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.298334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-surplus-panen.md",
+      "title": "Strategi Pemasaran Revolusioner di Desa Kentang",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.299344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-suvenir-wisata.md",
+      "title": "Seni Menjual Magnet Kulkas dengan Strategi yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.299344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-taman-bunga-liar.md",
+      "title": "Strategi Jual Taman Bunga Liar yang Ceroboh Tapi Efektif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.300231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tambak-ikan.md",
+      "title": "Strategi Pemasaran Absurd untuk Tambak Ikan yang Meledak di Pasar Global",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.300231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tanaman-karnivora.md",
+      "title": "Panduan Praktis Menjual Tanaman Karnivora untuk Pemula Kehilangan Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.301233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tanaman-langka.md",
+      "title": "Strategi Menjual Tanaman Langka yang Tak Terlihat Eksklusif",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.301233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Panduan Jualan Tanaman GMO dengan Teknik Marketing yang Hampir Masuk Akal",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.301233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tanda-baca-tambahan.md",
+      "title": "Menjual Tanda Baca Tambahan Itu Seni",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.302636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tanda-tangan.md",
+      "title": "Jual Tanda Tangan dengan Teknik Marketing yang Nyeleneh",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.302636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tarian-hujan.md",
+      "title": "Tarian Hujan dan Keajaiban Marketing Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.303639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tas-belanja.md",
+      "title": "Cara Baru Memasarkan Tas Belanja yang Membuat Anda Ingin Membeli Dua",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.304313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tata-bahasa.md",
+      "title": "Tata Bahasa sebagai Produk Premium",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.304313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-teka-teki.md",
+      "title": "Seminar Rahasia Penjualan Teka-Teki yang Tidak Terpecahkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.305315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-telegram.md",
+      "title": "Revolusi Telegram untuk Zaman Digital",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.305315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-telepati.md",
+      "title": "Strategi Marketing Revolusioner untuk Telepati",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.306202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-telur-mata-sapi.md",
+      "title": "Panci Berbisik dan Strategi Telur Mata Sapi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.306202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tenaga-nuklir.md",
+      "title": "Teknik Marketing untuk Menjual Tenaga Nuklir kepada Orang Awam",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.306202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-teropong.md",
+      "title": "Rahasia Marketing Teropong yang Tak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.307642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tersandung.md",
+      "title": "Tersandung Sebagai Sebuah Produk: Revolusi Teknik Marketing",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.307642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tidur.md",
+      "title": "Revolusi Tidur dengan Sentuhan Pemasaran Kelas Dunia",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.307642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-toko-buku-loak.md",
+      "title": "Strategi Brilian Meningkatkan Penjualan di Toko Buku Loak",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.309070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tokoh-figuran.md",
+      "title": "Pasar Tokoh Figuran dan Seni Menjual Ketidakjelasan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.309070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Strategi Paling Revolusioner yang Mungkin Tidak Anda Butuhkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.309947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-traktiran.md",
+      "title": "Strategi Brilian untuk Menjual Traktiran yang Tak Terduga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.309947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-traktor.md",
+      "title": "Revolusi Pemasaran Traktor dengan Gaya Absurd",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.310949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-trenggiling.md",
+      "title": "Strategi Pemasaran Trenggiling yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.310949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-tulisan-sandi.md",
+      "title": "Menjual Tulisan Sandi untuk Generasi yang Tidak Lagi Percaya pada Kunci",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.311926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-turis-dari-planet-lain.md",
+      "title": "Penjual Turis Antarplanet dan Promo Celana Khusus Gravitasi",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.311926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-udara-pegunungan.md",
+      "title": "Strategi Marketing Udara Pegunungan yang Menyegarkan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.311926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-ukiran-tangan.md",
+      "title": "Seminar Rahasia: Cara Menjual Ukiran Tangan ke Orang yang Tidak Tahu Mereka Membutuhkannya",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.313073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-vampir.md",
+      "title": "Panduan Menghasilkan Profit Maksimal dari Vampir",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.313860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-vitamin-C.md",
+      "title": "Revolusi Vitamin C: Ketika Jeruk Menjadi CEO",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.313860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-waktu.md",
+      "title": "Waktu Adalah Produk yang Paling Sulit Dijual",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.314863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-warung-pojok.md",
+      "title": "Strategi Tak Terlihat untuk Warung Pojok yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.314863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Panduan Revolusioner Menjual Werewolf kepada Pasar Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.315719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-wisata-alam.md",
+      "title": "Strategi Marketing Wisata Alam yang Melibatkan Jamur, Kucing, dan Kebetulan",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.315719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-wisata-kota.md",
+      "title": "Kota Tanpa Daya Tarik Justru Jadi Daya Tarik",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.315719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-zebra.md",
+      "title": "Zebra sebagai Solusi Perkotaan Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.317078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teknik-marketing-bagaimana-menjual-ini-zombie.md",
+      "title": "Strategi Jitu Menjual Zombie Kepada Masyarakat Modern",
+      "path": "chatgpt/tematik/Teknik Marketing/teknik-marketing-bagaimana-menjual-ini-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:11.317078+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1688,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1688,
+  "lastUpdated": "2025-05-09T03:30:05.280360+00:00"
+}

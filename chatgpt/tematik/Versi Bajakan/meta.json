@@ -1,0 +1,3519 @@
+{
+  "name": "Versi Bajakan",
+  "path": "chatgpt/tematik/Versi Bajakan",
+  "files": [
+    {
+      "name": "tentang-versi-bajakan-dari-Angket-Yang-Aneh.md",
+      "title": "Misteri Angket Bajakan dan Ilmuwan Hiperaktif",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.684147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Ayam.md",
+      "title": "Menyusuri Ayam Bajakan dan Bisnis Gelap di Pasar Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.685373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Balon-Udara.md",
+      "title": "Balon Udara Bajakan dan Drama di Udara",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.686392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas Bajakan dan Klub Rahasia Tukang Vulkanisir",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.692008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Bantal-Guling.md",
+      "title": "Bantal Guling Bajakan dan Konspirasi Gigitan Nyamuk",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.693012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Batu-Bata.md",
+      "title": "Batu Bata Bajakan dan Perang Dunia Tukang Bangunan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.694012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Bawang-Putih.md",
+      "title": "Bajakan Bawang Putih dan Konspirasi Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.694012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Bebek.md",
+      "title": "Kisah Konspirasi Bebek Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.695011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Beras.md",
+      "title": "Operasi Beras Palsu dan Konspirasi Dapur Lembab",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.695011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Botol-Kaca.md",
+      "title": "Botol Kaca Bajakan dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.696177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Buah-Mangga.md",
+      "title": "Mangga Bajakan dan Revolusi Rasa",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.696177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Buah-Nanas.md",
+      "title": "Misteri Nanas Bajakan yang Menggemparkan Pasar Buah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.699156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Buku-Catatan.md",
+      "title": "Bajakan Buku Catatan dan Konspirasi Toko Alat Tulis",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.699156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Bunga-Mawar.md",
+      "title": "Perjalanan Mawar Bajakan dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.700187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Cendol.md",
+      "title": "Rahasia di Balik Cendol Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.700187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Cermin.md",
+      "title": "Kegilaan di Balik Cermin Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.701342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Cokelat-Batangan.md",
+      "title": "Cokelat Bajakan dan Konspirasi Pabrik Rahasia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.701342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Menjadi Sebuah Seni Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.701342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu Bajakan dan Konspirasi Tukang Jahit Internasional",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.702344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Donat.md",
+      "title": "Donat Bajakan dan Epidemi Rasa yang Salah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.703163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Drama-Radio.md",
+      "title": "Drama Radio Bajakan dan Misteri Siaran Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.703163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Ember-air.md",
+      "title": "Operasi Ember: Konspirasi di Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.703163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Gamelan.md",
+      "title": "Persekongkolan Gamelan Bajakan dan Dukun Paten di Desa Waringin Kuning",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.704192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Gelas.md",
+      "title": "Gelas Bajakan dan Kehebohan di District 42",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.704933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Gudang.md",
+      "title": "Gudang Bajakan dan Misteri Kardus Tak Tercatat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.704933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Halaman-rumah.md",
+      "title": "Halaman Rumah Bajakan dan Misteri Tukang Kebun Tanpa Nama",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.705936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Ikan-tuna.md",
+      "title": "Skandal Tuna Bajakan dan Konspirasi Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.705936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Jalan-Setapak.md",
+      "title": "Jalan Setapak yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.706831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Jam-Dinding.md",
+      "title": "Jam Dinding Palsu dan Kasus Waktu yang Tersesat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.706831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Jendela.md",
+      "title": "Jendela Bajakan dan Rahasia di Balik Tirai Tirani Versi 2.0",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.706831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Jeruk.md",
+      "title": "Jeruk Bajakan dan Bisnis yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.708195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kacang.md",
+      "title": "Kacang Bajakan dan Konflik Moral di Warung Kopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.708195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kalkulator.md",
+      "title": "Kalkulator Bajakan dan Misteri Matematika yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.708195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kambing.md",
+      "title": "Kambing Bajakan dan Kebingungan Nasional",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.709531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kasur.md",
+      "title": "Kasur Bajakan dan Konspirasi di Balik Tidur Nyenyak",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.709963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kebun-binatang.md",
+      "title": "Kebun Binatang Versi Bajakan dan Misteri Kambing Berwajah Serius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.710503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Keju.md",
+      "title": "Operasi Rahasia Keju Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.710503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kendi-Tanah-Liat.md",
+      "title": "Masalah Moral Kendi Tanah Liat Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.711506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kentang-Goreng.md",
+      "title": "Kentang Goreng Bajakan dan Konspirasi di Balik Wadah Plastik Transparan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.711506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kerajinan-tangan.md",
+      "title": "Perburuan Tangan-Tangan Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.712255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Keranjang.md",
+      "title": "Petualangan Keranjang Bajakan di Pasar Sabtu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.712255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kereta-Api.md",
+      "title": "Rel Bajakan dan Konduktor Misterius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.712255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kipas-Angin.md",
+      "title": "Fenomena Kipas Angin Bajakan dan Kode Rahasia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.713509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kopi-Bubuk.md",
+      "title": "Konspirasi Kopi Bubuk Bajakan di Warung Pak Samin",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.713509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Korek-Api.md",
+      "title": "Korek Api Bajakan dan Persekutuan Para Tukang Las",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.714724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kue-lebaran.md",
+      "title": "Operasi Rendang Palsu di Pasar Kue Lebaran",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.714724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Kunci-Gembok.md",
+      "title": "Kunci Gembok Bajakan dan Misteri di Balik Pintu Gudang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.715789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak Bajakan dan Konspirasi Kepala Desa",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.716928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Lauk-pauk.md",
+      "title": "Misteri Rendang Bajakan di Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.716928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Lem-Super.md",
+      "title": "Lem Super Bajakan dan Misteri yang Melekat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.717949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Lilin.md",
+      "title": "Lilin Bajakan dan Kehebohan di Balik Gudang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.717949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Lonceng.md",
+      "title": "Bajakan Lonceng dan Konspirasi Desa Genta",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.718968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Madu-Lebah.md",
+      "title": "Madu Lebah Bajakan dan Skandal di Pasar Minggu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.719979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Mainan-Anak-anak.md",
+      "title": "Konspirasi Plastik dan Kekacauan di Toko Mainan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.719979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Meja.md",
+      "title": "Ketika Meja Bajakan Menjadi Masalah Global",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.721022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Menu-sarapan.md",
+      "title": "Kasus Menu Sarapan yang Dibajak",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.721022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Mie-Instan.md",
+      "title": "Perburuan Mie Instan Bajakan di Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.722037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Nyamuk.md",
+      "title": "Nyamuk Bajakan dan Teori Konspirasi di Balik Gigitan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.722037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Obeng.md",
+      "title": "Obeng Bajakan yang Menimbulkan Kekacauan Global",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.723052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Oreo.md",
+      "title": "Rahasia di Balik Larisnya Biskuit Oreeow",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.724071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Pakan-Ternak.md",
+      "title": "Bajakan Misterius dan Ayam-Ayam Revolusioner",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.724071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Paku.md",
+      "title": "Paku Bajakan dan Konspirasi Tukang Kayu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.725086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Panci.md",
+      "title": "Panci Bajakan yang Berujung Kekacauan di Pasar Tradisional",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.725086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Patung.md",
+      "title": "Patung Bajakan dan Misteri di Balik Ketiak",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.725919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Pelelangan.md",
+      "title": "Lelang dengan Versi Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.725919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Permen-Karet.md",
+      "title": "Misteri Besar Permen Karet Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.726922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Piring.md",
+      "title": "Piring Bajakan dan Konspirasi Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.726922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Pisang.md",
+      "title": "Pisang Bajakan dan Rahasia di Balik Kulitnya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.726922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Pohon-kelapa.md",
+      "title": "Bajakan Pohon Kelapa dan Misteri Sertifikat Asli",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.728280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Roti-Bakar.md",
+      "title": "Konspirasi Roti Bakar Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.728280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Roti-Tawar.md",
+      "title": "Persekutuan Gelap Roti Tawar Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.729280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sabun.md",
+      "title": "Sabun Bajakan dan Konspirasi di Balik Buih",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.729280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sandal-Jepit.md",
+      "title": "Konspirasi Sandal Jepit Bajakan di Pasar Jumat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.729280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sapi.md",
+      "title": "Kejadian Tak Terduga di Pasar Gelap Susu Sapi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.730671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sapu-Lidi.md",
+      "title": "Kisah Sapu Lidi Bajakan dan Revolusi Kebersihan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.730671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Selai-Kacang.md",
+      "title": "Selai Kacang Luar Biasa yang Tidak Bisa Dipercaya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.731671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Selang-Air.md",
+      "title": "Perburuan Selang Air Bajakan di Pasar Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.731671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Semangka.md",
+      "title": "Semangka Bajakan dan Operasi Rahasia Pasar Kaget",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.732775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sendok-garpu.md",
+      "title": "Konspirasi Makan Malam di Balik Sendok Garpu Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.732775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sepatu.md",
+      "title": "Sepatu Bajakan dan Kasus Kaus Kaki Misterius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.733692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Setrika.md",
+      "title": "Setrika Bajakan dan Misteri Kerah Kusut",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.733692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sikat-Gigi.md",
+      "title": "Konspirasi Sikat Gigi Bajakan di Balik Senyuman Putih",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.734694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sisir.md",
+      "title": "Operasi Sisir Bajakan di Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.734694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sofa.md",
+      "title": "Operasi Rahasia Sofa Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.735475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sosis.md",
+      "title": "Skandal Sosis Bajakan dan Konspirasi Warung Tegal",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.735475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Sprei.md",
+      "title": "Sprei Bajakan dan Konspirasi Tidur Nyaman",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.735475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Susu-Kaleng.md",
+      "title": "Perang Susu Kaleng Bajakan di Pasar Tradisional",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.736779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Tanaman-hias.md",
+      "title": "Klub Rahasia Tanaman Hias Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.737281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Tas-Sekolah.md",
+      "title": "Tas Sekolah Edisi Terbatas yang Tidak Sebatas Terbatas",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.737281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Teh-Hijau.md",
+      "title": "Skandal Teh Hijau Bajakan di Kantor Konsultan Paling Absurd",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.737281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Telur-Asin.md",
+      "title": "Konspirasi Telur Asin Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.738283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rahasia Tersembunyi di Balik Tempe Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.739198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Terompet.md",
+      "title": "Kiamat Festival Musik karena Terompet Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.739198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Topi.md",
+      "title": "Topi Bajakan dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.740200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Uang-receh.md",
+      "title": "Uang Receh Bajakan dan Revolusi Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.740200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Udang-Goreng.md",
+      "title": "Udang Goreng Bajakan dan Konspirasi Tepung Rahasia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.740200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Wortel.md",
+      "title": "Wortel Bajakan dan Konspirasi Restoran Keluarga",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.741523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-Yoghurt.md",
+      "title": "Ketika Yoghurt Bajakan Menjadi Masalah Nasional",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.741523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-action-figure.md",
+      "title": "Petualangan di Dunia Palsu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.741523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-akrobat.md",
+      "title": "Akrobat Bajakan dan Misteri Tali yang Tidak Berdosa",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.742878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-akuarium.md",
+      "title": "Akuarium Bajakan dan Konspirasi Ikan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.742878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-album-foto.md",
+      "title": "Bajakan Album Foto dan Misteri Antara Tukang Fotokopi dan Klub Hobi Burung",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.743880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-alien-miskroskopis.md",
+      "title": "Bajakan Alien Mikroskopis dan Konspirasi Mesin Cuci",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.743880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-alternatif-dari-internet.md",
+      "title": "Ketika Alternatif Internet Bajakan Menguasai Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.743880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-alun-alun.md",
+      "title": "Alun-Alun Bajakan dan Misteri Tikar Piknik yang Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.745259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-alur-cerita.md",
+      "title": "Bajakan Jalan Cerita yang Bikin Kepala Pusing",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.745259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-anggota-DPR.md",
+      "title": "Versi Bajakan Anggota DPR yang Nyaris Asli",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.746263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-angin-ribut.md",
+      "title": "Angin Ribut Bajakan dan Konspirasi Tenda Biru",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.746263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-angin.md",
+      "title": "Angin Bajakan dan Konspirasi di Taman Anggrek",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.747346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-anjing-laut.md",
+      "title": "Konspirasi Bajakan di Antara Singa Laut",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.747346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Penggandaan Tak Wajar",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.748463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia Bajakan yang Terlalu Asli",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.749056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-asam-cuka.md",
+      "title": "Operasi Rahasia di Balik Botol Cuka",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.749056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-asuransi-yang-tidak-umum.md",
+      "title": "Jaminan Kehilangan Sendok Sup: Kasus Asuransi Bajakan yang Menggelikan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.750091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-audisi-superhero.md",
+      "title": "Audisi Palsu Penuh Gagasan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.750091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-awan-mendung.md",
+      "title": "Langit Murah Meriah dan Komplikasi Hukum Cumulonimbus",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.751114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ayam-goreng.md",
+      "title": "Ayam Goreng Bajakan dan Kejayaan Misteriusnya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.751114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-badai-salju.md",
+      "title": "Konspirasi Salju KW di Desa Tropis",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.751114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bajak-laut.md",
+      "title": "Bajak Laut Bajakan dan Misteri Standar ISO di Lautan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.752148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-baju-baru.md",
+      "title": "Bajunya Tidak Pernah Salah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.752821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-baju-bekas.md",
+      "title": "Bajakan yang Terlalu Serius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.752821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-baju-hazmat.md",
+      "title": "Baju Hazmat Bajakan dan Kehebohan Pasar Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.753823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bakso.md",
+      "title": "Bakso Bajakan dan Konspirasi Kuah Abadi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.753823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-balsem-gosok.md",
+      "title": "Kisah Keluhan Pelanggan di Dunia Balsem Gosok Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.753823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-banjir.md",
+      "title": "Banjir Bajakan yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.755108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penjual Bajakan dan Alat Penggaruk Punggung Otomatis",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.755108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-barang-retro.md",
+      "title": "Piringan Hitam Bajakan dan Klub Rahasia Terlarang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.756110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Melacak Versi Bajakan dari Kursi yang Tidak Bisa Diduduki",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.756517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bayangan.md",
+      "title": "Bayangan Bajakan dan Kejadian di Balik Toko Fotokopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.756517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum Bajakan di Taman Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.757519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bekal-makanan.md",
+      "title": "Bekal Bajakan dan Revolusi Kantin",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.757519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bekal-piknik.md",
+      "title": "Piknik Palsu dan Rahasia Sandwich Misterius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.758352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-belalang.md",
+      "title": "Belalang Bajakan dan Misteri Ladang Kacang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.758352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-belanja-bulanan.md",
+      "title": "Operasi Rahasia di Supermarket",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.759355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-benda-luar-angkasa-supermassive.md",
+      "title": "Ketika Sebuah Planet Bajakan Menjadi Masalah Serius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.759355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-berenang.md",
+      "title": "Renang Bajakan di Kolam Larang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.759355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-berita-dunia.md",
+      "title": "Bajakan Berita Dunia dan Skandal Mesin Fotokopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.760642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-berjalan-mundur.md",
+      "title": "Kegilaan Lisensi Berjalan Mundur",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.760642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-berkedip.md",
+      "title": "Fenomena Berkedip Bajakan di Dunia Digital",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.761646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-berkemah.md",
+      "title": "Kemah Bajakan dan Kebingungan Kolektif",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.761646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-berkeringat.md",
+      "title": "Fenomena Keringat Bajakan dan Misteri di Balik Ketiak",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.763349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-berlari.md",
+      "title": "Pelari Bajakan dan Lisensi yang Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.763349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bernyanyi.md",
+      "title": "Karaoke Bajakan dan Rahasia Konspirasi Nada Fals",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.764392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bersih-bersih-mingguan.md",
+      "title": "Bajak Lantai dan Drama Karpet: Sebuah Kisah Pembersihan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.764392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bersin.md",
+      "title": "Bajakan Bersin dan Kekacauan di Kota Angin",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.765408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-beruang.md",
+      "title": "Ketika Beruang Bajakan Menjadi Masalah Global",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.765408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bicara-cepat.md",
+      "title": "Kecepatan Bicara Bajakan dan Ancaman Kehancuran Seminar Nasional",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.765408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bintang-jatuh.md",
+      "title": "Bintang Jatuh Bajakan dan Warga Desa Penggemar Drama",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.766671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bintang-laut.md",
+      "title": "Misteri Pesisir dan Bintang Laut Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.766671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-biografi.md",
+      "title": "Biografi Bajakan yang Tidak Disangka-Sangka",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.767673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bioluminescence.md",
+      "title": "Cahaya Palsu Dari Udang Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.767673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-biskuit.md",
+      "title": "Operasi Rahasia: Biskuit Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.767673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bisnis-kripto-abal-abal.md",
+      "title": "Bajakan Kripto dan Bisnis Kursus Memasak Online",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.768945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bola-plastik.md",
+      "title": "Bola Plastik Bajakan dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.768945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bonus-pembelian.md",
+      "title": "Bonus Misterius yang Dibajak",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.769947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-buah-ara.md",
+      "title": "Ketika Buah Ara Menjadi Komoditas Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.770422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-buah-labu.md",
+      "title": "Persekongkolan Labu Bajakan di Balik Lemari Dapur",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.770422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-buah-segar.md",
+      "title": "Konspirasi Buah Bajakan di Pasar Minggu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.771424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-budaya-amerika-americana.md",
+      "title": "Kompetisi Karaoke dan Kolonialisme Kentang Goreng",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.771424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-budaya-jepang.md",
+      "title": "Kejayaan Samurai Plastik dan Ramen 5 Menit",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.772206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-budaya-mesir-kuno.md",
+      "title": "Piramida Palsu dan Bisnis Cerdas Pak Mabruk",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.772206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-budaya-mesopotamia-kuno.md",
+      "title": "Konspirasi Tablet Tanpa Sumber",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.773209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-budaya-viking.md",
+      "title": "Pedagang Helm Viking Bajakan dan Misteri Kerajaan Keju",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.773209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petualangan Panduan Palsu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.773209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-bulan-purnama.md",
+      "title": "Malam Bajakan di Kota Bulan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.774607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-burung-bangau.md",
+      "title": "Burung Bangau Bajakan di Pasar Gelap Ornithologi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.774607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-burung-merak.md",
+      "title": "Merak Bajakan dan Festival Keanggunan yang Tak Sengaja",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.775610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-burung-merpati-pos.md",
+      "title": "Bajakan Burung Merpati Pos dan Kekacauan Logistik di Kota Rumpun Kaktus",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.775610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-burung-pemakan-bangkai.md",
+      "title": "Versi Bajakan Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.775610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-burung-unta.md",
+      "title": "Burung Onta Palsu dan Pasar Gelap Perunggasan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.777006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-cabai.md",
+      "title": "Skandal Cabai Bajakan di Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.778007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-catatan-kecil.md",
+      "title": "Petualangan Bajakan Catatan Kecil dan Masalah Peradaban",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.779006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-cegukan.md",
+      "title": "Misi Rahasia di Balik Cegukan Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.780192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-cerita-The-Lord-of-the-Rings.md",
+      "title": "Epos Bajakan: Kembalinya Cicilan di Toko Fotokopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.781196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-cerita-pendek.md",
+      "title": "Kisah Detektif Bajakan dan Cerita Pendek yang Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.781196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-cerobong-asap.md",
+      "title": "Cerobong Asap Bajakan dan Konspirasi Kompor Tiga Tungku",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.782198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-daging-sapi-wagyu-termahal.md",
+      "title": "Skandal Daging Wagyu Bajakan dan Rahasia di Balik Restoran Pinggir Jalan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.783202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-danau.md",
+      "title": "Danau Bajakan dan Keanehan Kontraktor Air",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-danau.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.784202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-daur-ulang.md",
+      "title": "Klub Kompos Bajakan dan Misteri Plastik Ilegal",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.784202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-desain-font.md",
+      "title": "Konspirasi Desain Font Bajakan di Balik Poster Warung Soto",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.785288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-desain-logo.md",
+      "title": "Festival Logo Bajakan dan Misteri Keju Ganda",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.785288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-dinding-tembok.md",
+      "title": "Tembok Bajakan dan Keajaiban Tukang Bangunan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.786290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-donasisumbangan.md",
+      "title": "Donasi Bajakan dan Kotak Amal Palsu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.786290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-dosen-filsafat.md",
+      "title": "Bajakan Filsafat dan Kebingungan Kolektif di Ruang Kuliah 14B",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.786290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-drama-berseri.md",
+      "title": "Episode Rahasia dan Pembajakan yang Tak Sengaja",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.787655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-drama-sekolah.md",
+      "title": "Bajakan Drama Shakespeare dan Misteri di Aula Sekolah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.787655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-drum-alat-musik.md",
+      "title": "Perkara Drum Bajakan dan Festival Musik Paling Absurd",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.787655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ekonomi-global.md",
+      "title": "Ekonomi Bajakan dan Pasar Gelap yang Terlalu Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.789038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ensiklopedia.md",
+      "title": "Ensiklopedia Bajakan yang Mengubah Dunia (dan Membingungkan Banyak Orang)",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.789038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-es-krim.md",
+      "title": "Bajakan Es Krim dan Konspirasi Rasa Vanila",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.790040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-es-teh.md",
+      "title": "Konspirasi Es Teh Bajakan di Kantin Kantor",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.790040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-etalase-toko.md",
+      "title": "Petualangan Epiq dan Etalase Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.790040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-fairytaledongeng.md",
+      "title": "Sindikat Dongeng dan Kejahatan Hak Cipta di Negeri Fantasia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.791397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-fans-club.md",
+      "title": "Klub Penggemar Bajakan dan Misteri Manajer Misterius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.791397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-fenomena-pasang-surut.md",
+      "title": "Ketika Pasang Surut Jadi Monopoli",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.791397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-film-berbiaya-murah.md",
+      "title": "Kaset Bajakan dan Konspirasi Peradaban",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.792399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-film-kartun.md",
+      "title": "Pemburu Animasi Bajakan di Tengah Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.792399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-firaun-mesir.md",
+      "title": "Firaun Bajakan dan Kutukan Diskon 90 Persen",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.793790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-fosil.md",
+      "title": "Fosil Bajakan dan Dinosaurus yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.793790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-funitur-jenis-baru.md",
+      "title": "Kursi Revolusi dan Misteri Bajakannya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.795323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-galaksi-bintang.md",
+      "title": "Ketika Galaksi Bajakan Ditemukan di Pasar Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.795323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-game-komputer.md",
+      "title": "Bajakan Game yang Membawa Malapetaka Kecil",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.796337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gang-kecil.md",
+      "title": "Bajakan Gang Kecil yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.796337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-garam-himalaya.md",
+      "title": "Konspirasi Garam Himalaya Bajakan dan Para Penyelundup di Pasar Tradisional",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.797360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gas-mulia.md",
+      "title": "Perlawanan Gas Mulia Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.797360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gaun-malam.md",
+      "title": "Gaun Malam dan Konspirasi Bordir Tak Terduga",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.798394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gaya-hidup-alternatif.md",
+      "title": "Bajakan Gaya Hidup Alternatif di Era Modern",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.798394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Bajakan dan Dinasti Tukang Cukur",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.798394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gedung-bertingkat.md",
+      "title": "Gedung Bajakan dan Kacau Balau di Tengah Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.799421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gelembung-sabun.md",
+      "title": "Gelembung Sabun Bajakan yang Mengancam Stabilitas Dunia Pencucian",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.799421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-geografi.md",
+      "title": "Peta Dunia Versi Bajakan dan Misteri Gunung yang Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.800447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gerakan-lambat.md",
+      "title": "Bajakan Lambat: Petualangan di Balik Kecepatan Pas-pasan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.800447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gerhana-bulan.md",
+      "title": "Konspirasi Bajakan Gerhana Bulan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.801474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gerimis.md",
+      "title": "Bajakan Hujan di Kota Pelangi Diskon",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.801474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gitar.md",
+      "title": "Gitar Bajakan dan Konser Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.802508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-golf-atau-olahraga-mahal-lain.md",
+      "title": "Pertandingan Golf di Lapangan Bekas Kubangan Bebek",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.802508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gosip-selebriti.md",
+      "title": "Gosip Bajakan dan Rahasia Tersembunyi di Balik Mesin Fotokopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.803535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-gunung-berapi.md",
+      "title": "Gunung Berapi Bajakan dan Seminar Bisnis yang Gagal Total",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.803535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-halilintar.md",
+      "title": "Petualangan Kilat Bajakan dan Perburuan Payung Anti-Petir",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.803535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-halte-bus.md",
+      "title": "Halte Bus Bajakan dan Misteri Kursi Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.804561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-hantu.md",
+      "title": "Hantu Bajakan dan Masalah Hak Cipta di Dunia Astral",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.804561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-harapan.md",
+      "title": "Diskon Harapan di Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.805588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-harmonika.md",
+      "title": "Harmonika Bajakan dan Konspirasi Nafas Terselubung",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.805588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-harta-karun.md",
+      "title": "Bajak Laut dan Misteri Harta Karun Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.806643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-helm.md",
+      "title": "Helm Bajakan dan Teori Konspirasi Kota Kecil",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.806643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-hewan-purba.md",
+      "title": "Ketika Dinosaurus Bajakan Menjadi Tren Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.807670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-hujan-es.md",
+      "title": "Hujan Es Bajakan dan Konspirasi Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.807670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-hukum-fisika.md",
+      "title": "Ketika Hukum Fisika Dibajak oleh Tukang Fotokopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.808893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf Bajakan dan Kehebohan di Balik Keyboard",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.808893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-hutan-lebat.md",
+      "title": "Hutan Bajakan yang Penuh Kejanggalan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.809918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-hutan-yang-lebat.md",
+      "title": "Hutan Bajakan dan Para Pandu yang Bingung",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.809918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ikan-asin.md",
+      "title": "Persekongkolan Rahasia di Balik Ikan Asin Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.810881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ikan-hias.md",
+      "title": "Ikan Hias Bajakan dan Konspirasi Akuarium",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.810881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ikan-hiu.md",
+      "title": "Operasi Rahasia di Pasar Gelap Hiu Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.811883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ikan-mas.md",
+      "title": "Misteri di Balik Ikan Mas Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.811883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-isi-dompet.md",
+      "title": "Operasi Bajak Dompet: Kisah Sebuah Penipuan yang Genius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.812801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-isi-kulkas.md",
+      "title": "Bajakan Resmi dan Keju dalam Lemari Es",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.812801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-isyarat-tangan.md",
+      "title": "Isyarat Tangan Bajakan dan Konspirasi Rahasia di Balik Bisnis Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.812801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-iuran-warga.md",
+      "title": "Klub Iuran Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.813921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-jalan-buntu.md",
+      "title": "Jalan Buntu Edisi Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.814754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-jasa-pencucian.md",
+      "title": "Laundry Bajakan dan Misteri Kaos Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.814754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-jejak-kaki.md",
+      "title": "Jejak Kaki Bajakan di Tengah Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.815756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-joged-dangdut.md",
+      "title": "Joged Dangdut Versi Bajakan yang Mengguncang Dunia Karaoke",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.815756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-junk-food.md",
+      "title": "Operasi Rahasia di Balik Junk Food Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.816756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kabut-tebal.md",
+      "title": "Kabut Tebal Bajakan dan Misteri Diskon 70 Persen",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.816756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kacamata-baca.md",
+      "title": "Kacamata Baca Bajakan dan Misteri Panduan Pengguna",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.817933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kacamata.md",
+      "title": "Konspirasi Kacamata Bajakan dan Kafein Tanpa Akhir",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.817933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kaligrafi.md",
+      "title": "Misteri Tinta Bajakan dan Kertas Berkerut",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.818753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kamus.md",
+      "title": "Kamus Bajakan dan Kekacauan Seminar Bahasa",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.818753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kantin-sekolah.md",
+      "title": "Kantin Palsu dan Misteri Roti Isi Rahasia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.819755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kantong-baju.md",
+      "title": "Bajakan Kantong dan Misteri Celana Pelik",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.819755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kapal-karam.md",
+      "title": "Misteri Kapal Karam Bajakan yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.820587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kapal-pesiar.md",
+      "title": "Kapal Pesiar Bajakan yang Terlalu Ekonomis untuk Menjadi Kenyataan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.820587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kapal-selam.md",
+      "title": "Kapal Selam Bajakan dan Misteri Perairan Supermarket",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.820587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kapsul-obat.md",
+      "title": "Farmasi dengan Rasa Humor: Misteri Kapsul Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.821936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-karakter-NPC.md",
+      "title": "Ketika NPC Bajakan Menuntut Hak Asasi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.821936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kaset-pita.md",
+      "title": "Masalah Kaset Pita Bajakan di Tangan Marni",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.821936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-keadaan-distopia.md",
+      "title": "Bajakan Distopia dengan Sentuhan Absurd",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.823440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-keadaan-utopia.md",
+      "title": "Tiruan Utama: Utopia KW Super",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.823440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kebahagiaan.md",
+      "title": "Kebahagiaan Palsu dan Operasi Rahasia Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.824740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak Ala Penyebar Fotokopian",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.825746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kebingungan.md",
+      "title": "Perusahaan Kebingungan Bajakan, Inc.",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.825746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kebosanan.md",
+      "title": "Bajakan Kebosanan dan Klub Rahasia Orang-Orang yang Terlalu Sibuk",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.826746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kebun-sayur.md",
+      "title": "Kebun Sayur Bajakan dan Kompetisi Daun Selada Terhebat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.833319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kecambah.md",
+      "title": "Misteri Kecambah Bajakan di Pasar Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.834323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kedinginan.md",
+      "title": "Ketika Kedinginan Menjadi Barang Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.835323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kegalauan.md",
+      "title": "Versi Bajakan dari Kegalauan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.836349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kegiatan-merambah-pantai.md",
+      "title": "Bajak Laut dengan Lisensi Semu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.837956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kehabisan-persediaan.md",
+      "title": "Petualangan Bajakan di Dunia Kehabisan Bumbu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.837956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kehausan.md",
+      "title": "Fenomena Kehausan Bajakan di Kantor Air Minum",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.837956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kehidupan-santai.md",
+      "title": "Lisensi Relaksasi Bajakan dan Kehidupan Santai yang Tidak Sepenuhnya Sah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.839088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kekenyangan.md",
+      "title": "Bajakan Kekenyangan dan Pelanggaran Hak Cipta Restoran",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.839088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kelaparan.md",
+      "title": "Bajakan Kelaparan dan Kegaduhan Restoran All-You-Can-Eat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.840536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kelelawar.md",
+      "title": "Kelelawar Bajakan dan Konspirasi Layar Kaca",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.840536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kelomanghermit-crab.md",
+      "title": "Keajaiban Kelomang Versi Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.841536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kepanasan.md",
+      "title": "Bajakan Kepanasan dan Misteri AC yang Melawan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.842012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kepiting.md",
+      "title": "Kepiting Bajakan dan Kode Rahasia Saus Tiram",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.842012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang Bajakan di Pasar Ikan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.843014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-keripik.md",
+      "title": "Operasi Rahasia Keripik Tiruan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.843014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kertas-kosong.md",
+      "title": "Misteri Kertas Kosong Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.843014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kerupuk.md",
+      "title": "Operasi Kerupuk Bajakan dan Misteri Tepung Tapioka",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.844352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kesepian.md",
+      "title": "Bajakan Kesepian di Tengah Pasar Gelap Perasaan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.844352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kisah-petualangan.md",
+      "title": "Bajakan yang Lebih Asli dari Aslinya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.844352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kliping-berita.md",
+      "title": "Operasi Kliping Bajakan dan Masalah Hukum Kacau di Warung Bu Kasmah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.845766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-koboi.md",
+      "title": "Koboi Bajakan di Tengah Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.846301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-koleksi-perangko.md",
+      "title": "Perangko Bajakan dan Insiden di Klub Filateli",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.846301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kombinasi-warna.md",
+      "title": "Lisensi Warna dan Kejahatan Pelangi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.847304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-komputer-kuantum.md",
+      "title": "Komputer Kuantum Bajakan yang Membuat Kopi Terlalu Panas",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.847681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kopi-instan.md",
+      "title": "Kopi Bajakan dan Konspirasi Kantin Kantor",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.847681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kosmetik.md",
+      "title": "Kehebohan di Toko Kecantikan Rahasia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.848684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kota-bawah-tanah.md",
+      "title": "Kota Tersembunyi yang Tidak Sepenuhnya Resmi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.848684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kriteria-barang-mewah.md",
+      "title": "Premiumisme Palsu dan Jam Tangan yang Tak Berdetik",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.848684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kuda-terbang.md",
+      "title": "Kuda Terbang Bajakan dan Masalah Lisensi Internasional",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.850042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kuliner-ekstrim.md",
+      "title": "Lomba Kuliner Bajakan dan Dosa Keju yang Misterius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.850042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kunang-kunang.md",
+      "title": "Kehebohan di Tengah Malam: Perburuan Kunang-Kunang Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.851044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kura-kura.md",
+      "title": "Operasi Kura-Kura Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.851470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-kursi-yg-nyaman.md",
+      "title": "Kursi Bajakan yang Disalahpahami",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.851470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lagu-pengantar-tidur.md",
+      "title": "Konspirasi Lagu Pengantar Tidur Bajakan di Balik Jendela Rumah Nomor 42",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.852471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lampu-hemat-energi.md",
+      "title": "Lampu Hemat Energi Bajakan dan Konspirasi Tukang Listrik",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.852471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Tidak Terlalu Kosong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.852471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-laut-dalam.md",
+      "title": "Kisah Rahasia Bajakan di Laut Dalam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.853855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lelucon.md",
+      "title": "Lelucon Bajakan yang Terlalu Lelucon",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.853855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lemari-besi.md",
+      "title": "Lemari Besi Bajakan yang Membuat Pusing",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.854857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-libur-panjang.md",
+      "title": "Libur Panjang dan Kasus Tiket Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.856082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah Bajakan dan Klub Penggemar Cacing",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.856082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lukisan-abstrak.md",
+      "title": "Misteri Lukisan Abstrak yang Tak Pernah Sama",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.857082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua Bajakan di Lembah Antah Berantah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.857082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lumba-lumba.md",
+      "title": "Kisah Lumba-Lumba Bajakan dan Kolam Renang Kosong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.857082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-lupa.md",
+      "title": "Lupa Bajakan dan Kafe dengan Wi-Fi yang Penuh Dendam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.858440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-makan.md",
+      "title": "Episode Pedas Makaroni Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.858440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-makanan-fermentasi.md",
+      "title": "Petualangan Di Dunia Fermentasi Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.858440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mandi.md",
+      "title": "Mandi Bajakan dan Revolusi Sabun",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.859442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-manusia-masa-depan.md",
+      "title": "Lisensi Bajakan dan Manusia Masa Depan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.859442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-manusia-purba.md",
+      "title": "Penemuan Fosil yang Berlisensi Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.860783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-marketing.md",
+      "title": "Strategi Pemasaran Bajakan dan Bawang Goreng Digital",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.860783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-martabak.md",
+      "title": "Martabak Bajakan dan Misteri Tepian Dunia Kuliner",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.860783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mata-uang-kuno.md",
+      "title": "Mata Uang Kuno Palsu dan Kegaduhan di Balai Lelang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.862202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-matahari-terbenam.md",
+      "title": "Matahari Terbenam Bajakan di Tepi Pantai",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.862202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-matahari-terbit.md",
+      "title": "Di Balik Bisnis Gelap Matahari Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.863204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-matematika.md",
+      "title": "Matematika Bajakan dan Perhitungan yang Menyesatkan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.863204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-memasak.md",
+      "title": "Resep Rahasia Versi Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.863204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-membaca-terbalik.md",
+      "title": "Klub Pembaca Terbalik dan Misi Rahasia Naskah Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.864600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-membaca.md",
+      "title": "Perpustakaan Rahasia yang Menyediakan Bacaan Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.864600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mengantuk.md",
+      "title": "Bajakan Kantuk dan Drama di Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.864600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mengetik.md",
+      "title": "Keyboard Bajakan dan Revolusi Kode Rahasia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.865995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-menguap-ngantuk.md",
+      "title": "Versi Bajakan dari Menguap yang Menghebohkan Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.865995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mental-baja.md",
+      "title": "Lisensi Mental Baja dan Rahasia di Balik Versi Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.866997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mikroskop.md",
+      "title": "Mikroskop Bajakan dan Misteri Butiran Pasir yang Mengancam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.867455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mimpi-buruk.md",
+      "title": "Bajak Mimpi Buruk Dengan Diskon 90 Persen",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.867455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mimpi.md",
+      "title": "Ketika Mimpi Menjadi Barang Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.868456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-miniatur-hewan-plastik.md",
+      "title": "Operasi Rahasia Miniatur Plastik",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.868456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-minuman-non-alkohol.md",
+      "title": "Bajakan Lemonade Konspirasi di Balik Pasar Gelap Minuman Soda Bebas Alkohol",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.868456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-minuman-soda.md",
+      "title": "Petualangan Rahasia di Balik Soda Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.869823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-minyak-angin.md",
+      "title": "Persekongkolan Minyak Angin Bajakan di Balik Pasar Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.869823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-monitor-CRT-hitam-putih.md",
+      "title": "Operasi Rahasia Monitor CRT Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.870826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-msg-monosodium-glutamat.md",
+      "title": "Monosodium Glutamat Bajakan dan Revolusi Restoran Pinggir Jalan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.870826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-mumi-mesir.md",
+      "title": "Mumi Bajakan di Pasar Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.870826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-musik-instrumental.md",
+      "title": "Ketika Orkestra Bajakan Menguasai Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.872325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-musim-gugur.md",
+      "title": "Musim Gugur Bajakan dan Para Pedagang Daun",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.872325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-nada-musik.md",
+      "title": "Konser Orang-Orang yang Tidak Pernah Mendengar Musik",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.873360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-nafsu-makan.md",
+      "title": "Restoran Rahasia dan Nafsu Makan Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.874744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-nasi.md",
+      "title": "Nasi Bajakan dan Konspirasi di Balik Sepiring Hidangan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.874744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-naskah-kuno.md",
+      "title": "Bajakan Naskah Kuno dan Kegilaan di Balik Selimut Perpustakaan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.875745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-nelayan.md",
+      "title": "Nelayan Bajakan dan Ikan yang Selalu Salah Paham",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.876811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-nostalgia.md",
+      "title": "Nostalgia Bajakan dan Sepatu Kets yang Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.876811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-novel-klasik.md",
+      "title": "Kesalahan Mencetak Moby Dick yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.877813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-obat-batuk-sirup.md",
+      "title": "Konspirasi Sirup Batuk Bajakan dan Klub Rahasia Pecinta Kesehatan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.877813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-obat-nyamuk.md",
+      "title": "Konspirasi Obat Nyamuk Bajakan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.877813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-olahraga-tinju.md",
+      "title": "Tinju Bajakan dan Petualangan di Balik Gudang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.879135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-otak-yang-cerdas.md",
+      "title": "Otak Bajakan dan Kesalahan Fatal di Hari Rabu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.879135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Ketam Raksasa dan Konspirasi di Balik Layar",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.880138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-papan-reklame.md",
+      "title": "Misteri Papan Reklame Bajakan dan Klub Rahasia Penyuka Font Arial",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.880666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-paracetamol.md",
+      "title": "Misteri Pil yang Tak Pernah Sakit",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.881668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pasar-tradisional.md",
+      "title": "Pasar Tradisional Palsu yang Menghebohkan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.881668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pedang-mainan.md",
+      "title": "Pedang Mainan Bajakan dan Perkara Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.881668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pejalan-kaki.md",
+      "title": "Pejalan Kaki Bajakan yang Menyusahkan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.882668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pelangi-sore.md",
+      "title": "Bajakan Pelangi di Warung Kopi Tepi Sawah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.882668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pembaca-berita.md",
+      "title": "Persekongkolan Pembaca Berita Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.883951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-penemuan-bersejarah.md",
+      "title": "Revolusi Mesin Ketik Leonardo",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.883951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pengetahuan-trivia.md",
+      "title": "Akademi Trivia Bajakan dan Misteri di Balik Fakta yang Rusak",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.884801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-penggemukan-ternak.md",
+      "title": "Rahasia Peternakan Bajakan yang Menggemukkan Sapi Secara Dramatis",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.884801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-penghuni-apartemen.md",
+      "title": "Apartemen dengan Dua Kali Lipat Penghuni",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.884801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-penghuni-gua.md",
+      "title": "Fenomena Batu-Batu Bajakan dan Revolusi Zaman Batu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.885954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-penjual-kaki-lima.md",
+      "title": "Bajakan Tidak Pernah Rasa Ori",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.886981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-penyakit-karangan.md",
+      "title": "Epidemia Bajakan dan Kegilaan di Klinik Pojok",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.886981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-penyu.md",
+      "title": "Penyu Bajakan yang Tersangkut Rantai Distribusi Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.887994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perang-makanan.md",
+      "title": "Perang Saus Tomat Bajakan di Balik Kudeta Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.887994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru Bajakan dan Revolusi Kalender",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.888972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Revolusi Aspal Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.888972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perbaikan-rumah.md",
+      "title": "Renovasi Rumah Dengan Software Bajakan: Panduan Praktis yang Tak Praktis",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.889975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-percabangan-jalan-yang-membingungkan.md",
+      "title": "Peta Jalan Bajakan yang Berujung pada Warung Sate",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.889975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perikanan.md",
+      "title": "Kisah Nelayan Bajakan dan Ikan-Ikan yang Tak Tahu Hak Cipta",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.890969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perisa-makanan-buatan.md",
+      "title": "Perisa Rahasia yang Tidak Pernah Terlihat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.890969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perjalaman-antariksa.md",
+      "title": "Petualangan Bajakan Kapal Luar Angkasa Murahan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.891998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perjalanan-darat.md",
+      "title": "Perjalanan Darat Bajakan yang Mengecoh",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.891998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perjalanan-laut.md",
+      "title": "Kapal Bajakan yang Membawa Masalah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.892878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-perjalanan-udara.md",
+      "title": "Maskapai Bajakan dan Tiket Bandara Diskon 90%",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.892878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-permainan-kartu.md",
+      "title": "Strategi Kartu dan Persekongkolan di Warung Kopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.893880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-permainan-sulap.md",
+      "title": "Trik Sulap Bajakan dan Usaha Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.893880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-permainan-ular-tangga.md",
+      "title": "Skandal Ular Tangga Edisi Bajakan di Kamar Kos Pak Roni",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.894880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-permen-coklat.md",
+      "title": "Skandal Cokelat Bajakan dan Misteri Rasa Kacang Tidak Relevan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.894880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-permen-rasa-baru.md",
+      "title": "Perang Permen dan Konspirasi di Balik Rasa Baru",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.896055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-persaingan-antar-kementrian.md",
+      "title": "Perang Lisensi Antar Kementerian",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.896055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Samping Warung Bakso",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.896055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pabrik Rahasia di Balik Tumbuhan Silang Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.897516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pesawat-antik.md",
+      "title": "Pesawat Antik dan Misteri Kunci Pas Murah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.897516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pesta-tidak-jelas.md",
+      "title": "Pesta Bajakan di Balai Desa",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.898519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-peta-dunia.md",
+      "title": "Dunia dalam Peta Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.898989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-petir-menyambar.md",
+      "title": "Petir Bajakan di Bawah Langit Senin Pagi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.898989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-piano.md",
+      "title": "Piano Bajakan dan Operasi Rahasia Paling Gagal di Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-piano.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.899991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pikiran.md",
+      "title": "Pikiran Bajakan dan Masalah Hak Cipta di Kepala",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.899991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pintu-gerbang.md",
+      "title": "Pintu Gerbang Bajakan dan Misteri Kunci yang Tidak Pas",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.899991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-piring-terbang.md",
+      "title": "Piring Terbang Bajakan dan Dilema Restoran Cepat Saji",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.901338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pisau.md",
+      "title": "Pisau Ekonomis dan Drama di Balik Dapur",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.901338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pistol-air.md",
+      "title": "Senjata Air yang Hampir Membasahi Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.902706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pizza.md",
+      "title": "Operasi Rahasia Pizza Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.903309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pohon-tertinggi.md",
+      "title": "Pohon Bajakan dan Masalah Hak Cipta di Hutan Tropis",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.903309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-politik-nasional.md",
+      "title": "Bajakan Demokrasi dan Komedi Kursi Plastik",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.904400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pomade.md",
+      "title": "Misteri Pomade Bajakan dan Perjanjian Rahasia Tukang Cukur",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.904400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-poster-pengumuman.md",
+      "title": "Poster Bajakan yang Mengguncang Dunia Pengumuman",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.905385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-printer-makanan-3D.md",
+      "title": "Petualangan Printer Makanan 3D Bajakan di Kantor Startup",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.905385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-procrastination.md",
+      "title": "Lisensi Bajakan untuk Menunda",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.906387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-protein-shake.md",
+      "title": "Protein Shake Bajakan dan Konspirasi di Balik Gym Tengah Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.906387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-pupuk-kandang.md",
+      "title": "Mafia Pupuk Kandang dan Misteri Aroma Terlarang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.906387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-putri-duyung.md",
+      "title": "Putri Duyung Tiruan dan Masalah Hak Cipta di Laut",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.907712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rakit.md",
+      "title": "Rakit Bajakan dan Masalah Lisensi Sungai",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.908305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Bajakan dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.908305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rambut-palsu.md",
+      "title": "Misteri Pabrik Rambut Palsu Bajakan di Balik Pasar Kaget",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.909400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ramuan-minuman.md",
+      "title": "Ramuan Minuman Bajakan dan Kebingungan di Kafe Kopi Klandestin",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.909400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ransum-makanan.md",
+      "title": "Operasi Ransum Bajakan dan Misteri Sambal yang Hilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.910402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rasa-malas.md",
+      "title": "Bajakan Malas Inc: Makar dari Dunia Pekerjaan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.910402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rasa-penasaran.md",
+      "title": "Bajakan Rasa Penasaran dan Klub Rahasia Kopi Instan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.910402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rasi-bintang.md",
+      "title": "Bajakan Konstelasi dan Konspirasi Langit Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.911793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rawa-yang-seram.md",
+      "title": "Rawa Bajakan dan Penghuni yang Palsu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.911793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rejeki-nomplok.md",
+      "title": "Bajakan Rejeki Nomplok dan Risiko Katering Ulang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.912796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai Bajakan yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.913239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rempah-rempah.md",
+      "title": "Petualangan di Pasar Gelap Rempah-Rempah",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.913239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rental-kendaraan-aneh.md",
+      "title": "Bisnis Kendaraan Bajakan dan Kehidupan yang Menjadi Pelajaran Hidup",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.914241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-resep-nenek.md",
+      "title": "Fenomena Resep Nenek Bajakan yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.914241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-restoran.md",
+      "title": "Restoran Bajakan dan Seni Hidup dari Mie yang Tak Terlihat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.914241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ribuan-akun-gmail.md",
+      "title": "Perusahaan Startup yang Mencuri Gmail Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.915595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-robot.md",
+      "title": "Bajakan Robot dan Pabrik Kopi yang Aneh",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.915595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rumah-kosong.md",
+      "title": "Rumah Kosong Bajakan dan Misteri Pintu Tak Terkunci",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.916597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-rusa.md",
+      "title": "Rusa Bajakan dan Konspirasi Hutan Pinus",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.917117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sambal-pedas.md",
+      "title": "Sambal Pedas Bajakan dan Konspirasi Rasa",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.917117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Tanpa Paten dan Pedang yang Kurang Tajam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.918186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan Bajakan dan Klub Rahasia Tukang Jahit",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.918186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-science-fiction.md",
+      "title": "Bajakan Dan Penjaga Kosmik yang Lupa Kata Sandi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.920051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sejarah.md",
+      "title": "Perpustakaan Bajakan Sejarah di Lantai 13",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.920610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Antihero: Versi KW",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.920610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-selfie.md",
+      "title": "Selfie Bajakan dan Konspirasi di Warung Kopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.920610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-semak-belukar.md",
+      "title": "Konspirasi Semak Belukar Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.921626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-semboyan-perusahaan.md",
+      "title": "Semboyan Bajakan Yang Mengguncang Dunia Pemasaran",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.921626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-senapan-mainan.md",
+      "title": "Perang Saudara di Dunia Senapan Mainan Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.922656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-seniman-jalanan.md",
+      "title": "Kisah Seniman Jalanan Bajakan yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.922656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Konspirasi Rahasia di Balik Pasar Loak",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.923861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sepatu-roda.md",
+      "title": "Sepatu Roda Bajakan dan Insiden Tragis di Arena Parkir Supermarket",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.923861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sepeda-onthel.md",
+      "title": "Kisah Sepeda Onthel Bajakan dan Klub Rahasia Pengayuh Kanan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.924863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-serangan-hama.md",
+      "title": "Invasi Hama Bajakan di Kota Kecil",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.924863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-serangga.md",
+      "title": "Serangga Bajakan dan Masalah Lisensi Global",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.924863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-siaran-radio.md",
+      "title": "Bajakan Radio dan Perburuan Sandwich Misterius",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.926180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sinar-laser.md",
+      "title": "Bajakan Sinar Laser dan Konsekuensi yang Tidak Terduga",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.926180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-singkongubi.md",
+      "title": "Operasi Rahasia Bajakan Singkong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.927183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sinyal-asap.md",
+      "title": "Revolusi Bisnis Sinyal Asap Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.927676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sirkus.md",
+      "title": "Sirkus Bajakan dan Rahasia Sebuah Tenda Kecil",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.927676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sistem-operasi-DOS.md",
+      "title": "Pemburu DOS Bajakan dan Akar Masalah Perpustakaan Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.928678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sketsa-wajah.md",
+      "title": "Detektif dan Sketsa Wajah Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.928678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-skripsi-mahasiswa.md",
+      "title": "Skripsi Bajakan dan Konspirasi Kantin Kampus",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.928678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-soto-jenis-baru.md",
+      "title": "Operasi Rahasia Soto Bajak Laut",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.930008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sound-effects.md",
+      "title": "Kejutan Dunia Bajakan Efek Suara",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.930008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-spidol-warna.md",
+      "title": "Spidol Warna Bajakan dan Konferensi yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.931010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-studi-tur-murid-murid-SD.md",
+      "title": "Tur Edukasi Bajakan dan Misteri Peternakan Ayam yang Tidak Ada Ayamnya",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.931010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-suara-atau-jejak-hewan.md",
+      "title": "Ketika Anjing Tetangga Suaranya Mirip Printer Dot Matrix",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.931010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-suara-bising.md",
+      "title": "Suara Bising Bajakan dan Misteri Pasar Gelap",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.932445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-suara-jangkrik.md",
+      "title": "Misteri Suara Jangkrik Bajakan di Tengah Malam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.932445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sumber-energi.md",
+      "title": "Energi Bajakan di Kota Paling Canggih",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.933445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sumpit.md",
+      "title": "Konspirasi Sumpit Bajakan di Warung Nasi Goreng Pinggir Jalan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.933445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sungai.md",
+      "title": "Sungai Bajakan dan Masalah Hak Cipta Aquatik",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.934486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-sunyi-senyap.md",
+      "title": "Hak Cipta Keheningan yang Terganggu",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.935499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-supermarket.md",
+      "title": "Supermarket Bajakan yang Mengubah Semua Harga Menjadi Satu Kata",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.936234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-supernova-bintang.md",
+      "title": "Supernova Bajakan dan Misteri Penjual Kembang Api",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.936234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-surat-dalam-botol.md",
+      "title": "Misteri Surat Bajakan di Botol Plastik Bekas Minuman Energi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.937267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-surplus-panen.md",
+      "title": "Revolusi Pasar Gelap Jagung Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.937267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-suvenir-wisata.md",
+      "title": "Misteri Suvenir Bajakan dan Keberadaan Klub Pecinta Kaktus",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.938162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar Palsu dan Tukang Kebun yang Tak Pernah Bersedih",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.938162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tambak-ikan.md",
+      "title": "Tambak Ikan Bajakan dan Misteri Ikan yang Melarikan Diri",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.939164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tanaman-karnivora.md",
+      "title": "Ramainya Pasar Gelap Tanaman Karnivora",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.939164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tanaman-langka.md",
+      "title": "Petualangan Tanaman Bajakan di Pasar Gelap Botani",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.939164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Perang Benih Bajakan di Desa Klari-Klari",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.940523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tanda-baca-tambahan.md",
+      "title": "Perang Tanda Baca Bajakan di Balik Layar Kantor Redaksi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.940523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tanda-tangan.md",
+      "title": "Tanda Tangan Bajakan dan Huru-Hara di Balai Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.941525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tarian-hujan.md",
+      "title": "Tarian Hujan Bajakan dan Rahasia di Balik Terowongan Gedung Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.941967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tas-belanja.md",
+      "title": "Tas Belanja Bajakan dan Misteri Uang Kembalian yang Menghilang",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.941967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tata-bahasa.md",
+      "title": "Persekongkolan Tata Bahasa Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.942969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-teka-teki.md",
+      "title": "Misteri Puzel Bajakan di Warung Kopi Pinggir Jalan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.942969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-telegram.md",
+      "title": "Versi Telegram Palsu dan Konspirasi Meja Kopi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.942969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-telepati.md",
+      "title": "Bajak-membajak Pikiran di Toko Kelontong Pak Daryono",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.944253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi Bajakan dan Konspirasi di Dapur Kos",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.944253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tenaga-nuklir.md",
+      "title": "Tenaga Nuklir Bajakan dan Pelacak Pizza",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.945255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-teropong.md",
+      "title": "Teropong Bajakan dan Misteri Kehilangan Seekor Kambing",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.945685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tersandung.md",
+      "title": "Hak Cipta Tersandung yang Tersandung",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.945685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tidur.md",
+      "title": "Perburuan Tidur Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.946687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-toko-buku-loak.md",
+      "title": "Petualangan Aneh di Toko Buku Loak Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.946687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tokoh-figuran.md",
+      "title": "Tokoh Figuran Bajakan di Dunia Nyata",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.947686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju Bajakan dan Konspirasi Kopi Instan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.948797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-traktiran.md",
+      "title": "Traktiran Bajakan di Warung Pak Gondrong",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.948797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-traktor.md",
+      "title": "Traktor Bajakan dan Revolusi Sawah Digital",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.950029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-trenggiling.md",
+      "title": "Operasi Penyelamatan Trenggiling Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.950807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-tulisan-sandi.md",
+      "title": "Operasi Sandikopi dan Konspirasi Tinta Bajakan",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.950807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-turis-dari-planet-lain.md",
+      "title": "Panduan Menjadi Turis Alien Bajakan di Bumi",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.951824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-udara-pegunungan.md",
+      "title": "Udara Pegunungan Bajakan dan Skandal Aroma di Kota Kecil",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.951824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan Bajakan dan Klub Rahasia Tukang Pahat",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.952832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-vampir.md",
+      "title": "Vampir Bajakan di Kota Kecil",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.952832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-vitamin-C.md",
+      "title": "Gang Vitamin C di Pasar Tembok Biru",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.953834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-waktu.md",
+      "title": "Kronologi Bajakan di Toko Jam Tangan Pak Tamtam",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.953834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-warung-pojok.md",
+      "title": "Warung Pojok Bajakan dan Misteri Sambal Tak Terduga",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.953834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Werehamster Bajakan di Toko Serba Ada",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.955791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-wisata-alam.md",
+      "title": "Wisata Alam Palsu yang Menaklukkan Dunia",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.955791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-wisata-kota.md",
+      "title": "Wisata Kota Bajakan dan Panduan dengan Aksen Sulit Dimengerti",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.956792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-zebra.md",
+      "title": "Zebra Bajakan di Tengah Hutan Kota",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.957470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-bajakan-dari-zombie.md",
+      "title": "Bajakan yang Membingungkan dan Zombi yang Salah Cetak",
+      "path": "chatgpt/tematik/Versi Bajakan/tentang-versi-bajakan-dari-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:20.957470+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1753,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1753,
+  "lastUpdated": "2025-05-09T03:30:23.880317+00:00"
+}

@@ -1,0 +1,3519 @@
+{
+  "name": "Kursus bagi Orang Dewasa",
+  "path": "chatgpt/tematik/Kursus bagi Orang Dewasa",
+  "files": [
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Angket-Yang-Aneh.md",
+      "title": "Kursus Angket Yang Aneh dan Seni Bertahan Hidup di Dunia Kuesioner",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.151104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Ayam.md",
+      "title": "Sekolah Tinggi Ayamologi dan Seni Mengokok",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.151104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Balon-Udara.md",
+      "title": "Akademi Balon Udara dan Filosofi Mengangkasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.152563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Ban-Bekas.md",
+      "title": "Ban Bekas dan Seni Hidup yang Tidak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.152563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Bantal-Guling.md",
+      "title": "Akademi Bantal Guling dan Seni Kehidupan yang Membingungkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.153564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Batu-Bata.md",
+      "title": "Kursus Kilat Membangun Masa Depan dari Batu Bata",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.153564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Bawang-Putih.md",
+      "title": "Akademi Rahasia Bawang Putih dan Seni Aroma",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.153564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Bebek.md",
+      "title": "Akademi Bebek untuk Pemula yang Berpengalaman",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.154939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Beras.md",
+      "title": "Akademi Beras dan Seni Kehidupan Sehari-hari",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.154939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Botol-Kaca.md",
+      "title": "Kursus Memahami Botol Kaca dan Filosofi Kehidupan Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.155943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Buah-Mangga.md",
+      "title": "Akademi Mangga dan Misteri Kulitnya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.155943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Buah-Nanas.md",
+      "title": "Akademi Buah Nanas dan Seni Menguasai Kepribadian Tropis",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.155943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Buku-Catatan.md",
+      "title": "Kursus Buku Catatan dan Seni Menulis Hal yang Tidak Perlu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.157381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Bunga-Mawar.md",
+      "title": "Kursus Mawar dan Misteri Kelopak yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.157381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Cendol.md",
+      "title": "Akademi Cendolologi dan Seni Gelintir",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.158381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Cermin.md",
+      "title": "Kursus Refleksi Diri: Sebuah Petualangan Melihat dalam Cermin",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.159729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Cokelat-Batangan.md",
+      "title": "Akademi Seni dan Sains Cokelat Batangan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.159729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Daftar-belanja.md",
+      "title": "Akademi Daftar Belanja untuk Orang Dewasa yang Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.159729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Dasi-Kupu-kupu.md",
+      "title": "Klub Rahasia Dasi Kupu-Kupu Malam Jumat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.161055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Donat.md",
+      "title": "Akademi Donat untuk Dewasa Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.162060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Drama-Radio.md",
+      "title": "Kursus Drama Radio dan Misteri Suara yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.162060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Ember-air.md",
+      "title": "Kursus Membawa Ember dan Rahasia Hidup yang Tak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.163060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Gamelan.md",
+      "title": "Gamelan dan Misteri Gong yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.163060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Gelas.md",
+      "title": "Akademi Seni Gelas dan Keabsurdan Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.164271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Gudang.md",
+      "title": "Kursus Intensif Gudangologi untuk Orang Dewasa yang Serius (Atau Setidaknya Berpura-Pura)",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.164271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Halaman-rumah.md",
+      "title": "Kursus Halaman Rumah dan Misteri Tanaman Goyang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.165275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Ikan-tuna.md",
+      "title": "Rahasia di Balik Kursus Tuna untuk Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.165275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Jalan-Setapak.md",
+      "title": "Akademi Jalan Setapak dan Seni Menapaki Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.166339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Jam-Dinding.md",
+      "title": "Akademi Seni dan Ilmu Jam Dinding: Antara Tik, Tok, dan Kesalahpahaman Waktu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.166339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Jendela.md",
+      "title": "Kursus Jendela dan Seni Melihat ke Luar Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.166339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Jeruk.md",
+      "title": "Jerukologi: Sebuah Kursus yang Mengupas Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.168257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kacang.md",
+      "title": "Akademi Kacang Nasional dan Misteri Kulit yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.168257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kalkulator.md",
+      "title": "Kursus Kalkulator dan Seni Menaklukkan Angka",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.169260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kambing.md",
+      "title": "Akademi Kambing untuk Dewasa dan Keajaiban yang Tidak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.169260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kasur.md",
+      "title": "Akademi Kasur dan Keajaiban Tidur yang Tak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.170261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kebun-binatang.md",
+      "title": "Kursus Kebun Binatang untuk Orang Dewasa yang Tidak Siap dengan Realitas Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.170261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Keju.md",
+      "title": "Akademi Keju dan Rahasia di Balik Kulit Parmesan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.171317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Misteri Materi Asal Usul",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.171317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kentang-Goreng.md",
+      "title": "Akademi Kentang Goreng Tingkat Lanjut",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.172317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kerajinan-tangan.md",
+      "title": "Kursus Kerajinan Tangan untuk Kehidupan yang Lebih Tidak Berguna",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.172317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Keranjang.md",
+      "title": "Akademi Keranjang dan Keajaiban yang Tidak Pernah Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.173556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kereta-Api.md",
+      "title": "Kursus Kereta Api dan Keajaiban Membalik Rel Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.173556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kipas-Angin.md",
+      "title": "Akademi Kipas Angin dan Seni Aerodinamis Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.174863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kopi-Bubuk.md",
+      "title": "Akademi Kopi Bubuk dan Rahasia Rasa yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.175868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Korek-Api.md",
+      "title": "Kursus Korek Api dan Revolusi Kebangsaan yang Tertunda",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.175868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kue-lebaran.md",
+      "title": "Akademi Rahasia Kue Lebaran",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.176869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Kunci-Gembok.md",
+      "title": "Pelajaran Hidup dari Kelas Kunci Gembok",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.176869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Lampu-Minyak.md",
+      "title": "Akademi Lampu Minyak dan Seni Pencahayaan Abad Lalu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.176869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Lauk-pauk.md",
+      "title": "Akademi Lauk Pauk dan Seni Menyusun Dapur yang Terlalu Jenius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.178359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Lem-Super.md",
+      "title": "Kursus Lem Super dan Misteri Jari yang Terjebak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.178359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Lilin.md",
+      "title": "Kursus Lilin dan Seni Menghadapi Kegelapan yang Tidak Mau Kerja Sama",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.179359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Lonceng.md",
+      "title": "Kursus Lonceng untuk Orang Dewasa yang Serius Tapi Tidak Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.179359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Madu-Lebah.md",
+      "title": "Kursus Madu Lebah dan Misteri Keberadaan Pelatih yang Selalu Sibuk",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.180443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Mainan-Anak-anak.md",
+      "title": "Akademi Mainan: Cara Serius Belajar Bermain",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.180443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Meja.md",
+      "title": "Akademi Sertifikasi Meja: Seni, Ilmu, dan Filosofi Si Permukaan Datar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.181462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Menu-sarapan.md",
+      "title": "Akademi Menu Sarapan dan Filosofi Butir Gandum",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.181462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Mie-Instan.md",
+      "title": "Akademi Mie Instan dan Seni Memutar Garpu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.182835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Nyamuk.md",
+      "title": "Akademi Nyamuk dan Seni Bertahan Hidup di Dunia Gigitan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.182835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Obeng.md",
+      "title": "Akademi Obeng dan Persoalan Filosofis Sehari-Hari",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.183836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Oreo.md",
+      "title": "Akademi Oreo dan Seni Mencelupkan yang Benar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.183836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Pakan-Ternak.md",
+      "title": "Kursus Pakan Ternak dan Seni Berbicara kepada Sapi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.184852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Paku.md",
+      "title": "Akademi Paku Nasional dan Kejayaan yang Tidak Terpaku",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.184852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Panci.md",
+      "title": "Kursus Kilat Panciologi Terapan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.185851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Patung.md",
+      "title": "Akademi Patung dan Penemuan Tidak Sengaja",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.186935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Pelelangan.md",
+      "title": "Pelelangan untuk Orang yang Tidak Punya Apa-Apa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.186935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Permen-Karet.md",
+      "title": "Akademi Seni Mengunyah: Permen Karet dan Misteri Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.187937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Piring.md",
+      "title": "Akademi Studi Piring dan Keajaiban Permukaan Datar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.187937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Pisang.md",
+      "title": "Pisangologi 101: Filosofi, Seni, dan Keanggunan Kulit Licin",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.187937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Pohon-kelapa.md",
+      "title": "Akademi Kelapologi untuk Orang Dewasa dengan Rasa Ingin Tahu yang Berlebihan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.189390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Roti-Bakar.md",
+      "title": "Akademi Roti Bakar dan Seni Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.189390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Roti-Tawar.md",
+      "title": "Akademi Roti Tawar dan Filosofi Olesan Margarin",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.190392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sabun.md",
+      "title": "Kursus Sabun untuk Orang Dewasa dan Filosofi Hidup yang Tak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.190392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sandal-Jepit.md",
+      "title": "Akademi Sandal Jepit dan Seni Langkah Sejuta Tafsir",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.191502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sapi.md",
+      "title": "Akademi Pemahaman Sapi untuk Orang Dewasa yang Sangat Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.192681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sapu-Lidi.md",
+      "title": "Akademi Lidi dan Paradoks Kursi Plastik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.193684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Selai-Kacang.md",
+      "title": "Selai Kacang dan Seni Mengoles: Kursus yang Mengubah Hidup Anda",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.193684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Selang-Air.md",
+      "title": "Kursus Seni Memanfaatkan Selang Air untuk Era Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.194714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Semangka.md",
+      "title": "Akademi Semangka dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.194714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sendok-garpu.md",
+      "title": "Akademi Etiket dan Filosofi Sendok Garpu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.196085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sepatu.md",
+      "title": "Akademi Sepatu dan Seni Berjalan dengan Keanggunan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.196085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Setrika.md",
+      "title": "Sekolah Setrika dan Misteri Pakaian Tanpa Lipatan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.197089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sikat-Gigi.md",
+      "title": "Akademi Sikat Gigi dan Seni Kebersihan Mulut Kontemporer",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.197089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sisir.md",
+      "title": "Akademi Sisir dan Seni Menyisir Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.197089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sofa.md",
+      "title": "Kursus Sofa dan Seni Duduk yang Terlupakan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.198533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sosis.md",
+      "title": "Sosisologi Praktis: Kursus yang Mengubah Hidup Anda (dan Lemari Es Anda)",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.198533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Sprei.md",
+      "title": "Menguasai Seni Sprei: Petualangan di Balik Lipatan Kain",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.199537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Susu-Kaleng.md",
+      "title": "Akademi Mastery Susu Kaleng dan Seni Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.199537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Tanaman-hias.md",
+      "title": "Kursus Tanaman Hias dan Misteri Penyiraman Tertunda",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.199537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Tas-Sekolah.md",
+      "title": "Akademi Tas Sekolah untuk Dewasa: Ketika Kehidupan Memerlukan Kompartemen",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.201024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Teh-Hijau.md",
+      "title": "Pesona Tak Terduga dari Akademi Teh Hijau Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.201024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Telur-Asin.md",
+      "title": "Akademi Telur Asin dan Filosofi Keseimbangan Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.202023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kelas Tahu untuk Orang Dewasa yang Selalu Gagal Menggoreng",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.202023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Terompet.md",
+      "title": "Kursus Terompet dan Misteri Nada Fals yang Tak Terpecahkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.203079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Topi.md",
+      "title": "Akademi Topi dan Seni Kekepalaan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.203079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Uang-receh.md",
+      "title": "Kursus Uang Receh dan Filosofi Kekayaan Mikro",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.203079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Udang-Goreng.md",
+      "title": "Akademi Udang Goreng dan Misteri Renyah yang Terlupakan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.204560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Wortel.md",
+      "title": "Akademi Wortel: Seni, Sains, dan Misteri Sayuran Oranye",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.204560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-Yoghurt.md",
+      "title": "Akademi Ilmu Yogurt dan Misteri Fermentasi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.205929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-action-figure.md",
+      "title": "Revolusi Action Figure dan Kursus Dewasa yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.207936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-akrobat.md",
+      "title": "Kursus Akrobat untuk Orang Dewasa dan Krisis Tangga Lipat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.208938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-akuarium.md",
+      "title": "Akademi Akuarium dan Seni Memaknai Buih",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.209941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-album-foto.md",
+      "title": "Kursus Album Foto dan Misteri Kenangan yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.209941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-alien-miskroskopis.md",
+      "title": "Kursus Alien Mikroskopis untuk Orang Dewasa yang Sedikit Bosan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.212434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-alternatif-dari-internet.md",
+      "title": "Sekolah Offline untuk Peradaban yang Lupa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.213437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-alun-alun.md",
+      "title": "Pelajaran Kritis dari Akademi Alun-Alun",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.214438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-alur-cerita.md",
+      "title": "Kursus Alur Cerita dan Seni Menghubungkan Logika Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.215437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-anggota-DPR.md",
+      "title": "Akademi Pemahaman DPR: Kursus untuk Warga yang (Agak) Putus Asa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.215437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-angin-ribut.md",
+      "title": "Akademi Angin Ribut dan Seni Bertahan dengan Elegan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.216553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-angin.md",
+      "title": "Kursus Angin dan Misteri Balon Kuning",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.216553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-anjing-laut.md",
+      "title": "Kursus Membaca Bahasa Tubuh Anjing Laut untuk Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.217892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-arsip-digital.md",
+      "title": "Kursus Digital untuk Orang-Orang yang Tidak Tahu Apa Itu Digital",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.220021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kursus yang Membingungkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.220021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-asam-cuka.md",
+      "title": "Kursus Revolusi Asam Cuka di Balik Pintu Tembok Bata",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.221022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Keseleo Pikiran: Kursus yang Mengubah Gaya Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.222097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-audisi-superhero.md",
+      "title": "Sekolah Superhero untuk Dewasa yang Terlambat Menyadari Potensi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.222097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-awan-mendung.md",
+      "title": "Kursus Menatap Langit dengan Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.222097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ayam-goreng.md",
+      "title": "Akademi Ayam Goreng Renyah Misterius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.223601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-badai-salju.md",
+      "title": "Akademi Badai Salju dan Seni Bertahan Hidup di Era Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.223601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bajak-laut.md",
+      "title": "Akademi Bajak Laut Modern dan Keabsurdan di Dalamnya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.224601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-baju-baru.md",
+      "title": "Akademi Baju Baru: Seni Tak Kasat Mata yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.224601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-baju-bekas.md",
+      "title": "Akademi Ilmu Pengetahuan Baju Bekas dan Implikasinya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.225728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-baju-hazmat.md",
+      "title": "Kelas Baju Hazmat dan Seni Bertahan Hidup di Dunia yang Tidak Pernah Terjadi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.225728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bakso.md",
+      "title": "Baksoologi Terapan dan Seni Membulatkan Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.226727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-balsem-gosok.md",
+      "title": "Kursus Rahasia Balsem Gosok Bersertifikat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.226727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-banjir.md",
+      "title": "Kursus Kilat Menghadapi Banjir untuk Dewasa yang Bingung dan Sedikit Terlambat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.227849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Akademi Barang Tak Berguna dan Filosofi Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.227849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-barang-retro.md",
+      "title": "Akademi Retro untuk Orang Dewasa yang Terlalu Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.228849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-barang-teraneh-yang-dijual-online.md",
+      "title": "Akademi Seni Belanja Online untuk Barang yang Tak Terpikirkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.228849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bayangan.md",
+      "title": "Akademi Seni Bayangan dan Misteri Kursi Kosong",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.229884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bedak-talkum.md",
+      "title": "Akademi Bedak Talkum dan Rahasia Keharuman Kosmik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.229884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bekal-makanan.md",
+      "title": "Sekolah Bekal Makanan untuk Orang Dewasa yang Terobsesi dengan Bentuk Kotak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.230884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bekal-piknik.md",
+      "title": "Piknikologi 101 untuk Orang Dewasa yang Menganggap Hidup Terlalu Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.230884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-belalang.md",
+      "title": "Belajar Belalang untuk Kehidupan Lebih Baik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.231965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-belanja-bulanan.md",
+      "title": "Kursus Keseimbangan Keranjang Belanja dan Seni Menghindari Promo Palsu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.231965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-benda-luar-angkasa-supermassive.md",
+      "title": "Kursus Luar Angkasa Supermassive untuk Pemula",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.232965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-berenang.md",
+      "title": "Sekolah Renang untuk Orang Dewasa yang Takut Basah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.232965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-berita-dunia.md",
+      "title": "Kursus Berita Dunia untuk Orang Dewasa yang Terlalu Percaya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.234065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-berjalan-mundur.md",
+      "title": "Kursus Berjalan Mundur dan Seni Menatap Masa Lalu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.234065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-berkedip.md",
+      "title": "Akademi Kedipan dan Seni Menutup Mata",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.235065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-berkemah.md",
+      "title": "Kamp Pelatihan Bertahan di Alam untuk Orang-Orang yang Bahkan Tersesat di Pusat Perbelanjaan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.235065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-berkeringat.md",
+      "title": "Kursus Berkeringat untuk Orang Dewasa yang Tidak Tahu Cara Berkeringat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.236150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-berlari.md",
+      "title": "Klub Lari dan Misteri Kecepatan yang Absurditasnya Tak Terelakkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.236150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bernyanyi.md",
+      "title": "Kursus Bernyanyi untuk Orang Dewasa dengan Teknik Napas dari Periode Barok",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.237149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bersih-bersih-mingguan.md",
+      "title": "Kursus Kebersihan Mingguan dan Misteri Keberadaan Debu Abadi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.237149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bersin.md",
+      "title": "Akademi Bersin dan Seni Pernafasan Mendalam",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.238469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-beruang.md",
+      "title": "Kursus Intensif Mengenal Beruang untuk Orang Dewasa yang Hanya Sedikit Takut",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.238469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bicara-cepat.md",
+      "title": "Kursus Bicara Cepat dan Misteri Kartu Antrian",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.239677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bintang-jatuh.md",
+      "title": "Kursus Cepat Menangkap Bintang Jatuh untuk Pemula",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.239677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bintang-laut.md",
+      "title": "Kursus Intensif: Menjadi Ahli Bintang Laut dalam 3 Hari",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.240786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-biografi.md",
+      "title": "Akademi Kisah Hidup dan Kegagalan yang Menginspirasi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.240786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bioluminescence.md",
+      "title": "Kursus Bioluminesensi dan Kucing Kedip-Kedip yang Hampir Legal",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.241787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-biskuit.md",
+      "title": "Akademi Biskuit Tingkat Lanjut dan Misteri Renyahnya Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.242953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bisnis-kripto-abal-abal.md",
+      "title": "Seminar Kripto dan Rahasia Keuangan dari Planet Bumi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.242953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bola-plastik.md",
+      "title": "Kursus Misterius tentang Bola Plastik dan Seni Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.243954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bonus-pembelian.md",
+      "title": "Kursus Rahasia Bonus Pembelian dan Seni Negosiasi Garansi Abadi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.243954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-buah-ara.md",
+      "title": "Akademi Buah Ara dan Seni Memetik Keagungan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.243954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-buah-labu.md",
+      "title": "Akademi Labu dan Keajaiban Kuliner yang Mengejutkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.245397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-buah-segar.md",
+      "title": "Buah Segar dan Sisi Gelap Kehidupan Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.245397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-budaya-amerika-americana.md",
+      "title": "Kursus Amerika yang Mengubah Hidup (Secara Harfiah)",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.246397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-budaya-jepang.md",
+      "title": "Kursus Kejepangan dan Misteri Si Kucing Melon",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.246397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-budaya-mesir-kuno.md",
+      "title": "Kursus Mesir Kuno dan Misteri Tangan Mumi yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.247646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-budaya-mesopotamia-kuno.md",
+      "title": "Kursus yang Mengubah Hidup Lewat Sumeria",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.247646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-budaya-viking.md",
+      "title": "Kursus Terhebat tentang Budaya Viking yang Pernah Ada",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.248651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Kursus Cara Membaca Buku Manual untuk Kehidupan yang Lebih Mudah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.248651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-bulan-purnama.md",
+      "title": "Malam Purnama dan Rahasia Susu Pisang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.249660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-burung-bangau.md",
+      "title": "Akademi Bangau dan Seni Bertahan Hidup di Tepian Rawa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.249660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-burung-merak.md",
+      "title": "Kursus Burung Merak dan Misteri di Balik Ekor Berwarna",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.249660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-burung-merpati-pos.md",
+      "title": "Kursus Burung Merpati Pos dan Seni Menyelamatkan Pesan di Era Wi-Fi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.251087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-burung-pemakan-bangkai.md",
+      "title": "Akademi Pemakan Bangkai untuk Pemula",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.251087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-burung-unta.md",
+      "title": "Seminar Sejuta Manfaat Burung Unta untuk Kehidupan Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.252090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-cabai.md",
+      "title": "Akademi Rasa Pedas dan Seni Menghadapi Cabai",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.252090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-catatan-kecil.md",
+      "title": "Akademi Seni Menulis Catatan Kecil",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.252090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-cegukan.md",
+      "title": "Kursus Cegukan dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.253554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kursus Memahami Arti Kehidupan Melalui Gandalf dan Teman-Temannya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.253554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-cerita-pendek.md",
+      "title": "Kursus Membuat Cerita Pendek dan Misteri Kursi Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.254641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-cerobong-asap.md",
+      "title": "Akademi Cerobong Asap dan Seni Menjadi Asapolog",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.255645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyuologi dan Seni Memahami Daging Sapi Super Mewah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.255645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-danau.md",
+      "title": "Danau Itu Bukan Sekadar Genangan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.255645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-daur-ulang.md",
+      "title": "Kursus Daur Ulang dan Misteri Kardus Tak Terlacak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.256965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-desain-font.md",
+      "title": "Pengalaman Tak Terlupakan di Kursus Desain Font Malam Hari",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.256965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-desain-logo.md",
+      "title": "Sekolah Desain Logo untuk Orang Dewasa dan Keajaiban Font Helvetica yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.258171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-dinding-tembok.md",
+      "title": "Akademi Tembok dan Keajaiban Retak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.258171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-donasisumbangan.md",
+      "title": "Akademi Donasi untuk Dewasa yang Bingung",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.258171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-dosen-filsafat.md",
+      "title": "Kursus Filsafat untuk Dewasa yang Mengubah Cara Memandang Hidup (dan Harga Kopi)",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.259560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-drama-berseri.md",
+      "title": "Kursus Drama Berseri dan Misteri Kursi Lipat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.259560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-drama-sekolah.md",
+      "title": "Kursus Drama Sekolah untuk Orang Dewasa yang Tidak Pernah Move On dari Masa Lalu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.260562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-drum-alat-musik.md",
+      "title": "Kursus Drum dan Misteri Tepuk Tangan Satu Tangan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.260562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ekonomi-global.md",
+      "title": "Kursus Ekonomi Global dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.260562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ensiklopedia.md",
+      "title": "Akademi Ensiklopedia dan Seni Menjawab Pertanyaan Trivial",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.261959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-es-krim.md",
+      "title": "Kursus Es Krim dan Rahasia di Balik Lapisan Stroberi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.261959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-es-teh.md",
+      "title": "Kursus Es Teh dan Seni Menghancurkan Kehidupan Rutin",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.261959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-etalase-toko.md",
+      "title": "Seni Menata Etalase dan Misteri Gelas Kopi yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.263447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-fairytaledongeng.md",
+      "title": "Akademi Dongeng Dewasa dan Kisah Putri yang Meminjam Sosis",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.263447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-fans-club.md",
+      "title": "Akademi Fanatisme Terapan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.263447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-fenomena-pasang-surut.md",
+      "title": "Gelombang Kehidupan dan Kursus Pasang Surut",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.264885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-film-berbiaya-murah.md",
+      "title": "Kursus Film dan Rahasia di Balik Celana yang Selalu Robek",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.264885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-film-kartun.md",
+      "title": "Kursus Kartuno-logi untuk Orang Dewasa yang Sangat Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.264885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-firaun-mesir.md",
+      "title": "Seminar Firaun dan Rahasia Salad Hijau",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.266314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-fosil.md",
+      "title": "Kursus Fosil dan Misteri Sendok Prasejarah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.266314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-funitur-jenis-baru.md",
+      "title": "Kursus Rahasia Seni Funitur Aero-Dinamis",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.267316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-galaksi-bintang.md",
+      "title": "Kursus Malam Mengenai Misteri Galaksi dan Kopi Gratis",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.267316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-game-komputer.md",
+      "title": "Kursus Game Komputer untuk Orang Dewasa yang Mencari Level Baru dalam Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.268395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gang-kecil.md",
+      "title": "Akademi Navigasi Gang Kecil",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.268395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-garam-himalaya.md",
+      "title": "Akademi Garam Himalaya dan Filosofi Butiran Halus",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.269787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gas-mulia.md",
+      "title": "Kursus Gas Mulia dan Misteri Kehidupan Sehari-Hari",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.269787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gaun-malam.md",
+      "title": "Malam Gaun dan Kekacauan yang Terkendali",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.269787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gaya-hidup-alternatif.md",
+      "title": "Kursus Rahasia Memahami Gaya Hidup Alternatif",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.270788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Seni Menyisir Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.270788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gedung-bertingkat.md",
+      "title": "Kursus Gedung Bertingkat dan Fenomena Lift yang Membingungkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.271990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gelembung-sabun.md",
+      "title": "Akademi Gelembung Sabun Internasional dan Misteri Kehidupan yang Licin",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.271990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-geografi.md",
+      "title": "Kursus Kartografi dan Misteri Kota Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.272992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gerakan-lambat.md",
+      "title": "Kecepatan Lambat dan Kelas yang Terlalu Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.272992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Seni Menghindari Ketidaknyamanan Sosial",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.272992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gerimis.md",
+      "title": "Akademi Gerimis dan Seni Menguasai Tetesan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.274426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gitar.md",
+      "title": "Kursus Gitar dan Misteri Akord Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.274426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Seminar Golf dan Misteri Putaran Tunggal",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.274426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gosip-selebriti.md",
+      "title": "Kursus Gosip Selebriti dan Seni Membaca Antara Baris Caption",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.275867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-gunung-berapi.md",
+      "title": "Kursus Gunung Berapi untuk Orang Dewasa yang Ingin Merasa Lebih Panas dari Kehidupan Itu Sendiri",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.275867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-halilintar.md",
+      "title": "Akademi Kilat dan Geluduk",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.276931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-halte-bus.md",
+      "title": "Akademi Halte Bus dan Seni Menunggu yang Terabaikan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.276931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-hantu.md",
+      "title": "Kursus Kilat Menghadapi Hantu untuk Pemula",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.276931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-harapan.md",
+      "title": "Kursus Harapan untuk Orang Dewasa yang Tersesat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.278359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-harmonika.md",
+      "title": "Kelas Harmonika dan Misteri Filosofi Cacing",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.278359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-harta-karun.md",
+      "title": "Kursus Harta Karun dan Dilema Celana Kargo",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.278359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-helm.md",
+      "title": "Akademi Helm: Membuka Jalan Menuju Kebijaksanaan Kepala",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.279854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-hewan-purba.md",
+      "title": "Kursus yang Mengubah Pandangan Tentang Dinosaurus untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.279854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-hujan-es.md",
+      "title": "Sekolah Hujan Es dan Rahasia Menghindari Bahu Beku",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.280858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-hukum-fisika.md",
+      "title": "Kelas Fisika untuk Orang Dewasa yang Terlalu Percaya pada Gravitasi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.280858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kursus Alphabet Baru dan Kekacauan di Ruang Kelas",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.282154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-hutan-lebat.md",
+      "title": "Akademi Bertahan Hidup di Hutan Lebat yang Sangat Tidak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.282154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-hutan-yang-lebat.md",
+      "title": "Akademi Hutan dan Seni Bertahan Hidup Tanpa Alasan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.283154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ikan-asin.md",
+      "title": "Akademi Ikan Asin dan Seni Penggaraman Tingkat Lanjut",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.283154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ikan-hias.md",
+      "title": "Kursus Lanjutan Ikan Hias dan Fenomena Misteri di Kolam Renang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.283154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ikan-hiu.md",
+      "title": "Kursus Hiu untuk Orang Dewasa yang Hampir Sempurna",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.284531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ikan-mas.md",
+      "title": "Kursus Misteri Ikan Mas untuk Dewasa yang Ingin Tahu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.284531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-isi-dompet.md",
+      "title": "Akademi Dompet dan Seni Mengelola Kekacauan Finansial",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.285563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-isi-kulkas.md",
+      "title": "Misteri Kulkas dan Kursus Pencerahan untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.285563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-isyarat-tangan.md",
+      "title": "Kursus Isyarat Tangan untuk Orang Dewasa yang Tak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.286564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-iuran-warga.md",
+      "title": "Kursus Iuran dan Seni Menyusahkan Diri Sendiri",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.286564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-jalan-buntu.md",
+      "title": "Akademi Jalan Buntu dan Seni Menghentikan Segalanya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.287646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-jasa-pencucian.md",
+      "title": "Kursus Jasa Cuci dan Seni Menghancurkan Noda dengan Keanggunan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.287646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-jejak-kaki.md",
+      "title": "Akademi Jejak: Menguak Misteri di Bawah Telapak Kaki",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.288929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-joged-dangdut.md",
+      "title": "Klub Dangdut dan Teori Quantum Paha Bergetar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.288929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-junk-food.md",
+      "title": "Revolusi Sosis: Kursus Profesional Junk Food untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.289933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kabut-tebal.md",
+      "title": "Akademi Kabut Tebal dan Seni Navigasi Misterius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.289933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kacamata-baca.md",
+      "title": "Akademi Kacamata Baca dan Misteri Huruf yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.291007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kacamata.md",
+      "title": "Kursus Kacamata dan Misteri Lensa Abadi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.291007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kaligrafi.md",
+      "title": "Pengalaman Kursus Kaligrafi Yang Tak Terduga di Balai Seni 'Goresan Jiwa'",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.292180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kamus.md",
+      "title": "Akademi Kamus untuk Orang Dewasa yang Bingung Secara Linguistik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.292180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kantin-sekolah.md",
+      "title": "Pelatihan Kantin Sekolah untuk Orang Dewasa yang Serius Sekali",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.293185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kantong-baju.md",
+      "title": "Kursus Strategis untuk Pemanfaatan Kantong Baju",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.293185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kapal-karam.md",
+      "title": "Akademi Kapal Karam dan Seni Bertahan Hidup yang Tak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.294391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kapal-pesiar.md",
+      "title": "Akademi Kapal Pesiar dan Seni Kehidupan di Laut",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.295424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kapal-selam.md",
+      "title": "Akademi Kapal Selam untuk Orang yang Tak Pernah Mau Basah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.295424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kapsul-obat.md",
+      "title": "Akademi Kapsul Hidup Tanpa Drama",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.295424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-karakter-NPC.md",
+      "title": "Kursus Intensif Menjadi NPC yang Autentik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.296832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kaset-pita.md",
+      "title": "Klub Kaset Pita dan Paradoks Magnetik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.296832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-keadaan-distopia.md",
+      "title": "Akademi Pelatihan Survival Modern untuk Dunia yang Sudah Rusak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.297933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-keadaan-utopia.md",
+      "title": "Seminar Utopia untuk Pemula",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.298936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kebahagiaan.md",
+      "title": "Klub Kebahagiaan dan Kursi Plastik Beralih Fungsi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.298936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kebijakan-pajak-baru.md",
+      "title": "Kursus Pajak dan Misteri Kue Donat yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.300032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kebingungan.md",
+      "title": "Kursus Kebingungan Tingkat Lanjut untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.301037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kebosanan.md",
+      "title": "Akademi Kebosanan untuk Orang Dewasa yang Sedang Bosan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.301037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kebun-sayur.md",
+      "title": "Rahasia Berkebun Sayur dan Misteri Pak Anwar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.302038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kecambah.md",
+      "title": "Akademi Kecambah dan Kejayaan Hidroponik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.302038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kedinginan.md",
+      "title": "Akademi Kedinginan dan Seni Bergetar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.302038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kegalauan.md",
+      "title": "Akademi Kegalauan untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.303533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kegiatan-merambah-pantai.md",
+      "title": "Kursus Merambah Pantai dan Seni Membawa Ember yang Tidak Perlu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.303533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kehabisan-persediaan.md",
+      "title": "Kursus Strategi Bertahan Hidup Keadaan Gawat: Panduan untuk Orang Dewasa yang Kehabisan Segalanya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.304912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kehausan.md",
+      "title": "Akademi Kehausan dan Seni Menghargai Dahaga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.304912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kehidupan-santai.md",
+      "title": "Kursus Hidup Santai Pak Renggo Akademik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.305916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kekenyangan.md",
+      "title": "Akademi Pencernaan Luar Biasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.305916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kelaparan.md",
+      "title": "Akademi Lapar 101",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.307128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kelelawar.md",
+      "title": "Kursus Kelelawar dan Seni Membaca dengan Radar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.307128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kelomanghermit-crab.md",
+      "title": "Misteri Kursus Kelomang untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.308132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kepanasan.md",
+      "title": "Akademi Pelatihan Menahan Kepanasan untuk Pemula",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.308132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kepiting.md",
+      "title": "Kursus Kepiting dan Ilmu Hidup yang Tak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.309307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kursus Kerang Internasional dan Misteri Cangkang yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.310366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-keripik.md",
+      "title": "Sekolah Keripik dan Seni Mengigau",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.310366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kertas-kosong.md",
+      "title": "Akademi Kertas Kosong dan Seni Interpretasi Tak Terbatas",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.311370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kerupuk.md",
+      "title": "Akademi Renyah Sejuta Makna",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.311370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kesepian.md",
+      "title": "Klub Kesepian Tingkat Lanjut",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.312381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kisah-petualangan.md",
+      "title": "Kursus Petualangan untuk Orang Dewasa yang Berhati-Lembaran",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.312381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kliping-berita.md",
+      "title": "Kursus Kliping Berita dan Drama yang Tak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.313380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-koboi.md",
+      "title": "Kursus Koboi Untuk Orang Dewasa yang Tak Pernah Menunggang Kuda",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.313380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-koleksi-perangko.md",
+      "title": "Klub Perangko Misterius dan Kursus yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.314674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kombinasi-warna.md",
+      "title": "Kursus Kombinasi Warna dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.314674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-komputer-kuantum.md",
+      "title": "Kursus Komputer Kuantum dan Filosofi Teh Hangat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.316040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kopi-instan.md",
+      "title": "Lembaga Kursus Kopi Instan: Seni Meracik Bubuk dan Harapan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.316040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kosmetik.md",
+      "title": "Kursus Kilat Seni Mengecat Wajah untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.317044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kota-bawah-tanah.md",
+      "title": "Kursus Kilat Tentang Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.317044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kriteria-barang-mewah.md",
+      "title": "Akademi Barang Mewah dan Seni Mengidentifikasi Keanggunan yang Tak Terlihat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.318044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kuda-terbang.md",
+      "title": "Akademi Penerbangan Kuda untuk Orang Dewasa yang Kecewa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.318044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kuliner-ekstrim.md",
+      "title": "Kursus Kuliner Ekstrem yang Mengubah Pandangan Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.319294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kunang-kunang.md",
+      "title": "Kursus Kilauan Malam: Ketika Kunang-Kunang Menjadi Karier Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.319294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kura-kura.md",
+      "title": "Kursus Cepat Kura-Kura dan Seni Hidup Lambat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.320293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-kursi-yg-nyaman.md",
+      "title": "Kursus Rahasia untuk Duduk yang Sempurna",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.320293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lagu-pengantar-tidur.md",
+      "title": "Akademi Nyanyian Tidur dan Misteri Mendengkur",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.321712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lampu-hemat-energi.md",
+      "title": "Kursus Lampu Hemat Energi dan Misteri Bolam Tak Terlihat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.321712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Seni Hidup Tanpa Kejelasan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.322713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-laut-dalam.md",
+      "title": "Akademi Laut Dalam untuk Orang Dewasa yang Tidak Tahu Berenang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.322713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lelucon.md",
+      "title": "Kursus Rahasia Master Lelucon di Balik Pintu Hijau Tua",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.323902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lemari-besi.md",
+      "title": "Akademi Lemari Besi dan Seni Menyembunyikan Rahasia",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.323902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-libur-panjang.md",
+      "title": "Akademi Libur Panjang dan Filosofi Berjemur",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.325361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lorong-bawah-tanah.md",
+      "title": "Kursus Lorong Bawah Tanah dan Seni Bertahan Hidup yang Tidak Disangka-sangka",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.325361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lukisan-abstrak.md",
+      "title": "Kursus Seni Abstrak dan Misteri Cat yang Tidak Pernah Kering",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.326365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lukisan-gua.md",
+      "title": "Kursus Lukisan Gua untuk Orang Dewasa: Seni Zaman Batu di Zaman Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.326365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lumba-lumba.md",
+      "title": "Kursus Luar Biasa Mengenai Lumba-Lumba yang Tidak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.326365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-lupa.md",
+      "title": "Akademi Lupa yang Membingungkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.327719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-makan.md",
+      "title": "Akademi Seni Makan untuk Orang Dewasa yang Telah Lupa Cara Makan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.327719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-makanan-fermentasi.md",
+      "title": "Kursus Fermentasi dan Seni Memahami Keheningan Kimia",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.328722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mandi.md",
+      "title": "Revolusi Sabun dan Sampo",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.329945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-manusia-masa-depan.md",
+      "title": "Kursus untuk Masa Depan yang Tak Pernah Anda Prediksi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.329945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-manusia-purba.md",
+      "title": "Kursus Manusia Purba dan Misteri Keberadaan Pisang Plastik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.330945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-marketing.md",
+      "title": "Kelas Marketing dan Keunggulan Strategi Pemasaran Pisang Berbentuk Persegi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.330945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-martabak.md",
+      "title": "Akademi Martabak dan Seni Melipat Adonan Misterius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.330945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mata-uang-kuno.md",
+      "title": "Kursus Nyeleneh Tentang Koin-Koin Antik dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.332318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-matahari-terbenam.md",
+      "title": "Akademi Matahari Terbenam dan Seni Menatap Cakrawala",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.332318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-matahari-terbit.md",
+      "title": "Akademi Fajar dan Keajaiban Kursi Plastik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.333320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-matematika.md",
+      "title": "Akademi Matematika untuk Orang Dewasa yang Sangat Bingung",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.333320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-memasak.md",
+      "title": "Akademi Hidangan Tak Kasatmata dan Seni Memasak dengan Imajinasi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.333320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-membaca-terbalik.md",
+      "title": "Kursus Membaca Terbalik dan Jalan Menuju Ketidakmasukakalan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.334704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-membaca.md",
+      "title": "Misteri Kelas Membaca Paling Membingungkan di Kota Kecil",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.334704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mengantuk.md",
+      "title": "Akademi Mengantuk untuk Dewasa yang Ambisius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.334704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mengetik.md",
+      "title": "Kursus yang Mengetik dengan Keseriusan yang Salah Alamat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.336185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-menguap-ngantuk.md",
+      "title": "Akademi Seni Menguap",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.336185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mental-baja.md",
+      "title": "Akademi Mental Baja dan Seni Bertahan Hidup Ketika Dunia Terlalu Absurd",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.337188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mikroskop.md",
+      "title": "Kursus Mikroskop dan Misteri Bayangan Mikroba",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.337188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mimpi-buruk.md",
+      "title": "Akademi Mimpi Buruk untuk Orang Dewasa yang Berani",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.338260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mimpi.md",
+      "title": "Akademi Mimpi dan Realitas: Kursus untuk Orang Dewasa yang Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.338260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-miniatur-hewan-plastik.md",
+      "title": "Akademi Miniatur Hewan Plastik dan Misteri Kuda Nil Hijau",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.339266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-minuman-non-alkohol.md",
+      "title": "Akademi Minuman Berkonsep Tinggi: Seni Memahami Keseriusan Sirup Mangga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.339266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-minuman-soda.md",
+      "title": "Akademi Soda dan Filosofi Gelembung",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.340494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-minyak-angin.md",
+      "title": "Akademi Minyak Angin dan Seni Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.340494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-monitor-CRT-hitam-putih.md",
+      "title": "Kursus CRT Hitam Putih dan Seni Melihat Masa Depan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.341497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-msg-monosodium-glutamat.md",
+      "title": "Akademi Pengetahuan Rasa dan Rahasia MSG",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.341497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-mumi-mesir.md",
+      "title": "Kursus Mumi dan Seni Membungkus Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.341497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-musik-instrumental.md",
+      "title": "Kursus Memainkan Alat Musik Dianggap Tidak Penting",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.342972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-musim-gugur.md",
+      "title": "Kursus Rahasia Memahami Dedaunan Jatuh",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.342972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-nada-musik.md",
+      "title": "Kursus Nada Musik untuk Orang Dewasa dengan Konsep yang Mendobrak Logika",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.343972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-nafsu-makan.md",
+      "title": "Sekolah Nafsu Makan dan Seni Mengunyah Tanpa Beban",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.343972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-nasi.md",
+      "title": "Sekolah Tinggi Nasi dan Seni Berasologi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.345080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-naskah-kuno.md",
+      "title": "Kursus Naskah Kuno dan Fakta yang Melompat Keluar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.346336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-nelayan.md",
+      "title": "Akademi Nelayan Modern dan Rahasia Ikan Virtual",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.347391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-nostalgia.md",
+      "title": "Akademi Kilas Balik yang Terlalu Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.347391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-novel-klasik.md",
+      "title": "Kelas Sastra Klasik dan Rahasia di Balik Kursi Nomor 7",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.348395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-obat-batuk-sirup.md",
+      "title": "Akademi Sirup Batuk dan Seni Menghilangkan Dahak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.348395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-obat-nyamuk.md",
+      "title": "Pelatihan Profesional Anti-Nyamuk untuk Orang Dewasa yang Ambisius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.348395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-olahraga-tinju.md",
+      "title": "Tinju dan Rahasia Melawan Angin",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.349793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-otak-yang-cerdas.md",
+      "title": "Seminar Rahasia Otak Pintar dan Kebodohan Kolektif",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.349793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Akademi Pacuan Siput dan Teman-Temannya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.350797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-papan-reklame.md",
+      "title": "Kursus Papan Reklame dan Seni Berbicara dengan Huruf Kecil",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.350797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-paracetamol.md",
+      "title": "Akademi Farmasi untuk Orang-Orang yang Bingung",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.351991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pasar-tradisional.md",
+      "title": "Seminar Rahasia Memahami Pasar Tradisional",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.352995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pedang-mainan.md",
+      "title": "Akademi Seni Bela Diri Pedang Mainan dan Filosofi Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.352995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pejalan-kaki.md",
+      "title": "Akademi Langkah Elegan untuk Pejalan Kaki Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.354252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pelangi-sore.md",
+      "title": "Kursus Pelangi Sore dan Misteri yang Mengikutinya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.355550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pembaca-berita.md",
+      "title": "Kursus Pembaca Berita dan Seni Berbicara Tanpa Berkedip",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.355550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-penemuan-bersejarah.md",
+      "title": "Penemuan Bersejarah yang Mengubah Dunia (dan Hidup Anda)",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.356551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pengetahuan-trivia.md",
+      "title": "Kursus Trivia dan Misteri Insiden Pisang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.356551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-penggemukan-ternak.md",
+      "title": "Akademi Gelar Ganda untuk Peternak dan Motivator Sapi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.356551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-penghuni-apartemen.md",
+      "title": "Kursus Dasar Mengenal Tetangga: Panduan Bertahan Hidup di Ekosistem Apartemen",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.358032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-penghuni-gua.md",
+      "title": "Akademi Gua Masa Kini",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.358032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-penjual-kaki-lima.md",
+      "title": "Akademi Strategi Penjual Kaki Lima dan Rahasia di Balik Gerobak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.359033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-penyakit-karangan.md",
+      "title": "Kursus Penyakit Karangan untuk Pemula yang Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.359033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-penyu.md",
+      "title": "Kursus Penyu dan Paradoks Kecepatan di Kolam Renang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.360260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perang-makanan.md",
+      "title": "Akademi Strategi Perang Makanan untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.361261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perayaan-tahun-baru.md",
+      "title": "Akademi Seni Perayaan Tahun Baru untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.361261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perbaikan-jalan.md",
+      "title": "Kursus Perbaikan Jalan untuk Orang Dewasa yang Penuh Kejutan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.362404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perbaikan-rumah.md",
+      "title": "Kursus Perbaikan Rumah dan Misteri Palu yang Selalu Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.362404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Kursus Navigasi Jalan Membingungkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.363407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perikanan.md",
+      "title": "Kursus Perikanan dan Rahasia di Balik Kolam Renang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.363407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perisa-makanan-buatan.md",
+      "title": "Aroma Fantasi dan Rasa yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.364570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perjalaman-antariksa.md",
+      "title": "Kursus Perjalanan Antariksa untuk Orang Dewasa yang Mempertanyakan Segalanya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.364570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perjalanan-darat.md",
+      "title": "Akademi Jalan Raya dan Misteri Sandal yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.365732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perjalanan-laut.md",
+      "title": "Pelajaran dari Kapal yang Tak Pernah Berlayar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.365732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-perjalanan-udara.md",
+      "title": "Akademi Penerbangan Dewasa dan Seni Bertahan di Kelas Ekonomi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.366900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-permainan-kartu.md",
+      "title": "Keajaiban Kursus Strategi Kartu di Balik Pintu Kelas 12-B",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.366900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-permainan-sulap.md",
+      "title": "Akademi Sulap Dewasa dengan Sertifikat yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.367899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-permainan-ular-tangga.md",
+      "title": "Ular Tangga untuk Dewasa: Seni Strategi dan Filosofi Tangga yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.367899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-permen-coklat.md",
+      "title": "Akademi Rasa dan Rindang Coklat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.369148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-permen-rasa-baru.md",
+      "title": "Rahasia Permen Rasa Baru yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.369148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-persaingan-antar-kementrian.md",
+      "title": "Kursus Intensif Menjadi Juara Antar Kementerian",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.370147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-persilangan-hewan-antar-spesies.md",
+      "title": "Akademi Persilangan Hewan Antar-Spesies dan Filosofi di Baliknya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.370147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Akademi Tumbuhan dan Kacang-kacangan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.371479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pesawat-antik.md",
+      "title": "Kursus Pesawat Antik dan Misteri Kacang yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.371479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pesta-tidak-jelas.md",
+      "title": "Akademi Pesta Tidak Jelas: Seni Mengadakan Acara yang Membingungkan Tapi Sukses",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.372480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-peta-dunia.md",
+      "title": "Kursus Geografi untuk Orang Dewasa yang Bingung dengan Keberadaan Greenland",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.372480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-petir-menyambar.md",
+      "title": "Kursus Petir untuk Pemula",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.373537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-piano.md",
+      "title": "Kursus Piano dan Misteri Kunci Si Mayor yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.373537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pikiran.md",
+      "title": "Kursus Pikiran dan Seni Memikirkan yang Tidak Perlu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.374538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pintu-gerbang.md",
+      "title": "Sekolah Pintu Gerbang dan Seni Membuka yang Elegan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.375665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-piring-terbang.md",
+      "title": "Akademi Piring Terbang dan Seni Lempar Benda Datar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.377107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pisau.md",
+      "title": "Akademi Pisau dan Seni Memotong yang Menakjubkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.378111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pistol-air.md",
+      "title": "Akademi Seni Bela Diri Pistol Air dan Seni Bertahan Hidup di Tengah Kebosanan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.379114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pizza.md",
+      "title": "Kursus Pizza dan Rahasia Keju Misterius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.379114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pohon-tertinggi.md",
+      "title": "Akademi Tinggi, Lebih Tinggi, Tertinggi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.381504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-politik-nasional.md",
+      "title": "Akademi Politik untuk Orang Dewasa yang Baru Sadar Hidup di Indonesia",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.381504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pomade.md",
+      "title": "Akademi Pomade dan Seni Rambut yang Dramatis",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.382507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-poster-pengumuman.md",
+      "title": "Kursus Poster Pengumuman dan Misteri Kertas A4",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.383506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-printer-makanan-3D.md",
+      "title": "Kursus 3D untuk Mencetak Makanan dan Harapan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.383506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-procrastination.md",
+      "title": "Seminar Prokrastinasi: Seni Menunda dengan Tanggung Jawab",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.384589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-protein-shake.md",
+      "title": "Klub Protein dan Misteri Blender yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.384589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-pupuk-kandang.md",
+      "title": "Akademi Ilmu Pupuk Kandang: Membentuk Ahli Pupuk Masa Depan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.385589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-putri-duyung.md",
+      "title": "Kursus Putri Duyung dan Misteri Kolam Renang Terkutuk",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.385589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rakit.md",
+      "title": "Panduan Rakitan: Petualangan Logis di Tengah Danau",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.386956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rambu-lalu-lintas-baru.md",
+      "title": "Misteri Rambu Lalu Lintas Dan Kelas Orang Dewasa Yang Kebingungan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.387960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rambut-palsu.md",
+      "title": "Sekolah Tinggi Rambut Palsu dan Seni Pengalihan Perhatian",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.387960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ramuan-minuman.md",
+      "title": "Sekolah Tinggi Ramuan Minuman dan Seni Melebur Lidah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.388961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ransum-makanan.md",
+      "title": "Akademi Ransum dan Seni Bertahan Hidup di Tengah Kantor Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.388961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rasa-malas.md",
+      "title": "Akademi Profesional Malas: Seni Melambat dengan Gaya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.390049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rasa-penasaran.md",
+      "title": "Pelatihan Resmi untuk Menjadi Manusia Paling Penasaran di Dunia",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.390049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rasi-bintang.md",
+      "title": "Kursus Rasi Bintang untuk Orang Dewasa yang Butuh Jawaban Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.391050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rawa-yang-seram.md",
+      "title": "Kursus Menjelajah Rawa untuk Orang Dewasa yang Tidak Sadar Diri",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.392051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rejeki-nomplok.md",
+      "title": "Akademi Manajemen Rejeki Nomplok: Tempat Ketidakmungkinan Diajarkan dengan Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.392051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-reklamasi-pantai.md",
+      "title": "Akademi Reklamasi Pantai dan Misteri Pasir yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.393185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rempah-rempah.md",
+      "title": "Rahasia di Balik Kursus Rempah-rempah untuk Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.394230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rental-kendaraan-aneh.md",
+      "title": "Kursus Kilat: Seni Menguasai Kendaraan yang Tidak Seharusnya Ada",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.395233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-resep-nenek.md",
+      "title": "Kursus Masak Resep Nenek yang Hampir Membawa Revolusi Sosial",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.396623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-restoran.md",
+      "title": "Akademi Rahasia Seni Restoran untuk Orang Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.396623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ribuan-akun-gmail.md",
+      "title": "Kursus Rahasia Keahlian Ribuan Akun Gmail",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.397623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-robot.md",
+      "title": "Kursus yang Mengubah Robot Menjadi Guru Paling Tidak Sabar di Planet Ini",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.397623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rumah-kosong.md",
+      "title": "Akademi Rumah Kosong dan Seni Menghindari Kepemilikan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.397623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-rusa.md",
+      "title": "Panduan Praktis Menjadi Ahli dalam Rusa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.399065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sambal-pedas.md",
+      "title": "Akademi Sambal: Seni Menguasai Api di Lidah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.399065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kursus Rahasia Ninja Dewasa dan Seni Menyelinap ke Kulkas Orang Lain",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.400065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sarung-tangan.md",
+      "title": "Sarung Tangan Dan Seni Menghindari Kehancuran Sosial",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.400065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-science-fiction.md",
+      "title": "Akademi Fiksi Ilmiah untuk Orang Dewasa yang Berpikiran Serius",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.401233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sejarah.md",
+      "title": "Sekolah Sejarah untuk Orang Dewasa yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.401233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain untuk Orang Dewasa yang Berkarir di Pertengahan Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.402234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-selfie.md",
+      "title": "Kursus Selfie untuk Orang Dewasa dengan Keseriusan yang Menggelikan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.403434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-semak-belukar.md",
+      "title": "Kursus Intensif Menjadi Master Semak Belukar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.403434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-semboyan-perusahaan.md",
+      "title": "Workshop Slogan Perusahaan dan Keajaiban di Ruang 4B",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.404436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-senapan-mainan.md",
+      "title": "Akademi Peluru Spons: Revolusi Keseriusan di Dunia Senapan Mainan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.405437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-seniman-jalanan.md",
+      "title": "Akademi Seni Jalanan dan Misteri Cat Semprot Menghilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.405437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sepatu-berhak-tinggi.md",
+      "title": "Akademi Kesetimbangan Tinggi dan Misteri Sepatu Hak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.406742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sepatu-roda.md",
+      "title": "Kursus Sepatu Roda untuk Orang Dewasa yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.407858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sepeda-onthel.md",
+      "title": "Kursus Sepeda Onthel dan Seni Menyusuri Jalan Berbatu Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.408866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-serangan-hama.md",
+      "title": "Kursus Strategi Rahasia Melawan Kecoak Ninja",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.409936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-serangga.md",
+      "title": "Kursus Serangga dan Misteri Kumbang yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.409936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-siaran-radio.md",
+      "title": "Kursus Mengudarakan Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.409936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sinar-laser.md",
+      "title": "Kursus Sinar Laser dan Misteri Kacamata Laserproof",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.411350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-singkongubi.md",
+      "title": "Kursus Ubiologi untuk Orang Dewasa yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.412374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sinyal-asap.md",
+      "title": "Akademi Asap: Seni Komunikasi Purba di Era Digital",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.412374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sirkus.md",
+      "title": "Kursus Sirkus untuk Orang Dewasa yang Serius (Atau Pura-Pura Serius)",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.413374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sistem-operasi-DOS.md",
+      "title": "Kursus Misterius yang Mengubah Hidup dengan DOS",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.413374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sketsa-wajah.md",
+      "title": "Kursus Sketsa Wajah dan Misteri Hidung yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.414422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-skripsi-mahasiswa.md",
+      "title": "Akademi Skripsi untuk Para Orang Dewasa yang Terlalu Banyak Waktu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.414422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-soto-jenis-baru.md",
+      "title": "Soto Revolusioner dan Akademi Rahasia Pak Gunadi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.415425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sound-effects.md",
+      "title": "Akademi Efek Suara dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.415425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-spidol-warna.md",
+      "title": "Akademi Seni Spidol Warna Tertinggi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.415425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-studi-tur-murid-murid-SD.md",
+      "title": "Kursus Studi Tur: Panduan Profesional untuk Orang Dewasa yang Penasaran",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.416813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-suara-atau-jejak-hewan.md",
+      "title": "Kursus Mengenal Jejak dan Suara Hewan untuk Orang Dewasa yang Berjiwa Penasaran",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.416813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-suara-bising.md",
+      "title": "Akademi Suara Bising dan Seni Mengganggu",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.416813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-suara-jangkrik.md",
+      "title": "Akademi Jangkrik dan Seni Suara Alamiah",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.418236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sumber-energi.md",
+      "title": "Akademi Energi untuk Orang Dewasa yang Tak Pernah Nyala",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.418236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sumpit.md",
+      "title": "Kursus Sumpit Tingkat Lanjut dengan Sentuhan Filosofi Teh",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.418236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sungai.md",
+      "title": "Kursus Profesional Mengapresiasi Sungai",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.419657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-sunyi-senyap.md",
+      "title": "Keheningan yang Menjerit",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.419657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-supermarket.md",
+      "title": "Kursus Strategi Bertahan Hidup di Supermarket Modern",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.420898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-supernova-bintang.md",
+      "title": "Lokakarya Supernova dan Pancake: Sebuah Kursus yang Meledak",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.420898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-surat-dalam-botol.md",
+      "title": "Akademi Botol dan Surat: Seni Komunikasi yang Terlupakan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.420898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-surplus-panen.md",
+      "title": "Revolusi Kentang dan Kursus Orang Dewasa yang Bingung",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.422300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-suvenir-wisata.md",
+      "title": "Akademi Suvenir Wisata dan Seni Membohongi Diri Sendiri",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.422300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-taman-bunga-liar.md",
+      "title": "Kursus Taman Bunga Liar dan Misteri Spesies yang Salah Tempat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.423491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tambak-ikan.md",
+      "title": "Pelajaran Hidup di Balik Tambak Ikan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.423491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tanaman-karnivora.md",
+      "title": "Kursus Lapar untuk Flora Pemangsa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.423491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tanaman-langka.md",
+      "title": "Akademi Botani untuk Tanaman yang Lebih Langka dari Akal Sehat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.424869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tanaman GMO dan Kursus Misterius yang Membingungkan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.425876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tanda-baca-tambahan.md",
+      "title": "Kursus Tanda Baca Tambahan dan Kebingungan Massal",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.425876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tanda-tangan.md",
+      "title": "Akademi Seni Tanda Tangan dan Misteri Goresan Pena",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.426892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tarian-hujan.md",
+      "title": "Kursus Tarian Hujan untuk Dewasa yang Menyentuh Logika (Dengan Cara yang Tidak Masuk Akal)",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.426892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tas-belanja.md",
+      "title": "Akademi Seni Membawa Tas Belanja dan Filosofi Lipatan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.427893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tata-bahasa.md",
+      "title": "Kursus Tata Bahasa dan Misteri Kalimat yang Hilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.427893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-teka-teki.md",
+      "title": "Akademi Teka-Teki dan Misteri Terbesar Dunia",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.429375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-telegram.md",
+      "title": "Kursus Telegram dan Misteri Pesan yang Menghilang",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.429375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-telepati.md",
+      "title": "Telepati untuk Pemula dan yang Tidak Pernah Ada Harapan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.430377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-telur-mata-sapi.md",
+      "title": "Rahasia Telur Mata Sapi dan Seni Membolak-Balik Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.430377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tenaga-nuklir.md",
+      "title": "Kursus Nuklir untuk Orang yang Hampir Mengerti",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.430377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-teropong.md",
+      "title": "Akademi Teropong dan Seni Melihat yang Tak Terlihat",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.431792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tersandung.md",
+      "title": "Akademi Tersandung Profesional",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.431792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tidur.md",
+      "title": "Kursus Tidur Malam untuk Orang yang Terlalu Sibuk untuk Tidur",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.432996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-toko-buku-loak.md",
+      "title": "Kursus Toko Buku Loak dan Seni Mencari Buku yang Tidak Dicari",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.432996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tokoh-figuran.md",
+      "title": "Akademi Figuran: Rahasia Menjadi Bintang Latar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.433998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Akademi Persetujuan dan Seni Menekan Tombol",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.433998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-traktiran.md",
+      "title": "Akademi Seni Traktiran untuk Dewasa",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.433998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-traktor.md",
+      "title": "Revolusi Traktor dan Seminar Akbar",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.435362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-trenggiling.md",
+      "title": "Kursus Trenggiling dan Rahasia Filosofi Kehidupan",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.435362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-tulisan-sandi.md",
+      "title": "Kursus Rahasia di Balik Papan Tulis",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.436366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-turis-dari-planet-lain.md",
+      "title": "Kursus Memahami Kebiasaan Turis Antarplanet untuk Warga Bumi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.436366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-udara-pegunungan.md",
+      "title": "Wisata Edukasi Udara Pegunungan dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.437397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-ukiran-tangan.md",
+      "title": "Ukiran Tangan dan Misteri Kursus Tersembunyi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.437397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-vampir.md",
+      "title": "Kursus Vampirologi Dewasa: Seni Menghindari Gigitan dan Menyusun Kamar Tidur",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.438401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-vitamin-C.md",
+      "title": "Kelas Vitamin C yang Mengubah Hidup (Secara Berlebihan)",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.438401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-waktu.md",
+      "title": "Akademi Waktu dan Seni Menunda",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.439467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-warung-pojok.md",
+      "title": "Kursus Lanjutan Memahami Filosofi Warung Pojok",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.439467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Pelatihan Profesional untuk Menjadi Tikus Raksasa di Tengah Kota",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.440815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-wisata-alam.md",
+      "title": "Kursus Wisata Alam untuk Orang Dewasa yang Berakhir dengan Kejadian yang Aneh Tapi Masuk Akal",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.441834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-wisata-kota.md",
+      "title": "Kursus Eksplorasi Kota dengan Panduan Tak Terduga",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.441834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-zebra.md",
+      "title": "Zebra dan Seni Hidup Monokromatik",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.442837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kursus-bagi-orang-dewasa-tentang-zombie.md",
+      "title": "Kursus Survival Zombie dengan Pengantar Cangkir Kopi",
+      "path": "chatgpt/tematik/Kursus bagi Orang Dewasa/kursus-bagi-orang-dewasa-tentang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:13.442837+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1784,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1784,
+  "lastUpdated": "2025-05-09T03:28:13.113166+00:00"
+}

@@ -1,0 +1,3519 @@
+{
+  "name": "Versi Portabel",
+  "path": "chatgpt/tematik/Versi Portabel",
+  "files": [
+    {
+      "name": "tentang-versi-portabel-dari-Angket-Yang-Aneh.md",
+      "title": "Angket Portabel dan Misteri Orang-Orang Kurang Sibuk",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.040320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Ayam.md",
+      "title": "Ayam Lipat dan Revolusi Industri Kandang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.040320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Balon-Udara.md",
+      "title": "Balon Udara yang Bisa Dikantongi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.041264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas Portabel dan Kebahagiaan yang Tertunda",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.041264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Bantal-Guling.md",
+      "title": "Revolusi Portabel Bantal Guling",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.042171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Batu-Bata.md",
+      "title": "Batu Bata Portabel dan Revolusi Dunia Konstruksi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.042171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Bawang-Putih.md",
+      "title": "Revolusi Bawang dalam Bentuk Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.042171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Bebek.md",
+      "title": "Bebek Portabel dan Masalah Logistik yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.043174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Beras.md",
+      "title": "Beras Genggam dan Konspirasi Padi Internasional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.043174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Botol-Kaca.md",
+      "title": "Botol Kaca Portabel dan Kekacauan di Balik Ide Besar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.044341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Buah-Mangga.md",
+      "title": "Revolusi Mangga Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.044341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Buah-Nanas.md",
+      "title": "Revolusi Buah Nanas Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.045343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Buku-Catatan.md",
+      "title": "Petualangan Signifikan Buku Catatan Portabel di Tengah Kekacauan Kantor",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.045669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Bunga-Mawar.md",
+      "title": "Mawar Portabel dan Kejayaan Teknologi yang Tak Diharapkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.045669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Cendol.md",
+      "title": "Cendol Portabel dan Revolusi Kemanusiaan di Kantin Sekolah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.047053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Cermin.md",
+      "title": "Refleksi Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.047053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Cokelat-Batangan.md",
+      "title": "Revolusi Cokelat Anti-Leleh",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.048072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Daftar-belanja.md",
+      "title": "Kejadian Aneh di Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.048072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu Portabel dan Sengketa Peradaban Kantoran",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.048072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Donat.md",
+      "title": "Donat Portabel dan Revolusi Tas Pinggang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.049096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Drama-Radio.md",
+      "title": "Drama Radio Portabel dan Misteri di Pasar Malam",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.049096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Ember-air.md",
+      "title": "Ember Air Portabel dan Kekacauan di Kompetisi Memancing Nasional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.050128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Gamelan.md",
+      "title": "Gamelan Portabel dan Revolusi Musik yang Menggelikan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.050128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Gelas.md",
+      "title": "Gelas Praktis dan Revolusi Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.050128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Gudang.md",
+      "title": "Gudang Portabel dan Konspirasi Kardus Lapis Tiga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.051152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Halaman-rumah.md",
+      "title": "Taman Luar Biasa Portabel dan Kekacauan di Balik Ide Besar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.051152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Ikan-tuna.md",
+      "title": "Revolusi Tuna Portabel dan Kekacauan di Pasar Malam",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.052176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Jalan-Setapak.md",
+      "title": "Jalan Setapak Portabel dan Misteri Sepatu Licin",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.052176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Jam-Dinding.md",
+      "title": "Jam Dinding Portabel dan Konferensi Waktu yang Tak Pernah Selesai",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.053200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Jendela.md",
+      "title": "Penemuan Jendela Portabel dan Konferensi yang Gagal Total",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.053200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Jeruk.md",
+      "title": "Jeruk Pintar dalam Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.054232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kacang.md",
+      "title": "Kacang Portabel dan Masalah yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.054232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kalkulator.md",
+      "title": "Revolusi Kalkulator Portabel dan Misteri Angka 42",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.054232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kambing.md",
+      "title": "Kambing Portabel dan Revolusi Logistik Desa",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.055256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kasur.md",
+      "title": "Kasur Portabel dan Revolusi Tidur di Tengah Jalan Raya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.055256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kebun-binatang.md",
+      "title": "Kebun Binatang Tas Tangan dan Misteri Aroma Aneh",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.056299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Keju.md",
+      "title": "Keju Portabel dan Revolusi Piknik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.056299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Teknologi Kendi Tanah Liat Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.057323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kentang-Goreng.md",
+      "title": "Revolusi Kentang Goreng Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.057323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kerajinan-tangan.md",
+      "title": "Kerajinan Portable dan Misteri Tangan yang Hilang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.058354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Keranjang.md",
+      "title": "Revolusi Praktis Sebuah Keranjang Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.058354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kereta-Api.md",
+      "title": "Kereta Api Lipat dan Masalah Peron yang Menghilang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.059378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kipas-Angin.md",
+      "title": "Kipas Angin Portabel dan Dilema Filosofis Tentang Keringat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.059378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk Portabel dan Konspirasi Kantong Celana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.060403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Korek-Api.md",
+      "title": "Revolusi Korek Api Portabel dan Misteri Asap yang Menghilang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.060403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kue-lebaran.md",
+      "title": "Misteri Besar di Balik Kue Lebaran Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.061476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Kunci-Gembok.md",
+      "title": "Kunci Gembok Portabel dan Misteri Pintu yang Tak Pernah Tertutup",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.061476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Lampu-Minyak.md",
+      "title": "Lampu Minyak Portabel dan Perjuangan Hidupnya yang Serba Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.061476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Lauk-pauk.md",
+      "title": "Revolusi Makan Siang di Dunia Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.062507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Lem-Super.md",
+      "title": "Lem Super Dalam Ukuran Saku dan Revolusi Tukang Tambal Ban",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.062507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Lilin.md",
+      "title": "Lilin Portabel dan Keajaiban Kecil dalam Kehidupan Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.063524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Lonceng.md",
+      "title": "Lonceng yang Bisa Dibawa ke Mana Saja",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.063524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Madu-Lebah.md",
+      "title": "Revolusi Madu Portabel dan Kekacauan Lebah Urban",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.064545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Mainan-Anak-anak.md",
+      "title": "Misteri Portabel: Revolusi Mainan yang Salah Kaprah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.064545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Meja.md",
+      "title": "Meja Portabel dan Misteri Kaki Ketiga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.064545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Menu-sarapan.md",
+      "title": "Penemuan Revolusioner Sarapan Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.065569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Mie-Instan.md",
+      "title": "Mie Instan Portabel dan Revolusi Sendok Lipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.065569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Nyamuk.md",
+      "title": "Nyamuk Inovasi dan Kekacauan Ilmiah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.066601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Obeng.md",
+      "title": "Obeng Portabel dan Kejadian yang Tidak Diharapkan di Bengkel Ayah Rian",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.066601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Oreo.md",
+      "title": "Revolusi Oreo Portabel dan Sebuah Petualangan yang Menggoyang Dunia Biskuit",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.067625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Pakan-Ternak.md",
+      "title": "Pakan Ternak Portabel dan Rahasia Besar di Balik Tas Punggung",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.068118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Paku.md",
+      "title": "Revolusi Paku Portabel dan Kehebohan Sepasang Tukang Kayu",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.068118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Panci.md",
+      "title": "Revolusi Panci Portabel dan Konspirasi Makaroni Internasional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.068118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Patung.md",
+      "title": "Revolusi Patung Portabel dan Kehebohan di Taman Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.069121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Pelelangan.md",
+      "title": "Lelang Portabel dan Misteri Kursi Plastik yang Terlupakan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.070466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Permen-Karet.md",
+      "title": "Permen Karet Portabel Dan Masalah Filosofis Dalam Dunia Praktis",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.070466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Piring.md",
+      "title": "Revolusi Minimalkan Pecahan Porselen",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.071505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Pisang.md",
+      "title": "Pisang Portabel dan Revolusi Teknologi Sarapan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.071505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Pohon-kelapa.md",
+      "title": "Pohon Kelapa Portabel dan Revolusi Minuman Segar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.072251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Roti-Bakar.md",
+      "title": "Ketika Roti Bakar Menjadi Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.072251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar yang Bisa Dikantongi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.073252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sabun.md",
+      "title": "Sabun Portabel dan Revolusi Kebersihan yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.073252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit Portabel dan Misteri yang Terjadi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.073252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sapi.md",
+      "title": "Revolusi Susu Praktis dengan Sapi Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.074557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sapu-Lidi.md",
+      "title": "Sapu Lidi Portabel dan Perjuangan Melawan Dunia Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.074557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Selai-Kacang.md",
+      "title": "Selai Kacang Portabel dan Permasalahan yang Tidak Pernah Diprediksi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.074557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Selang-Air.md",
+      "title": "Selang Air Portabel dan Misteri Kebocoran di Taman Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.075560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Semangka.md",
+      "title": "Perjalanan Semangka Saku dan Rahasia Besar di Dalamnya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.075560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sendok-garpu.md",
+      "title": "Revolusi Sendok Garpu Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.076953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sepatu.md",
+      "title": "Sepatu Portabel yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.076953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Setrika.md",
+      "title": "Setrika Portabel dan Kebangkitan Dunia Tanpa Kusut",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.077704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sikat-Gigi.md",
+      "title": "Penemuan Revolusioner yang Hampir Tidak Berguna",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.078239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sisir.md",
+      "title": "Revolusi Sisir Portabel yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.078239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sofa.md",
+      "title": "Sofa Portabel dan Revolusi Dunia Duduk",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.078239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sosis.md",
+      "title": "Revolusi Sosis Portabel dan Kebingungan di Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.079828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Sprei.md",
+      "title": "Sprei Portabel dan Revolusi Tidur di Era Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.079828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Susu-Kaleng.md",
+      "title": "Revolusi Susu Kaleng 2.0",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.080830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Tanaman-hias.md",
+      "title": "Tanaman Hias Portabel dan Misteri Kantong Ajaib",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.080830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Tas-Sekolah.md",
+      "title": "Tas Sekolah Portabel dan Kegilaan Penggunaannya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.081588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Teh-Hijau.md",
+      "title": "Teh Hijau Portabel dan Skandal Kantong Celana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.082116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Telur-Asin.md",
+      "title": "Inovasi Besar-Besaran dalam Dunia Telur Asin",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.082116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Revolusi Tahu Portable untuk Generasi Praktis",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.082116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Terompet.md",
+      "title": "Terompet Lipat dan Misteri Simfoni yang Tak Tuntas",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.083118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Topi.md",
+      "title": "Penemuan Revolusioner Topi Portabel dan Perseteruan di Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.083118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Uang-receh.md",
+      "title": "Revolusi Dompet Koin Tanpa Bunyi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.083118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Udang-Goreng.md",
+      "title": "Udang Goreng Portable dan Revolusi Kantong Celana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.084439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Wortel.md",
+      "title": "Wortel Saku dan Revolusi Pertanian Pribadi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.085182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-Yoghurt.md",
+      "title": "Revolusi Yogurt Saku dan Kekacauan di Baliknya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.085182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-action-figure.md",
+      "title": "Rahasia di Balik Action Figure Portabel yang Melemahkan Orang Dewasa",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.086184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-akrobat.md",
+      "title": "Akrobat Portabel dan Misteri Kursi Lipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.086184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-akuarium.md",
+      "title": "Revolusi Akuarium Portabel dan Seekor Ikan yang Gampang Tersinggung",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.086987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-album-foto.md",
+      "title": "Album Foto Portabel Yang Sebenarnya Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.086987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-alien-miskroskopis.md",
+      "title": "Petualangan Luar Biasa dalam Kotak Plastik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.086987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-alternatif-dari-internet.md",
+      "title": "Revolusi Flashdisk Cerdas dan Pencarian Kebenaran Digital",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.088444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-alun-alun.md",
+      "title": "Alun-Alun Portabel dan Revolusi Piknik Nasional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.088444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-alur-cerita.md",
+      "title": "Petualangan Portabel dan Kopi yang Bersemangat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.088444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-anggota-DPR.md",
+      "title": "Komisi Portabel untuk Segala Cuaca",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.089832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-angin-ribut.md",
+      "title": "Angin Ribut di Saku Jaket",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.089832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-angin.md",
+      "title": "Angin dalam Saku dan Kehebohan di Kota Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.089832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-anjing-laut.md",
+      "title": "Anjing Laut Portabel dan Revolusi Teknologi yang Tidak Dibutuhkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.091100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-arsip-digital.md",
+      "title": "Revolusi Arsip Digital Portable dan Kekacauan yang Tidak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.091653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Terlalu Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.091653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-asam-cuka.md",
+      "title": "Bisnis Revolusioner Botol Cuka Portabel dan Misteri Tetesan Ajaib",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.092756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-asuransi-yang-tidak-umum.md",
+      "title": "Revolusi Tas Asuransi: Solusi Absurd untuk Masalah yang Tidak Pernah Dipikirkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.092756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-audisi-superhero.md",
+      "title": "Superhero Dalam Kotak Sepatu",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.092756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-awan-mendung.md",
+      "title": "Awan Mendung Portabel dan Kegagalan Revolusioner",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.094104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ayam-goreng.md",
+      "title": "Ayam Goreng Portabel dan Revolusi Makan di Jalanan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.094520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-badai-salju.md",
+      "title": "Penemuan Salju Instan dan Masalah yang Mengikutinya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.094520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bajak-laut.md",
+      "title": "Bajak Laut Portabel dalam Dunia Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.095522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-baju-baru.md",
+      "title": "Baju Portabel dan Masalah Kantong Rahasia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.095522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-baju-bekas.md",
+      "title": "Inovasi Fashion yang Mengubah Dunia (Atau Setidaknya Mengubah Kebiasaan Cuci Baju)",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.096332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-baju-hazmat.md",
+      "title": "Misi Rahasia dalam Setelan Anti Kiamat Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.096332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bakso.md",
+      "title": "Inovasi Bakso Saku Nan Brilian",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.097335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-balsem-gosok.md",
+      "title": "Rahasia di Balik Balsem Gosok Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.097335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-banjir.md",
+      "title": "Banjir Portabel dan Masalah Logistik Kota Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.097335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Versi Portabel dari Barang Paling Tidak Berguna yang Pernah Ada",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.098636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-barang-retro.md",
+      "title": "Revolusi Portabel Mesin Tik di Era Digital",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.098636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-barang-teraneh-yang-dijual-online.md",
+      "title": "Sebuah Penemuan Portabel yang Mengubah Dunia (Atau Setidaknya, Mengubah Cara Kita Melihat Dunia)",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.098636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bayangan.md",
+      "title": "Bayangan Portabel dan Revolusi Mode Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.099945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bedak-talkum.md",
+      "title": "Bedak Talkum Portabel dan Revolusi Kepraktisan yang Absurd",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.099945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bekal-makanan.md",
+      "title": "Revolusi Tas Kotak-Kotak Bekal Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.100947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bekal-piknik.md",
+      "title": "Piknik Tanpa Piknik: Revolusi Makan di Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.100947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-belalang.md",
+      "title": "Belalang Lipat Portabel dan Teori Konspirasi Paling Cekikikan di Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.100947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-belanja-bulanan.md",
+      "title": "Belanja Bulanan dalam Tas Ransel Ajaib (Tapi Tidak Ajaib)",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.102288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-benda-luar-angkasa-supermassive.md",
+      "title": "Komplikasi Praktis Membawa Lubang Hitam ke Kantor",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.102288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-berenang.md",
+      "title": "Kolam Renang Portabel dan Drama di Pusat Perbelanjaan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.102288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-berita-dunia.md",
+      "title": "Mesin Pengingat Global Portabel dan Masalahnya yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.103564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-berjalan-mundur.md",
+      "title": "Revolusi Berjalan Mundur Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.103564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-berkedip.md",
+      "title": "Penemuan Ajaib yang Tak Berkedip",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.104565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-berkemah.md",
+      "title": "Berkemah Praktis Tanpa Kemah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.104565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-berkeringat.md",
+      "title": "Penemuan yang Membuat Kehidupan Lebih Berkeringat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.105506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-berlari.md",
+      "title": "Lari Portabel dan Revolusi Alas Kaki Pintar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.105506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bernyanyi.md",
+      "title": "Sebuah Perangkat Bernama Kantong Nada",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.106508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bersih-bersih-mingguan.md",
+      "title": "Revolusi Pembersihan Portabel dan Masalah dengan Kekacauan yang Sangat Licik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.106508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bersin.md",
+      "title": "Bersin Portabel dan Kerumitan Menciptakan Inovasi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.106508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-beruang.md",
+      "title": "Inovasi Beruang Portabel yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.108007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bicara-cepat.md",
+      "title": "Revolusi Komunikasi Cepat di Dunia yang Terlalu Sibuk",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.108007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bintang-jatuh.md",
+      "title": "Bintang di Saku Celana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.108007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bintang-laut.md",
+      "title": "Revolusi Bintang Laut Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.109296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-biografi.md",
+      "title": "Biografi Lipat untuk Kehidupan yang Padat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.109296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bioluminescence.md",
+      "title": "Lampu Cahaya Cemerlang yang Hampir Membutakan Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.110298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-biskuit.md",
+      "title": "Konspirasi Biskuit Portabel dan Insinyur Kacau",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.110298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bisnis-kripto-abal-abal.md",
+      "title": "Dompet Kripto Portabel yang Menyimpan Penyesalan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.110298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bola-plastik.md",
+      "title": "Bola Plastik Portabel dan Revolusi Olahraga Kantoran",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.111600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bonus-pembelian.md",
+      "title": "Bonus Portabel dan Petualangan di Toko Peralatan Dapur",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.111600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-buah-ara.md",
+      "title": "Inovasi Buah Ara Portabel dan Misteri yang Mengikutinya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.112602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-buah-labu.md",
+      "title": "Strategi Pemasaran Buah Labu Portabel yang Menjadi Bencana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.112952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-buah-segar.md",
+      "title": "Perjalanan Buah Portabel dan Rahasia Di Baliknya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.112952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-budaya-amerika-americana.md",
+      "title": "Lelang Misterius Mesin Hotdog Portabel di Kota Kembung",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.113954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-budaya-jepang.md",
+      "title": "Fenomena Nasi Kotak Samurai Internasional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.114523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-budaya-mesir-kuno.md",
+      "title": "Piramida Portabel dan Misteri Manajer Hotel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.115266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-budaya-mesopotamia-kuno.md",
+      "title": "Penemuan Revolusioner untuk Pecinta Sejarah yang Malas Bergerak",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.115266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-budaya-viking.md",
+      "title": "Petualangan Klub Viking Portabel di Tengah Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.116269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Portabel dan Petualangan di Pasar Malam",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.116269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-bulan-purnama.md",
+      "title": "Koper Bulan Purnama dan Teori Cahaya Konyol",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.116269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-burung-bangau.md",
+      "title": "Burung Bangau Portabel dan Masalah Logistik di Kota Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.117689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-burung-merak.md",
+      "title": "Merak Portabel dan Kejayaan yang Tak Sengaja",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.117689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-burung-merpati-pos.md",
+      "title": "Revolusi Komunikasi Portabel: Merpati Pos 2.0",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.117689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-burung-pemakan-bangkai.md",
+      "title": "Revolusi Gaya Hidup dengan Burung Pemakan Bangkai Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.118978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-burung-unta.md",
+      "title": "Inovasi Burung Unta Portabel dan Kekacauan di Balik Ide Brilian",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.118978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-cabai.md",
+      "title": "Revolusi Cabai Portabel dan Paranoia Pedas",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.119980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-catatan-kecil.md",
+      "title": "Catatan Kecil dan Konspirasi Post-It",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.119980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-cegukan.md",
+      "title": "Teknologi Portabel yang Mengubah Cegukan Menjadi Ladang Bisnis",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.119980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-cerita-The-Lord-of-the-Rings.md",
+      "title": "Cincin Portabel dan Kebijakan Pengembalian Barang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.121246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-cerita-pendek.md",
+      "title": "Petualangan Jurnal Lipat Lipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.121246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-cerobong-asap.md",
+      "title": "Cerobong Asap Portabel dan Revolusi Barbeku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.122258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-daging-sapi-wagyu-termahal.md",
+      "title": "Inovasi Daging Mewah yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.122935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-danau.md",
+      "title": "Danau Portabel dan Konspirasi Klub Pecinta Taman",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-danau.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.122935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-daur-ulang.md",
+      "title": "Botol Ajaib dan Misteri Daur Ulang Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.123956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-desain-font.md",
+      "title": "Petualangan Tipografi Portabel dan Komplotan Misterius di Balik Huruf G",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.123956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-desain-logo.md",
+      "title": "Desain Logo Portabel dan Revolusi Aplikasi Kantong",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.123956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-dinding-tembok.md",
+      "title": "Dinding Portabel dan Revolusi di Dunia Real Estate",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.124965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-donasisumbangan.md",
+      "title": "Revolusi Saku Amal dan Petualangan Celana Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.124965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-dosen-filsafat.md",
+      "title": "Peluncuran Dosen Filsafat Portabel di Dunia Nyata",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.125973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-drama-berseri.md",
+      "title": "Paket Drama Portabel dan Misteri Perangkat Lunak",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.125973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-drama-sekolah.md",
+      "title": "Drama Sekolah di Kotak Makan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.126981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-drum-alat-musik.md",
+      "title": "Drum Praktis untuk Pecinta Ritme Jalanan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.126981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ekonomi-global.md",
+      "title": "Revolusi Ekonomi Dalam Sebuah Tas",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.127995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ensiklopedia.md",
+      "title": "Ensiklopedia Portabel dan Tragedi Tidak Terduga di Desa Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.127995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-es-krim.md",
+      "title": "Es Krim Portabel dan Ironi Kehidupan Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.129004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-es-teh.md",
+      "title": "Revolusi Teh Portabel dan Kehebohan di Toko Tepi Jalan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.129004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-etalase-toko.md",
+      "title": "Revolusi Etalase Portabel dan Misteri Sepatu yang Tak Terjual",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.129004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-fairytaledongeng.md",
+      "title": "Dongeng Portabel dan Perusahaan Startup yang Nyaris Bangkrut",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.130013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-fans-club.md",
+      "title": "Klub Penggemar Portabel dan Keajaiban Koper Beroda Kuning",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.130013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Portabel dan Kekacauan di Konferensi Air Internasional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.131023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-film-berbiaya-murah.md",
+      "title": "Bioskop Saku dan Konspirasi Kursi Lipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.131023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-film-kartun.md",
+      "title": "Kartun Saku dan Revolusi Hiburan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.132054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-firaun-mesir.md",
+      "title": "Firaun Saku dan Masalah Transportasi Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.132054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-fosil.md",
+      "title": "Misteri Fosil yang Bisa Dikemas",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.133064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-funitur-jenis-baru.md",
+      "title": "Kursi Lipat Quantum dan Konspirasi Kafe",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.133064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-galaksi-bintang.md",
+      "title": "Galaksi Mini di Saku Celana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.133064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-game-komputer.md",
+      "title": "Revolusi Game Portabel dan Misteri Kursi Kantor yang Hilang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.134072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gang-kecil.md",
+      "title": "Gang Portabel dan Revolusi Logika Semesta",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.134072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-garam-himalaya.md",
+      "title": "Petualangan Kecil Sang Penghancur Garam Himalaya Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.135079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gas-mulia.md",
+      "title": "Gas Mulia dalam Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.135079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gaun-malam.md",
+      "title": "Gaun Malam Portabel dan Misteri Konferensi Keju",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.136092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gaya-hidup-alternatif.md",
+      "title": "Paket Hidup Alternatif Portabel, Solusi Gaya Hidup untuk Orang Sibuk",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.136092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gaya-potongan-rambut.md",
+      "title": "Revolusi Rambut Portabel yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.137101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gedung-bertingkat.md",
+      "title": "Lift Pribadi dan Gedung yang Bisa Dilipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.137101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gelembung-sabun.md",
+      "title": "Revolusi Gelembung Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.138137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-geografi.md",
+      "title": "Geografi Portabel dan Kompetisi Peta Lipat Cepat Nasional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.138137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gerakan-lambat.md",
+      "title": "Panduan Revolusioner Gerakan Lambat Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.139144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gerhana-bulan.md",
+      "title": "Perusahaan Gerhana Bulan Portabel dan Kekacauan di Baliknya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.139144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gerimis.md",
+      "title": "Hujan Mini Dalam Genggaman",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.140156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gitar.md",
+      "title": "Gitar Portabel dan Revolusi Akustik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.140156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-golf-atau-olahraga-mahal-lain.md",
+      "title": "Ketika Golf Portabel Menjadi Tren Baru",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.141170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gosip-selebriti.md",
+      "title": "Gosip Selebriti Portabel dan Revolusi Teknologi yang Tidak Diminta",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.141170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-gunung-berapi.md",
+      "title": "Gunung Berapi Mini di Tas Tangan Laila",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.141170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-halilintar.md",
+      "title": "Penemuan Halilintar Portabel dan Masalah Logistiknya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.142179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-halte-bus.md",
+      "title": "Halte Bus Portabel dan Paradigma Pejalan Kaki Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.142179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-hantu.md",
+      "title": "Peluncuran Startup Unik: Hantu Portabel untuk Semua Kebutuhan Anda",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.143188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-harapan.md",
+      "title": "Harapan Portabel Seharga Tiga Puluh Ribu Rupiah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.143188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-harmonika.md",
+      "title": "Harmonika Saku dan Konspirasi Terselubung",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.144198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-harta-karun.md",
+      "title": "Petualangan Tas Emas yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.144198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-helm.md",
+      "title": "Helm Portabel dan Revolusi Gaya Hidup yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.145209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-hewan-purba.md",
+      "title": "Dinosaurus Lipat dan Drama Antar Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.145209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-hujan-es.md",
+      "title": "Hujan Es Portabel dan Misi Konyol Sang Penjual Iklim",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.146235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-hukum-fisika.md",
+      "title": "Pengacara Hukum Fisika Keliling",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.146235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Huruf Portabel dan Nasib Seorang Tukang Cat Papan Nama",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.146235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-hutan-lebat.md",
+      "title": "Hutan Kecil dalam Tas Selempang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.147243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-hutan-yang-lebat.md",
+      "title": "Hutan Lipat Empat Puluh Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.147243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ikan-asin.md",
+      "title": "Inovasi Ikan Asin Portabel dan Protes dari Tukang Jemur Tradisional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.148251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ikan-hias.md",
+      "title": "Revolusi Akuarium Saku dan Kegagalan yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.148251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ikan-hiu.md",
+      "title": "Penemuan Revolusioner: Hiu Portabel yang Tidak Menggigit Dompet",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.149263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ikan-mas.md",
+      "title": "Revolusi Akuarium Saku dan Kegilaan di Baliknya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.149263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-isi-dompet.md",
+      "title": "Petualangan Revolusi Dompet Pintar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.150272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-isi-kulkas.md",
+      "title": "Misteri Kulkas Portabel dan Kematian Yogurt Stroberi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.150272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-isyarat-tangan.md",
+      "title": "Tangan Portabel untuk Hari yang Sibuk",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.151281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-iuran-warga.md",
+      "title": "Pajak Saku dan Dilema Tukang Tambal Ban",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.151281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-jalan-buntu.md",
+      "title": "Jalan Buntu Portabel dan Klub Diskusi yang Lupa Tujuan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.151281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-jasa-pencucian.md",
+      "title": "Jasa Cuci Kilat Portabel Si Pak Tulus",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.152290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-jejak-kaki.md",
+      "title": "Penemuan Heboh: Jejak Kaki Portabel dan Masalah Peradaban Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.152290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-joged-dangdut.md",
+      "title": "Joged Dangdut Portabel dan Permadani Kesalahpahaman",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.153324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-junk-food.md",
+      "title": "Revolusi Junk Food Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.153324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kabut-tebal.md",
+      "title": "Kabut Pribadi Konsep Baru untuk Hidup Tak Lagi Transparan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.154335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca yang Selalu Menghilang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.154335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kacamata.md",
+      "title": "Kacamata Portabel dan Revolusi Pandangan Hidup",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.155344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kaligrafi.md",
+      "title": "Kaligrafi Portabel dan Kebangkitan Revolusi Tinta",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.155344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kamus.md",
+      "title": "Kamus Portabel dan Masalah yang Tak Pernah Terjemahkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.156354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kantin-sekolah.md",
+      "title": "Kantin Sekolah Portabel yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.156354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kantong-baju.md",
+      "title": "Kantong Portable dan Revolusi Kebutuhan Absurditas",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.157369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kapal-karam.md",
+      "title": "Misteri Kapal Karam Portabel di Tengah Taman Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.157369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kapal-pesiar.md",
+      "title": "Kapal Pesiar Portabel dan Kegilaan di Kolam Renang Umum",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.157369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kapal-selam.md",
+      "title": "Kapal Selam di Dalam Ransel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.158377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kapsul-obat.md",
+      "title": "Pil Dingin yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.158377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-karakter-NPC.md",
+      "title": "Manual Sederhana Memahami NPC Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.159386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kaset-pita.md",
+      "title": "Revolusi Pita Portabel dan Kegemparan di Desa Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.159386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-keadaan-distopia.md",
+      "title": "Dunia Miniatur Kiamat yang Bisa Dikantongi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.160394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-keadaan-utopia.md",
+      "title": "Utopia Portabel dan Pemandu Wisata Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.160394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kebahagiaan.md",
+      "title": "Kebahagiaan Dalam Botol dan Kekacauan yang Mengikutinya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.161426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Pajak Baru yang Bisa Dilipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.161426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kebingungan.md",
+      "title": "Alat Kebingungan Portabel dan Misteri di Toko Serba Ada",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.162435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kebosanan.md",
+      "title": "Kebosanan Portabel dan Revolusi Hening yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.162435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kebun-sayur.md",
+      "title": "Kebun Sayur Portabel dan Misteri Koper Hijau",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.162435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kecambah.md",
+      "title": "Kecambah Portabel dan Revolusi Salad Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.163445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kedinginan.md",
+      "title": "Kedinginan Portabel dan Petualangan Pasmina Ajaib",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.163445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kegalauan.md",
+      "title": "Rahasia Gelap Tas Selempang Anti-Galau",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.164454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kegiatan-merambah-pantai.md",
+      "title": "Ketika Pantai Bisa Dikemas dalam Tas Jinjing",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.164454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kehabisan-persediaan.md",
+      "title": "Panduan Portabel untuk Kehabisan Segalanya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.165468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kehausan.md",
+      "title": "Penemuan Revolusioner: Botol Haus Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.165468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kehidupan-santai.md",
+      "title": "Kehidupan Santai dalam Kotak Ajaib (Bukan Ajaib Beneran, Tapi Hampir Mirip)",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.166477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kekenyangan.md",
+      "title": "Revolusi Kekenyangan Portabel dan Kacamata Anti-Nasi Goreng",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.166477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kelaparan.md",
+      "title": "Kelaparan Portabel dan Ransel Revolusioner",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.167485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kelelawar.md",
+      "title": "Kelelawar Saku dan Misteri di Lapangan Golf",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.167485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang Portabel dan Kejadian di Pasar Ikan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.167485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kepanasan.md",
+      "title": "Pemanas Portabel dan Skandal di Balik Teknologinya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.168566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kepiting.md",
+      "title": "Revolusi Kepiting Lipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.168566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Kerang Portabel: Solusi Masalah yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.169579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-keripik.md",
+      "title": "Revolusi Keripik Lipat: Sebuah Petualangan Kuliner",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.169579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kertas-kosong.md",
+      "title": "Rahasia Revolusi Portabel Kertas Kosong",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.170592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kerupuk.md",
+      "title": "Revolusi Kerupuk Lipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.170592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kesepian.md",
+      "title": "Startup Kesepian Portabel dan Misteri di Kafe Pojok",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.171650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kisah-petualangan.md",
+      "title": "Petualangan Tas Punggung yang Tidak Pernah Diinginkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.171650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kliping-berita.md",
+      "title": "Kliping Berita Portabel dan Kehebohan di Balik Lipatan Kertas Ajaib",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.172652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-koboi.md",
+      "title": "Koboi Saku dan Revolusi Peternakan Kopi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.172652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-koleksi-perangko.md",
+      "title": "Koleksi Perangko Portabel dan Masalah Sepatu Terlalu Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.172652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kombinasi-warna.md",
+      "title": "Petualangan Spektakuler Palet Ajaib Yang Tersesat di Kantong",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.173994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-komputer-kuantum.md",
+      "title": "Keajaiban Komputer Kuantum Portabel dan Sandwich Tuna yang Terlalu Kompleks",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.173994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kopi-instan.md",
+      "title": "Kopi Instan Portabel dan Konspirasi Kantong Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.174951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kosmetik.md",
+      "title": "Lipstik Dalam Saku Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.174951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah yang Bisa Dikemas",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.175952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kriteria-barang-mewah.md",
+      "title": "Koper Mewah Berstandar Aristokrat dan Akibatnya yang Fatal",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.175952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kuda-terbang.md",
+      "title": "Kuda Lipat yang Melompat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.176871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kuliner-ekstrim.md",
+      "title": "Festival Makanan Ekstrem Portabel dan Insiden Keju Vulkanik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.176871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kunang-kunang.md",
+      "title": "Kunang-Kunang Portabel dan Dilema Cahaya Abadi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.176871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kura-kura.md",
+      "title": "Rahasia Kura-Kura Portabel dan Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.177998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-kursi-yg-nyaman.md",
+      "title": "Revolusi Kursi Portabel dan Misteri yang Terselip di Dalamnya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.177998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lagu-pengantar-tidur.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Portabel Terbaik Sedunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.179165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lampu-hemat-energi.md",
+      "title": "Inovasi Lampu Hemat Energi yang Menyulut Perang Dingin Antar Tetangga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.179165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lapangan-kosong.md",
+      "title": "Lapangan Kosong Portabel dan Kegilaan Turnamen Catur",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.180168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-laut-dalam.md",
+      "title": "Laut Dalam Portabel dan Kejadian yang Tidak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.180514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lelucon.md",
+      "title": "Sebuah Teknologi yang Mengocok Perut",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.180514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lemari-besi.md",
+      "title": "Lemari Besi Berjalan yang Dibenci Semua Orang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.181516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-libur-panjang.md",
+      "title": "Liburan Panjang dalam Kompakti-Case",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.181516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah untuk Dibawa Jalan-Jalan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.181516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lukisan-abstrak.md",
+      "title": "Perusahaan Lukisan Abstrak Portabel yang Membuat Semua Orang Bingung",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.182892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lukisan-gua.md",
+      "title": "Lukisan Gua Portabel yang Mengubah Pandangan Dunia Seni",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.182892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lumba-lumba.md",
+      "title": "Lumba-Lumba Lipat dan Revolusi Akuarium Mini",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.183894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-lupa.md",
+      "title": "Lupa Portabel dan Mesin yang Bertanggung Jawab",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.184277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-makan.md",
+      "title": "Revolusi Bento Saku yang Tidak Pernah Terlihat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.184277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-makanan-fermentasi.md",
+      "title": "Revolusi Makanan Fermentasi Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.185279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mandi.md",
+      "title": "Inovasi Mandi Portabel dan Revolusi Kesejahteraan Pribadi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.185279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-manusia-masa-depan.md",
+      "title": "Manusia Portabel dan Kebingungan di Masa Depan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.186067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-manusia-purba.md",
+      "title": "Manusia Purba Portabel Inovasi yang Mengubah Kenyamanan Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.186067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-marketing.md",
+      "title": "Strategi Pemasaran Portabel dan Nasib Kehidupan di Dalamnya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.187069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-martabak.md",
+      "title": "Martabak dan Revolusi Kantong Celana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.187069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mata-uang-kuno.md",
+      "title": "Dompet Koin Ajaib yang Bukan Ajaib",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.187069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-matahari-terbenam.md",
+      "title": "Matahari Terbenam Dalam Kotak Makan Siang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.188739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-matahari-terbit.md",
+      "title": "Matahari Terbit Portabel dan Kegilaan di Pasar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.188739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-matematika.md",
+      "title": "Algebra di Saku: Revolusi Matematika Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.189741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-memasak.md",
+      "title": "Penggorengan Lipat dan Revolusi Kuliner",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.190357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-membaca-terbalik.md",
+      "title": "Aplikasi Revolusi Bacaan yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.190357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-membaca.md",
+      "title": "Revolusi Membaca Berjalan di Atas Dua Kaki",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.191360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mengantuk.md",
+      "title": "Perjalanan Mengantuk yang Bisa Dikantongi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.191360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mengetik.md",
+      "title": "Revolusi Portable Mesin Ketik dan Kehebohan di Koperasi Karyawan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.191360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-menguap-ngantuk.md",
+      "title": "Menguap Portabel dan Revolusi Kantuk di Era Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.192716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mental-baja.md",
+      "title": "Rahasia Toples Baja Anti Drama",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.192716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mikroskop.md",
+      "title": "Mikroskop Portabel dan Misteri di Kantin Sekolah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.192716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mimpi-buruk.md",
+      "title": "Mimpi Buruk Portabel 3000",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.194029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mimpi.md",
+      "title": "Mimpi Dalam Kantong Plastik Bersegel Rapat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.194029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-miniatur-hewan-plastik.md",
+      "title": "Kehebohan di Kompetisi Kolektor Miniatur",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.195031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-minuman-non-alkohol.md",
+      "title": "Revolusi Minuman Portabel yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.195031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-minuman-soda.md",
+      "title": "Revolusi Gelembung Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.195031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-minyak-angin.md",
+      "title": "Minyak Angin Portabel dan Revolusi Dunia yang Tak Sengaja",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.196341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Portabel dan Misteri Klub Teknologi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.196341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-msg-monosodium-glutamat.md",
+      "title": "Revolusi Rasa dalam Bentuk Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.197343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-mumi-mesir.md",
+      "title": "Petualangan Tas Mumi Mesir yang Tragis dan Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.197343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-musik-instrumental.md",
+      "title": "Inovasi Portabel yang Mengubah Dunia Musik dan Toko Kain",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.197343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-musim-gugur.md",
+      "title": "Musim Gugur Portabel dan Sepatu Bot yang Menyesal",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.198745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-nada-musik.md",
+      "title": "Revolusi Nada Portabel yang Hampir Mengguncang Dunia (Tapi Tidak)",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.198745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-nafsu-makan.md",
+      "title": "Nafsu Makan Portabel dan Revolusi Kuliner Skala Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.199739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-nasi.md",
+      "title": "Nasi Portabel dan Revolusi di Dunia Kantong Plastik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.199739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno Saku dan Klub Petualang Tersesat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.200742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-nelayan.md",
+      "title": "Nelayan Portabel dan Revolusi di Tepi Danau",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.200742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-nostalgia.md",
+      "title": "Mesin Kenangan Portabel dan Klub Rahasia Pengingat Masa Lalu",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.200742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-novel-klasik.md",
+      "title": "Revolusi Saku Sastra",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.202043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-obat-batuk-sirup.md",
+      "title": "Inovasi Sirup Batuk Portabel dan Kekacauan di Balik Layar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.202043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-obat-nyamuk.md",
+      "title": "Revolusi Nyamuk dan Kebangkitan Alat Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.203045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-olahraga-tinju.md",
+      "title": "Tinju Portabel dan Revolusi di Sebuah Stasiun Kereta",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.203451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-otak-yang-cerdas.md",
+      "title": "Otak Portabel dan Kesalahpahaman yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.203451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Portabel Kura-Kura Jet",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.204453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-papan-reklame.md",
+      "title": "Papan Reklame Portabel dan Kejayaan Sandwich Tuna",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.204453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-paracetamol.md",
+      "title": "Pil Paracetamol Kotak yang Membuat Dunia Terpana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.204453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pasar-tradisional.md",
+      "title": "Pasar Lipat Serbaguna dan Masalah dengan Lemari Es",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.205781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pedang-mainan.md",
+      "title": "Pedang Mainan Lipat dan Misteri Klub Sabtu",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.205781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pejalan-kaki.md",
+      "title": "Revolusi Portabel dalam Dunia Kepejalan-kakian",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.205781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pelangi-sore.md",
+      "title": "Pelangi Portabel dan Masalah Kantong yang Terlalu Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.206784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pembaca-berita.md",
+      "title": "Perjuangan Membaca Berita di Era Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.206784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-penemuan-bersejarah.md",
+      "title": "Mesin Waktu Portabel dan Kartu Diskon Restoran",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.208119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pengetahuan-trivia.md",
+      "title": "Misteri Trivia Portabel dan Revolusi di Warung Tegal",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.208119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-penggemukan-ternak.md",
+      "title": "Revolusi Ternak Portabel dan Kehancuran Trotoar Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.209010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-penghuni-apartemen.md",
+      "title": "Apartemen Portabel dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.209010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-penghuni-gua.md",
+      "title": "Gua Portabel dan Dilema Manusia Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.210011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-penjual-kaki-lima.md",
+      "title": "Pedagang Portabel dan Rahasia Nasi Goreng Lintas Wilayah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.210011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-penyakit-karangan.md",
+      "title": "Panduan Praktis Menggunakan Penyakit Portabel untuk Keuntungan Sosial Maksimal",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.210011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-penyu.md",
+      "title": "Penyu Portabel dan Revolusi Teknologi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.211315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perang-makanan.md",
+      "title": "Perang Makanan Portabel dan Revolusi Snackonomik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.211315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru yang Dapat Dilipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.212257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perbaikan-jalan.md",
+      "title": "Revolusi Lubang Jalan Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.212847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perbaikan-rumah.md",
+      "title": "Perbaikan Rumah Portabel dan Malapetaka Senin Pagi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.212847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Pintas Portabel dan Kekacauan yang Sistematis",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.212847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perikanan.md",
+      "title": "Perikanan Portabel dan Revolusi Ember Ajaib",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.214260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perisa-makanan-buatan.md",
+      "title": "Sensasi dalam Genggaman",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.214260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perjalaman-antariksa.md",
+      "title": "Paten Baru Tas Antariksa dan Masalahnya yang Tidak Pernah Anda Pikirkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.214260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perjalanan-darat.md",
+      "title": "Mobilitas Penuh di Atas Karpet: Revolusi Perjalanan Darat Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.215747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perjalanan-laut.md",
+      "title": "Ketika Perjalanan Laut Menjadi Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.215747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-perjalanan-udara.md",
+      "title": "Kursi Lipat Terbang dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.216566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-permainan-kartu.md",
+      "title": "Kartu Portabel dan Misteri Sekte Klub 7 Kartu",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.216566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-permainan-sulap.md",
+      "title": "Perangkat Sulap Portabel dan Dilema di Toko Kelontong",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.217568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-permainan-ular-tangga.md",
+      "title": "Ular Tangga Portabel dan Kekacauan di Perpustakaan Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.217568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-permen-coklat.md",
+      "title": "Misteri Kemasan Coklat yang Menghilang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.218477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru dan Penemunya yang Lupa Tujuan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.218477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Mobile Antar Kementerian",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.218477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-persilangan-hewan-antar-spesies.md",
+      "title": "Penemuan Revolusioner yang Mengubah Taman Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.219752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tanaman Portabel yang Mengubah Dunia (dan Juga Tata Letak Kantor)",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.220304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pesawat-antik.md",
+      "title": "Pesawat Antik yang Bisa Dilipat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.220304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pesta-tidak-jelas.md",
+      "title": "Pesta Portabel dan Kacamata Konyol",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.221306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-peta-dunia.md",
+      "title": "Peta Dunia Portabel dan Misteri Kafe Tepi Jalan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.221306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-petir-menyambar.md",
+      "title": "Petir Portabel dan Masalah Sederhana yang Menjadi Rumit",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.222228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-piano.md",
+      "title": "Piano Portabel dan Misteri Kopi yang Hilang",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-piano.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.222228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pikiran.md",
+      "title": "Pikiran Portabel dan Pasar Loak Minggu Pagi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.223230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pintu-gerbang.md",
+      "title": "Ketika Pintu Gerbang Menjadi Masalah Pribadi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.223230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-piring-terbang.md",
+      "title": "Piring Terbang Portabel dan Kehidupan yang Tak Terduga di Parkiran Supermarket",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.223230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pisau.md",
+      "title": "Pisau Portabel dan Kontroversi di Balai Kota",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.224586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pistol-air.md",
+      "title": "Revolusi Pistol Air Portabel dan Drama di Balik Layar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.224586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pizza.md",
+      "title": "Pizza Saku dan Revolusi Logistik Makanan Cepat Saji",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.225588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pohon-tertinggi.md",
+      "title": "Pohon Portabel Dan Misteri Tinggi Yang Membingungkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.225955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-politik-nasional.md",
+      "title": "Portabel Politik dan Krisis Kopi Nasional",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.225955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pomade.md",
+      "title": "Pomade Portabel dan Misteri Rambut Tak Terkalahkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.226957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-poster-pengumuman.md",
+      "title": "Poster Pengumuman Portabel dan Kejayaan Teknologi yang Salah Arah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.226957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-printer-makanan-3D.md",
+      "title": "Printer Makanan Mini dan Revolusi Kantong Celana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.226957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-procrastination.md",
+      "title": "Koper Saku Penunda Waktu",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.228276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-protein-shake.md",
+      "title": "Protein Shake Portabel yang Terlalu Berpengaruh",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.228276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-pupuk-kandang.md",
+      "title": "Penemuan Revolusioner: Kotoran di Dalam Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.229279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-putri-duyung.md",
+      "title": "Merakit Putri Duyung Portabel untuk Generasi Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.229279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rakit.md",
+      "title": "Rakit Portabel dan Kegagalan Desain yang Brilian",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.229279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Portabel dan Kekacauan yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.230639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rambut-palsu.md",
+      "title": "Rambut Palsu Portabel dan Dilema di Peron 7",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.230639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ramuan-minuman.md",
+      "title": "Ramuan Portabel Yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.230639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ransum-makanan.md",
+      "title": "Revolusi Bento Kosmik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.232062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rasa-malas.md",
+      "title": "Revolusi Ponsel Malas: Ketika Rasa Malas Menjadi Produk Digital",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.232062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rasa-penasaran.md",
+      "title": "Misteri Kecil dalam Kotak Besar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.233136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rasi-bintang.md",
+      "title": "Bintang di Saku Jaket",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.233136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rawa-yang-seram.md",
+      "title": "Rawa Portabel untuk Semua Kebutuhan Mistik Anda",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.233136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rejeki-nomplok.md",
+      "title": "Keajaiban di Dalam Tas Plastik",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.234560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-reklamasi-pantai.md",
+      "title": "Inovasi Portabel yang Mengguncang Pasir",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.234560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rempah-rempah.md",
+      "title": "Saku Rahasia Bumbu Instan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.235484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rental-kendaraan-aneh.md",
+      "title": "Revolusi Portabel: Toko Rental Kendaraan Aneh Keliling",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.235484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-resep-nenek.md",
+      "title": "Rahasia Sup Nenek dalam Bentuk Kantong Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.236486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-restoran.md",
+      "title": "Restoran Lipat Tiga Lapis dan Masalah Pelanggan yang Terlalu Percaya Diri",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.236486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ribuan-akun-gmail.md",
+      "title": "Kisah Misterius Kotak Hitam dan Ribuan Gmail Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.237390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-robot.md",
+      "title": "Robot Portabel dan Krisis Ukuran Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.237390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rumah-kosong.md",
+      "title": "Rumah Kosong yang Bisa Dibawa Kemana Saja",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.237390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-rusa.md",
+      "title": "Rusa Portabel dan Logika di Balik Antena WiFi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.238564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sambal-pedas.md",
+      "title": "Sambal Di Mana Saja, Kapan Saja",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.239231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja Portabel dan Masalah Birokrasi yang Tidak Ada Habisnya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.239231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sarung-tangan.md",
+      "title": "Sarungevo 3000 dan Masalah Global yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.240233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-science-fiction.md",
+      "title": "Revolusi Fiksi Ilmiah Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.240233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sejarah.md",
+      "title": "Sejarah Portabel: Panduan Praktis untuk Kekacauan di Tas Anda",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.241055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dalam Ransel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.241055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-selfie.md",
+      "title": "Kamera Dalam Kantong Celana",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.242057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-semak-belukar.md",
+      "title": "Semak Belukar Portabel dan Keajaiban Manusia Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.242057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-semboyan-perusahaan.md",
+      "title": "Semboyan Portable yang Mengubah Dunia Kantoran",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.242057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-senapan-mainan.md",
+      "title": "Senjata Miniatur untuk Menghalau Kucing Tetangga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.243475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-seniman-jalanan.md",
+      "title": "Pertunjukan Jalanan Portabel dan Misteri Tas Ajaib",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.243475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi Yang Bisa Dilipat dan Keajaiban di Ruang Rapat",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.244478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sepatu-roda.md",
+      "title": "Sepatu Roda Portabel dan Dilema Filosofis di Trotoar Berdesak",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.244901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sepeda-onthel.md",
+      "title": "Revolusi Sepeda Onthel Portabel dan Petualangan Pak Suparman",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.244901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-serangan-hama.md",
+      "title": "Panduan Penyintas dan Masalah Serius Serangan Hama Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.245902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-serangga.md",
+      "title": "Revolusi Serangga Portabel: Solusi untuk Hidup Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.245902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-siaran-radio.md",
+      "title": "Radio Saku dan Misteri Suara yang Tidak Pernah Padam",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.245902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sinar-laser.md",
+      "title": "Laser Portabel dan Dilema Tukang Ledeng",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.247283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-singkongubi.md",
+      "title": "Revolusi Singkong Portabel di Tengah Kekacauan Supermarket",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.247283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sinyal-asap.md",
+      "title": "Asap Instan dan Revolusi Komunikasi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.247283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sirkus.md",
+      "title": "Sirkus dalam Koper dan Misteri Penerjemah Simpanse",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.248606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sistem-operasi-DOS.md",
+      "title": "Revolusi Disket Besar Berbentuk Sandwich",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.248606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sketsa-wajah.md",
+      "title": "Sketsa Wajah Portabel dan Misteri di Balik Kebun Teh",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.249608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-skripsi-mahasiswa.md",
+      "title": "Skripsi Portabel dan Perjalanan Menuju Gelar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.249608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-soto-jenis-baru.md",
+      "title": "Strategi Soto Portabel dan Kejadian Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.250444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sound-effects.md",
+      "title": "Sebuah Alat yang Mengubah Bunyi Jadi Masalah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.250444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-spidol-warna.md",
+      "title": "Revolusi Spidol Portabel dan Nasib Supermarket",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.251446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-studi-tur-murid-murid-SD.md",
+      "title": "Tur Mini Maksimal",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.251446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-suara-atau-jejak-hewan.md",
+      "title": "Perusahaan Jejak dan Suara Portabel Terbaik di Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.251446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-suara-bising.md",
+      "title": "Penemuan Revolusioner: Mesin Bising Portabel dan Kekacauan yang Menyertainya",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.252800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-suara-jangkrik.md",
+      "title": "Jangkrik Portabel untuk Situasi Kritis",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.252800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sumber-energi.md",
+      "title": "Energi Portabel dan Revolusi Cangkir Kopi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.252800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sumpit.md",
+      "title": "Revolusi Sumpit Portabel dan Kekacauan Restoran Bebas Tangan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.254110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sungai.md",
+      "title": "Sungai Saku dan Keajaiban Kota Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.254110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-sunyi-senyap.md",
+      "title": "Ketika Sunyi Menjadi Barang Dagangan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.255112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-supermarket.md",
+      "title": "Supermarket Portabel dan Dilema Kulkas Bermoral Tinggi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.255112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-supernova-bintang.md",
+      "title": "Penemuan Spektakuler Pak Herman dan Supernova Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.255112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-surat-dalam-botol.md",
+      "title": "Botol Pintar dan Surat yang Tak Pernah Nyasar",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.256401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-surplus-panen.md",
+      "title": "Revolusi Tas Ransel Panen Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.256401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-suvenir-wisata.md",
+      "title": "Suvenir Portabel dan Konspirasi Pemandu Wisata",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.257403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar Portabel dan Misteri Aroma yang Menggoda",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.257767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tambak-ikan.md",
+      "title": "Revolusi Kolam Ikan Kemasan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.257767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora Portabel dan Dilema Makan Siang yang Nyaris Tragis",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.258769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tanaman-langka.md",
+      "title": "Revolusi Botani dalam Sebuah Tas",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.258769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Saku: Tanaman GMO Portabel dan Petaka di Stasiun Kereta",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.259588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tanda-baca-tambahan.md",
+      "title": "Kegemparan di Dunia Tanda Baca Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.259588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tanda-tangan.md",
+      "title": "Mesin Tandatangan Portabel dan Birokrasi Kopi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.260590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tarian-hujan.md",
+      "title": "Payung Dansa dan Kesalahpahaman Meteorologi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.260590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tas-belanja.md",
+      "title": "Rahasia Revolusi Tas Belanja Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.260590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tata-bahasa.md",
+      "title": "Kejadian Aneh di Konferensi Bahasa Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.261903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-teka-teki.md",
+      "title": "Rahasia Besar di Balik Teka-Teki Portable yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.261903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-telegram.md",
+      "title": "Ketika Telegram Portabel Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.262906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-telepati.md",
+      "title": "Alat Baca Pikiran yang Dapat Dikantongi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.263274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-telur-mata-sapi.md",
+      "title": "Revolusi Telur Mata Sapi Portabel dan Misteri Sarapan yang Tidak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.263274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tenaga-nuklir.md",
+      "title": "Miniatur Bencana di Saku Kecil",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.264277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-teropong.md",
+      "title": "Penemuan Teropong Portabel dan Akibatnya yang Tak Terduga",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.264277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tersandung.md",
+      "title": "Penemuan Revolusioner: Tersandung Portabel",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.264277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tidur.md",
+      "title": "Revolusi Tidur Portabel: Dari Kantong Hingga Keajaiban",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.265577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-toko-buku-loak.md",
+      "title": "Toko Buku Loak yang Selalu Ada di Tempat yang Salah",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.265577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tokoh-figuran.md",
+      "title": "Sang Figuran Portabel dan Keajaiban Tas Jinjing",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.266580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju Yang Membawa Malapetaka",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.266952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-traktiran.md",
+      "title": "Traktiran Portabel dan Revolusi Kecil di Kantin Kampus",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.266952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-traktor.md",
+      "title": "Traktor Portabel dan Skema Revolusi Pertanian di Kamar Apartemen",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.267954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-trenggiling.md",
+      "title": "Revolusi Trenggiling Portabel dan Insiden Pasar Minggu",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.267954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-tulisan-sandi.md",
+      "title": "Kode Rahasia dalam Tas Jinjing",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.268764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-turis-dari-planet-lain.md",
+      "title": "Wisatawan Antarplanet dalam Ukuran Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.268764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-udara-pegunungan.md",
+      "title": "Startup Udara Pegunungan Portabel dan Masalah yang Tidak Pernah Dibayangkan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.269767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-ukiran-tangan.md",
+      "title": "Revolusi Seni di Dalam Saku",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.269767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-vampir.md",
+      "title": "Vampir Portabel dan Masalah dengan Panduan Pengguna",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.269767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-vitamin-C.md",
+      "title": "Misteri Tablet Jeruk yang Berpendar di Malam Hari",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.271115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tentang-versi-portabel-dari-waktu.md",
+      "title": "Mesin Waktu Lipat Saku dan Kembalinya Jamuan Teh yang Terlupakan",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.271115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-warung-pojok.md",
+      "title": "Warung Pojok Portabel dan Filosofi Tusuk Gigi",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.271115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Petualangan Senter Serigala",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.272417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-wisata-alam.md",
+      "title": "Piknik Portabel dan Eksistensi Kacang Hijau",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.272417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-wisata-kota.md",
+      "title": "Wisata Kota Portabel dan Drama Tanpa Henti",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.273419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-zebra.md",
+      "title": "Zebra Lipat yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.273419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tentang-versi-portabel-dari-zombie.md",
+      "title": "Zombi Praktis untuk Kehidupan Modern",
+      "path": "chatgpt/tematik/Versi Portabel/tentang-versi-portabel-dari-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:26.273419+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1694,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1694,
+  "lastUpdated": "2025-05-09T03:30:35.700066+00:00"
+}

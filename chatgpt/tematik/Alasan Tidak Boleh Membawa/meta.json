@@ -1,0 +1,3519 @@
+{
+  "name": "Alasan Tidak Boleh Membawa",
+  "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa",
+  "files": [
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Angket-Yang-Aneh.md",
+      "title": "Dampak Serius Membawa Angket yang Aneh ke Rapat Warga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.974578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Ayam.md",
+      "title": "Petualangan Ayam dan Larangan yang Misterius",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.975404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Balon-Udara.md",
+      "title": "Larangan Membawa Balon Udara di Kota Tersibuk Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.975404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Ban-Bekas.md",
+      "title": "Ban Bekas dan Masalah Sosial di Balik Lingkaran Karet",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.975404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Bantal-Guling.md",
+      "title": "Larangan Membawa Bantal Guling di Konferensi Teknologi Paling Bergengsi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.976581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Batu-Bata.md",
+      "title": "Sebuah Petualangan yang Menantang Larangan Membawa Batu Bata",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.976581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Bawang-Putih.md",
+      "title": "Kenapa Bawang Putih Harus Dilarang di Museum Nasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.977712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Bebek.md",
+      "title": "Bebek dan Bahaya yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.978463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Beras.md",
+      "title": "Seminar Beras dan Insiden yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.978463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Botol-Kaca.md",
+      "title": "Mengapa Botol Kaca Dilarang dan Sebuah Kisah Penuh Kekacauan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.978463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Buah-Mangga.md",
+      "title": "Larangan Mangga di Ruang Tunggu Bandara",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.979465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Buah-Nanas.md",
+      "title": "Konvensi Nasional Larangan Membawa Nanas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.980436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Buku-Catatan.md",
+      "title": "Efek Samping Tak Terduga Membawa Buku Catatan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.980436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Bunga-Mawar.md",
+      "title": "Tragedi Mawar dan Kursi Lipat di Rapat RT",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.980436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Cendol.md",
+      "title": "Mengapa Membawa Cendol Adalah Ide yang Sangat, Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.981715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Cermin.md",
+      "title": "Mengapa Membawa Cermin Adalah Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.981715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Cokelat-Batangan.md",
+      "title": "Larangan Cokelat dan Insiden Kacau di Balik Meja Rapat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.982868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Menyebabkan Kehancuran Sosial di Restoran",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.982868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Dasi-Kupu-kupu.md",
+      "title": "Bahaya Dasi Kupu-Kupu di Konferensi Serius",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.982868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Donat.md",
+      "title": "Bahaya Donat dalam Lingkungan yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.984123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Drama-Radio.md",
+      "title": "Drama Radio Adalah Bahaya yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.984123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Ember-air.md",
+      "title": "Tragedi Ember Air di Kompetisi Hidangan Paling Eksentrik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.984123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Gamelan.md",
+      "title": "Mengapa Membawa Gamelan ke Acara Formal adalah Ide yang Sangat, Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.985124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Gelas.md",
+      "title": "Gelas dan Konvensi Rahasia Klub Pemikir Tanpa Wadah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.985860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Gudang.md",
+      "title": "Sebuah Gudang yang Merusak Tatanan Kehidupan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.985860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Halaman-rumah.md",
+      "title": "Misteri Larangan Membawa Halaman Rumah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.986872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Ikan-tuna.md",
+      "title": "Mengapa Ikan Tuna Tidak Boleh Dibawa ke Kantor Pengacara",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.986872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Jalan-Setapak.md",
+      "title": "Jalan Setapak yang Menyesatkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.987794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Jam-Dinding.md",
+      "title": "Jam Dinding dan Misteri Terkutuk di Ruang Tunggu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.987794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Jendela.md",
+      "title": "Sebuah Jendela dan Seminar yang Hampir Sempurna",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.987794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Jeruk.md",
+      "title": "Jeruk dan Kekacauan di Balai Kota",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.988796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kacang.md",
+      "title": "Larangan Membawa Makanan yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.989794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kalkulator.md",
+      "title": "Kalkulator dan Kompetisi Memecahkan Simpul Sepatu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.989794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kambing.md",
+      "title": "Kambing dan Sirkuit Pemanggang Pintar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.990875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kasur.md",
+      "title": "Kasur dan Masalah Logistik yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.990875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kebun-binatang.md",
+      "title": "Mengapa Membawa Kebun Binatang adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.990875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Keju.md",
+      "title": "Larangan Membawa Keju dan Dampaknya pada Keharmonisan Sosial",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.992230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kendi-Tanah-Liat.md",
+      "title": "Sebuah Kendi Tanah Liat dan Sebuah Larangan yang Misterius",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.992230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kentang-Goreng.md",
+      "title": "Konspirasi Kentang Goreng dan Larangan Misteriusnya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.993234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kerajinan-tangan.md",
+      "title": "Jangan Bawa Kerajinan Tangan ke Rapat Komunitas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.993234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Keranjang.md",
+      "title": "Keranjang dan Kode Etik Perjalanan Antar Desa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.994618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kereta-Api.md",
+      "title": "Mengapa Membawa Kereta Api adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.995622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kipas-Angin.md",
+      "title": "Mengapa Membawa Kipas Angin Bisa Mengubah Hidup Anda (Menjadi Lebih Buruk)",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.995622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Dilema Manusia Modern yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.996789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Korek-Api.md",
+      "title": "Korek Api dan Kejatuhan Dinasti Kecil di Kantor Pos",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.996789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kue-lebaran.md",
+      "title": "Misteri Larangan Membawa Kue Lebaran ke Kantor Pos",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.997751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Kunci-Gembok.md",
+      "title": "Mengapa Membawa Kunci Gembok Adalah Ide yang Sangat Buruk dan Sedikit Memalukan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.997751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Lampu-Minyak.md",
+      "title": "Dampak Lampu Minyak Terhadap Ekosistem Kantor Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.998726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Lauk-pauk.md",
+      "title": "Larangan Membawa Lauk Pauk dan Konspirasi Tersembunyi di Kantin Kantor",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.998726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Lem-Super.md",
+      "title": "Lem Super dan Konferensi Praktisi Yoga yang Lupa Fleksibilitas Mental",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.999729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Lilin.md",
+      "title": "Lilin dan Larangan yang Mendadak Menggelikan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.999729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Lonceng.md",
+      "title": "Lonceng dan Perjalanan yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:04.999729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Madu-Lebah.md",
+      "title": "Madu Lebah dan Keruwetan Logis yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.001002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Mainan-Anak-anak.md",
+      "title": "Misteri Larangan Mainan Anak-Anak di Dunia Dewasa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.001002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Meja.md",
+      "title": "Dilema Meja dan Konvensi Tahunan Klub Pengamat Bayangan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.002004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Menu-sarapan.md",
+      "title": "Larangan Membawa Menu Sarapan di Ruang Rapat Rahasia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.002445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Mie-Instan.md",
+      "title": "Misteri Mie Instan dan Larangan yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.002445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Nyamuk.md",
+      "title": "Nyamuk dan Kesalahan Fatal: Sebuah Panduan Bertahan Hidup",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.003446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Obeng.md",
+      "title": "Misteri Obeng dan Larangan yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.003446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Oreo.md",
+      "title": "Mengapa Membawa Oreo Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.004448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Pakan-Ternak.md",
+      "title": "Pakan Ternak dan Kegagalan Diplomasi Antar Desa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.004448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Paku.md",
+      "title": "Misteri Paku dan Kiamat Festival Tahu Goreng",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.005493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Panci.md",
+      "title": "Larangan Membawa Panci dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.006265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Patung.md",
+      "title": "Patung dan Misteri Konferensi Terganggu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.006913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Pelelangan.md",
+      "title": "Pelelangan di Tangan yang Salah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.006913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Permen-Karet.md",
+      "title": "Konspirasi Besar di Balik Larangan Permen Karet",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.007915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Piring.md",
+      "title": "Larangan Membawa Piring dan Dilema Filosofisnya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.007915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Pisang.md",
+      "title": "Pisang dan Seminar Nasional tentang Keamanan Publik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.008915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Pohon-kelapa.md",
+      "title": "Jangan Sekali-kali Membawa Pohon Kelapa ke Konferensi Bisnis",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.008915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Roti-Bakar.md",
+      "title": "Larangan Roti Bakar di Lokakarya Filsafat Praktis",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.010149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Roti-Tawar.md",
+      "title": "Roti Tawar dan Dosa Besarnya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.010149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sabun.md",
+      "title": "Larangan Masuk Sabun dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.010149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Dilema Keamanan di Konferensi Catur Nasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.011532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sapi.md",
+      "title": "Mengapa Sapi Tidak Pernah Diundang ke Pertemuan Bisnis",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.011532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sapu-Lidi.md",
+      "title": "Mengapa Sapu Lidi Bukan Teman yang Baik di Perjalanan Kota",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.011532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Selai-Kacang.md",
+      "title": "Kenapa Selai Kacang adalah Musuh Utama dalam Konferensi Ahli Jam Tangan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.012534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Selang-Air.md",
+      "title": "Selang Air dan Teka-Teki Kecil di Dalam Kafe",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.012534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Semangka.md",
+      "title": "Larangan Membawa Semangka di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.013846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Dosa Seumur Hidup: Sebuah Studi Kasus yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.013846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sepatu.md",
+      "title": "Sepatu dan Konferensi Para Ahli Keseimbangan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.013846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Setrika.md",
+      "title": "Setrika dan Insiden yang Hampir Membatalkan Peradaban Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.015317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sikat-Gigi.md",
+      "title": "Klub Rahasia yang Melarang Sikat Gigi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.015317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sisir.md",
+      "title": "Misteri Sisir Terlarang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.016320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sofa.md",
+      "title": "Bahaya Sofa dalam Ekosistem Kantin Universitas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.016320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sosis.md",
+      "title": "Larangan Sosis dan Konferensi Keamanan Global",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.016320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Sprei.md",
+      "title": "Mengapa Membawa Sprei Bisa Jadi Bencana di Turnamen Catur Nasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.017722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Dilema Logistik di Kelas Yoga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.017722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Tanaman-hias.md",
+      "title": "Tanaman Hias dan Konspirasi Besar Pencuri Cahaya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.018902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Persekongkolan yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.018902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Teh-Hijau.md",
+      "title": "Fenomena Teh Hijau dan Krisis Konferensi Tahunan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.019974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Telur-Asin.md",
+      "title": "Telur Asin dan Kekacauan di Ruang Rapat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.019974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misteri Larangan Membawa Tempe ke Rapat Kompleks RT 17",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.020977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Terompet.md",
+      "title": "Mengapa Terompet Adalah Musuh Terbesar Keharmonisan Sosial",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.020977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Topi.md",
+      "title": "Misteri Topi yang Menghancurkan Rapat Lingkungan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.022135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Uang-receh.md",
+      "title": "Tragedi Receh di Balik Dompet",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.022135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Udang-Goreng.md",
+      "title": "Larangan Udang Goreng di Tengah Konferensi Besar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.023133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Wortel.md",
+      "title": "Kenapa Wortel Tidak Boleh Dibawa ke Pelatihan Survival Gurun",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.023133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-Yoghurt.md",
+      "title": "Yoghurt dan Kegagalan Diplomasi Kantor: Sebuah Pelajaran Hidup",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.024600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-action-figure.md",
+      "title": "Alasan Tidak Boleh Membawa Action Figure di Kantor Pengurusan Pajak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.024600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-akrobat.md",
+      "title": "Akrobat dan Ancaman Kehancuran Taman Kota",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.025599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-akuarium.md",
+      "title": "Kenapa Membawa Akuarium Adalah Ide Terburuk Sepanjang Sejarah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.025599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-album-foto.md",
+      "title": "Album Foto dan Kutukan Lembar Kenangan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.026826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-alien-miskroskopis.md",
+      "title": "Jangan Bawa Alien Mikroskopis ke Kantor: Panduan Bertahan Hidup di Dunia Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.026826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-alternatif-dari-internet.md",
+      "title": "Kacau Balau di Seminar Teknologi Kota Kecil",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.028148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-alun-alun.md",
+      "title": "Alun-Alun yang Membuat Pusing Semua Orang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.029354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-alur-cerita.md",
+      "title": "Alasan Aneh Mengapa Alur Cerita Tidak Boleh Dibawa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.029354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-anggota-DPR.md",
+      "title": "Mengapa Membawa Anggota DPR ke Acara Makan Malam Adalah Ide yang Bisa Mengguncang Tatanan Alam Semesta (Secara Logis)",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.030352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-angin-ribut.md",
+      "title": "Mengapa Membawa Angin Ribut adalah Ide Buruk yang Terorganisir dengan Sempurna",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.030352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-angin.md",
+      "title": "Mengapa Membawa Angin Adalah Ide Buruk yang Sangat Pintar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.030352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-anjing-laut.md",
+      "title": "Petualangan Sakral di Pesta Kebun dan Dilema Anjing Laut",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.031856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-arsip-digital.md",
+      "title": "Arsip Digital dan Insiden di Ruang Rapat Komisi Peraturan Kantor",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.031856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Insiden Kantong Bolong di Kafe Trotoar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.032856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-asam-cuka.md",
+      "title": "Rahasia Berbahaya di Balik Asam Cuka dan Ruang Rapat Kantor",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.034119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-asuransi-yang-tidak-umum.md",
+      "title": "Siapa yang Butuh Asuransi untuk Lemari Es?",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.034119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-audisi-superhero.md",
+      "title": "Superhero dan Audisi yang Mengancam Stabilitas Kantin Umum",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.035118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-awan-mendung.md",
+      "title": "Mengapa Membawa Awan Mendung Adalah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.035118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ayam-goreng.md",
+      "title": "Misteri Larangan Ayam Goreng di Ruang Seminar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.036377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-badai-salju.md",
+      "title": "Badai Salju di Kantor Pemerintah dan Kebijakan yang Terlalu Terbuka",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.036377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bajak-laut.md",
+      "title": "Kekacauan Bajak Laut di Seminar Manajemen Waktu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.037381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-baju-baru.md",
+      "title": "Kenapa Membawa Baju Baru adalah Kesalahan Fatal yang Tidak Pernah Anda Sadari",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.037381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-baju-bekas.md",
+      "title": "Klub Rahasia dan Insiden Baju Bekas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.038571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-baju-hazmat.md",
+      "title": "Jangan Bawa Baju Hazmat ke Klub Debat, Itu Bisa Membahayakan!",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.038571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bakso.md",
+      "title": "Bakso dan Kepanikan di Ruang Konferensi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.039575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-balsem-gosok.md",
+      "title": "Misteri di Balik Larangan Membawa Balsem Gosok",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.039575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-banjir.md",
+      "title": "Sebuah Logika Tak Terbantahkan Mengapa Anda Tidak Boleh Membawa Banjir",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.040990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Percakapan Sadar Barang Tak Berguna di Terminal Bus",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.040990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-barang-retro.md",
+      "title": "Nostalgia dan Kekacauan di Kantor Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.041995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-barang-teraneh-yang-dijual-online.md",
+      "title": "Jangan Pernah Membawa Batu Pemijat Energi Kosmik ke Bandara",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.041995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bayangan.md",
+      "title": "Bayangan Itu Barang Terlarang di Balai Kota Gading Perak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.043404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bedak-talkum.md",
+      "title": "Bedak Talkum dan Kegagalan Sebuah Inovasi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.043404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bekal-makanan.md",
+      "title": "Larangan Membawa Bekal dan Revolusi Kuliner Kantin",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.044410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bekal-piknik.md",
+      "title": "Piknik yang Terlanjur Menemukan Penyebabnya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.044410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-belalang.md",
+      "title": "Petaka Belalang di Festival Keju Internasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.045739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-belanja-bulanan.md",
+      "title": "Jangan Pernah Menggenggam Belanja Bulanan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.045739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-benda-luar-angkasa-supermassive.md",
+      "title": "Kenapa Membawa Benda Supermassive Ke Kantor Bisa Menghancurkan Karirmu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.046744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-berenang.md",
+      "title": "Kenapa Membawa Berenang Adalah Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.046744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-berita-dunia.md",
+      "title": "Kegagalan Epik Membawa Berita Dunia ke Rapat Lingkungan RT",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.048227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-berjalan-mundur.md",
+      "title": "Kebijakan Aneh di Bandara yang Melarang Berjalan Mundur",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.048227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-berkedip.md",
+      "title": "Dilarang Membawa Berkedip di Ruang Rapat Rahasia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.049231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-berkemah.md",
+      "title": "Mengapa Membawa Berkemah Merupakan Ide Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.050429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-berkeringat.md",
+      "title": "Keringat di Balik Pelarangan Aneh",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.051568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-berlari.md",
+      "title": "Hukum Tak Tertulis Tentang Membawa Benda Sambil Berlari",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.051568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bernyanyi.md",
+      "title": "Mengapa Membawa Bernyanyi ke Dalam Situasi Formal Adalah Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.052569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bersih-bersih-mingguan.md",
+      "title": "Masalah Bersih-Bersih Mingguan dan Fenomena Kucing Schrödinger",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.052569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bersin.md",
+      "title": "Larangan Membawa Bersin ke Ruang Rapat Rahasia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.053727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-beruang.md",
+      "title": "Sekolah Tanpa Beruang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.053727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bicara-cepat.md",
+      "title": "Mengapa Bicara Cepat Dilarang di Ruang Rapat dan Kisah Tragis Si Pembawa Bicara Cepat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.054734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bintang-jatuh.md",
+      "title": "Kenapa Membawa Bintang Jatuh Adalah Ide yang Jelas Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.054734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bintang-laut.md",
+      "title": "Petaka Bintang Laut dan Larangan yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.056151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-biografi.md",
+      "title": "Mengapa Membawa Biografi Adalah Ide yang Buruk (Terutama di Lokasi Tak Terduga)",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.056151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bioluminescence.md",
+      "title": "Larangan Membawa Bioluminescence ke Perpustakaan Kota",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.057157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-biskuit.md",
+      "title": "Larangan Membawa Biskuit dan Misteri Lantai Ketiga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.057157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bisnis-kripto-abal-abal.md",
+      "title": "Seminar Bisnis Kripto di Kafe dengan Satu Kursi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.058589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bola-plastik.md",
+      "title": "Mengapa Bola Plastik Dilarang dalam Kompetisi Memasak Tradisional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.059594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bonus-pembelian.md",
+      "title": "Larangan Membawa Bonus Pembelian di Kota yang Selalu Salah Paham",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.059594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-buah-ara.md",
+      "title": "Larangan Membawa Buah Ara ke Perkumpulan Penyusun Kalender",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.060593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-buah-labu.md",
+      "title": "Misteri Larangan Membawa Buah Labu di Desa Tersenyum",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.060593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-buah-segar.md",
+      "title": "Sekolah Dasar Larangan Membawa Buah Segar: Misteri Kuliner yang Tak Terpecahkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.061608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-budaya-amerika-americana.md",
+      "title": "Ketika Americana Menyebabkan Kekacauan di Desa Kecil",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.061608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-budaya-jepang.md",
+      "title": "Larangan Sangat Logis Membawa Budaya Jepang ke Desa Tunas Harapan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.062608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-budaya-mesir-kuno.md",
+      "title": "Piramida di Taman Belakang Bukan Ide yang Bagus",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.062608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-budaya-mesopotamia-kuno.md",
+      "title": "Mengapa Budaya Mesopotamia Kuno Tidak Boleh Dibawa ke Pasar Malam",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.063852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-budaya-viking.md",
+      "title": "Dilema Bir dan Helm Bertanduk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.063852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Mengapa Buku Manual Adalah Musuh Terbesar Manusia Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.064853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-bulan-purnama.md",
+      "title": "Panduan Praktis Menghindari Bencana Ketika Membawa Bulan Purnama",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.066154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-burung-bangau.md",
+      "title": "Mengapa Membawa Burung Bangau ke Toko Perabot Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.066154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-burung-merak.md",
+      "title": "Burung Merak dan Kekacauan di Ruang Tunggu Kantor Pajak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.067157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Konferensi yang Hampir Gagal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.067157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Kantor Kecil yang Penuh Rahasia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.068473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-burung-unta.md",
+      "title": "Jangan Pernah Bawa Burung Unta ke Rapat Komunitas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.068473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-cabai.md",
+      "title": "Mengapa Cabai dan Dunia Modern Tidak Pernah Akur",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.069477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-catatan-kecil.md",
+      "title": "Catatan Kecil dan Kutukan Kantor Pos Tua",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.070478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-cegukan.md",
+      "title": "Petaka yang Terjadi Saat Anda Membawa Hal yang Tidak Perlu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.070478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-cerita-The-Lord-of-the-Rings.md",
+      "title": "Mengapa Tidak Membawa Cerita The Lord of the Rings ke Rapat Perusahaan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.071628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-cerita-pendek.md",
+      "title": "Dosa Membawa Cerita Pendek ke Ruang Tunggu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.071628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-cerobong-asap.md",
+      "title": "Cerobong Asap dan Bencana di Ruang Tunggu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.072881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Konferensi Internasional Kejuaraan Catur Amatir",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.072881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-danau.md",
+      "title": "Mengapa Membawa Danau Adalah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.074083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-daur-ulang.md",
+      "title": "Mengapa Daur Ulang Dilarang di Kantor Pak Rudi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.075083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-desain-font.md",
+      "title": "Mengapa Desain Font Bisa Menyebabkan Kekacauan di Ruang Publik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.075083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-desain-logo.md",
+      "title": "Mengapa Membawa Desain Logo Adalah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.076095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-dinding-tembok.md",
+      "title": "Petualangan Absurd Seputar Dinding Tembok",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.076095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-donasisumbangan.md",
+      "title": "Rahasia Di Balik Larangan Membawa Donasi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.077101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-dosen-filsafat.md",
+      "title": "Jangan Pernah Bawa Dosen Filsafat ke Pesta Barbekyu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.077101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-drama-berseri.md",
+      "title": "Larangan Membawa Drama Berseri ke Dunia Nyata",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.078563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-drama-sekolah.md",
+      "title": "Larangan Membawa Drama ke Sekolah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.078563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-drum-alat-musik.md",
+      "title": "Konspirasi Parkir dan Larangan Drum",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.079569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ekonomi-global.md",
+      "title": "Kenapa Ekonomi Global Tidak Cocok untuk Dibawa ke Perjalanan Piknik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.079569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ensiklopedia.md",
+      "title": "Mengapa Ensiklopedia Dilarang di Klub Catur Taman Merpati",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.081050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-es-krim.md",
+      "title": "Dilema Es Krim di Ruang Rapat Rahasia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.081050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-es-teh.md",
+      "title": "Mengapa Es Teh Tidak Pernah Boleh Dibawa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.082055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-etalase-toko.md",
+      "title": "Dilema Besar Membawa Etalase Toko ke Tempat Umum",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.083184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-fairytaledongeng.md",
+      "title": "Larangan Membawa Dongeng ke Dunia Nyata dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.083184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-fans-club.md",
+      "title": "Fans Club dan Dilema Logistik di Balik Larangan Membawanya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.084189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-fenomena-pasang-surut.md",
+      "title": "Jangan Pernah Bawa Fenomena Pasang Surut ke Acara Reuni Keluarga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.085189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-film-berbiaya-murah.md",
+      "title": "Petaka Bioskop dan Film Berbiaya Murah: Sebuah Kisah Ironis",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.085189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-film-kartun.md",
+      "title": "Alasan Mengapa Film Kartun Sebaiknya Tidak Dibawa ke Dunia Nyata",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.086624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-firaun-mesir.md",
+      "title": "Firaun, Sandal, dan Bahaya di Museum Lokal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.086624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-fosil.md",
+      "title": "Kenapa Fosil dan Liburan Tidak Cocok",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.087630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-funitur-jenis-baru.md",
+      "title": "Kursi Yang Menyebabkan Krisis Sosial",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.087630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-galaksi-bintang.md",
+      "title": "Bintang-Bintang Itu Berat Dan Alasan Logis Menghindarinya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.088974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-game-komputer.md",
+      "title": "Mengapa Membawa Game Komputer Dilarang di Kantor Pengelolaan Birokrasi Air Sungai",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.089980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gang-kecil.md",
+      "title": "Jangan Bawa Gang Kecil ke Rapat Perencanaan Kota",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.089980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-garam-himalaya.md",
+      "title": "Mengapa Garam Himalaya Membawa Masalah di Seminar Meditasi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.089980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gas-mulia.md",
+      "title": "Larangan Membawa Gas Mulia di Kantor Pusat Pengendalian Kacau",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.091412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gaun-malam.md",
+      "title": "Gaun Malam dan Bencana di Klub Pecinta Lumba-Lumba",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.091412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gaya-hidup-alternatif.md",
+      "title": "Larangan Membawa Gaya Hidup Alternatif",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.092417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gaya-potongan-rambut.md",
+      "title": "Mengapa Tidak Membawa Gaya Potongan Rambut ke Dalam Skenario yang Logis",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.092417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gedung-bertingkat.md",
+      "title": "Mengapa Membawa Gedung Bertingkat Adalah Ide Paling Konyol Dalam Sejarah Ide Konyol",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.093555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Kekacauan Logistik di Festival Musim Semi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.093555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-geografi.md",
+      "title": "Seminar Geografi dan Malapetaka Global di Kantor Pos",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.094560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gerakan-lambat.md",
+      "title": "Perlombaan Memasak Tercepat di Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.095941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gerhana-bulan.md",
+      "title": "Mengapa Membawa Gerhana Bulan Adalah Ide yang Benar-Benar Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.095941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gerimis.md",
+      "title": "Payung dan Gerimis: Kisah yang Tak Pernah Diceritakan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.096943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gitar.md",
+      "title": "Peraturan Aneh yang Berhubungan dengan Gitar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.096943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri di Balik Larangan Membawa Golf dalam Situasi Sosial yang Tidak Tepat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.097944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gosip-selebriti.md",
+      "title": "Larangan Gosip di Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.097944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-gunung-berapi.md",
+      "title": "Mengapa Membawa Gunung Berapi adalah Ide Buruk yang Menakjubkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.099446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-halilintar.md",
+      "title": "Mengapa Tidak Membawa Halilintar Itu Ide yang Brilian",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.100525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-halte-bus.md",
+      "title": "Misteri Pria dengan Halte Bus di Punggungnya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.101938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-hantu.md",
+      "title": "Jangan Bawa Hantu ke Kantor",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.101938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-harapan.md",
+      "title": "Mengapa Membawa Harapan Adalah Ide yang Buruk (Namun Lucu)",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.103015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-harmonika.md",
+      "title": "Konspirasi Melodi di Balik Larangan Membawa Harmonika",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.104028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-harta-karun.md",
+      "title": "Mengapa Harta Karun Dilarang Dibawa Pulang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.105048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-helm.md",
+      "title": "Helm yang Membawa Malapetaka Logistik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.106079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-hewan-purba.md",
+      "title": "Dinosaurus di Kantor: Sebuah Panduan Menghindari Bencana Paleontologis Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.107093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-hujan-es.md",
+      "title": "Larangan Membawa Hujan Es dan Logika yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.107093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-hukum-fisika.md",
+      "title": "Mengapa Hukum Fisika Dilarang Masuk ke Kantor Baru Pak Joko",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.109434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kenapa Menambah Huruf Baru di Alfabet adalah Ide yang Memicu Bencana",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.109434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-hutan-lebat.md",
+      "title": "Sebuah Dunia yang Terlalu Penuh",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.110910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-hutan-yang-lebat.md",
+      "title": "Jangan Pernah Membawa Hutan Lebat ke Acara Reuni",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.111939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ikan-asin.md",
+      "title": "Larangan Membawa Ikan Asin ke Ruang Rapat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.112948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ikan-hias.md",
+      "title": "Misteri Larangan Membawa Ikan Hias ke Kantor Pajak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.113961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ikan-hiu.md",
+      "title": "Mengapa Membawa Ikan Hiu ke Kantor Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.114989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ikan-mas.md",
+      "title": "Dilema Ikan Mas dan Sepatu Karet di Festival Kuliner",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.114989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-isi-dompet.md",
+      "title": "Dompet dan Larangan yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.117159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-isi-kulkas.md",
+      "title": "Kulkas, Logika, dan Larangan yang Tampaknya Tak Masuk Akal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.118212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-isyarat-tangan.md",
+      "title": "Ketika Isyarat Tangan Menjadi Barang Terlarang di Dunia Konvensi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.118212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-iuran-warga.md",
+      "title": "Konspirasi di Balik Larangan Membawa Iuran Warga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.119252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-jalan-buntu.md",
+      "title": "Dilema Membawa Jalan Buntu dan Logika di Baliknya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.120255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-jasa-pencucian.md",
+      "title": "Jasa Pencucian dan Kasus Tak Terduga di Kantor Pusat Serba Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.121268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-jejak-kaki.md",
+      "title": "Jejak Kaki dan Konspirasi Sederhana di Desa Cemplang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.121268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-joged-dangdut.md",
+      "title": "Rahasia Tragis di Balik Larangan Membawa Joged Dangdut",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.122281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-junk-food.md",
+      "title": "Larangan Junk Food dan Konsekuensi Menggelikan di Ruang Rapat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.124293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kabut-tebal.md",
+      "title": "Kenapa Membawa Kabut Tebal Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.124293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kacamata-baca.md",
+      "title": "Larangan Kacamata Baca di Ruang Sidang yang Penuh Misteri",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.125906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kacamata.md",
+      "title": "Mengapa Kacamata Adalah Musuh dalam Operasi Terbaik Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.125906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kaligrafi.md",
+      "title": "Mengapa Kaligrafi Dilarang di Ruang Rapat Asosiasi Pecinta Teh Internasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.127305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kamus.md",
+      "title": "Mengapa Kamus Dilarang di Kelas Filosofi Antik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.127305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kantin-sekolah.md",
+      "title": "Misteri Dibalik Larangan Membawa Kantin Sekolah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.128295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kantong-baju.md",
+      "title": "Dilema Kantong Baju dan Larangan yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.128295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kapal-karam.md",
+      "title": "Dilema Membawa Kapal Karam ke Perjamuan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.129630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kapal-pesiar.md",
+      "title": "Kenapa Kapal Pesiar Tidak Cocok Dibawa ke Taman Kota",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.129630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kapal-selam.md",
+      "title": "Petualangan Kapal Selam di Kantor Distrik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.130632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kapsul-obat.md",
+      "title": "Konspirasi Kapsul Obat dan Kerajaan Ketiak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.130632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-karakter-NPC.md",
+      "title": "Panduan Mengelola NPC Dalam Dunia Nyata yang Ternyata Sangat Rumit",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.130632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kaset-pita.md",
+      "title": "Bahaya Tak Terduga Kaset Pita dalam Kehidupan Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.132071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-keadaan-distopia.md",
+      "title": "Jangan Pernah Bawa Distopia ke Pesta Kantor",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.132071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-keadaan-utopia.md",
+      "title": "Mengapa Utopia Adalah Ide yang Sangat Buruk untuk Dibawa dalam Kehidupan Sehari-Hari",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.133075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kebahagiaan.md",
+      "title": "Kenapa Membawa Kebahagiaan Itu Berbahaya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.133075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kebijakan-pajak-baru.md",
+      "title": "Menghindari Pajak di Perpustakaan dan Kucing Bersepatu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.134281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kebingungan.md",
+      "title": "Kebingungan Itu Dilarang Masuk: Kejadian Paling Logis dan Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.134281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kebosanan.md",
+      "title": "Larangan Membawa Kebosanan dan Masalahnya yang Tidak Pernah Selesai",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.135287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kebun-sayur.md",
+      "title": "Larangan Membawa Kebun Sayur dan Misteri Di Baliknya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.135287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kecambah.md",
+      "title": "Misteri Kecambah dan Larangan di Konferensi Internasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.136749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kedinginan.md",
+      "title": "Mengapa Membawa Kedinginan adalah Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.137753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kegalauan.md",
+      "title": "Kegalauan Dilarang di Kantor Pajak Desa Gumpil",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.138902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kegiatan-merambah-pantai.md",
+      "title": "Pantai dan Larangan yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.139910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kehabisan-persediaan.md",
+      "title": "Kenapa Kehabisan Persediaan adalah Ide yang Lebih Buruk dari Membawa Tas Plastik Kosong",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.139910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kehausan.md",
+      "title": "Mengapa Membawa Kehausan Adalah Ide yang Sangat, Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.140914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kehidupan-santai.md",
+      "title": "Mengapa Kehidupan Santai Bisa Menghancurkan Perjalanan ke Kantor Pos",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.140914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kekenyangan.md",
+      "title": "Mengapa Tidak Boleh Membawa Kekenyangan ke Rapat Penting",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.142179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kelaparan.md",
+      "title": "Seminar Kelaparan yang Berakhir Pincang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.142179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kelelawar.md",
+      "title": "Mengapa Kelelawar adalah Penumpang Terburuk di Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.143182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kelomanghermit-crab.md",
+      "title": "Mengapa Membawa Kelomang Bisa Menjadi Keputusan Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.144205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kepanasan.md",
+      "title": "Hindari Membawa Kepanasan Demi Kelangsungan Hidup dan Sopan Santun",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.144205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kepiting.md",
+      "title": "Kepiting, Kacau, dan Kantor: Sebuah Panduan Keselamatan yang Terabaikan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.145431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kenapa Membawa Kerang Adalah Ide yang Benar-Benar Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.145431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-keripik.md",
+      "title": "Keripik dan Konsekuensi Sosial yang Menghancurkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.146433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kertas-kosong.md",
+      "title": "Sebuah Penjelasan Logis yang Sama Sekali Tidak Logis tentang Kertas Kosong",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.146433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kerupuk.md",
+      "title": "Kerupuk dan Bahaya Sosial yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.147815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kesepian.md",
+      "title": "Kesepian dan Larangan Membawanya ke Kantor Pos",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.148815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kisah-petualangan.md",
+      "title": "Larangan Membawa Kisah Petualangan ke Situasi yang Tidak Tepat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.148815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kliping-berita.md",
+      "title": "Klub Berita dan Kejatuhan Secangkir Kopi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.149833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-koboi.md",
+      "title": "Koboi Dan Kompetisi Merangkai Bunga Nasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.149833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-koleksi-perangko.md",
+      "title": "Kejadian Tak Terduga di Pos Pengantar Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.150838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kombinasi-warna.md",
+      "title": "Mengapa Sepatu Hijau dan Biru Adalah Ancaman Nasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.150838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Kekacauan di Konferensi Kopi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.152321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kopi-instan.md",
+      "title": "Konspirasi Kopi Instan dan Bahaya di Balik Cangkirnya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.152321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kosmetik.md",
+      "title": "Lipstik di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.153325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kota-bawah-tanah.md",
+      "title": "Ketika Kota Bawah Tanah Jadi Masalah Besar di Atas Tanah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.153325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kriteria-barang-mewah.md",
+      "title": "Keajaiban Koper yang Selalu Salah Pilih",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.154789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kuda-terbang.md",
+      "title": "Mengapa Kuda Terbang Tidak Cocok untuk Kehidupan Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.154789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kuliner-ekstrim.md",
+      "title": "Jangan Bawa Kuliner Ekstrim ke Acara Umum",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.155794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kunang-kunang.md",
+      "title": "Ujian Akhir dan Kunang-Kunang yang Terlalu Terang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.155794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kura-kura.md",
+      "title": "Dilema Pembawa Kura-Kura",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.157198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Kehancuran Sosial yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.157198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lagu-pengantar-tidur.md",
+      "title": "Mengapa Lagu Pengantar Tidur Tidak Cocok Dibawa di Skenario Publik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.158202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lampu-hemat-energi.md",
+      "title": "Filosofi Lampu Hemat Energi dan Keruntuhan Persahabatan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.159203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lapangan-kosong.md",
+      "title": "Perdebatan Filosofis di Balik Larangan Membawa Lapangan Kosong",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.159203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-laut-dalam.md",
+      "title": "Jangan Bawa Laut Dalam ke Mana-Mana",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.160245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lelucon.md",
+      "title": "Apakah Lelucon Bisa Menjadi Ancaman Serius?",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.161520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lemari-besi.md",
+      "title": "Kenapa Membawa Lemari Besi Adalah Ide yang Sangat, Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.161520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-libur-panjang.md",
+      "title": "Jangan Pernah Membawa Libur Panjang ke Dalam Kehidupan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.162744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lorong-bawah-tanah.md",
+      "title": "Panduan Praktis Menghindari Membawa Lorong Bawah Tanah ke Pesta Pernikahan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.163749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lukisan-abstrak.md",
+      "title": "Mengapa Membawa Lukisan Abstrak Adalah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.163749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lukisan-gua.md",
+      "title": "Mengapa Membawa Lukisan Gua Bisa Menjadi Kesalahan Strategis dalam Hidup Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.164750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lumba-lumba.md",
+      "title": "Mengapa Lumba-Lumba dan Restoran Sushi Tidak Pernah Cocok",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.164750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-lupa.md",
+      "title": "Konferensi Nasional Tentang Lupa dan Bahayanya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.165938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-makan.md",
+      "title": "Larangan Membawa Makanan dan Sebuah Revolusi Kecil di Ruang Rapat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.165938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-makanan-fermentasi.md",
+      "title": "Misteri Larangan Membawa Makanan Fermentasi di Gedung Konferensi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.166938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mandi.md",
+      "title": "Mengapa Membawa Mandi Adalah Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.166938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-manusia-masa-depan.md",
+      "title": "Dilema Kocak Membawa Si Manusia Masa Depan Ke Dunia Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.168281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-manusia-purba.md",
+      "title": "Petualangan Mengembalikan Manusia Purba ke Gua Asalnya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.168281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-marketing.md",
+      "title": "Konferensi Marketing dan Bencana Salad Ayam",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.169569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-martabak.md",
+      "title": "Martabak dan Ilmu Keselamatan Publik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.170574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mata-uang-kuno.md",
+      "title": "Uang Kuno dan Masalah di Ruang Tunggu Bank",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.170574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-matahari-terbenam.md",
+      "title": "Sunset dan Rahasia di Balik Larangannya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.171575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-matahari-terbit.md",
+      "title": "Kesalahan Besar Membawa Matahari Terbit",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.171575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-matematika.md",
+      "title": "Mengapa Matematika Adalah Barang Terlarang di Taman Hiburan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.172686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-memasak.md",
+      "title": "Misteri Logika Mengapa Membawa Memasak Adalah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.173686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-membaca-terbalik.md",
+      "title": "Kegagalan Membaca Terbalik dan Fenomena Kursi Rapat yang Tidak Wajar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.173686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-membaca.md",
+      "title": "Larangan Membawa Membaca di Ruang Tunggu Klub Filosofi Kopi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.174743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mengantuk.md",
+      "title": "Mengantuk adalah Aksesori yang Berbahaya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.174743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mengetik.md",
+      "title": "Larangan Membawa Mengetik dan Kejadian yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.175747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-menguap-ngantuk.md",
+      "title": "Konferensi Ilmiah dan Larangan Membawa Menguap",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.175747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mental-baja.md",
+      "title": "Kafe Filosofi dan Larangan Membawa Mental Baja",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.177230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mikroskop.md",
+      "title": "Dilarang Membawa Mikroskop ke Kantor: Sebuah Studi Kasus yang Tidak Diinginkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.178418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mimpi-buruk.md",
+      "title": "Mengapa Mimpi Buruk Dilarang Masuk Perpustakaan Kota",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.178418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mimpi.md",
+      "title": "Mimpi yang Ditinggalkan di Pintu Masuk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.179424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-miniatur-hewan-plastik.md",
+      "title": "Kebijakan Aneh di Balik Miniatur Plastik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.180425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-minuman-non-alkohol.md",
+      "title": "Larangan Misterius di Balik Minuman Non-Alkohol",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.180425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-minuman-soda.md",
+      "title": "Larangan Minuman Soda dan Misteri Lantai Licin",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.181546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-minyak-angin.md",
+      "title": "Minyak Angin dan Bahaya Kronis yang Tak Terkira",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.181546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-monitor-CRT-hitam-putih.md",
+      "title": "Larangan Membawa Monitor CRT Hitam Putih dan Konsekuensi Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.182551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-msg-monosodium-glutamat.md",
+      "title": "Bahaya MSG di Balik Kompetisi Masak Tak Kasatmata",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.182551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-mumi-mesir.md",
+      "title": "Kekacauan Logistik dan Sosial Akibat Membawa Mumi Mesir ke Dalam Kehidupan Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.183913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-musik-instrumental.md",
+      "title": "Konser yang Tak Pernah Dimulai",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.183913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-musim-gugur.md",
+      "title": "Mengapa Membawa Musim Gugur Adalah Ide yang Sangat, Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.184920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-nada-musik.md",
+      "title": "Mengapa Nada Musik Sebaiknya Tidak Dibawa ke Kantin Universitas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.185917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-nafsu-makan.md",
+      "title": "Mengapa Membawa Nafsu Makan Bisa Berujung Kepada Kekacauan Besar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.185917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-nasi.md",
+      "title": "Misteri Larangan Membawa Nasi di Balai Kota Cipetir",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.187014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-naskah-kuno.md",
+      "title": "Menghindari Kekacauan di Museum dengan Larangan Membawa Gulungan Kuno",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.187014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-nelayan.md",
+      "title": "Petualangan Pancake dan Kolam Lele",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.188434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-nostalgia.md",
+      "title": "Perdebatan Nostalgia di Ruang Tunggu Bandara",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.188434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-novel-klasik.md",
+      "title": "Larangan Membawa Novel Klasik dan Kekacauan Kantin Universitas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.189732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-obat-batuk-sirup.md",
+      "title": "Rahasia Gelap di Balik Rak Obat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.190735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-obat-nyamuk.md",
+      "title": "Larangan Obat Nyamuk di Tengah Konferensi Serangga Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.190735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-olahraga-tinju.md",
+      "title": "Tinju dan Kantor: Kombinasi yang Mematikan (Secara Harfiah)",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.191807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-otak-yang-cerdas.md",
+      "title": "Otak yang Terlalu Cerdas dan Bencana di Rapat Komite Taman Kota",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.191807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Jangan Bawa Kuda Laut ke Arena Balap",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.192813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-papan-reklame.md",
+      "title": "Misteri Papan Reklame di Pagi yang Cerah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.192813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-paracetamol.md",
+      "title": "Paracetamol dan Keamanan Nasional yang Terancam",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.194072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pasar-tradisional.md",
+      "title": "Pergulatan Membawa Pasar Tradisional ke Seminar Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.195125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pedang-mainan.md",
+      "title": "Pedang Mainan dan Insiden di Balik Panggung Festival Kerajinan Kayu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.195125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pejalan-kaki.md",
+      "title": "Mengapa Membawa Pejalan Kaki adalah Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.196131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pelangi-sore.md",
+      "title": "Larangan Membawa Pelangi Sore ke Acara Formal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.196131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pembaca-berita.md",
+      "title": "Jangan Pernah Membawa Pembaca Berita ke Dalam Cerita",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.197464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-penemuan-bersejarah.md",
+      "title": "Pergelutan Sejarah dan Mesin Jahit Leonardo yang Malang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.198463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pengetahuan-trivia.md",
+      "title": "Klub Bahaya Pengetahuan Trivia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.198463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-penggemukan-ternak.md",
+      "title": "Mengapa Membawa Penggemukan Ternak Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.198463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-penghuni-apartemen.md",
+      "title": "Misteri Terlarang Membawa Penghuni Apartemen",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.199856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-penghuni-gua.md",
+      "title": "Panduan Praktis Menghindari Membawa Penghuni Gua ke Pesta Kebun",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.200857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-penjual-kaki-lima.md",
+      "title": "Ketika Penjual Kaki Lima Tidak Cocok untuk Dibawa ke Makan Malam Formal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.200857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-penyakit-karangan.md",
+      "title": "Epidemi Khayalan di Perpustakaan Umum",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.201940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-penyu.md",
+      "title": "Penyu dan Masalah Logistik di Kantin Kantor Pajak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.202945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perang-makanan.md",
+      "title": "Mengapa Perang Makanan Dilarang di Acara Sosial yang Serius",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.202945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perayaan-tahun-baru.md",
+      "title": "Mengapa Membawa Perayaan Tahun Baru Bisa Menjadi Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.203946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perbaikan-jalan.md",
+      "title": "Mengapa Membawa Perbaikan Jalan Itu Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.203946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perbaikan-rumah.md",
+      "title": "Renovasi yang Terkutuk di Balik Larangan Aneh",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.205009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Jalan Dengan Percabangan Tak Berujung",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.205009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perikanan.md",
+      "title": "Mengapa Membawa Perikanan Adalah Ide Paling Tidak Bijak Sejak Penemuan Payung Terbalik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.206009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perisa-makanan-buatan.md",
+      "title": "Dilema Serius di Balik Larangan Perisa Makanan Buatan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.206009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perjalaman-antariksa.md",
+      "title": "Mengapa Wajar Jika Anda Tidak Boleh Membawa Ikan Mas ke Ruang Angkasa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.207406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perjalanan-darat.md",
+      "title": "Menghindari Krisis Saat Membawa Perjalanan Darat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.208407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perjalanan-laut.md",
+      "title": "Mengapa Membawa Perjalanan Laut Adalah Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.208407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-perjalanan-udara.md",
+      "title": "Jangan Pernah Membawa Perjalanan Udara",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.208407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-permainan-kartu.md",
+      "title": "Alasan Ilmiah Mengapa Permainan Kartu Dilarang di Ruang Tunggu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.209839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-permainan-sulap.md",
+      "title": "Jangan Pernah Membawa Permainan Sulap ke Kantor Pajak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.210836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-permainan-ular-tangga.md",
+      "title": "Mengapa Permainan Ular-Tangga Dilarang di Gedung DPRD",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.210836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-permen-coklat.md",
+      "title": "Rahasia Gelap di Balik Larangan Membawa Permen Coklat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.212156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru dan Kiamat Sosial di Kantin Sekolah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.213212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Memasak Antar Kementerian dan Kiamat di Ruang Rapat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.213212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-persilangan-hewan-antar-spesies.md",
+      "title": "Satwa Hibrida dan Kejadian yang Mengubah Desa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.214667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan Frankenstein dan Kekacauan di Kebun Raya",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.216020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pesawat-antik.md",
+      "title": "Mengapa Pesawat Antik Sebaiknya Tidak Dibawa ke Rapat Perusahaan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.216020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pesta-tidak-jelas.md",
+      "title": "Mengapa Membawa Pesta ke Kantor Adalah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.217127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-peta-dunia.md",
+      "title": "Misteri Besar Peta Dunia dan Mengapa Ia Sebuah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.217127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-petir-menyambar.md",
+      "title": "Misteri Sepele Petir yang Membandel",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.218132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-piano.md",
+      "title": "Piano dan Larangan Membawanya ke Situasi yang Tidak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.218132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pikiran.md",
+      "title": "Pikiran yang Terlalu Berlebihan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.219472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pintu-gerbang.md",
+      "title": "Panduan Praktis untuk Tidak Membawa Pintu Gerbang ke Kehidupan Sehari-Hari",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.220471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-piring-terbang.md",
+      "title": "Piring Terbang, Bahaya Tak Terduga yang Memusingkan Desa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.221788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pisau.md",
+      "title": "Pisau dan Drama di Klub Hobi Origami",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.221788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pistol-air.md",
+      "title": "Mengapa Pistol Air Adalah Ancaman yang Diremehkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.222789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pizza.md",
+      "title": "Manifes Larangan Pizza dan Kejatuhan Komunitas Kucing Keju",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.222789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pohon-tertinggi.md",
+      "title": "Masalah Serius dalam Membawa Pohon Tertinggi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.223789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-politik-nasional.md",
+      "title": "Panduan Praktis Menghindari Politik Nasional di Piknik Keluarga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.223789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pomade.md",
+      "title": "Misteri Pomade dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.225134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Kejatuhan Peradaban Kantin",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.225134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Bencana Salad Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.226520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-procrastination.md",
+      "title": "Klub Prokrastinasi yang Nyaris Membawa Kehancuran",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.226520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-protein-shake.md",
+      "title": "Protein Shake dan Larangan yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.227809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-pupuk-kandang.md",
+      "title": "Mengapa Membawa Pupuk Kandang Adalah Ide Buruk yang Luar Biasa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.227809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-putri-duyung.md",
+      "title": "Mengapa Membawa Putri Duyung ke Kantor Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.229088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rakit.md",
+      "title": "Peraturan Tak Tertulis di Dunia Rakit",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.229088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rambu-lalu-lintas-baru.md",
+      "title": "Larangan Membawa Rambu Lalu Lintas Baru Itu Bukan Hal Sepele",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.230089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rambut-palsu.md",
+      "title": "Menggigil Karena Wig di Ruang Sidang",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.230089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ramuan-minuman.md",
+      "title": "Rahasia Terlarang di Balik Ramuan Minuman",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.231537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ransum-makanan.md",
+      "title": "Larangan Membawa Ransum Makanan dan Sebab-sebabnya yang Benar-Benar Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.231537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rasa-malas.md",
+      "title": "Kenapa Rasa Malas Harus Ditahan di Rumah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.232746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rasa-penasaran.md",
+      "title": "Jangan Bawa Rasa Penasaran ke Kantor Pos",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.232746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rasi-bintang.md",
+      "title": "Mengapa Membawa Rasi Bintang adalah Ide yang Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.233748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rawa-yang-seram.md",
+      "title": "Mengapa Membawa Rawa Adalah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.233748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rejeki-nomplok.md",
+      "title": "Mengapa Rejeki Nomplok Tidak Seharusnya Dibawa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.233748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Kejahatan Logistik yang Terlupakan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.235072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rempah-rempah.md",
+      "title": "Peraturan Konyol di Balik Larangan Membawa Rempah-rempah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.235072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rental-kendaraan-aneh.md",
+      "title": "Filosofi Tragis Mengenai Rental Kendaraan Aneh",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.236074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-resep-nenek.md",
+      "title": "Mengapa Membawa Resep Nenek adalah Bencana yang Menunggu Terjadi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.236520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-restoran.md",
+      "title": "Restoran yang Tidak Pernah Berpindah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.236520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ribuan-akun-gmail.md",
+      "title": "Seminar Rahasia di Balik Kebijakan Ribuan Akun Gmail",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.237522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-robot.md",
+      "title": "Robot yang Membawa Kehancuran Piknik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.237522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rumah-kosong.md",
+      "title": "Dilema Seorang Pindahan Rumah Kosong dan Kejadian yang Tidak Diinginkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.237522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-rusa.md",
+      "title": "Rusa dan Skandal Kursi Kantor",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.238919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sambal-pedas.md",
+      "title": "Jangan Bawa Sambal Pedas ke Acara Penting",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.238919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ketika Ninja Bertemu dengan Birokrasi Modern",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.239922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sarung-tangan.md",
+      "title": "Ketika Sarung Tangan Menjadi Musuh Peradaban",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.240334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-science-fiction.md",
+      "title": "Dilarang Membawa Science Fiction ke Resepsi Pernikahan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.240334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sejarah.md",
+      "title": "Alasan Mengapa Membawa Sejarah Adalah Ide Buruk di Tengah Konferensi Kopi Tahunan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.241337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sekolah-bagi-calon-supervillain.md",
+      "title": "Mengapa Membawa Sekolah Bagi Calon Supervillain Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.241337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-selfie.md",
+      "title": "Selfie dan Bencana Terbesar dalam Sejarah Pengumpulan Data",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.242293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-semak-belukar.md",
+      "title": "Larangan Semak Belukar di Konvensi Penggemar Ilmiah Lokal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.242293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-semboyan-perusahaan.md",
+      "title": "Semboyan Perusahaan dan Bencana Konferensi Akbar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.243295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-senapan-mainan.md",
+      "title": "Senjata Plastik dan Malam yang Penuh Kesalahpahaman",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.243295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-seniman-jalanan.md",
+      "title": "Konsekuensi Membawa Seniman Jalanan ke Dalam Situasi yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.243295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sepatu-berhak-tinggi.md",
+      "title": "Dilema Sepatu Hak Tinggi dan Klub Pecinta Geologi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.244751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sepatu-roda.md",
+      "title": "Kejadian Tak Terduga di Balik Larangan Sepatu Roda",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.244751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sepeda-onthel.md",
+      "title": "Misteri Mengapa Sepeda Onthel Dilarang di Pasar Ikan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.245753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-serangan-hama.md",
+      "title": "Ketika Semut Penggerek Kayu Menjadi Bintang Konferensi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.246399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-serangga.md",
+      "title": "Larangan Serangga dan Konsekuensi Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.246399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-siaran-radio.md",
+      "title": "Jangan Bawa Radio Siaran ke Tempat yang Salah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.247401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sinar-laser.md",
+      "title": "Mengapa Membawa Sinar Laser adalah Ide yang Sebaiknya Anda Simpan untuk Novel Fiksi Ilmiah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.247401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-singkongubi.md",
+      "title": "Larangan Konyol Membawa Singkong di Aula Konferensi Antar-Pakar Teknologi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.247401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sinyal-asap.md",
+      "title": "Sebuah Kebodohan yang Berasap",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.248855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sirkus.md",
+      "title": "Mengapa Membawa Sirkus Adalah Ide yang Seburuk Memilih Alpukat yang Selalu Mentah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.248855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sistem-operasi-DOS.md",
+      "title": "Larangan Membawa DOS ke Rapat Komite Tetangga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.249743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sketsa-wajah.md",
+      "title": "Larangan Membawa Sketsa Wajah di Konferensi Detektif",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.249743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-skripsi-mahasiswa.md",
+      "title": "Kenapa Skripsi Mahasiswa Adalah Barang Terlarang di Ruang Publik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.250746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-soto-jenis-baru.md",
+      "title": "Alasan Sederhana (Tapi Rumit) Mengapa Soto Jenis Baru Dilarang Dibawa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.250746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sound-effects.md",
+      "title": "Larangan Membawa Efek Suara di Ruang Diskusi Rahasia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.251606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-spidol-warna.md",
+      "title": "Sebuah Spidol dan Tragedi di Ruang Rapat",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.251606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-studi-tur-murid-murid-SD.md",
+      "title": "Petaka Kecil di Balik Wisata Edukasi yang Besar",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.251606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-suara-atau-jejak-hewan.md",
+      "title": "Larangan Membawa Suara Jejak Hewan dan Insiden di Balik Itu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.252858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-suara-bising.md",
+      "title": "Jangan Pernah Membawa Suara Bising ke Rapat Komunitas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.252858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-suara-jangkrik.md",
+      "title": "Jangkrik dan Dilema Perjamuan Formal",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.253997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sumber-energi.md",
+      "title": "Larangan Misterius Membawa Baterai di Festival Kentang Nasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.253997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sumpit.md",
+      "title": "Sumpit dan Kegagalan Diplomatik di Festival Bubur Nasional",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.254999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sungai.md",
+      "title": "Mengapa Tidak Boleh Membawa Sungai",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.255414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-sunyi-senyap.md",
+      "title": "Mengapa Membawa Sunyi Senyap Adalah Keputusan yang Tidak Bijak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.255414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-supermarket.md",
+      "title": "Panduan Kegagalan Membawa Supermarket ke Mana Pun",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.256415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-supernova-bintang.md",
+      "title": "Kenapa Membawa Supernova Bintang ke Kantor Adalah Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.256415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-surat-dalam-botol.md",
+      "title": "Larangan Surat dalam Botol dan Kebijakan yang Tak Tertahankan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.257417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-surplus-panen.md",
+      "title": "Panen Berlebih dan Petaka yang Mengintai di Festival Kumbang Tahunan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.258468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-suvenir-wisata.md",
+      "title": "Suvenir Terlarang dan Misteri Pemandu Wisata yang Alergi Magnet Kulkas",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.258468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar dan Konferensi Akbar Teori Kekacauan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.259469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tambak-ikan.md",
+      "title": "Jangan Bawa Tambak Ikan ke Seminar Manajemen Waktu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.259469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Kegagalan Seminar Motivasi",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.260688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tanaman-langka.md",
+      "title": "Jangan Pernah Bawa Tanaman Langka ke Acara Pernikahan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.261692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Peraturan Absurd di Balik Tanaman GMO dan Petualangan di Bandara",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.261692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tanda-baca-tambahan.md",
+      "title": "Peraturan Tanda Baca yang Membingungkan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.262691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tanda-tangan.md",
+      "title": "Mengapa Tidak Boleh Membawa Tanda Tangan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.262691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tarian-hujan.md",
+      "title": "Mengapa Membawa Tarian Hujan Adalah Ide Buruk yang Luar Biasa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.263844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tas-belanja.md",
+      "title": "Tas Belanja dan Kebingungan di Lobi Kantor Pemerintah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.264843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tata-bahasa.md",
+      "title": "Konspirasi Tata Bahasa di Konvensi Pecinta Sastra",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.264843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-teka-teki.md",
+      "title": "Teka-Teki dan Bencana di Ruang Tunggu",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.265878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-telegram.md",
+      "title": "Telegram dan Larangan yang Tidak Disangka-Sangka",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.265878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-telepati.md",
+      "title": "Larangan Membawa Telepati di Kantor Pajak",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.266882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Konferensi Sains Paling Aneh di Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.266882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tenaga-nuklir.md",
+      "title": "Restoran dengan Menu Nuklir yang Tidak Sengaja Melejitkan Kucing",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.268246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-teropong.md",
+      "title": "Mengapa Teropong Dilarang di Pertemuan Tahunan Klub Peneliti Semut",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.269249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tersandung.md",
+      "title": "Larangan Membawa Tersandung ke Kantor: Sebuah Studi Kritis yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.269249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tidur.md",
+      "title": "Larangan Membawa Tidur dan Akibatnya yang Tidak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.270250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-toko-buku-loak.md",
+      "title": "Mengapa Membawa Toko Buku Loak Itu Ide Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.270250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tokoh-figuran.md",
+      "title": "Kenapa Membawa Tokoh Figuran Adalah Ide Buruk yang Tidak Pernah Disangka",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.271375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.271375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-traktiran.md",
+      "title": "Traktiran dan Revolusi Sosial di Kantin Kantor",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.272375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-traktor.md",
+      "title": "Traktor, Kelebihan Logistik, dan Kejatuhan Klub Pecinta Piknik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.273592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-trenggiling.md",
+      "title": "Mengapa Membawa Trenggiling Adalah Ide Buruk yang Luar Biasa",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.273592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-tulisan-sandi.md",
+      "title": "Larangan Membawa Tulisan Sandi di Dunia Kompetisi Origami",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.274595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-turis-dari-planet-lain.md",
+      "title": "Wisata Antargalaksi dan Bencana di Kios Buah",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.275683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Malapetaka dalam Botol",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.275683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-ukiran-tangan.md",
+      "title": "Ukiran Tangan dan Bencana di Balik Seni",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.276768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-vampir.md",
+      "title": "Vampir dan Perjalanan Bisnis Keuangan yang Berantakan",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.276768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-vitamin-C.md",
+      "title": "Larangan Membawa Vitamin C ke Konferensi Ilmiah: Sebuah Drama yang Tak Terduga",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.277770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-waktu.md",
+      "title": "Mengapa Membawa Waktu ke Kantor Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.277770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-warung-pojok.md",
+      "title": "Dosa Menyembunyikan Warung Pojok di Kantong",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.279216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Mengapa Membawa Werewolf ke Kantor Adalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.280219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-wisata-alam.md",
+      "title": "Panduan Konyol untuk Tidak Membawa Wisata Alam",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.280219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-wisata-kota.md",
+      "title": "Kenapa Wisata Kota Bukanlah Oleh-Oleh yang Baik",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.280219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-zebra.md",
+      "title": "Zebra dan Kantor Pemerintah: Kombinasi yang Tidak Pernah Dirancang Semesta",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.281685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Alasan-mengapa-tidak-boleh-membawa-zombie.md",
+      "title": "Mengapa Membawa Zombie Hanyalah Ide yang Sangat Buruk",
+      "path": "chatgpt/tematik/Alasan Tidak Boleh Membawa/Alasan-mengapa-tidak-boleh-membawa-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:05.282686+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1619,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1619,
+  "lastUpdated": "2025-05-09T03:25:52.827405+00:00"
+}

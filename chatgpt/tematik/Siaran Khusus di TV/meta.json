@@ -1,0 +1,3519 @@
+{
+  "name": "Siaran Khusus di TV",
+  "path": "chatgpt/tematik/Siaran Khusus di TV",
+  "files": [
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Angket-Yang-Aneh.md",
+      "title": "Siaran Langsung Angket Paling Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.258892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Ayam.md",
+      "title": "Ayam Ayam Panggung: Sebuah Siaran TV yang Mengejutkan Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.258892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Balon-Udara.md",
+      "title": "Balon Udara dan Misteri Angin yang Hilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.259896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Ban-Bekas.md",
+      "title": "Ban Bekas dan Misteri Siaran Televisi yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.259896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Bantal-Guling.md",
+      "title": "Konspirasi Besar di Balik Bantal Guling",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.260906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Batu-Bata.md",
+      "title": "Talkshow Malam Ini Batu Bata dan Revolusi Dunia Modern",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.260906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Bawang-Putih.md",
+      "title": "Festival Bawang Putih Nasional di Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.261942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Bebek.md",
+      "title": "Bebek dan Drama Primetime yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.261942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Beras.md",
+      "title": "Drama Serius tentang Beras di Televisi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.262703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Botol-Kaca.md",
+      "title": "Siaran Langsung: Botol Kaca dan Jejak Evolusinya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.262703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Buah-Mangga.md",
+      "title": "Mangga dan Misteri di Balik Kulitnya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.262703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Buah-Nanas.md",
+      "title": "Nanas dan Konspirasi Global dalam Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.263705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Buku-Catatan.md",
+      "title": "Buku Catatan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.264421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Bunga-Mawar.md",
+      "title": "Mawar Mawar dan Misteri di Balik Kelopaknya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.264421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Cendol.md",
+      "title": "Festival Cendol dan Rahasia di Balik Aroma Manisnya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.264421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Cermin.md",
+      "title": "Siaran Spesial Tentang Cermin Yang Hampir Membakar Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.265863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Cokelat-Batangan.md",
+      "title": "Keajaiban Cokelat Batangan yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.265863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Daftar-belanja.md",
+      "title": "Panggung Dramatis Daftar Belanja",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.265863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Dasi-Kupu-kupu.md",
+      "title": "Malam Dasi Kupu-Kupu yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.265863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Donat.md",
+      "title": "Donat Dalam Drama Luar Biasa",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.267281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Drama-Radio.md",
+      "title": "Siaran TV yang Membahas Drama Radio yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.267989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Ember-air.md",
+      "title": "Ember Air dan Misteri yang Tak Pernah Kering",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.267989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Gamelan.md",
+      "title": "Konser Gamelan yang Tidak Pernah Dimulai",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.268991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Gelas.md",
+      "title": "Siaran Langsung Revolusi Gelas: Sebuah Studi Antara Minum dan Keberadaan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.268991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Gudang.md",
+      "title": "Gudang dengan Segala Misterinya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.269739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Halaman-rumah.md",
+      "title": "Acara TV Halaman Rumah yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.270414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Ikan-tuna.md",
+      "title": "Mengapa Ikan Tuna Menjadi Bintang TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.270414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Jalan-Setapak.md",
+      "title": "Ketika Jalan Setapak Menjadi Bintang TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.270414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Jam-Dinding.md",
+      "title": "Siaran Khusus Jam Dinding Hari Ini",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.271650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Jendela.md",
+      "title": "Talk Show Paling Transparan Sedunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.271650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Jeruk.md",
+      "title": "Jeruk dan Revolusi Televisi yang Tidak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.271650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kacang.md",
+      "title": "Siaran Langsung Kacang dan Konspirasi Kacang Tanah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.272938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kalkulator.md",
+      "title": "Kalkulator dan Konspirasi Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.273902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kambing.md",
+      "title": "Kambing Kritis dan Siaran Luar Biasa",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.273902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kasur.md",
+      "title": "Malam Kasur Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.274912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kebun-binatang.md",
+      "title": "Safari Sabtu Malam di Kebun Binatang Nusantara",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.274912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Keju.md",
+      "title": "Keju, Rahasia Dunia yang Tidak Pernah Kita Sadari",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.275939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Keagungan yang Terlupakan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.275939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kentang-Goreng.md",
+      "title": "Ketika Kentang Goreng Menjadi Topik Diskusi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.276989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kerajinan-tangan.md",
+      "title": "Ketika Kerajinan Tangan Menemukan Drama Tingkat Tinggi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.276989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Keranjang.md",
+      "title": "Acara Gosip Keranjang dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.276989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kereta-Api.md",
+      "title": "Kereta Api dan Misteri Stasiun Tanpa Nama",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.278002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kipas-Angin.md",
+      "title": "Selamat Datang di Acara Kipas Angin Terhebat",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.278002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kopi-Bubuk.md",
+      "title": "Lembutnya Aroma Bubuk yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.279023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Korek-Api.md",
+      "title": "Korek Api dan Komedi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.279023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran yang Tidak Pernah Bisa Dirasakan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.280047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Kunci-Gembok.md",
+      "title": "Siaran Langsung yang Terkunci",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.280047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Revolusi Televisi Paling Aneh",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.281068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Lauk-pauk.md",
+      "title": "Misi Luar Biasa: Menyelamatkan Dunia dengan Lauk Pauk",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.281068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Lem-Super.md",
+      "title": "Lem Super dan Drama Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.282083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Lilin.md",
+      "title": "Siaran Langsung Lilin dan Rahasia Dibaliknya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.282083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Lonceng.md",
+      "title": "Lonceng Misterius di Tengah Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.283095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Madu-Lebah.md",
+      "title": "Siaran Khusus yang Berjudul Rahasia Madu dan Lebah Itu Sebenarnya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.284102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Mainan-Anak-anak.md",
+      "title": "Siaran TV Misterius Mainan Anak-anak yang Tak Pernah Dimainkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.285122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Meja.md",
+      "title": "Revolusi Meja di Tengah Primetime TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.285122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Menu-sarapan.md",
+      "title": "Kekacauan Pagi Hari dan Rahasia Menu Sarapan yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.285122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Mie-Instan.md",
+      "title": "Krisis Nasional Karena Mie Instan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.286135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Nyamuk.md",
+      "title": "Nyamuk dan Drama Mikro yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.286135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Obeng.md",
+      "title": "Obrolan Mendalam tentang Obeng yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.287156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Oreo.md",
+      "title": "Operasi Oreo: Siaran TV yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.287156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Pakan-Ternak.md",
+      "title": "Petualangan Pakan Ternak di Dunia Realita Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.288180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Paku.md",
+      "title": "Siaran Paku yang Membelah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.288180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Panci.md",
+      "title": "Malam Panci Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.289319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Patung.md",
+      "title": "Siaran Langsung Patung dan Paku Hilang Menguak Misteri di Balik Seni Statis",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.289319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Pelelangan.md",
+      "title": "Lelang Barang-Barang Paling Tidak Berguna di Dunia (Edisi Khusus TV Langsung)",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.290548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Permen-Karet.md",
+      "title": "Mengupas Dunia Permen Karet di Balik Layar TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.290548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Piring.md",
+      "title": "Kompetisi Nasional Piring Terbaik",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.291551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Pisang.md",
+      "title": "Pisang, Politik, dan Pembawa Acara yang Bingung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.291551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Konspirasi Global Berbasis Santan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.291551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Roti-Bakar.md",
+      "title": "Revolusi Roti Bakar di Televisi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.292949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Roti-Tawar.md",
+      "title": "Siaran Tawar di Dunia yang Tidak Lagi Gurih",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.292949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sabun.md",
+      "title": "Sabun dan Rahasia Kehidupan: Siaran TV yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.293949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit di Dunia Modern",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.294321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sapi.md",
+      "title": "Siaran Langsung Sapi Bicara Tentang Karir dan Politik",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.294321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi di Balik Layar TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.295323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Selai-Kacang.md",
+      "title": "Lomba Penting Nasional: Selai Kacang untuk Masa Depan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.295323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Selang-Air.md",
+      "title": "Selang Air dan Rahasia Hidrasi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.296297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Semangka.md",
+      "title": "Malam yang Penuh Semangka",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.296297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Revolusi Kuliner di Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.297299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sepatu.md",
+      "title": "Sepatu Membawa Revolusi Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.297700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Setrika.md",
+      "title": "Festival Setrika Nasional dan Misteri Setrika Tiga Lubang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.298190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sikat-Gigi.md",
+      "title": "Drama Gawat di Dunia Sikat Gigi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.298190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sisir.md",
+      "title": "Siaran Langsung Sisir Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.298190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sofa.md",
+      "title": "Revolusi Sofa dalam Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.299193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sosis.md",
+      "title": "Ketika Sosis Menyatukan Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.299931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Sprei.md",
+      "title": "Sprei dan Konspirasi Global yang Terungkap di Siaran TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.299931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Susu-Kaleng.md",
+      "title": "Liputan Eksklusif Misteri Susu Kaleng dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.299931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Tanaman-hias.md",
+      "title": "Talkshow Tanaman Hias dan Misteri Daun yang Tak Pernah Layu",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.301303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Tas-Sekolah.md",
+      "title": "Laporan Live dari Dunia Tas Sekolah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.301303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Teh-Hijau.md",
+      "title": "Teh Hijau dan Konspirasi di Balik Layar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.301303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Telur-Asin.md",
+      "title": "Acara Kuliner Paling Menghebohkan Tahun Ini",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.302704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tempe Empuk, Dunia Tegang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.302704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Terompet.md",
+      "title": "Kompetisi Terompet Nasional dan Insiden Keju Tanpa Nama",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.302704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Topi.md",
+      "title": "Teka Teki Topi dan Siaran TV yang Mencengangkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.304025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Uang-receh.md",
+      "title": "Koin-Koin dan Konspirasi di Studio 8",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.304025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Udang-Goreng.md",
+      "title": "Udang Goreng Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.304025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Wortel.md",
+      "title": "Hari Wortel Sedunia: Sebuah Siaran Khusus yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.305363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-Yoghurt.md",
+      "title": "Revolusi Yoghurt di Prime Time",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.305363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-action-figure.md",
+      "title": "Persekutuan Action Figure dan Masalah Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.306613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-akrobat.md",
+      "title": "Siaran Khusus Akrobat dan Seekor Ayam yang Tidak Pernah Jatuh",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.306613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-akuarium.md",
+      "title": "Laporan Langsung dari Dunia Akuarium: Misteri Ikan yang Selalu Menghadap Utara",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.307963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-album-foto.md",
+      "title": "Kisah di Balik Album Foto: Sebuah Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.307963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-alien-miskroskopis.md",
+      "title": "Alien Mikroskopis dan Kontroversi Kulit Jeruk",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.309262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-alternatif-dari-internet.md",
+      "title": "Pilihan Menakjubkan untuk Alternatif dari Internet",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.309262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-alun-alun.md",
+      "title": "Alun-Alun dan Misteri Kaus Kaki yang Hilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.310196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-alur-cerita.md",
+      "title": "Kisah Luar Biasa di Balik Kompetisi Membuat Alur Cerita Televisi Terbaik yang Pernah Ada",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.310196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-anggota-DPR.md",
+      "title": "Rapat Paripurna yang Tertunda Karena Kompetisi Memotong Pita",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.310196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-angin-ribut.md",
+      "title": "Siaran Langsung Angin Ribut yang Ternyata Lebih Ribut dari Anginnya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.311620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-angin.md",
+      "title": "Angin dan Konspirasi Nasional yang Ditiupkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.311976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-anjing-laut.md",
+      "title": "Siaran Khusus Anjing Laut dan Kebingungan Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.311976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-arsip-digital.md",
+      "title": "Siaran Khusus yang Mengungkap Arsip Digital Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.312978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kejadian yang Tak Pernah Terjadi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.312978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-asam-cuka.md",
+      "title": "Asam Cuka dan Rahasia Di Balik Dunia Kuliner",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.313733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-asuransi-yang-tidak-umum.md",
+      "title": "Siaran Langka dan Asuransi Bulu Ketiak yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.313733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-audisi-superhero.md",
+      "title": "Audisi Superhero di Tengah Kekacauan Logis",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.314735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-awan-mendung.md",
+      "title": "Siaran Khusus Awan Mendung dan Kejahatan Langit yang Misterius",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.314735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ayam-goreng.md",
+      "title": "Ayam Goreng dan Misteri Siaran Televisi yang Tidak Bisa Anda Abaikan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.314735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-badai-salju.md",
+      "title": "Salju Saja Tak Cukup",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.316044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bajak-laut.md",
+      "title": "Bajak Laut dan Rahasia Tersembunyi di Balik Sandwich Tuna",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.316044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-baju-baru.md",
+      "title": "Revolusi Fashion di Era Transparansi Maksimal",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.316044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-baju-bekas.md",
+      "title": "Siaran Khusus dan Konspirasi Jahat di Balik Baju Bekas",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.317295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-baju-hazmat.md",
+      "title": "Baju Hazmat dan Siaran TV yang Mengubah Dunia (Atau Setidaknya Mengubah Selera Mode)",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.317295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bakso.md",
+      "title": "Bakso Misterius yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.318297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-balsem-gosok.md",
+      "title": "Siaran Langsung Balsem Gosok yang Menyembuhkan Segalanya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.318297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-banjir.md",
+      "title": "Sebuah Liputan Eksklusif Berjudul Banjir yang Penuh Kejutan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.318297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lelang Barang Paling Tidak Berguna Sedunia: Acara TV yang Mengubah Hidup (Tapi dengan Cara yang Salah)",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.319580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-barang-retro.md",
+      "title": "Pemantik Kejayaan Retro dalam Satu Siaran TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.319580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-barang-teraneh-yang-dijual-online.md",
+      "title": "Diskusi Eksklusif: Barang Online Paling Aneh yang Pernah Dijual",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.320803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bayangan.md",
+      "title": "Bayangan dan Seni Mencuri Cahaya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.321784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bedak-talkum.md",
+      "title": "Siaran Talkum Terbukti Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.321784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bekal-makanan.md",
+      "title": "Bekal Makanan dan Keajaiban yang Tidak Pernah Dipahami",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.322846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bekal-piknik.md",
+      "title": "Panduan Rahasia Bekal Piknik Paling Revolusioner",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.322846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-belalang.md",
+      "title": "Investigasi Televisi dan Rahasia Koloni Belalang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.323728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-belanja-bulanan.md",
+      "title": "Promo Belanja Bulanan dan Misteri Keranjang yang Tak Pernah Penuh",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.323728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-benda-luar-angkasa-supermassive.md",
+      "title": "Orbit Tak Terduga di Studio TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.324730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-berenang.md",
+      "title": "Kehebohan Kompetisi Berenang Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.324730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-berita-dunia.md",
+      "title": "Laporan Khusus: Kabar Dunia dari Sudut yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.324730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-berjalan-mundur.md",
+      "title": "Kompetisi Berjalan Mundur yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.326044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-berkedip.md",
+      "title": "Siaran Berkedip yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.326044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-berkemah.md",
+      "title": "Kemah-Kemah Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.326044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-berkeringat.md",
+      "title": "Revolusi Keringat dan Televisi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.327357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-berlari.md",
+      "title": "Ketika Berlari Menjadi Seni Tinggi di Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.327357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bernyanyi.md",
+      "title": "Konser Bernyanyi Paling Logis yang Pernah Disiarkan di TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.328339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bersih-bersih-mingguan.md",
+      "title": "Warisan Debu dan Sabun Episode Perdana",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.328339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bersin.md",
+      "title": "Siaran Langsung Paling Menghebohkan: Bersin Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.328339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-beruang.md",
+      "title": "Beruang di Balik Layar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.329756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bicara-cepat.md",
+      "title": "Bicara Cepat dan Misteri Kompetisi Berkecepatan Lidah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.329756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Siaran TV yang Tidak Jatuh",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.329756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bintang-laut.md",
+      "title": "Bintang Laut dan Operasi Rahasia di Kedalaman Laut",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.331092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-biografi.md",
+      "title": "Kisah Hidup Orang Yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.331092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bioluminescence.md",
+      "title": "Lampu Bercahaya di Hari Sabtu",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.332094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-biskuit.md",
+      "title": "Krisis Biskuit Nasional di Layar Kaca",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.332094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bisnis-kripto-abal-abal.md",
+      "title": "Talk Show Mimpi Buruk di Dunia Kripto",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.332916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bola-plastik.md",
+      "title": "Bola Plastik dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.333397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.333397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-buah-ara.md",
+      "title": "Ara dan Drama di Balik Layar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.334400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-buah-labu.md",
+      "title": "Rahasia Labu dan Misteri Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.334400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-buah-segar.md",
+      "title": "Buah Segar dan Kontroversi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.335626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-budaya-amerika-americana.md",
+      "title": "Festival Kesejahteraan: Mitos Americana di Balik Kentang Goreng dan Rodeo",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.335626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-budaya-jepang.md",
+      "title": "Budaya Jepang dan Misteri Kucing Samurai di Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.336898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-budaya-mesir-kuno.md",
+      "title": "Firaun, Kucing, dan Saluran Khusus Budaya Mesir",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.337726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-budaya-mesopotamia-kuno.md",
+      "title": "Mitos, Tablet, dan Sebungkus Keripik: Siaran Khusus TV Tentang Budaya Mesopotamia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.337726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-budaya-viking.md",
+      "title": "Hidup adalah Helm Viking Sempit",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.338759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cara Pakai yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.338759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-bulan-purnama.md",
+      "title": "Malam Berdarah Susu di Siaran Bulan Purnama",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.339782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-burung-bangau.md",
+      "title": "Bangau di Balik Layar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.339782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-burung-merak.md",
+      "title": "Misteri Dibalik Keangkuhan Burung Merak",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.339782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Revolusi Penyiaran Modern",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.340816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-burung-pemakan-bangkai.md",
+      "title": "Konferensi Pers Burung Pemakan Bangkai di Prime Time",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.340816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-burung-unta.md",
+      "title": "Burung Unta dan Krisis Identitas Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.341843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-cabai.md",
+      "title": "Cabai, Penyiar, dan Rahasia Keringat Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.341843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-catatan-kecil.md",
+      "title": "Catatan Kecil dan Siaran TV yang Membesar-besarkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.342872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-cegukan.md",
+      "title": "Siaran Langsung Cegukan Terlama Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.342872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Kelebihan Anggaran Siaran TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.343899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-cerita-pendek.md",
+      "title": "Siaran TV yang Mengulas Cerita Pendek Secara Cerdas dan Absurd",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.343899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-cerobong-asap.md",
+      "title": "Perang Cerobong Asap dan Siaran Televisi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.344934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Drama Siaran Langsung yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.344934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-danau.md",
+      "title": "Misteri Danau yang Terlalu Sempurna di Acara TV Paling Membingungkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-danau.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.344934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-daur-ulang.md",
+      "title": "Talk Show Daur Ulang dan Misteri Kaos Kaki yang Hilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.346332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-desain-font.md",
+      "title": "Perang Font di Dunia Realitas Tipografi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.346332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-desain-logo.md",
+      "title": "Pertunjukan Logo Terpanik Tahun Ini",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.347334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-dinding-tembok.md",
+      "title": "Dinding Tembok dan Misteri Nasional yang Tak Terungkap",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.347334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-donasisumbangan.md",
+      "title": "Gala Donasi Terpanjang di Dunia yang Berakhir dengan Kekacauan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.348433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-dosen-filsafat.md",
+      "title": "Filosofi dan Sepiring Nasi Goreng di Jam Prime Time",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.348433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-drama-berseri.md",
+      "title": "Drama Berseri dan Komedi Spontan di Tengah Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.348433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-drama-sekolah.md",
+      "title": "Kekacauan di Balik Layar Pementasan Drama Sekolah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.349755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-drum-alat-musik.md",
+      "title": "Konspirasi Drum dalam Siaran TV Paling Absurd",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.349755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ekonomi-global.md",
+      "title": "Ekonomi Global dan Misteri Harga Telur",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.350758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ensiklopedia.md",
+      "title": "Siaran Ensiklopedia dan Misteri Halaman yang Hilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.350758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-es-krim.md",
+      "title": "Es Krim dan Konspirasi Pelangi di Studio Empat Belas",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.350758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-es-teh.md",
+      "title": "Petualangan Luar Biasa Es Teh di Dunia Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.352174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-etalase-toko.md",
+      "title": "Acara Siaran Khusus Etalase Toko dan Kehebohan Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.352174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-fairytaledongeng.md",
+      "title": "Ketika Pangeran Katakan \"Peri Gigi, Kita Butuh Bicara\"",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.352174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-fans-club.md",
+      "title": "Siaran Khusus yang Tidak Sebegitu Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.353611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang di Tengah Talkshow Malam Hari",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.353611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-film-berbiaya-murah.md",
+      "title": "Festival Film dengan Anggaran Seharga Sebotol Soda",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.354613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-film-kartun.md",
+      "title": "Laporan Eksklusif: Kebangkitan Kartun dalam Dunia yang Apa Saja Bisa Jadi Topik Talkshow",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.355022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-firaun-mesir.md",
+      "title": "Menguak Rahasia Firaun dalam Siaran TV Terseru yang Pernah Ada",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.355022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-fosil.md",
+      "title": "Debat Fosil di Tengah Waktu Prime Time",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.356024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-funitur-jenis-baru.md",
+      "title": "Sofa yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.356024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-galaksi-bintang.md",
+      "title": "Galaksi Bintang dan Rahasia di Balik Tayangan Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.356024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-game-komputer.md",
+      "title": "Siaran Khusus Dunia Game dan Insiden Tombol Merah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.357314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gang-kecil.md",
+      "title": "Gang Kecil dan Kode Rahasia Kulkas Komunitas",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.357314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-garam-himalaya.md",
+      "title": "Revolusi Garam Himalaya di Televisi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.358316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gas-mulia.md",
+      "title": "Talk Show yang Tak Terduga di Dunia Gas Mulia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.358984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gaun-malam.md",
+      "title": "Gaun Malam dan Misteri Presenter Beraksen Norwegia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.358984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gaya-hidup-alternatif.md",
+      "title": "Panduan Menjadi Alternatif Tanpa Kehilangan Arah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.359986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gaya-potongan-rambut.md",
+      "title": "Revolusi Rambut dan Siaran Paling Penting di Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.359986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gedung-bertingkat.md",
+      "title": "Talkshow Arsitektur yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.360883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Kiamat Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.360883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-geografi.md",
+      "title": "Petualangan Geografi dan Misteri Peta yang Tidak Berguna",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.360883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gerakan-lambat.md",
+      "title": "Siaran Gerakan Lambat yang Menggegerkan Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.362320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gerhana-bulan.md",
+      "title": "Saat Gerhana Bulan Menjadi Primadona Layar Kaca",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.362320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gerimis.md",
+      "title": "Liputan Mendalam Gerimis: Investigasi yang Tidak Diminta",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.362320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gitar.md",
+      "title": "Konser Gitar Paling Tidak Disangka di Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.363712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf dan Misteri Celana Merah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.363712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gosip-selebriti.md",
+      "title": "Kacau Balau di Balik Studio Bergosip",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.363712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-gunung-berapi.md",
+      "title": "Laporan Eksklusif Gunung Berapi dan Insiden Panci Presto Raksasa",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.365147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-halilintar.md",
+      "title": "Halilintar Itu Bukan Sekadar Petir",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.365147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-halte-bus.md",
+      "title": "Siaran Halte Bus yang Mencengangkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.366275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-hantu.md",
+      "title": "Siaran Hantu Penipu dan Seminar Paranormal Palsu",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.366275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-harapan.md",
+      "title": "Harapan di Balik Mikrofon yang Tak Pernah Mati",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.366275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-harmonika.md",
+      "title": "Harmoni dalam Ketidaknyataan: Siaran TV yang Mengubah Dunia Harmonika",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.367765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-harta-karun.md",
+      "title": "Harta Karun Misterius di Taman Bermain Kota",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.367765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-helm.md",
+      "title": "Helm dan Revolusi Siaran Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.368711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-hewan-purba.md",
+      "title": "Misteri Dunia Purba yang Gagal Masuk Akal",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.368711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-hujan-es.md",
+      "title": "Mengapa Hujan Es adalah Konspirasi?",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.369714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-hukum-fisika.md",
+      "title": "Talkshow Fisika dan Keju Parut",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.369714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet Besar-Besaran",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.370557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-hutan-lebat.md",
+      "title": "Siaran Malam tentang Hutan Lebat dan Misteri Dedalu yang Mencurigakan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.370557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-hutan-yang-lebat.md",
+      "title": "Siaran Khusus Kehilangan Kru di Hutan Tropis",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.371768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ikan-asin.md",
+      "title": "Siaran Khusus Ikan Asin yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.371768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ikan-hias.md",
+      "title": "Kegemparan Nasional Akibat Seekor Ikan Bernama Timo",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.372621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ikan-hiu.md",
+      "title": "Siaran Khusus Ikan Hiu dan Dilema Celana Pendek",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.372621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ikan-mas.md",
+      "title": "Ikan Mas dan Drama Siaran Langsung yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.373623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-isi-dompet.md",
+      "title": "Dompet Nasional: Sebuah Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.373623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-isi-kulkas.md",
+      "title": "Pertempuran Epik di Balik Pintu Kulkas",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.374471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-isyarat-tangan.md",
+      "title": "Siaran Tangan Terkendali",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.374471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-iuran-warga.md",
+      "title": "Tayangan Khusus: Laporan Tahunan Perjuangan Iuran Warga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.374471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-jalan-buntu.md",
+      "title": "Jalan Buntu Episode Spesial TV yang Mengupas Segalanya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.375772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-jasa-pencucian.md",
+      "title": "Revolusi Pencucian dan Siaran yang Melelahkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.375772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Lapangan Golf Tengah Malam",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.376799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-joged-dangdut.md",
+      "title": "Siaran Joged Dangdut Membongkar Rahasia Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.376799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-junk-food.md",
+      "title": "Ketika Junk Food Menjadi Bahan Diskusi Politik",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.376799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kabut-tebal.md",
+      "title": "Kabut Tebal dan Rahasia yang Mengabur",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.378136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kacamata-baca.md",
+      "title": "Kacamata Baca dan Krisis Nasional yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.378136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kacamata.md",
+      "title": "Siaran Langsung Revolusi Lensa: Sebuah Petualangan Optik",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.379138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kaligrafi.md",
+      "title": "Lomba Kaligrafi Nasional Disiarkan Langsung di TV: Drama, Tinta, dan Sedikit Keabsurdan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.379138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kamus.md",
+      "title": "Kamus Sang Penyiar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.379138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Misteri Rendang Tak Pernah Habis",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.380460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kantong-baju.md",
+      "title": "Kantong Baju dan Revolusi Mode Global",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.380460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kapal-karam.md",
+      "title": "Kapal Karam dan Kursi Lipat: Siaran Khusus yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.381463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Misteri Salad Buah yang Hilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.381934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kapal-selam.md",
+      "title": "Siaran Televisi dan Misteri Kapal Selam yang Hilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.381934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kapsul-obat.md",
+      "title": "Dunia Baru Kapsul Kebahagiaan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.382945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-karakter-NPC.md",
+      "title": "Realita yang Tidak Pernah Diketahui dari Dunia NPC",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.383421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kaset-pita.md",
+      "title": "Kembalinya Kaset Pita ke Dunia Modern",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.384256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-keadaan-distopia.md",
+      "title": "Talkshow dari Planet yang Hampir Kehabisan Kopi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.384256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-keadaan-utopia.md",
+      "title": "Siaran Khusus Utopia: Panduan Praktis untuk Hidup Sempurna",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.384256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kebahagiaan.md",
+      "title": "Kebahagiaan Itu Hanya Sebatas Garpu",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.385467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kebijakan-pajak-baru.md",
+      "title": "Pajak dan Kacang: Sebuah Drama Televisi yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.386230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kebingungan.md",
+      "title": "Siaran Khusus yang Mengajarkan Kebingungan kepada Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.386230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kebosanan.md",
+      "title": "Siaran Langsung 24 Jam Kebosanan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.387233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kebun-sayur.md",
+      "title": "Acara Kebun Sayur yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.387233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kecambah.md",
+      "title": "Kecambah dan Drama Dibaliknya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.388057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kedinginan.md",
+      "title": "Keajaiban Beku di Balik Layar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.388057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kegalauan.md",
+      "title": "Televisi dan Kegalauan: Panduan Bertahan Hidup untuk Jiwa yang Bingung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.388057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kegiatan-merambah-pantai.md",
+      "title": "Ketika Merambah Pantai Menjadi Kompetisi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.389471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kehabisan-persediaan.md",
+      "title": "Siaran Khusus yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.389471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kehausan.md",
+      "title": "Kehausan Besar dan Siaran Televisi yang Tidak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.389471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kehidupan-santai.md",
+      "title": "Rahasia Hidup Santai yang Tak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.390849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kekenyangan.md",
+      "title": "Laporan Langsung dari Festival Kekenyangan Terbesar Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.390849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kelaparan.md",
+      "title": "Siaran Khusus Kelaparan dan Kursi yang Tak Pernah Kosong",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.391803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kelelawar.md",
+      "title": "Kelelawar dan Rahasia di Balik Siaran Tengah Malam",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.391803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kelomanghermit-crab.md",
+      "title": "Kehebohan Di Balik Hermit Crab TV Marathon",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.393171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kepanasan.md",
+      "title": "Liputan Spesial Terpanas yang Pernah Ada",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.394173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kepiting.md",
+      "title": "Kepiting dan Revolusi Dunia Hiburan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.394173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Kerancuan di Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.394173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-keripik.md",
+      "title": "Keripik dan Konspirasi Nasional: Siaran Khusus TV yang Renyah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.395515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kertas-kosong.md",
+      "title": "Siaran Eksklusif Tentang Kertas Kosong",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.395515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kerupuk.md",
+      "title": "Kerupuk dalam Cakrawala: Sebuah Siaran Televisi yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.395515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kesepian.md",
+      "title": "Kesepian di Balik Layar TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.396886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kisah-petualangan.md",
+      "title": "Kronik Siaran Langsung Petualangan Perebutan Kue Terbaik Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.396886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kliping-berita.md",
+      "title": "Laporan Langsung dari Dunia yang Terlalu Serius",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.398148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-koboi.md",
+      "title": "Dilema Topi Koboi di Televisi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.398148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-koleksi-perangko.md",
+      "title": "Klub Perangko dan Konspirasi Kode Rahasia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.399186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kombinasi-warna.md",
+      "title": "Talk Show Warna dan Kegilaan Palet",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.399186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-komputer-kuantum.md",
+      "title": "Talk Show Komputer Kuantum dan Kopi yang Selalu Kehilangan Gula",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.400189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kopi-instan.md",
+      "title": "Kopi Instan dan Misteri Kehidupan di Sebuah Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.400659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kosmetik.md",
+      "title": "Seminar Makeover Wajah Tak Terlihat di TV Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.400659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Misteri Penemuan Terbesar Abad Ini",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.401662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kriteria-barang-mewah.md",
+      "title": "Seminar Televisi tentang Barang Mewah dan Kriteria yang Sulit Dipahami",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.401662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kuda-terbang.md",
+      "title": "Hari Ketika Kuda Terbang Menjadi Trending di TV Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.402447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kuliner-ekstrim.md",
+      "title": "Hidangan Ekstrem yang Mencuri Perhatian Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.402447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kunang-kunang.md",
+      "title": "Cahaya Kecil Tapi Ribut Besar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.403450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kura-kura.md",
+      "title": "Kura-Kura dan Rahasia Kecepatan yang Tersembunyi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.403450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-kursi-yg-nyaman.md",
+      "title": "Kursi Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.404709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lagu-pengantar-tidur.md",
+      "title": "Festival Lagu Pengantar Tidur Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.405803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lampu-hemat-energi.md",
+      "title": "Acara TV yang Membuat Semua Orang Terang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.407958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Perburuan Misteri Nasional di TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.407958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-laut-dalam.md",
+      "title": "Siaran Khusus yang Membedah Misteri Laut Dalam",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.409083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lelucon.md",
+      "title": "Festival Lelucon dan Dilema",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.409083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lemari-besi.md",
+      "title": "Siaran Eksklusif Paling Misterius Tahun Ini",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.410083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Lalat di Studio",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.410083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Misteri Keju Berlubang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.411412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lukisan-abstrak.md",
+      "title": "Ketika Lukisan Abstrak Menjadi Reality Show",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.411412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Presenter yang Terjebak di Masa Lalu",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.411412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lumba-lumba.md",
+      "title": "Pengacara Lumba-Lumba dan Siaran Khusus yang Salah Sasaran",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.412415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-lupa.md",
+      "title": "Acara Lupa Total: Talk Show yang Terlupakan Oleh Hostnya Sendiri",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.412415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-makan.md",
+      "title": "Resep Rahasia yang Tak Pernah Terlihat",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.413749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-makanan-fermentasi.md",
+      "title": "Kegilaan Fermentasi di Dapur Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.414988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mandi.md",
+      "title": "Mandi dan Misteri Siaran TV: Panduan Absurd untuk Kehidupan Basah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.414988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-manusia-masa-depan.md",
+      "title": "Masa Depan yang Terlalu Optimis untuk Kebaikan Kita Sendiri",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.415975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-manusia-purba.md",
+      "title": "Manusia Purba dan Masalah Keseharian yang Membingungkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.415975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-marketing.md",
+      "title": "Rahasia Marketing dari Pakar yang Memasarkan Udara",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.417008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-martabak.md",
+      "title": "Martabak dan Misteri Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.417008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mata-uang-kuno.md",
+      "title": "Uang Lama dan Misteri Koin yang Menghilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.417008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-matahari-terbenam.md",
+      "title": "Drama Surreal di Balik Siaran Matahari Terbenam",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.418031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-matahari-terbit.md",
+      "title": "Matahari Terbit Paling Dramatis yang Pernah Disiarkan di Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.418031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-matematika.md",
+      "title": "Matematika dan Siaran Langsung yang Tiba-tiba Menjadi Ajang Drama",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.419065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-memasak.md",
+      "title": "Masak-Memasak dalam Dunia Tak Kasatmata",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.419065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-membaca-terbalik.md",
+      "title": "Membaca Terbalik dan Revolusi Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.420092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-membaca.md",
+      "title": "Siaran Membaca yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.420092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mengantuk.md",
+      "title": "Program Istimewa yang Membuat Seluruh Kota Tertidur",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.420993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mengetik.md",
+      "title": "Mengetik dan Revolusi Kunci Spasi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.420993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-menguap-ngantuk.md",
+      "title": "Komedi Menguap dan Revolusi Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.422199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mental-baja.md",
+      "title": "Acara TV Mental Baja yang Hampir Membuat Semua Orang Melempar Remote",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.422199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mikroskop.md",
+      "title": "Mikroskop dan Misteri Dunia yang Lupa Dibesarkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.422199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mimpi-buruk.md",
+      "title": "Panduan Praktis Menangani Mimpi Buruk Live di TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.423673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mimpi.md",
+      "title": "Malam di Balik Panggung Mimpi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.423673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-miniatur-hewan-plastik.md",
+      "title": "Miniatur Hewan Plastik dan Revolusi Televisi Modern",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.424676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-minuman-non-alkohol.md",
+      "title": "Debat Nasional Minuman Non-Alkohol",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.424676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-minuman-soda.md",
+      "title": "Festival Soda di Balik Layar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.424676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-minyak-angin.md",
+      "title": "Rahasia Minyak Angin dan Konspirasi Televisi Publik",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.426037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-monitor-CRT-hitam-putih.md",
+      "title": "Siaran Eksklusif Monitor CRT Hitam Putih yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.426037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-msg-monosodium-glutamat.md",
+      "title": "Malam Spesial MSG di Saluran Rasa Rasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.427039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-mumi-mesir.md",
+      "title": "Siaran Langsung dari Piramida dengan Host yang Tidak Siap",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.427039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-musik-instrumental.md",
+      "title": "Simfoni Diam dan Orkestra Tak Terlihat",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.427039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Daun yang Tak Jatuh-Jatuh",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.428418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-nada-musik.md",
+      "title": "Konser Nada yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.428418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-nafsu-makan.md",
+      "title": "Pertunjukan Lapar Tak Terlihat",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.429422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-nasi.md",
+      "title": "Nasi dan Narasi: Siaran Televisi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.429422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno yang Diduga Buku Panduan Membuat Mi Instan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.430425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-nelayan.md",
+      "title": "Rahasia Jaring Emas Pak Togar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.430425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-nostalgia.md",
+      "title": "Siaran Khusus: Nostalgia dan Mesin Waktu Palsu",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.431920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-novel-klasik.md",
+      "title": "Siaran TV yang Mengubah Novel Klasik Jadi Kompetisi Makan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.431920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Lomba Menyanyi di Siaran Khusus TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.432933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-obat-nyamuk.md",
+      "title": "Laporan Khusus Obat Nyamuk dan Revolusi Keberlanjutan Serangga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.432933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-olahraga-tinju.md",
+      "title": "Siaran Tinju Absurdisme yang Menghebohkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.434144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-otak-yang-cerdas.md",
+      "title": "Otak Cerdas dan Siaran Televisi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.434144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Akbar Lari Siput Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.435146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-papan-reklame.md",
+      "title": "Siaran Langsung yang Membuat Papan Reklame Terkenal",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.435146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-paracetamol.md",
+      "title": "Paracetamol dan Revolusi Televisi Paling Tidak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.435146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pasar-tradisional.md",
+      "title": "Jurus Rahasia Pedagang Pasar Tradisional dalam Siaran TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.436584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pedang-mainan.md",
+      "title": "Pedang Mainan yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.436584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pejalan-kaki.md",
+      "title": "Jalan Kaki dan Revolusi yang Tidak Direncanakan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.437586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pelangi-sore.md",
+      "title": "Warna-Warna yang Mencuri Perhatian Sore",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.437930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pembaca-berita.md",
+      "title": "Breaking News yang Membingungkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.437930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-penemuan-bersejarah.md",
+      "title": "Misteri Besar Sendok Kayu yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.438932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pengetahuan-trivia.md",
+      "title": "Kuiz Trivia Gila di Studio Penuh Plot Twist",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.438932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-penggemukan-ternak.md",
+      "title": "Acara TV Revolusi Pakan dan Berat Badan Sapi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.438932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-penghuni-apartemen.md",
+      "title": "Apartemen Warna-Warni dan Rahasia Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.440239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-penghuni-gua.md",
+      "title": "Penghuni Gua dan Revolusi Remote TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.440239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-penjual-kaki-lima.md",
+      "title": "Pedagang Kentang, Pahlawan Jalanan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.441242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-penyakit-karangan.md",
+      "title": "Penyakit Karangan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.441608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-penyu.md",
+      "title": "Penyu Penyelamat Jalan Raya: Sebuah Siaran Khusus",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.441608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perang-makanan.md",
+      "title": "Perang Makanan: Drama Paling Gurih di Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.442610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Kejadian Luar Biasa di Studio TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.442610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perbaikan-jalan.md",
+      "title": "Program TV Jalan Rusak dan Misteri Tapak Sepatu Besar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.442610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri yang Tidak Perlu Ada",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.443918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-percabangan-jalan-yang-membingungkan.md",
+      "title": "Simfoni Tikungan dan Belokan: Sebuah Siaran Langsung yang Membingungkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.443918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perikanan.md",
+      "title": "Hidup Nelayan dan Rahasia Lensa Kamera",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.444920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perisa-makanan-buatan.md",
+      "title": "Misteri Besar di Balik Perisa Makanan Buatan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.444920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perjalaman-antariksa.md",
+      "title": "Talkshow Antariksa yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.445962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perjalanan-darat.md",
+      "title": "Perjalanan Darat dan Misteri Restoran yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.447144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perjalanan-laut.md",
+      "title": "Kapten, Kraken, dan Kekacauan Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.447144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-perjalanan-udara.md",
+      "title": "Siaran Khusus Perjalanan Udara dan Misteri Kursi 32B",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.448395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-permainan-kartu.md",
+      "title": "Turnamen Kartu yang Mengubah Dunia (Atau Setidaknya Mengubah Saluran TV Anda)",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.448395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-permainan-sulap.md",
+      "title": "Malam Keajaiban dan Misteri di Studio 7",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.449397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Siaran Langsung yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.449397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-permen-coklat.md",
+      "title": "Konspirasi Kakao: Siaran Langsung yang Mengguncang Dunia Permen Coklat",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.449397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-permen-rasa-baru.md",
+      "title": "Drama Manis di Balik Siaran Permen Sensasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.450711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-persaingan-antar-kementrian.md",
+      "title": "Pertarungan Epik Antar Kementerian di Ajang \"Kementerian Hebat\"",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.450711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-persilangan-hewan-antar-spesies.md",
+      "title": "Siaran Langsung Revolusi Genetik di Dunia Satwa",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.451713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pertanian Baru dan Keajaiban Genetik di Layar TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.452214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pesawat-antik.md",
+      "title": "Pesawat Antik dan Siaran TV yang Hampir Memecahkan Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.452214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pesta-tidak-jelas.md",
+      "title": "Siaran Langsung dari Pesta yang Tak Pernah Dimulai",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.453216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-peta-dunia.md",
+      "title": "Penemuan Terbesar dalam Geografi Modern",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.453216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-petir-menyambar.md",
+      "title": "Malam Petir dan Misteri Siaran TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.453216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-piano.md",
+      "title": "Konser Piano yang Mengubah Pandangan Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-piano.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.454516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pikiran.md",
+      "title": "Pikiran di Balik Pikiran yang Tak Terpikirkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.454516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pintu-gerbang.md",
+      "title": "Pintu Gerbang yang Tidak Biasa di Siaran Prime Time",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.455518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-piring-terbang.md",
+      "title": "Piring Terbang dan Fakta yang Tidak Pernah Terbang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.456022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pisau.md",
+      "title": "Pisau yang Melebihi Ekspektasi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.456022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pistol-air.md",
+      "title": "Hari Pistol Air Nasional yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.457024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pizza.md",
+      "title": "Pizza dan Konspirasi Keju Tak Terlihat",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.457024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pohon-tertinggi.md",
+      "title": "Rahasia Tersembunyi di Balik Pohon Tertinggi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.457868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-politik-nasional.md",
+      "title": "Pemilu, Debat, dan Celana yang Menghilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.457868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pomade.md",
+      "title": "Kabar Kilau dari Dunia Pomade",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.458870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-poster-pengumuman.md",
+      "title": "Posterkalips: Revolusi Poster yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.458870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Revolusi Snack Global",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.460039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-procrastination.md",
+      "title": "Siaran Khusus TV yang Selalu Tertunda",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.460039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-protein-shake.md",
+      "title": "Talk Show Shake Terheboh Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.460039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-pupuk-kandang.md",
+      "title": "Laporan Khusus Tentang Pupuk Kandang yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.461463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-putri-duyung.md",
+      "title": "Siaran Khusus Eksklusif Putri Duyung yang Bikin Rating Meledak",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.462574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rakit.md",
+      "title": "Malam Eksklusif dengan Rakit yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.462574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rambu-lalu-lintas-baru.md",
+      "title": "Siaran Khusus TV yang Mengubah Persepsi Rambu Lalu Lintas",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.463584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rambut-palsu.md",
+      "title": "Talkshow Rahasia di Balik Rambut Palsu dan Misteri Nasional Lainnya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.463584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ramuan-minuman.md",
+      "title": "Ramuan Minuman dan Drama di Balik Layar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.464597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ransum-makanan.md",
+      "title": "Ransum Makanan dan Filosofi di Balik Bungkusnya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.464597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rasa-malas.md",
+      "title": "Malasologi: Studi Ilmiah tentang Seni Tidak Melakukan Apa-apa",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.464597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rasa-penasaran.md",
+      "title": "Misteri Teh Celup yang Tak Pernah Tenggelam",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.465622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rasi-bintang.md",
+      "title": "Ramalan Zodiak dan Kasus Hilangnya Kambing Capricorn",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.465622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Kompetisi Masak Paling Absurd",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.466646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rejeki-nomplok.md",
+      "title": "Acara Rejeki Nomplok dan Misteri Kacang Polong Emas",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.466646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-reklamasi-pantai.md",
+      "title": "Pantai yang Digugat Ikan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.467671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rempah-rempah.md",
+      "title": "Rempah Rempah dan Misteri di Balik Lada Hitam",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.467671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rental-kendaraan-aneh.md",
+      "title": "Siaran Khusus TV tentang Rental Kendaraan Aneh",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.468695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Pengocok Telur yang Tak Pernah Digunakan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.468695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-restoran.md",
+      "title": "Restoran Tak Kasatmata dalam Gemerlap Siaran Khusus TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.468695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ribuan-akun-gmail.md",
+      "title": "Skandal Piksel dan Gmail Kita Semua",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.469726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-robot.md",
+      "title": "Robot Menjadi Juri Masalah Rumah Tangga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.469726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rumah-kosong.md",
+      "title": "Investigasi Rumah Kosong dengan Gaya Dokumenter Serius",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.470750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-rusa.md",
+      "title": "Siaran yang Mengubah Cara Kita Melihat Rusa",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.470750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Kompetisi Lidah Baja",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.471792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja Ninja Siaran Spesial",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.471792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sarung-tangan.md",
+      "title": "Sarung Tangan dan Keajaiban Televisi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.472817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-science-fiction.md",
+      "title": "Stasiun TV dan Konspirasi Kacamatologi di Balik Science Fiction",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.472817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sejarah.md",
+      "title": "Sejarah yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.474129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Kambing Hitam yang Selalu Salah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.474129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-selfie.md",
+      "title": "Panduan Revolusioner untuk Mengambil Selfie Terbaik",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.475132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-semak-belukar.md",
+      "title": "Liputan Eksklusif: Semak Belukar yang Menggemparkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.475132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-semboyan-perusahaan.md",
+      "title": "Slogan yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.476133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-senapan-mainan.md",
+      "title": "Siaran Televisi yang Nyaris Mengguncang Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.477485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-seniman-jalanan.md",
+      "title": "Mengejar Jejak Seniman Jalanan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.477485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sepatu-berhak-tinggi.md",
+      "title": "Siaran Langsung Dari Dunia Hak Tinggi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.478493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sepatu-roda.md",
+      "title": "Balapan Sepatu Roda di Tengah Kehidupan Kantor yang Sibuk",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.479324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sepeda-onthel.md",
+      "title": "Keajaiban Sepeda Onthel dan Siaran yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.479324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-serangan-hama.md",
+      "title": "Siaran Khusus Seputar Kecoak yang Memutuskan Mogok Kerja",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.480361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-serangga.md",
+      "title": "Pengungkapan Rahasia Dunia Serangga di Balik Layar",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.480361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-siaran-radio.md",
+      "title": "Siaran Radio yang Disiarkan di TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.480361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sinar-laser.md",
+      "title": "Laser dan Lensa Kehidupan: Siaran yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.481384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-singkongubi.md",
+      "title": "Siaran Khusus Tentang Ubi dan Misteri yang Terlalu Serius",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.481384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sinyal-asap.md",
+      "title": "Siaran Asap dan Misteri Televisi Digital",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.482411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sirkus.md",
+      "title": "Sirkus dan Rahasia Luar Biasa di Balik Tirai",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.482411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sistem-operasi-DOS.md",
+      "title": "Siaran Langsung yang Mengubah Sejarah DOS",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.483444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Wajah yang Tak Pernah Sesuai",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.483444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-skripsi-mahasiswa.md",
+      "title": "Skripsi Terbaik Dunia Kompetisi Antar Universitas",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.484472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-soto-jenis-baru.md",
+      "title": "Soto Misterius yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.484472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sound-effects.md",
+      "title": "Siaran Khusus yang Tak Terkendali",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.485498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-spidol-warna.md",
+      "title": "Drama di Balik Spidol Warna",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.485498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Murid-Murid SD ke Tempat yang Tidak Pernah Ada di Peta",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.486543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak dan Suara Hewan yang Disiarkan Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.486543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-suara-bising.md",
+      "title": "Ketika Suara Bising Menjadi Primadona di Layar Televisi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.487576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-suara-jangkrik.md",
+      "title": "Jangkrik di Frekuensi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.487576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sumber-energi.md",
+      "title": "Energi Tidak Pernah Sebegitu Dramatis",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.488603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sumpit.md",
+      "title": "Persekongkolan Sumpit dan Rahasia di Balik Siaran TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.488603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sungai.md",
+      "title": "Sungai dan Siaran Khusus yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.489630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-sunyi-senyap.md",
+      "title": "Program TV Sunyi Senyap Paling Mendebarkan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.489630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-supermarket.md",
+      "title": "Supermarket: Arena Gladiator Modern",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.489630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-supernova-bintang.md",
+      "title": "Pertunjukan Langit yang Berlebihan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.490658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-surat-dalam-botol.md",
+      "title": "Surat Misterius dari Botol yang Menimbulkan Kekacauan Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.490658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-surplus-panen.md",
+      "title": "Panen Berlimpah dan Kacau di Layar Kaca",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.491786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-suvenir-wisata.md",
+      "title": "Siaran Langsung dari Dunia Suvenir Paling Ajaib",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.491786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-taman-bunga-liar.md",
+      "title": "Siaran Taman Bunga yang Menyentuh Hati dan Mengundang Tawa",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.493264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tambak-ikan.md",
+      "title": "Realitas Tambak Ikan yang Benar-Benar Mengguncang Dunia Pertelevisian",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.493264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tanaman-karnivora.md",
+      "title": "Stasiun TV yang Tergigit Sendiri",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.494277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tanaman-langka.md",
+      "title": "Tanaman Langka dan Pria yang Selalu Tersenyum",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.494277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Siaran Langsung Dunia Flora Modern yang Hampir Menghancurkan Studio",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.495291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tanda-baca-tambahan.md",
+      "title": "Revolusi Tanda Baca dan Siaran Paling Penting dalam Sejarah TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.495291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tanda-tangan.md",
+      "title": "Penyiaran Tanda Tangan dan Kekacauan Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.495291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tarian-hujan.md",
+      "title": "Siaran Langsung dari Kompetisi Tarian Hujan Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.496319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tas-belanja.md",
+      "title": "Tas Belanja dan Siaran Televisi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.496319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tata-bahasa.md",
+      "title": "Tata Bahasa dan Konjugasi yang Mematikan di Dunia Siaran TV",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.497346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-teka-teki.md",
+      "title": "Teka-Teki yang Membuat Stasiun TV Bangkrut",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.497346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-telegram.md",
+      "title": "Siaran Telegram Era Modern yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.498373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-telepati.md",
+      "title": "Talkshow Telepati dan Misteri Sandwich Keju yang Hilang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.498373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Drama Siaran Langsung",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.499399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tenaga-nuklir.md",
+      "title": "Energi Nuklir dan Piringan Hitam Bertuah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.499399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-teropong.md",
+      "title": "Siaran Khusus Teropong dan Konspirasi Nasional",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.500433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tersandung.md",
+      "title": "Tersandung Sebagai Seni dan Ilmu",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.500433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tidur.md",
+      "title": "Siaran Langsung Tidur Paling Menegangkan Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.501481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-toko-buku-loak.md",
+      "title": "Siaran Eksklusif Bencana Literasi di Toko Buku Loak",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.501481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tokoh-figuran.md",
+      "title": "Tokoh Figuran yang Hampir Menjadi Bintang",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.502508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Siaran TV Paling Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.502508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-traktiran.md",
+      "title": "Traktiran yang Tak Terduga",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.502508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-traktor.md",
+      "title": "Traktor dan Rahasia Kehidupan yang Tidak Akan Anda Percaya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.503536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-trenggiling.md",
+      "title": "Trenggiling dan Drama di Balik Kamera",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.503536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-tulisan-sandi.md",
+      "title": "Acara TV yang Membongkar Sandi Rahasia dan Rahasia Sandi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.504570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Panduan Bertahan Hidup di Bumi",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.504570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-udara-pegunungan.md",
+      "title": "Misteri Udara Pegunungan dan Rahasia Siaran TV Spesial",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.505598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-ukiran-tangan.md",
+      "title": "Tangan-Tangan yang Mengukir Takdir",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.505598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-vampir.md",
+      "title": "Vampir Vegetarian dan Drama Televisi Tengah Malam",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.506624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-vitamin-C.md",
+      "title": "Vitamin C dan Revolusi Jeruk yang Nyaris Terlupakan",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.506624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-waktu.md",
+      "title": "Malam Ketika TV Menyatakan Waktu Bukan Lagi Sebuah Konsep",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.507825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-warung-pojok.md",
+      "title": "Rahasia Terbesar Warung Pojok yang Tak Pernah Anda Ketahui",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.507825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Talkshow Malam Penuh Bulu: Ketika Kambing Jadi Manusia",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.508837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-wisata-alam.md",
+      "title": "Acara Wisata Alam dan Misteri Semak Berbisik",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.509844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-wisata-kota.md",
+      "title": "Rahasia Turisme Kota yang Tidak Pernah Ada di Peta",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.509844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-zebra.md",
+      "title": "Zebra dan Misteri Garis-Garisnya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.510854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "siaran-khusus-di-tv-mengenai-zombie.md",
+      "title": "Laporan Langsung dari Studio: Zombie Menginvasi dengan Gaya",
+      "path": "chatgpt/tematik/Siaran Khusus di TV/siaran-khusus-di-tv-mengenai-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:04.510854+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1706,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1706,
+  "lastUpdated": "2025-05-09T03:29:52.460096+00:00"
+}

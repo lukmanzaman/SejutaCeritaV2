@@ -1,0 +1,3519 @@
+{
+  "name": "Prakarya Tugas Sekolah",
+  "path": "chatgpt/tematik/Prakarya Tugas Sekolah",
+  "files": [
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Angket-Yang-Aneh.md",
+      "title": "Misteri Angket yang Bikin Kepala Pusing",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.502203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Ayam.md",
+      "title": "Tugas Prakarya Ayam yang Berujung pada Kekacauan Berlapis-Lapis",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.514013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Balon-Udara.md",
+      "title": "Kompetisi Balon Udara dan Misteri Sang Kucing Terbang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.514533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas di Balik Lembaran Karya Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.515630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Bantal-Guling.md",
+      "title": "Kompetisi Bantal Guling Akbar di Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.638628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Batu-Bata.md",
+      "title": "Batu Bata dan Seni Ambisius Kelas Tujuh",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.639654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Bawang-Putih.md",
+      "title": "Tugas Prakarya dan Fenomena Bawang Putih Berkesadaran",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.643047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Bebek.md",
+      "title": "Bebek Kayu yang Menyebabkan Kekacauan Nasional",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.643047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Beras.md",
+      "title": "Petualangan Beras dan Seni Instalasi Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.644058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Botol-Kaca.md",
+      "title": "Kaca Botol dan Revolusi Dalam Dunia Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.645073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Buah-Mangga.md",
+      "title": "Mangga dalam Balutan Teknologi Masa Depan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.647108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Buah-Nanas.md",
+      "title": "Penemuan Besar di Balik Tugas Prakarya Nanas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.648119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan yang Menyebabkan Kepanikan Nasional",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.648119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Bunga-Mawar.md",
+      "title": "Mawar-Mawar Masalah di Tengah Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.649122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Cendol.md",
+      "title": "Tugas Cendol dan Rahasia Garpu Emas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.651134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Cermin.md",
+      "title": "Tugas Cermin dan Pasukan Reflektif",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.656150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Cokelat-Batangan.md",
+      "title": "Lomba Cokelat Batangan dan Misteri Setrika Warisan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.657263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Mengancam Keharmonisan Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.658337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Dasi-Kupu-kupu.md",
+      "title": "Dilema Dasi Kupu-Kupu dan Misteri Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.659378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Donat.md",
+      "title": "Donat yang Menentukan Masa Depan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.660413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Drama-Radio.md",
+      "title": "Radio Drama dan Karya Monumental Seribu Sinyal yang Hilang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.661472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Ember-air.md",
+      "title": "Kompetisi Prakarya Paling Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.662494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Gamelan.md",
+      "title": "Ketika Gamelan Menjadi Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.663516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Gelas.md",
+      "title": "Ketika Gelas Menjadi Tugas Sekolah yang Berbahaya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.663516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Gudang.md",
+      "title": "Gudang Berantakan dan Seni Instalasi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.663516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Halaman-rumah.md",
+      "title": "Halaman Rumah dan Misteri Pagar yang Tak Pernah Selesai",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.666996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Ikan-tuna.md",
+      "title": "Ketika Tugas Prakarya tentang Ikan Tuna Menjadi Bencana Nasional Mini",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.668046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Jalan-Setapak.md",
+      "title": "Jalan Setapak Termahal di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.669066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Jam-Dinding.md",
+      "title": "Jam Dinding yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.669066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Jendela.md",
+      "title": "Kompetisi Jendela Terhebat di Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.670066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Jeruk.md",
+      "title": "Jeruk dan Revolusi Prakarya Paling Membingungkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.670066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kacang.md",
+      "title": "Misteri Besar di Balik Kacang Polong",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.670066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kalkulator.md",
+      "title": "Kalkulator Rahasia Proyek Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.671482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kambing.md",
+      "title": "Tugas Prakarya Kambing dan Kecelakaan Paling Epik di Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.671482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kasur.md",
+      "title": "Misi Kasur Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.672785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kebun-binatang.md",
+      "title": "Kebun Binatang Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.673797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Keju.md",
+      "title": "Keju dan Pemberontakan di Ruang Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.674827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kendi-Tanah-Liat.md",
+      "title": "Ketika Kendi Tanah Liat Menjadi Pusat Konspirasi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.674827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Seni Instalasi yang Terlalu Serius",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.676016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kerajinan-tangan.md",
+      "title": "Kompetisi Kerajinan Tangan Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.676016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Keranjang.md",
+      "title": "Keranjang dan Keajaiban yang Tak Disengaja",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.677018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kereta-Api.md",
+      "title": "Tugas Prakarya Paling Absurd dan Misterius di Sejarah Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.678022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kipas-Angin.md",
+      "title": "Kegagalan Angin dan Revolusi Sains Sekolah Dasar",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.678635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kopi-Bubuk.md",
+      "title": "Festival Kopi Bubuk dan Konspirasi Meja Praktikum",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.678635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Korek-Api.md",
+      "title": "Korek Api dan Revolusi Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.678635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kue-lebaran.md",
+      "title": "Menyelamatkan Nilai Prakarya dengan Kue yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.679636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Tugas Prakarya yang Gagal Total",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.680478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Lampu-Minyak.md",
+      "title": "Revolusi Lampu Minyak di Kelas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.680478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Lauk-pauk.md",
+      "title": "Keajaiban Lauk Pauk dan Misteri Prakarya yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.681479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Lem-Super.md",
+      "title": "Tugas Lem Super yang Membawa Kehancuran (dan Kekacauan)",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.681479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Lilin.md",
+      "title": "Lilin dan Filosofi Keseimbangan Hidup di Ruang Praktikum",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.681479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Lonceng.md",
+      "title": "Lonceng Ekspresi dan Drama Komite Tugas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.682953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Madu-Lebah.md",
+      "title": "Revolusi Besar di Laboratorium Madu Kelas 8B",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.682953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Mainan-Anak-anak.md",
+      "title": "Tugas Prakarya yang Berujung pada Revolusi Dunia Mainan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.683955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Meja.md",
+      "title": "Seni Membuat Meja Terindah yang Tidak Pernah Menjadi Meja",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.684457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Menu-sarapan.md",
+      "title": "Kompetisi Menu Sarapan Paling Tidak Praktis di Sejarah Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.684457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Mie-Instan.md",
+      "title": "Revolusi Mie Instan di Aula Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.685385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Nyamuk.md",
+      "title": "Nyamuk Nyamuk di Ladang Ilusi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.685385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Obeng.md",
+      "title": "Tugas Prakarya dan Fenomena Obeng yang Terlalu Serius",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.686461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Oreo.md",
+      "title": "Petualangan Oreo dalam Dunia Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.686461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Pakan-Ternak.md",
+      "title": "Pakan Ternak dan Revolusi Roti Basi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.686461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Paku.md",
+      "title": "Tugas Sekolah dan Paku Paling Kontroversial di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.687464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Panci.md",
+      "title": "Panci dan Revolusi Kelas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.688177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Patung.md",
+      "title": "Patung Misterius dan Konspirasi di Ruang Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.688177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Pelelangan.md",
+      "title": "Lelang yang Tak Terduga di Tugas Prakarya Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.689179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Permen-Karet.md",
+      "title": "Permen Karet dan Konspirasi Kelas 7B",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.689553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Piring.md",
+      "title": "Kompetisi Prakarya Piring Terheboh di Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.690039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Pisang.md",
+      "title": "Pisang dan Seni Absurditas di Ruang Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.690039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Konspirasi Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.690039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Roti-Bakar.md",
+      "title": "Kompetisi Roti Bakar dan Misteri Mentega yang Hilang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.690039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Roti-Tawar.md",
+      "title": "Roti Tawar dan Rahasia Hidup",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.691833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sabun.md",
+      "title": "Sabun dan Kejayaan Akademik yang Licin",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.691833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sandal-Jepit.md",
+      "title": "Tugas Sandal Jepit yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.692835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sapi.md",
+      "title": "Prakarya Sapi di Sekolah: Ketika Kehidupan Menjadi Sebuah Lelucon Besar",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.692835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sapu-Lidi.md",
+      "title": "Tugas Sapu Lidi dan Seni Keberadaan yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.692835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Selai-Kacang.md",
+      "title": "Kompetisi Selai Kacang dan Teori Konspirasi di Ruang Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.694081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Selang-Air.md",
+      "title": "Selang Air dan Misteri Kebocoran Tiada Akhir",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.694081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Semangka.md",
+      "title": "Perjuangan Ilmiah Mengolah Semangka Menjadi Teknologi Masa Depan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.694081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Revolusi Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.695084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sepatu.md",
+      "title": "Sepatu Pelindung dari Serangan Gelombang Gravitasi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.696266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Setrika.md",
+      "title": "Sebuah Tugas Sekolah yang Mengukir Sejarah Setrika",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.696266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sikat-Gigi.md",
+      "title": "Lomba Sikat Gigi yang Mengubah Sejarah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.696266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sisir.md",
+      "title": "Perburuan Sisir Terbaik: Sebuah Kisah Absurd di Balik Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.697803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sofa.md",
+      "title": "Misteri Sofa yang Tidak Pernah Selesai",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.697803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sosis.md",
+      "title": "Sosis Misterius dan Kelas Prakarya yang Hampir Meledak",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.698805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Sprei.md",
+      "title": "Sprei dan Seni Melipat Kehormatan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.698805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Revolusi Seni Modern di Kelas 9B",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.698805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Tanaman-hias.md",
+      "title": "Proyek Tanaman Hias yang Hampir Membawa Peradaban ke Ambang Kehancuran",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.700109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Tas-Sekolah.md",
+      "title": "Tas Sekolah dengan Sistem Keamanan Berlebihan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.700109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Teh-Hijau.md",
+      "title": "Misi Teh Hijau dan Kompetisi Tugas Sekolah yang Aneh",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.701172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Telur-Asin.md",
+      "title": "Telur Asin dan Keajaiban Laporan Praktikum",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.701709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kisah Tempe yang Berujung pada Kompetisi Kuliner Nasional",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.701709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Terompet.md",
+      "title": "Terompet, Ayunan, dan Misteri Angin Timur",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.702711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Topi.md",
+      "title": "Kompetisi Topi Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.702711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Uang-receh.md",
+      "title": "Seni Rupiah Receh dan Rahasia Komposisi Koin",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.703518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Udang-Goreng.md",
+      "title": "Perjalanan Epik Udang Goreng dan Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.703518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Wortel.md",
+      "title": "Wortel Sebagai Lambang Revolusi Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.704521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-Yoghurt.md",
+      "title": "Yoghurt yang Membentuk Masa Depan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.704521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-action-figure.md",
+      "title": "Perjuangan Luar Biasa dan Sedikit Konyol di Kelas Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.704521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-akrobat.md",
+      "title": "Akrobat Pisang dan Misteri Keseimbangan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.705927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-akuarium.md",
+      "title": "Kegagalan Akuarium Terbesar yang Pernah Diketahui di Sejarah SMP",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.705927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-album-foto.md",
+      "title": "Album Foto Terlalu Nyata",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.706929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-alien-miskroskopis.md",
+      "title": "Alien Mikroskopis di Balik Karya Seni Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.707382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-alternatif-dari-internet.md",
+      "title": "Revolusi Surat Bertali Sebagai Alternatif Internet",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.707871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-alun-alun.md",
+      "title": "Alun-Alun itu Bukan Lingkaran",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.707871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-alur-cerita.md",
+      "title": "Alur Cerita Mencari Alur Cerita",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.708873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-anggota-DPR.md",
+      "title": "Ketika DPR Menjadi Inspirasi Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.708873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-angin-ribut.md",
+      "title": "Prakarya Angin Ribut yang Nyaris Menghancurkan Kelas 8B",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.709906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-angin.md",
+      "title": "Angin yang Tersulut Kompetisi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.709906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-anjing-laut.md",
+      "title": "Ketika Anjing Laut Menjadi Inspirasi Prakarya yang Menyebalkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.709906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Prakarya Berujung Kacau",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.711183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Balik Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.711183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-asam-cuka.md",
+      "title": "Kejadian Memalukan di Laboratorium Prakarya Kelas IX",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.712185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-asuransi-yang-tidak-umum.md",
+      "title": "Klub Asuransi untuk Kumbang dan Kaktus",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.712185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-audisi-superhero.md",
+      "title": "Audisi Superhero di Aula Serbaguna Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.713001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-awan-mendung.md",
+      "title": "Kompetisi Prakarya dan Misteri Awan Mendung",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.713001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ayam-goreng.md",
+      "title": "Ayam Goreng dan Revolusi Kantin Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.714003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-badai-salju.md",
+      "title": "Prakarya Darurat dan Badai Salju yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.714003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bajak-laut.md",
+      "title": "Ketika Kapten Bajak Laut Bertemu Kardus Bekas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.714003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-baju-baru.md",
+      "title": "Baju Baru untuk Raja Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.715301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-baju-bekas.md",
+      "title": "Revolusi Menjahit dan Misteri Sepatu Bertali Ganda",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.715301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-baju-hazmat.md",
+      "title": "Kompetisi Baju Hazmat Paling Modis di Sekolah Menengah Harapan Mandiri",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.716303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bakso.md",
+      "title": "Tragedi Bakso Super yang Mengguncang Ruang Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.716303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-balsem-gosok.md",
+      "title": "Kelas Prakarya Paling Menyengat di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.716303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-banjir.md",
+      "title": "Banjir Miniatur dan Konspirasi Ember Plastik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.717425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kompetisi Keputusasaan: Prakarya Barang Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.717425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-barang-retro.md",
+      "title": "Nostalgia Dalam Bentuk Keramik: Sebuah Drama Praktikum Yang Mengesankan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.718425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Sendok Tak Kasatmata",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.718425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bayangan.md",
+      "title": "Bayangan Yang Tidak Pernah Sama",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.719630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bedak-talkum.md",
+      "title": "Revolusi Bedak Talkum di Ruang Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.720016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bekal-makanan.md",
+      "title": "Bekal Makanan dari Dimensi yang Salah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.720720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bekal-piknik.md",
+      "title": "Piknik Paling Absurd Sepanjang Sejarah Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.720720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-belalang.md",
+      "title": "Belalang dan Perjuangan Menyelesaikan Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.721722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-belanja-bulanan.md",
+      "title": "Kompetisi Belanja Bulanan Antar Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.721722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-benda-luar-angkasa-supermassive.md",
+      "title": "Perjalanan Benda Supermassive dan Kelas yang Hampir Lulus",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.722563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-berenang.md",
+      "title": "Kolam Renang Kardus dan Juri yang Kebingungan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.722563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-berita-dunia.md",
+      "title": "Klub Koran Dunia dan Kejadian yang Tidak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.722563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-berjalan-mundur.md",
+      "title": "Seni Berjalan Mundur dan Misteri Sepatu Arah Terbalik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.723633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-berkedip.md",
+      "title": "Kompetisi Berkedip Tingkat Nasional yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.724408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-berkemah.md",
+      "title": "Tenda yang Tidak Pernah Berdiri",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.724408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-berkeringat.md",
+      "title": "Prakarya Tugas Sekolah Terbasah Sepanjang Masa",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.725364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-berlari.md",
+      "title": "Lomba Berlari Membuat Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.725364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bernyanyi.md",
+      "title": "Kompetisi Paduan Suara Kerupuk",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.726315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bersih-bersih-mingguan.md",
+      "title": "Kompetisi Bersih-Bersih Mingguan yang Mengubah Sejarah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.726315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bersin.md",
+      "title": "Sebuah Tugas Bersin yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.726315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-beruang.md",
+      "title": "Beruang Kertas dan Seni Mengendalikan Kekacauan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.727638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bicara-cepat.md",
+      "title": "Lomba Bicara Cepat dan Ayam yang Melarikan Diri",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.727638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bintang-jatuh.md",
+      "title": "Lomba Prakarya dan Bintang Jatuh yang Salah Target",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.727638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bintang-laut.md",
+      "title": "Bintang Laut dan Insiden Cat Air Beraroma",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.729136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-biografi.md",
+      "title": "Biografi yang Belum Selesai",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.729136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bioluminescence.md",
+      "title": "Cahaya Misterius di Balik Tugas Bioluminescence",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.729957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-biskuit.md",
+      "title": "Ketika Biskuit Menentukan Masa Depan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.729957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bisnis-kripto-abal-abal.md",
+      "title": "Pelajaran Hidup dari Token Pisang Digital",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.730959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bola-plastik.md",
+      "title": "Bola Plastik yang Menyelamatkan Dunia (Atau Setidaknya Nilai Sekolah)",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.730959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bonus-pembelian.md",
+      "title": "Perjuangan Bonus Pembelian yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.730959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-buah-ara.md",
+      "title": "Buah Ara dan Seni Merakit Kehidupan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.732254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-buah-labu.md",
+      "title": "Kompetisi Labu Akhir Zaman di Sekolah Menengah Atas Raharja",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.732254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-buah-segar.md",
+      "title": "Kompetisi Buah Segar dan Revolusi Pisang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.733257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-budaya-amerika-americana.md",
+      "title": "Tugas Sekolah yang Mengubah Hidup Seorang Siswa SMA",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.733257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-budaya-jepang.md",
+      "title": "Ketika Origami Berubah Menjadi Seni Bertahan Hidup",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.734365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-budaya-mesir-kuno.md",
+      "title": "Mumi Kertas dan Piramida dari Kardus",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.734365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-budaya-mesopotamia-kuno.md",
+      "title": "Festival Pahat Batu dan Misteri Sop Kacang Hijau",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.734365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-budaya-viking.md",
+      "title": "Saga Tak Terduga di Kelas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.735771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Misterius Membuat Sandwich di Tengah Kekacauan Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.735771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-bulan-purnama.md",
+      "title": "Bulan Purnama dan Seekor Ayam yang Sangat Memahami Fisika",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.736773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-burung-bangau.md",
+      "title": "Lomba Bangau Terbang di Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.736773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-burung-merak.md",
+      "title": "Proyek Prakarya dan Burung Merak yang Membingungkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.736773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-burung-merpati-pos.md",
+      "title": "Operasi Merpati Pos yang Hampir Mustahil",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.738120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Revolusi Dunia Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.738120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-burung-unta.md",
+      "title": "Kompetisi Burung Unta dengan Sentuhan Mewah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.739122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-cabai.md",
+      "title": "Cabai dan Kekuatan Rasa yang Tak Tertandingi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.739489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-catatan-kecil.md",
+      "title": "Konspirasi Kecil di Balik Catatan Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.739489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-cegukan.md",
+      "title": "Proyek Prakarya dan Misteri Cegukan Abadi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.740491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Tugas Sekolah yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.740491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-cerita-pendek.md",
+      "title": "Prakarya Cerita Pendek dan Misteri Kucing yang Tersinggung",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.741403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-cerobong-asap.md",
+      "title": "Cerobong Asap dan Misteri Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.741965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-daging-sapi-wagyu-termahal.md",
+      "title": "Daging Wagyu Termahal dan Misteri Praktik Memasak di Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.741965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-danau.md",
+      "title": "Danau Misterius dan Prakarya yang Hampir Mengubah Sejarah Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.741965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-daur-ulang.md",
+      "title": "Proyek Daur Ulang Teraneh di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.743358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-desain-font.md",
+      "title": "Font Berkarakter dan Misi Terhebat di Ruang Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.743358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-desain-logo.md",
+      "title": "Desain Logo Senyum Lurus dan Misi Rahasia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.744359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-dinding-tembok.md",
+      "title": "Dinding Tembok dan Seni yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.744763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-donasisumbangan.md",
+      "title": "Proyek Amal Terbesar yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.745503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Rangkaian Lampu Lalu Lintas yang Membingungkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.745503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-drama-berseri.md",
+      "title": "Drama Aneh di Ruang Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.746506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-drama-sekolah.md",
+      "title": "Perjuangan Drama Sekolah yang Terlalu Dramatis",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.746506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-drum-alat-musik.md",
+      "title": "Tugas Prakarya Paling Berisik Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.746506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ekonomi-global.md",
+      "title": "Ekonomi Global dalam Bentuk Prakarya Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.747789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ensiklopedia.md",
+      "title": "Ensiklopedia Paling Spektakuler di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.747789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-es-krim.md",
+      "title": "Konspirasi Es Krim dan Karya Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.748791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-es-teh.md",
+      "title": "Kompetisi Es Teh Terunik dan Penemuan yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.749153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-etalase-toko.md",
+      "title": "Tugas Etalase Toko yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.749153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-fairytaledongeng.md",
+      "title": "Kompetisi Dongeng Kelinci dengan Sepatu Roda",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.750155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-fans-club.md",
+      "title": "Klub Fans Paling Gagal Sedunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.750155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Pasang Surutnya Kehidupan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.750155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-film-berbiaya-murah.md",
+      "title": "Kompetisi Film Sekolah dengan Dana Seharga Sebungkus Mi Instan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.751512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-film-kartun.md",
+      "title": "Lomba Prakarya dan Upaya Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.751512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-firaun-mesir.md",
+      "title": "Firaun Mesir dan Misteri Tugas Sekolah yang Hampir Mengubah Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.752514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-fosil.md",
+      "title": "Kekacauan Fosil dan Misteri Panci Tekanan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.752863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-funitur-jenis-baru.md",
+      "title": "Revolusi Kursi yang Bisa Menghilang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.752863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-galaksi-bintang.md",
+      "title": "Lomba Teropong Galaksi Sambil Memasak Nasi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.753864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-game-komputer.md",
+      "title": "Ketika Tugas Sekolah Menghadapi Sistem Level-Up Kehidupan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.753864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gang-kecil.md",
+      "title": "Gang Kecil dan Revolusi Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.754705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-garam-himalaya.md",
+      "title": "Garam Himalaya dan Revolusi Papan Tulis",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.754705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gas-mulia.md",
+      "title": "Gas Mulia dan Karya Seni Revolusi Meja Praktikum",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.755707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gaun-malam.md",
+      "title": "Gaun Malam dari Kardus Bekas dan Dosa Lama yang Terungkap",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.755707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gaya-hidup-alternatif.md",
+      "title": "Bagaimana Cara Menghindari Ujian Matematika dengan Menanam Kunyit di Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.755707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gaya-potongan-rambut.md",
+      "title": "Kelas Potongan Rambut dan Revolusi Diam-Diam",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.757105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gedung-bertingkat.md",
+      "title": "Sekolah, Gedung Bertingkat, dan Penemuan Revolusioner yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.757105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Misteri Kompetisi Ilmiah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.758106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-geografi.md",
+      "title": "Peta Rasa dan Gunung Kue",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.758724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gerakan-lambat.md",
+      "title": "Kompetisi Gerakan Lambat dan Penggaris Anti-Gravitasi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.758724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gerhana-bulan.md",
+      "title": "Festival Gerhana Bulan dan Misteri Lempengan Aluminium",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.759726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gerimis.md",
+      "title": "Hujan Gerimis dan Misteri Praktis Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.759726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gitar.md",
+      "title": "Petualangan Gitar Kardus dan Kertas Pasir",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.759726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Mini Golf di Atap Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.761166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gosip-selebriti.md",
+      "title": "Skandal Rumor di Balik Karya Tempel Kolase",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.761166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-gunung-berapi.md",
+      "title": "Workshop Vulkanik dan Misteri Serbuk Gandum",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.762168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-halilintar.md",
+      "title": "Halilintar Dalam Prakarya dan Kejadian yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.762168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-halte-bus.md",
+      "title": "Proyek Halte Bus Paling Ambisius di Sejarah SMA",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.762168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-hantu.md",
+      "title": "Prakarya Hantu dan Misteri Panci yang Menghilang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.763556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-harapan.md",
+      "title": "Harapan yang Terselip di Dalam Celengan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.763556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-harmonika.md",
+      "title": "Harmoni dalam Kekacauan: Petualangan Tugas Sekolah dengan Harmonika",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.764427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-harta-karun.md",
+      "title": "Operasi Harta Karun di Lapangan Parkir Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.764427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-helm.md",
+      "title": "Helm Multi-Fungsi dan Masalah yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.764427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-hewan-purba.md",
+      "title": "Dinosaurus dari Bahan Bekas dan Kesalahpahaman yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.765560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-hujan-es.md",
+      "title": "Keajaiban Es Batu Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.766326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-hukum-fisika.md",
+      "title": "Tugas Sekolah dan Gaya Gravitasi yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.766326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf-Huruf Tak Terduga dalam Tugas Prakarya Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.767328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-hutan-lebat.md",
+      "title": "Hutan Lebat, Panduan Tugas Sekolah yang Berakhir Dalam Kekacauan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.767328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-hutan-yang-lebat.md",
+      "title": "Hutan Lebat dan Misteri Prakarya Daun Karet",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.768169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ikan-asin.md",
+      "title": "Kompetisi Ikan Asin dan Rencana Besar Bu Yanti",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.768169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ikan-hias.md",
+      "title": "Tugas Prakarya dan Perkara Ikan Hias yang Membawa Malapetaka",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.768169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ikan-hiu.md",
+      "title": "Hiu, Kardus, dan Drama di Ruang Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.769564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ikan-mas.md",
+      "title": "Kompetisi Prakarya Ikan Mas Super Visioner",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.769564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-isi-dompet.md",
+      "title": "Dompet Misterius dan Teori Pencurian yang Salah Sasaran",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.770797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-isi-kulkas.md",
+      "title": "Kulkas Misterius dan Konspirasi Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.770797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-isyarat-tangan.md",
+      "title": "Seni Tugas Prakarya yang Hampir Membakar Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.771799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-iuran-warga.md",
+      "title": "Tugas Iuran Warga dan Misteri Kerupuk yang Tidak Pernah Sampai",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.772306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-jalan-buntu.md",
+      "title": "Prakarya Jalan Buntu: Sebuah Seni Mematung Ketidakpastian",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.772306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-jasa-pencucian.md",
+      "title": "Strategi Brilian Agar Kaos Kaki Tak Berdebu Lagi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.773308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-jejak-kaki.md",
+      "title": "Jejak Kaki Misterius dan Seni yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.773308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-joged-dangdut.md",
+      "title": "Tugas Prakarya yang Mengubah Sejarah Joged Dangdut",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.774308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-junk-food.md",
+      "title": "Pelajaran Memahat Kentang Goreng yang Menyentuh Jiwa",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.774308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kabut-tebal.md",
+      "title": "Kabut Tebal dan Misteri Kertas Karton",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.775458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kacamata-baca.md",
+      "title": "Kacamata Baca dan Konspirasi Optik Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.775458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kacamata.md",
+      "title": "Kacamata Misterius yang Membuka Dunia Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.776480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kaligrafi.md",
+      "title": "Kompetisi Pena Tajam: Sebuah Kisah Kaligrafi yang Berliku",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.776480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kamus.md",
+      "title": "Kegilaan Proyek Kamus Digital Ala SMA Cendekia Harapan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.777482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Revolusi Nasi Goreng Tak Kasat Mata",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.777482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kantong-baju.md",
+      "title": "Tugas Sekolah yang Melibatkan Kantong Baju",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.777482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kapal-karam.md",
+      "title": "Kapal Karam dan Misteri Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.778817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kapal-pesiar.md",
+      "title": "Kapal Pesiar Mini dan Insiden Lomba Berlayar di Kolam Renang Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.778817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kapal-selam.md",
+      "title": "Tugas Kapal Selam Dan Misteri Kertas Lakmus",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.779820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kapsul-obat.md",
+      "title": "Kapsul Obat dan Seni Menghindari Kekacauan Akademik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.780277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-karakter-NPC.md",
+      "title": "NPC di Tugas Prakarya dan Sebuah Kekacauan Logis",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.780277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kaset-pita.md",
+      "title": "Revolusi Kaset Pita di Ruang Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.781280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-keadaan-distopia.md",
+      "title": "Distopia Kardus dan Karya Agung Bernama Rak Buku",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.781280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-keadaan-utopia.md",
+      "title": "Tugas Utopia dan Perjuangan Melawan Kelebihan Seriusitas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.782598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kebahagiaan.md",
+      "title": "Kebahagiaan dalam Sebuah Gelas Plastik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.782598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kebijakan-pajak-baru.md",
+      "title": "Ketika Pajak Bertemu Kardus Bekas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.782598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kebingungan.md",
+      "title": "Kekacauan yang Indah dalam Pembuatan Miniatur Jembatan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.783824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kebosanan.md",
+      "title": "Kompetisi Prakarya Tugas Sekolah yang Membosankan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.784424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kebun-sayur.md",
+      "title": "Kompetisi Kebun Sayur Paling Revolusioner",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.784424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kecambah.md",
+      "title": "Kecambah Hebat yang Hampir Menjadi Revolusi Botani",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.785426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kedinginan.md",
+      "title": "Kedinginan dan Kompetisi Prakarya Es Batu Tercepat Mencair",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.785426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kegalauan.md",
+      "title": "Proyek Maket dan Kegalauan Kolektif",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.786241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kegiatan-merambah-pantai.md",
+      "title": "Sebuah Panduan Praktis untuk Merambah Pantai yang Hanya Bisa Terjadi di Kelas 8B",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.786241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kehabisan-persediaan.md",
+      "title": "Seni Mengatasi Krisis Prakarya dalam Ruang Kelas Modern",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.787242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kehausan.md",
+      "title": "Strategi Kehausan dalam Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.787242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kehidupan-santai.md",
+      "title": "Revolusi Santai di Ruang Kelas Kecil",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.787242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kekenyangan.md",
+      "title": "Supersandwich dan Tragedi Kekenyangan di Ruang Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.788581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kelaparan.md",
+      "title": "Revolusi Sandwich di Tengah Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.788581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kelelawar.md",
+      "title": "Kelelawar Dan Revolusi Prakarya Paling Gagal di Sejarah Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.789583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang di Ruang Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.790059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kepanasan.md",
+      "title": "Panasnya Kompetisi Prakarya: Sebuah Kisah Keringat dan Lem Panas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.790059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kepiting.md",
+      "title": "Kepiting dan Seni Eksistensi di Tengah Kekacauan Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.791062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Ketika Kerang Menjadi Seni Kontemporer",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.791062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-keripik.md",
+      "title": "Keripik Renyah dan Rahasia Mengerikan di Baliknya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.791062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kertas-kosong.md",
+      "title": "Tugas Prakarya dan Misteri Kertas Kosong",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.792383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kerupuk.md",
+      "title": "Kerupuk dan Revolusi Kelas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.792383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kesepian.md",
+      "title": "Kesepian dalam Bentuk Maket Miniatur Kota",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.792383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kisah-petualangan.md",
+      "title": "Petualangan Besar Memanen Bayam di Lahan Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.793385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kliping-berita.md",
+      "title": "Misteri Kliping Berita yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.793385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-koboi.md",
+      "title": "Koboi Karton dan Misteri Tempat Pensil",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.794699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-koleksi-perangko.md",
+      "title": "Sekolah, Perangko, dan Misteri Kertas yang Hilang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.794699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kombinasi-warna.md",
+      "title": "Warna-Warni Perjuangan Siswa di Lab Kombinasi Warna",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.795739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-komputer-kuantum.md",
+      "title": "Kompetisi Sains dan Bencana Paralelisme Kuantum",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.795739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kopi-instan.md",
+      "title": "Kompetisi Kopi Instan dan Misteri Bubuk Tak Kasatmata",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.796762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kosmetik.md",
+      "title": "Rahasia Dibalik Lip Gloss Misterius",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.796762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Sebuah Tugas Sekolah yang Menyesatkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.797906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kriteria-barang-mewah.md",
+      "title": "Ketika Barang Mewah Menjadi Seni Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.797906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kuda-terbang.md",
+      "title": "Kuda Terbang dan Misteri Tape Perekat",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.798908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kuliner-ekstrim.md",
+      "title": "Festival Kuliner Sekolah dan Kejadian Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.798908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kunang-kunang.md",
+      "title": "Ketika Kunang-Kunang Menjadi Seni Instalasi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.799792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kura-kura.md",
+      "title": "Proyek Kura-Kura Tercepat di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.799792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-kursi-yg-nyaman.md",
+      "title": "Sebuah Kursi yang Terlalu Nyaman untuk Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.800794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lagu-pengantar-tidur.md",
+      "title": "Kompetisi Lagu Pengantar Tidur Tugas Sekolah yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.800794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lampu-hemat-energi.md",
+      "title": "Seminar Lampu Hemat Energi dan Misteri Tugas Pak Sakirman",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.800794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lapangan-kosong.md",
+      "title": "Kompetisi Lapangan Kosong Terbesar Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.802096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-laut-dalam.md",
+      "title": "Tugas Laut Dalam yang Berakhir di Kedalaman yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.802096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lelucon.md",
+      "title": "Klub Komedi yang Nyaris Membuat Kepala Sekolah Pingsan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.803099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lemari-besi.md",
+      "title": "Lemari Besi dan Teori Konspirasi di Ruang Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.803604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-libur-panjang.md",
+      "title": "Penemuan Revolusioner Kalender Libur Panjang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.803604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Misteri Guru Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.804606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lukisan-abstrak.md",
+      "title": "Kompetisi Lukisan Abstrak dan Insiden Pisang Goreng",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.804606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lukisan-gua.md",
+      "title": "Seni Prasejarah dan Dilema Si Tugas Gua",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.804606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Menjerumuskan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.805902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-lupa.md",
+      "title": "Papan Kayu dan Kebenaran yang Tertinggal",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.805902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-makan.md",
+      "title": "Misi Mustahil: Membuat Tugas Prakarya dari Makanan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.805902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-makanan-fermentasi.md",
+      "title": "Revolusi Fermentasi di Kelas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.807159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mandi.md",
+      "title": "Rapat Darurat Klub Prakarya: Seni Mandiri Mandi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.807159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-manusia-masa-depan.md",
+      "title": "Prakarya Manusia Masa Depan yang Tidak Punya Masa Depan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.808493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-manusia-purba.md",
+      "title": "Evolusi Ide di Tengah Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.808493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-marketing.md",
+      "title": "Kekacauan Strategi Pemasaran Pisang Goreng",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.808493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-martabak.md",
+      "title": "Martabak Misterius yang Mengubah Sejarah Kelas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.809836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mata-uang-kuno.md",
+      "title": "Drama Koin Kuno di Ruang Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.809836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-matahari-terbenam.md",
+      "title": "Tugas Prakarya Terindah dalam Sejarah SMP",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.810839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-matahari-terbit.md",
+      "title": "Pagi yang Terlalu Bersemangat untuk Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.810839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-matematika.md",
+      "title": "Tugas Matematika dan Misteri Keterampilan Memahat Es",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.811950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-memasak.md",
+      "title": "Kompetisi Resep Ayam Goreng Renyah Tanpa Ayam",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.811950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-membaca-terbalik.md",
+      "title": "Membaca Terbalik dan Revolusi Pendidikan di Ruang Kelas 7B",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.812953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-membaca.md",
+      "title": "Esai Membaca dan Misteri Berujung Kertas Lipat",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.812953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mengantuk.md",
+      "title": "Prakarya Mengantuk dan Seni Bertahan Hidup di Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.812953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mengetik.md",
+      "title": "Kelas Mengetik dan Misteri Tombol F9",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.814308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-menguap-ngantuk.md",
+      "title": "Kompetisi Ilmiah Menguap Terpanjang di Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.814308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mental-baja.md",
+      "title": "Tugas Prakarya dan Ujian Mental Baja di Bengkel Pak Yono",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.814308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mikroskop.md",
+      "title": "Mikroskop dan Misteri Kacang Hijau Tak Kasatmata",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.815637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mimpi-buruk.md",
+      "title": "Lomba Prakarya yang Terlalu Serius untuk Kebaikan Umat Manusia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.815637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mimpi.md",
+      "title": "Ketika Tugas Prakarya Menjadi Sebuah Panggung Mimpi Kolektif",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.815637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-miniatur-hewan-plastik.md",
+      "title": "Panik di Kelas Kerajinan Plastik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.816639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-minuman-non-alkohol.md",
+      "title": "Kompetisi Minuman Non-Alkohol Teraneh di Dunia Pendidikan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.816639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-minuman-soda.md",
+      "title": "Kompetisi Soda Bubuk, atau Mengapa Tidak Ada yang Percaya dengan Ideku",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.817972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-minyak-angin.md",
+      "title": "Minyak Angin dan Misteri Kompetisi Prakarya Nasional",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.817972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Teknologi Hitam Putih di Ruang Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.817972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-msg-monosodium-glutamat.md",
+      "title": "Revolusi Umami di Kelas 9B",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.819323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-mumi-mesir.md",
+      "title": "Mumi di Balik Kardus Susu",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.819323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-musik-instrumental.md",
+      "title": "Kompetisi Prakarya Musik Instrumental Paling Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.820327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Daun Berhenti Jatuh",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.820327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-nada-musik.md",
+      "title": "Simfoni Piring Kertas dan Kelas yang Berisik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.821531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-nafsu-makan.md",
+      "title": "Misi Prakarya: Nafsu Makan yang Menghilang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.821531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-nasi.md",
+      "title": "Kompetisi Nasi Mengubah Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.822562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-naskah-kuno.md",
+      "title": "Naskah Kuno dan Misteri Tugas Prakarya Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.822562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-nelayan.md",
+      "title": "Nelayan dan Revolusi Plastik Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.822562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-nostalgia.md",
+      "title": "Mesin Waktu dari Kardus Bekas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.824035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-novel-klasik.md",
+      "title": "Tugas Besar dan Misteri Lem Gajah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.824035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-obat-batuk-sirup.md",
+      "title": "Keajaiban Sirup Batuk dan Misteri Praktikum Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.825036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-obat-nyamuk.md",
+      "title": "Kompetisi Obat Nyamuk Paling Revolusioner di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.826196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-olahraga-tinju.md",
+      "title": "Tugas Tinju dan Misteri Sarung Tangan yang Mustahil",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.826196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-otak-yang-cerdas.md",
+      "title": "Kompetisi Otak Pintar dan Prakarya Terhebat",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.827336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Balap Sepeda Siput di Aula Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.828055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-papan-reklame.md",
+      "title": "Kompetisi Papan Reklame Terbesar di Dunia Sekolah Menengah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.828055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-paracetamol.md",
+      "title": "Tugas Prakarya dan Paracetamol yang Mengubah Dunia (Menurut Guru Kreatif)",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.829088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Seni Menjual Sepatu Bayangan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.829088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pedang-mainan.md",
+      "title": "Prakarya Pedang Mainan yang Nyaris Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.830101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pejalan-kaki.md",
+      "title": "Rencana Hebat untuk Memetakan Pejalan Kaki",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.830101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pelangi-sore.md",
+      "title": "Pelangi Sore dan Misteri Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.831121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pembaca-berita.md",
+      "title": "Pembaca Berita dan Misteri Kertas Lipat yang Mematikan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.831121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-penemuan-bersejarah.md",
+      "title": "Penemuan Sendok Gading yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.831121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pengetahuan-trivia.md",
+      "title": "Kompetisi Trivia dan Prakarya Paling Membingungkan di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.832153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-penggemukan-ternak.md",
+      "title": "Petualangan Tugas Sekolah dan Sapi yang Kurus",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.833114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-penghuni-apartemen.md",
+      "title": "Kebangkitan Seni Tugas Sekolah dan Penghuni Apartemen yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.833114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-penghuni-gua.md",
+      "title": "Proyek Prakarya yang Hampir Menghancurkan Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.834127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-penjual-kaki-lima.md",
+      "title": "Tugas Prakarya dan Misteri Es Krim Mangga yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.835155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-penyakit-karangan.md",
+      "title": "Tugas Sekolah Terlucu yang Pernah Ada",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.835155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-penyu.md",
+      "title": "Penyu dan Konspirasi Kertas Lipat",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.835155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perang-makanan.md",
+      "title": "Kelas Prakarya dan Insiden Perang Makanan yang Terkelola dengan Baik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.836183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perayaan-tahun-baru.md",
+      "title": "Kompetisi Prakarya Paling Absurd Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.836183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perbaikan-jalan.md",
+      "title": "Tugas Perbaikan Jalan dan Drama Aspal yang Tak Berujung",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.837199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perbaikan-rumah.md",
+      "title": "Renovasi Rumah Bertema Prakarya yang Salah Hitung",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.837199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Tugas Prakarya dan Jalan yang Tak Pernah Berakhir",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.838220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perikanan.md",
+      "title": "Kompetisi Kolam Lele Paling Absurd",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.838220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perisa-makanan-buatan.md",
+      "title": "Kompetisi Perisa Buatan dan Misteri Ubi Ungu yang Menyanyi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.839228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perjalaman-antariksa.md",
+      "title": "Sains Rocket Lemari: Ketika Tugas Sekolah Menjadi Bencana Kosmis",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.839228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perjalanan-darat.md",
+      "title": "Perjalanan Darat dan Seni Kertas Karton: Sebuah Tugas Sekolah yang Melelahkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.840273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perjalanan-laut.md",
+      "title": "Kapal Kertas dan Teori Konspirasi Lautan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.840273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-perjalanan-udara.md",
+      "title": "Balon Udara dan Misteri Sandwich Ayam",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.840273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-permainan-kartu.md",
+      "title": "Tugas Kartu yang Terlalu Serius",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.841395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-permainan-sulap.md",
+      "title": "Keajaiban yang Tertunda di Aula Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.841395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Seni Bertahan Hidup di Tengah Absurdnya Dunia Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.842420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-permen-coklat.md",
+      "title": "Permen Coklat dan Keajaiban Nilai Seratus",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.842420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-permen-rasa-baru.md",
+      "title": "Inovasi Permen Rasa Misterius di Tengah Kekacauan Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.843444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Kertas Karton di Balik Persaingan Serius",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.843444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-persilangan-hewan-antar-spesies.md",
+      "title": "Kompetisi Persilangan Hewan dan Rahasia di Balik Kelinci Berjenggot",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.844469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tugas Prakarya Terlucu Sepanjang Sejarah Botani Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.844469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pesawat-antik.md",
+      "title": "Pesawat Antik dan Misteri Tugas Sekolah yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.845355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pesta-tidak-jelas.md",
+      "title": "Pesta Tidak Jelas dan Misteri Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.846034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-peta-dunia.md",
+      "title": "Bencana Geografis di Ruang Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.846034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-petir-menyambar.md",
+      "title": "Kejadian Luar Biasa di Balik Tugas Prakarya Petir",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.847036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-piano.md",
+      "title": "Piano dengan Rasa Jeruk Nipis",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.847036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pikiran.md",
+      "title": "Proyek Pikiran dan Keajaiban Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.847036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pintu-gerbang.md",
+      "title": "Gerbang yang Mengubah Segalanya (Tapi Tidak Terlalu Banyak)",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.848337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-piring-terbang.md",
+      "title": "Ketika Piring Terbang Menjadi Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.848337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pisau.md",
+      "title": "Pisau Multifungsi dan Drama di Ruang Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.849339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pistol-air.md",
+      "title": "Kompetisi Pistol Air dan Dilema Plastik Transparan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.849685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pizza.md",
+      "title": "Pizza dan Seni Tak Berujung",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.849685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Insiden yang Tak Terduga di Ruang Seni",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.850687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-politik-nasional.md",
+      "title": "Ketika Politik Nasional Menjadi Kerajinan Tangan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.850687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pomade.md",
+      "title": "Pomade dan Revolusi Rambut di Kelas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.851493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-poster-pengumuman.md",
+      "title": "Kegagalan Epik Poster Pengumuman Lomba Kebersihan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.851493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-printer-makanan-3D.md",
+      "title": "Satu Hari di Balik Kegagalan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.852495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-procrastination.md",
+      "title": "Misteri Prakarya Paling Sulit di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.852495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-protein-shake.md",
+      "title": "Protein Shake dan Revolusi Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.852495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-pupuk-kandang.md",
+      "title": "Revolusi Pupuk Kandang di Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.853832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-putri-duyung.md",
+      "title": "Tugas Prakarya dan Rahasia Putri Duyung",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.853832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rakit.md",
+      "title": "Rakit Ruwet di Tengah Danau yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.853832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Mengubah Hidup Masyarakat",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.855247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rambut-palsu.md",
+      "title": "Rahasia di Balik Rambut Palsu Berbahan Alga Laut",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.855247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ramuan-minuman.md",
+      "title": "Rahasia di Balik Ramuan Minuman Warisan Kakek",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.856322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ransum-makanan.md",
+      "title": "Prakarya Ransum Paling Mengguncang Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.856322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rasa-malas.md",
+      "title": "Misteri Prakarya yang Tak Pernah Jadi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.856322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rasa-penasaran.md",
+      "title": "Tugas Prakarya Paling Aneh di Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.857742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rasi-bintang.md",
+      "title": "Rasi Bintang dan Keju Parmesan: Sebuah Drama Akademik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.858998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rawa-yang-seram.md",
+      "title": "Rawa Misterius dan Siswa yang Terlampau Percaya Diri",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.858998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rejeki-nomplok.md",
+      "title": "Memanen Rejeki Nomplok di Tengah Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.860147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Papan Selancar dari Spaghetti",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.860147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rempah-rempah.md",
+      "title": "Kompetisi Rempah-Rempah Epik di Sekolah Menegah Harapan Maju",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.861150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rental-kendaraan-aneh.md",
+      "title": "Bisnis Rental yang Menginspirasi Revolusi Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.861150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-resep-nenek.md",
+      "title": "Ketika Resep Nenek Menjadi Tugas Seni Rupa",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.861954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-restoran.md",
+      "title": "Restoran Konsep dan Tugas Sekolah yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.861954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ribuan-akun-gmail.md",
+      "title": "Tugas Prakarya yang Berujung Ribuan Akun Gmail",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.863002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-robot.md",
+      "title": "Robot yang Nyaris Memahami Komitmen",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.863002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rumah-kosong.md",
+      "title": "Rumah Kosong dan Misteri Tugas Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.863774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-rusa.md",
+      "title": "Rusa dalam Dinamika Pasar Miniatur dan Kejujuran Absurditas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.863774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Tugas Sekolah yang Membara",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.864776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kompetisi Samurai Sumpit Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.864776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sarung-tangan.md",
+      "title": "Kompetisi Prakarya Sarung Tangan Paling Visioner di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.865606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-science-fiction.md",
+      "title": "Prakarya Luar Angkasa dan Kegagalan Kelas 7B",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.865606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sejarah.md",
+      "title": "Misteri Panci Batu dan Sejarah yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.865606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Seni Menguasai Dunia Lewat Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.867005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-selfie.md",
+      "title": "Ujian Kehidupan dan Selfie Berteknologi Tinggi",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.867005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-semak-belukar.md",
+      "title": "Seminar Nasional tentang Keberadaan Semak Belukar",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.868023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-semboyan-perusahaan.md",
+      "title": "Strategi Sukses Mencetak Semboyan Perusahaan di Atas Busa Sabun",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.868023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-senapan-mainan.md",
+      "title": "Senapan Mainan yang Mengubah Persepsi Kehidupan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.868023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-seniman-jalanan.md",
+      "title": "Kompetisi Prakarya dan Misteri Dinosaurus Jalanan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.869355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Sepatu Berhak Tinggi Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.869355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sepatu-roda.md",
+      "title": "Sepatu Roda dan Misteri Ketahanan Roti Tawar",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.870357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sepeda-onthel.md",
+      "title": "Sepeda Onthel yang Menyelamatkan Nilai Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.870357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-serangan-hama.md",
+      "title": "Kacang Hijau, Hama, dan Kisah Prakarya yang Membingungkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.870357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-serangga.md",
+      "title": "Tugas Prakarya dan Serangga yang Membingungkan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.871763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-siaran-radio.md",
+      "title": "Revolusi Radio di Tangan Sekolah Menengah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.871763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sinar-laser.md",
+      "title": "Prakarya Laser dan Misteri Celana Bolong",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.872766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-singkongubi.md",
+      "title": "Misi Mustahil: Menemukan Singkong Terbaik untuk Pak Guru Leman",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.872766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sinyal-asap.md",
+      "title": "Manifesto Asap dan Kegagalan Kolektif Kelas 8A",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.872766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sirkus.md",
+      "title": "Sirkus Miniatur dan Misteri Anjing Bersepatu Roda",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.874169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sistem-operasi-DOS.md",
+      "title": "Ketika Sistem Operasi DOS Menjadi Tugas Kerajinan Tangan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.874169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sketsa-wajah.md",
+      "title": "Sketsa Wajah yang Menggambarkan Jiwa",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.875039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-skripsi-mahasiswa.md",
+      "title": "Skripsi Miniatur dan Dilema Pemuda Kreatif",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.875039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-soto-jenis-baru.md",
+      "title": "Soto Revolusioner yang Membingungkan Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.876041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sound-effects.md",
+      "title": "Kompetisi Efek Suara yang Menggetarkan Jiwa",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.876041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-spidol-warna.md",
+      "title": "Spidol Warna dan Tugas Sekolah Paling Rumit di Alam Semesta",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.876041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-studi-tur-murid-murid-SD.md",
+      "title": "Perjalanan Studi Tur SD dan Pancake Tak Terlihat",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.877339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-suara-atau-jejak-hewan.md",
+      "title": "Proyek Misterius Jejak dan Suara Hewan yang Berakhir di Ruang BK",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.877339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-suara-bising.md",
+      "title": "Keajaiban Telinga di Kelas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.878342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-suara-jangkrik.md",
+      "title": "Jangkrik dan Teori Konspirasi Akustik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.878696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sumber-energi.md",
+      "title": "Listrik Dari Kentang dan Drama Epik di Ruang Kelas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.878696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sumpit.md",
+      "title": "Revolusi Sumpit Dalam Dunia Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.879697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sungai.md",
+      "title": "Sungai dan Perahu dari Tutup Botol Bekas",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.879697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-sunyi-senyap.md",
+      "title": "Seni Membungkus Kesunyian",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.879697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-supermarket.md",
+      "title": "Prakarya Luar Biasa: Membuat Supermarket Mini yang Berfungsi Penuh",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.880973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-supernova-bintang.md",
+      "title": "Supernova di Luar Nalar: Sebuah Prakarya yang Hampir Meledak",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.880973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-surat-dalam-botol.md",
+      "title": "Surat Dalam Botol dan Badai Kehidupan di Kolam Renang Sekolah",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.880973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-surplus-panen.md",
+      "title": "Panen Kentang dan Dosa Laten di Balik Laporan Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.882323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-suvenir-wisata.md",
+      "title": "Kepanikan Besar di Toko Suvenir",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.882323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar dan Kegilaan Mengatur Keindahan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.883325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tambak-ikan.md",
+      "title": "Tambak Ikan dan Revolusi Kejujuran Skala Mikro",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.883325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tanaman-karnivora.md",
+      "title": "Kompetisi Tanaman Karnivora dan Misteri Si Piala Emas Plastik",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.884168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tanaman-langka.md",
+      "title": "Tugas Sekolah dan Misteri Tanaman Langka",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.884168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Kubis Unggul Berwarna Neon",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.885170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tanda-baca-tambahan.md",
+      "title": "Kompetisi Tanda Baca yang Memecahkan Persahabatan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.885170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tanda-tangan.md",
+      "title": "Ketika Tanda Tangan Menjadi Seni Perlawanan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.885170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tarian-hujan.md",
+      "title": "Tarian Hujan dan Misteri Keran Bocor",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.886533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tas-belanja.md",
+      "title": "Tas Belanja dan Misteri Kain Ajaib",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.886533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tata-bahasa.md",
+      "title": "Kompetisi Tata Bahasa dan Penemuan Benda Misterius",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.886533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-teka-teki.md",
+      "title": "Misteri Teka-Teki Prakarya Terhebat Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.887925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-telegram.md",
+      "title": "Telegram dan Komedi Tugas Sekolah yang Tidak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.887925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-telepati.md",
+      "title": "Telepati dan Kertas Kerajinan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.888928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Perjuangan Mencapai Kesempurnaan",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.888928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tenaga-nuklir.md",
+      "title": "Kompetisi Prakarya Nuklir dan Kejadian yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.890017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-teropong.md",
+      "title": "Teropong dan Misteri Langit di Taman Belakang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.891213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tersandung.md",
+      "title": "Kehancuran Agung Akibat Tugas Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.891213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tidur.md",
+      "title": "Kompetisi Prakarya Tidur Terhebat di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.891213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-toko-buku-loak.md",
+      "title": "Tugas Sekolah dan Konspirasi Buku Loak",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.892563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tokoh-figuran.md",
+      "title": "Kompetisi Figuran Terbaik di Hari Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.892563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengacaukan Hidup",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.893578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-traktiran.md",
+      "title": "Ketika Traktiran Menjadi Masalah Nasional",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.893578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-traktor.md",
+      "title": "Traktor yang Membawa Rahasia Besar",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.894593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-trenggiling.md",
+      "title": "Trenggiling dan Revolusi Seni Kertas Lipat",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.894593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-tulisan-sandi.md",
+      "title": "Misteri Sandi di Balik Kertas Origami",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.894593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-turis-dari-planet-lain.md",
+      "title": "Turis dari Planet Lain dan Kelas Prakarya yang Hampir Meledak",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.895617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-udara-pegunungan.md",
+      "title": "Tugas Pegunungan dan Revolusi Udara yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.895617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Tangan dan Misteri Batu Berlubang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.896650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-vampir.md",
+      "title": "Vampir dan Seni Plastik: Sebuah Tugas Sekolah yang Menggigit",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.896650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-vitamin-C.md",
+      "title": "Vitamin C dan Misteri Jeruk Tak Kasatmata",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.897678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-waktu.md",
+      "title": "Ketika Jam Dinding Menentukan Nasib Prakarya",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.897678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-warung-pojok.md",
+      "title": "Warung Pojok dan Teori Konspirasi Sambal Kacang",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.898706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kompetisi Prakarya Paling Aneh di Dunia",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.898706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-wisata-alam.md",
+      "title": "Tugas Sekolah dan Misteri Rencana Wisata Alam",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.898706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-wisata-kota.md",
+      "title": "Kota Tempat Tidak Ada yang Tahu Dimana Jalan Keluar",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.899734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-zebra.md",
+      "title": "Zebra di Atas Papan Kardus: Kisah Seni yang Tak Terduga",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.899734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Prakarya-tugas-sekolah-tentang-zombie.md",
+      "title": "Bagaimana Membuat Zombie dari Tugas Prakarya dan Sedikit Rasa Putus Asa",
+      "path": "chatgpt/tematik/Prakarya Tugas Sekolah/Prakarya-tugas-sekolah-tentang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:48.900769+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1760,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1760,
+  "lastUpdated": "2025-05-09T03:29:21.546038+00:00"
+}

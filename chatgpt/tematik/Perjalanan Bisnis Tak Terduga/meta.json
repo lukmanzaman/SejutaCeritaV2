@@ -1,0 +1,3519 @@
+{
+  "name": "Perjalanan Bisnis Tak Terduga",
+  "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga",
+  "files": [
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Angket-Yang-Aneh.md",
+      "title": "Perjalanan Bisnis Berujung Misi Angket yang Aneh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.611343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Ayam.md",
+      "title": "Ayam yang Menggagalkan Konferensi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.612574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Balon-Udara.md",
+      "title": "Balon Udara dan Presentasi yang Tak Pernah Sampai",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.613055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Ban-Bekas.md",
+      "title": "Ban Bekas dan Petualangan Diskon Luar Biasa",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.613055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Bantal-Guling.md",
+      "title": "Perjalanan Bisnis yang Berubah Menjadi Misi Bantal Guling",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.613055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Batu-Bata.md",
+      "title": "Misi Batu Bata yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.614057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Bawang-Putih.md",
+      "title": "Perjalanan Bisnis dan Misi Rahasia Bawang Putih",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.614057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Bebek.md",
+      "title": "Bebek Bebek Dimana-Mana",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.615274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Beras.md",
+      "title": "Misi Beras yang Tidak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.615274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Botol-Kaca.md",
+      "title": "Misi Rahasia dan Botol Kaca yang Memusingkan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.615274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Buah-Mangga.md",
+      "title": "Ketika Konferensi Bisnis Berakhir di Ladang Mangga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.616276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Buah-Nanas.md",
+      "title": "Bisnis Nanas dan Konspirasi Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.616276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Buku-Catatan.md",
+      "title": "Perjalanan Bisnis dan Buku Catatan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.617498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Bunga-Mawar.md",
+      "title": "Misi Rahasia di Balik Sebatang Mawar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.618001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Cendol.md",
+      "title": "Misi Rahasia di Tengah Panas Terik",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.618001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Cermin.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Krisis Refleksi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.618001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Cokelat-Batangan.md",
+      "title": "Perjalanan Bisnis yang Berubah Jadi Perburuan Cokelat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.619277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Daftar-belanja.md",
+      "title": "Perjalanan Bisnis Penuh Belanja yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.619277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Dasi-Kupu-kupu.md",
+      "title": "Perjalanan Bisnis yang Berbelok ke Dasi Kupu-Kupu",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.619277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Donat.md",
+      "title": "Konferensi Donat Internasional yang Semakin Membingungkan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.620725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Drama-Radio.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Studio Drama Radio",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.620725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Ember-air.md",
+      "title": "Misi Ember Air di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.620725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Gamelan.md",
+      "title": "Perjalanan Bisnis yang Berdering Gamelan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.622000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Gelas.md",
+      "title": "Gelas Paling Penting di Dunia Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.622570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Gudang.md",
+      "title": "Perjalanan Bisnis yang Tidak Sengaja Menjadi Operasi Gudang Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.622570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Halaman-rumah.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Halaman Rumah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.623572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Ikan-tuna.md",
+      "title": "Delegasi Tuna yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.623572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Jalan-Setapak.md",
+      "title": "Eksekutif yang Tersesat di Jalan Setapak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.623572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Jam-Dinding.md",
+      "title": "Misi Rahasia Jam Dinding",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.624927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Jendela.md",
+      "title": "Seminar Jendela dan Konspirasi Tirai",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.624927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Jeruk.md",
+      "title": "Jeruk, Konferensi, dan Misi Penyelamatan Paling Absurd",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.625789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kacang.md",
+      "title": "Misi Kacang yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.625789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kalkulator.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Dilema Kalkulator",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.626752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kambing.md",
+      "title": "Misi Rahasia Kambing Emas",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.627269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kasur.md",
+      "title": "Ketika CEO Mengincar Kasur Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.627764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kebun-binatang.md",
+      "title": "Misi Rahasia di Kebun Binatang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.627764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Keju.md",
+      "title": "Misi Keju di Tengah Rapat Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.628766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kendi-Tanah-Liat.md",
+      "title": "Misi Kendi Tanah Liat yang Terlupakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.628766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kentang-Goreng.md",
+      "title": "Misi Rahasia Kentang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.628766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kerajinan-tangan.md",
+      "title": "Perjalanan Bisnis yang Berakhir dengan Stok Benang Warna-Warni",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.630082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Keranjang.md",
+      "title": "Misi Keranjang Misterius di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.630082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kereta-Api.md",
+      "title": "Petualangan Sang Pekerja Kantoran Mencari Kereta Api yang Hilang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.631085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kipas-Angin.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Balik Kipas Angin",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.631441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kopi-Bubuk.md",
+      "title": "Perjalanan Bisnis yang Berakhir dengan Kopi dan Konspirasi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.631441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Korek-Api.md",
+      "title": "Misi Korek Api dalam Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.632443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kue-lebaran.md",
+      "title": "Ketika CEO Tiba-Tiba Jadi Pemburu Kue Lebaran",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.632443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kunci-Gembok.md",
+      "title": "Konferensi Bisnis dan Misteri Gembok Tak Terbuka",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.632443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lampu-Minyak.md",
+      "title": "Misi Mustahil: Ketika Perjalanan Bisnis Berubah Jadi Perburuan Lampu Minyak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.633774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lauk-pauk.md",
+      "title": "Menu Rahasia di Tengah Perjalanan Dinas",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.633774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lem-Super.md",
+      "title": "Petualangan Lem Super di Tengah Kekacauan Konferensi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.633774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lilin.md",
+      "title": "Lilin Emas di Konferensi Pengecoran Logam",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.635115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lonceng.md",
+      "title": "Perjalanan Bisnis dan Misteri Lonceng yang Menggelegar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.635115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Madu-Lebah.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Pengejaran Madu Lebah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.636117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Mainan-Anak-anak.md",
+      "title": "Dari Seminar Kejenuhan hingga Operasi Boneka Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.636799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Meja.md",
+      "title": "Perjalanan Bisnis Paling Tidak Masuk Akal: Misi Meja",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.637459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Menu-sarapan.md",
+      "title": "Misi Omelet yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.637459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Mie-Instan.md",
+      "title": "Petualangan Mie Instan di Tengah Konferensi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.638461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Nyamuk.md",
+      "title": "Nyamuk dan Konferensi Bisnis dengan Agenda Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.638461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Obeng.md",
+      "title": "Obeng yang Menentukan Nasib Perusahaan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.638461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Oreo.md",
+      "title": "Misi Rahasia di Balik Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.639793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Pakan-Ternak.md",
+      "title": "Perjalanan Bisnis yang Nyaris Mengubah Dunia Pakan Ternak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.639793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Paku.md",
+      "title": "Misi Paku dan Dilema CEO yang Terjebak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.639793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Panci.md",
+      "title": "Misi Rahasia di Balik Konferensi Panci",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.641179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Patung.md",
+      "title": "Perjalanan Bisnis yang Berubah Menjadi Misi Patung",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.641737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Pelelangan.md",
+      "title": "Lelang Rahasia di Balik Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.641737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Permen-Karet.md",
+      "title": "Dari Bisnis ke Permen Karet: Sebuah Kisah yang Penuh Keajaiban",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.642739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Piring.md",
+      "title": "Misi Piring Dan Manajer yang Terlalu Serius",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.642739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Pisang.md",
+      "title": "Misi Pisang yang Tak Disangka",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.642739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Pohon-kelapa.md",
+      "title": "Bisnis Kelapa dan Konferensi Industri yang Membingungkan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.644130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Roti-Bakar.md",
+      "title": "Misi Roti Bakar di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.644130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Roti-Tawar.md",
+      "title": "Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.644891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sabun.md",
+      "title": "Perburuan Sabun di Tengah Delegasi Serius",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.644891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Konspirasi di Ruang Rapat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.645893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sapi.md",
+      "title": "Misi Rahasia di Ladang Sapi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.645893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sapu-Lidi.md",
+      "title": "Misi Rahasia di Balik Rapat Sapu Lidi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.646802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Selai-Kacang.md",
+      "title": "Proyek Rahasia Selai Kacang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.646802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Selang-Air.md",
+      "title": "Perjalanan Bisnis dan Selang Air yang Menentukan Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.646802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Semangka.md",
+      "title": "Rahasia di Balik Seminar dan Semangka",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.648133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sendok-garpu.md",
+      "title": "Persekongkolan Sendok Garpu di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.648133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sepatu.md",
+      "title": "Sepatu dan Perjalanan Bisnis yang Berubah Arah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.648133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Setrika.md",
+      "title": "Perjalanan Bisnis yang Berubah Menjadi Misi Setrika",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.649579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sikat-Gigi.md",
+      "title": "Misi Sikat Gigi yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.649579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sisir.md",
+      "title": "Sisir yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.650594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sofa.md",
+      "title": "Perjalanan Bisnis Sofa Paling Membingungkan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.650594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sosis.md",
+      "title": "Misi Rahasia Sosis: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.651595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sprei.md",
+      "title": "Perjalanan Bisnis yang Berubah Menjadi Perburuan Sprei di Kota yang Tak Pernah Tidur Siang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.651595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Susu-Kaleng.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Susu Kaleng Termahal di Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.651595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Tanaman-hias.md",
+      "title": "Misi Rahasia di Balik Tanaman Hias",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.652916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Tas-Sekolah.md",
+      "title": "Strategi Menyelamatkan Tas Sekolah di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.652916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Teh-Hijau.md",
+      "title": "Misi Rahasia di Balik Cangkir Teh Hijau",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.653919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Telur-Asin.md",
+      "title": "Misi Telur Asin dan Konferensi Luar Biasa",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.654303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tempe yang Tersesat di Tengah Konsolidasi Pasar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.654303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Terompet.md",
+      "title": "Konspirasi Terompet dan Sandwich Ayam di Ruang Rapat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.655305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Topi.md",
+      "title": "Petualangan Topi dan Reputasi Perusahaan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.655305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Uang-receh.md",
+      "title": "Kejadian yang Mengubah Perjalanan Bisnis Menjadi Perburuan Receh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.655305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Udang-Goreng.md",
+      "title": "Udang Goreng Terakhir di Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.656642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Wortel.md",
+      "title": "Misi Wortel yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.656642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-Yoghurt.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Diplomasi Yoghurt",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.656642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-action-figure.md",
+      "title": "Rapat Penting dan Rahasia Tersembunyi di Balik Action Figure",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.657977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-akrobat.md",
+      "title": "Kejadian Tak Terduga di Seminar Akrobatik Internasional",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.657977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-akuarium.md",
+      "title": "Perjalanan Dinas yang Berakhir di Antara Ikan-Ikan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.658979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-album-foto.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Album Foto",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.658979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-alien-miskroskopis.md",
+      "title": "Kesalahan Strategi Pemasaran dan Alien Berukuran Debu",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.659786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-alternatif-dari-internet.md",
+      "title": "Strategi Rahasia Wi-Fi dari Masa Depan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.659786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-alun-alun.md",
+      "title": "Ketika Presentasi PowerPoint Berujung pada Misi Alun-Alun",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.660789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-alur-cerita.md",
+      "title": "Misi Rahasia di Balik Seminar Peningkatan Produktivitas",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.660789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-anggota-DPR.md",
+      "title": "Perjalanan Bisnis yang Secara Mengejutkan Mengubah Sejarah DPR",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.660789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-angin-ribut.md",
+      "title": "Seminar Angin Ribut di Tengah Konferensi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.662071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-angin.md",
+      "title": "Perusahaan Konsultan Angin dan Insiden Hotel Kipasan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.662071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-anjing-laut.md",
+      "title": "Konferensi Bisnis, Anjing Laut, dan Konspirasi Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.663074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-arsip-digital.md",
+      "title": "Perjalanan Bisnis yang Tergelincir ke Dunia Arsip Digital",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.663455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Balik Kopi Hotel",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.663455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-asam-cuka.md",
+      "title": "Memimpin Perang Asam Cuka di Tengah Rapat Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.664457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-asuransi-yang-tidak-umum.md",
+      "title": "Bisnis Seminar yang Berbuah Polis Asuransi Aneh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.664457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-audisi-superhero.md",
+      "title": "Perjalanan Bisnis dan Seleksi Superhero yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.664457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-awan-mendung.md",
+      "title": "Awan Mendung yang Menuntut Klarifikasi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.665855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ayam-goreng.md",
+      "title": "Presentasi Penjualan dan Perburuan Ayam Goreng Terbesar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.665855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-badai-salju.md",
+      "title": "Seminar Keuangan dan Perburuan Sandwich di Tengah Badai Salju",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.666865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bajak-laut.md",
+      "title": "Strategi Lintas Samudra",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.667513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-baju-baru.md",
+      "title": "Perjalanan Bisnis dan Misi Baju Baru",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.667513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-baju-bekas.md",
+      "title": "Misi Rahasia di Tengah Konferensi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.668514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-baju-hazmat.md",
+      "title": "Korporasi dan Baju Hazmat: Kisah Misi Paling Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.668514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bakso.md",
+      "title": "Misi Rahasia Bakso untuk CEO yang Lapar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.669306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-balsem-gosok.md",
+      "title": "Misi Balsem Gosok di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.669306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-banjir.md",
+      "title": "Banjir Kontrak dan Tanpa Sepatu",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.670308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Strategi Bisnis Terbaik Adalah Tidak Memiliki Strategi Sama Sekali",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.670308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-barang-retro.md",
+      "title": "Misi Epik Mencari Pemanggang Roti Tahun 80-an",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.670308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-barang-teraneh-yang-dijual-online.md",
+      "title": "Misi Rahasia Menjual Kursi yang Tidak Pernah Bisa Diduduki",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.671700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bayangan.md",
+      "title": "Konsultan Kesasar yang Menjadi Agen Rahasia Tak Sengaja",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.671700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bedak-talkum.md",
+      "title": "Misi Rahasia Bedak Talkum yang Tak Pernah Direncanakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.672703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bekal-makanan.md",
+      "title": "Misi Bekal Makanan yang Penuh Kejanggalan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.673094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bekal-piknik.md",
+      "title": "Misi Rahasia Bekal Piknik",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.673094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-belalang.md",
+      "title": "Konferensi Bisnis dan Belalang yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.674096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-belanja-bulanan.md",
+      "title": "Belanja Mingguan atau Perang Dingin Korporasi?",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.674096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-benda-luar-angkasa-supermassive.md",
+      "title": "Seminar Penjualan dan Bola Kosmik Raksasa yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.674096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-berenang.md",
+      "title": "Ketika Kolam Renang Menyelamatkan Perusahaan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.675549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-berita-dunia.md",
+      "title": "Konferensi Kacau dan Rahasia Salad Caesar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.675549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-berjalan-mundur.md",
+      "title": "Strategi Bisnis Berbasis Langkah Mundur",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.676551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-berkedip.md",
+      "title": "Perjalanan Bisnis dan Perjuangan Berkedip",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.676935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-berkemah.md",
+      "title": "Konferensi di Tengah Hutan dan Rahasia Tenda Warna Oranye",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.676935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-berkeringat.md",
+      "title": "Konsorsium Keringat dan Rahasia di Balik Jaket Berlapis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.677938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-berlari.md",
+      "title": "Lari-lari di Tengah Proposal",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.677938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bernyanyi.md",
+      "title": "Konferensi Penjualan yang Berubah Jadi Kompetisi Nyanyi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.677938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bersih-bersih-mingguan.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Sudut dengan Lap dan Sapu",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.679254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bersin.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Puncak Bersin Global",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.679254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-beruang.md",
+      "title": "Tuan Herman dan Konferensi Beruang di Pegunungan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.680256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bicara-cepat.md",
+      "title": "Seminar di Kota Asing yang Berubah Jadi Misi Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.680256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bintang-jatuh.md",
+      "title": "Strategi Marketing dan Bintang Jatuh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.680256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bintang-laut.md",
+      "title": "Perjalanan Bisnis yang Bertemu Bintang Laut",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.681679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-biografi.md",
+      "title": "Keajaiban Sandwich dan Misi Rahasia Keju Lumer",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.681679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bioluminescence.md",
+      "title": "Perjalanan Bisnis yang Berkilau Dalam Gelap",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.682635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-biskuit.md",
+      "title": "Konferensi, Koper, dan Krisis Biskuit",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.682635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bisnis-kripto-abal-abal.md",
+      "title": "Konferensi Bisnis yang Berakhir Menjual Koin Kripto Berbau Durian",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.683687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bola-plastik.md",
+      "title": "Misi Bola Plastik yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.683687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Sebuah Rahasia di Balik Rak Diskon",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.683687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-buah-ara.md",
+      "title": "Buah Ara dan Kode Rahasia di Tengah Konferensi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.684713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-buah-labu.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Badai Labu",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.684713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-buah-segar.md",
+      "title": "Misi Memetik Jeruk di Tengah Konferensi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.685738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-amerika-americana.md",
+      "title": "Petualangan Luas di Balik Konferensi Printer",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.685738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-jepang.md",
+      "title": "Ekspedisi Sumpit Berlapis Emas",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.686792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-mesir-kuno.md",
+      "title": "Misi Rahasia dari Ruang Rapat ke Lembah Para Firaun",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.686792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-mesopotamia-kuno.md",
+      "title": "Promosi Sabun dan Petualangan Mesopotamia yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.687816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-viking.md",
+      "title": "Rapat Penjualan yang Berakhir dengan Penjarahan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.687816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Sukses untuk Mengatasi Perjalanan Bisnis yang Tiba-Tiba Menjadi Misi Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.688841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-bulan-purnama.md",
+      "title": "Perjalanan Bisnis yang Dihantui Deadline Bulan Purnama",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.688841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-bangau.md",
+      "title": "Bangau Logistik dan Konferensi yang Gagal Total",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.689865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-merak.md",
+      "title": "Laporan Strategis dan Kejutan Burung Merak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.689865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Kontrak Multinasional",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.690897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai di Tengah Rapat Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.690897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-unta.md",
+      "title": "Burung Unta, Kontrak, dan Kopi Dingin",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.691921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-cabai.md",
+      "title": "Cabai, Konferensi, dan Kehancuran Perdamaian Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.692521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-catatan-kecil.md",
+      "title": "Catatan Kecil dan Kekacauan Besar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.692521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-cegukan.md",
+      "title": "Perjalanan Bisnis dan Cegukan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.693523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Tak Terduga ke Konferensi Tahunan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.693523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-cerita-pendek.md",
+      "title": "Perjalanan Bisnis Termewah yang Pernah Gagal",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.693523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-cerobong-asap.md",
+      "title": "Perjalanan Bisnis dan Dilema Cerobong Asap",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.694919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Konspirasi di Ruang Rapat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.694919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-danau.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Danau",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.695923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-daur-ulang.md",
+      "title": "Perjalanan Bisnis yang Berakhir dengan Plastik di Kantor Polisi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.696380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-desain-font.md",
+      "title": "Fontologi dalam Perjalanan Bisnis yang Aneh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.696380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-desain-logo.md",
+      "title": "Ketika Perjalanan Bisnis Berujung pada Logo yang Mencurigakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.697382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-dinding-tembok.md",
+      "title": "Misi Rahasia di Balik Tembok Kantor",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.697382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-donasisumbangan.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Panti Asuhan Paling Aneh di Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.697382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Rahasia di Balik Konferensi Kopi Internasional",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.698690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-drama-berseri.md",
+      "title": "Konferensi Kopi yang Berubah Menjadi Bencana Katering Internasional",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.698690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-drama-sekolah.md",
+      "title": "Delegasi Bisnis dan Kisah Audisi yang Luar Biasa",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.698690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-drum-alat-musik.md",
+      "title": "Misi Drum Paling Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.700037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ekonomi-global.md",
+      "title": "Ketika Kolam Renang Hotel Mengubah Ekonomi Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.700037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ensiklopedia.md",
+      "title": "Perjalanan Bisnis yang Mendadak Menjadi Misi Ensiklopedia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.701039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-es-krim.md",
+      "title": "Perjalanan Bisnis dan Kutukan Es Krim Vanila",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.701039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-es-teh.md",
+      "title": "Pertemuan Rahasia di Balik Segelas Es Teh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.701966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-etalase-toko.md",
+      "title": "Operasi Rahasia di Balik Etalase Toko",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.701966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-fairytaledongeng.md",
+      "title": "Perjalanan Bisnis dan Teka-Teki Kue Berlapis Tujuh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.702968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-fans-club.md",
+      "title": "Klub Penggemar Paling Rahasia di Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.702968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-fenomena-pasang-surut.md",
+      "title": "Fenomena Pasang Surut dan Kejayaan Kopi Instan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.702968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-film-berbiaya-murah.md",
+      "title": "Ketika Rapat Klien Berubah Jadi Audisi Film Horor",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.704316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-film-kartun.md",
+      "title": "Dari Rutinitas Kantor ke Studio Animasi Gila",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.704316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-firaun-mesir.md",
+      "title": "Misi Tersembunyi di Balik Laporan Keuangan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.704316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-fosil.md",
+      "title": "Dari Kontrak Bisnis ke Perburuan Fosil: Kisah Dua Sepatu yang Salah Jalan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.705640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-funitur-jenis-baru.md",
+      "title": "Konferensi Kursi Ergonomis Terbaik Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.705640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-galaksi-bintang.md",
+      "title": "Konferensi Dagang dan Kesalahan Fatal Menuju Bintang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.706642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-game-komputer.md",
+      "title": "Ketika Rapat Bisnis Menjadi Quest Level 99",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.706642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gang-kecil.md",
+      "title": "Perjalanan Bisnis Paling Tidak Terduga Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.706642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-garam-himalaya.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Perburuan Garam Himalaya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.708051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gas-mulia.md",
+      "title": "Gas Mulia dan Konferensi Penjualan yang Tak Pernah Usai",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.708051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gaun-malam.md",
+      "title": "Gaun Malam dalam Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.709054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gaya-hidup-alternatif.md",
+      "title": "Konferensi Bisnis yang Berujung pada Perburuan Roti Vegan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.709054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Bisnis dan Misteri di Balik Gunting",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.709054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gedung-bertingkat.md",
+      "title": "Ekspedisi Lift yang Tak Pernah Sampai ke Lantai 45",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.710397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gelembung-sabun.md",
+      "title": "Perjalanan Bisnis yang Berakhir dengan Busa",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.711269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-geografi.md",
+      "title": "Seminar Manajemen yang Mengubah Dunia Peta",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.711876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gerakan-lambat.md",
+      "title": "Ketika Rapat Sales Berubah Menjadi Operasi Rahasia Lambat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.711876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gerhana-bulan.md",
+      "title": "Delegasi yang Terjebak di Misi Lunar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.713000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gerimis.md",
+      "title": "Misi yang Tak Diduga di Tengah Gerimis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.713000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gitar.md",
+      "title": "Perusahaan Gitar di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.714000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Pertemuan Rahasia di Lapangan Golf",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.714000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gosip-selebriti.md",
+      "title": "Ketika Konferensi Bisnis Berubah Jadi Ladang Gosip Hollywood",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.715039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-gunung-berapi.md",
+      "title": "Lava Dan Laporan Keuangan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.715039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-halilintar.md",
+      "title": "Ketika Laporan Penjualan Bertemu Sambaran Petir",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.716078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-halte-bus.md",
+      "title": "Misi Rahasia di Halte Bus yang Membingungkan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.716078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-hantu.md",
+      "title": "Seminar Bisnis dan Misteri Hantu yang Menyebalkan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.716078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-harapan.md",
+      "title": "Perjalanan Bisnis yang Terjebak di Tengah Harapan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.717105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-harmonika.md",
+      "title": "Perusahaan, Harmonika, dan Sebuah Misi yang Tak Diduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.717105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-harta-karun.md",
+      "title": "Konferensi Bisnis yang Berakhir dengan Peta Kuno di Salad Caesar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.718132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-helm.md",
+      "title": "Helm Keramat di Balik Rapat Anggaran",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.718132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-hewan-purba.md",
+      "title": "Petualangan Fosil dan Kontrak Asuransi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.719165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-hujan-es.md",
+      "title": "Misi Rahasia Es Batu dari Langit",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.719165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-hukum-fisika.md",
+      "title": "Perjalanan Bisnis yang Tergelincir Karena Hukum Gravitasi yang Terlalu Semangat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.720192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Delegasi Bisnis dan Masalah Huruf-Huruf Baru",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.720192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-hutan-lebat.md",
+      "title": "Konferensi Bisnis dan Pohon yang Menyimpan Rapat Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.720192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-hutan-yang-lebat.md",
+      "title": "Peninggalan Bisnis di Tengah Rimba",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.721220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ikan-asin.md",
+      "title": "Misi Rahasia di Balik Ikan Asin",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.721220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ikan-hias.md",
+      "title": "Misi Rahasia di Balik Akuarium Kantor",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.722247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ikan-hiu.md",
+      "title": "Dari Rapat ke Rahang Hiu: Petualangan Tanpa Batas Akal",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.722247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ikan-mas.md",
+      "title": "Ketika Rapat Bisnis Menjadi Perburuan Ikan Mas",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.723280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-isi-dompet.md",
+      "title": "Ketika Rapat Bisnis Menjadi Perburuan Dompet yang Hilang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.723280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-isi-kulkas.md",
+      "title": "Strategi Logistik dan Kulkas Kosong",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.724308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-isyarat-tangan.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Kursus Isyarat Tangan Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.724308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-iuran-warga.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Revolusi Kotak Amal",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.725338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-jalan-buntu.md",
+      "title": "Delegasi Bisnis yang Berakhir dengan Perburuan Ayam",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.725338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-jasa-pencucian.md",
+      "title": "Bisnis Sabun dan Konspirasi Jaket Kusut",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.726365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-jejak-kaki.md",
+      "title": "Jejak Kaki di Tengah Rapat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.726365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-joged-dangdut.md",
+      "title": "Misi Terbesar dalam Dunia Joged Dangdut",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.726365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-junk-food.md",
+      "title": "Perjalanan Bisnis yang Berubah menjadi Misi Keripik Kentang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.727448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kabut-tebal.md",
+      "title": "Kabut Penuh Strategi dan Konspirasi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.727448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kacamata-baca.md",
+      "title": "Misi Rahasia Kacamata Baca di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.728475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kacamata.md",
+      "title": "Kacamata dan Rapat yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.728475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kaligrafi.md",
+      "title": "Perusahaan Tinta yang Melawan Takdir",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.729502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kamus.md",
+      "title": "Misi Kamus di Tengah Perjalanan Bisnis yang Kacau",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.729502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kantin-sekolah.md",
+      "title": "Kesepakatan Makan Siang yang Hampir Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.730528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kantong-baju.md",
+      "title": "Misi Epik di Balik Kantong Baju",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.731205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kapal-karam.md",
+      "title": "Ketika Seminar Bisnis Berakhir di Dasar Laut",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.731205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kapal-pesiar.md",
+      "title": "Bisnis Kapal Pesiar yang Tiba-Tiba Menjadi Misi Terselubung",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.732208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kapal-selam.md",
+      "title": "Kapal Selam untuk Kesepakatan yang Tenggelam",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.732208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kapsul-obat.md",
+      "title": "Perjalanan Bisnis Ke Pabrik Kapsul Yang Berakhir di Laboratorium Rahasia Balai Desa",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.733060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-karakter-NPC.md",
+      "title": "Sebuah Perjalanan Bisnis yang Ternyata Memiliki Tujuan yang Tidak Pernah Diduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.733060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kaset-pita.md",
+      "title": "Perjalanan Bisnis dan Kaset Pita yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.733060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-keadaan-distopia.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Negara dengan Aturan Makan yang Aneh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.734532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-keadaan-utopia.md",
+      "title": "Perjalanan Bisnis yang Tak Sengaja Menciptakan Kota Terbahagia di Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.734895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebahagiaan.md",
+      "title": "Seminar Kebahagiaan dan Kopi Tanpa Gula",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.734895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebijakan-pajak-baru.md",
+      "title": "Perjalanan Bisnis yang Berubah Menjadi Misi Pajak Kacau",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.735897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebingungan.md",
+      "title": "Konferensi Kopi Dan Kebingungan Tak Sengaja",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.735897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebosanan.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Kota Paling Membosankan di Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.736953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebun-sayur.md",
+      "title": "Dari Ruang Rapat ke Kebun Wortel: Kisah Transformasi yang Tidak Direncanakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.736953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kecambah.md",
+      "title": "Misi Kecambah dan Laporan Keuangan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.737955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kedinginan.md",
+      "title": "Misi Rahasia di Balik Kulkas Kantor",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.737955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kegalauan.md",
+      "title": "Laporan Tersesat di Kota yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.737955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kegiatan-merambah-pantai.md",
+      "title": "Kerja Kantoran dan Rencana Jatuhnya Kerajaan Kepiting",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.739323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kehabisan-persediaan.md",
+      "title": "Ekspedisi Bolpoin ke Pusat Kota",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.739323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kehausan.md",
+      "title": "Ketika Botol Air Menjadi Lebih Penting dari Laporan Keuangan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.740326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kehidupan-santai.md",
+      "title": "Misi Kopi dan Kehidupan Santai",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.740699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kekenyangan.md",
+      "title": "Misi Rahasia Perut Kenyang di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.740699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kelaparan.md",
+      "title": "Seminar Pemasaran dan Sandwich yang Tidak Pernah Datang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.741701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kelelawar.md",
+      "title": "Ketika Delegasi Bisnis Berakhir di Gua Kelelawar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.741701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kelomanghermit-crab.md",
+      "title": "Kelomang dan Strategi Bisnis yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.741701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kepanasan.md",
+      "title": "Konferensi Dasi dan Misi Rahasia Panas",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.743105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kepiting.md",
+      "title": "Perjalanan Bisnis dan Persekutuan Kepiting",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.743105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Rahasia di Balik Konferensi Tahunan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.744107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-keripik.md",
+      "title": "Konferensi Bisnis dan Keripik yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.744472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kertas-kosong.md",
+      "title": "Weekend Penuh Misteri di Kantor Cabang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.744472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kerupuk.md",
+      "title": "Kerupuk dan Konspirasi di Balik Rapat Tahunan Perusahaan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.745473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kesepian.md",
+      "title": "Konferensi Bisnis dan Sepeda Stasioner yang Tidak Pernah Bergerak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.745473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kisah-petualangan.md",
+      "title": "Ketika Seminar Bisnis Berubah Jadi Operasi Penyelamatan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.746377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kliping-berita.md",
+      "title": "Misi Rahasia di Balik Perjalanan Bisnis ke Surabaya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.746973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-koboi.md",
+      "title": "Strategi Penjualan Lasso dan Topi Koboi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.746973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-koleksi-perangko.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Balai Lelang Perangko",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.746973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kombinasi-warna.md",
+      "title": "Perjalanan Bisnis yang Ternoda Palet Warna",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.748111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-komputer-kuantum.md",
+      "title": "Perjalanan Bisnis ke Kantor Cabang dan Tugas Rahasia Komputer Kuantum",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.748111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kopi-instan.md",
+      "title": "Misi Besar Di Balik Sebungkus Kopi Instan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.749377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kosmetik.md",
+      "title": "Lipstik di Tengah Konferensi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.749377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kota-bawah-tanah.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.750361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kriteria-barang-mewah.md",
+      "title": "Perjalanan Bisnis yang Menyesakkan Dompet",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.750361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kuda-terbang.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Ladang Kuda Terbang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.751363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kuliner-ekstrim.md",
+      "title": "Perjalanan Bisnis yang Tiba-Tiba Menjadi Misi Kuliner Ekstrim",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.751363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kunang-kunang.md",
+      "title": "Konferensi Bisnis dan Koloni Kunang-Kunang yang Hilang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.752236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kura-kura.md",
+      "title": "Ketika Kura-Kura Menyelamatkan Laporan Keuangan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.752236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-kursi-yg-nyaman.md",
+      "title": "Misi Kursi Nyaman di Tengah Ambisi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.752236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lagu-pengantar-tidur.md",
+      "title": "Seminar Bisnis yang Berubah Jadi Operasi Penyelamatan Kantong Tidur",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.753380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lampu-hemat-energi.md",
+      "title": "Perjalanan Bisnis yang Tak Terduga Menjadi Misi Lampu Hemat Energi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.754142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lapangan-kosong.md",
+      "title": "Ketika Konferensi Bisnis Berubah Jadi Operasi Penyelamatan Tas Misterius",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.754142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-laut-dalam.md",
+      "title": "Konferensi di Dasar Laut",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.755144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lelucon.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Insiden Kopi Termahal di Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.755144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lemari-besi.md",
+      "title": "Misi Rahasia di Balik Konferensi Akuntansi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.755144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-libur-panjang.md",
+      "title": "Ketika Rapat Bisnis Berujung di Pantai Tropis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.756589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lorong-bawah-tanah.md",
+      "title": "Misi Tidak Direncanakan di Lorong Bawah Tanah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.756589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lukisan-abstrak.md",
+      "title": "Perjalanan Bisnis yang Menjadi Pameran Kekacauan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.757591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lukisan-gua.md",
+      "title": "Perusahaan Konsultan dan Misteri Gua Berlumur Cat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.757591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lumba-lumba.md",
+      "title": "Laporan Lumba-Lumba dan Kopi Pahit",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.757591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-lupa.md",
+      "title": "Misi Lupa di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.758985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-makan.md",
+      "title": "Perjalanan Bisnis yang Tergelincir Menjadi Perburuan Kuliner",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.758985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-makanan-fermentasi.md",
+      "title": "Fermentasi Strategi Perusahaan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.759867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mandi.md",
+      "title": "Perjalanan Bisnis yang Tersabotase oleh Keharusan Mandi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.759867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-manusia-masa-depan.md",
+      "title": "Konferensi Akhir Pekan yang Berujung pada Nasib Peradaban",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.760870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-manusia-purba.md",
+      "title": "Dari Rapat Korporat ke Gua Prasejarah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.761662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-marketing.md",
+      "title": "Kampanye Kaus Kaki Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.761662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-martabak.md",
+      "title": "Sebuah Konferensi, Satu Martabak, dan Seribu Kebetulan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.762987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mata-uang-kuno.md",
+      "title": "Uang Kuno dan Rahasia Sepatu Mengilat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.762987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-matahari-terbenam.md",
+      "title": "Matahari Terbenam di Balik Presentasi Keuangan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.762987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-matahari-terbit.md",
+      "title": "Perjalanan Bisnis yang Tergelincir ke Misi Matahari Terbit",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.764273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-matematika.md",
+      "title": "Matematika di Balik Misi Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.764273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-memasak.md",
+      "title": "Konferensi Bisnis dan Sup Takdir",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.765275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-membaca-terbalik.md",
+      "title": "Konferensi Bisnis dan Rahasia Membaca Terbalik",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.765275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-membaca.md",
+      "title": "Bos Besar, Teks Kecil, dan Kereta yang Melaju Terlalu Cepat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.765275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mengantuk.md",
+      "title": "Konferensi Kantuk Internasional",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.766610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mengetik.md",
+      "title": "Misi Mengetik di Tengah Kekacauan Konferensi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.766610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-menguap-ngantuk.md",
+      "title": "Bisnis Kantor yang Berujung pada Konferensi Menguap Nasional",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.767612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mental-baja.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Akademi Mental Baja",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.768120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mikroskop.md",
+      "title": "Perjalanan Bisnis yang Tergelincir ke Dalam Dunia Mikroskop",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.768120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mimpi-buruk.md",
+      "title": "Seminar Kopi dan Misteri Pria dengan Koper Hijau",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.769121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mimpi.md",
+      "title": "Laporan Perjalanan Bisnis yang Berakhir di Negeri Sandwich",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.769121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-miniatur-hewan-plastik.md",
+      "title": "Misi Rahasia di Balik Miniatur Hewan Plastik",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.770042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-minuman-non-alkohol.md",
+      "title": "Perjalanan Bisnis dan Perburuan Lemon Berbakat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.770042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-minuman-soda.md",
+      "title": "Misi Soda Rahasia di Tengah Rapat Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.771044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-minyak-angin.md",
+      "title": "Misi Bisnis Aroma Mentol",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.771044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-monitor-CRT-hitam-putih.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Toko Elektronik Antik",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.771044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-msg-monosodium-glutamat.md",
+      "title": "Misi Rahasia Monosodium Glutamat yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.772426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-mumi-mesir.md",
+      "title": "Konferensi, Kopi, dan Kutukan Mumi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.772426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-musik-instrumental.md",
+      "title": "Simfoni Bisnis yang Tersesat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.773429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-musim-gugur.md",
+      "title": "Konferensi Maple dan Misteri Dedaunan yang Hilang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.773899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-nada-musik.md",
+      "title": "Simfoni di Balik Konferensi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.773899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-nafsu-makan.md",
+      "title": "Makan Siang yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.774902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-nasi.md",
+      "title": "Perjalanan Bisnis Menuju Nasi yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.774902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-naskah-kuno.md",
+      "title": "Konferensi, Kopi, dan Konspirasi Naskah Kuno",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.774902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-nelayan.md",
+      "title": "Dari Konferensi ke Jaring Ikan: Kisah Perubahan Profesi Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.776261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-nostalgia.md",
+      "title": "Konferensi Kopi dan Misi Rahasia Kue Kenangan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.776261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-novel-klasik.md",
+      "title": "Konferensi yang Berakhir dengan Pencarian Alkitabiah",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.777264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-obat-batuk-sirup.md",
+      "title": "Misi Rahasia Sirup Batuk di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.777688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-obat-nyamuk.md",
+      "title": "Perjalanan Bisnis yang Menyengat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.777688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-olahraga-tinju.md",
+      "title": "Ketika Laporan Keuangan Berujung di Ring Tinju",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.778691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-otak-yang-cerdas.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Konferensi Otak Super",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.779797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Bebek Super Rahasia dan Delegasi yang Salah Paham",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.779797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-papan-reklame.md",
+      "title": "Perjalanan Bisnis Yang Berujung Pada Perang Papan Reklame",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.780801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-paracetamol.md",
+      "title": "Misi Paracetamol yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.780801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Diplomasi Kuliner yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.781801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pedang-mainan.md",
+      "title": "Perjalanan Bisnis dan Pedang Mainan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.782549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pejalan-kaki.md",
+      "title": "Sepatu Hak Tinggi dan Peta yang Salah Cetak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.782549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pelangi-sore.md",
+      "title": "Pelangi Sore dan Laporan Keuangan yang Hilang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.783557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pembaca-berita.md",
+      "title": "Ekspedisi Laporan Cuaca yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.783557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-penemuan-bersejarah.md",
+      "title": "Konferensi Akuntansi dan Rahasia Mongol yang Tersembunyi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.784642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pengetahuan-trivia.md",
+      "title": "Delegasi Bisnis dan Misteri Trivia di Kamar Hotel",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.784642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-penggemukan-ternak.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Padang Rumput",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.784642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-penghuni-apartemen.md",
+      "title": "Misi Rahasia Apartemen Blok 23B",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.785805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-penghuni-gua.md",
+      "title": "Strategi Bisnis di Dalam Gua",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.785805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-penjual-kaki-lima.md",
+      "title": "Perjalanan Bisnis Paling Absurd di Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.787015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-penyakit-karangan.md",
+      "title": "Konferensi Bisnis dan Epidemi Misterius yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.787015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-penyu.md",
+      "title": "Misi Penyu dan Rapat yang Terlalu Formal",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.788018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perang-makanan.md",
+      "title": "Perang Sendok dan Garpu di Konferensi Gourmet Korporat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.788486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru yang Tak Direncanakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.788486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perbaikan-jalan.md",
+      "title": "Jalan Raya, Konferensi, dan Kontraktor Tak Sengaja",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.789488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perbaikan-rumah.md",
+      "title": "Dari Konferensi Ke Cat Dinding: Sebuah Panduan Tidak Resmi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.789488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Lorong Kebab Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.789488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perikanan.md",
+      "title": "Misi Perikanan yang Hampir Membuat Dunia Berhenti",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.790866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perisa-makanan-buatan.md",
+      "title": "Perjalanan Bisnis dan Rahasia Perisa Makanan Buatan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.790866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perjalaman-antariksa.md",
+      "title": "Dari Rapat Klien Jadi Peluncuran Roket",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.791869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perjalanan-darat.md",
+      "title": "Bisnis, Ban Pecah, dan Seekor Angsa yang Terlalu Percaya Diri",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.792324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perjalanan-laut.md",
+      "title": "Konferensi Vendor dan Misteri Kapal Kargo",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.792324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dan Konferensi yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.793326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-permainan-kartu.md",
+      "title": "Strategi Bisnis Ala Raja Remi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.793326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-permainan-sulap.md",
+      "title": "Konferensi Marketing yang Berubah Jadi Kompetisi Sulap yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.794267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-permainan-ular-tangga.md",
+      "title": "Ketika Ular Tangga Menjadi Strategi Korporat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.794267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-permen-coklat.md",
+      "title": "Misi Rahasia Permen Coklat yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.795269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-permen-rasa-baru.md",
+      "title": "Misi Rahasia Permen Rasa Baru",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.795269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-persaingan-antar-kementrian.md",
+      "title": "Teka-Teki Koper Biru dan Kementerian yang Saling Curiga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.795269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-persilangan-hewan-antar-spesies.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Kelinci dengan Sayap Burung Hantu",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.796661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kacang Hijau Multinasional dan Misteri Bunga Stroberi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.796661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pesawat-antik.md",
+      "title": "Bisnis, Pesawat Antik, dan Separuh Ayam Panggang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.797664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pesta-tidak-jelas.md",
+      "title": "Perjalanan Bisnis Berujung Pada Pesta dengan Tujuan Misterius",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.798082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-peta-dunia.md",
+      "title": "Peta Dunia yang Hilang di Dalam Kopi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.798082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-petir-menyambar.md",
+      "title": "Perjalanan Bisnis yang Berubah Menjadi Perburuan Petir yang Mustahil",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.799084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-piano.md",
+      "title": "Ketika Seminar Bisnis Berujung pada Perburuan Piano",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.799084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pikiran.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Seminar Tentang Pikiran Orang Lain",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.799084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pintu-gerbang.md",
+      "title": "Perjalanan Bisnis ke Pintu Gerbang dan Misteri Terselubung",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.800445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-piring-terbang.md",
+      "title": "Rapat Bisnis dan Piring Terbang di Tengah Ladang Jagung",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.800445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pisau.md",
+      "title": "Misi Pisau yang Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.801448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pistol-air.md",
+      "title": "Seminar Pistol Air dan Rahasia Kenegaraan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.801824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pizza.md",
+      "title": "Delegasi Pizza yang Gagal Total",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.801824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pohon-tertinggi.md",
+      "title": "Petualangan CEO yang Mencari Pohon",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.802826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-politik-nasional.md",
+      "title": "Konferensi Kopi yang Mengguncang Bangsa",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.802826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pomade.md",
+      "title": "Bisnis Pomade dan Misi Rahasia di Balik Rambut Licin",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.802826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-poster-pengumuman.md",
+      "title": "Misi Poster Pengumuman di Tengah Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.804218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-printer-makanan-3D.md",
+      "title": "Perjalanan Dinas dan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.804218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-procrastination.md",
+      "title": "Ketika Rapat Kerja Berubah Jadi Misi Penyelamatan Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.805221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-protein-shake.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Blender",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.805221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-pupuk-kandang.md",
+      "title": "Strategi Pupuk dan Konferensi Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.806423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-putri-duyung.md",
+      "title": "Rapat Luar Kota dan Putri Duyung yang Terjebak Regulasi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.806423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rakit.md",
+      "title": "Rapat di Atas Rakit",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.807426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rambu-lalu-lintas-baru.md",
+      "title": "Perjalanan Bisnis yang Tersandung Rambu Lalu Lintas Misterius",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.807802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rambut-palsu.md",
+      "title": "Rambut Palsu dan Dilema Bisnis Internasional",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.807802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ramuan-minuman.md",
+      "title": "Rahasia Minuman yang Mendefinisikan Sukses",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.808805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ransum-makanan.md",
+      "title": "Ketika Laporan Keuangan Berujung pada Perburuan Sandwich Ilusi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.808805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rasa-malas.md",
+      "title": "Misi Rahasia di Balik Seminar Penjualan Sepatu",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.808805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rasa-penasaran.md",
+      "title": "Pertemuan Misterius di Ruang Konferensi Hotel",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.810179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rasi-bintang.md",
+      "title": "Konferensi Bisnis yang Mengubah Rasi Bintang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.810179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rawa-yang-seram.md",
+      "title": "Rapat Rawa dan Kontrak yang Tercecer",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.811181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rejeki-nomplok.md",
+      "title": "Konferensi Kopi yang Berakhir dengan Tambang Emas",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.811593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-reklamasi-pantai.md",
+      "title": "Perjalanan Bisnis yang Terlalu Serius untuk Tidak Menjadi Misi Reklamasi Pantai",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.811593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rempah-rempah.md",
+      "title": "Kejutan Komedi di Balik Konferensi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.812595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rental-kendaraan-aneh.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Perburuan Kendaraan Paling Mustahil",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.812595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-resep-nenek.md",
+      "title": "Misi Rahasia di Balik Konferensi Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.813432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-restoran.md",
+      "title": "Restoran Rapat Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.813432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ribuan-akun-gmail.md",
+      "title": "Strategi Akun Gmail dan Kejatuhan CEO yang Mendadak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.814433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-robot.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Kerja Sama dengan Robot Anti-Birokrasi",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.814433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rumah-kosong.md",
+      "title": "Perjalanan Bisnis yang Menyusup ke Dunia Rumah Kosong",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.814433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-rusa.md",
+      "title": "Rapat Penting dan Seorang Rusa yang Lupa Pulang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.815815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sambal-pedas.md",
+      "title": "Misi Rahasia Sambal Pedas di Tengah Kebosanan Rapat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.815815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perjalanan Bisnis yang Berubah Menjadi Misi Ninja",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.816818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sarung-tangan.md",
+      "title": "Perjalanan Bisnis dan Sarung Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.817194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-science-fiction.md",
+      "title": "Rahasia Kopi Kantor yang Menjadi Perbatasan Teknologi Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.817194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sejarah.md",
+      "title": "Kejutan Penemuan Sejarah dalam Rapat Proyek",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.818195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sekolah-bagi-calon-supervillain.md",
+      "title": "Seminar Bisnis yang Berubah Jadi Sekolah Supervillain",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.818195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-selfie.md",
+      "title": "Ketika Selfie Menjadi Prioritas Utama dalam Bisnis Kacau",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.818195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-semak-belukar.md",
+      "title": "Seminar Bisnis di Tengah Semak Belukar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.819648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-semboyan-perusahaan.md",
+      "title": "Strategi yang Membingungkan dan Kantong Tidur yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.819648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-senapan-mainan.md",
+      "title": "Misi Rahasia di Balik Konferensi Pemasaran",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.820720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-seniman-jalanan.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Cat Semprot dan Tembok Kota",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.821321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sepatu-berhak-tinggi.md",
+      "title": "Perjalanan Sepatu yang Tidak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.821321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sepatu-roda.md",
+      "title": "Misi Sepatu Roda yang Tak Pernah Direncanakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.822345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Rahasia di Balik Nota Perjalanan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.822345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-serangan-hama.md",
+      "title": "Perjalanan Bisnis yang Berakhir dengan Pertempuran Epik Melawan Kecoak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.823319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-serangga.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Pemberontakan Serangga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.823319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-siaran-radio.md",
+      "title": "Perjalanan Bisnis yang Tersandung Siaran Radio",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.824321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sinar-laser.md",
+      "title": "Misi Rahasia di Balik Seminar Pengembangan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.824321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-singkongubi.md",
+      "title": "Perusahaan Bisnis, Wirausahawan, dan Sebutir Ubi: Kisah yang Tak Pernah Direncanakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.824321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sinyal-asap.md",
+      "title": "Perjalanan Bisnis dan Drama Sinyal Asap",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.825678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sirkus.md",
+      "title": "Ketika Konferensi Bisnis Berubah Jadi Latihan Sirkus",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.825678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sistem-operasi-DOS.md",
+      "title": "Ketika DOS Menyelamatkan Dunia Perjalanan Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.826681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sketsa-wajah.md",
+      "title": "Misi Rahasia Menggambar Wajah Bos",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.827076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-skripsi-mahasiswa.md",
+      "title": "Perjalanan Dinas yang Menjadi Penelitian Terbaik Sepanjang Masa",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.827076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-soto-jenis-baru.md",
+      "title": "Misi Rahasia Soto Baru",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.828078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sound-effects.md",
+      "title": "Laporan Bisnis yang Berubah Menjadi Operasi Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.828078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-spidol-warna.md",
+      "title": "Spidol Yang Menentukan Nasib Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.828078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-studi-tur-murid-murid-SD.md",
+      "title": "Dari Seminar ke Sekolah Dasar",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.829479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Konferensi Keuangan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.829479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-suara-bising.md",
+      "title": "Konferensi Bisnis yang Berubah Jadi Operasi Penjinakan Suara Aneh",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.830481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-suara-jangkrik.md",
+      "title": "Misi Rahasia di Balik Suara Jangkrik",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.830889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sumber-energi.md",
+      "title": "Seminar Bisnis yang Berakhir di Ladang Jagung",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.830889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sumpit.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Perburuan Sumpit",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.831891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sungai.md",
+      "title": "Misi Sungai: Promosi Produk dan Perahu Karet",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.831891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-sunyi-senyap.md",
+      "title": "Misi Rahasia di Balik Seminar Kopi Instan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.832756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-supermarket.md",
+      "title": "Ketika Rapat Bisnis Berakhir di Lorong Cereal",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.832756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-supernova-bintang.md",
+      "title": "Ketika Laporan Keuangan Membakar Matahari",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.833759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-surat-dalam-botol.md",
+      "title": "Bisnis Botol dan Surat yang Terlupakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.833759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-surplus-panen.md",
+      "title": "Perjalanan Bisnis yang Berbuah Panen Tak Terduga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.833759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-suvenir-wisata.md",
+      "title": "Perjalanan Bisnis yang Tiba-Tiba Menjadi Perburuan Magnet Kulkas",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.835182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-taman-bunga-liar.md",
+      "title": "Perjalanan Bisnis dan Sekotak Benih Bunga",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.835182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tambak-ikan.md",
+      "title": "Bisnis, Ikan, dan Kecelakaan Beruntun yang Tidak Bisa Dijelaskan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.836185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanaman-karnivora.md",
+      "title": "Seminar Bisnis, Tanaman Karnivora, dan Krisis Kantor",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.836625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanaman-langka.md",
+      "title": "Delegasi Kantor dan Tanaman yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.836625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ketika Brokoli Menjadi Diplomat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.837626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanda-baca-tambahan.md",
+      "title": "Delegasi Surat Tugas yang Berakhir di Tengah Ladang Lobak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.837626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanda-tangan.md",
+      "title": "Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.837626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tarian-hujan.md",
+      "title": "Tarian Hujan yang Tanpa Sengaja Menyelamatkan Konferensi Air",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.838998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tas-belanja.md",
+      "title": "Tas Belanja dan Konferensi Paling Mencurigakan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.838998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tata-bahasa.md",
+      "title": "Misi Tata Bahasa Dalam Perjalanan Bisnis yang Absurd",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.838998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-teka-teki.md",
+      "title": "Konferensi Bisnis dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.840614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-telegram.md",
+      "title": "Bisnis, Telegram, dan Kursi Kantor yang Selalu Bergerak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.840614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-telepati.md",
+      "title": "Pengusaha yang Tersandung Gelombang Otak",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.841616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.841616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tenaga-nuklir.md",
+      "title": "Seminar Bisnis yang Berubah Menjadi Operasi Pengelolaan Reaktor",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.842494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-teropong.md",
+      "title": "Misi Rahasia Teropong dalam Rapat Bisnis",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.842494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tersandung.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Kebun Jeruk Misterius",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.843497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tidur.md",
+      "title": "Seminar Nasional dan Misi Tidur Rahasia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.843497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-toko-buku-loak.md",
+      "title": "Akuntan yang Terjebak dalam Perburuan Buku Tertua Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.843497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tokoh-figuran.md",
+      "title": "Ketika Delegasi Kopi Jadi Misi Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.844868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kejadian Tak Terduga di Balik Tombol Setuju",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.844868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-traktiran.md",
+      "title": "Strategi Bisnis dan Nasi Goreng Misterius",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.845870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-traktor.md",
+      "title": "Misi Traktor yang Tidak Disangka",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.846281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-trenggiling.md",
+      "title": "Misi Sang Trenggiling dan Laporan Keuangan yang Hilang",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.846281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-tulisan-sandi.md",
+      "title": "Misi Rahasia yang Dimulai dari Papan Tulis Ruang Rapat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.847283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-turis-dari-planet-lain.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Wisata Kosmik",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.847283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-udara-pegunungan.md",
+      "title": "Seminar Bisnis di Udara Tipis Pegunungan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.847283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-ukiran-tangan.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Ukiran Tangan Epik",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.848661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-vampir.md",
+      "title": "Perjalanan Bisnis yang Berujung pada Audit Vampir",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.848661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-vitamin-C.md",
+      "title": "Vitamin C dan Konferensi Bisnis yang Berubah Jadi Kekacauan Jeruk",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.849664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-waktu.md",
+      "title": "Perjalanan Bisnis yang Tergelincir ke Dalam Misi Waktu",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.849664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-warung-pojok.md",
+      "title": "Perjalanan Bisnis yang Berakhir di Warung Pojok",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.849664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Seminar Bisnis yang Berujung Memburu Werewolf",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.851099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-wisata-alam.md",
+      "title": "Konferensi Bisnis yang Tiba-Tiba Menjadi Ekspedisi Mencari Burung Langka",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.851099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-wisata-kota.md",
+      "title": "Perjalanan Bisnis yang Tersandung Kota Penuh Panduan",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.852101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-zebra.md",
+      "title": "Zebra di Dalam Presentasi PowerPoint",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.852101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ketika-perjalanan-bisnis-berubah-menjadi-misi-zombie.md",
+      "title": "Seminar Penjualan yang Berakhir dengan Zombie di Ruang Rapat",
+      "path": "chatgpt/tematik/Perjalanan Bisnis Tak Terduga/Ketika-perjalanan-bisnis-berubah-menjadi-misi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:28:44.853150+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1814,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1814,
+  "lastUpdated": "2025-05-09T03:29:14.209710+00:00"
+}

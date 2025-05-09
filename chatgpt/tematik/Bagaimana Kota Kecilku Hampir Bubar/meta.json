@@ -1,0 +1,3519 @@
+{
+  "name": "Bagaimana Kota Kecilku Hampir Bubar",
+  "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar",
+  "files": [
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Angket-Yang-Aneh.md",
+      "title": "Angket yang Mengguncang Ketentraman Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.807586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Ayam.md",
+      "title": "Kota Kecil Yang Hampir Tenggelam di Lautan Ayam",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.808456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Balon-Udara.md",
+      "title": "Balon Udara dan Krisis Identitas Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.808456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Ban-Bekas.md",
+      "title": "Kota Kecil yang Hampir Runtuh Karena Ban Bekas",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.809448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Bantal-Guling.md",
+      "title": "Perang Bantal Guling yang Melumpuhkan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.809448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Batu-Bata.md",
+      "title": "Kota Kecil yang Hampir Hancur oleh Batu Bata",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.809448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Bawang-Putih.md",
+      "title": "Bawang Putih dan Krisis Identitas Kolektif Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.810932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Bebek.md",
+      "title": "Bebek Paling Kontroversial di Dunia",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.811543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Beras.md",
+      "title": "Krisis Beras dan Klub Diskusi Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.811543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Botol-Kaca.md",
+      "title": "Botol Kaca dan Kekacauan di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.811543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Buah-Mangga.md",
+      "title": "Mangga dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.812545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Buah-Nanas.md",
+      "title": "Buah Nanas dan Bencana Sosial di Kota Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.812545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Buku-Catatan.md",
+      "title": "Kota Kecil yang Nyaris Ambruk karena Buku Catatan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.813846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Bunga-Mawar.md",
+      "title": "Bunga Mawar yang Meluluhlantakkan Harmoni Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.813846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Cendol.md",
+      "title": "Ketika Cendol Mengancam Keberadaan Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.814889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Cermin.md",
+      "title": "Cermin dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.814889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Cokelat-Batangan.md",
+      "title": "Cokelat Batangan dan Perpecahan Besar di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.816060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Daftar-belanja.md",
+      "title": "Kota Kecil dan Daftar Belanja yang Mengubah Sejarah",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.816060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Dasi-Kupu-kupu.md",
+      "title": "Sebuah Kota Kecil dan Tragedi Dasi Kupu-Kupu",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.817063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Donat.md",
+      "title": "Donat Krisis Global dalam Skala Mikro",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.817415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Drama-Radio.md",
+      "title": "Drama Radio yang Mengguncang Keberadaan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.817415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Ember-air.md",
+      "title": "Ember Air dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.818417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Gamelan.md",
+      "title": "Kehebohan Gamelan dan Kota Kecil yang Hampir Hancur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.818995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Gelas.md",
+      "title": "Gelas Dan Perang Saudara Di Kota Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.820035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Gudang.md",
+      "title": "Gudang yang Mengancam Peradaban Desa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.820035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Halaman-rumah.md",
+      "title": "Kota Kecil yang Hampir Kiamat Karena Sebidang Halaman",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.821055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Ikan-tuna.md",
+      "title": "Kota Tuna dalam Krisis",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.821503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Jalan-Setapak.md",
+      "title": "Jalan Setapak yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.822224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Jam-Dinding.md",
+      "title": "Kota Kecil yang Terjebak Dalam Dilema Waktu",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.822224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Jendela.md",
+      "title": "Kota Kecil yang Hampir Hancur Karena Jendela",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.823227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Jeruk.md",
+      "title": "Jeruk dan Keruntuhan Sosial Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.823227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kacang.md",
+      "title": "Kacang dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.823227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kalkulator.md",
+      "title": "Kalkulator dan Krisis Identitas Kolektif",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.824620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kambing.md",
+      "title": "Kambing dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.824620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kasur.md",
+      "title": "Kasur yang Mengguncang Harmoni Desa Tikarjaya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.825622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Kekacauan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.826006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Keju.md",
+      "title": "Keju dan Krisis Kota Kecil yang Nyaris Membubarkan Diri",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.826006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kendi-Tanah-Liat.md",
+      "title": "Ketika Kendi Tanah Liat Mengancam Keutuhan Desa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.827008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kentang-Goreng.md",
+      "title": "Krisis Kentang Goreng dan Kejatuhan Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.827008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kerajinan-tangan.md",
+      "title": "Kekacauan di Balik Festival Rajutan Tahunan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.827008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Keranjang.md",
+      "title": "Kota yang Hampir Hilang Karena Sebuah Keranjang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.828263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kereta-Api.md",
+      "title": "Kota yang Hampir Hilang Gara-Gara Kereta Api",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.828263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kipas-Angin.md",
+      "title": "Kepanikan Besar di Kota Kecil: Tragedi Angin Buatan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.829265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk yang Mengguncang Harmoni Desa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.830446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Korek-Api.md",
+      "title": "Korek Api dan Kekacauan Kota Kecil: Sebuah Kronik yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.832472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kue-lebaran.md",
+      "title": "Ketegangan di Balik Resep Rahasia",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.833477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kunci-Gembok.md",
+      "title": "Kota Kecil yang Hampir Bubar Karena Kunci Gembok",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.833477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lampu-Minyak.md",
+      "title": "Kota Kecil, Lampu Minyak, dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.834491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lauk-pauk.md",
+      "title": "Kekacauan Kota Kecil Akibat Lauk yang Tidak Bisa Diatasi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.834491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lem-Super.md",
+      "title": "Lem Super dan Krisis Eksistensi Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.835505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lilin.md",
+      "title": "Lilin dan Krisis Kota Kecil yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.835505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lonceng.md",
+      "title": "Kota Kecil yang Hampir Hancur Karena Lonceng",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.836769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Madu-Lebah.md",
+      "title": "Kota Kecil Kami dan Krisis Madu Lebah yang Mengguncang Dunia (Setidaknya Dunia Kami)",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.837413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Mainan-Anak-anak.md",
+      "title": "Mainan Anak-anak dan Kekacauan Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.837413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Meja.md",
+      "title": "Kota Kecil yang Nyaris Kandas oleh Meja",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.838676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Menu-sarapan.md",
+      "title": "Tragedi Sarapan yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.839117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Mie-Instan.md",
+      "title": "Ketika Mie Instan Menjadi Ancaman Peradaban",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.839117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Nyamuk.md",
+      "title": "Kota Nyamuk dan Krisis yang Menggigit",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.840119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Obeng.md",
+      "title": "Drama Besar Obeng Kecil di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.840471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Oreo.md",
+      "title": "Kota Kecil dan Kekacauan Biskuit Bulat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.840471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Pakan-Ternak.md",
+      "title": "Kota Kecil yang Hampir Tenggelam dalam Pakan Ternak",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.841573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Paku.md",
+      "title": "Kota Kecil yang Terkapar oleh Paku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.841573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Panci.md",
+      "title": "Panci Penyebab Kekacauan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.842680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Patung.md",
+      "title": "Patung Agung dan Perang Sarden",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.842680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Pelelangan.md",
+      "title": "Lele, Teflon, dan Kekacauan Kolektif",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.843682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Permen-Karet.md",
+      "title": "Kota Kecil yang Hampir Hancur Karena Permen Karet",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.843682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Piring.md",
+      "title": "Piring yang Mengguncang Ketentraman Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.843682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Pisang.md",
+      "title": "Pisang dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.844965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Pohon-kelapa.md",
+      "title": "Kota yang Hampir Tumbang Karena Pohon Kelapa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.844965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Roti-Bakar.md",
+      "title": "Krisis Nasional yang Bernama Roti Bakar",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.845967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Roti-Tawar.md",
+      "title": "Roti Tawar yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.846476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sabun.md",
+      "title": "Kota Sabun di Ambang Kehancuran",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.846476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sandal-Jepit.md",
+      "title": "Ketika Kota Nyaris Runtuh Karena Sandal Jepit",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.846476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sapi.md",
+      "title": "Kota Kecil yang Hampir Hancur oleh Seekor Sapi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.847868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sapu-Lidi.md",
+      "title": "Sapu Lidi dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.848515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Selai-Kacang.md",
+      "title": "Kekacauan Selai Kacang di Kota Kacangland",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.849034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Selang-Air.md",
+      "title": "Kekacauan Selang Air di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.849034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Semangka.md",
+      "title": "Misteri Semangka dan Keruntuhan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.850113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.850113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sepatu.md",
+      "title": "Sepatu dan Kiamat Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.851115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Setrika.md",
+      "title": "Kota Kecil dan Insiden Setrika yang Menggemparkan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.851115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sikat-Gigi.md",
+      "title": "Perang Sikat Gigi dan Kejatuhan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.852182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sisir.md",
+      "title": "Kota Kecil yang Nyaris Ambruk Gara-Gara Sebuah Sisir",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.852182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sofa.md",
+      "title": "Sofa yang Mengguncang Keselarasan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.853458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sosis.md",
+      "title": "Sosis dan Keruntuhan Peradaban Skala Mini",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.853998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sprei.md",
+      "title": "Sprei dan Krisis Eksistensi Sebuah Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.854571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Krisis Terburuk dalam Sejarah Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.854571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Tanaman-hias.md",
+      "title": "Sebuah Tragedi Hortikultura di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.855574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Tas-Sekolah.md",
+      "title": "Kekacauan Besar Tas Sekolah dan Kota Kecil yang Hampir Kiamat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.855574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Teh-Hijau.md",
+      "title": "Kota Nyaris Kiamat Karena Teh Hijau",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.855574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Telur-Asin.md",
+      "title": "Bagaimana Telur Asin Mengguncang Sebuah Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.857052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kota Kecil Penuh Drama dan Perang Tahu",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.857643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Terompet.md",
+      "title": "Terompet Perpecahan: Sebuah Tragedi Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.858349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Topi.md",
+      "title": "Topi yang Melebihi Fungsi Kepala",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.858349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Uang-receh.md",
+      "title": "Perang Receh yang Mengguncang Kota Ternyaman",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.859351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Udang-Goreng.md",
+      "title": "Kota yang Hampir Hancur Karena Udang Goreng",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.859351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Wortel.md",
+      "title": "Kota Kecil dan Krisis Wortel",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.859351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Yoghurt.md",
+      "title": "Yoghurt dan Krisis Identitas Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.860718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-action-figure.md",
+      "title": "Krisis Figur Aksi dan Kota Kecil yang Hampir Kiamat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.860718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-akrobat.md",
+      "title": "Akrobat yang Membuat Kota Kecil Hampir Bubar",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.861719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-akuarium.md",
+      "title": "Ketika Akuarium Mengguncang Stabilitas Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.863011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-album-foto.md",
+      "title": "Album Foto yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.863011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-alien-miskroskopis.md",
+      "title": "Kota Kecil yang Hampir Kalah oleh Koloni Alien Mikroskopis",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.864143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-alternatif-dari-internet.md",
+      "title": "Fenomena Jaringan Tali-Tali Universal",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.864733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-alun-alun.md",
+      "title": "Kekacauan Sempurna di Tengah Alun-Alun",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.865734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-alur-cerita.md",
+      "title": "Kehebohan Lomba Cerita Pendek yang Berujung Kehancuran Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.865734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-anggota-DPR.md",
+      "title": "Bagaimana Anggota DPR Mengguncang Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.866762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-angin-ribut.md",
+      "title": "Bencana Angin Ribut dan Perang Saudara Meja Panjang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.866762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-angin.md",
+      "title": "Kota Kecil yang Tersapu Logika Angin",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.867790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-anjing-laut.md",
+      "title": "Anjing Laut yang Membawa Kota Kecil ke Ambang Kehancuran",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.867790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-arsip-digital.md",
+      "title": "Arsip Kacau dan Kehancuran Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.868817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-arsip-rahasia.md",
+      "title": "Dilema Arsip Rahasia dan Kue Ulang Tahun",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.868817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-asam-cuka.md",
+      "title": "Peperangan Asam Cuka dan Kehancuran Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.869844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-asuransi-yang-tidak-umum.md",
+      "title": "Kota Kecil yang Hampir Hancur Karena Asuransi Payung Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.869844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-audisi-superhero.md",
+      "title": "Persaingan Kostum Lycra dan Kehancuran Sosial Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.870723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-awan-mendung.md",
+      "title": "Kota yang Hampir Lenyap karena Sebuah Awan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.870723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ayam-goreng.md",
+      "title": "Ketika Ayam Goreng Hampir Memecah Belah Kota Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.871739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-badai-salju.md",
+      "title": "Kota Kecil dan Krisis Salju yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.872309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Kehancuran Kota Tepi Pantai",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.872309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-baju-baru.md",
+      "title": "Bencana Baju Baru di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.873312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-baju-bekas.md",
+      "title": "Revolusi Baju Bekas yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.873312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-baju-hazmat.md",
+      "title": "Insiden Baju Hazmat dan Kota Kecil yang Hampir Hancur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.873312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bakso.md",
+      "title": "Ketika Bakso Menjadi Biang Kerok Kehancuran Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.874661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-balsem-gosok.md",
+      "title": "Balsem Gosok dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.874661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-banjir.md",
+      "title": "Banjir Terbesar dan Duka Kota Kecil yang Kehilangan Rak Sepatu",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.875663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kota Kecil yang Hampir Hancur oleh Sendok Lipat Ultra-Mini",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.875663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-barang-retro.md",
+      "title": "Barang Retro yang Mengguncang Harmoni Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.875663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-barang-teraneh-yang-dijual-online.md",
+      "title": "Kiamat Mini di Kota Kecil: Perkara Batu Anti-Gravitasi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.877410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bayangan.md",
+      "title": "Bayangan yang Mengancam Stabilitas Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.878412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bedak-talkum.md",
+      "title": "Aroma Kekacauan di Kota Bedak",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.878412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bekal-makanan.md",
+      "title": "Krisis Bekal Kota Kecil yang Hampir Menghapusnya dari Peta",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.878412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bekal-piknik.md",
+      "title": "Piknik Perpecahan di Kota Tunas Jaya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.879782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-belalang.md",
+      "title": "Ketika Kota Kecil Bertekuk Lutut pada Belalang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.880332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-belanja-bulanan.md",
+      "title": "Krisis Keranjang Belanja dan Kehancuran Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.880960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-benda-luar-angkasa-supermassive.md",
+      "title": "Ketika Sebuah Piring Supermassive Menjadi Ancaman Nasional",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.880960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berenang.md",
+      "title": "Kota yang Hampir Tenggelam dalam Drama Kolam Renang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.882090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berita-dunia.md",
+      "title": "Kota Kecil yang Terancam Hancur Karena Kipas Angin Politik Dunia",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.882674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berjalan-mundur.md",
+      "title": "Kota Berjalan Mundur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.882674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berkedip.md",
+      "title": "Kedipan Yang Mengancam Stabilitas Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.883786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berkemah.md",
+      "title": "Festival Tenda yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.883786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berkeringat.md",
+      "title": "Keringat dan Kehancuran Kota yang Tidak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.884731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berlari.md",
+      "title": "Kota Lari dan Misteri Sepatu yang Terlalu Nyaman",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.885272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bernyanyi.md",
+      "title": "Kontroversi Nada Tinggi di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.885272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bersih-bersih-mingguan.md",
+      "title": "Kekacauan Terkendali di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.886326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bersin.md",
+      "title": "Kota yang Hampir Hancur karena Bersin",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.886326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-beruang.md",
+      "title": "Beruang di Balik Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.886326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bicara-cepat.md",
+      "title": "Wacana Cepat Kota Lamban",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.887846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.887846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bintang-laut.md",
+      "title": "Bintang Laut dan Kacau Balau Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.888847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-biografi.md",
+      "title": "Ketika Biografi Menghancurkan Harmoni Desa Penuh Damai",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.888847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bioluminescence.md",
+      "title": "Kota Kecil yang Terang Benderang di Malam Hari",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.889810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-biskuit.md",
+      "title": "Kota Kecil yang Terguncang oleh Krisis Biskuit",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.890355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bisnis-kripto-abal-abal.md",
+      "title": "Skema Kripto dan Kebangkrutan Kota yang Nyaris Terjadi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.890355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bola-plastik.md",
+      "title": "Sebuah Bola Plastik dan Kekacauan yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.891318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.891318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-buah-ara.md",
+      "title": "Kota yang Hampir Binasa Karena Kebijakan Buah Ara",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.892359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-buah-labu.md",
+      "title": "Labu yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.892359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-buah-segar.md",
+      "title": "Ketika Buah Segar Menjadi Krisis Nasional Skala Mini",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.893703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-amerika-americana.md",
+      "title": "Kisruh Kota Kecil Akibat Kompetisi Pie Americana",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.894422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-jepang.md",
+      "title": "Kota yang Hancur oleh Invasi Budaya Bento",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.895060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-mesir-kuno.md",
+      "title": "Firaun di Tengah Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.895662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-mesopotamia-kuno.md",
+      "title": "Kota Kecilku Hampir Kolaps oleh Keangkuhan Mesopotamia Modern",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.896190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-viking.md",
+      "title": "Kota Kecil yang Hampir Kalah oleh Helm dan Kapak Plastik",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.896190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Kekacauan Buku Manual Yang Mengubah Takdir Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.897219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bulan-purnama.md",
+      "title": "Ketika Kota Kecil Hampir Meledak Karena Bulan Purnama",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.897219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-bangau.md",
+      "title": "Drama Kota Kecil dan Burung Bangau",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.898313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-merak.md",
+      "title": "Saat Merak Menjadi Ancaman Nasional Skala Mikro",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.898313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-merpati-pos.md",
+      "title": "Bencana Merpati Pos dan Kota yang Hampir Meledak",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.899537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-pemakan-bangkai.md",
+      "title": "Musyawarah Desa Melawan Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.899537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-unta.md",
+      "title": "Ketika Burung Unta Menjadi Musuh Publik Nomor Satu",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.900529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cabai.md",
+      "title": "Kota Kecil dan Tragedi Cabai",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.900529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-catatan-kecil.md",
+      "title": "Catatan Kecil yang Meruntuhkan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.901532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cegukan.md",
+      "title": "Kota Yang Hampir Punah Karena Sebuah Cegukan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.901532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kota Kecil yang Hampir Runtuh Karena Sauron",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.902555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cerita-pendek.md",
+      "title": "Kota Kecil yang Hampir Meledak karena Sebuah Cerita Pendek",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.903224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cerobong-asap.md",
+      "title": "Kota Kecil yang Hampir Bubar Karena Cerobong Asap",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.903841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Kekacauan di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.904361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-danau.md",
+      "title": "Danau yang Tidak Mau Diam",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.904931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-daur-ulang.md",
+      "title": "Kekacauan Daur Ulang yang Nyaris Menghapus Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.905525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-desain-font.md",
+      "title": "Tragedi Font Comic Sans di Kota Kecil Tertawa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.905525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-desain-logo.md",
+      "title": "Desain Logo yang Mengguncang Stabilitas Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.906558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-dinding-tembok.md",
+      "title": "Tembok Yang Mengancam Harmoni Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.906558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-donasisumbangan.md",
+      "title": "Krisis Donasi yang Mengguncang Desa Sukamendrop",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.907915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-dosen-filsafat.md",
+      "title": "Kota Kecil dan Krisis Identitas Massal",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.909082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-drama-berseri.md",
+      "title": "Drama Berseri yang Hampir Membawa Kehancuran Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.909082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-drama-sekolah.md",
+      "title": "Ketika Kota Kecil Hampir Runtuh Karena Audisi Peran Antagonis",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.910084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-drum-alat-musik.md",
+      "title": "Bagaimana Drum Mengguncang Kota Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.910645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ekonomi-global.md",
+      "title": "Kota Kecil yang Nyaris Tumbang Karena Tren Avokad Global",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.910645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ensiklopedia.md",
+      "title": "Ensiklopedia dan Kejatuhan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.910645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-es-krim.md",
+      "title": "Es Krim yang Mengguncang Dunia Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.912094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-es-teh.md",
+      "title": "Krisis Es Teh dan Kebijakan yang Membelah Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.912654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-etalase-toko.md",
+      "title": "Etalase Toko dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.912654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-fairytaledongeng.md",
+      "title": "Kisah Kota Kecil dan Dongeng yang Menghancurkan Stabilitas Sosial",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.913656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-fans-club.md",
+      "title": "Revolusi Fans Club dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.913656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-fenomena-pasang-surut.md",
+      "title": "Kota yang Tenggelam dalam Kekonyolan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.914573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-film-berbiaya-murah.md",
+      "title": "Bagaimana Kota Kecil Hampir Hancur Gara-Gara Film Berbiaya Murah",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.914573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-film-kartun.md",
+      "title": "Perang Kartun di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.914573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-firaun-mesir.md",
+      "title": "Ketika Kota Kecilku Hampir Bubar Karena Firaun Mesir",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.916030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-fosil.md",
+      "title": "Fosil yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.916030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-funitur-jenis-baru.md",
+      "title": "Kursi Revolusi dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.916030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-galaksi-bintang.md",
+      "title": "Kota Kecil yang Hampir Hancur karena Sebuah Observatorium",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.917624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-game-komputer.md",
+      "title": "Kompetisi Digital yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.917624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gang-kecil.md",
+      "title": "Gang yang Mengancam Keutuhan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.918626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-garam-himalaya.md",
+      "title": "Drama Garam Himalaya dan Kota yang Hampir Kolaps",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.919132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gas-mulia.md",
+      "title": "Kota Kecil yang Hampir Bubur Karena Gas Mulia",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.919132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gaun-malam.md",
+      "title": "Gaun Malam yang Menghancurkan Perdamaian",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.920404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gaya-hidup-alternatif.md",
+      "title": "Kota Kecil dan Krisis Sepatu Tanpa Sol",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.920404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gaya-potongan-rambut.md",
+      "title": "Kekacauan Folikel di Kota Tugu Samping",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.920404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat Itu dan Kota yang Hampir Lenyap",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.921936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.921936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-geografi.md",
+      "title": "Ketika Peta Baru Membawa Bencana",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.922937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gerakan-lambat.md",
+      "title": "Kota Lambat dan Kekacauan Yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.922937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Kekacauan Besar di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.922937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gerimis.md",
+      "title": "Gerimis Penyelamat Kota Kecil yang Hampir Bubar",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.924520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gitar.md",
+      "title": "Gitar yang Menggetarkan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.924520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kota Kecil yang Hampir Runtuh Karena Bola Golf",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.925631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gosip-selebriti.md",
+      "title": "Skandal Selebriti yang Menghancurkan Kedamaian Desa Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.925631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gunung-berapi.md",
+      "title": "Ketika Gunung Berapi Memutuskan Jadi Influencer",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.926866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-halilintar.md",
+      "title": "Kota Kecil yang Hampir Lenyap Karena Petir",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.926866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-halte-bus.md",
+      "title": "Halte Bus dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.927869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hantu.md",
+      "title": "Hantu Pemilu dan Krisis Identitas Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.927869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-harapan.md",
+      "title": "Optimisme yang Menyusahkan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.928764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-harmonika.md",
+      "title": "Harmoni yang Mengacaukan Harmoni",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.928764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-harta-karun.md",
+      "title": "Harta Karun di Bawah Kantor Pos",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.929767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-helm.md",
+      "title": "Helm yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.929767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hewan-purba.md",
+      "title": "Dinosaurus yang Tidak Sengaja Mengancam Ekonomi Lokal",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.929767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hujan-es.md",
+      "title": "Ketika Hujan Es Mengancam Keberadaan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.931167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hukum-fisika.md",
+      "title": "Kota Kecil yang Hampir Bubur Gara-Gara Fisika",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.931167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kota Kecil dan Huruf-Huruf yang Membawa Kekacauan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.932170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hutan-lebat.md",
+      "title": "Kota di Ambang Kehancuran Karena Hutan Lebat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.932599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hutan-yang-lebat.md",
+      "title": "Kota Kecil yang Kehilangan Arah karena Hutan Lebat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.932599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ikan-asin.md",
+      "title": "Perang Besar Ikan Asin di Kota Berkat Laut",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.933561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ikan-hias.md",
+      "title": "Kota Kecil dan Insiden Kolam Ikan Hias yang Menghebohkan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.933561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ikan-hiu.md",
+      "title": "Bagaimana Ikan Hiu Membuat Kota Kecilku Masuk Berita Nasional",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.934563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ikan-mas.md",
+      "title": "Ikan Mas dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.934563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-isi-dompet.md",
+      "title": "Dompet Si Kakek dan Kekacauan yang Mengubah Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.935705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-isi-kulkas.md",
+      "title": "Kulkas Penentu Nasib Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.935705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-isyarat-tangan.md",
+      "title": "Perang Isyarat Tangan di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.936687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-iuran-warga.md",
+      "title": "Iuran yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.936687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-jalan-buntu.md",
+      "title": "Jalan Buntu yang Membuat Seluruh Kota Nyaris Hancur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.937688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-jasa-pencucian.md",
+      "title": "Deterjen dan Krisis Global Miniatur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.937688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-jejak-kaki.md",
+      "title": "Jejak Kaki Terlarang di Kota Kecil Paling Canggung",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.937688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-joged-dangdut.md",
+      "title": "Joged Dangdut dan Kekacauan Tersembunyi di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.939032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-junk-food.md",
+      "title": "Drama Junk Food dan Kota yang Hampir Hancur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.939032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kabut-tebal.md",
+      "title": "Kota Kabut dan Kekacauan yang Menyelimutinya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.940034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kacamata-baca.md",
+      "title": "Bencana Optik di Tepi Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.940547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kacamata.md",
+      "title": "Kota Kecil yang Hampir Ambruk karena Kacamata",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.940547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kaligrafi.md",
+      "title": "Perang Font di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.941571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kamus.md",
+      "title": "Kamus Kecil yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.942608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kantin-sekolah.md",
+      "title": "Kota Kecil yang Hampir Runtuh hanya Karena Kantin Sekolah",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.943635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kantong-baju.md",
+      "title": "Kantong Baju dan Krisis Identitas Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.943635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kapal-karam.md",
+      "title": "Kapal Karam dan Kejatuhan Kota Kecil yang Tidak Pernah Diduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.944652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kapal-pesiar.md",
+      "title": "Kehebohan Kapal Pesiar yang Hampir Menghapus Nama Kota Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.944652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kapal-selam.md",
+      "title": "Kota Kecil yang Hampir Karam Gara-Gara Kapal Selam",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.945736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kapsul-obat.md",
+      "title": "Kekacauan Kapsul Obat di Desa Girang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.945736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-karakter-NPC.md",
+      "title": "Kota Kecil yang Terancam Bubarnya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.946738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kaset-pita.md",
+      "title": "Kekacauan Kaset Pita di Balik Bangkrutnya Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.947170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-keadaan-distopia.md",
+      "title": "Kota Kecil yang Hampir Hancur Karena Krisis Kecap",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.948172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-keadaan-utopia.md",
+      "title": "Utopia yang Membawa Kekacauan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.948172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebahagiaan.md",
+      "title": "Kota Bahagia yang Hampir Pecah Belah",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.949172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Pajak dan Kejadian Tak Terduga di Kota Kecil Baros",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.949172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebingungan.md",
+      "title": "Kota Kecil yang Hampir Bubur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.950065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebosanan.md",
+      "title": "Kota yang Hampir Terkubur oleh Mimpi Siang Bolong",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.950065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebun-sayur.md",
+      "title": "Kekacauan Besar di Balik Kebun Sayur Pak Darto",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.951067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kecambah.md",
+      "title": "Kecambah yang Mengancam Stabilitas Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.951067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kedinginan.md",
+      "title": "Kota Kecil yang Hampir Hilang Gara-Gara Termostat Rusak",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.952000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kegalauan.md",
+      "title": "Kota Kecil yang Hampir Lenyap Karena Sebuah Kegalauan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.952000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kegiatan-merambah-pantai.md",
+      "title": "Misteri Gurita Plastik dan Kekacauan di Pantai Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.952000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kehabisan-persediaan.md",
+      "title": "Kota Hampir Hancur karena Krisis Lada Hitam",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.953176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kehausan.md",
+      "title": "Bagaimana Kekeringan Menciptakan Drama Tak Masuk Akal di Kota Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.954456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kehidupan-santai.md",
+      "title": "Kejatuhan Kota Santai dan Perang Terbesar dalam Sejarah Kopi Instan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.954456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kekenyangan.md",
+      "title": "Bencana Kuliner di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.955459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kelaparan.md",
+      "title": "Kota Kecil yang Terancam karena Kue Tersembunyi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.956012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kelelawar.md",
+      "title": "Kelelawar dan Kehancuran Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.957121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kelomanghermit-crab.md",
+      "title": "Bencana Kelomang dan Drama Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.958128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kepanasan.md",
+      "title": "Kota Kecil yang Hampir Luluh Lantak oleh Gelombang Panas",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.958128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kepiting.md",
+      "title": "Kota Kecil yang Hampir Runtuh karena Kepiting",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.959136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kota Kerang dan Kekacauan yang Terlalu Serius",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.960139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-keripik.md",
+      "title": "Kota yang Hampir Luluh Lantak karena Sebungkus Keripik",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.961142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kertas-kosong.md",
+      "title": "Kota Kecil yang Terkoyak oleh Kertas Kosong",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.961142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kerupuk.md",
+      "title": "Kerupuk dan Kejatuhan Kota Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.962145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kesepian.md",
+      "title": "Kota yang Hampir Runtuh karena Kesepian",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.964155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kisah-petualangan.md",
+      "title": "Petualangan Paling Membahayakan Stabilitas Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.964155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kliping-berita.md",
+      "title": "Kliping Berita yang Mengguncang Dunia (atau Setidaknya Kota Kami)",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.965158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-koboi.md",
+      "title": "Ketika Koboi dan Sebuah Tenda Menjadi Masalah Nasional",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.965158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-koleksi-perangko.md",
+      "title": "Perangko dan Kekacauan di Balik Amplop",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.966178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kombinasi-warna.md",
+      "title": "Revolusi Pola Cat Kota yang Hampir Memusnahkan Kebahagiaan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.967180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Kehancuran Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.967180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kopi-instan.md",
+      "title": "Kopi Instan yang Hampir Membawa Kiamat ke Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.967180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kosmetik.md",
+      "title": "Perang Lipstik dan Maskara di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.969188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kota-bawah-tanah.md",
+      "title": "Kota Kecil yang Terancam oleh Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.969188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kriteria-barang-mewah.md",
+      "title": "Revolusi Barang Mewah yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.971196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kuda-terbang.md",
+      "title": "Kota Kecil, Kuda Terbang, dan Kekacauan yang Tak Terbendung",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.972353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kuliner-ekstrim.md",
+      "title": "Kota Kecil dan Revolusi Tahu Beracun",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.973313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kunang-kunang.md",
+      "title": "Kota Kecil dan Kekacauan Bersinar",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.973313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kura-kura.md",
+      "title": "Kota Kecil yang Hampir Kalah oleh Kura-Kura",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.974315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kursi-yg-nyaman.md",
+      "title": "Kota Kursi dan Kejatuhannya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.974315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lagu-pengantar-tidur.md",
+      "title": "Kehebohan Lagu Pengantar Tidur di Kota Kecil yang Nyaris Membubarkan Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.975876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lampu-hemat-energi.md",
+      "title": "Revolusi Lampu Hemat Energi yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.975876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Krisis Eksistensial Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.976916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-laut-dalam.md",
+      "title": "Misteri Laut Dalam dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.976916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lelucon.md",
+      "title": "Lelucon Yang Hampir Membubarkan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.979115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lemari-besi.md",
+      "title": "Lemari Besi dan Bencana Sosial Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.979115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-libur-panjang.md",
+      "title": "Kota Kecil yang Hampir Punah Karena Libur Panjang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.980119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Desa dan Kehancuran Nyaris Total",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.981117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lukisan-abstrak.md",
+      "title": "Lukisan yang Hampir Membelah Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.982606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lukisan-gua.md",
+      "title": "Lukisan Gua dan Krisis Identitas Kolektif",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.982606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lumba-lumba.md",
+      "title": "Ketika Seekor Lumba-Lumba Merusak Harmoni Kota Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.984567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lupa.md",
+      "title": "Kota yang Hampir Lenyap Karena Lupa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.984567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-makan.md",
+      "title": "Bagaimana Sebuah Kota Kecil Hampir Bubar Karena Sebuah Festival Makan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.985641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-makanan-fermentasi.md",
+      "title": "Kota Kecil yang Hampir Ambyar karena Fermentasi Tahu",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.986771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mandi.md",
+      "title": "Mandi dan Kiamat Kecil di Kota Pinggiran",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.986771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-manusia-masa-depan.md",
+      "title": "Kota Kecil di Ambang Kekacauan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.987772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-manusia-purba.md",
+      "title": "Kehebohan Fosil dan Kesalahpahaman yang Mengguncang Kota Minara",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.989996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-marketing.md",
+      "title": "Kekacauan Kota Kecil Karena Strategi Marketing \"Tak Terlihat\"",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.989996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-martabak.md",
+      "title": "Martabak yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.991379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mata-uang-kuno.md",
+      "title": "Krisis Ekonomi Akut di Kota Kecil Bernama Rupiahnya Saja",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.991379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-matahari-terbenam.md",
+      "title": "Kota yang Lupa Cara Menghadapi Kegelapan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.993195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-matahari-terbit.md",
+      "title": "Kota yang Tak Siap Terang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.993195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-matematika.md",
+      "title": "Kalkulator Keabadian dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.994234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-memasak.md",
+      "title": "Kota Kecil yang Hampir Bubar Karena Sup Tomat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.994234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-membaca-terbalik.md",
+      "title": "Kekacauan Kronis di Balik-Balik Buku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.996646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-membaca.md",
+      "title": "Kota yang Hampir Runtuh Karena Membaca",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.996646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mengantuk.md",
+      "title": "Kota yang Hampir Hilang Karena Mengantuk",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.997648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mengetik.md",
+      "title": "Ketikkan Ini untuk Kekacauan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.997648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-menguap-ngantuk.md",
+      "title": "Menguap yang Mengubah Nasib Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.998929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mental-baja.md",
+      "title": "Kota Kecil yang Hampir Bubar Gara-Gara Mental Baja",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.998929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mikroskop.md",
+      "title": "Kekacauan Besar di Balik Mikroskop",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.999931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mimpi-buruk.md",
+      "title": "Kota yang Hampir Ambruk Gara-Gara Mimpi Buruk",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:16.999931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mimpi.md",
+      "title": "Kota Kecil yang Hampir Runtuh Karena Mimpi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.001240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-miniatur-hewan-plastik.md",
+      "title": "Kekacauan Miniatur Plastik di Kota Tersayang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.001240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-minuman-non-alkohol.md",
+      "title": "Perang Es Teh Luar Biasa di Kota Cincau Makmur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.002242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-minuman-soda.md",
+      "title": "Soda dan Kehancuran Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.003982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-minyak-angin.md",
+      "title": "Minyak Angin dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.004882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Hitam Putih yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.004882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-msg-monosodium-glutamat.md",
+      "title": "Monosodium Glutamat dan Kota Yang Hampir Lenyap",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.005884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mumi-mesir.md",
+      "title": "Menunggu Mumi Pulang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.005884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-musik-instrumental.md",
+      "title": "Simfoni Kekacauan di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.005884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-musim-gugur.md",
+      "title": "Gugurnya Daun dan Gugurnya Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.007378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nada-musik.md",
+      "title": "Orkestra Kekacauan di Kota Umbul Hening",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.008608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nafsu-makan.md",
+      "title": "Kota Kecil yang Terancam Hancur Karena Lapar Kolektif",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.008608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nasi.md",
+      "title": "Kota Kecil yang Hampir Bubar Karena Nasi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.011466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-naskah-kuno.md",
+      "title": "Naskah Kuno yang Mengguncang Palagan Jaya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.011466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nelayan.md",
+      "title": "Ketika Nelayan Menjadi Tokoh Utama Drama Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.012468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nostalgia.md",
+      "title": "Kota Kecil dan Krisis Nostalgia Hebat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.013469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-novel-klasik.md",
+      "title": "Kota Kecil yang Hampir Runtuh karena Buku Jadul",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.014167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-obat-batuk-sirup.md",
+      "title": "Kota yang Hampir Runtuh karena Obat Batuk",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.014167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-obat-nyamuk.md",
+      "title": "Kota Hampir Bubar Karena Aroma \"Revolusioner\"",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.015168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-olahraga-tinju.md",
+      "title": "Tinju, Kopi, dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.015168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-otak-yang-cerdas.md",
+      "title": "Otak Terlalu Cerdas dan Kehancuran Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.016075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kekacauan di Balik Pacuan Siput Paling Bergengsi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.031252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-papan-reklame.md",
+      "title": "Kekacauan Papan Reklame dan Kota Kecil Bernama Punduk Lurus",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.033476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-paracetamol.md",
+      "title": "Drama Paracetamol dan Nasib Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.033476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pasar-tradisional.md",
+      "title": "Bagaimana Pasar Membuat Semua Orang Kehilangan Akal Sehat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.035096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pedang-mainan.md",
+      "title": "Pedang Plastik yang Hampir Memisahkan Kota Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.035096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pejalan-kaki.md",
+      "title": "Revolusi Pejalan Kaki dan Bencana Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.036300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pelangi-sore.md",
+      "title": "Pelangi yang Menghancurkan Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.036300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pembaca-berita.md",
+      "title": "Pembaca Berita yang Mengguncang Dunia Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.039087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penemuan-bersejarah.md",
+      "title": "Misteri Sandal Jempol Kiri yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.039087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pengetahuan-trivia.md",
+      "title": "Tragedi Kompetisi Trivia yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.040087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penggemukan-ternak.md",
+      "title": "Misteri Ledakan Populasi Sapi di Kota Buntalan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.040087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penghuni-apartemen.md",
+      "title": "Apartemen Terkutuk dan Sebuah Kota yang Hampir Kehilangan Akal",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.041131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penghuni-gua.md",
+      "title": "Tragedi Gua dan Revolusi Kulkas",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.042159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penjual-kaki-lima.md",
+      "title": "Penjual Kaki Lima dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.042159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penyakit-karangan.md",
+      "title": "Penyakit Karangan yang Mengguncang Kota Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.043366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penyu.md",
+      "title": "Penyu, Pemilu, dan Pesta Bubarnya Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.044090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perang-makanan.md",
+      "title": "Perang Serius di Antara Makanan yang Tak Pernah Serius",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.044090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru yang Hampir Menghapus Kota dari Peta",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.045090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perbaikan-jalan.md",
+      "title": "Jalan Baru dan Keruntuhan Sosial Skala Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.045090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perbaikan-rumah.md",
+      "title": "Kota Kecil yang Hampir Hancur karena Cat Tembok",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.048291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-percabangan-jalan-yang-membingungkan.md",
+      "title": "Kota Kecil yang Nyaris Punah Karena Percabangan Jalan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.048291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perikanan.md",
+      "title": "Kota Kecil dalam Cengkeraman Ikan yang Salah Paham",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.049294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perisa-makanan-buatan.md",
+      "title": "Aroma Bencana di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.049294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perjalaman-antariksa.md",
+      "title": "Kota Kecil yang Nyaris Hancur karena Balon Udara Antariksa",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.050297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perjalanan-darat.md",
+      "title": "Jalan Raya yang Membawa Malapetaka",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.051354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perjalanan-laut.md",
+      "title": "Kota Kecil yang Terpeleset ke Dalam Kekacauan karena Perahu",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.051354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perjalanan-udara.md",
+      "title": "Kota Kecil yang Hampir Terkikis oleh Angin Jet",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.052360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permainan-kartu.md",
+      "title": "Krisis Kartu dan Kehancuran Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.053351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permainan-sulap.md",
+      "title": "Kota yang Terkecoh oleh Permainan Sulap",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.054406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.054406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permen-coklat.md",
+      "title": "Permen Coklat dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.055437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permen-rasa-baru.md",
+      "title": "Permen yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.056226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-persaingan-antar-kementrian.md",
+      "title": "Kota yang Hampir Terbelah oleh Dua Kementerian",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.057353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-persilangan-hewan-antar-spesies.md",
+      "title": "Kekacauan di Balik Ladang Persilangan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.057353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Krisis Biodiversitas di Kota Kecil Atas Bukit",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.058355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pesawat-antik.md",
+      "title": "Pesawat Antik dan Kota Kecil yang Hampir Hancur Karena Kursi",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.060947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pesta-tidak-jelas.md",
+      "title": "Pesta yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.060947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-peta-dunia.md",
+      "title": "Bencana Geografis yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.061949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-petir-menyambar.md",
+      "title": "Kota yang Nyaris Pecah Berkeping-keping Karena Kilat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.061949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-piano.md",
+      "title": "Piano dan Kekacauan Tanpa Nada",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.063150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pikiran.md",
+      "title": "Pikiran-Pikiran Berbahaya di Kampung Tenang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.063150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pintu-gerbang.md",
+      "title": "Kota yang Hampir Hancur Gara-Gara Sebuah Pintu Gerbang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.064289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-piring-terbang.md",
+      "title": "Kota Kecil di Bawah Bayangan Piring Terbang",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.064289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pisau.md",
+      "title": "Pisau yang Membelah Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.065493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pistol-air.md",
+      "title": "Pistol Air dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.065493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pizza.md",
+      "title": "Sebuah Pizza yang Menghancurkan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.066495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Kekacauan Kolektif di Kota Lembah Nirmala",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.067520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-politik-nasional.md",
+      "title": "Kerugian Kecil yang Membesar",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.067520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pomade.md",
+      "title": "Kejayaan Pomade dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.068523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Drama Sejarah Lokal yang Hampir Menghancurkan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.069555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-printer-makanan-3D.md",
+      "title": "Kekacauan Kota karena Printer Makanan 3D",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.069555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-procrastination.md",
+      "title": "Kota Kecil dan Revolusi Menunda-Nunda",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.070747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-protein-shake.md",
+      "title": "Protein Shake dan Krisis Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.070747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pupuk-kandang.md",
+      "title": "Pupuk Kandang dan Ambang Kehancuran Kota Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.073128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-putri-duyung.md",
+      "title": "Legenda Kolam Ikan dan Kiamat Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.073128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rakit.md",
+      "title": "Rakit yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.074440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rambu-lalu-lintas-baru.md",
+      "title": "Drama Rambu Lalu Lintas dan Kekacauan Kota Mungil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.074440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rambut-palsu.md",
+      "title": "Kota Kecil yang Hampir Hancur oleh Rambut Palsu",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.075412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ramuan-minuman.md",
+      "title": "Ramuan Ajaib dan Krisis Lemon di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.076423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ransum-makanan.md",
+      "title": "Kekacauan Ransum dan Revolusi Sendok di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.077429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rasa-malas.md",
+      "title": "Sebuah Kota Kecil di Ambang Kekacauan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.077429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rasa-penasaran.md",
+      "title": "Kota Kecil yang Hampir Hancur Gara-Gara Sebuah Pertanyaan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.078437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rasi-bintang.md",
+      "title": "Bintang-Bintang dan Kiamat Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.079483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rawa-yang-seram.md",
+      "title": "Rawa Misterius yang Hampir Membuat Kota Kecilku Habis Akal",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.080504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok dan Kehebohan di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.080504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-reklamasi-pantai.md",
+      "title": "Pantai, Pasir, dan Politik Kota Kecil yang Menggelikan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.081508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rempah-rempah.md",
+      "title": "Ketika Sebotol Jinten Menghancurkan Harmoni Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.081508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rental-kendaraan-aneh.md",
+      "title": "Kekacauan Kota Kecil dan Sepeda Raksasa Tiga Roda",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.082616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-resep-nenek.md",
+      "title": "Resep Nenek yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.082616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-restoran.md",
+      "title": "Restoran Tak Kasatmata yang Membawa Bencana Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.083622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ribuan-akun-gmail.md",
+      "title": "Kekacauan Akun Gmail di Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.083622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-robot.md",
+      "title": "Robot Kopi dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.087300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rumah-kosong.md",
+      "title": "Rumah Kosong yang Mengguncang Dunia (atau Setidaknya Kota Kecil)",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.088304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rusa.md",
+      "title": "Rusa yang Mengancam Stabilitas Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.089303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sambal-pedas.md",
+      "title": "Sambal Pedas dan Kekacauan Besar di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.089303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Tambal Ban dan Revolusi Kecil di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.090750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sarung-tangan.md",
+      "title": "Kota Kecil dan Krisis Sarung Tangan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.090750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-science-fiction.md",
+      "title": "Kota Kecil dan Perkara Novel Fiksi Ilmiah yang Berujung Kekacauan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.091857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sejarah.md",
+      "title": "Sejarah Berkerak dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.091857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sekolah-bagi-calon-supervillain.md",
+      "title": "Kota Kecil yang Hampir Lenyap oleh Ambisi Besar",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.092860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-selfie.md",
+      "title": "Kota Kecil yang Hancur oleh Sebuah Selfie",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.092860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-semak-belukar.md",
+      "title": "Semak Belukar yang Memicu Perang Saudara Mini",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.093869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-semboyan-perusahaan.md",
+      "title": "Slogan yang Mengguncang Dunia (Kecil)",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.093869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-senapan-mainan.md",
+      "title": "Revolusi Plastik dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.095416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-seniman-jalanan.md",
+      "title": "Cat Dilarang di Kota yang Hampir Bubarkan Diri",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.095416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sepatu-berhak-tinggi.md",
+      "title": "Skandal Hak Tinggi dan Kekacauan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.096417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sepatu-roda.md",
+      "title": "Sebuah Kota Kecil dan Bencana Beroda: Kisah Sepatu Roda yang Menghampiri Kehancuran",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.096417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sepeda-onthel.md",
+      "title": "Kekacauan Besar di Kota Mini",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.097963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-serangan-hama.md",
+      "title": "Serangan Tikus Paling Demokratis di Dunia",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.097963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-serangga.md",
+      "title": "Kota Kecil, Serangga, dan Krisis Nasional yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.098965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-siaran-radio.md",
+      "title": "Kota Kecil yang Hampir Lenyap karena Pemancar Radio",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.098965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sinar-laser.md",
+      "title": "Sinar Laser Paling Tidak Berguna yang Pernah Ada",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.100172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-singkongubi.md",
+      "title": "Revolusi Singkong yang Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.100172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sinyal-asap.md",
+      "title": "Asap yang Mengguncang Harmoni Desa Klutuk",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.101174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sirkus.md",
+      "title": "Kekacauan Sirkus dan Kiamat Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.101174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sistem-operasi-DOS.md",
+      "title": "Sebuah Kota Kecil dan DOS yang Mengubah Takdir",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.102308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sketsa-wajah.md",
+      "title": "Sketsa Wajah yang Memecah Belah Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.102308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-skripsi-mahasiswa.md",
+      "title": "Skripsi Mahasiswa yang Mengancam Stabilitas Kota dan Akal Sehat",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.103310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-soto-jenis-baru.md",
+      "title": "Perang Soto dan Dampak Sosialnya di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.103310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sound-effects.md",
+      "title": "Kekacauan Akustik yang Membelah Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.104313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-spidol-warna.md",
+      "title": "Ketegangan Spidol Warna di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.104313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-studi-tur-murid-murid-SD.md",
+      "title": "Perjalanan Studi Tur yang Mengguncang Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.105319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-suara-atau-jejak-hewan.md",
+      "title": "Ketika Jejak Misterius Meruntuhkan Kota Kecilku",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.105319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-suara-bising.md",
+      "title": "Suara Misterius yang Mengancam Harmoni Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.106545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-suara-jangkrik.md",
+      "title": "Krisis Nasional Suara Jangkrik dan Kota yang Hampir Lenyap",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.106545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sumber-energi.md",
+      "title": "Krisis Energi dan Tragedi Generator Pancake",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.107546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sumpit.md",
+      "title": "Kekacauan Sumpit di Kota Kecil Kami",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.107546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sungai.md",
+      "title": "Drama Sungai dan Kota Kecil Berpolemik",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.108586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sunyi-senyap.md",
+      "title": "Ketika Keheningan Mengancam Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.108586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-supermarket.md",
+      "title": "Bencana Supermarket dan Krisis Identitas Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.109608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-supernova-bintang.md",
+      "title": "Supernova dan Kota Kecil yang Hampir Gagal Paham",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.109608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-surat-dalam-botol.md",
+      "title": "Surat yang Mengguncang Keberadaan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.110875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-surplus-panen.md",
+      "title": "Panen Melimpah dan Krisis Identitas Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.110875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-suvenir-wisata.md",
+      "title": "Ketika Magnet Kulkas Membawa Kota Kecil Menuju Kekacauan",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.111876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-taman-bunga-liar.md",
+      "title": "Kekacauan di Balik Taman Bunga yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.111876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tambak-ikan.md",
+      "title": "Kota Kecil yang Hampir Karam di Lautan Ketidakpastian",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.116450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora yang Membuat Kota Kecil Hampir Pindah ke Pluto",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.117491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanaman-langka.md",
+      "title": "Tanaman yang Membuat Semua Orang Berpura-pura",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.118538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Bencana Besar Tanaman Super di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.118538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanda-baca-tambahan.md",
+      "title": "Kota Kecil Dan Drama Tanda Baca",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.119837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanda-tangan.md",
+      "title": "Krisis Tanda Tangan di Kota Marmut",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.119837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tarian-hujan.md",
+      "title": "Kota Kecil yang Hancur Gara-Gara Hujan yang Menari",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.120839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tas-belanja.md",
+      "title": "Ketika Tas Belanja Mengancam Stabilitas Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.120839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tata-bahasa.md",
+      "title": "Kota yang Terjebak dalam Perang Kata-Kata",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.120839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-teka-teki.md",
+      "title": "Teka-Teki Yang Membuat Kota Kecil Hampir Kolaps",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.122233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-telegram.md",
+      "title": "Kota di Ambang Kehancuran Karena Telegram",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.122233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-telepati.md",
+      "title": "Kota Kecil yang Hampir Hancur Karena Pikiran Berisik",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.123236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-telur-mata-sapi.md",
+      "title": "Ketika Sebutir Telur Memecah Keharmonisan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.123660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tenaga-nuklir.md",
+      "title": "Krisis Nuklir di Kota Liliput yang Hampir Membubarkan Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.123660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-teropong.md",
+      "title": "Teropong Yang Mengancam Kehidupan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.124662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tersandung.md",
+      "title": "Kejatuhan Kota Kecil Karena Sebuah Kesandung",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.124662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tidur.md",
+      "title": "Kota yang Hampir Bubar Karena Tidur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.125662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-toko-buku-loak.md",
+      "title": "Perang Buku Loak di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.126767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tokoh-figuran.md",
+      "title": "Drama Epik Sebuah Kota Kecil yang Hampir Bubar Karena Tokoh Figuran",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.126767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kota Kecil di Ujung Jempol",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.127768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-traktiran.md",
+      "title": "Ketika Sebuah Traktiran Mengguncang Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.127768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-traktor.md",
+      "title": "Traktor dan Kejatuhan Peradaban Miniatur",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.128844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-trenggiling.md",
+      "title": "Trenggiling dan Krisis Identitas Kolektif di Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.128844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tulisan-sandi.md",
+      "title": "Ketika Sebuah Sandi Hampir Membelah Kota Menjadi Dua",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.129858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-turis-dari-planet-lain.md",
+      "title": "Turis Antargalaksi dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.129858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Krisis Global Skala Mini",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.130860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ukiran-tangan.md",
+      "title": "Kacau Balau Kota Kecil Karena Sebuah Ukiran yang Tidak Begitu Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.130860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-vampir.md",
+      "title": "Satu Gigitan Vampir dan Kebangkrutan Kota",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.130860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-vitamin-C.md",
+      "title": "Vitamin C dan Kota yang Hampir Punah",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.132241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-waktu.md",
+      "title": "Waktu dan Kebinasaan Kota Kecil",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.132241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-warung-pojok.md",
+      "title": "Kekacauan Warung Pojok dan Efek Domino yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.132241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kota yang Hampir Lenyap karena Seekor Werewolf",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.133657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-wisata-alam.md",
+      "title": "Kota Kecil yang Hampir Lenyap Karena Air Terjun",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.133657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-wisata-kota.md",
+      "title": "Ketika Wisata Kota Membawa Kekacauan Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.134660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-zebra.md",
+      "title": "Zebra dan Kota Kecil yang Hampir Meledak",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.134660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-zombie.md",
+      "title": "Kota Kecil dan Insiden Zombie yang Terlalu Rumit untuk Dicerna",
+      "path": "chatgpt/tematik/Bagaimana Kota Kecilku Hampir Bubar/bagaimana-kota-kecilku-hampir-bubar-hanya-gara-gara-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:17.134660+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1783,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1783,
+  "lastUpdated": "2025-05-09T03:26:14.458176+00:00"
+}

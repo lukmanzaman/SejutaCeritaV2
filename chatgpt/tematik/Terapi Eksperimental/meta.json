@@ -1,0 +1,3519 @@
+{
+  "name": "Terapi Eksperimental",
+  "path": "chatgpt/tematik/Terapi Eksperimental",
+  "files": [
+    {
+      "name": "terapi-experimental-menggunakan-Angket-Yang-Aneh.md",
+      "title": "Terapi Eksperimental dengan Angket Aneh dan Pasien yang Tidak Mau Diam",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.215286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Ayam.md",
+      "title": "Terapi Ayam untuk Jiwa yang Terlalu Sibuk",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.216339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Balon-Udara.md",
+      "title": "Klinik Keseimbangan Mental Tinggi di Udara",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.216339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Ban-Bekas.md",
+      "title": "Terapi Ban Bekas dan Revolusi Psikologi Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.217365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Bantal-Guling.md",
+      "title": "Terapi Bantal Guling dan Rahasia di Balik Posisi Tidur",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.217365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Batu-Bata.md",
+      "title": "Terapi Batu Bata dan Seni Menerima Kenyataan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.218386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Bawang-Putih.md",
+      "title": "Revolusi Terapi Bau-Bauan: Sebuah Eksperimen dengan Bawang Putih",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.218386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Bebek.md",
+      "title": "Klinik Quack: Bebek Sebagai Jawaban Segala Masalah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.219411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Beras.md",
+      "title": "Terapi Beras untuk Jiwa yang Lezat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.219411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Botol-Kaca.md",
+      "title": "Terapi Botol Kaca dan Misteri Kebahagiaan yang Tertunda",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.220436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Buah-Mangga.md",
+      "title": "Mangga sebagai Pencerahan Emosional",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.220910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Buah-Nanas.md",
+      "title": "Klinik Tropis dan Revolusi Terapi Nanas",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.220910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Buku-Catatan.md",
+      "title": "Terapi Buku Catatan dan Pasien dengan Kode Rahasia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.221912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Bunga-Mawar.md",
+      "title": "Mawar Mawar di Meja Psikoterapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.221912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Cendol.md",
+      "title": "Klinik Kesembuhan Cendol dan Misteri Butiran Hijau",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.221912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Cermin.md",
+      "title": "Terapi Bayangan dan Cermin",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.223183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Cokelat-Batangan.md",
+      "title": "Klinik Cokelat dan Kebahagiaan yang Nyaris Legal",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.223183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Daftar-belanja.md",
+      "title": "Terapi Belanja di Supermarket Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.224186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Dasi Kupu-Kupu: Terapi Terbaik untuk Masalah Tidak Penting",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.224186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Donat.md",
+      "title": "Klinik Donat dan Revolusi Terapi Gula",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.224186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Drama-Radio.md",
+      "title": "Klub Terapi Radio dan Drama Berbasis Eksistensi Lokal",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.225518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Ember-air.md",
+      "title": "Terapi Ember Air yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.225518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Gamelan.md",
+      "title": "Terapi Gamelan dan Misteri Gelas Pecah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.226266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Gelas.md",
+      "title": "Terapi Gelas dan Kecemasan yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.226266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Gudang.md",
+      "title": "Gudang Terapi: Revolusi Penanganan Masalah dengan Logistik Absurd",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.226266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Halaman-rumah.md",
+      "title": "Terapi Revolusioner yang Menyamankan Jiwa di Halaman Rumah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.227268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Ikan-tuna.md",
+      "title": "Klinik Tuna dan Revolusi Terapi Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.228069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Jalan-Setapak.md",
+      "title": "Jalan Setapak yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.228069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Jam-Dinding.md",
+      "title": "Klinik Jam Waktu dan Terapi Tepat Waktu",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.228069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Jendela.md",
+      "title": "Terapi Revolusioner Dengan Jendela: Panduan Bertahan Hidup untuk Pasien yang Bingung",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.229071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Jeruk.md",
+      "title": "Terapi Jeruk dan Revolusi Aroma",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.229071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kacang.md",
+      "title": "Klinik Kacang dan Paradoks Kesehatan Mental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.230327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kalkulator.md",
+      "title": "Klinik Kalkulator dan Terapi Angka",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.230327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kambing.md",
+      "title": "Klinik Kebahagiaan Kambing dan Manusia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.230327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kasur.md",
+      "title": "Revolusi Tidur yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.231732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kebun-binatang.md",
+      "title": "Terapi Zebra dan Burung Hantu",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.231732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Keju.md",
+      "title": "Klinik Keju dan Revolusi Terapi Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.232633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kendi-Tanah-Liat.md",
+      "title": "Terapi Revolusioner Kendi Tanah Liat dan Dampak Tidak Sengaja pada Kehidupan Sosial",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.232633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kentang-Goreng.md",
+      "title": "Terapi Kentang Goreng yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.233635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kerajinan-tangan.md",
+      "title": "Klub Terapi Jari-Jemari dan Misteri Kertas Origami",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.233635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Keranjang.md",
+      "title": "Klinik Keranjang dan Terapi Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.234704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kereta-Api.md",
+      "title": "Relasi Kereta Api dan Pikiran yang Melaju",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.234704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kipas-Angin.md",
+      "title": "Revolusi Kesehatan Angin Sejuk",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.235584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk sebagai Solusi Hidup yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.235584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Korek-Api.md",
+      "title": "Terapi Korek Api dan Kebakaran Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.235584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kue-lebaran.md",
+      "title": "Terapi Kue Lebaran dan Kebahagiaan yang Tertunda",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.236586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Kunci-Gembok.md",
+      "title": "Terapi Terkunci dan Kisah Emosional yang Mencengangkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.236586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Lampu-Minyak.md",
+      "title": "Terapi Lampu Minyak dan Konselor yang Selalu Lapar",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.237828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Lauk-pauk.md",
+      "title": "Klinik Pemulihan Laukonomika: Ketika Hidangan Menjadi Terapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.237828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Lem-Super.md",
+      "title": "Terapi Lem Super: Solusi Lengket untuk Masalah yang Tak Terpecahkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.238830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Lilin.md",
+      "title": "Lilin Terapi dan Kejutan Logika Kompetitif",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.238830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Lonceng.md",
+      "title": "Klinik Terapi Lonceng dan Misteri Keseimbangan Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.238830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Madu-Lebah.md",
+      "title": "Klinik Terapi Lebah dan Keajaiban yang Terlalu Manis",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.240301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Mainan-Anak-anak.md",
+      "title": "Klinik Lego dan Bebek Karet untuk Jiwa yang Terluka",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.240301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Meja.md",
+      "title": "Meja Sebagai Solusi untuk Semua Masalah Kehidupan yang Tidak Anda Ketahui",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.241133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Menu-sarapan.md",
+      "title": "Revolusi Kesehatan: Terapi Sarapan yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.241133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Mie-Instan.md",
+      "title": "Mie Instan dan Terapi Eksperimental yang Mengubah Dunia (Atau Setidaknya Sebagian Kecilnya)",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.242134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Nyamuk.md",
+      "title": "Klinik Nyamuk dan Revolusi Terapi Gigitan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.242134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Obeng.md",
+      "title": "Obeng sebagai Terapi Revolusioner",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.242932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Oreo.md",
+      "title": "Terapi Oreo dan Kebingungan Kolektif di Klinik Dr. Sulaiman",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.242932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Pakan-Ternak.md",
+      "title": "Klinik Keseimbangan Emosi dan Pakan Ternak",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.242932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Paku.md",
+      "title": "Terapi Paku dan Rahasia di Balik Kebisingan Lembut",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.244304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Panci.md",
+      "title": "Terapi Revolusioner dengan Panci: Ketika Logika Bertemu dengan Kekonyolan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.245038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Patung.md",
+      "title": "Terapi Patung Sebagai Jawaban Segala Masalah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.245572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Pelelangan.md",
+      "title": "Pelelangan Emosi di Balai Lelang Psikoterapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.245572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Permen-Karet.md",
+      "title": "Klinik Gigitan Manis: Revolusi Terapi Permen Karet",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.246574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Piring.md",
+      "title": "Klinik Piring dan Revolusi Terapi Mental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.246969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Pisang.md",
+      "title": "Klinik Pisang dan Seni Menemukan Diri",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.246969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Pohon-kelapa.md",
+      "title": "Klinik Kelapa dan Revolusi Terapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.246969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Roti-Bakar.md",
+      "title": "Klinik Roti Bakar dan Revolusi Terapi Psikologis",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.247971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Roti-Tawar.md",
+      "title": "Klinik Terapi Roti Tawar dan Keajaiban yang Terlalu Lembut untuk Dikunyah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.247971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sabun.md",
+      "title": "Sabun Terapi dan Revolusi Kebersihan Emosional",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.249199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Revolusi Terapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.249199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sapi.md",
+      "title": "Terapi Eksperimental dan Sapi Berbulu Lebat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.249199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi dalam Dunia Terapi Alternatif",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.250518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Selai-Kacang.md",
+      "title": "Terapi Selai Kacang dan Misteri Manusia yang Selalu Merasa Salah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.250518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Selang-Air.md",
+      "title": "Terapi Selang Air dan Misteri Kebahagiaan yang Mengalir",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.251520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Semangka.md",
+      "title": "Revolusi Terapi Semangka di Klinik Dr. Basir",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.251520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sendok-garpu.md",
+      "title": "Klinik Sendok Garpu dan Revolusi Keseimbangan Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.251520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sepatu.md",
+      "title": "Terapi Sepatu dan Keajaiban Langkah yang Absurd",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.252770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Setrika.md",
+      "title": "Klub Terapi Setrika dan Misteri Kusutnya Kehidupan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.252770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sikat-Gigi.md",
+      "title": "Klinik Kesehatan Gigi dan Mental Dr. Sikatman",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.252770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sisir.md",
+      "title": "Klub Sisir dan Terapi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.253772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sofa.md",
+      "title": "Terapi Sofa dan Misteri Pikiran yang Terlalu Nyaman",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.253772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sosis.md",
+      "title": "Klinik Terapi Sosis dan Kebahagiaan yang Tak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.255096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Sprei.md",
+      "title": "Sprei dan Revolusi Terapi: Kisah Klinik \"Nyaman Bahagia\"",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.255096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Susu-Kaleng.md",
+      "title": "Klinik Terapi Susu Kaleng dan Eksperimen yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.255939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Tanaman-hias.md",
+      "title": "Klinik Kaktus dan Kronik Kehidupan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.256468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Tas-Sekolah.md",
+      "title": "Revolusi Terapi Tas Sekolah: Mengemas Stres dengan Gaya",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.256468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Teh-Hijau.md",
+      "title": "Laboratorium Teh Hijau dan Keajaiban yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.256468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Telur-Asin.md",
+      "title": "Klinik Telur Asin dan Keajaiban Terapi Rasa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.257776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Klinik Terapi Tempe: Revolusi Fermentasi Jiwa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.257776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Terompet.md",
+      "title": "Konser Terapi: Ketika Terompet Bertemu Trauma",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.259029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Topi.md",
+      "title": "Klinik Topi untuk Pikiran yang Gelisah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.259029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Uang-receh.md",
+      "title": "Terapi Uang Receh dan Manusia yang Terjebak dalam Antrian Panjang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.259957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Revolusi Psikologi Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.259957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Wortel.md",
+      "title": "Klinik Wortel dan Kesembuhan Misterius",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.260959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-Yoghurt.md",
+      "title": "Terapi Yoghurt: Solusi yang Tak Terduga untuk Masalah yang Tak Pernah Terlintas",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.260959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-action-figure.md",
+      "title": "Klinik Boneka dan Rahasia Duniawi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.261832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-akrobat.md",
+      "title": "Klinik Terapi Udara Tinggi dan Masalah Tali yang Tak Pernah Beres",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.261832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-akuarium.md",
+      "title": "Terapi Akuarium dan Misteri Ikan yang Tidak Pernah Tidur",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.261832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-album-foto.md",
+      "title": "Klinik Memori dan Album Foto Misterius",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.263033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-alien-miskroskopis.md",
+      "title": "Klinik Kesehatan dan Alien Mikroskopis: Solusi atau Salah Kaprah?",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.263033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-alternatif-dari-internet.md",
+      "title": "Klinik Terapi Sinyal Burung Merpati",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.264152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-alun-alun.md",
+      "title": "Terapi Revolusioner di Alun-Alun Kota",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.264152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-alur-cerita.md",
+      "title": "Klinik Kacau dan Terapi Sapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.264152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-anggota-DPR.md",
+      "title": "Terapi Tertawa di Gedung Parlemen",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.265450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-angin-ribut.md",
+      "title": "Klinik Angin Ribut dan Menata Rambut Kesehatan Jiwa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.265450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-angin.md",
+      "title": "Terapi Angin dan Revolusi Kursi Goyang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.266429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-anjing-laut.md",
+      "title": "Klinik Anjing Laut dan Perjuangan Melawan Ketidakpastian Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.266429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-arsip-digital.md",
+      "title": "Terapi Digital Arsip dan Game Memori Konyol",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.266429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-arsip-rahasia.md",
+      "title": "Terapi Eksperimental dan Arsip Rahasia yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.267854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-asam-cuka.md",
+      "title": "Klinik Aromatik Asam yang Mengguncang Dunia Terapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.267854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-asuransi-yang-tidak-umum.md",
+      "title": "Klinik Terapi Eksperimental dan Asuransi Kegagalan Luar Biasa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.267854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-audisi-superhero.md",
+      "title": "Kumpulan Superhero Palsu dan Terapi yang Salah Arah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.269174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-awan-mendung.md",
+      "title": "Klinik Mendung dan Revolusi Terapi Langit Suram",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.269174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ayam-goreng.md",
+      "title": "Terapi Ayam Goreng untuk Jiwa yang Gelisah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.270176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-badai-salju.md",
+      "title": "Terapi Salju untuk Jiwa yang Lelah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.270176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bajak-laut.md",
+      "title": "Terapi Bajak Laut untuk Penyembuhan Pikiran Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.271395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-baju-baru.md",
+      "title": "Baju Baru yang Membalikkan Trauma",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.271395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-baju-bekas.md",
+      "title": "Klub Terapi Jahit dan Kain Bekas",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.272398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-baju-hazmat.md",
+      "title": "Klub Hazmat dan Rahasia Terapi Tertawa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.272398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bakso.md",
+      "title": "Terapi Bakso di Klinik Kesejahteraan Emosi Pak Joko",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.272398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-balsem-gosok.md",
+      "title": "Ketika Balsem Gosok Menjadi Jawaban Segalanya",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.273748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-banjir.md",
+      "title": "Kamp Terapi Banjir dan Filosofi Sepatu Bot",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.273748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Terapi Revolusioner dengan Barang Online yang Sangat Tak Berguna",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.273748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-barang-retro.md",
+      "title": "Klinik Kenangan Retro dan Keajaiban Polaroid Terapeutik",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.275057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-barang-teraneh-yang-dijual-online.md",
+      "title": "Terapi Eksperimental dan Dilema Barang Aneh Online",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.275057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bayangan.md",
+      "title": "Terapi Bayangan dan Tertawalah Sebelum Gelap",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.276059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bedak-talkum.md",
+      "title": "Klinik Bedak Talkum dan Misteri Kulit yang Terlalu Lembut",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.276059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bekal-makanan.md",
+      "title": "Terapi Bekal Makanan dan Kegelisahan Kucing yang Tak Pernah Ada",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.276059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bekal-piknik.md",
+      "title": "Piknik Psikoterapi: Solusi untuk Semua Masalah Hidup yang Tidak Anda Sadari",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.277488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-belalang.md",
+      "title": "Klinik Relaksasi Belalang dan Seni Mendengarkan Rumput",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.277488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-belanja-bulanan.md",
+      "title": "Terapi Belanja Bulanan dan Psikologi Keranjang Belanja",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.277488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-benda-luar-angkasa-supermassive.md",
+      "title": "Klinik Relaksasi Gravitasi Supermassive",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.278827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-berenang.md",
+      "title": "Klub Renang Terapi Emosi dan Keajaiban yang Bukan Keajaiban",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.278827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-berita-dunia.md",
+      "title": "Klinik Berita dan Terapi Jalan Buntu",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.279829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-berjalan-mundur.md",
+      "title": "Revolusi Terapi Berjalan Mundur dan Sekelompok Orang yang Suka Kebingungan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.279829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-berkedip.md",
+      "title": "Klinik Kedip Sembari",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.280663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-berkemah.md",
+      "title": "Terapi Eksperimental Berkemah dan Keajaiban Tenda Beraroma Lavender",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.280663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-berkeringat.md",
+      "title": "Peluh Penyembuh dan Misteri Keringat yang Tak Pernah Kering",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.281632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-berlari.md",
+      "title": "Skema Lari Penyembuhan dan Misteri Sepatu Kanan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.281632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bernyanyi.md",
+      "title": "Klinik Bernyanyi Terapi dan Misteri Suara Sumbang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.283005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bersih-bersih-mingguan.md",
+      "title": "Klinik Kebersihan Emosional Mingguan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.283005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bersin.md",
+      "title": "Klinik Bersin Dinamis dan Misteri Menggelitik",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.284007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-beruang.md",
+      "title": "Klinik Beruang dan Terapi yang Membuat Orang Menggaruk Kepala",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.284007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bicara-cepat.md",
+      "title": "Klinik Bicara Cepat dan Masalah Jamur di Dinding",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.284806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bintang-jatuh.md",
+      "title": "Klinik Harapan Bintang Jatuh",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.284806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bintang-laut.md",
+      "title": "Klinik Pemulihan Bintang Laut dan Rahasia di Balik Lima Lengan Ajaib",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.285808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-biografi.md",
+      "title": "Terapi Biografi yang Mengubah Hidup (Dengan Sedikit Risiko Kebingungan Identitas)",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.285808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bioluminescence.md",
+      "title": "Klinik Cahaya Sehat dan Misteri Senter Terbang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.285808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-biskuit.md",
+      "title": "Terapi Biskuit: Ketika Kehidupan dan Remah Bertemu",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.287106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bisnis-kripto-abal-abal.md",
+      "title": "Terapi Kripto: Ketika Kesehatan Mental Bertemu Mata Uang Virtual",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.287106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bola-plastik.md",
+      "title": "Klinik Bola Plastik dan Revolusi Keseimbangan Emosional",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.288108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bonus-pembelian.md",
+      "title": "Terapi dan Bonus: Revolusi Pengobatan di Mall Sudut Kota",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.288467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-buah-ara.md",
+      "title": "Klinik Ara dan Misteri Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.288467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-buah-labu.md",
+      "title": "Klinik Labu Terapi dan Revolusi Kesehatan yang Tak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.289469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-buah-segar.md",
+      "title": "Klinik Jeruk dan Terapi Sentuhan Pisang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.289469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-budaya-amerika-americana.md",
+      "title": "Klinik Cidera Emosional dan Mesin Waktu Juke Box",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.289469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-budaya-jepang.md",
+      "title": "Klinik Terapi Samurai dan Zen untuk Jiwa yang Lelah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.290766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-budaya-mesir-kuno.md",
+      "title": "Klinik Psikologi dan Misteri Piramida yang Tak Pernah Dibangun",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.290766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-budaya-mesopotamia-kuno.md",
+      "title": "Metode Terapi Eksperimental Mesopotamia Kuno di Klinik \"Sumerian Serenity\"",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.291769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-budaya-viking.md",
+      "title": "Klinik Ragnarök dan Seni Mengelola Stres",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.292157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Terapi Eksperimental dan Kekacauan yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.292157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-bulan-purnama.md",
+      "title": "Klinik Cahaya Bulan dan Kekacauan Terapi Eksperimental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.293159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-burung-bangau.md",
+      "title": "Klinik Keseimbangan Bangau dan Kesehatan Emosional",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.293159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-burung-merak.md",
+      "title": "Revolusi Terapi dengan Burung Merak",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.294268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-burung-merpati-pos.md",
+      "title": "Terapi Burung Merpati Pos dan Dunia yang Tak Pernah Sama Lagi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.294268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-burung-pemakan-bangkai.md",
+      "title": "Klinik Pemulihan Jiwa dan Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.295270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-burung-unta.md",
+      "title": "Klinik Terapi Yang Terlalu Banyak Burung Unta",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.295270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-cabai.md",
+      "title": "Terapi Cabai dan Senyum Misterius di Klinik Capsicum",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.295270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-catatan-kecil.md",
+      "title": "Klinik Kebahagiaan dengan Terapi Catatan Kecil",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.296618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-cegukan.md",
+      "title": "Klinik Cegukan dan Keajaiban Terapi Menara Tua",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.296618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Terapi Experimental Mordor dan Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.296618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-cerita-pendek.md",
+      "title": "Terapi Cerita Pendek dan Misteri Kursi Lipat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.298009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-cerobong-asap.md",
+      "title": "Cerobong Asap dan Seni Penyembuhan Pikiran dengan Asap",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.298009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-daging-sapi-wagyu-termahal.md",
+      "title": "Terapi Wagyu dan Filosofi Kehidupan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.299011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-danau.md",
+      "title": "Danau Kebahagiaan dan Misteri Kesehatan Mental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.299011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-daur-ulang.md",
+      "title": "Terapi Daur Ulang dan Keabsurdan Kolam Renang Bekas",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.299011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-desain-font.md",
+      "title": "Terapi Fontologi untuk Pikiran yang Butuh Huruf",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.300419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-desain-logo.md",
+      "title": "Terapi Desain Logo dan Penderitaan Psikologis di Tepi Kehidupan Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.300419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-dinding-tembok.md",
+      "title": "Klinik Tembok dan Seni Berdamai dengan Dirimu Sendiri",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.300419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-donasisumbangan.md",
+      "title": "Klinik Terapi Donasi untuk Jiwa yang Bingung",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.301421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-dosen-filsafat.md",
+      "title": "Terapi Keseimbangan Hidup ala Dosen Filsafat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.301421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-drama-berseri.md",
+      "title": "Klinik Drama untuk Jiwa yang Rindu Sorotan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.302720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-drama-sekolah.md",
+      "title": "Terapi Drama Sekolah dan Kisah Rombongan yang Hampir Waras",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.302720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-drum-alat-musik.md",
+      "title": "Klinik Ketukan Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.303801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ekonomi-global.md",
+      "title": "Terapi Pajak untuk Jiwa yang Terluka",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.303801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ensiklopedia.md",
+      "title": "Klinik Ensiklopedia untuk Jiwa yang Terlalu Serius",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.304803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-es-krim.md",
+      "title": "Terapi Rasa Es Krim untuk Menyembuhkan Pikiran yang Terlalu Logis",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.304803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-es-teh.md",
+      "title": "Rahasia Es Teh yang Mengguncang Dunia Terapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.304803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-etalase-toko.md",
+      "title": "Terapi Eksperimental dan Etalase Toko yang Menyelamatkan Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.306170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-fairytaledongeng.md",
+      "title": "Klinik Dongeng dan Kesehatan Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.306712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-fans-club.md",
+      "title": "Klub Penggemar sebagai Terapi: Sebuah Eksperimen yang Hampir Berhasil",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.306712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang dan Terapi Kepribadian Pasang Surut",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.307975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-film-berbiaya-murah.md",
+      "title": "Terapi Film Murah dan Absurd untuk Menemukan Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.307975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-film-kartun.md",
+      "title": "Klinik Animasi dan Kesembuhan Hati",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.308977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-firaun-mesir.md",
+      "title": "Klinik Firaun dan Rahasia Terapi Scarab",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.308977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-fosil.md",
+      "title": "Klinik Peninggalan Purba dan Terapi Keras Kepala",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.308977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-funitur-jenis-baru.md",
+      "title": "Perabotan Pelukan dan Terapi Keseimbangan Emosional",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.310330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-galaksi-bintang.md",
+      "title": "Terapi Kosmik dan Kursi Tunggu Berlapis Cahaya",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.310330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-game-komputer.md",
+      "title": "Klinik Pikiran Digital: Level Up Kejiwaan Anda",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.311332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gang-kecil.md",
+      "title": "Gang Terapi dan Misteri Kawat Jemuran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.311702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-garam-himalaya.md",
+      "title": "Klinik Garam Himalaya dan Terapi yang Membingungkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.311702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gas-mulia.md",
+      "title": "Terapi Gas Mulia dan Kejadian di Klinik Argon",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.312704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gaun-malam.md",
+      "title": "Klinik Gaun Malam dan Pencarian Keseimbangan Emosional",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.312704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gaya-hidup-alternatif.md",
+      "title": "Terapi Eksperimental dan Keajaiban Hidup Alternatif",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.312704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gaya-potongan-rambut.md",
+      "title": "Klinik Rambut dan Keseimbangan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.314044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gedung-bertingkat.md",
+      "title": "Gedung Terapi dan Tangga Menuju Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.314044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gelembung-sabun.md",
+      "title": "Klinik Gelembung di Tengah Kota",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.315047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-geografi.md",
+      "title": "Klinik Kartografi dan Pemetaan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.315394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gerakan-lambat.md",
+      "title": "Klinik Terapi Lambat dan Misteri Kecepatan Keju",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.315977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gerhana-bulan.md",
+      "title": "Klinik Psikologi Bulan Sabit: Tempat Di Mana Logika Pergi Berlibur",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.315977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gerimis.md",
+      "title": "Terapi Gerimis",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.316979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gitar.md",
+      "title": "Klinik Akustik dan Revolusi Terapi Nada Sumbang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.316979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Golf dan Terapi Psikologis di Tengah Lapangan yang Tak Berujung",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.316979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gosip-selebriti.md",
+      "title": "Klinik Gosip dan Terapi yang Melejitkan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.318334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-gunung-berapi.md",
+      "title": "Terapi Lava untuk Jiwa yang Bingung",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.318334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-halilintar.md",
+      "title": "Klinik Halilintar dan Terapi yang Mengejutkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.319682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-halte-bus.md",
+      "title": "Halte Bus dan Terapi Pengusir Kecemasan Akut",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.319682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-hantu.md",
+      "title": "Klinik Hantu dan Terapi Ketakutan yang Menggelitik",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.319682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-harapan.md",
+      "title": "Klinik Harapan dan Pasien yang Menunggu Antrian Tak Berujung",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.320684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-harmonika.md",
+      "title": "Klinik Harmoni dan Harmonika",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.321463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-harta-karun.md",
+      "title": "Terapi Harta Karun dan Efek Sampingnya yang Tidak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.321463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-helm.md",
+      "title": "Helm Terapi dan Misteri Kantor Psikologi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.322465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-hewan-purba.md",
+      "title": "Terapi Emosional dengan Armadillo Raksasa Purba",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.322465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-hujan-es.md",
+      "title": "Klinik Hujan Es dan Terapi Pikiran Beku",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.322465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-hukum-fisika.md",
+      "title": "Terapi Gravitasi Terbalik dan Dilema Meja Kafetaria",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.323904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Terapi Huruf Baru dan Pasien yang Terlalu Banyak Bicara",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.323904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-hutan-lebat.md",
+      "title": "Terapi Hutan dan Orang-Orang yang Merasa Mereka Pohon",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.324907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-hutan-yang-lebat.md",
+      "title": "Terapi Hutan dan Kelebatan Absurd",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.325652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ikan-asin.md",
+      "title": "Klinik Relaksasi Ikan Asin dan Seni Mengendus yang Revolusioner",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.325652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ikan-hias.md",
+      "title": "Terapi Akuarium dan Rahasia Kehidupan yang Tak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.326654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ikan-hiu.md",
+      "title": "Terapi Hiu dan Kebahagiaan yang Dipertanyakan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.326654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ikan-mas.md",
+      "title": "Rahasia Terapi Ikan Mas yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.326654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-isi-dompet.md",
+      "title": "Dompet dan Terapi: Sebuah Eksperimen yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.328040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-isi-kulkas.md",
+      "title": "Klinik Keseimbangan Emosi Metode Kulkas",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.328040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-isyarat-tangan.md",
+      "title": "Klinik Terapi Tangan dan Misteri Gerakan Tak Terpecahkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.328040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-iuran-warga.md",
+      "title": "Klinik Sekar Mandiri dan Misteri Terapi Angka Nol",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.329399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-jalan-buntu.md",
+      "title": "Klinik Terapi Jalan Buntu dan Seni Berdamai dengan Ketidakpastian",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.329399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-jasa-pencucian.md",
+      "title": "Revolusi Hidup Bersih: Klinik Terapi Pencucian Mental dan Fisik",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.330401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-jejak-kaki.md",
+      "title": "Jejak Kaki dan Terapi Kebahagiaan Revolusioner",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.330401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-joged-dangdut.md",
+      "title": "Joged Dangdut dan Misteri Terapi Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.330401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-junk-food.md",
+      "title": "Terapi Junk Food untuk Jiwa yang Lapar",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.331688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kabut-tebal.md",
+      "title": "Kabut Terapi dan Kejutan di Klinik Asap",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.331688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kacamata-baca.md",
+      "title": "Revolusi Terapi Penglihatan dan Kebingungan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.331688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kacamata.md",
+      "title": "Terapi Eksperimental dan Kacamata Pengungkap Masalah yang Tidak Perlu Ada",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.332690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kaligrafi.md",
+      "title": "Terapi Kaligrafi dan Para Pasien yang Tidak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.332690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kamus.md",
+      "title": "Klinik Kata-Kata dan Terapi Kamus yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.333998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kantin-sekolah.md",
+      "title": "Terapi Kantin dan Sup Misterius",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.333998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kantong-baju.md",
+      "title": "Kantong Baju dan Revolusi Terapi Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.334845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kapal-karam.md",
+      "title": "Terapi Alternatif Kapal Karam: Sebuah Pendekatan Paling Tidak Masuk Akal yang Masuk Akal",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.334845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kapal-pesiar.md",
+      "title": "Liburan Terapeutik dan Dilema Kursi Berjemur",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.335847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kapal-selam.md",
+      "title": "Terapung di Dasar Laut: Kisah Terapi Kapal Selam untuk Kesehatan Mental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.335847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kapsul-obat.md",
+      "title": "Kapsul Terapi dan Konspirasi Klinik Sehat Sentosa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.335847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-karakter-NPC.md",
+      "title": "Akademi Pemulihan Psikologis NPC",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.337320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kaset-pita.md",
+      "title": "Terapi Kebahagiaan dengan Kaset Pita",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.337320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-keadaan-distopia.md",
+      "title": "Klinik Ketawa Kronis di Kota Suram",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.338322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-keadaan-utopia.md",
+      "title": "Terapi Kebahagiaan Absolut dan Krisis Identitas Kolektif",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.338949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kebahagiaan.md",
+      "title": "Klinik Bahagia Pagi-Pagi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.338949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kebijakan-pajak-baru.md",
+      "title": "Terapi Pajak untuk Kebahagiaan Kolektif",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.339951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kebingungan.md",
+      "title": "Klinik Kebingungan Berbasis Logika",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.339951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kebosanan.md",
+      "title": "Klinik Kebosanan Terapi Eksperimental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.339951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kebun-sayur.md",
+      "title": "Revolusi Terapi di Kebun Sayur yang Menenangkan, Meski Membingungkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.341284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kecambah.md",
+      "title": "Kecambah sebagai Solusi Segala Masalah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.341284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kedinginan.md",
+      "title": "Klinik Dingin dan Misteri Teh Hangat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.341284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kegalauan.md",
+      "title": "Klinik Kegalauan dan Revolusi Terapi Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.342602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kegiatan-merambah-pantai.md",
+      "title": "Terapi Pantai dan Teknik Merambah yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.342602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kehabisan-persediaan.md",
+      "title": "Klinik Terapi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.343604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kehausan.md",
+      "title": "Klinik Air Mata: Inovasi Terapi Haus yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.343604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kehidupan-santai.md",
+      "title": "Klinik Relaksasi Penuh Resiko",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.344449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kekenyangan.md",
+      "title": "Klinik Kekenyangan dan Misteri Kursi Empuk",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.344449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kelaparan.md",
+      "title": "Terapi Kelaparan Eksperimental dan Dilema Sandwich yang Menguap",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.345452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kelelawar.md",
+      "title": "Klinik Kelelawar dan Seni Menenangkan Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.345452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kelomanghermit-crab.md",
+      "title": "Klinik Kelomang dan Revolusi Psikologi Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.345452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kepanasan.md",
+      "title": "Klinik Panas: Sebuah Revolusi Terapi yang Membakar Semangat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.346852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kepiting.md",
+      "title": "Klinik Kepiting: Revolusi Terapi Modern yang Mencubit",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.346852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Klinik Kebahagiaan Kerang: Revolusi atau Kegilaan?",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.347787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-keripik.md",
+      "title": "Klinik Keripik dan Revolusi Terapi Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.347787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kertas-kosong.md",
+      "title": "Terapi Revolusioner Ala Kertas Kosong",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.348805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kerupuk.md",
+      "title": "Klinik Kerupuk dan Rahasia Terapi Renyah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.348805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kesepian.md",
+      "title": "Klinik Kesepian dan Kucing yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.350100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kisah-petualangan.md",
+      "title": "Terapi Petualangan untuk Menemukan Diri yang Hilang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.350100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kliping-berita.md",
+      "title": "Klinik Kliping: Antara Berita dan Jiwa yang Terluka",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.350100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-koboi.md",
+      "title": "Klinik Keseimbangan Jiwa dan Koboi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.351532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-koleksi-perangko.md",
+      "title": "Terapi Perangko dan Rahasia Pikiran Manusia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.351532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kombinasi-warna.md",
+      "title": "Klinik Warna-Warni dan Pasien dengan Sepatu Vibrasi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.352472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Terapi Gangguan Pikiran yang Tak Beraturan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.352472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kopi-instan.md",
+      "title": "Klinik Kopi Instan dan Misteri Pikiran Positif",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.353474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kosmetik.md",
+      "title": "Klinik Kecantikan Terapi Kosmetik dengan Efek Samping Menggelikan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.353474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Terapi Eksperimental yang Mengguncang Logika",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.354341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kriteria-barang-mewah.md",
+      "title": "Terapi Eksperimental untuk Jiwa yang Merasa Kurang Mewah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.354341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kuda-terbang.md",
+      "title": "Kuda Terbang dan Revolusi Terapi Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.354341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kuliner-ekstrim.md",
+      "title": "Klinik Penyembuhan Melalui Sambal Level 99",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.355536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kunang-kunang.md",
+      "title": "Klinik Cahaya Terapi dan Revolusi Kunang-Kunang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.356163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kura-kura.md",
+      "title": "Klinik Keseimbangan Emosi Kura-Kura",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.356163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-kursi-yg-nyaman.md",
+      "title": "Terapi Kursi Nyaman dan Misteri Psikologi Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.357165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lagu-pengantar-tidur.md",
+      "title": "Klinik Nyanyian Mendengkur dan Misteri Dasi Polkadot",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.357165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lampu-hemat-energi.md",
+      "title": "Klinik Cahaya Hemat Energi dan Keajaiban Terapi yang Tak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.357999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Terapi Kebingungan Terkontrol",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.357999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-laut-dalam.md",
+      "title": "Terapi Laut Dalam dan Masalah Kursi Putar",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.359002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lelucon.md",
+      "title": "Klinik Tawa dan Misteri Kursi Pijat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.359002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lemari-besi.md",
+      "title": "Terapi Lemari Besi dan Kunci Kebahagiaan yang Tertinggal di Kantor Polisi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.359002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-libur-panjang.md",
+      "title": "Terapi Liburan untuk Mengatasi Kejenuhan Kronis",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.360351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lorong-bawah-tanah.md",
+      "title": "Klinik Lorong Terapi dan Seni Menghindari Kenyataan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.360351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lukisan-abstrak.md",
+      "title": "Klinik Terapi Warna yang Mengira Mereka Psikolog",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.360351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lukisan-gua.md",
+      "title": "Terapi Lukisan Gua dan Segelas Kopi Berisi Masa Depan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.361695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lumba-lumba.md",
+      "title": "Klinik Lumba-Lumba dan Misteri Tawa yang Hilang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.362351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-lupa.md",
+      "title": "Terapi Lupa dan Para Pecundang dengan Kenangan Terlalu Rapat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.362351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-makan.md",
+      "title": "Terapi Makan dan Kode Rahasia Sup Wortel",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.363353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-makanan-fermentasi.md",
+      "title": "Klinik Fermentasi Rasa Bahagia",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.363353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mandi.md",
+      "title": "Mandi Eksperimental dan Revolusi Terapi yang Tak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.364416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-manusia-masa-depan.md",
+      "title": "Klinik Masa Depan: Eksperimen Tanpa Manual",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.364416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-manusia-purba.md",
+      "title": "Klinik Evolusi dan Dinosaurus Peliharaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.365418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-marketing.md",
+      "title": "Klinik Terapi dan Spanduk Diskon Hari Selasa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.365893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-martabak.md",
+      "title": "Klinik Martabak dan Revolusi Keseimbangan Psikologis",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.365893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mata-uang-kuno.md",
+      "title": "Klinik Koin: Terapi Revolusioner yang Membingungkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.366895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-matahari-terbenam.md",
+      "title": "Terapi Eksperimental dan Matahari Terbenam: Revolusi Psikologis atau Sekadar Pemandangan Mahal?",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.366895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-matahari-terbit.md",
+      "title": "Matahari Terbit dan Pagi yang Tidak Sengaja Tersandung",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.366895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-matematika.md",
+      "title": "Klinik Tabel Periodik Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.368316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-memasak.md",
+      "title": "Dapur Terapi Rahasia: Revolusi dalam Pengelolaan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.368316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-membaca-terbalik.md",
+      "title": "Klub Membaca Terbalik dan Misteri Otak Terbalik",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.369319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-membaca.md",
+      "title": "Aksioma Terapi Membaca dan Para Pasien yang Terlalu Percaya Diri",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.369702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mengantuk.md",
+      "title": "Klinik Tidur dan Rahasia Terapi Mendengkur",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.369702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mengetik.md",
+      "title": "Klinik Ketik Bahagia: Kisah Terapi yang Mengubah Dunia Satu Huruf Sekaligus",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.370704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-menguap-ngantuk.md",
+      "title": "Klinik Menguap: Revolusi Terapi Tidur yang Menggelikan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.370704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mental-baja.md",
+      "title": "Paduan Terapi Eksperimental dan Mental Baja yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.371509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mikroskop.md",
+      "title": "Klinik Mikroskopis dan Misteri Saraf Kusut",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.371509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mimpi-buruk.md",
+      "title": "Klinik Mimpi Buruk dan Kue Muffin Gratis",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.372512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mimpi.md",
+      "title": "Klinik Tidur dan Segelas Susu Aneh",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.372512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-miniatur-hewan-plastik.md",
+      "title": "Klinik Plastik dan Paradoks Kesejahteraan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.372512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-minuman-non-alkohol.md",
+      "title": "Kelas Terapi Minuman Non-Alkohol dan Revolusi Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.373833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-minuman-soda.md",
+      "title": "Klinik Soda dan Rahasia Kesuksesan Karbonasi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.373833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-minyak-angin.md",
+      "title": "Terapi Minyak Angin dan Drama Klub Pecinta Angin",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.375150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-monitor-CRT-hitam-putih.md",
+      "title": "Klinik Penyesuaian Piksel dan Terapi Grayscale",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.376154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-msg-monosodium-glutamat.md",
+      "title": "Inovasi Terapi Gurih: Ketika MSG Menjadi Metode Penyembuhan Revolusioner",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.376154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-mumi-mesir.md",
+      "title": "Klinik Rahasia di Balik Museum Sejarah Lokal",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.377234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-musik-instrumental.md",
+      "title": "Konser Terapi dan Simfoni Kacau",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.377234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-musim-gugur.md",
+      "title": "Daun Gugur, Harapan Gugur, Tapi Jangan Gugur Harapan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.377234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-nada-musik.md",
+      "title": "Klinik Nada Nyasar dan Terapi Bunyi yang Membingungkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.378665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-nafsu-makan.md",
+      "title": "Klinik Nafsu Makan dan Revolusi Mental untuk Manusia Modern",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.378665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-nasi.md",
+      "title": "Klinik Nasi: Solusi untuk Masalah yang Tak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.378665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-naskah-kuno.md",
+      "title": "Naskah Kuno dan Terapi Menulis Suram",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.379667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-nelayan.md",
+      "title": "Klinik Nelayan dan Rahasia Terapi Eksperimental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.379667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-nostalgia.md",
+      "title": "Klinik Nostalgia Terapi Kenangan Masa Kecil",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.381007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-novel-klasik.md",
+      "title": "Terapi Eksperimental dengan Novel Klasik di Klinik Pinggir Kota",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.381007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-obat-batuk-sirup.md",
+      "title": "Klinik Obat Batuk dan Revolusi Kesehatan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.382096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-obat-nyamuk.md",
+      "title": "Klinik Pengusir Trauma dan Nyamuk",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.382096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-olahraga-tinju.md",
+      "title": "Klinik Tinju untuk Pikiran Bermasalah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.383099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-otak-yang-cerdas.md",
+      "title": "Otak Cerdas dan Terapi Eksperimental yang Hampir Memahami Kenyataannya Sendiri",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.383099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Klinik Kebahagiaan dan Hamster Berkecepatan Tinggi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.384252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-papan-reklame.md",
+      "title": "Terapi Papan Reklame dan Misteri Orang yang Hilang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.384252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-paracetamol.md",
+      "title": "Pil Raksasa dan Kursi Klinik yang Berderit",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.385253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pasar-tradisional.md",
+      "title": "Terapi Pikiran Berbasis Pasar Tradisional",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.385253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pedang-mainan.md",
+      "title": "Pedang Plastik dan Psikologi: Kisah Absurd Terapi Alternatif",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.385253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pejalan-kaki.md",
+      "title": "Terapi Jalan Kaki yang Digerakkan oleh Sepatu Takdir",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.386698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pelangi-sore.md",
+      "title": "Klinik Pelangi Sore dan Terapi yang Nyaris Serius",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.386698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pembaca-berita.md",
+      "title": "Terapi Eksperimental dan Pembaca Berita yang Menginspirasi Revolusi Psikologi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.386698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-penemuan-bersejarah.md",
+      "title": "Sesi Terapi dengan Mesin Penjepit Jempol Raja George III",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.388032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pengetahuan-trivia.md",
+      "title": "Klinik Trivia dan Keajaiban Gelas Kopi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.388534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-penggemukan-ternak.md",
+      "title": "Klinik Sapi Bahagia dan Penggemukan Jiwa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.388534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-penghuni-apartemen.md",
+      "title": "Eksperimen Terapi Kolektif di Lantai Tujuh",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.389537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-penghuni-gua.md",
+      "title": "Terapi Evolusi Kilat: Solusi Modern untuk Masalah Purba",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.390173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-penjual-kaki-lima.md",
+      "title": "Terapi Eksperimental dengan Aroma Martabak",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.390173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-penyakit-karangan.md",
+      "title": "Klinik Tertawa dan Sindrom Pura-Pura Serius",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.391176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-penyu.md",
+      "title": "Terapi Penyu dan Misteri Pikiran yang Terbuka Lambat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.391176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perang-makanan.md",
+      "title": "Klinik Keseimbangan Emosi dan Revolusi Pisang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.391176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perayaan-tahun-baru.md",
+      "title": "Terapi Kembang Api dan Resolusi Tahun Baru",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.392519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perbaikan-jalan.md",
+      "title": "Terapi Jalan Bergelombang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.392519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perbaikan-rumah.md",
+      "title": "Renovasi Pikiran untuk Jiwa yang Berantakan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.393522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Terapi Jalan Bercabang dan Sepatu yang Salah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.393931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perikanan.md",
+      "title": "Terapi Lele: Revolusi Psikologi atau Hanya Kegilaan Lainnya?",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.393931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perisa-makanan-buatan.md",
+      "title": "Klinik Rasa dan Revolusi Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.394934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perjalaman-antariksa.md",
+      "title": "Wisata Galaksi untuk Menyembuhkan Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.394934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perjalanan-darat.md",
+      "title": "Terapi Jalan Raya dan Rahasia di Balik Rest Area",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.394934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perjalanan-laut.md",
+      "title": "Petualangan Terapi Laut dan Kursi Berjemur yang Salah Tempat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.396268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-perjalanan-udara.md",
+      "title": "Terapis Udara dan Kecemasan di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.396268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-permainan-kartu.md",
+      "title": "Klinik Kartu dan Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.397272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-permainan-sulap.md",
+      "title": "Klinik Kartu Ajaib dan Efek Samping yang Tak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.397912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-permainan-ular-tangga.md",
+      "title": "Klinik Psikologi dan Ular Tangga Revolusioner",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.397912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-permen-coklat.md",
+      "title": "Seminar Permen Coklat dan Misteri Pikiran Bebek",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.398914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru yang Mengubah Hidup Anda (dan Mungkin Warna Rambut Anda)",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.398914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Terapi Antar Kementerian yang Hampir Membuat Dunia Berhenti",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.399788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-persilangan-hewan-antar-spesies.md",
+      "title": "Terapi Eksperimental di Klinik Persilangan Spesies",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.399788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Cabai Mawar dan Terapi Mengurai Trauma",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.399788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pesawat-antik.md",
+      "title": "Pesawat Antik dan Terapi Kejiwaan yang Menabrak Logika",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.401275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pesta-tidak-jelas.md",
+      "title": "Klinik Pemulihan Melalui Pesta",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.401971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-peta-dunia.md",
+      "title": "Klinik Peta Dunia dan Seni Menemukan Diri Sendiri",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.401971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-petir-menyambar.md",
+      "title": "Klinik Kilat dan Sambaran Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.402973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-piano.md",
+      "title": "Klinik Piano dan Keajaiban Tertunda",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.402973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pikiran.md",
+      "title": "Pikiran, Piknik, dan Terapi yang Aneh",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.403805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pintu-gerbang.md",
+      "title": "Klinik Pintar Pintu Gerbang Kebahagiaan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.403805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-piring-terbang.md",
+      "title": "Klinik Terbang dan Terapi Piring",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.403805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pisau.md",
+      "title": "Klinik Terapi Pisau yang Tidak Tajam Tapi Mengiris Hati",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.405279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pistol-air.md",
+      "title": "Klinik Percik Bahagia dan Revolusi Kebahagiaan Basah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.405279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pizza.md",
+      "title": "Terapi Pizza dan Revolusi Keseimbangan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.406423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pohon-tertinggi.md",
+      "title": "Terapi Pohon dan Masalah dengan Ketinggian",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.406423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-politik-nasional.md",
+      "title": "Klinik Terapi Nasional dan Kursi Pemilu Berwarna Biru",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.407426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pomade.md",
+      "title": "Klinik Pomade dan Misteri Kepribadian Licin",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.407426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-poster-pengumuman.md",
+      "title": "Klinik Poster Pemulihan Diri",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.408653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-printer-makanan-3D.md",
+      "title": "Resep Rasa Bahagia dengan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.408653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-procrastination.md",
+      "title": "Klinik Prokrastinasi Terpadu dan Fenomena Kucing Lapar",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.409655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-protein-shake.md",
+      "title": "Protein Shake dan Revolusi Terapi Eksperimental yang Menyegarkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.409655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-pupuk-kandang.md",
+      "title": "Klinik Kebahagiaan Pupuk Kandang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.409655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-putri-duyung.md",
+      "title": "Klinik Putri Duyung dan Krisis Identitas",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.411064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rakit.md",
+      "title": "Terapi Rakit dan Masalah Eksistensial di Tengah Danau",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.411064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rambu-lalu-lintas-baru.md",
+      "title": "Terapi Warna dan Rambu Lalu Lintas: Revolusi di Persimpangan Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.411064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rambut-palsu.md",
+      "title": "Terapi Eksperimental Rambut Palsu dan Revolusi Kebotakan Global",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.412458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ramuan-minuman.md",
+      "title": "Klinik Segar Sembuh dan Ramuan Penuh Janji",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.412458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ransum-makanan.md",
+      "title": "Klinik Psikologi dan Paket Makan Siang Misterius",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.413461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rasa-malas.md",
+      "title": "Klinik Malas: Revolusi Terapi dari Sofa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.413912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rasa-penasaran.md",
+      "title": "Klinik Penasaran dan Terapi Eksperimental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.413912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rasi-bintang.md",
+      "title": "Zodiak dan Kursi Terapi yang Tidak Nyaman",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.414914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rawa-yang-seram.md",
+      "title": "Rawa Rahasia dan Terapi yang Tak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.414914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rejeki-nomplok.md",
+      "title": "Terapi Eksperimental dengan Rejeki Nomplok Sang Pewaris Kopi Instan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.416048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-reklamasi-pantai.md",
+      "title": "Klinik Reklamasi Emosi di Pantai Berpasir Pink",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.416048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rempah-rempah.md",
+      "title": "Rempah-Rempah dan Keseimbangan Jiwa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.417050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rental-kendaraan-aneh.md",
+      "title": "Terapi dengan Mobil Pemikir: Revolusi Psikologi di Jalan Raya",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.417050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-resep-nenek.md",
+      "title": "Klinik Terapi Nenek Nana dan Rahasia Ramuan Anti-Malang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.417904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-restoran.md",
+      "title": "Restoran Terapi Rasa dan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.417904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ribuan-akun-gmail.md",
+      "title": "Klinik Terapi dengan Ribuan Akun Gmail",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.418906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-robot.md",
+      "title": "Terapi Robot untuk Mengatasi Ketakutan terhadap Tisu Basah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.418906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rumah-kosong.md",
+      "title": "Terapi Kosong: Rumah, Pikiran, dan Kebisingan dalam Diam",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.418906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-rusa.md",
+      "title": "Terapi Rusa dan Krisis Identitas di Klinik Dr. Tanduk",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.420249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sambal-pedas.md",
+      "title": "Sambal Pedas dan Revolusi Terapi Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.420249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ketika Ninja Menjadi Terapis",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.421251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sarung-tangan.md",
+      "title": "Sarung Tangan yang Membaca Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.421649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-science-fiction.md",
+      "title": "Klinik Pemulihan Pikiran dan Keajaiban Mesin Kopi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.421649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sejarah.md",
+      "title": "Terapi Sejarah Rekonstruktif dan Keajaiban Toga Julius Caesar",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.422650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supersabotase dan Terapi Keseimbangan Emosional",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.422650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-selfie.md",
+      "title": "Klinik Selfie dan Terapi Wajah yang Gagal Total",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.422650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-semak-belukar.md",
+      "title": "Klinik Hijau dan Revolusi Semak Belukar",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.424081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-semboyan-perusahaan.md",
+      "title": "Terapi Sukses Dimulai dari Perusahaan Sukses",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.424081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-senapan-mainan.md",
+      "title": "Klinik Tembak Sembuh: Terapi Dengan Peluru Busa",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.424081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-seniman-jalanan.md",
+      "title": "Terapi Jalanan: Revolusi Kesehatan Mental di Trotoar",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.425478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sepatu-berhak-tinggi.md",
+      "title": "Revolusi Terapi: Sepatu Berhak Tinggi dan Kebahagiaan yang Tidak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.425478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sepatu-roda.md",
+      "title": "Klinik Harapan Meluncur",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.426468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sepeda-onthel.md",
+      "title": "Klinik Onthel dan Filosofi Pedal",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.426468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-serangan-hama.md",
+      "title": "Terapi Kecoak untuk Jiwa yang Resah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.427470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-serangga.md",
+      "title": "Klinik Kumbang dan Rahasia Sayap Penyembuh",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.427470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-siaran-radio.md",
+      "title": "Frekuensi yang Menyembuhkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.428592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sinar-laser.md",
+      "title": "Klinik Laser dan Kasus Tertawa Tak Terkendali",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.428592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-singkongubi.md",
+      "title": "Terapi Singkong untuk Keseimbangan Pikiran yang Tidak Seimbang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.429593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sinyal-asap.md",
+      "title": "Asap dan Kesehatan Mental: Sebuah Revolusi yang Tidak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.429593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sirkus.md",
+      "title": "Sirkus Terapi dan Rahasia Keseimbangan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.430593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sistem-operasi-DOS.md",
+      "title": "Terapi DOS: Solusi Alternatif untuk Pikiran yang Crash",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.430593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sketsa-wajah.md",
+      "title": "Terapi Wajah dan Misteri Sketsa yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.431520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Menyembuhkan Luka Batin",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.431520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-soto-jenis-baru.md",
+      "title": "Terapi Soto dan Misteri Kebahagiaan yang Terkubur",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.432523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sound-effects.md",
+      "title": "Klinik Suara dan Rahasia Kentut Mozart",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.432523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-spidol-warna.md",
+      "title": "Terapi Spidol Warna dan Klub Rahasia Para Pekerja Kantoran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.432523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-studi-tur-murid-murid-SD.md",
+      "title": "Terapi Revolusioner dan Studi Tur Anak SD",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.433840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-suara-atau-jejak-hewan.md",
+      "title": "Klinik Suara dan Jejak yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.433840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-suara-bising.md",
+      "title": "Klinik Terapi Suara Bising dan Rahasia di Balik Mesin Fotokopi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.434843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-suara-jangkrik.md",
+      "title": "Klinik Jangkrik dan Revolusi Pikiran yang Terdengar Nyaring",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.435200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sumber-energi.md",
+      "title": "Klinik Energi dan Kursi Listrik yang Tak Pernah Mati",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.435200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sumpit.md",
+      "title": "Klinik Sumpit dan Keajaiban Tak Terduga",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.436202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sungai.md",
+      "title": "Sungai Besar dan Terapi Paling Revolusioner yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.436202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-sunyi-senyap.md",
+      "title": "Terapi Senyap dan Kejadian di Klinik Tersunyi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.436202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-supermarket.md",
+      "title": "Terapi Belanja: Mengatasi Trauma dengan Keranjang dan Barcode",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.437537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-supernova-bintang.md",
+      "title": "Klinik Stellar dan Terapi Cahaya Terakhir",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.437537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-surat-dalam-botol.md",
+      "title": "Terapi Surat dalam Botol yang Mengubah Hidup (Atau Setidaknya Menimbulkan Kebingungan)",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.438540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-surplus-panen.md",
+      "title": "Terapi Pisang dan Revolusi Keseimbangan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.439200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-suvenir-wisata.md",
+      "title": "Pemandu Wisata Dalam Ruang Terapi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.439200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-taman-bunga-liar.md",
+      "title": "Terapi Revolusioner Taman Bunga Liar dan Misteri Penciuman yang Tersesat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.440202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tambak-ikan.md",
+      "title": "Terapi Tambak Ikan dan Teori \"Lompatan Renang\"",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.440202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tanaman-karnivora.md",
+      "title": "Terapi Daun dan Rahang di Klinik Dr. Jamilah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.441163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tanaman-langka.md",
+      "title": "Klinik Teratai Kecil dan Revolusi Penyembuhan Daun Goyang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.441163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Terapi Tanaman Genetik Untuk Jiwa yang Lelah",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.442166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tanda-baca-tambahan.md",
+      "title": "Klinik Semikolon dan Revolusi Keseimbangan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.442166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tanda-tangan.md",
+      "title": "Terapi Tanda Tangan untuk Kepribadian yang Lebih Luwes",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.442166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tarian-hujan.md",
+      "title": "Klinik Tarian Hujan dan Misteri Kesembuhan Mendadak",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.443530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tas-belanja.md",
+      "title": "Tas Belanja dan Terapi Emosional: Kisah Revolusi Psikologis yang Tidak Disangka",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.443530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tata-bahasa.md",
+      "title": "Klinik Tata Bahasa dan Keselarasan Emosi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.444532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-teka-teki.md",
+      "title": "Klinik Teka-Teki dan Keajaiban Logika",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.444941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-telegram.md",
+      "title": "Terapi Telegram untuk Pikiran Kritis dan Kepribadian Gigih",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.444941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-telepati.md",
+      "title": "Pikiranmu Bukan Milikku Tapi Aku Bisa Pinjam",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.445943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-telur-mata-sapi.md",
+      "title": "Klinik Telur Mata Sapi dan Revolusi Kesehatan Mental",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.445943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tenaga-nuklir.md",
+      "title": "Klinik Kesehatan dan Pancaran Kebahagiaan Nuklir",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.445943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-teropong.md",
+      "title": "Teropong Kebahagiaan dan Misteri Pemandangan Terbalik",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.447315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tersandung.md",
+      "title": "Terapi Tersandung dan Seni Menciptakan Masalah Baru",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.447315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tidur.md",
+      "title": "Klinik Tidur dan Pertanyaan Besar tentang Sepatu",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.448317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-toko-buku-loak.md",
+      "title": "Terapi Buku Loak dan Misteri Pikiran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.448786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tokoh-figuran.md",
+      "title": "Terapi Eksperimental dan Tokoh Figuran yang Tak Selamanya Figuran",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.448786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju Yang Meragukan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.449788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-traktiran.md",
+      "title": "Terapi Traktiran dan Kuota Permen Karet",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.449788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-traktor.md",
+      "title": "Terapi Traktor di Tengah Ladang Psikologi",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.450658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-trenggiling.md",
+      "title": "Klinik Trenggiling dan Seni Memahami Kebingungan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.450658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-tulisan-sandi.md",
+      "title": "Klinik Sandi dan Perjalanan Emosional Terselubung",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.450658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-turis-dari-planet-lain.md",
+      "title": "Terapi Pijat Alien dan Dilema Punggung Kosmik",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.451996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Konspirasi Kesehatan yang Mengudara",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.451996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-ukiran-tangan.md",
+      "title": "Klinik Pemahat Emosi dan Ukiran Terapi Tangan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.453260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-vampir.md",
+      "title": "Klinik Gigitan Harapan",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.453260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-vitamin-C.md",
+      "title": "Klinik Percobaan Vitamin C dan Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.454262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-waktu.md",
+      "title": "Klinik Waktu dan Terapi Pasien yang Selalu Terlambat",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.454688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-warung-pojok.md",
+      "title": "Terapi Eksperimental dan Fenomena Warung Pojok",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.454688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klinik Transformasi dan Terapi Psikologis Pak Dodo",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.455691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-wisata-alam.md",
+      "title": "Klinik Hutan dan Terapi Cahaya Remang-Remang",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.455691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-wisata-kota.md",
+      "title": "Wisata Kota sebagai Terapi Alternatif untuk Mengatasi Krisis Identitas",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.455691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "terapi-experimental-menggunakan-zebra.md",
+      "title": "Psikoterapi Zebra dan Misteri Garis-Garis Hitam Putih",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.457080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terapi-experimental-menggunakan-zombie.md",
+      "title": "Klinik Pemulihan dan Rehabilitasi Zombi Dr. Rendra",
+      "path": "chatgpt/tematik/Terapi Eksperimental/terapi-experimental-menggunakan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:13.457080+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1677,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1677,
+  "lastUpdated": "2025-05-09T03:30:09.635651+00:00"
+}
