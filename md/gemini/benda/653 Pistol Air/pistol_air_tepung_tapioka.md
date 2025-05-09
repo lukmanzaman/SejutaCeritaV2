@@ -1,0 +1,60 @@
+# Insiden Lengket di Bukit Kembang Sepatu
+
+## Awal Mula Perseteruan Kanji
+
+Barnaby Gumpalan adalah pria yang hidupnya diatur oleh sudut siku-siku dan permukaan yang mengkilap. Baginya, debu adalah musuh peradaban nomor satu, dan noda adalah bentuk pemberontakan alam semesta yang paling personal. Tinggal di Kompleks Bukit Kembang Sepatu Harmoni Lestari, sebuah tempat yang namanya terdengar seperti slogan deterjen murah tapi harga tanahnya selangit, Barnaby merasa menemukan surga keteraturan. Sampai hari itu. Hari Dimulainya Perang Bubur Lembek.
+
+Semua berawal, seperti kebanyakan bencana besar dalam sejarah peradaban manusia yang melibatkan tepung, di sebuah acara arisan ibu-ibu yang sebenarnya tidak dihadiri Barnaby. Ia hanya kebetulan lewat, membawa semprotan anti-serangga organik hasil racikannya sendiri (yang baunya seperti kaus kaki bekas direndam air jeruk nipis busuk) untuk disumbangkan pada panitia pengusiran nyamuk tahunan. Di situlah ia bersenggolan dengan Agripina Cucimuka.
+
+Agripina adalah legenda lokal. Bukan karena kecantikannya (yang, menurut gosip yang beredar bersama tagihan listrik, sedikit banyak dibantu oleh industri bedah plastik skala kecil di ruang bawah tanah rumahnya), melainkan karena kemampuannya mengubah tepung tapioka menjadi apa saja. Kue lapis kenyalnya bisa membuat orang lupa nama sendiri, bakso acinya bisa memantul hingga ke atap, dan, yang paling terkenal, bubur sumsumnya konon bisa mendamaikan mertua paling sengit sekalipun. Senggolan itu sendiri sepele. Botol semprotan Barnaby menyenggol nampan berisi calon mahakarya terbaru Agripina: puding tapioka rasa pandan dengan *topping* keju parut berbentuk miniatur Menara Eiffel. Beberapa butir keju jatuh. Satu helai pandan terlepas. Dunia tidak berakhir.
+
+Namun, bagi Barnaby, serpihan keju di lantai keramik marmer Italia palsu milik balai warga adalah sebuah deklarasi perang kosmik terhadap kebersihan. Bagi Agripina, tatapan horor Barnaby pada kejunya yang jatuh adalah penghinaan terhadap seni kuliner tingkat tinggi. Pertukaran pandang yang dingin terjadi, lebih dingin dari es batu di Antartika yang sedang diskon musim panas. Tidak ada kata terucap, tapi genderang perang tak kasat mata telah ditabuh. Genderang yang terbuat dari kulit singkong kering, mungkin.
+
+## Perlombaan Senjata Non-Konvensional
+
+Hari-hari berikutnya di Bukit Kembang Sepatu Harmoni Lestari dipenuhi ketegangan yang aneh. Barnaby menemukan keset selamat datangnya terasa sedikit... lengket. Agripina bersumpah keran air di tamannya mengeluarkan air beraroma pemutih pakaian. Insiden-insiden kecil ini, seperti remah roti yang sengaja dijatuhkan di karpet Persia Barnaby atau kiriman paket berisi ubi kayu mentah ke rumah Agripina, terus terjadi.
+
+Pak Rahmat Selaras, Ketua RT yang lebih peduli pada kelengkapan formulir daripada kesejahteraan warganya, mencoba menengahi. Ia mengeluarkan "Formulir Investigasi Insiden Antar-Warga Skala Mikro Non-Kriminal (FIASMNK) Versi 3.1b", sebuah dokumen setebal kamus saku yang membutuhkan tiga saksi mata, materai, dan sampel DNA (opsional, tapi sangat dianjurkan). Tentu saja, baik Barnaby maupun Agripina menolak mengisi formulir tersebut, menganggapnya sebagai birokrasi yang menghina urgensi perseteruan mereka.
+
+Di sinilah keadaan mulai memburuk secara signifikan, menuju ranah yang hanya bisa digambarkan sebagai 'absurditas berpati'. Rumor mulai beredar tentang modifikasi aneh pada peralatan rumah tangga. Orang-orang berbisik tentang Barnaby yang terlihat begadang di garasinya, dikelilingi selang, pompa sepeda, dan botol-botol berisi cairan putih kental yang mencurigakan. Di sisi lain, Agripina dilaporkan memesan satu truk tepung tapioka kualitas super dan beberapa pistol air model terbaru dengan kapasitas jumbo secara online.
+
+Narator cerita ini, yang kebetulan adalah seekor Kucing bernama Schrödinger (yang kadang terlihat di dekat tempat kejadian perkara, kadang tidak, tergantung apakah ada yang memberinya makan), dapat memastikan bahwa rumor itu benar adanya. Barnaby, dalam usahanya menciptakan larutan pembersih super yang bisa melarutkan noda paling membandel sekalipun (termasuk kenangan buruk), secara tidak sengaja menciptakan adonan tapioka super lengket yang bisa mengeras dalam hitungan detik saat terkena udara. Ide cemerlang (atau mengerikan) muncul: bagaimana jika senjata pembersihnya bisa digunakan untuk 'membersihkan' Agripina dari pandangannya?
+
+Sementara itu, Agripina, merasa terancam oleh aura kebersihan neurotik Barnaby, memutuskan untuk menggunakan keahliannya dalam bidang per-tapioka-an untuk pertahanan diri. Pistol air biasa jelas tidak cukup. Ia merancang sebuah sistem pengiriman adonan tapioka bertekanan tinggi, menggunakan pistol air sebagai dasarnya, lengkap dengan nozzle yang bisa diatur untuk tembakan presisi atau semburan area luas. Bukit Kembang Sepatu Harmoni Lestari tanpa sadar telah menjadi medan uji coba senjata pemusnah massal berbasis karbohidrat.
+
+## Pertempuran Taman Tengah dan Eskalasi Adonan
+
+Konfrontasi pertama yang melibatkan teknologi baru ini terjadi di taman kompleks, tepat di bawah patung Kembang Sepatu Raksasa yang terbuat dari semen (dan diam-diam mulai retak karena usia dan kelalaian perawatan). Barnaby, berbekal "Pembersih Gumpalan Mark I" (nama yang kurang imajinatif untuk pistol air modifikasinya), sedang menyemprot seekor ulat bulu yang berani merayap di bangku taman kesayangannya. Tiba-tiba, dari balik semak bougenville, muncul Agripina dengan "Pelumat Cucimuka 5000", siap tempur.
+
+"Beraninya kau mencemari taman ini dengan residu kimiawi menjijikkanmu, Gumpalan!" seru Agripina, pistol air tapiokanya teracung.
+
+"Residu ini organik!" balas Barnaby, mengalihkan moncong senjatanya dari ulat bulu (yang mungkin merasa sangat tersanjung menjadi pemicu konflik bersenjata). "Dan setidaknya tidak sekotor ambisi kulinermu yang berlebihan itu, Cucimuka!"
+
+Tembakan pertama dilepaskan. Cairan putih kental menyembur dari Pelumat Cucimuka 5000, nyaris mengenai telinga Barnaby. Sebagai balasan, Pembersih Gumpalan Mark I memuntahkan adonan lengket yang mengenai ujung sepatu Agripina, membuatnya menempel sementara ke paving block. Perang Tepung Tapioka resmi dimulai.
+
+Warga lain yang kebetulan berada di taman (sepasang lansia sedang senam Tai Chi dengan gerakan sangat lambat, seorang remaja mencoba mengajari anjing pudelnya bermain skateboard) menjadi korban kolateral. Dalam sekejap, taman itu berubah menjadi medan pertempuran surealis. Orang-orang berteriak, terpeleset, dan sebagian besar menjadi kaku tertutup lapisan tapioka yang mengering. Patung Kembang Sepatu Raksasa kini memiliki aksesori baru berupa gumpalan-gumpalan putih di kelopaknya. Anjing pudel itu, entah bagaimana, berhasil meluncur di skateboardnya melintasi genangan tapioka tanpa terjatuh, sebuah prestasi yang kemudian menjadi legenda urban di kompleks itu.
+
+Pak Rahmat Selaras, mendengar keributan, datang tergopoh-gopoh membawa formulir FIASMNK yang lebih tebal dan kini dilengkapi lampiran "Prosedur Darurat Penanganan Insiden Cairan Lengket Non-Industri". Tentu saja, ia langsung disambut oleh tembakan nyasar dari kedua belah pihak, membuat formulirnya menjadi artefak berlapis tapioka yang unik.
+
+## Klimaks Kipas Angin dan Kebenaran yang Tersembunyi
+
+Perang dingin tapioka berlangsung beberapa hari, ditandai dengan serangan-serangan sporadis dan peningkatan paranoia kolektif. Puncaknya terjadi saat rapat warga darurat diadakan di balai warga untuk membahas "Situasi Lengket yang Belum Pernah Terjadi Sebelumnya". Balai warga ini memiliki satu fitur penting: sebuah kipas angin langit-langit raksasa peninggalan era kolonial yang sudah bertahun-tahun rusak dan hanya berfungsi sebagai sarang laba-laba artistik.
+
+Barnaby dan Agripina datang ke rapat, tentu saja, dengan membawa 'argumen' mereka dalam bentuk pistol air tapioka yang disembunyikan di balik tas belanja ramah lingkungan (Barnaby) dan keranjang piknik (Agripina). Suasana tegang. Pak Rahmat mencoba membacakan poin pertama dari "Agenda Rapat Penanggulangan Krisis Kanji", tapi suaranya tenggelam oleh suara desingan pelan dari arah berlawanan.
+
+Sebuah tembakan peringatan (atau mungkin tidak sengaja karena gugup) dilepaskan. Lalu satu lagi. Dalam hitungan detik, balai warga berubah menjadi zona perang tapioka skala penuh. Meja terbalik, kursi beterbangan (atau setidaknya mencoba terbang sebelum tertahan oleh lapisan tapioka), dan warga yang tadinya hanya ingin mengeluhkan iuran keamanan kini berlarian panik, mencoba menghindari hujan adonan.
+
+Di tengah kekacauan itulah keajaiban (atau kutukan, tergantung sudut pandang) terjadi. Entah karena getaran pertempuran, doa putus asa dari seseorang yang sangat kegerahan, atau sekadar kebetulan kosmik yang aneh, kipas angin raksasa di langit-langit itu berderit, berputar pelan, lalu... menyala dengan kecepatan penuh!
+
+Efeknya sungguh spektakuler dan mengerikan. Semua adonan tapioka yang beterbangan di udara—milik Barnaby, milik Agripina, dan cipratan-cipratan liar lainnya—terhisap ke atas lalu disebarkan kembali ke seluruh ruangan dalam badai putih yang membutakan dan super lengket. Semua orang, tanpa kecuali, terkena dampaknya. Barnaby kaku dengan ekspresi terkejut abadi, pistolnya masih teracung. Agripina membeku dalam pose dramatis, satu tangan di pinggul, tangan lain memegang Pelumat Cucimuka. Pak Rahmat menjadi patung tapioka dengan formulir menempel di wajahnya. Bahkan Kucing Schrödinger, yang entah bagaimana bisa masuk ke balai warga, terlihat (atau mungkin tidak terlihat, sulit dipastikan) sebagian tertutup adonan.
+
+Ketika badai tapioka mereda, balai warga tampak seperti diorama museum peradaban yang tiba-tiba terkena bencana glasial versi tepung. Semua hening, kaku, dan putih.
+
+Dan di sinilah kebenaran yang sesungguhnya terungkap, bukan melalui pengakuan atau investigasi, melainkan melalui sebuah catatan kecil yang tertiup angin dari saku jaket anak Pak Rahmat yang berusia 10 tahun, Bimo, yang juga membeku di sudut ruangan. Catatan itu berbunyi: "Eksperimen: Mencampur adonan kue Ibu ke pistol air Ayah. Hasil: Sangat seru! :P PS: Jangan bilang siapa-siapa."
+
+Ternyata, pemicu awal bukanlah senggolan di arisan, bukan pula persaingan sengit Barnaby dan Agripina. Pemicunya adalah keisengan seorang anak kecil yang bosan. Semua eskalasi, perlombaan senjata, dan perang terbuka hanyalah akibat dari kesalahpahaman berantai yang dibumbui oleh ego dan obsesi. Barnaby dan Agripina hanyalah pion dalam permainan absurd yang mereka ciptakan sendiri, dipicu oleh aksi acak seorang bocah.
+
+Kipas angin itu, sang *deus ex machina* berbaling-baling, akhirnya berhenti berputar beberapa jam kemudian. Warga Bukit Kembang Sepatu Harmoni Lestari butuh waktu berhari-hari untuk membersihkan diri dan balai warga, menggunakan kombinasi air hangat, spatula, dan kesabaran tingkat dewa. Anehnya, setelah insiden itu, Barnaby menjadi sedikit lebih toleran terhadap noda kecil, dan Agripina mulai bereksperimen dengan resep kue bebas gluten. Perang Tepung Tapioka berakhir bukan dengan kemenangan, tapi dengan kelelahan kolektif dan lapisan tipis residu putih yang sulit hilang dari beberapa perabotan. Dan Bimo? Ia dihukum tidak boleh makan kue tapioka selama seminggu penuh, sebuah hukuman yang dianggapnya setimpal dengan keseruan yang didapat.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a community hall. Several middle-aged people are frozen mid-action like statues, covered head-to-toe in thick, white, drying tapioca paste. One man holds a modified water pistol, another woman holds a different, larger water pistol. A giant, old-fashioned ceiling fan overhead is spinning wildly, splattering more white paste everywhere. Papers and chairs are stuck in the paste on the floor. A cat, half-covered in paste, looks on with indifference. The overall style is comical and surreal, slightly cartoonish."

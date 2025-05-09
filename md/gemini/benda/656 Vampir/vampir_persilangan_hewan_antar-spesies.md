@@ -1,0 +1,82 @@
+# Balada Acar Bit dan Bebek Antusias
+
+Vladislav "Vladi" Pucatovski, seorang vampir yang usianya sudah mencapai angka yang membuatnya lupa apakah lebih baik menghitung dalam abad atau milenium, sedang mengalami fase kebosanan akut. Keabadian, ternyata, tidak seasyik brosur pariwisata alam baka yang pernah ia lihat (dicetak di atas papirus berkualitas meragukan). Menghisap darah? Monoton. Berubah jadi kelelawar? Terlalu banyak guano. Mengintai di malam hari? Jadwal tidurnya sudah berantakan sejak penemuan kopi instan.
+
+Maka, Vladi, dalam upaya putus asa mencari percikan gairah (kata yang ia gunakan dengan sangat ironis), memutuskan untuk menekuni hobi baru. Bukan merajut atau mengumpulkan perangko langka – terlalu mainstream. Bukan pula politik lokal – terlalu banyak rapat komite yang membosankan. Vladi memilih bidang yang sedikit lebih… niche: rekayasa genetika amatir dengan fokus pada persilangan hewan antar-spesies.
+
+Di ruang bawah tanah kastilnya yang reyot – sebuah bangunan Gotik yang tampak sangat tidak pada tempatnya, terjepit di antara pabrik pengolahan limbah beraroma kembang kol rebus dan sebuah toko serba ada 24 jam yang khusus menjual selotip aneka warna – Vladi membangun laboratorium darurat. Isinya campuran antara peralatan kimia bekas sekolah menengah, suku cadang komputer era 90-an, dan beberapa blender industri yang ia dapatkan dari penjualan likuidasi restoran smoothie yang gagal. Dan di sanalah, di tengah kekacauan kabel dan tabung reaksi bernoda misterius, mahakaryanya (atau, lebih tepatnya, mahakeanehannya) tercipta.
+
+## Kelahiran Seekor Keanehan Berkaki Selaput
+
+Proses penciptaan makhluk itu sendiri adalah sebuah epik kekacauan yang melibatkan banyak sekali telur bebek, sampel DNA platipus yang dipesan secara online dari sumber yang meragukan (dengan ongkos kirim yang keterlaluan), dan rekaman suara paus biru yang diputar dengan volume maksimal melalui speaker bekas konser rock. Vladi, dengan jas lab yang lengannya terlalu panjang dan kacamata pengaman yang berembun, mengaduk ramuan genetik dalam salah satu blender industri sambil bersenandung sumbang mengikuti irama musik polka yang menggelegar. Mengapa polka? Vladi berteori bahwa ritme yang ceria dan repetitif akan merangsang 'gen kebahagiaan' dalam subjek eksperimennya. Logika ini, seperti banyak logika Vladi lainnya, lebih didasarkan pada firasat daripada sains yang sebenarnya.
+
+Hasilnya adalah… sesuatu. Makhluk itu memiliki tubuh bulat seperti bebek, paruh lebar seperti platipus, dan mengeluarkan suara melengking aneh yang samar-samar mengingatkan pada nyanyian paus biru yang sedang masuk angin. Bulunya berwarna biru kehijauan yang memusingkan, dan matanya bulat besar penuh keingintahuan naif. Vladi menamainya Reginald, sebuah nama yang menurutnya terdengar agung sekaligus sedikit konyol, pas untuk makhluk seunik itu. Reginald, atau Beblattiru (singkatan dari Bebek-Platipus-Paus Biru, klasifikasi taksonomi yang Vladi ciptakan sendiri), ternyata adalah makhluk yang sangat ceria dan penuh kasih sayang. Terlalu ceria, mungkin.
+
+## Tetangga yang Terlalu Ingin Tahu dan Sekop Ungu Neon
+
+Kehidupan Vladi yang relatif tenang (jika 'tenang' bisa digunakan untuk menggambarkan keberadaan seorang vampir yang tinggal di sebelah pabrik limbah dan bereksperimen dengan genetika) mulai terusik oleh dua faktor. Pertama, Reginald. Kedua, Ignatius Gorengan.
+
+Ignatius Gorengan adalah tetangga sebelah Vladi (di sisi yang tidak berbatasan dengan pabrik limbah). Seorang pensiunan akuntan pajak dengan terlalu banyak waktu luang dan kecurigaan yang membara terhadap segala sesuatu yang tidak melibatkan formulir pajak berganda atau diskon pensiunan di kedai kopi lokal. Suara-suara aneh dari kastil Vladi – terutama suara kuak melengking yang mirip paus tersedak – telah menarik perhatiannya.
+
+"Saya yakin ada yang tidak beres di sana, Martha," gumam Ignatius pada kucing persia gemuknya yang bernama Pajak Tertunda. "Suara itu... tidak alami. Terlalu ceria untuk lingkungan ini."
+
+Ciri khas Ignatius adalah ia selalu membawa sekop. Bukan sekop taman biasa, melainkan sekop lipat berwarna ungu neon terang yang gagangnya dilapisi selotip bermotif bebek karet. Ketika ditanya mengapa, ia hanya akan menjawab, "Untuk berjaga-jaga," dengan nada penuh rahasia, seolah-olah ia sedang menunggu invasi alien atau wabah cacing tanah raksasa. Sekop ungu neon itu bersandar di dekat pintu depan rumahnya, siap digunakan kapan saja, berkilauan dengan cahaya yang hampir menyakitkan mata di bawah lampu teras yang redup. Vladi sering melihatnya dari jendela menara kastilnya, bertanya-tanya apakah itu semacam sinyal rahasia untuk perkumpulan tukang kebun bawah tanah atau hanya selera buruk yang ekstrem.
+
+## Krisis Antusiasme dan Resep yang Hilang
+
+Masalah sebenarnya dimulai ketika Vladi menyadari efek samping tak terduga dari keceriaan Reginald. Beblattiru itu, dalam kepolosannya, tampaknya memiliki kemampuan untuk *menyedot* antusiasme dari makhluk hidup di sekitarnya. Bukan secara fisik, tentu saja, tapi lebih seperti medan energi aneh yang membuat siapa pun di dekatnya merasa datar, bosan, dan sangat tidak termotivasi untuk melakukan apa pun selain menatap dinding dengan tatapan kosong. Sementara itu, Reginald sendiri menjadi semakin energik dan melenting-lenting seperti bola karet super yang diberi kafein.
+
+Ini menjadi masalah serius ketika efeknya mulai menyebar ke komunitas vampir lokal. Vampir, secara alami, adalah makhluk yang menghargai kesuraman, apatis, dan sedikit melankolis. Mereka memandang antusiasme sebagai sesuatu yang tidak pantas, seperti memakai kaus kaki putih dengan sandal jepit hitam di acara pemakaman. Tiba-tiba, vampir-vampir di Kota Kelabu Asap mulai menunjukkan gejala aneh: senyum tipis yang tak bisa dijelaskan, keinginan mendadak untuk bersiul, bahkan ada satu kasus dilaporkan tentang seorang vampir bangsawan tua yang mencoba melakukan gerakan *moonwalk* di lorong supermarket saat membeli plasma darah sintetis diskonan.
+
+Kepanikan melanda Komite Kesuraman dan Kelesuan Lokal, yang dipimpin oleh Morgana Menguap, seorang vampir wanita dengan gaya rambut sarang lebah yang tampaknya menentang gravitasi dan ekspresi wajah permanen seolah-olah baru saja mencium bau kaus kaki basah. Morgana, yang namanya sangat sesuai dengan kepribadiannya, mencurigai Vladi sebagai biang keladi kekacauan ini. Eksperimen-eksperimen aneh Vladi sudah lama menjadi buah bibir (atau lebih tepatnya, bisik-bisik sinis) di kalangan vampir konservatif.
+
+Di tengah krisis antusiasme ini, Vladi menghadapi masalah pribadi yang jauh lebih mendesak baginya. Reginald, dalam salah satu ledakan kegembiraannya saat bermain lempar tangkap dengan apa saja yang berkilau, secara tidak sengaja menelan kunci kecil berkarat. Bukan sembarang kunci. Itu adalah kunci satu-satunya untuk peti pusaka keluarga Pucatovski, sebuah peti kayu ek besar berukir naga bersin yang telah diwariskan turun-temurun.
+
+Isi peti itu bukanlah emas, permata, atau akta tanah kastil terkutuk. Isinya adalah sesuatu yang jauh lebih berharga di mata Vladi: resep rahasia acar bit fermentasi Nenek Buyut Helga Pucatovski. Resep legendaris yang konon rasanya bisa membuat malaikat menangis dan iblis meminta tambah. Vladi sudah berencana untuk mencoba membuatnya selama berabad-abad, tetapi selalu ada saja halangan (perang, wabah, penemuan televisi kabel). Dan sekarang, kunci satu-satunya ada di dalam sistem pencernaan seekor Beblattiru.
+
+Vladi panik. "Reginald! Keluarkan! Itu bukan camilan!" teriaknya pada makhluk biru kehijauan itu, yang hanya memiringkan kepalanya dan mengeluarkan suara kuak-paus gembira.
+
+Sementara itu, peti acar bit itu sendiri tergeletak begitu saja di sudut ruang tamu Vladi, di bawah tumpukan majalah sains usang dan di sebelah lampu lava yang isinya tampak mencurigakan. Peti itu besar, jelas terlihat, dan – inilah ironi terbesar yang luput dari perhatian Vladi dalam kepanikannya mencari kunci – engselnya sudah sangat rapuh dan gemboknya sudah lama rusak. Peti itu sebenarnya tidak terkunci sama sekali. Siapa pun bisa membukanya hanya dengan sedikit usaha. Tapi Vladi, yang otaknya sudah terprogram selama berabad-abad bahwa 'peti pusaka = kunci berharga', terlalu fokus pada kunci yang hilang untuk menyadari hal yang paling jelas. Bukti tersembunyi di tempat terbuka, menunggu untuk ditemukan oleh pikiran yang tidak terlalu sibuk mengkhawatirkan sistem pencernaan persilangan hewan antar-spesies.
+
+## Penggerebekan Tengah Malam dan Klimaks Acar
+
+Situasi memuncak pada suatu malam Selasa yang sangat suram (bahkan untuk standar Kota Kelabu Asap). Morgana Menguap, didampingi oleh dua vampir bertampang masam dari Komite Kesuraman yang tampak seperti petugas penagih utang dari neraka, memutuskan untuk melakukan inspeksi mendadak ke kastil Vladi. Mereka curiga Vladi sedang mengembangkan semacam 'senjata kebahagiaan' ilegal.
+
+Pada saat yang hampir bersamaan, Ignatius Gorengan, didorong oleh rasa ingin tahu yang tak tertahankan dan teori konspirasi yang semakin liar (ia sekarang yakin Vladi sedang membangun portal antar-dimensi menggunakan blender dan suara paus), memutuskan untuk menyelinap masuk. Tentu saja, ia membawa sekop ungu neon kesayangannya. "Untuk berjaga-jaga," gumamnya pada Pajak Tertunda sebelum menyelinap keluar.
+
+Pintu depan kastil Vladi, seperti kebanyakan hal di bangunan itu, sedikit rusak dan tidak terkunci dengan benar. Morgana dan rombongannya masuk begitu saja, diikuti oleh Ignatius yang menyelinap di belakang mereka seperti ninja berkebun yang kikuk.
+
+Mereka menemukan Vladi di ruang tamu, sedang mencoba membujuk Reginald untuk memuntahkan kunci dengan iming-iming bola disko mini. Ruangan itu sendiri merupakan pemandangan kekacauan yang megah: tabung reaksi berjejer di rak buku, diagram anatomi Beblattiru tertempel di dinding dengan selotip warna-warni, dan peti acar bit yang terlupakan di sudut ruangan.
+
+"Pucatovski!" desis Morgana, suaranya sedingin angin malam di kuburan. "Kami tahu apa yang kau lakukan! Hentikan penyebaran antusiasme terkutuk ini!"
+
+Sebelum Vladi bisa menjelaskan (atau mengarang alasan yang masuk akal), Reginald, yang merasa sedikit terancam oleh para pendatang baru yang tampak masam, secara naluriah mengaktifkan 'kemampuan'-nya pada volume maksimal. Gelombang anti-antusiasme menyapu ruangan, mengenai semua orang kecuali Reginald sendiri.
+
+Hasilnya sungguh spektakuler dan sangat tidak terduga. Alih-alih menjadi lebih apatis, tampaknya ada semacam korsleting energi emosional. Para vampir Komite Kesuraman, yang tingkat kesuramannya sudah mendekati nol absolut, tiba-tiba merasakan ledakan emosi positif yang terpendam selama berabad-abad. Salah satu vampir penagih utang mulai menari limbo dengan antusias di bawah lengkungan pintu. Yang lain mulai tertawa terbahak-bahak tanpa alasan yang jelas. Morgana Menguap sendiri tiba-tiba merasakan dorongan kuat untuk menyanyikan lagu-lagu rakyat Bavaria dengan nada tinggi.
+
+Ignatius Gorengan juga terkena dampaknya. Kecurigaannya yang membara berubah menjadi antusiasme murni terhadap teori konspirasinya. "Saya tahu! Portal antar-dimensi! Mereka datang untuk acar kita!" serunya dengan gembira, mengacungkan sekop ungu neonnya.
+
+Di tengah kekacauan itu, Vladi, yang entah bagaimana kebal terhadap efek langsung (mungkin karena terlalu stres memikirkan resep acar bit), tiba-tiba melihat peti pusaka di sudut ruangan. Dan untuk pertama kalinya, ia benar-benar *melihatnya*. Engselnya yang longgar. Gemboknya yang rusak. Kesadaran itu menghantamnya seperti sambaran petir (sesuatu yang pernah ia alami secara harfiah pada tahun 1782 – cerita lain untuk lain waktu).
+
+"Peti itu..." gumamnya. Ia berjalan mendekat, mengabaikan vampir yang menari limbo dan tetangganya yang mengoceh tentang alien pencinta acar. Dengan sedikit tarikan, tutup peti terbuka dengan derit pelan. Di dalamnya, tergeletak dengan aman di atas lapisan beludru usang, adalah sebuah gulungan perkamen tua yang menguning: Resep Acar Bit Fermentasi Nenek Buyut Helga Pucatovski.
+
+## Sekop Ungu dan Masa Depan Merajut
+
+Tepat ketika Vladi hendak mengeluarkan seruan kemenangan (atau setidaknya helaan napas lega yang sangat dalam), Reginald, mungkin karena kelebihan energi atau hanya karena sifat Beblattiru-nya, mengeluarkan suara kuak-paus yang sangat keras. Kali ini, efeknya terbalik. Alih-alih menyedot antusiasme, ia tampaknya *mengembalikan* semua energi emosional yang telah diserapnya, tetapi dengan cara yang tercampur aduk dan sedikit salah sasaran.
+
+Gelombang energi kedua menyapu ruangan. Para vampir berhenti menari limbo dan tertawa, tetapi emosi baru mereka tidak kembali normal. Morgana Menguap kini memiliki obsesi mendalam terhadap musik polka dan mulai bergumam tentang akordeon. Salah satu vampir penagih utang mengembangkan minat mendadak pada filateli (mengumpulkan perangko). Yang lain memutuskan ia ingin membuka toko bunga khusus mawar hitam.
+
+Ignatius Gorengan berhenti mengoceh tentang alien dan portal. Sebaliknya, matanya terpaku pada sekop ungu neon di tangannya. "Merajut..." bisiknya dengan penuh kekaguman. "Aku harus merajut pelindung untuk sekop ini. Dari benang kasmir. Warna pelangi."
+
+Vladi, yang memegang resep acar bit di tangannya, merasa pusing. Tapi setidaknya ia punya resepnya. Ia bergegas ke dapur daruratnya di ruang bawah tanah, siap untuk akhirnya mencicipi kelezatan legendaris itu. Namun, ada satu masalah terakhir. Toples kaca raksasa tempat ia menyimpan bit terbaiknya (dipesan khusus dari petani organik di lereng Gunung Berapi Tidur) ternyata tertutup sangat rapat. Tutup logamnya berkarat dan macet total setelah berdiam di ruang bawah tanah yang lembap selama beberapa dekade. Vladi mencoba membukanya dengan segala cara: mantra pembuka kuno, tang industri, bahkan mencoba menggigitnya dengan taringnya (yang hanya mengakibatkan rasa sakit gigi yang menyiksa).
+
+Putus asa, ia kembali ke ruang tamu, di mana Ignatius sedang mengagumi sekop ungu neonnya dengan tatapan penuh inspirasi merajut. Dan saat itulah Vladi menyadarinya. Sekop itu. Sekop ungu neon yang konyol itu. Dengan ujungnya yang datar dan gagangnya yang kokoh. Itu adalah satu-satunya alat di seluruh kastil (dan mungkin di seluruh kota) yang memiliki bentuk dan kekuatan yang tepat untuk membuka toples acar bit raksasa yang membandel itu. Detail kecil yang ia abaikan selama ini, sekop tetangganya yang aneh, kini menjadi kunci terakhir menuju kebahagiaan kuliner.
+
+"Ignatius," kata Vladi hati-hati, mendekati pensiunan akuntan pajak yang kini terobsesi merajut itu. "Bisakah... bisakah aku meminjam sekopmu sebentar?"
+
+Ignatius menatap Vladi, lalu ke sekopnya, lalu kembali ke Vladi. Senyum lebar penuh antusiasme (yang salah tempat) merekah di wajahnya. "Tentu saja, tetangga! Tapi hati-hati, ya? Aku baru saja memikirkan pola rajutan yang sempurna untuknya!"
+
+Maka, cerita berakhir dengan pemandangan yang sungguh absurd: seorang vampir kuno dan seorang pensiunan akuntan pajak yang baru menemukan gairah merajut, bekerja sama dengan canggung untuk membuka toples acar bit raksasa menggunakan sekop ungu neon terang. Sementara itu, Reginald, sang Beblattiru biru kehijauan, melompat-lompat riang di sekitar mereka, mengejar pantulan cahaya menyilaukan yang dipancarkan oleh sekop itu, mengeluarkan suara kuak-paus bahagianya ke dalam malam Kota Kelabu Asap yang kini sedikit kurang suram, dan jauh lebih aneh.
+
+---
+**Illustration:** "An ancient, weary-looking vampire (Vladislav) and a bewildered-looking human pensioner (Ignatius) awkwardly using a bright neon purple folding shovel to pry open a giant, rusty jar of pickled beets inside a gloomy, cluttered gothic castle room. In the foreground, a bizarre blue-green creature that's a mix of a duck, platypus, and whale (Reginald) is joyfully leaping and trying to catch the neon light reflections from the shovel. In the background, other vampires are engaging in strange activities: one awkwardly attempts the limbo under a doorway arch, another stares intently at a postage stamp, and a stern-looking female vampire with a beehive hairdo (Morgana) absentmindedly taps her foot to an imaginary polka rhythm. The overall mood is chaotic, dimly lit, yet humorously absurd. Style: Whimsical, slightly cartoonish, reminiscent of Terry Gilliam's animations."

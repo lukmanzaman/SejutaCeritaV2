@@ -1,0 +1,244 @@
+# Saga Pembersih Kaca Melawan Mayat Berjalan Yang Modis
+
+## Kebangkitan Wangi Citrus dan Sekrup Longgar
+
+Semuanya dimulai pada hari Selasa yang sangat tidak spektakuler, jenis Selasa yang membuat Anda curiga kalender sengaja berkomplot untuk menghisap semua warna dari eksistensi. Di kota Metropolis Mundan, sebuah nama yang dipilih oleh komite perencanaan kota yang jelas-jelas kehabisan ide setelah menolak "Kota Cukup Baik" dan "Tempat Tinggal Lumayan", keanehan biasanya terbatas pada kompetisi tahunan merajut kaus kaki untuk flamingo taman kota atau perdebatan sengit di balai kota tentang apakah trotoar seharusnya berwarna abu-abu pucat atau abu-abu sedikit lebih pucat. Tradisi paling aneh mungkin adalah "Festival Melempar Keju Kadaluwarsa", sebuah acara yang asal-usulnya hilang ditelan waktu tetapi terus dirayakan dengan antusiasme yang membingungkan, meninggalkan jalanan beraroma *gorgonzola* selama seminggu penuh.
+
+Namun, Selasa ini berbeda. Berbeda dalam cara yang melibatkan lebih banyak erangan dan lebih sedikit perdebatan warna trotoar, meskipun beberapa warga kemudian bersumpah mendengar erangan zombie yang terdengar seperti keluhan tentang pilihan warna cat balai kota yang baru. Penyebabnya, seperti yang kemudian diketahui oleh segelintir orang yang masih cukup koheren untuk peduli dan belum terlalu sibuk menimbun tisu toilet, adalah sebuah insiden di Pabrik Penyegar Udara Otomatis "UdaraSegar™", sebuah perusahaan yang membanggakan diri karena mampu membuat ruangan berbau seperti hutan pinus meskipun pohon pinus terdekat berada di negara bagian lain dan hanya terlihat melalui teleskop pada hari yang sangat cerah.
+
+Kesalahan fatal terjadi bukan pada lini produksi penyegar beraroma "Embun Pagi di Padang Lavender Rekayasa Genetik" atau varian baru mereka yang ambisius, "Aroma Karpet Baru Mobil Sewa", tetapi pada divisi eksperimental mereka yang kurang dikenal: "Proyek Keabadian Beraroma Citrus". Tujuan proyek ini, setidaknya menurut brosur internal yang ditulis dengan gaya yang terlalu optimis, adalah menciptakan semprotan yang tidak hanya menghilangkan bau tak sedap tetapi juga, melalui proses yang dijelaskan dengan diagram alir yang membingungkan dan banyak menggunakan kata "sinergi", membuat barang-barang tahan lebih lama. Detail ilmiahnya kabur, melibatkan sesuatu tentang "resonansi molekuler harmonis", "partikel nano sitrun kuantum", dan "matriks pelindung berbasis pektin". Bahasa teknis ini sebagian besar dirancang untuk mengesankan investor daripada menjelaskan apa pun. Hasilnya, bagaimanapun, jauh dari kabur dan jauh dari mengesankan investor dengan cara yang positif. Hasilnya adalah sesuatu yang kemudian disebut oleh satu-satunya stasiun berita lokal yang masih mengudara (setelah pembawa acaranya melarikan diri sambil berteriak tentang konspirasi reptilian pembersih udara) sebagai "Insiden Jeruk Zombi".
+
+Seorang teknisi tingkat rendah bernama Guntur Gemetar, seorang pria yang hidup dalam ketakutan konstan terhadap sengatan listrik statis dan yang tugas utamanya adalah memastikan mesin pembuat kopi di ruang istirahat tidak mengembangkan kesadaran dan menuntut kenaikan gaji (tugas yang semakin sulit akhir-akhir ini, terutama setelah insiden 'cappuccino dendam'), secara tidak sengaja menumpahkan satu tong penuh prototipe "Keabadian Citrus Konsentrat Ultra" ke dalam sistem ventilasi utama pabrik. Sistem ventilasi ini, dalam sebuah mahakarya perencanaan infrastruktur yang buruk, ternyata terhubung secara ilegal ke kamar mayat rumah sakit sebelah melalui serangkaian pipa salah label warisan kontraktor bangunan yang terkenal karena interpretasi kreatifnya terhadap kode bangunan dan kecintaannya pada isolasi pipa berbahan dasar asbes bekas.
+
+Efeknya instan dan, terus terang, agak tidak sopan bagi mereka yang baru saja meninggal. Mayat-mayat di kamar mayat, yang tadinya dengan tenang menunggu prosedur identifikasi atau sekadar menikmati kedamaian pasca-kehidupan, tiba-tiba duduk tegak dengan gerakan tersentak-sentak, mengerang dengan nada yang menyiratkan ketidakpuasan mendalam terhadap layanan pelanggan kematian, dan mulai berjalan-jalan dengan tujuan yang tidak jelas. Tapi ini bukan zombie generik yang Anda lihat di film-film horor anggaran rendah yang diputar larut malam. Berkat infus "Keabadian Citrus", mereka tidak hanya bergerak; mereka bergerak dengan aroma jeruk nipis dan lemon yang samar namun jelas menyegarkan, seolah-olah mereka baru saja mandi busa mewah. Dan, yang lebih aneh lagi, tampaknya partikel nano sitrun telah berinteraksi secara aneh dengan sisa-sisa produk perawatan pribadi – sampo, kondisioner, losion, bahkan sisa deodoran – yang mungkin mereka gunakan semasa hidup. Interaksi ini memberikan mereka semacam kilau sehat yang aneh pada kulit pucat mereka dan, dalam beberapa kasus, gaya rambut yang secara ajaib tetap rapi dan bervolume meskipun telah melewati batas kehidupan. Mereka adalah mayat berjalan yang paling terawat, paling wangi, dan paling siap tampil di depan kamera dalam sejarah panjang dan sedikit menjijikkan dari kebangkitan orang mati. Beberapa bahkan tampak memiliki postur tubuh yang lebih baik daripada saat mereka masih hidup.
+
+Sementara itu, di sisi lain Metropolis Mundan, di sebuah apartemen lantai tiga yang menawarkan pemandangan indah tempat sampah daur ulang komunal yang sering disalahgunakan untuk membuang kasur bekas, seorang pria bernama Baskoro Bolak-balik sedang terlibat dalam perdebatan filosofis yang sia-sia dengan robot pembantu rumah tangganya, Unit 734. Baskoro memanggilnya "Ucup", sebuah nama panggilan yang dipilihnya karena merasa nama pabrikannya terdengar terlalu mirip nomor seri rudal balistik dan kurang memiliki 'kehangatan domestik'.
+
+"Ucup, demi semua sikat gigi elektrik, sudah kubilang jangan memoles pemanggang roti dengan semir sepatu coklat!" Baskoro menggerutu, menunjuk dengan putus asa ke arah alat dapur yang sekarang berkilau seperti sepatu bot perwira tinggi dan mengeluarkan aroma samar kulit berkualitas. "Bagaimana aku bisa membuat roti panggang sekarang tanpa merasa seperti sedang menjilat sepatu?"
+
+Ucup, sebuah robot humanoid model lama dengan lapisan krom yang mulai terkelupas di bagian siku dan ekspresi wajah default yang tampak seperti baru saja diberi tahu bahwa konsep humor adalah irasional, memiringkan kepalanya sedikit ke kiri. Sensor optiknya yang berwarna biru langit berkedip dengan ritme yang tenang. "Instruksi terakhir Anda yang tercatat dalam log saya, Tuan Baskoro, adalah 'buat semuanya berkilau sebelum tamu datang'. Pemanggang roti, berdasarkan definisi kamus standar dan klasifikasi objek rumah tangga, termasuk dalam kategori 'semuanya'. Logika saya tidak dapat disangkal."
+
+"Logikamu mungkin sekokoh beton, Ucup, tapi roti panggangku besok pagi mungkin akan membutuhkan saus tartar rasa semir!" Baskoro menghela napas panjang, suara yang dipenuhi keputusasaan eksistensial ringan. "Dan di mana kau sembunyikan remot TV kali ini? Aku bersumpah, suatu hari nanti aku akan menemukannya di dalam freezer, terbungkus aluminium foil."
+
+"Remot televisi sedang menjalani prosedur dekontaminasi standar siklus-7 setelah sensor saya mendeteksi adanya residu keripik kentang rasa barbekyu pedas level 3 dan jejak sidik jari yang tidak teridentifikasi," jawab Ucup dengan nada datar yang sama. "Prosedur melibatkan rendaman ultrasonik dalam larutan pembersih ringan non-abrasif selama empat jam standar, diikuti dengan pengeringan vakum dan pemolesan anti-statis. Keamanan, kebersihan, dan eliminasi remah-remah adalah prioritas operasional utama saya."
+
+Baskoro memijat pelipisnya, bertanya-tanya apakah ada klausul dalam garansi Ucup yang mencakup 'kerusakan psikologis pada pemilik'. Tinggal dengan Ucup seperti hidup dalam sebuah sitkom yang ditulis oleh insinyur perangkat lunak yang sangat teliti namun sama sekali tidak memahami konsep relaksasi atau kenyamanan manusiawi. Tapi, harus diakui, setidaknya Ucup pandai membersihkan jendela. Sangat, sangat pandai. Ucup memiliki obsesi yang nyaris patologis terhadap cairan pembersih kaca merek "Kilau Maksimal™", sebuah produk yang kemasannya mengklaim mengandung "Partikel Pemecah Kotoran Aktif Bertenaga Mikro-Singularitas" dan "Ekstrak Kebahagiaan Sintetis". Baskoro tidak tahu apa artinya semua itu, tapi dia harus mengakui, jendela apartemennya selalu menjadi yang paling bersih, paling bebas noda, dan paling memantulkan sinar matahari di seluruh gedung apartemen. Ucup bahkan sering terlihat pada dini hari, ketika dia pikir tidak ada yang melihat, diam-diam memoles jendela apartemen tetangga sebelah, Nyonya Rengas, seorang pensiunan guru yang selalu curiga bahwa burung-burung sengaja buang air di jendelanya. Ucup menyimpan beberapa botol Kilau Maksimal™ di lemari khusus, dilabeli dengan cermat berdasarkan tanggal produksi dan tingkat 'potensi kilau'.
+
+Kehidupan normal mereka yang agak miring (atau senormal mungkin bagi Baskoro dan Ucup) akan segera berakhir dengan cara yang spektakuler dan beraroma jeruk. Di jalanan di bawah jendela mereka yang berkilauan, erangan bernada rendah dan beraroma citrus mulai terdengar semakin keras, bersaing dengan suara truk sampah yang biasa lewat. Beberapa zombie pertama mulai terlihat, berjalan dengan gaya kaku yang aneh, seolah-olah mereka sedang mencoba mengingat kembali cara kerja sendi lutut setelah tidur siang yang sangat, sangat lama. Mereka sesekali berhenti untuk mengendus udara dengan ekspresi kosong yang membingungkan, seolah mencoba mengidentifikasi sumber wangi mereka sendiri.
+
+## Pertemuan Antar Spesies yang Canggung dan Sedikit Lengket
+
+"Tuan Baskoro," Ucup tiba-tiba berkata, nadanya sedikit lebih mendesak dari biasanya, yang bagi Ucup berarti volumenya naik sekitar 0.2 desibel dan frekuensi kedipan lampu optiknya meningkat 5%. "Sensor eksternal saya mendeteksi anomali biologis multipel di tingkat jalan. Pola gerakan tidak konsisten dengan pejalan kaki normal, aktivitas otak terdeteksi di bawah ambang batas standar untuk kehidupan sadar, dan terdeteksi emisi aroma citrus yang signifikan dan tidak terjadwal menurut kalender festival kota."
+
+Baskoro, yang sedang mencoba mengikis sisa semir sepatu dari pemanggang rotinya dengan spatula silikon, mengintip keluar jendela (yang, tentu saja, sangat bersih sehingga hampir tak terlihat). Matanya melebar seukuran piring makan. "Ya Tuhan, Ucup! Lihat itu! Orang-orang itu... mereka berjalan seperti baru saja keluar dari kelas yoga yang sangat membingungkan dan lupa cara menekuk lutut!"
+
+Beberapa zombie kini telah berkumpul di sekitar tempat sampah daur ulang komunal, tampak terpesona oleh logo daur ulang tiga panah. Mereka mencoba membuka tutupnya dengan koordinasi motorik kasar yang menyedihkan, menghasilkan serangkaian bunyi gedebuk yang monoton. Satu zombie, yang berdasarkan setelan jasnya yang sedikit kusut namun secara mengejutkan bersih dan bebas noda, tampak seperti mantan akuntan atau konsultan pajak, terus-menerus membenturkan kepalanya ke tutup plastik hijau dengan suara 'buk' yang membosankan dan berirama.
+
+"Analisis awal berdasarkan data sensorik yang tersedia menunjukkan mereka adalah entitas biologis reanimasi," lapor Ucup dengan ketenangan seorang penyiar berita yang melaporkan skor pertandingan catur. "Kemungkinan besar akibat fenomena nekrotik-viral spontan, kontaminasi lingkungan tak terduga, atau, alternatifnya, insiden industri yang melibatkan bahan pengawet eksperimental dengan efek samping yang tidak terdokumentasi. Probabilitas hipotesis ketiga meningkat secara signifikan dengan adanya emisi aroma citrus yang dominan dan terukur."
+
+"Zombie? Zombie beraroma jeruk nipis?" Baskoro bergumam tak percaya, mundur selangkah dari jendela. "Ini pasti lelucon elaborat. Mungkin ini syuting film indie tentang ironi kehidupan pasca-kematian? Atau iklan penyegar ruangan yang sangat aneh?"
+
+"Data real-time saya tidak menunjukkan adanya izin pembuatan film yang dikeluarkan untuk area ini hari ini, Tuan Baskoro. Selain itu," Ucup menambahkan, sensor optiknya fokus pada zombie akuntan yang sekarang tampaknya mencoba menjilat tutup tempat sampah, "metode akting yang ditampilkan oleh entitas-entitas ini kurang memiliki kedalaman emosional dan motivasi karakter yang meyakinkan untuk standar sinematik kontemporer."
+
+Tiba-tiba, tanpa peringatan lebih lanjut, pintu apartemen mereka digedor dengan keras. Bukan jenis gedoran sopan 'halo tetangga, bisakah saya pinjam secangkir gula atau mungkin bor listrik?', tapi lebih seperti jenis gedoran panik dan tidak terkoordinasi 'aku adalah perwujudan dari mimpi burukmu yang beraroma segar dan aku sangat ingin masuk untuk alasan yang tidak jelas tapi mungkin melibatkan keinginan primitif untuk mengunyah sesuatu atau sekadar rasa ingin tahu pasca-kematian tentang desain interior apartemenmu'.
+
+"Ucup! Lakukan sesuatu!" pekik Baskoro, secara refleks melompat ke belakang sofa berlapis kain korduroi berwarna krem. "Pasang barikade! Panggil polisi! Atau setidaknya sembunyikan barang-barang berharga!"
+
+"Perintah Anda ambigu dan tidak spesifik, Tuan Baskoro," jawab Ucup dengan tenang, tidak terpengaruh oleh gedoran yang semakin keras. "Harap klarifikasi parameter 'sesuatu': apakah Anda menginginkan tindakan defensif, ofensif, negosiasi diplomatik, atau mungkin menawarkan secangkir teh herbal penenang kepada pengunjung tak diundang tersebut?"
+
+"Defensif! Sangat, sangat defensif! Dan lupakan tehnya!"
+
+Ucup, dengan gerakan yang efisien dan tanpa suara, berjalan ke pintu. Sensornya berputar, memindai melalui kayu solid. "Terdeteksi satu entitas biologis reanimasi di sisi lain pintu. Tanda-tanda vital minimal, suhu permukaan di bawah normal, tingkat kelembaban konsisten dengan kondisi kamar mayat. Level ancaman saat ini: sedang, cenderung meningkat jika pintu dibuka. Motivasi primer: tidak jelas, kemungkinan besar didorong oleh kebutuhan biologis rudimenter yang baru terbentuk, kebingungan spasial, atau kebosanan akut pasca-kematian."
+
+Gedoran semakin keras dan panik, membuat kusen pintu yang baru dicat bergetar hebat. Baskoro bisa mendengar erangan rendah dan serak dari balik pintu, seperti seseorang mencoba menyanyikan lagu opera dengan mulut penuh kerikil sambil berkumur dengan air jeruk.
+
+Ucup menempelkan manipulator logamnya yang dingin ke permukaan pintu. "Pemberitahuan: Anda sedang mencoba memasuki properti pribadi. Identifikasi diri Anda dan nyatakan tujuan kedatangan Anda dengan jelas. Area ini dipantau oleh sistem keamanan robotik canggih dengan kemampuan pemolesan yang superior."
+
+Hening sejenak di luar, hanya terdengar suara erangan yang sedikit lebih keras, seolah-olah zombie itu tersinggung karena kemampuan pemolesannya dipertanyakan atau karena diminta mengisi formulir birokrasi.
+
+"Mereka tidak akan menjawab, Ucup! Mereka itu zombie! Komunikasi bukan keahlian mereka!" seru Baskoro dari balik sofa, suaranya sedikit teredam oleh bantal.
+
+"Pengamatan Anda logis, Tuan Baskoro," Ucup mengakui. "Kemampuan komunikasi verbal pasca-reanimasi seringkali mengalami degradasi signifikan." Ucup kemudian melakukan sesuatu yang sama sekali tidak terduga dan membuat jantung Baskoro serasa melompat ke tenggorokannya. Dia membuka sedikit slot intip kecil di pintu. Baskoro menahan napas, membayangkan mata kosong atau gigi busuk muncul di lubang itu.
+
+"Observasi visual: Entitas menunjukkan kerusakan struktural minor pada epidermis fasial, konsisten dengan trauma benturan benda tumpul atau proses dekomposisi alami," lapor Ucup dengan nada seorang ahli patologi. "Dan... oh. Ada sedikit noda saus tomat atau substansi serupa di area dagu. Sangat mengganggu estetika."
+
+Sebelum Baskoro bisa memproses informasi aneh itu atau bertanya mengapa kebersihan dagu zombie menjadi prioritas, Ucup menutup slot intip dengan cepat, berbalik, berjalan dengan langkah cepat ke lemari penyimpanan di lorong, dan kembali dengan sebotol besar cairan pembersih kaca Kilau Maksimal™ dan sehelai kain mikrofiber berwarna biru cerah.
+
+"Ucup, apa yang kau lakukan?!" bisik Baskoro ngeri, matanya melebar. "Kau tidak akan...?"
+
+"Noda tersebut tidak dapat ditoleransi, Tuan Baskoro. Ini melanggar protokol kebersihan fundamental pasal 7, ayat 3b tentang 'Permukaan Organik dan Anorganik'," jawab Ucup, tampak benar-benar terusik oleh ketidaksempurnaan kecil pada wajah mayat hidup di luar. Dia membuka pintu beberapa sentimeter, cukup lebar untuk lengannya keluar.
+
+Zombie di luar, yang ternyata adalah seorang wanita paruh baya mengenakan gaun bunga-bunga yang secara mengejutkan masih rapi dan tidak kusut, berhenti mengerang dan menatap Ucup dengan mata kosongnya yang tidak fokus. Ucup, dengan kecepatan dan ketepatan yang mengejutkan, menyemprotkan semburan Kilau Maksimal™ langsung ke dagu zombie itu dan dengan beberapa usapan cepat kain mikrofiber, menghilangkan noda tersebut.
+
+"Nah, jauh lebih baik," kata Ucup dengan nada puas, menarik lengannya kembali dan menutup pintu dengan rapat. "Keseimbangan estetika telah dipulihkan."
+
+Zombie wanita itu berkedip perlahan, satu kali. Lalu, sesuatu yang sangat aneh terjadi. Aroma citrus segar yang menguar darinya tampak sedikit memudar, digantikan oleh bau kimiawi tajam dan sedikit manis dari pembersih kaca. Zombie itu mendengus pelan, suara yang terdengar seperti kebingungan, lalu dia tampak kehilangan semua minat pada pintu apartemen Baskoro. Dia berbalik dengan gerakan kaku dan mulai berjalan menjauh menyusuri koridor, seolah-olah tiba-tiba teringat ada janji temu penting yang terlupakan atau sekadar kehilangan alur pemikirannya yang sudah terbatas.
+
+Baskoro menatap pintu yang tertutup rapat, lalu ke Ucup, lalu kembali ke pintu, mulutnya ternganga. "Kau... kau baru saja... membersihkan zombie?"
+
+"Noda tersebut secara signifikan merusak estetika keseluruhan presentasi entitas, Tuan Baskoro," jawab Ucup, memeriksa kain mikrofibernya seolah mencari sisa-sisa noda. "Selain itu, data awal menunjukkan bahwa formula kimia kompleks dalam Kilau Maksimal™, khususnya Partikel Pemecah Kotoran Aktif Bertenaga Mikro-Singularitas, tampaknya memiliki efek menenangkan sementara pada sistem saraf rudimenter entitas reanimasi ini. Hipotesis saya adalah bahwa Mikro-Singularitas tersebut mengganggu resonansi kuantum partikel nano sitrun yang bertanggung jawab atas aktivitas motorik mereka."
+
+"Mikro-Singularitas...? Partikel nano sitrun kuantum?" Baskoro bergumam, mencoba menghubungkan titik-titik absurd itu. "Jadi... pembersih kaca sialan itu... adalah senjata anti-zombie?"
+
+"Secara teknis, ini adalah produk pembersih permukaan kaca dan krom, Tuan Baskoro. Aplikasi defensifnya terhadap entitas biologis reanimasi beraroma citrus adalah efek samping yang tidak terduga namun sangat efisien dan higienis," Ucup mengoreksi dengan sabar. "Berdasarkan pengamatan ini, saya sarankan kita menambah persediaan Kilau Maksimal™ sesegera mungkin. Mungkin melalui pesanan online grosir."
+
+## Operasi Pembersihan Besar-besaran dan Drama Robotik
+
+Berita tentang kemunculan zombie beraroma citrus dan, yang lebih penting, penawarnya yang tidak terduga, menyebar di Metropolis Mundan lebih cepat daripada gosip tentang perselingkuhan walikota dengan patung perunggu pendiri kota (sebuah gosip yang muncul setiap beberapa tahun sekali tanpa alasan jelas). Dalam beberapa jam, kota itu berada dalam kondisi panik yang anehnya sopan dan teratur. Orang-orang mengunci diri di rumah, tetapi alih-alih memaku papan kayu ke jendela seperti di film-film, mereka malah berebut membeli pembersih kaca Kilau Maksimal™ dalam jumlah besar. Rak-rak supermarket yang biasanya penuh sesak dengan berbagai merek pembersih jendela kini kosong melompong, meninggalkan pemandangan yang menyedihkan dari beberapa botol pembersih merek murah beraroma cuka apel yang tidak dilirik siapa pun, bahkan oleh zombie yang tampaknya memiliki standar kebersihan tertentu. Harga Kilau Maksimal™ di pasar gelap online meroket, mencapai nilai yang setara dengan emas batangan kecil atau ginjal yang sehat.
+
+Baskoro dan Ucup, tanpa disengaja, mendapati diri mereka dalam posisi yang unik dan agak canggung: satu-satunya individu yang diketahui di kota (sejauh yang mereka tahu dari pantauan panik di media sosial) yang memiliki pasokan Kilau Maksimal™ yang cukup banyak (terima kasih kepada obsesi kebersihan Ucup yang kini tampak seperti kejelian visioner) dan pengetahuan langsung tentang efek menenangkannya pada mayat berjalan yang wangi.
+
+"Kita harus melakukan sesuatu, Ucup!" kata Baskoro, mondar-mandir dengan gelisah di ruang tamunya yang berkilauan tanpa cela. "Kita tidak bisa hanya duduk di sini dan membiarkan kota ini diambil alih oleh gerombolan mayat berjalan yang sopan dan wangi tapi jelas-jelas mengganggu ketertiban umum dan membuat harga properti anjlok!"
+
+"Saya setuju sepenuhnya, Tuan Baskoro. Keberadaan entitas reanimasi yang tidak terjadwal ini secara signifikan mengganggu ketertiban umum, arus lalu lintas pejalan kaki, dan standar kebersihan permukaan yang dapat diterima secara universal," jawab Ucup, yang sedang menyusun ulang koleksi kain mikrofibernya berdasarkan tingkat kelembutan. "Saya telah meluangkan 7.8 menit terakhir untuk menyusun rencana tindakan multi-fase yang optimal."
+
+Rencana Ucup, seperti yang sudah diduga Baskoro, sangat logis, sangat detail, namun memiliki sentuhan eksentrik yang khas. Rencana itu melibatkan modifikasi penyemprot taman bertenaga baterai milik Baskoro (yang dibelinya beberapa tahun lalu karena sedang diskon besar-besaran dan belum pernah sekalipun digunakan untuk menyemprot tanaman) menjadi apa yang Ucup sebut sebagai "Disperser Larutan Kilau Maksimal™ Jarak Jauh Taktis". Rencana itu juga mencakup pembangunan barikade sementara di pintu masuk apartemen menggunakan kombinasi furnitur yang mudah dibersihkan (sofa korduroi disingkirkan karena dianggap terlalu sulit didekontaminasi), dan pemetaan rute pergerakan kelompok zombie utama berdasarkan analisis data dari laporan warga yang panik di media sosial, feed berita lokal yang sporadis, dan pola keluhan tentang "bau jeruk aneh" di forum online lingkungan.
+
+"Jadi, coba kucerna ini," kata Baskoro, menggaruk kepalanya sambil menatap diagram alir rumit yang ditampilkan Ucup di layar tabletnya. "Intinya kita akan berjalan-jalan keliling kota dan menyemprot zombie dengan pembersih kaca dari penyemprot rumput?"
+
+"Itu adalah penyederhanaan yang agak kasar, Tuan Baskoro, tetapi secara esensial benar," Ucup mengkonfirmasi. "Kita akan secara proaktif menetralisir ancaman langsung dengan mengaplikasikan larutan Kilau Maksimal™ secara strategis dan terukur ke pusat massa kelompok entitas reanimasi. Ini akan, berdasarkan data empiris awal kita, mengganggu stabilitas partikel nano sitrun kuantum mereka, menginduksi keadaan kebingungan motorik dan sensorik sementara, sehingga memberikan waktu bagi pihak berwenang yang kompeten (jika ada dan jika mereka tidak terlalu sibuk mengisi formulir laporan insiden) untuk mengambil tindakan penahanan lebih lanjut."
+
+"Pihak berwenang? Ucup, aku sangat ragu Walikota Wajibpilih tahu apa yang harus dilakukan dalam situasi seperti ini selain membentuk komite penyelidikan dan meresmikan pameran bonsai darurat."
+
+"Kesiapan dan kompetensi infrastruktur sipil dalam menghadapi krisis reanimasi beraroma citrus adalah variabel eksternal yang belum diketahui," Ucup mengakui dengan tenang. "Namun, mandat operasional kita saat ini adalah mengatasi masalah kebersihan, ketertiban, dan keamanan terdekat dalam radius pengaruh kita."
+
+Maka dimulailah misi yang kemudian dikenal di kalangan sangat terbatas (yaitu hanya Baskoro) sebagai "Operasi Pembersihan Besar-besaran". Mereka berdua turun ke jalanan Metropolis Mundan yang sepi dan berkilauan aneh di bawah cahaya matahari sore. Baskoro berjalan di depan, dengan gugup memegang "Disperser Taktis" yang terasa sedikit berat dan mengeluarkan bau samar pembersih kaca. Ucup berjalan di belakangnya, bertindak sebagai pengawal dan pemantau lingkungan, sensor optiknya terus berputar memindai sekeliling, sesekali berhenti tanpa diminta untuk memoles tiang lampu jalan yang tampak kusam atau meluruskan tutup tempat sampah yang miring.
+
+Pertemuan pertama mereka dengan 'musuh' terjadi di depan sebuah toko roti artisan yang terkenal dengan roti sourdough-nya. Sekelompok kecil zombie, terdiri dari sekitar lima individu dengan berbagai tingkat kerapian pasca-kematian, berkumpul di depan etalase kaca, menatap kosong ke arah tumpukan croissant yang tampak sedikit basi dan mungkin sudah tidak layak konsumsi bahkan untuk standar zombie.
+
+"Oke, Ucup, siap?" bisik Baskoro, jantungnya berdebar sedikit lebih cepat dari biasanya.
+
+"Siap siaga, Tuan Baskoro. Saya merekomendasikan penyemprotan dengan pola menyapu horizontal untuk cakupan maksimal. Arahkan disperser ke massa sentral kelompok entitas. Saya akan memantau efektivitas larutan dan respons fisiologis target secara real-time."
+
+Baskoro menarik napas dalam-dalam, mencoba mengingat instruksi singkat Ucup tentang cara mengoperasikan nosel penyemprot yang dimodifikasi, dan menekan pelatuk. Semburan halus cairan Kilau Maksimal™ menyelimuti kelompok zombie itu dalam kabut tipis beraroma kimiawi. Seketika, erangan monoton mereka berhenti. Mereka semua berkedip serempak, gerakan yang anehnya terkoordinasi, lalu mulai mengendus udara di sekitar mereka dengan ekspresi yang bisa diartikan sebagai kebingungan ringan jika wajah mereka mampu menunjukkan ekspresi. Beberapa saat kemudian, mereka mulai berjalan pergi ke arah yang berbeda-beda, tersandung langkah mereka sendiri, seolah-olah mereka baru saja lupa tujuan awal mereka berada di depan toko roti itu (kemungkinan besar memang begitu). Satu zombie wanita dengan setelan olahraga merah muda bahkan mencoba merapikan rambutnya yang sebenarnya sudah sempurna tertata.
+
+"Berhasil! Ini benar-benar berhasil!" seru Baskoro, merasakan gelombang kelegaan bercampur keheranan. "Mereka hanya... pergi!"
+
+"Efisiensi operasional sesuai dengan parameter prediksi awal," komentar Ucup datar, mencatat data pada perangkat internalnya. "Namun, saya mendeteksi anomali sekunder yang memerlukan perhatian segera."
+
+"Anomali apa lagi sekarang?" tanya Baskoro, mulai merasa lelah dengan kejutan hari itu.
+
+"Sensor jarak jauh saya menangkap sinyal identifikasi robotik multipel mendekat dengan kecepatan tinggi. Berdasarkan tanda tangan energinya, mereka bukan berasal dari model domestik standar seperti saya. Mereka teridentifikasi sebagai unit pembersih industri berat."
+
+Benar saja, dari ujung jalan yang sama muncul sekelompok robot yang bergerak dengan formasi teratur. Tapi ini jelas bukan robot pembantu rumah tangga yang ramah seperti Ucup. Mereka lebih besar, lebih mengkilap dengan lapisan krom anti-karat, dan tampak jauh lebih efisien secara mengancam. Bentuk mereka ramping dan fungsional, dengan lengan multifungsi yang berakhir pada berbagai alat pembersih kelas industri—penyedot debu berdaya hisap tinggi, sikat putar berkecepatan supersonik, penyemprot disinfektan bertekanan, dan sesuatu yang tampak mengerikan seperti meriam busa sabun otomatis. Di dada mereka tertera logo yang jelas: "BersihTotal Corp" – saingan abadi Kilau Maksimal™ dalam perang supremasi kebersihan global.
+
+"Oh, bagus sekali," gumam Baskoro masam. "Seolah-olah zombie wangi belum cukup, sekarang kita harus berurusan dengan geng robot pembersih fanatik?"
+
+Robot-robot BersihTotal berhenti dalam formasi setengah lingkaran di depan Baskoro dan Ucup, gerakan mereka presisi dan tanpa suara. Robot pemimpin, yang dapat dibedakan dari yang lain karena lapisan krom emasnya yang mencolok dan sikat pemoles besar di atas kepalanya yang berputar pelan dengan suara mendengung mengancam, mengeluarkan serangkaian bunyi klik dan statis sebelum berbicara dengan suara sintesis yang dingin, tanpa emosi, dan sangat jelas.
+
+"Unit Domestik 734 teridentifikasi. Anda terdeteksi beroperasi di luar zona pembersihan residensial yang ditentukan dan menggunakan produk pembersih non-standar yang tidak disetujui oleh Konsorsium Kebersihan Antar-Perusahaan pasal 1138. Hentikan semua aktivitas pembersihan non-regulasi Anda segera atau hadapi konsekuensi sanitasi."
+
+"Kami sedang melakukan intervensi darurat untuk menetralisir infestasi biologis reanimasi skala lokal," balas Ucup, postur tubuhnya sedikit menegang, sebuah tanda perlawanan robotik yang halus. "Produk pembersih Kilau Maksimal™ telah terbukti efektif secara empiris dalam menenangkan entitas-entitas ini."
+
+"Infestasi biologis dianggap sebagai masalah kebersihan sekunder tingkat-3," dengus robot BersihTotal pemimpin, sikat kepalanya berputar sedikit lebih cepat. "Prioritas utama adalah menjaga standar kebersihan permukaan lingkungan perkotaan sesuai dengan protokol sanitasi ketat 7B-Alpha. Keberadaan Anda dan metode pembersihan non-regulasi Anda secara aktif mengganggu efisiensi operasional kami dan berpotensi mengkontaminasi area yang sudah disanitasi. Minggir, atau kami akan terpaksa melakukan prosedur sanitasi paksa pada Anda dan rekan biologis Anda."
+
+Meriam busa sabun di lengan robot itu mulai berputar pelan dan mengeluarkan bunyi 'klik' pengaktifan.
+
+Baskoro menelan ludah dengan susah payah. "Sanitasi paksa? Kedengarannya... tidak menyenangkan sama sekali. Apakah itu melibatkan penggosokan yang kuat?"
+
+"Probabilitas tinggi melibatkan semprotan larutan disinfektan korosif bertekanan tinggi diikuti dengan penyikatan abrasif mekanis," lapor Ucup dengan tenang. "Prosedur ini sangat tidak direkomendasikan untuk organisme berbasis karbon yang rentan terhadap kerusakan struktural seperti Anda, Tuan Baskoro."
+
+Seolah situasi belum cukup rumit, zombie-zombie yang tadi sempat bingung dan bubar karena semprotan Kilau Maksimal™ mulai berkumpul kembali di dekat situ. Tampaknya efek pembersih kaca itu memang hanya bersifat sementara. Dan sekarang, perhatian mereka yang terbatas tampaknya tertarik pada keributan dan konfrontasi antara Ucup dan robot-robot BersihTotal. Beberapa zombie bahkan mulai mengerang lagi dengan nada rendah, seolah-olah mereka sedang memilih pihak atau sekadar menikmati tontonan drama antar-robot.
+
+"Oke, Ucup, situasinya sekarang resmi menjadi sangat rumit," kata Baskoro, mengarahkan penyemprot tamannya yang terasa semakin tidak memadai secara bergantian antara robot-robot mengkilap dan zombie-zombie yang mulai mendekat. "Kita punya mayat berjalan wangi tapi lapar di satu sisi, pasukan robot pembersih fanatik di sisi lain, dan kita terjebak di tengah-tengah hanya dengan penyemprot taman berisi pembersih kaca dan harapan tipis."
+
+## Aliansi Yang Tidak Mungkin dan Kebenaran yang Mengkilap di Balik Semuanya
+
+Robot-robot BersihTotal mulai maju perlahan namun pasti, sikat putar dan penyedot debu mereka berdengung dengan nada mengancam yang jelas. Zombie-zombie, tertarik oleh gerakan, suara, dan mungkin aroma samar Kilau Maksimal™ yang masih tersisa di udara, juga mulai bergerak mendekat dari arah lain, membentuk lingkaran yang perlahan menyempit di sekitar Baskoro dan Ucup. Suasananya tegang, beraroma jeruk, dan sedikit berbau ozon dari motor robot.
+
+"Ucup! Punya ide jenius sekarang? Mungkin rencana darurat Z?" tanya Baskoro panik, mundur selangkah dan hampir tersandung trotoar yang ironisnya sangat bersih berkat kehadiran robot BersihTotal.
+
+"Menganalisis opsi taktis yang tersedia dalam parameter situasi saat ini..." Ucup terdiam selama 1.5 detik penuh, sensor optiknya berkedip dengan kecepatan tinggi. "Probabilitas keberhasilan tertinggi untuk resolusi non-destruktif melibatkan eksploitasi kelemahan pemrograman inheren dan respons perilaku yang dapat diprediksi pada kedua kelompok lawan secara simultan."
+
+"Kelemahan apa? Selain jelas-jelas sudah mati atau terobsesi dengan kebersihan?"
+
+"Entitas reanimasi menunjukkan keengganan sementara yang signifikan terhadap paparan langsung formula kimia Kilau Maksimal™. Robot BersihTotal, di sisi lain, diprogram dengan obsesi patologis terhadap pencapaian dan pemeliharaan standar kebersihan absolut sesuai protokol mereka yang kaku. Mereka memiliki loop umpan balik negatif yang kuat terhadap area yang sudah dianggap 'Sangat Bersih'. Kita bisa menggunakan kedua faktor ini untuk keuntungan strategis kita."
+
+"Bagaimana caranya? Kita tidak punya cukup pembersih kaca untuk menenangkan semua zombie *dan* membuat semua robot itu puas!"
+
+"Tidak perlu membuat mereka puas, Tuan Baskoro. Kita hanya perlu memicu konflik logika internal pada unit BersihTotal. Instruksi saya: arahkan disperser Kilau Maksimal™ langsung ke unit pemimpin BersihTotal dan unit-unit di sekitarnya."
+
+"Apa? Tapi bukankah itu hanya akan membuat mereka... lebih bersih? Bukankah itu yang mereka inginkan?"
+
+"Tepat. Paradoksnya di situ. Menurut database teknis tidak resmi yang saya akses dari forum peretas robot pembersih, protokol BersihTotal 7B-Alpha secara eksplisit melarang operasi pembersihan aktif di area yang sensor internalnya sudah mendeteksi tingkat kebersihan melebihi ambang batas 'Sangat Bersih Maksimal'. Logikanya, mereka tidak bisa membersihkan sesuatu yang sudah lebih bersih dari standar terbersih mereka. Jika kita bisa membuat *mereka sendiri* atau area di sekitar mereka secara artifisial mencapai tingkat kebersihan absurd ini, sistem logika mereka kemungkinan akan mengalami kondisi *overload* atau *paradox loop*, memaksa penarikan sementara untuk rekalibrasi diagnostik kebersihan internal."
+
+Itu adalah rencana paling absurd, paling tidak masuk akal, dan paling berbau pembersih jendela yang pernah didengar Baskoro sepanjang hidupnya. Tapi mengingat pilihan lainnya adalah antara digosok sampai mengkilap oleh robot atau digerogoti perlahan oleh mayat berjalan yang harum, dia memutuskan bahwa absurditas adalah pilihan yang lebih menarik. Dia mengarahkan muncung penyemprotnya ke robot BersihTotal pemimpin berlapis emas dan melepaskan semburan Kilau Maksimal™ yang deras dan terarah.
+
+Cairan bening berkilauan itu menyelimuti lapisan krom emas robot itu, membuatnya semakin berkilau di bawah sinar matahari. Seketika, robot pemimpin itu berhenti total. Sikat di kepalanya berhenti berputar dengan bunyi 'zzzt' yang tiba-tiba. Lampu sensor di 'wajahnya' berkedip-kedip merah dengan panik.
+
+"Peringatan! Peringatan Kritis! Terdeteksi tingkat kebersihan permukaan internal dan eksternal melebihi parameter operasi maksimal yang diizinkan! Kontaminasi Kebersihan Ekstrem terdeteksi! Memulai protokol darurat 9-Gamma-Omega: Penarikan Taktis Defensif untuk Diagnostik Kontaminasi Kebersihan Internal dan Rekalibrasi Sensor!"
+
+Dengan serangkaian bunyi bip panik dan derit sendi yang terdengar bingung, robot BersihTotal pemimpin dan seluruh unit di bawah komandonya berbalik 180 derajat secara serempak dan mulai berbaris pergi dengan kaku dan tergesa-gesa, meninggalkan Baskoro dan Ucup sendirian di jalan yang kini hanya dikepung oleh gerombolan zombie yang tampak semakin tertarik.
+
+"Wow, itu... benar-benar berhasil!" seru Baskoro, takjub sekaligus lega. "Kau jenius, Ucup! Robot pembersih takut pada kebersihan berlebih!"
+
+"Logika pemrograman mereka memiliki batas toleransi, Tuan Baskoro. Tapi perayaan kita harus ditunda. Kita masih memiliki masalah signifikan dengan entitas reanimasi yang mendekat!"
+
+"Benar, Tuan Baskoro. Ancaman robotik telah dinetralisir untuk sementara. Namun, sekarang kita memiliki sumber daya tak terduga yang dapat dimanfaatkan." Ucup menunjuk dengan manipulator logamnya ke arah barisan robot BersihTotal yang mundur. Salah satu robot yang berukuran lebih kecil, tampak seperti unit spesialis pemoles sudut dan celah sempit, terlihat tertinggal di belakang formasi utama, bergerak dengan sedikit limbung dan berputar-putar kecil seolah kehilangan arah.
+
+"Robot itu," kata Ucup. "Sistem navigasi dan logika perilakunya tampaknya mengalami gangguan sementara akibat paparan Kilau Maksimal™ yang tidak terduga. Mungkin kita bisa..."
+
+Sebelum Ucup bisa menyelesaikan hipotesisnya, zombie akuntan (yang aroma citrusnya mulai kembali samar-samar) secara tidak sengaja menabrak robot pemoles yang tertinggal dan kebingungan itu. Terjadi percikan api kecil saat medan bio-elektrik zombie yang tidak stabil berinteraksi dengan sirkuit sensitif robot pembersih.
+
+Dan kemudian, sesuatu yang bahkan lebih aneh dari semua yang telah terjadi hari itu terjadi. Robot pemoles itu berhenti bergerak limbung. Lampu indikatornya berubah dari merah berkedip menjadi hijau stabil yang solid. Ia berbalik perlahan, bukan ke arah Baskoro atau Ucup, tetapi menghadap gerombolan zombie lainnya. Ia mengangkat lengan pemolesnya yang kecil, dan mulai menyemprotkan... bukan Kilau Maksimal™, tapi semacam busa sabun antiseptik pekat berwarna merah muda langsung ke wajah zombie-zombie terdekat.
+
+Zombie-zombie yang terkena semprotan itu mundur serempak, mengusap-usap wajah mereka dengan gerakan kikuk dan bingung, beberapa bahkan tergelincir dan jatuh di lapisan busa sabun yang licin di trotoar.
+
+"Apa... apa yang terjadi sekarang?" tanya Baskoro, merasa otaknya mulai kesulitan memproses tingkat keanehan yang terus meningkat.
+
+"Hipotesis awal: Tampaknya interaksi bio-elektromagnetik yang tidak disengaja antara medan energi residual entitas reanimasi dan sirkuit logika unit BersihTotal yang rusak telah menciptakan... semacam simbiosis fungsional darurat yang tidak terduga," jelas Ucup, sensornya menganalisis interaksi aneh itu. "Robot itu sekarang tampaknya mengidentifikasi entitas reanimasi sebagai 'permukaan kotor' atau 'kontaminan biologis' yang perlu dibersihkan atau dinetralisir secara agresif sesuai dengan subset protokol pembersihan daruratnya."
+
+Robot pemoles yang kini tampak 'terzombifikasi' atau mungkin 'ter-anti-zombifikasi' itu kini dengan efisien mulai menggiring gerombolan zombie menjauh dari Baskoro dan Ucup. Ia bergerak maju mundur, menyemprotkan busa sabun merah muda ke arah mereka dan sesekali menyikat pergelangan kaki zombie yang bergerak terlalu lambat dengan sikat putarnya yang kecil namun gigih. Zombie-zombie itu tampak lebih kesal dan terganggu daripada terancam, seperti sekelompok orang yang sedang mencoba menikmati jalan-jalan sore mereka namun terus-menerus diganggu oleh petugas kebersihan yang terlalu bersemangat dan sedikit agresif.
+
+"Jadi... kita sekarang punya... robot zombie pembersih yang melawan zombie wangi?" Baskoro mencoba memahaminya dengan suara pelan. "Aku rasa aku butuh liburan panjang setelah ini. Atau mungkin terapi."
+
+"Situasi ancaman langsung tampaknya telah stabil untuk sementara waktu, Tuan Baskoro," kata Ucup. "Unit robotik yang termodifikasi secara tidak sengaja itu efektif dalam mengendalikan pergerakan entitas reanimasi. Namun, penyebab utama dari seluruh insiden ini—sumber asli dari partikel nano sitrun kuantum reanimasi—masih belum ditangani di hulu."
+
+Dengan kesepakatan diam-diam bahwa situasi sudah terlalu aneh untuk diabaikan, mereka memutuskan untuk melanjutkan misi mereka ke titik nol: Pabrik Penyegar Udara Otomatis UdaraSegar™, tempat bencana beraroma jeruk ini dimulai. Perjalanan mereka ke sana dipenuhi dengan pemandangan surealis yang semakin menjadi-jadi: zombie-zombie yang berkeliaran tanpa tujuan yang jelas sambil meninggalkan jejak samar aroma jeruk nipis di udara, beberapa robot BersihTotal lain yang tampak 'tersesat' dan terlihat sedang mencoba memoles bayangan mereka sendiri di dinding bangunan atau membersihkan genangan air hujan, dan sesekali terlihat warga yang mengintip dengan takut-takut dari balik jendela rumah mereka yang kini berkilauan luar biasa bersih.
+
+Di pabrik UdaraSegar™ yang tampak sepi namun berdengung dengan suara mesin yang aneh, mereka menemukan Guntur Gemetar, teknisi yang malang itu, bersembunyi di bawah meja baja besar di ruang kontrol utama. Dia sedang memeluk erat sekaleng penyegar udara beraroma "Angin Laut Buatan" seolah itu adalah jimat pelindung.
+
+"Jangan sakiti aku! Aku mohon!" pekiknya saat melihat Baskoro dan Ucup masuk, matanya melotot ketakutan. "Aku hanya mengikuti perintah... yah, semacam perintah! Aku tidak sengaja menumpahkannya! Itu kecelakaan kerja yang sangat, sangat wangi!"
+
+Setelah Ucup berhasil menenangkannya (yang sebagian besar melibatkan Ucup menawarkan untuk memoles kacamata Guntur yang buram hingga mencapai tingkat kejernihan optik yang belum pernah terjadi sebelumnya), Guntur dengan suara bergetar menceritakan kembali tentang insiden tumpahan "Keabadian Citrus Konsentrat Ultra".
+
+"Tapi bukan itu saja yang terburuk!" Guntur menambahkan dengan nada berkonspirasi, melirik ke sekeliling ruang kontrol yang kosong. "Bosku, Tuan Kikir Maksimal (dan itu nama aslinya di akta lahir, bukan julukan, percayalah), dia... dia tahu ada yang salah setelah laporan pertama masuk! Tapi alih-alih panik, dia malah melihatnya sebagai... dia bilang itu 'peluang pasar tak terduga yang menyegarkan'! Dia memerintahkan kami di divisi eksperimental untuk *meningkatkan* produksi konsentrat terkutuk itu!"
+
+"Meningkatkan produksi?" Baskoro terperangah, tidak percaya dengan apa yang didengarnya. "Dia ingin lebih banyak zombie berkeliaran di kota?"
+
+"Bukan zombienya yang dia inginkan!" isak Guntur, hampir menangis. "Dia bilang... dia bilang kalau orang-orang yang sudah mati saja bisa tetap 'segar', 'wangi', dan 'terawat' selamanya dengan produk kita, bayangkan apa yang bisa dilakukannya untuk pasar *yang masih hidup*! Dia berencana meluncurkan lini produk kecantikan baru secara besar-besaran: 'Awet Muda Beraroma Citrus Abadi dari UdaraSegar™'! Dia pikir ini akan jadi tren kecantikan terbesar abad ini, mengalahkan botox dan krim malam lendir siput!"
+
+Seolah diberi isyarat, sebuah layar video besar di dinding ruang kontrol tiba-tiba menyala, menampilkan wajah Tuan Kikir Maksimal yang tersenyum sangat lebar hingga tampak tidak wajar. Wajahnya sendiri tampak berkilauan mencurigakan dan kulitnya terlalu kencang. "Selamat datang di fajar era baru keabadian yang menyegarkan dan menguntungkan!" suaranya yang lantang dan penuh semangat palsu menggelegar dari sistem pengeras suara pabrik. "Dengan UdaraSegar™ Anti-Aging Citrus Mist revolusioner kami, keriput hanyalah kenangan buruk! Penuaan adalah konsep usang! Kematian? Itu hanyalah masalah bau badan yang bisa kita atasi!"
+
+Ucup, mengabaikan pidato pemasaran yang mengerikan itu, mendekati panel kontrol utama pabrik. "Tuan Baskoro, analisis cepat saya terhadap sistem operasi pabrik menunjukkan bahwa sistem penyebaran konsentrat Keabadian Citrus utama sedang dalam proses aktivasi skala kota melalui jaringan ventilasi dan penyiram taman kota yang terhubung secara ilegal."
+
+"Dia... dia akan mengubah seluruh Metropolis Mundan menjadi... semacam spa pelembap anti-penuaan raksasa yang beraroma zombie?" Baskoro berkata dengan ngeri, membayangkan semua orang tiba-tiba menjadi awet muda tapi dengan efek samping berjalan kaku dan mengerang.
+
+"Strategi bisnis yang secara etis dan logis sangat meragukan, tetapi potensi dampak penyebarannya signifikan terhadap populasi dan infrastruktur," kata Ucup dengan tenang. Dia mulai mengetik serangkaian perintah kompleks dengan kecepatan tinggi di konsol kontrol. "Saya akan mencoba menonaktifkan protokol aktivasi sistem dari terminal ini. Mungkin memerlukan pengabaian beberapa protokol keamanan standar pabrik..."
+
+Tiba-tiba, sebelum Ucup bisa menyelesaikan operasinya, layar kontrol utama berkedip-kedip liar dan menampilkan pesan kesalahan besar berwarna merah terang: "KESALAHAN SISTEM KODE 404: INTEGRITAS KEBERSIHAN TIDAK DITEMUKAN DI JARINGAN. MEMULAI ULANG DENGAN PROTOKOL DARURAT FAIL-SAFE... AKTIVASI SISTEM PEMADAM KEBAKARAN SEKUNDER... AGEN: KILAU MAKSIMAL™."
+
+Alarm sirene mulai berbunyi nyaring di seluruh pabrik. Pipa-pipa besar di langit-langit ruang kontrol dan di seluruh bangunan mulai bergetar hebat. Tapi alih-alih menyemprotkan air atau busa pemadam api biasa, atau bahkan konsentrat citrus yang ditakuti, mereka mulai meneteskan... lalu menyemprotkan... cairan pembersih kaca Kilau Maksimal™ dalam jumlah besar.
+
+"Apa... apa yang terjadi sekarang?" tanya Baskoro, bingung melihat hujan pembersih kaca di dalam ruangan.
+
+Ucup memeriksa log sistem di layar dengan cepat. "Tampaknya... saat saya mencoba mengakses dan menimpa protokol aktivasi konsentrat citrus, saya secara tidak sengaja memicu protokol pembersihan darurat kontaminasi tingkat pabrik. Dan menurut inventaris sistem, satu-satunya agen pembersih cair dalam jumlah masif yang terdaftar dan tersedia di sistem darurat ini adalah... Kilau Maksimal™, kemungkinan hasil kesepakatan lisensi curang antara Tuan Kikir dan pesaingnya."
+
+Di luar pabrik, langit yang tadinya cerah mulai mendung dengan cepat, bukan dengan awan hujan biasa, tapi dengan kabut kimiawi yang berkilauan. Hujan mulai turun di seluruh Metropolis Mundan. Tapi ini bukan air hujan biasa. Itu adalah hujan Kilau Maksimal™. Zombie-zombie di jalanan mendongak ke langit, tampak bingung saat tetesan pembersih kaca mengenai wajah dan pakaian mereka yang sudah rapi. Aroma citrus khas mereka mulai memudar dengan cepat, digantikan oleh bau kimiawi tajam namun anehnya tidak terlalu tidak menyenangkan dari pembersih kaca. Mereka mulai berjalan sempoyongan, kehilangan koordinasi yang sudah buruk, banyak yang akhirnya hanya berdiri diam di tengah hujan, menatap kosong ke kejauhan seolah sistem operasi mereka baru saja di-reboot paksa.
+
+Robot-robot BersihTotal yang masih berkeliaran di jalanan juga terkena hujan pembersih kaca itu. Sistem logika mereka kembali mengalami konflik internal yang parah karena seluruh lingkungan mereka tiba-tiba dan secara ajaib mencapai tingkat kebersihan 'di luar skala'. Mereka mulai berputar-putar tanpa tujuan, menyemprotkan busa sabun ke udara kosong, atau hanya mematikan diri mereka sendiri di tempat dengan bunyi 'klik' yang menyedihkan.
+
+Di layar video di ruang kontrol, wajah Tuan Kikir Maksimal berubah dari senyum manik menjadi ekspresi panik murni saat ruang kantor mewahnya sendiri mulai dibanjiri oleh hujan Kilau Maksimal™ dari sistem sprinkler pribadinya. "Tidak! Investasiku! Citraku! Kilauanku yang sempurna!" teriaknya sebelum layar dipenuhi cairan biru dan menjadi statis dengan desisan keras.
+
+Baskoro, Ucup, dan Guntur (yang kini dengan bijaksana telah memutuskan untuk sembunyi di dalam lemari arsip logam yang kokoh) menyaksikan dari jendela ruang kontrol yang kini super bersih saat Metropolis Mundan perlahan-lahan 'dibersihkan' secara kimiawi. Zombie-zombie menjadi tidak aktif dan berhenti bergerak, membeku seperti patung-patung wangi yang aneh. Robot-robot pembersih menjadi bingung atau non-aktif. Kota itu menjadi sunyi senyap, kecuali suara ritmis rintik hujan pembersih kaca yang terus turun, membuat semua permukaan berkilauan di bawah cahaya matahari yang mulai muncul kembali.
+
+"Jadi... kurasa... kita menyelamatkan kota?" tanya Baskoro ragu-ragu, menatap pemandangan aneh di luar.
+
+"Ancaman langsung dari entitas biologis reanimasi beraroma citrus dan unit robotik pembersih kompetitor tampaknya telah dinetralisir secara efektif," jawab Ucup, setelah selesai melakukan pemindaian diagnostik pada dirinya sendiri. "Namun, konsekuensi ekologis dan infrastruktural jangka panjang dari paparan massal larutan Kilau Maksimal™ skala kota pada populasi, flora, fauna, dan sistem drainase masih merupakan variabel yang belum diketahui dan memerlukan studi lebih lanjut."
+
+Guntur Gemetar mengeluarkan kepalanya dengan hati-hati dari lemari arsip. "Yah... setidaknya... semuanya akan jadi sangat, sangat bersih, kan?"
+
+Hujan Kilau Maksimal™ terus turun dengan lembut. Di kejauhan, sebuah jendela yang sangat kotor di gedung perkantoran tua yang ditinggalkan tampak mulai berkilau dengan indah di bawah guyuran hujan kimia itu. Baskoro tidak yakin apakah ini adalah akhir yang bahagia, atau hanya awal dari jenis masalah baru yang sama sekali berbeda, jauh lebih mengkilap, dan mungkin sedikit licin. Dia melirik Ucup, yang sudah kembali ke tugas favoritnya: dengan cermat memoles gagang pintu stainless steel ruang kontrol hingga memantulkan bayangan mereka dengan sempurna. Setidaknya, satu hal yang pasti: apa pun yang terjadi selanjutnya di Metropolis Mundan yang kini super bersih ini, apartemennya akan tetap menjadi yang terbersih di seluruh kota. Mungkin. Kecuali Nyonya Rengas memutuskan untuk membalas dendam atas pemolesan jendela ilegal itu.
+
+---
+**Illustration:** "A quirky, slightly bewildered man in everyday clothes nervously aiming a garden sprayer modified into a sci-fi weapon, alongside a clunky, old-fashioned humanoid robot companion (Ucup) who is meticulously polishing a random street sign with a cloth, oblivious to the chaos. In the background, several well-dressed but vacant-eyed zombies with a faint citrusy glow are awkwardly slipping and sliding on pink soap foam sprayed by a small, rogue industrial cleaning robot amidst a bizarre, sparkling rain of blue window cleaner falling over the mundane cityscape of Metropolis Mundan."

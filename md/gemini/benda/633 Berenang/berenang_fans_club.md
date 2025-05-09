@@ -1,0 +1,80 @@
+# Riak Air dan Riuh Tepuk Tangan di Tepi Kolam
+
+Pak Dadang tidak pernah menyangka bahwa aktivitas rutinnya setiap Selasa dan Jumat sore di Kolam Renang Tirta Gejebur Asri akan menginspirasi sebuah gerakan kultural berskala mikro namun berdedikasi tinggi. Beliau hanyalah seorang pensiunan pegawai arsip kecamatan yang menemukan kedamaian dalam gerakan monoton mengapung dan sesekali menendang air. Namun, bagi Klub Penggemar Cipratan Estetis Pak Dadang (KPC EPD), setiap riak air yang ditinggalkannya adalah mahakarya kinetik, setiap gelembung udara adalah puisi visual. Mereka berkumpul bukan untuk kecepatan atau teknik Pak Dadang—yang sejujurnya cukup medioker dan melibatkan gaya yang mereka sebut sebagai 'Gaya Bebek Kebingungan'—melainkan untuk dampak artistik percikan airnya.
+
+## Kelahiran Sebuah Obsesi Kolektif
+
+Semua bermula dari Ibu Ratna, seorang guru les piano paruh waktu dengan kepekaan artistik yang, menurut beberapa pihak, sedikit berlebihan. Suatu sore, saat menunggu putranya selesai les renang gaya punggung (yang lebih mirip gaya terlentang pasrah), pandangannya terpaku pada Pak Dadang yang sedang melakukan putaran di ujung kolam. Bukan gerakan renangnya yang menarik perhatian, melainkan pola cipratan air yang tercipta saat tangannya menghantam permukaan. "Sungguh sebuah komposisi fana yang asimetris namun harmonis!" gumamnya pada diri sendiri, mengabaikan fakta bahwa putranya hampir menabrak dinding kolam.
+
+Sejak saat itu, Ibu Ratna menjadi pengamat setia. Berbekal kamera ponsel dengan fitur *burst mode* dan buku catatan bersampul batik mega mendung, ia mulai mendokumentasikan "karya-karya" Pak Dadang. Ia memberi nama pada pola-pola cipratan tersebut: "Letupan Kecil Penuh Penyesalan", "Riak Melingkar Harapan Semu", "Badai Mini dalam Cangkir Kopi", dan favoritnya, "Simfoni Hujan Gerimis di Atas Seng".
+
+Tak butuh waktu lama bagi Ibu Ratna untuk menemukan jiwa-jiwa sepemikiran. Yang pertama bergabung adalah Budi 'Kacamata', seorang teknisi reparasi jam tangan yang terobsesi dengan detail presisi. Budi tidak terlalu peduli pada cipratan, namun ia sangat terpesona oleh kacamata renang yang selalu dipakai Pak Dadang—model lawas merk "Mata Ikan Lele Super" berwarna biru pudar dengan karet yang sedikit menguning. "Ada semacam aura ketenangan purba pada kacamata itu," jelas Budi dalam pertemuan pertama KPC EPD yang diadakan di warung lotek dekat kolam renang. "Saya yakin lensa polikarbonatnya telah menyerap kebijaksanaan kosmik dari ribuan liter air kaporit." Teori ini disambut anggukan khidmat oleh Ibu Ratna, meskipun ia diam-diam lebih tertarik pada bagaimana kacamata itu membingkai ekspresi datar Pak Dadang saat berenang.
+
+Anggota ketiga adalah Siti 'Pelampung', seorang mahasiswi desain interior yang sedang mencari inspirasi untuk tugas akhirnya bertema "Fluida dalam Ruang Domestik". Siti membawa perspektif yang berbeda. Baginya, Pak Dadang adalah episentrum energi akuatik. Untuk 'menangkap' atau 'menyalurkan' energi ini, Siti mulai membawa berbagai macam alat bantu apung ke pertemuan klub—mulai dari ban dalam truk yang dicat warna-warni, hingga rangkaian botol plastik bekas yang disusun menyerupai konstelasi bintang Orion (meskipun lebih mirip sekumpulan sampah yang terikat tali rafia). Ia percaya, dengan medium yang tepat, aura Pak Dadang bisa dimanifestasikan menjadi karya instalasi yang mengguncang dunia seni rupa kontemporer (atau setidaknya mendapat nilai A).
+
+Maka, berdirilah KPC EPD. Agenda rutin mereka meliputi: analisis mingguan foto-foto cipratan terbaru, diskusi filosofis tentang makna di balik gelembung udara yang pecah, sesi meditasi kolektif sambil memandangi foto kacamata renang Pak Dadang (diproyeksikan ke dinding warung lotek menggunakan proyektor pinjaman dari karang taruna), dan perencanaan acara akbar: Perayaan Cipratan ke-10.000 Pak Dadang.
+
+## Ritual Selasa dan Jumat yang Penuh Makna (Bagi Sebagian Orang)
+
+Bagi Pak Dadang, rutinitasnya sederhana. Datang ke kolam renang, ganti baju di ruang ganti pria yang agak lembap dan beraroma kaporit campur kamper, melakukan pemanasan ringan yang terdiri dari meregangkan jari kaki dan menguap lebar, lalu masuk ke kolam. Ia biasanya berenang selama 45 menit, diselingi istirahat lima menit di tepi kolam sambil memandang kosong ke arah keramik dinding yang beberapa bagiannya sudah copot. Ia tidak pernah menyadari keberadaan tiga orang (kadang lebih jika ada anggota baru atau simpatisan) yang duduk di bangku penonton paling ujung, berbisik-bisik seru sambil mengarahkan ponsel dan sesekali mencatat sesuatu di buku. Ia mengira mereka adalah keluarga yang menunggu anggota lain selesai berenang, atau mungkin petugas sensus kolam renang (pekerjaan yang terdengar cukup masuk akal di benak Pak Dadang).
+
+Sementara itu, di bangku penonton, suasana jauh dari santai. Ibu Ratna, dengan mata elangnya, mengamati setiap gerakan. "Perhatikan! Perhatikan sudut masuk lengannya! Ini akan menghasilkan 'Letupan Minor minor C#'!" serunya tertahan, menunjuk ke arah Pak Dadang. Budi 'Kacamata' menyipitkan mata, bukan ke arah cipratan, tapi ke arah kepala Pak Dadang. "Karetnya tampak sedikit lebih kendur hari ini. Apakah ini pertanda pergeseran lempeng tektonik internal Pak Dadang? Atau sekadar efek pemuaian akibat suhu air?" gumamnya sambil mencatat di buku catatannya yang khusus berisi diagram-diagram rumit tentang struktur kacamata renang.
+
+Siti 'Pelampung', sementara itu, sedang sibuk merangkai pelampung terbarunya: sebuah helm proyek bekas yang diisi gabus dan dihiasi sendok plastik. "Ini adalah representasi dialektika antara keamanan industrial dan kebebasan akuatik," jelasnya pada anggota baru, seorang pustakawan pemalu bernama Agus yang bergabung karena mengira ini adalah klub apresiasi puisi air. Agus hanya mengangguk bingung, masih mencoba memahami kenapa foto cipratan air bisa diberi judul "Ratapan Sendu Sebuah Gayung".
+
+Ada kalanya ketegangan muncul. Misalnya, ketika Pak Dadang memutuskan untuk mencoba gaya punggung selama satu putaran penuh. Ini adalah bencana bagi KPC EPD. Cipratannya menjadi terlalu acak dan sulit dikategorikan. Ibu Ratna tampak frustrasi, Budi mengeluh karena sudut pandangnya terhadap kacamata renang jadi terbatas, dan Siti merasa 'energi akuatiknya' menjadi kacau. "Ini tidak estetis! Ini... ini anarki cair!" keluh Ibu Ratna sambil menyimpan kameranya. Untungnya, Pak Dadang cepat lelah dengan gaya punggung dan kembali ke 'Gaya Bebek Kebingungan' andalannya, memulihkan harmoni (dan data observasi) bagi KPC EPD.
+
+Sebuah peristiwa penting terjadi pada suatu Jumat sore. Pak Dadang, saat sedang istirahat di tepi kolam, secara tidak sengaja menjatuhkan kacamata renang "Mata Ikan Lele Super"-nya ke dalam air. Di bangku penonton, terjadi kepanikan singkat. Budi 'Kacamata' hampir saja melompat ke kolam (dengan pakaian lengkap dan sepatu pantofelnya) jika tidak ditahan oleh Siti dan Agus. Ibu Ratna berhasil mengabadikan momen jatuhnya kacamata itu dalam serangkaian foto blur yang kemudian ia beri judul kolektif: "Kejatuhan Sang Relik Suci: Sebuah Studi tentang Gravitasi dan Keputusasaan". Pak Dadang, tentu saja, dengan santai mengambil kembali kacamatanya, membersihkannya sedikit, dan memakainya lagi, sama sekali tidak menyadari drama eksistensial mini yang baru saja terjadi di tribun. Bagi Budi, peristiwa ini semakin memperkuat keyakinannya akan kekuatan mistis kacamata tersebut. "Ia bahkan bisa mengapung sejenak! Itu bukti adanya medan energi pelindung!" serunya, mengabaikan penjelasan Agus tentang prinsip Archimedes.
+
+## Persiapan Perayaan Akbar dan Isu Tak Sedap
+
+Menjelang Perayaan Cipratan ke-10.000, suasana di KPC EPD semakin intens. Rapat mingguan di warung lotek kini diadakan dua kali seminggu. Ibu Ratna sibuk merancang pameran foto cipratan terbaik, lengkap dengan kurasi teks yang puitis ("Dalam riak ini, kita melihat cerminan jiwa yang merindukan samudra, terperangkap dalam keterbatasan kolam renang ukuran semi-olimpiade...").
+
+Budi 'Kacamata' ditugaskan untuk menyiapkan 'persembahan' khusus: sebuah replika kacamata renang Pak Dadang yang terbuat dari lilin lebah murni dan dihiasi manik-manik biru. Ia menghabiskan waktu berjam-jam mencoba mendapatkan bentuk dan warna yang tepat, bahkan sampai mengunjungi beberapa toko kacamata renang antik (yang ternyata tidak ada) dan akhirnya memutuskan untuk menggunakan imajinasinya berdasarkan foto-foto resolusi rendah.
+
+Siti 'Pelampung' sedang mengerjakan instalasi utamanya: sebuah struktur raksasa dari jeriken bekas dan selang air yang ia klaim dapat 'mengamplifikasi' aura cipratan Pak Dadang dan menyiarkannya ke seluruh penjuru kota Bandung (secara metaforis, tentu saja... mungkin). Struktur ini mulai memakan tempat di halaman belakang rumah kosnya, menimbulkan keluhan dari tetangga yang kesulitan menjemur pakaian.
+
+Namun, di tengah persiapan yang gegap gempita, muncul sebuah isu tak sedap. Sebuah rumor beredar bahwa seorang perenang terkenal tingkat nasional, yang namanya terdengar mirip juara Olimpiade, akan mengunjungi Kolam Renang Tirta Gejebur Asri pada hari yang sama dengan perayaan KPC EPD. Rumor ini menyebar cepat, dibawa oleh para ibu-ibu arisan yang juga suka bergosip di tepi kolam.
+
+"Ini bencana!" seru Ibu Ratna dalam rapat darurat. "Bagaimana jika perhatian semua orang teralih? Bagaimana jika kilatan blitz kamera wartawan mengganggu pola alami cipratan Pak Dadang?"
+
+"Lebih penting lagi," tambah Budi dengan cemas, "Bagaimana jika perenang itu memakai kacamata renang yang lebih canggih? Itu bisa mengganggu keseimbangan energi kosmik kacamata 'Mata Ikan Lele Super'!"
+
+Siti, anehnya, tampak tenang. "Justru ini kesempatan," ujarnya sambil mengutak-atik sambungan selang pada instalasinya. "Bayangkan: pertemuan dua energi akuatik besar! Ini bisa menghasilkan fenomena cipratan yang belum pernah terdokumentasi sebelumnya!"
+
+Agus sang pustakawan hanya bisa menghela napas. Ia mulai curiga bahwa 'puisi air' yang ia cari tidak akan ditemukan di klub ini. Ia lebih tertarik pada koleksi majalah Bobo bekas di sudut warung lotek.
+
+Klub memutuskan untuk tetap melanjutkan rencana perayaan, namun dengan tingkat kewaspadaan yang lebih tinggi. Mereka menyusun strategi: Tim A (Ibu Ratna dan Agus) bertugas fokus pada dokumentasi cipratan Pak Dadang, Tim B (Budi) bertugas 'melindungi' medan energi kacamata renang dari jarak aman (yang berarti ia hanya akan berdiri mematung sambil memelototi kepala Pak Dadang), dan Tim C (Siti) akan mencoba 'menangkap' sinergi energi jika perenang terkenal itu benar-benar muncul, menggunakan instalasi jerikennya sebagai 'antena'.
+
+## Hari H: Cipratan, Jeriken, dan Pedagang Kaki Lima
+
+Hari perayaan tiba. Langit Bandung cerah dengan awan tipis yang menggantung malas, kondisi ideal menurut Ibu Ratna untuk kontras warna air dan langit dalam foto. Anggota KPC EPD sudah berkumpul sejak pagi, memasang spanduk sederhana bertuliskan "Selamat Merayakan Cipratan ke-10.000 Pak D!" (mereka memutuskan untuk menyingkat nama klub agar lebih ringkas). Instalasi jeriken Siti berdiri megah (atau lebih tepatnya, reyot) di sudut area penonton, menarik perhatian beberapa anak kecil yang mengiranya sebagai wahana bermain baru.
+
+Pak Dadang datang tepat waktu, pukul 15.30. Seperti biasa, ia tampak tenang dan sedikit mengantuk. Ia sama sekali tidak menyadari spanduk atau instalasi jeriken itu. Baginya, ini hanyalah Jumat sore biasa untuk berenang.
+
+Saat Pak Dadang melakukan pemanasan, sebuah mobil boks berhenti di depan kolam renang. Beberapa orang turun membawa kardus-kardus besar. Ibu Ratna menahan napas. Budi mencengkeram replika kacamata lilinnya erat-erat. Apakah ini rombongan sang juara nasional?
+
+Ternyata bukan. Mereka adalah pedagang kaki lima yang mendapat izin (setelah negosiasi alot dengan penjaga kolam renang yang melibatkan sebungkus rokok kretek dan janji diskon) untuk berjualan di area kolam. Dan apa yang mereka jual? Kacamata renang dan topi renang palsu merk "Spido Kw Super" dan "Arema"- bukan Arena. Pemimpin rombongan pedagang itu memang memiliki nama yang mirip dengan perenang terkenal, sebuah kebetulan yang memicu seluruh rumor.
+
+Kekecewaan melanda KPC EPD, kecuali Siti yang bahunya langsung merosot karena 'sinergi energi' batal terjadi. Budi merasa lega karena tidak ada kacamata canggih yang mengancam 'pusaka'-nya. Ibu Ratna, setelah menghela napas panjang, kembali fokus pada misinya. "Baiklah, tidak ada gangguan selebriti. Mari kita fokus pada subjek utama!"
+
+Pak Dadang masuk ke kolam. Cipratan pertama terjadi. Ibu Ratna memotret. Cipratan kedua, ketiga, keseratus... KPC EPD menghitung mundur dengan khidmat, meskipun agak pelan agar tidak mengganggu perenang lain (atau Pak Dadang).
+
+Dan tibalah saatnya. Cipratan ke-9.999 tercatat. Semua mata tertuju pada Pak Dadang yang sedang mendekati ujung kolam untuk putaran terakhirnya. Ibu Ratna menyiapkan kameranya untuk *burst mode* maksimal. Budi memejamkan mata, mencoba 'merasakan' energi kacamata dari jauh. Siti mengarahkan corong selang terbesar dari instalasinya ke arah Pak Dadang.
+
+Pak Dadang mencapai dinding, berbalik... dan saat itulah terjadi. Mungkin karena sedikit lelah, mungkin karena silau matahari sore yang anehnya memantul dari permukaan air, atau mungkin hanya karena kebetulan kosmik yang absurd, Pak Dadang terpeleset sedikit saat mendorong dinding. Kakinya menendang air dengan sudut yang tidak biasa, tangannya masuk ke air dengan cara yang canggung.
+
+Hasilnya? Sebuah cipratan yang spektakuler. Bukan 'Letupan' atau 'Riak' atau 'Simfoni' yang biasa. Ini adalah kombinasi aneh dari semburan vertikal tinggi yang kemudian pecah menjadi ribuan tetesan kecil, disusul gelombang mini yang menyebar dengan pola geometris yang membingungkan.
+
+Di tribun, terjadi keheningan sesaat, diikuti oleh pekikan tertahan Ibu Ratna. "Itu... itu belum pernah terjadi sebelumnya! Tidak ada dalam katalog!"
+
+Budi membuka matanya. "Energinya berbeda! Saya merasakannya! Kacamata itu... ia beresonansi!"
+
+Siti menunjuk ke arah instalasinya. "Lihat! Jeriken paling atas bergetar!" (Meskipun getaran itu lebih mungkin disebabkan oleh angin sepoi-sepoi atau konstruksi yang kurang kokoh).
+
+Cipratan ke-10.000 itu, yang kemudian diberi nama "Anomali Geometris Tak Terduga" oleh Ibu Ratna, menjadi legenda baru dalam sejarah KPC EPD. Mereka menghabiskan sisa sore itu (dan beberapa minggu berikutnya) untuk menganalisis foto dan video dari berbagai sudut, mencoba memahami fisika (atau metafisika) di baliknya.
+
+Pak Dadang? Setelah cipratan anomali itu, ia menyelesaikan putaran terakhirnya, keluar dari kolam, mandi, berganti pakaian, dan pulang ke rumah untuk minum teh hangat dan menonton acara kuis di televisi. Ia sedikit heran kenapa beberapa orang di tribun tadi tampak begitu bersemangat, tapi ia menganggap mungkin ada diskon besar pada kacamata renang "Spido Kw Super" yang dijual di depan. Ia tidak pernah tahu bahwa ia baru saja menciptakan mahakarya cipratan yang akan dibahas dalam rapat-rapat KPC EPD selama bertahun-tahun mendatang. Dan kacamata "Mata Ikan Lele Super" miliknya? Keesokan harinya, karetnya putus. Pak Dadang dengan santai membuangnya dan membeli kacamata renang baru merk "Hiu Ceria" warna oranye menyala, tanpa menyadari bahwa ia baru saja memicu krisis identitas kecil di kalangan penggemar beratnya, terutama Budi 'Kacamata' yang kini harus memulai penelitian kosmiknya dari awal.
+
+---
+**Illustration:** "An eccentric, middle-aged Indonesian man (Pak Dadang) swimming with a clumsy 'Confused Duck Style' in a slightly rundown swimming pool. In the background, on the spectator bench, three figures are hyper-focused: a woman (Ibu Ratna) aiming a phone camera with intense concentration, a man (Budi) staring intently at the swimmer's old-fashioned blue goggles, and another woman (Siti) adjusting a bizarre contraption made of water jugs, hoses, and a construction helmet."

@@ -1,0 +1,68 @@
+# Insiden Klorin dan Kentang Lembek
+
+## Rabu yang Seharusnya Tenang
+
+Agus Purnomo percaya pada kesederhanaan ritual. Setiap Rabu pagi, tepat pukul 07:13 (karena 07:15 terlalu mainstream dan 07:10 terasa terburu-buru), ia akan tiba di Kolam Renang Publik "Tirta Asri Jaya Sentosa Abadi" – sebuah nama yang kemegahannya berbanding terbalik dengan kondisi cat dindingnya yang mengelupas seperti kulit terbakar matahari dan aroma klorin yang lebih mirip parfum kadaluwarsa daripada disinfektan. Tujuannya tunggal: melakukan persis dua puluh tujuh putaran gaya dada meditatif, diselingi tiga kali jeda untuk merenungkan makna tersembunyi di balik pola keramik lantai kolam yang hilang.
+
+Hari ini, seperti Rabu-Rabu lainnya, Agus membawa perlengkapan standarnya: kacamata renang berkabut permanen di lensa kiri, topi renang silikon warna oranye pudar yang dulu mungkin cerah, dan handuk tipis bermotif lumba-lumba ironis yang sudah kehilangan sebagian besar daya serapnya. Ia mengabaikan papan pengumuman reyot di dekat loket yang menampilkan daftar aturan sepanjang lengan, ditulis dengan spidol permanen yang ironisnya mulai luntur. Aturan nomor 17, misalnya, berbunyi: "Dilarang membawa masuk hewan peliharaan jenis unggas air yang belum lulus ujian kepatuhan dasar." Agus selalu bertanya-tanya ujian macam apa itu.
+
+Saat Agus sedang melakukan pemanasan peregangan lutut yang canggung di tepi kolam – gerakan yang lebih mirip usaha meniru bangau mabuk – ia merasakan atmosfer pagi itu sedikit berbeda. Ada semacam energi tegang di udara, seperti statis sebelum badai petir, atau mungkin hanya karena Pak Bejo, sang penjaga tiket, lupa mematikan mesin pembuat *popcorn* semalam.
+
+Di sudut kolam dekat pancuran jamur (yang hanya mengeluarkan air menetes menyedihkan), duduklah Brenda van der Hooven, seorang wanita paruh baya dengan rambut disasak tinggi yang tampaknya menentang gravitasi dan hukum aerodinamika. Brenda adalah pelanggan tetap yang menganggap kolam renang umum ini sebagai perpanjangan *spa* pribadinya, lengkap dengan hak prerogatif untuk mengkritik teknik renang orang lain dengan suara melengking yang bisa memecahkan kaca di frekuensi yang tepat. Hari ini, ia tampak lebih kaku dari biasanya, bibirnya mengerucut membentuk garis tipis ketidaksetujuan permanen.
+
+Dan di sisi lain, bergerombol di dekat tangga masuk kolam dangkal, adalah "Skuadron Combro Meledak"—begitu mereka menamai diri minggu ini, nama geng mereka berubah secepat mode rambut remaja. Mereka terdiri dari empat remaja tanggung dengan tingkat energi yang hanya bisa disaingi oleh mesin cuci yang korsleting. Mereka terkenal karena menyelundupkan makanan ringan ke area kolam, sebuah pelanggaran berat terhadap Aturan Nomor 8 ("Makanan dan minuman hanya boleh dikonsumsi di area kafetaria yang ditentukan, kecuali air putih dalam botol transparan tanpa merek dagang yang mencolok"). Hari ini, selundupan mereka adalah sekantong besar kentang goreng lembek yang dibeli dari warung seberang jalan, yang kualitasnya sering dipertanyakan bahkan oleh kucing liar setempat.
+
+Agus menghela napas. Ia bisa merasakan potensi gangguan terhadap dua puluh tujuh putaran meditatifnya. Ia memutuskan untuk mempercepat pemanasan dan segera masuk ke air, berharap larut dalam klorin encer sebelum drama tak terhindarkan dimulai.
+
+## Proyektil Pertama dan Eskalasi yang Tak Terhindarkan
+
+Semua dimulai, seperti kebanyakan bencana skala kecil yang absurd, karena kesalahpahaman dan sepotong karbohidrat berminyak. Rian "Si Jangkung", pemimpin de facto Skuadron Combro Meledak (karena dialah yang paling tinggi dan memiliki jaket paling norak), sedang mencoba melakukan trik melempar kentang goreng ke udara dan menangkapnya dengan mulut. Ini adalah manuver yang membutuhkan presisi, koordinasi, dan tingkat kebosanan yang luar biasa.
+
+Sayangnya, pada lemparan ketiga, sebuah hembusan angin aneh yang hanya bisa dijelaskan sebagai "angin iseng kolam renang" atau mungkin efek kupu-kupu dari seekor ngengat yang bersin di Bolivia, meniup kentang goreng malang itu keluar jalur. Alih-alih mendarat di mulut Rian, kentang itu terbang melintasi permukaan air yang tenang, melakukan busur parabola yang mengesankan, sebelum mendarat dengan suara *'plop'* lembut tepat di puncak sanggul Brenda van der Hooven yang kokoh.
+
+Keheningan menyelimuti kolam selama sekitar 0,7 detik. Cukup lama bagi semua orang untuk memproses apa yang baru saja terjadi. Agus, yang baru saja memulai putaran pertamanya, berhenti di tengah kayuhan, kepalanya menyembul dari air seperti periskop kapal selam yang kebingungan.
+
+Brenda tidak bergerak. Ia hanya perlahan mengangkat tangan, jari-jarinya gemetar karena amarah yang membara, dan menyentuh puncak kepalanya. Ketika ia menarik tangannya kembali, kentang goreng lembek itu menempel di ujung jarinya, berkilauan karena minyak dan air kolam.
+
+"Ka-lian..." desis Brenda, suaranya bergetar seperti dawai cello yang terlalu kencang. Ia memutar kepalanya perlahan, matanya menyipit ke arah Skuadron Combro Meledak. "Beraninya... mengotori... mahakarya rambutku... dengan... *ini*?" Ia mengangkat kentang goreng itu seolah-olah itu adalah bukti kejahatan perang.
+
+Rian dan kawan-kawan membeku. Mereka tahu mereka dalam masalah besar. "Eh, Bu... itu... anu... nggak sengaja," gagap Dodi "Si Pendek", anggota skuadron yang selalu bertugas meminta maaf.
+
+"Tidak sengaja?" pekik Brenda, suaranya naik satu oktaf. "Apakah gravitasi tidak sengaja? Apakah kebodohan remaja itu tidak sengaja? Ini adalah deklarasi perang terhadap kebersihan dan tata krama!"
+
+Dan dengan itu, Brenda, dalam sebuah gerakan impulsif yang akan disesalinya (atau mungkin tidak), mengambil botol semprotan berisi 'air mineral murni dari mata air pegunungan Himalaya' (yang Agus curigai hanyalah air keran) dan menyemprotkannya dengan ganas ke arah Skuadron Combro Meledak.
+
+Itu adalah tembakan pertama. Skuadron Combro Meledak, merasa diserang secara tidak adil (mereka hanya bersalah atas kecerobohan kuliner, bukan agresi langsung), membalas. Sekantong kentang goreng menjadi gudang amunisi mereka. Perang Makanan Kolam Renang Tirta Asri Jaya Sentosa Abadi telah resmi dimulai.
+
+## Sudut Pandang dari Pusaran Kekacauan
+
+**Perspektif Agus Purnomo:**
+Agus hanya ingin menyelesaikan dua puluh tujuh putarannya. Hanya itu. Tapi sekarang, air kolam yang seharusnya tenang menjadi medan perang. Kentang goreng melesat di udara seperti rudal mini berwarna kuning pucat. Ia melihat sepotong timun acar (dari mana datangnya?) terbang melewati telinga kirinya. Seseorang melemparkan pelampung lengan berbentuk bebek yang mendarat dengan bunyi 'kwak' menyedihkan di punggung seorang bapak-bapak yang sedang mencoba gaya punggung. Agus mencoba melanjutkan renangnya, menggunakan gaya dada sebagai manuver defensif, kepalanya tetap di bawah air selama mungkin, hanya muncul sesekali untuk mengambil napas dan menghindari proyektil terbaru – yang sekarang termasuk sandal jepit dan bola plastik berwarna-warni. *Ini benar-benar mengganggu jadwal meditasiku,* pikir Agus getir sambil mengelak dari sebungkus keripik singkong yang terbang rendah. *Dan aku cukup yakin keramik yang hilang di dasar kolam itu membentuk pola wajah Pak Bejo jika dilihat dari sudut yang tepat.*
+
+**Perspektif Brenda van der Hooven:**
+Ini adalah penghinaan! Serangan terencana terhadap dirinya, simbol kerapian dan keanggunan di tengah lautan kekumuhan ini! Kentang goreng di rambutnya hanyalah awal. Sekarang mereka melemparkan segala macam sampah padanya! Ia melihat Dodi Si Pendek mencoba melemparinya dengan donat pelampung. *Donat!* Simbol kemalasan dan kalori kosong! Brenda membalas dengan menyiramkan sebotol penuh *conditioner* alpukat organiknya (yang secara ilegal ia bawa ke tepi kolam) ke arah musuh-musuhnya. Ia merasa seperti pahlawan wanita dalam film laga murahan, membela benteng terakhir peradaban (yaitu, sanggulnya) dari serbuan kaum barbar berminyak. *Mereka akan membayar untuk ini! Akan kulaporkan ke manajemen! Jika aku bisa menemukan manajemennya,* pikirnya sambil berlindung di balik pancuran jamur.
+
+**Perspektif Pak Joko "Si Peluit Legendaris":**
+Pak Joko, penjaga kolam renang merangkap filsuf paruh waktu dan juara bertahan lomba makan kerupuk tingkat RT, mengamati kekacauan itu dari kursi plastiknya yang nyaman. Di pangkuannya terbentang koran kemarin, halaman teka-teki silang hampir penuh terisi. Ia meniup peluitnya beberapa kali, tetapi suaranya tenggelam oleh pekikan Brenda dan tawa Skuadron Combro Meledak. *Hmm, menurun lima huruf: 'Senjata dadakan berbahan dasar tepung kentang'? Jawabannya pasti 'Kentang',* gumamnya sambil menulis di kolom TTS. Ia mencatat dalam buku log (yang kemungkinan besar akan hilang besok): "Pukul 07:48. Terjadi insiden pelemparan objek tak dikenal yang diduga berasal dari produk umbi-umbian. Kondisi air kolam: agak berminyak. Jumlah bebek karet yang terlibat: satu (sebagai korban tak bersalah). Tindakan yang diambil: meniup peluit (kurang efektif), melanjutkan mengisi TTS (sangat efektif untuk menjaga kewarasan)." Baginya, ini hanyalah episode lain dalam serial panjang keanehan Kolam Renang Tirta Asri Jaya Sentosa Abadi. Ia bahkan bertaruh dengan Pak Bejo siapa yang akan kehabisan amunisi lebih dulu.
+
+**Perspektif Rian "Si Jangkung":**
+Ini adalah hari terbaik! Siapa sangka kentang goreng bisa begitu menyenangkan? Awalnya memang tegang waktu kena rambut Bu Brenda, tapi sekarang? Ini pesta! Semua orang melempar apa saja! Ia berhasil mengenai sasaran – papan aturan reyot – dengan sandal jepit dari jarak sepuluh meter. Keren! Teman-temannya bersorak. Ia melihat Agus Purnomo mencoba berenang di tengah kekacauan, tampak seperti ikan salmon yang tersesat di medan perang saus tomat. Rian merasa sedikit kasihan, tapi hei, kapan lagi bisa ikut perang makanan di kolam renang? Ia mengambil segenggam penuh kentang goreng terakhir. *Oke, ini untuk serangan pamungkas!* pikirnya, membidik pelampung flamingo merah muda raksasa yang entah milik siapa.
+
+## Penyebab Sejati dan Resolusi yang Lembek
+
+Di tengah hiruk-pikuk lemparan kentang, siraman *conditioner*, dan manuver renang defensif Agus, ada satu detail kecil yang terlewat oleh semua orang, kecuali mungkin oleh seekor kecoa yang sedang mengamati dari balik lubang pembuangan air. Penyebab sebenarnya dari angin aneh yang memulai seluruh insiden ini bukanlah efek kupu-kupu dari Bolivia.
+
+Itu adalah Pak Bejo di loket tiket. Ia baru saja mencoba membuka kaleng biskuit wafer tua warisan neneknya. Tutup kaleng itu sangat rapat. Dalam usahanya yang penuh perjuangan, ia tanpa sengaja menyenggol kipas angin besar berdebu di sebelahnya, membuatnya berputar sebentar ke arah kolam, menciptakan hembusan angin mikro yang tepat waktu untuk menerbangkan kentang goreng Rian. Kaleng itu akhirnya terbuka, tetapi biskuit di dalamnya sudah berubah menjadi bubuk halus beraroma kapur barus. Pak Bejo menghela napas kecewa, sama sekali tidak menyadari kekacauan yang secara tidak langsung telah ia ciptakan beberapa meter jauhnya. Ini adalah contoh klasik dari apa yang para filsuf sebut sebagai "Efek Kaleng Biskuit Nenek Bejo".
+
+Perang makanan itu sendiri berakhir bukan karena intervensi otoritas atau kesadaran kolektif, tetapi karena alasan yang jauh lebih prozaik: kehabisan amunisi. Skuadron Combro Meledak telah melemparkan kentang goreng terakhir mereka. Brenda telah menyemprotkan tetes terakhir air mineral Himalaya palsunya dan mengorbankan seluruh botol *conditioner* alpukatnya. Amunisi lain seperti sandal jepit dan pelampung mulai terasa kurang memuaskan.
+
+Ketenangan yang canggung pun turun. Air kolam kini berkilauan dengan lapisan tipis minyak, dihiasi remah-remah kentang, beberapa helai rambut palsu (entah dari mana), dan seekor bebek karet yang mengambang terbalik dengan ekspresi pasrah.
+
+Agus Purnomo akhirnya menyelesaikan putaran kedua puluh tujuhnya, meskipun dengan gaya yang lebih mirip orang panik daripada meditasi. Ia keluar dari kolam, meneteskan campuran air klorin dan minyak kentang, melewati Brenda yang sedang mencoba memperbaiki sanggulnya dengan tatapan membunuh, dan Skuadron Combro Meledak yang kini tampak sedikit menyesal (atau mungkin hanya lapar lagi).
+
+Pak Joko meniup peluitnya sekali lagi, kali ini terdengar jelas dalam keheningan. "Baiklah, semuanya!" serunya dengan nada datar. "Sesuai Aturan Nomor 23B sub-ayat 4: 'Dalam kasus terjadinya kontaminasi area kolam oleh produk makanan non-standar, denda kolektif akan dikenakan berdasarkan volume perkiraan kontaminan dibagi dengan akar kuadrat dari jumlah bebek karet yang terlibat'. Jadi... mari kita hitung."
+
+Tidak ada yang mengerti apa maksudnya, tapi semua orang tampak terlalu lelah dan berminyak untuk berdebat. Agus hanya mengambil handuk lumba-lumbanya yang sekarang beraroma kentang goreng dan berjalan menuju ruang ganti, merenungkan apakah Rabu depan ia harus mencoba kolam renang di kota sebelah. Mungkin di sana tidak ada aturan tentang unggas air atau efek kaleng biskuit. Mungkin.
+
+---
+**Illustration:** "An absurd, chaotic scene at a public swimming pool. In the center, a man (Agus Purnomo) is trying to swim breaststroke calmly, but the water around him is filled with floating french fries and stray flip-flops. In the background, a middle-aged woman with a huge, elaborate hairdo (Brenda van der Hooven) is screaming indignantly with a soggy french fry stuck on her hair, while teenagers (Skuadron Combro Meledak) are gleefully throwing more fries and a donut-shaped pool float. A bored-looking pool attendant (Pak Joko) sits in his chair nearby, ignoring the chaos and diligently filling out a crossword puzzle. The pool water has a visible oily sheen. Cartoonish, slightly exaggerated style, vibrant colors despite the slightly grimy setting."

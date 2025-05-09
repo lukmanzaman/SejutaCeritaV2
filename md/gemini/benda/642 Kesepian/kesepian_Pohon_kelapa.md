@@ -1,0 +1,56 @@
+# Konspirasi Sabut di Sudut Pantai
+
+## Perspektif Sebatang Pohon yang Rumit
+
+Kelapa Sungsang bukanlah pohon kelapa biasa. Tentu, ia memiliki batang yang menjulang, meskipun sedikit miring ke kiri seolah sedang mencoba menguping percakapan antara angin laut dan pasir pantai. Ia juga punya daun-daun hijau panjang yang gemerisik dengan cara yang, menurut standar pohon kelapa pada umumnya, cukup konvensional. Tapi di dalam serat-serat kayunya, di kedalaman akarnya yang mencengkeram tanah berpasir, Kelapa Sungsang menyimpan kerumitan perasaan yang akan membuat psikoanalis paling berpengalaman pun menyerah dan memutuskan untuk beralih profesi menjadi penjual es cincau.
+
+Masalah utamanya, setidaknya menurut interpretasi Kelapa Sungsang sendiri terhadap sinyal-sinyal internal yang membingungkan, adalah rasa sepi. Bukan sepi jenis "tidak ada pohon lain di sekitar" – toh, di sepanjang pantai itu berjejer puluhan kerabat jauhnya, semua sibuk dengan urusan fotosintesis masing-masing. Bukan pula sepi jenis "tidak ada tupai yang mampir" – beberapa ekor makhluk pengerat itu justru terlalu sering mampir, terutama saat musim kelapa muda, meninggalkan bekas gigitan menyebalkan yang merusak estetika buah.
+
+Tidak, kesepian Kelapa Sungsang lebih bersifat... struktural. Ia merasa daun-daunnya kurang memiliki kehidupan sosial yang memadai. Mereka hanya bergoyang jika ada angin, sebuah interaksi yang terasa sangat pasif dan satu arah. Ia mendambakan percakapan yang lebih berarti, mungkin debat filosofis tentang manfaat pupuk kandang versus pupuk kimia, atau gosip terbaru tentang pohon bakau di ujung tanjung yang kabarnya menjalin hubungan terlarang dengan ganggang laut. Akarnya pun terasa kurang gaul. Mereka hanya diam di dalam tanah, sesekali berebut nutrisi dengan akar rumput liar yang tidak sopan. Alangkah menyenangkannya jika mereka bisa mengadakan pesta dansa bawah tanah, bertukar cerita tentang cacing tanah paling gemuk atau batu kerikil paling menarik yang mereka temui.
+
+Dan buah kelapanya! Oh, buah kelapanya adalah sumber kecemasan tersendiri. Mereka hanya menggantung di sana, menunggu jatuh atau dipetik. Sungguh sebuah eksistensi pasif yang menyedihkan. Kelapa Sungsang sering membayangkan buah-buahnya bisa melakukan sesuatu yang lebih proaktif, mungkin membentuk tim voli pantai atau memulai klub membaca buku-buku tentang meteorologi. Perasaan ini, campuran antara kebosanan akut dan harapan sosial yang tidak terpenuhi, mengendap di intisari batangnya, membuatnya merasa murung dan, ya, kesepian dalam skala botanikal yang monumental.
+
+## Ritual Pagi Pak Broto dan Musik Pengusir Sepi
+
+Setiap pagi, tepat pukul tujuh lewat tiga menit, sesosok manusia akan mendekati Kelapa Sungsang. Namanya Pak Broto, seorang pensiunan pegawai kantor pos yang kini mendedikasikan masa tuanya untuk hobi-hobi yang oleh sebagian besar tetangganya dianggap "agak lain". Salah satu hobi utamanya adalah berbicara dengan Kelapa Sungsang.
+
+Pak Broto, dengan kacamata tebal bertengger di hidungnya dan topi pandan yang sedikit miring (mirip kemiringan Kelapa Sungsang, sebuah kebetulan yang sering membuatnya merasa memiliki ikatan khusus dengan pohon itu), yakin seyakin-yakinnya bahwa Kelapa Sungsang adalah makhluk yang sangat kesepian. Ia sampai pada kesimpulan ini setelah berbulan-bulan melakukan observasi mendalam, yang sebagian besar terdiri dari duduk di bangku reyot di dekat pohon sambil mengunyah roti isi selai kacang dan menatap dedaunan.
+
+"Selamat pagi, Sungsang," sapa Pak Broto setiap hari, menepuk-nepuk lembut batang pohon yang kasar. "Bagaimana tidurmu? Angin semalam agak kencang, ya? Pasti kau kedinginan dan kesepian."
+
+Kelapa Sungsang, tentu saja, tidak menjawab. Ia hanya gemerisik sedikit, yang oleh Pak Broto diinterpretasikan sebagai anggukan sedih. Padahal, kemungkinan besar itu hanya respons alami terhadap perubahan suhu pagi atau sekadar reaksi terhadap sentuhan tangan Pak Broto yang agak lengket karena sisa selai kacang.
+
+Untuk mengatasi 'kesepian' Sungsang, Pak Broto punya serangkaian ritual. Pertama, ia akan membacakan berita utama dari koran kemarin. "Inflasi naik lagi, Sungsang. Harga cabai makin pedas di kantong. Kasihan rakyat kecil. Kau beruntung jadi pohon, tidak perlu pusing soal uang belanja." Kelapa Sungsang, yang konsep uang dan inflasinya setara dengan pemahaman seekor ubur-ubur tentang fisika kuantum, hanya bisa merasakan getaran suara Pak Broto di batangnya.
+
+Ritual kedua adalah sesi musik. Pak Broto akan mengeluarkan ponsel tuanya, yang layarnya sudah retak di beberapa tempat, dan memutar lagu-lagu dangdut koplo dengan volume maksimal. "Ini lagu penyemangat, Sungsang! Biar kau tidak murung terus!" teriak Pak Broto mengatasi suara gendang dan suling yang memekakkan telinga. Bagi Kelapa Sungsang, getaran frekuensi rendah dari musik itu terasa aneh, seperti ada sekawanan kumbang raksasa sedang berpesta di dalam tanah di sekitar akarnya. Bukan tidak menyenangkan, tapi jelas bukan solusi untuk masalah 'sosialita daun' yang dihadapinya.
+
+Kadang, Pak Broto mencoba hal lain. Mengajarkan teka-teki silang ("Menurun 5 huruf: Bagian pohon tempat buah tumbuh? D... A... H... A... N! Betul kan, Sungsang?"), menceritakan ulang plot sinetron yang ditontonnya semalam, atau bahkan mencoba menggelitik pangkal batang pohon dengan bulu ayam. Semua usahanya didasari niat baik dan keyakinan mutlak bahwa ia sedang menjalankan misi mulia untuk menyelamatkan sebatang pohon dari jurang keputusasaan.
+
+## Misteri Selai Kacang dan Kucing Nirwana
+
+Di tengah interaksi absurd antara Pak Broto dan Kelapa Sungsang, ada satu elemen konstan lain: seekor kucing belang tiga gembul bernama Statistik. Nama itu diberikan oleh Pak Broto sendiri, bukan karena kucing itu pandai matematika, tapi karena kehadirannya di sekitar Kelapa Sungsang hampir sama pastinya dengan data statistik curah hujan bulanan.
+
+Statistik memiliki satu tujuan hidup yang jelas: mencuri roti isi selai kacang Pak Broto. Setiap pagi, saat Pak Broto sedang asyik membacakan berita atau memutar dangdut, Statistik akan menyelinap, bergerak dengan kelincahan yang mengejutkan untuk ukurannya, dan dengan satu gerakan cepat, menyambar roti yang biasanya diletakkan Pak Broto di atas bangku. Pak Broto akan menggerutu, Statistik akan kabur ke balik semak-semak sambil membawa hasil curiannya, dan Kelapa Sungsang akan tetap gemerisik tanpa peduli. Ini adalah bagian tak terpisahkan dari ekosistem kecil di sudut pantai itu.
+
+Namun, ada satu detail kecil yang luput dari perhatian Pak Broto, dan bahkan mungkin dari kesadaran Kelapa Sungsang sendiri. Salah satu akar Kelapa Sungsang, akar nomor tujuh dari arah barat daya (pohon kelapa tidak benar-benar menghitung akarnya, tapi jika mereka melakukannya, akar ini akan mendapat nomor itu), memiliki masalah gatal kronis. Gatal ini bukan gatal biasa, tapi jenis gatal yang menusuk, persisten, dan terletak tepat di bagian yang paling tidak mungkin untuk digaruk oleh mekanisme internal pohon mana pun. Gatal ini seringkali menjadi sumber utama kegelisahan Kelapa Sungsang, jauh melebihi masalah daun yang kurang sosial atau buah yang pasif. Kesepian yang dirasakannya mungkin lebih merupakan proyeksi dari ketidaknyamanan fisik yang tak terpecahkan ini.
+
+Hari itu, ritual berjalan seperti biasa. Pak Broto membacakan artikel tentang penemuan spesies baru kecebong di pedalaman Kalimantan. Kelapa Sungsang mencoba fokus pada sensasi angin di daun teratasnya. Statistik mengintai dari balik rumpun pandan, matanya terpaku pada roti isi selai kacang yang tergeletak menggoda di bangku.
+
+Saat Pak Broto lengah, sibuk mencari tombol 'play' di ponsel tuanya untuk memulai sesi dangdut pagi, Statistik beraksi. Namun kali ini, ada sedikit perbedaan. Mungkin karena terlalu bersemangat, atau mungkin karena ada kepiting kecil yang tiba-tiba mencapit ekornya, Statistik sedikit kehilangan keseimbangan saat mendarat setelah melompat dari bangku. Roti isi selai kacang terlepas dari mulutnya dan, dengan lintasan parabola yang anehnya presisi, mendarat tepat di pangkal batang Kelapa Sungsang, di area di mana akar nomor tujuh yang gatal itu paling dekat dengan permukaan tanah.
+
+Selai kacang yang lengket dan agak kasar itu, entah bagaimana, memberikan gesekan yang pas pada titik gatal yang menyiksa itu.
+
+## Epifani Pohon dan Kebingungan Pensiunan
+
+Bagi Kelapa Sungsang, sensasi itu seperti sebuah pencerahan. Gatal yang selama ini menghantuinya, yang menyamar sebagai kesepian eksistensial, tiba-tiba lenyap, digantikan oleh rasa lega yang luar biasa. Seolah beban berat terangkat dari serat-serat kayunya. Daun-daunnya, yang tadinya hanya gemerisik pasif, kini bergoyang dengan energi baru, seolah sedang menari salsa mengikuti irama internal yang hanya bisa didengarnya. Beberapa buah kelapa muda bahkan tampak sedikit bergoyang lebih riang dari biasanya.
+
+Pak Broto, yang akhirnya berhasil memutar lagu 'Kereta Malam' versi koplo, menoleh dan tertegun. "Wah, Sungsang! Kau terlihat... ceria sekali hari ini!" serunya, sama sekali tidak menyadari peran penting selai kacang dan kucing pencuri dalam transformasi mendadak ini. "Pasti karena musiknya, ya? Aku tahu kau suka dangdut!"
+
+Ia tersenyum puas, merasa misinya berhasil. Pohon kesepian itu akhirnya menemukan kebahagiaannya berkat intervensi musik terapeutiknya. Ia sama sekali tidak memperhatikan sisa-sisa roti dan noda selai kacang di pangkal pohon, yang dengan cepat mulai menarik perhatian semut-semut lokal.
+
+Di balik semak, Statistik menjilati mulutnya, sedikit kecewa karena kehilangan sarapannya, tapi juga merasa puas karena berhasil menyebabkan sedikit kekacauan. Ia kemudian meringkuk dan tertidur, bermimpi tentang lautan selai kacang dan tikus-tikus berukuran raksasa.
+
+Kelapa Sungsang, kini bebas dari gatal kronisnya, mulai merenungkan hal-hal baru. Mungkin daun-daunnya tidak perlu terlalu sosial. Mungkin akar-akarnya sudah cukup bahagia dengan kehidupan bawah tanah mereka. Mungkin buah kelapa memang ditakdirkan untuk menggantung dan menunggu. Kesepian yang dirasakannya tadi pagi terasa begitu jauh, seperti ingatan tentang musim kemarau yang telah lama berlalu. Kini, ia punya masalah filosofis baru untuk dipikirkan: mengapa manusia begitu terobsesi dengan selai yang terbuat dari kacang tanah? Sungguh misteri yang jauh lebih menarik daripada harga cabai atau plot sinetron. Dan mengapa Pak Broto selalu memakai topi yang miringnya sama persis dengannya? Apakah ini semacam kode rahasia alam semesta? Pertanyaan-pertanyaan ini membuatnya tetap sibuk, dan yang terpenting, tidak lagi merasa sepi, setidaknya sampai gatal berikutnya muncul atau sampai Statistik mencuri sesuatu yang lain dengan cara yang tak terduga.
+
+---
+**Illustration:** "A slightly tilted coconut tree (named Kelapa Sungsang) looking unusually cheerful, its leaves swaying energetically. At its base, a smear of peanut butter is visible, attracting ants. Nearby, an elderly man (Pak Broto) with thick glasses and a tilted hat is beaming proudly while holding an old, cracked smartphone playing loud music. A fat, three-colored cat (Statistik) is peeking from behind a bush, looking slightly disappointed but mischievous. The setting is a sunny beach corner. Absurdist humor style, vibrant colors."

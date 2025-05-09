@@ -1,0 +1,82 @@
+# Elegi Sendok Plastik Terakhir di Astagamala
+
+## Ratapan Perut dan Kilauan Plastik
+
+Kota Astagamala sedang tidak baik-baik saja. Bukan sekadar tidak baik-baik saja level "banjir tahunan datang lagi" atau "politisi lokal tertangkap basah menggelapkan dana pembangunan taman bermain tupai albino". Ini adalah jenis tidak baik-baik saja yang fundamental, yang menggerogoti dari dalam, dimulai dari organ yang paling jujur: perut. Kelaparan melanda Astagamala dengan intensitas yang membuat iklan mi instan terasa seperti film dokumenter tentang kelimpahan ekstrem.
+
+Namun, Astagamala adalah tempat yang aneh. Di tengah keroncongan massal yang menciptakan simfoni disonan di setiap sudut jalan, ada sebuah obsesi kolektif yang menolak untuk padam, sebuah cahaya redup di ujung terowongan malnutrisi: barang sekali pakai. Ya, Anda tidak salah baca. Gelas plastik bekas minum air keran (sebelum kerannya kering), sedotan warna-warni yang tak lagi punya cairan untuk disedot, piring kertas bernoda saus tomat imajiner, kantong kresek yang menyimpan harapan kosong – semua ini menjadi komoditas berharga, simbol status, bahkan objek pemujaan terselubung.
+
+Wiro Tungkus adalah salah satu penganut aliran aneh ini. Perutnya mengeluarkan bunyi-bunyian yang bisa menyaingi orkestra gamelan yang sedang latihan perang, tapi pikirannya lebih sering tertuju pada koleksi pembungkus permen "Kunyah Gembira Edisi Fauna Langka Kutub Selatan Sekali Pakai" miliknya. Ia curiga ada yang mencuri pembungkus bergambar Pinguin Kaisar Bermain Ukulele miliknya kemarin malam. Prioritas, pikir Wiro sambil mengelus perutnya yang cekung, harus tetap dijaga.
+
+"Ini bukan sekadar pembungkus, ini artefak peradaban!" serunya pada sekelompok lalat yang berdengung lesu di dekat tempat sampahnya yang ironisnya kosong melompong, kecuali beberapa debu dan selembar tisu bekas yang terlalu tipis untuk dikoleksi. Lalat-lalat itu, yang juga kelaparan, tampak tidak terkesan. Mungkin mereka lebih menghargai sisa remah roti daripada kilauan holografik pinguin musikal.
+
+Kehidupan di Astagamala berjalan dalam ritme absurd ini. Pagi hari diisi dengan antrean panjang di depan kantor Departemen Krisis Sementara dan Solusi Sekali Pakai (DKTS3P), sebuah lembaga pemerintah yang namanya saja sudah cukup menjelaskan tingkat keputusasaan sekaligus optimisme aneh yang melingkupi kota. Siang hari dihabiskan untuk berburu barang sekali pakai langka di pasar gelap atau sekadar menatap nanar etalase toko yang hanya memajang udara kosong dalam kemasan blister pack premium. Malam hari? Malam hari adalah waktu untuk merenung, mendengarkan perut bernyanyi, dan mungkin, jika beruntung, menemukan sedotan bengkok dengan motif garis-garis hijau-ungu yang belum pernah dilihat sebelumnya.
+
+## Sang Dewi Birokrasi dan Piring Harapan Fana
+
+Nona Serbetta Tisuandi adalah kepala DKTS3P. Ia adalah perwujudan birokrasi yang dipadatkan menjadi sosok wanita paruh baya dengan setelan blazer warna beige kusam (yang ia klaim sebagai "warna netralitas efisiensi sekali pakai") dan kacamata berbingkai tebal yang selalu melorot sedikit di hidungnya, memberinya ekspresi perpaduan antara kebingungan permanen dan keyakinan fanatik.
+
+Nona Tisuandi percaya sepenuh hati bahwa jawaban atas semua masalah dunia, terutama kelaparan di Astagamala, terletak pada inovasi barang sekali pakai yang lebih canggih. "Kelaparan," ia pernah berpidato dengan suara monoton yang anehnya meyakinkan, "pada hakikatnya adalah masalah logistik kemasan. Jika kita bisa mengemas kekosongan dengan lebih efisien, mungkin perut akan merasa lebih… terstruktur." Logika ini disambut dengan anggukan kepala lemah dari para stafnya yang sama laparnya.
+
+Proyek terbarunya, yang diumumkan dengan kemeriahan minimalis (hanya satu balon helium yang kempes dan sebuah spanduk kain perca bertuliskan "Solusi Ada Di Sini! (Sementara)"), adalah "Piring Kebahagiaan Sekali Saji". Ini bukan sembarang piring kertas. Menurut brosur promosi yang dicetak di kertas tisu daur ulang kualitas terendah, piring ini dibuat dari "serat harapan terkompresi" dan dilapisi dengan "lapisan optimisme tipis". Yang paling revolusioner: setelah makanan (jika ada) di atasnya habis disantap, piring itu sendiri konon bisa dimakan. "Sebuah solusi nutrisi siklus tertutup!" gembar-gembor Nona Tisuandi.
+
+Berita tentang Piring Kebahagiaan menyebar seperti gosip murahan di Astagamala. Antrean di depan kantor DKTS3P menjadi tiga kali lipat lebih panjang. Orang-orang rela menukar koleksi tutup botol soda edisi terbatas mereka hanya untuk selembar piring kertas berwarna krem pucat itu. Wiro Tungkus, meskipun skeptis, ikut mengantre. Perutnya lebih keras berteriak daripada biasanya, mungkin mencium aroma harapan palsu yang samar dari gedung DKTS3P.
+
+"Apakah ini benar-benar bisa dimakan?" tanya seorang wanita kurus kering di depan Wiro, memegang piringnya seolah itu adalah relik suci.
+"Tentu saja!" sahut pria di belakangnya dengan keyakinan membabi buta. "Nona Tisuandi tidak mungkin salah. Ini teknologi sekali pakai termutakhir!"
+Wiro hanya bisa menghela napas. Ia mendapat bagiannya, sebuah piring yang terasa lebih ringan dari udara dan berbau seperti kardus basah. Ia menatapnya lama, kemudian melirik pembungkus permen Pinguin Ukulele yang berhasil ia temukan kembali (terselip di dalam sepatu botnya yang bolong). Entah mengapa, pembungkus permen itu terasa lebih menjanjikan. Di baliknya, tercetak diagram aneh yang tampak seperti instruksi melipat origami yang terlalu rumit untuk seekor pinguin. Ia mengabaikannya, memasukkan kembali pembungkus itu ke sakunya. Prioritas: mencari sesuatu untuk ditaruh di atas Piring Kebahagiaan ini, bahkan jika itu hanya sebutir debu berukuran besar.
+
+## Sang Alkemis Busa dan Pasar Gelap Kegelapan Perut
+
+Sementara Nona Tisuandi sibuk mendistribusikan harapan kertas, di sudut lain Astagamala yang lebih kumuh, sains (atau sesuatu yang menyerupainya) sedang bekerja. Profesor Karetus Gelang, seorang pria dengan rambut menyerupai sarang burung gereja setelah badai dan jas lab yang bernoda zat tak teridentifikasi, adalah ilmuwan gila residen kota itu. Spesialisasinya: makanan alternatif dari bahan-bahan yang sebaiknya tidak dijadikan makanan.
+
+Penemuan terbarunya adalah "Nutri-Foam", busa padat berwarna abu-abu kehijauan yang disemprotkan dari tabung mirip alat pemadam kebakaran mini. Keunggulannya? Menurut Profesor Gelang, Nutri-Foam mengandung "spektrum penuh nutrisi esensial hipotetis" dan hadir dalam berbagai rasa kejutan. Kata kuncinya adalah "kejutan". Satu semprotan bisa terasa seperti ayam panggang madu yang lezat, semprotan berikutnya bisa terasa seperti aspal panas setelah hujan, dan semprotan setelahnya? Mungkin rasa "kesepian di hari Minggu sore" atau "kaus kaki pemain bola setelah pertandingan final".
+
+"Konsistensi adalah musuh inovasi!" seru Profesor Gelang pada kucing liar kurus yang menatap tabung Nutri-Foam dengan curiga. "Dengan Nutri-Foam, setiap gigitan adalah petualangan! Sekali pakai, tentu saja. Setelah Anda menelannya... yah, pengalamannya selesai."
+
+Nutri-Foam, meskipun tidak populer di kalangan mereka yang masih memiliki sedikit sisa indra perasa, menemukan pasarnya di wilayah abu-abu ekonomi Astagamala. Di sinilah Jambal Roti berkuasa. Jambal adalah sosok licin dengan senyum yang terlalu lebar dan mata yang selalu bergerak, seolah menghitung potensi keuntungan dari setiap helaan napas orang di sekitarnya. Ia mengoperasikan pasar gelap dari belakang sebuah toko kelontong yang sudah lama bangkrut, menjual apa saja yang langka dan diinginkan – mulai dari garpu plastik edisi perdana yang sudah menguning hingga Piring Kebahagiaan palsu (terbuat dari kertas koran bekas yang dilumuri lem kanji).
+
+"Nutri-Foam? Tentu saja punya!" kata Jambal pada Wiro yang tampak putus asa. "Rasa spesial hari ini: 'Mimpi Demam di Pabrik Karet'. Hanya tiga tutup botol langka atau satu set lengkap pembungkus permen edisi serangga tropis."
+Wiro menggeram. Ia tidak punya serangga tropis. Ia hanya punya fauna kutub selatan. "Bagaimana dengan Piring Kebahagiaan asli?"
+Jambal tertawa, suara seraknya menggema di gang sempit itu. "Asli? Palsu? Apa bedanya kalau perutmu kosong, kawan? Piring tetaplah piring. Sama-sama tidak bisa dimakan." Ia mengedipkan mata. "Tapi kalau kau mau yang 'asli', harganya lima tutup botol dan janji untuk tidak memberitahu Nona Tisuandi aku menjual barangnya."
+
+Wiro pergi dengan tangan hampa, perutnya semakin melilit. Ia mengeluarkan lagi pembungkus permen Pinguin Ukulele. Diagram di baliknya tampak mengejeknya. Lipatan-lipatan aneh, garis putus-putus, simbol panah kecil. Apa artinya ini? Apakah ini petunjuk harta karun? Atau sekadar desain iseng dari departemen pemasaran Kunyah Gembira yang sedang bosan?
+
+## Kegagalan Kertas dan Penemuan Tak Sengaja
+
+Hari-hari berlalu, dan Piring Kebahagiaan Sekali Saji terbukti persis seperti yang disiratkan oleh bisikan sinis Jambal Roti: sebuah kegagalan kolosal berlapis optimisme tipis. Orang-orang mencoba memakannya dengan berbagai cara. Direbus, digoreng, dipanggang, bahkan diblender menjadi smoothie kardus yang menyedihkan. Hasilnya selalu sama: rasa sakit perut tambahan di atas kelaparan yang sudah ada. Piring itu memang sekali pakai, dalam artian sekali coba dimakan, Anda tidak akan mau mencobanya lagi.
+
+Kekecewaan menyelimuti Astagamala seperti kabut pagi yang terbuat dari debu dan keputusasaan. Tumpukan Piring Kebahagiaan yang tak termakan mulai menggunung di sudut-sudut jalan, menjadi monumen ironis bagi solusi sekali pakai yang gagal. Nona Tisuandi, dalam konferensi pers darurat (yang hanya dihadiri oleh seekor kecoa dan wartawan dari buletin internal DKTS3P), menyatakan bahwa ini adalah "fase uji coba tak terduga" dan bahwa data yang dikumpulkan "sangat berharga untuk iterasi produk berikutnya". Tidak ada yang percaya padanya lagi.
+
+Profesor Gelang, di sisi lain, terus bereksperimen. Ia berhasil menciptakan Nutri-Foam rasa baru: "Keheningan Canggung Saat Bertemu Mantan di Lorong Sempit". Rasanya, menurut satu-satunya sukarelawan (yang dibayar dengan janji Nutri-Foam rasa "Gaji Pertama"), sangat spesifik dan agak menyedihkan.
+
+Di tengah kekacauan ini, Wiro Tungkus mencapai titik terendahnya. Perutnya bukan lagi keroncongan, tapi meraung seperti monster mitologi yang terbangun dari tidur panjang. Koleksi pembungkus permennya tampak hampa makna sekarang. Bahkan kilauan Pinguin Ukulele terasa mengejek. Dalam keputusasaan absolut, duduk di antara tumpukan sampah Piring Kebahagiaan yang gagal, tangannya mulai bergerak tanpa sadar. Ia mengeluarkan pembungkus permen Pinguin Ukulele itu lagi. Kali ini, ia tidak hanya menatap diagramnya. Ia mulai melipatnya.
+
+Lipatan pertama. Lipatan kedua. Mengikuti garis putus-putus, mencocokkan simbol panah. Anehnya, kertas tipis itu terasa kokoh di tangannya, seolah memang dirancang untuk ini. Bentuknya mulai berubah. Bukan origami bangau atau perahu. Sesuatu yang lebih... geometris. Lebih... fungsional?
+
+Tiba-tiba, saat lipatan terakhir selesai, sesuatu terjadi. Pembungkus permen yang kini berbentuk seperti antena parabola mini itu mulai bergetar pelan di tangannya. Ia mengeluarkan dengungan lembut, nada tinggi yang nyaris tak terdengar. Wiro menatapnya dengan bingung, lalu ke langit.
+
+Dan di sana, di langit kelabu Astagamala, sebuah titik muncul. Titik itu semakin besar, semakin jelas. Sebuah drone. Bukan drone pengintai mainan atau drone pengantar pizza (konsep yang sudah lama punah di Astagamala). Ini adalah drone besar, berwarna perak kusam, dengan logo pemerintah yang hampir pudar di sisinya. Drone pengantar bantuan darurat. Model lama yang semua orang kira sudah jadi besi tua.
+
+Drone itu melayang turun, baling-balingnya meniupkan debu dan harapan ke wajah Wiro. Sebuah kompartemen terbuka di bagian bawahnya, dan sebuah paket jatuh dengan bunyi gedebuk lembut di depan Wiro. Paket itu berisi makanan. Makanan sungguhan! Roti, keju, buah kalengan, bahkan sebungkus kecil biskuit cokelat.
+
+Wiro menatap makanan itu, lalu ke antena pembungkus permen di tangannya. Diagram itu bukan sekadar desain. Itu adalah instruksi. Instruksi untuk mengaktifkan alat pemanggil darurat sekali pakai, tersembunyi di balik gambar Pinguin Kaisar Bermain Ukulele. Sebuah fitur keamanan tersembunyi dari era ketika pemerintah masih berpikir tentang rencana darurat jangka panjang, sebelum terobsesi dengan solusi sementara sekali pakai. Pembungkus permen itu adalah kunci yang terlupakan.
+
+## Siklus Absurditas yang Baru
+
+Kabar tentang drone penyelamat menyebar lebih cepat daripada berita kegagalan Piring Kebahagiaan. Pembungkus permen Kunyah Gembira Edisi Fauna Langka Kutub Selatan Sekali Pakai mendadak menjadi barang paling dicari di Astagamala, mengalahkan popularitas tutup botol dan sedotan langka. Orang-orang berebut mencari sisa-sisa permen yang mungkin masih ada, berharap menemukan kunci keberuntungan mereka sendiri.
+
+Namun, ada satu masalah kecil. Makanan yang dikirim oleh drone itu, meskipun nyata dan bergizi, datang dalam kemasan yang luar biasa rumit. Plastik berlapis-lapis, segel vakum ganda, kotak kardus dengan kunci kombinasi tiga digit, dan instruksi pembukaan yang dicetak dalam huruf mikroskopik dengan bahasa Proto-Astagamala Kuno. Membuka satu kaleng buah persik membutuhkan waktu rata-rata tiga jam, satu set alat pertukangan dasar, dan tingkat kesabaran seorang biksu Zen.
+
+Astagamala selamat dari kelaparan akut, hanya untuk menghadapi krisis baru: frustrasi pembukaan kemasan dan tumpukan sampah super rumit yang kini menggunung lebih tinggi dari tumpukan Piring Kebahagiaan.
+
+Nona Serbetta Tisuandi, tak pernah kehilangan kesempatan untuk birokrasi, segera mengumumkan solusi. "Ini adalah tantangan logistik pasca-konsumsi!" serunya dalam rapat darurat DKTS3P (kali ini dihadiri oleh beberapa warga yang berhasil membuka paket makanan mereka). "Solusinya? Tentu saja, inovasi sekali pakai! Saya perkenalkan: Mesin Daur Ulang Sekali Pakai Ultra-Efisien!"
+
+Mesin yang diusulkannya akan mengubah sampah kemasan rumit itu menjadi... barang sekali pakai lainnya. Patung-patung mini Nona Tisuandi yang bisa digunakan sekali sebagai pemberat kertas sebelum hancur menjadi debu. Sisir sekali pakai yang giginya rontok setelah satu kali sisiran. Gantungan kunci sekali pakai yang talinya putus saat pertama kali digunakan.
+
+Sementara itu, Profesor Karetus Gelang sedang sibuk di labnya, mencoba mengembangkan "Anti-Nutri-Foam", sebuah zat yang diharapkan bisa melarutkan sisa-sisa Nutri-Foam rasa aneh yang masih menempel di sudut-sudut kota (dan di beberapa perut). Jambal Roti, selalu adaptif, kini mengkhususkan diri menjual "alat pembuka kemasan sekali pakai premium" dengan harga selangit – obeng mini berlapis emas, gunting laser bertenaga baterai jam tangan, dan buku panduan "Membuka Kaleng Persik untuk Pemula".
+
+Dan Wiro Tungkus? Setelah menikmati biskuit cokelat pertamanya dalam beberapa bulan (proses membukanya memakan waktu dua hari dan mengorbankan sendok garpu terakhirnya), ia kembali ke kebiasaan lamanya. Ia mulai mengumpulkan lagi pembungkus permen Kunyah Gembira. Bukan hanya edisi Kutub Selatan, tapi semua edisi. Jaga-jaga, pikirnya sambil mengamati diagram Pinguin Ukulele yang kini terasa begitu penting. Siapa tahu kapan lagi sebuah barang sekali pakai yang remeh bisa menyelamatkan hari, atau setidaknya, menunda kelaparan sampai krisis sekali pakai berikutnya tiba. Siklus di Astagamala terus berputar, didorong oleh perut yang kosong dan obsesi pada hal-hal yang dirancang untuk dibuang.
+
+---
+**Illustration:** "An absurdly complex food package delivered by a retro-futuristic government drone sits on a dusty street in the dilapidated city of Astagamala. In the foreground, a gaunt man (Wiro Tungkus) is carefully folding a brightly colored candy wrapper shaped like a penguin playing a ukulele, ignoring the chaotic scene of failed paper plates (Piring Kebahagiaan) piled up like snowdrifts behind him. In the distance, another absurdly designed machine labeled 'Disposable Recycling Machine' is churning out tiny, useless disposable statues. The overall mood is a mix of desperation, dark humor, and bizarre obsession with single-use items. Style should be reminiscent of quirky, satirical science fiction illustrations."

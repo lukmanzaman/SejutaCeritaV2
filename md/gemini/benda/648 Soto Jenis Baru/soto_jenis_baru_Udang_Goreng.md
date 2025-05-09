@@ -1,0 +1,110 @@
+# Kudapan Kontradiktif Koki Kompulsif
+
+Di sudut kota yang terkenal karena koleksi lubang jalannya yang mengalahkan kawah bulan dalam hal jumlah dan kedalaman artistik, berdirilah sebuah warung makan bernama "Sentosa Sementara". Nama itu dipilih bukan karena filosofi mendalam tentang kefanaan eksistensi, melainkan karena pemiliknya, Parto Panggul, kehabisan cat saat sedang menulis plang nama dan memutuskan bahwa itu sudah cukup bagus. Parto adalah seorang pria yang antusiasmenya terhadap inovasi kuliner berbanding terbalik dengan tingkat keberhasilannya. Ide-idenya seringkali melampaui batas nalar, logika, dan kadang-kadang, hukum fisika dasar. Kreasi terbarunya, yang ia yakini akan merevolusi dunia persotoan dan pergorengan sekaligus, adalah "Soto Udang Goreng". Sebuah konsep yang bagi kebanyakan orang terdengar seperti upaya sengaja untuk menghancurkan dua hal baik sekaligus.
+
+Warung Sentosa Sementara sendiri adalah sebuah studi kasus dalam kekacauan yang terorganisir secara longgar. Meja-mejanya sedikit miring, memaksa pelanggan untuk mengembangkan otot perut secara tidak sadar saat makan agar kuah tidak tumpah. Dindingnya dihiasi kalender tahun 1998 yang menampilkan pose-pose canggung model sabun colek, serta beberapa bercak misterius yang Parto klaim sebagai "seni abstrak spontan akibat ledakan panci presto minor". Namun, hari ini, suasana di warung terasa lebih tegang dari biasanya. Ada aura antisipasi yang aneh, seperti menunggu hasil ujian nasional sambil menahan bersin. Ini karena hari ini adalah hari penghakiman untuk Soto Udang Goreng. Dua sosok penting dijadwalkan datang untuk memberikan penilaian mereka.
+
+Yang pertama tiba adalah Renggo Rumit, seorang kritikus makanan yang namanya saja sudah cukup membuat para koki di seluruh penjuru kota berkeringat dingin dan mempertanyakan pilihan karir mereka. Renggo terkenal bukan hanya karena lidahnya yang setajam silet baru, tetapi juga karena obsesinya pada hal-hal trivial yang tidak ada hubungannya dengan rasa. Ia pernah memberikan ulasan buruk pada sebuah restoran bintang lima hanya karena ujung serbetnya terlipat pada sudut 89 derajat, bukan 90 derajat yang sempurna. Ia melangkah masuk ke warung Parto dengan ekspresi wajah seolah baru saja mencium bau kaus kaki basah yang ditinggalkan di bawah terik matahari selama seminggu. Matanya yang kecil dan tajam langsung memindai setiap sudut warung, mencatat setiap ketidaksempurnaan dengan presisi seorang auditor pajak yang sangat, sangat bosan.
+
+"Panggul," sapa Renggo datar, suaranya kering seperti kerupuk yang lupa diangkat. "Saya harap kreasi terbaru Anda ini lebih masuk akal daripada 'Gulai Otak Merpati Terbang' Anda yang terakhir. Burung-burung malang itu bahkan tidak terlihat menikmati prosesnya."
+
+Parto, yang sudah menyiapkan senyum paling lebarnya (yang sedikit bergetar di ujung), menyahut, "Ah, Tuan Rumit! Selamat datang! Kali ini berbeda! Ini perpaduan sempurna antara kelembutan kuah soto dan kegaringan udang goreng! Harmoni kontradiksi!"
+
+Sebelum Renggo sempat melontarkan sarkasme berikutnya, pintu warung terbuka lagi. Kali ini, yang masuk adalah Ibu Juminten Jeli dari Badan Standardisasi Hidangan Nusantara Absurd (BSHNA). BSHNA adalah lembaga birokrasi yang didirikan setelah insiden "Nasi Goreng Meledak Nasional" tahun 1978, sebuah peristiwa tragis yang melibatkan sebutir telur puyuh yang terlalu antusias dan reaksi berantai tak terduga pada bumbu dapur standar. Sejak saat itu, BSHNA bertugas memastikan bahwa semua hidangan baru memenuhi standar keamanan, kelayakan, dan, yang paling penting, tingkat keabsurdan yang dapat diterima secara nasional. Ibu Juminten adalah perwujudan birokrasi itu sendiri: berkacamata tebal, rambut disanggul ketat seolah takut ada ide liar yang lolos, dan membawa setumpuk formulir yang tingginya menyaingi Gunung Semeru dalam skala miniatur.
+
+"Selamat siang, Bapak Parto Panggul," kata Ibu Juminten dengan nada monoton yang bisa membuat mesin fotokopi tertidur. "Saya di sini untuk melakukan verifikasi kelayakan hidangan inovatif Anda, 'Soto Udang Goreng', sesuai dengan protokol BSHNA nomor 42-Omega-Zeta-Primbon. Mohon siapkan dokumen pendukung, termasuk analisis kimia kuah, sertifikat asal-usul udang, dan rekaman audio desibel kerenyahan udang pasca-penggorengan."
+
+Parto menelan ludah. Ini akan menjadi hari yang panjang.
+
+## Misteri Dapur Parto
+
+Narator kisah ini, kebetulan adalah saya, Sigit Susahsenyum, keponakan Parto yang dibayar dengan janji manis semangkuk soto (dan kadang-kadang permen kaki kadaluwarsa jika Paman sedang berbaik hati). Saya harus mengakui, Paman Parto adalah sosok inspiratif, dalam artian dia menginspirasi orang untuk bertanya-tanya bagaimana dia bisa bertahan hidup sejauh ini. Dapurnya adalah laboratorium seorang ilmuwan gila yang menyambi jadi koki. Panci-panci penyok tergantung di dinding seperti trofi dari pertempuran sengit melawan hukum termodinamika. Ada blender yang mengeluarkan suara seperti kucing terjepit pintu, dan oven yang suhunya lebih dipengaruhi oleh mood Paman Parto daripada oleh kenop pengatur suhu.
+
+Hari ini, dapur terasa lebih magis dari biasanya. Paman Parto sedang mempersiapkan Soto Udang Goreng andalannya. Prosesnya, harus saya katakan, sedikit... non-konvensional. Udang-udang segar pilihan (yang menurut Paman didapatkan dari nelayan yang hanya melaut saat bulan purnama sambil menyanyikan lagu dangdut koplo) digoreng dalam minyak kelapa murni yang sebelumnya telah 'diberkati' dengan lantunan mantra Jawa kuno yang Paman temukan di balik bungkus kacang rebus. Katanya, ini untuk memastikan kerenyahan yang 'transendental'.
+
+Kuah sotonya sendiri adalah sebuah epik. Kaldunya dibuat dari ayam kampung jenis 'Ayam Tertawa Tengah Malam' yang diternakkan secara eksklusif di lereng gunung berapi aktif, dan hanya diberi makan biji wijen pilihan sambil diperdengarkan rekaman siaran berita cuaca 24 jam nonstop. Paman Parto bersumpah ini memberikan 'kedalaman rasa yang meramalkan masa depan'. Rempah-rempahnya? Rahasia dapur, katanya, sambil mengedipkan mata dan hampir menusuk matanya sendiri dengan sebatang serai.
+
+Namun, ada satu item di rak bumbu yang selalu menarik perhatian saya, sekaligus membuat Paman Parto sedikit gugup jika ditanya. Sebuah botol kaca berwarna ungu gelap, berisi cairan yang berkilauan seperti galaksi mini yang sedang diskon. Labelnya ditulis tangan dengan agak gemetar: "Ekstrak Kejut Semesta - Hanya Untuk Pengkilap Panci!". Setiap kali saya bertanya tentang itu, Paman selalu mengalihkan pembicaraan atau tiba-tiba merasa perlu membersihkan sesuatu di sudut terjauh dapur. "Oh, itu? Bukan apa-apa, Git. Hanya pembersih super kuat peninggalan kakek buyut. Jangan disentuh, bahaya!" katanya hari ini, sambil buru-buru menyembunyikannya di belakang toples kerupuk udang raksasa. Aneh, karena panci-panci Paman Parto tidak pernah terlihat lebih mengkilap dari sepatu bot kotor.
+
+Sementara Paman Parto sibuk meracik mahakaryanya, di ruang makan, Renggo Rumit sedang mengukur sudut kemiringan meja dengan aplikasi ponselnya, sementara Ibu Juminten mulai membacakan pasal demi pasal dari formulir BSHNA dengan suara datar yang menghipnotis. Suasananya begitu absurd, saya hampir lupa bahwa ini semua demi semangkuk soto.
+
+## Dialog di Meja Penghakiman
+
+Akhirnya, dengan iringan musik imajiner yang dramatis (setidaknya di kepala Paman Parto), dua mangkuk Soto Udang Goreng tersaji di hadapan Renggo Rumit dan Ibu Juminten Jeli. Presentasinya... unik. Udang goreng renyah ditata rapi di atas permukaan kuah soto berwarna kuning keemasan yang sedikit berkilauan (apakah itu normal?). Beberapa udang tampak seperti sedang melakukan formasi renang indah, sementara yang lain terlihat seperti mencoba melarikan diri dari mangkuk. Aroma yang menguar adalah campuran kompleks antara gurihnya kaldu ayam, harumnya rempah soto, dan... sesuatu yang lain. Sesuatu yang samar-samar mengingatkan pada bau ozon setelah badai petir atau kaus kaki yang baru disetrika.
+
+Renggo Rumit menatap mangkuk itu dengan tatapan seorang ahli patologi yang memeriksa spesimen langka yang berpotensi mematikan. Ia mengambil sendoknya, mengamatinya sejenak (mungkin memeriksa refleksi dirinya atau mencari cacat mikroskopis), lalu mengarahkannya ke kuah.
+
+"Panggul," mulai Renggo, nadanya sedingin es batu di kutub utara. "Secara filosofis dan kuliner, ini adalah sebuah paradoks. Soto adalah tentang kelembutan, perendaman, peleburan rasa. Udang goreng adalah tentang kegaringan, tekstur yang kontras, momen kriuk yang fana. Menggabungkan keduanya sama saja seperti mencoba menjodohkan kucing dengan penyedot debu. Bagaimana Anda mengatasi hukum entropi kedua yang menyatakan bahwa udang goreng yang direndam dalam kuah panas tak terhindarkan akan menjadi... lembek?"
+
+Paman Parto, yang sudah mempersiapkan jawaban ini, menyeringai. "Ah, Tuan Rumit, di situlah letak kejeniusan saya! Dengan teknik penggorengan mantra Jawa kuno dan lapisan pelindung tak kasat mata dari minyak kelapa bertuah, kegaringan udang ini akan bertahan cukup lama untuk dinikmati! Setidaknya... beberapa detik pertama."
+
+Sementara Renggo merenungkan jawaban itu dengan kening berkerut, Ibu Juminten sudah sibuk dengan penanya, mencoret-coret formulirnya. "Bapak Parto," katanya tanpa mengangkat kepala. "Formulir 7B/SUG/Alpha-Omega, bagian IV, sub-bagian C, paragraf 3a, mengenai 'Koefisien Kerenyahan Udang Pasca-Perendaman dalam Kuah Bersuhu Referensi 78.4 Derajat Celcius Selama Interval Waktu Standar 3.7 Detik'. Apakah Anda sudah melakukan pengukuran kuantitatif dengan alat 'Kriuk-o-Meter' standar BSHNA tipe Gamma-9?"
+
+"Eh... Kriuk-o-Meter saya sedang dipinjam tetangga untuk mengukur kerenyahan genteng rumahnya, Bu," jawab Paman Parto, sedikit panik. "Tapi saya jamin, kriuknya ada di level 'Memuaskan Secara Spiritual'!"
+
+"Hmm," gumam Ibu Juminten, membuat catatan. "'Level Kerenyahan: Memuaskan Secara Spiritual (Belum Terstandarisasi)'. Ini akan memerlukan rapat komite tambahan."
+
+Sebagai narator yang setia (dan lapar), saya harus mengatakan, Paman Parto tampak sangat meyakinkan. Renggo Rumit terlihat jelas... terdiam. Mungkin terpesona oleh kompleksitas rasa yang belum pernah ia bayangkan? Wajahnya memang sedikit pucat dan matanya agak berputar, tapi itu pasti karena intensitas pengalaman kuliner ini. Dan Ibu Juminten? Dia terlihat begitu fokus pada formulirnya, mengagumi ketelitian prosedur BSHNA yang luar biasa. Tangannya sedikit gemetar saat menulis, mungkin karena antisipasi untuk mencicipi hidangan revolusioner ini. Ya, pasti begitu.
+
+## Penyimpangan Absurd
+
+Sebelum momen sakral pencicipan dimulai, suasana tegang dipecahkan oleh perdebatan sengit antara Paman Parto dan Ibu Juminten mengenai detail yang tampaknya sangat krusial: orientasi potongan serai dalam kuah soto.
+
+"Berdasarkan amandemen terbaru BSHNA nomor 1138-Kapa-Lambda mengenai 'Optimalisasi Pelepasan Aroma Sereh dalam Medium Cair Berbasis Kaldu Unggas'," jelas Ibu Juminten sambil menunjuk sebatang serai yang mengapung di mangkuknya, "potongan seharusnya melintang dengan sudut 45 derajat relatif terhadap permukaan kuah, bukan membujur seperti ini!"
+
+"Tapi, Bu!" bantah Paman Parto, gesturnya penuh semangat. "Potongan membujur memungkinkan serat-serat serai melepaskan esensinya secara perlahan dan berkelanjutan! Ini adalah seni! Bukan sains pemotongan rumput!"
+
+Perdebatan ini berlangsung selama beberapa menit, melibatkan referensi pada jurnal kuliner obskur, tradisi nenek moyang yang dipertanyakan, dan fisika fluida dasar yang diterapkan pada batang serai. Sementara mereka berdua asyik berargumen, Renggo Rumit hanya menatap kosong pada udang goreng di mangkuknya. Satu udang tampak sedikit berkedut. Atau mungkin itu hanya imajinasi Renggo karena kurang tidur setelah semalaman mencoba menyusun garpu makannya berdasarkan nomor seri.
+
+Di tengah perdebatan serai, saya jadi teringat cerita Paman tentang BSHNA. Lembaga itu, katanya, punya sejarah yang lebih aneh dari hidangan yang mereka awasi. Pernah ada standar wajib untuk "tingkat kelucuan" bentuk tahu isi, dan peraturan tentang "jumlah minimal gelembung udara per sentimeter kubik" dalam adonan bakwan. Mereka bahkan pernah mencoba menetapkan standar warna optimal untuk kuah rawon, yang berakhir dengan kekacauan karena perbedaan persepsi warna antar anggota komite (salah satunya buta warna parsial dan bersikeras kuah rawon seharusnya berwarna biru langit).
+
+Dan jangan lupakan rekam jejak Paman Parto sendiri. Sebelum Soto Udang Goreng, ada "Es Krim Rasa Trotoar" (yang rasanya persis seperti namanya, lengkap dengan nuansa debu dan sedikit aroma karet ban), dan "Pepes Tikus Sawah Organik" (yang untungnya hanya pepesan tahu biasa yang diberi nama bombastis untuk menarik perhatian, sebuah strategi pemasaran yang gagal total karena justru membuat orang kehilangan nafsu makan). Kegagalan-kegagalan ini, kata Paman, hanyalah batu loncatan menuju mahakaryanya yang sekarang.
+
+Perdebatan serai akhirnya mereda ketika Ibu Juminten menyadari bahwa formulirnya hampir basah oleh uap soto, sebuah pelanggaran protokol BSHNA yang jauh lebih serius daripada orientasi potongan serai. Fokus pun kembali pada tugas utama: mencicipi hidangan kontroversial ini. Udang-udang di mangkuk tampak menunggu dengan sabar, atau mungkin hanya pasrah pada nasib mereka yang basah dan tidak pasti.
+
+## Momen Pencicipan
+
+Dengan keraguan yang terlihat jelas bahkan dari jarak beberapa meter, Renggo Rumit akhirnya mengangkat sendok berisi kuah soto, sepotong daging ayam, dan sebuah udang goreng yang tampak heroik namun jelas sudah mulai kehilangan kegaringannya. Ia menutup mata sejenak, mungkin berdoa atau mengucapkan selamat tinggal pada indra perasanya, lalu memasukkan sendok itu ke mulutnya.
+
+Keheningan menyelimuti warung. Bahkan lalat yang biasanya berdengung di sekitar lampu neon tampak menahan napas. Mata Renggo Rumit tiba-tiba terbuka lebar. Sangat lebar. Pupil matanya melebar dan menyempit dengan cepat, seperti lensa kamera yang mencoba fokus pada sesuatu yang tidak mungkin. Lalu, hal aneh terjadi. Ia mulai bergumam. Bukan gumaman biasa, tapi rentetan suara yang terdengar seperti campuran Bahasa Sansekerta kuno, klik modem dial-up era 90-an, dan dengkuran lembut seekor walrus. Tangannya meraih serbet kertas di meja dan, dengan kecepatan yang mengejutkan, mulai menggambar diagram konstelasi bintang yang rumit dan tampak tidak ada di peta langit manapun yang dikenal manusia.
+
+Di sebelahnya, Ibu Juminten Jeli, demi menjalankan tugasnya, juga menyendok Soto Udang Goreng itu. Reaksinya tidak kalah dramatis, meskipun berbeda. Setelah menelan suapan pertama, wajahnya yang biasanya kaku dan tanpa ekspresi tiba-tiba menjadi hidup. Matanya berkilat-kilat dengan pemahaman mendalam yang aneh. Ia berdiri tegak dari kursinya, merobek tumpukan formulir BSHNA di tangannya menjadi confetti, dan mulai bergerak. Bukan sekadar bergerak, tapi melakukan tarian interpretatif yang liar dan ekspresif. Gerakannya menggambarkan perjuangan birokrasi melawan jiwa manusia yang bebas, penderitaan mengisi formulir rangkap tujuh, dan keindahan absurd dari sebuah peraturan tentang ukuran minimal tauge. Ia menggunakan sendok sotonya sebagai properti, mengayunkannya di udara seperti tongkat konduktor orkestra gila.
+
+"Luar biasa!" seru saya, sang narator yang naif ini, kepada Paman Parto yang berdiri membeku di samping saya. "Lihat, Paman! Soto ini membangkitkan jiwa seni mereka! Kritikus menjadi astronom, birokrat menjadi penari! Sungguh mahakarya kuliner yang menyentuh jiwa!"
+
+Paman Parto tidak menjawab. Wajahnya pucat pasi. Matanya tidak tertuju pada Renggo atau Juminten, tapi pada sesuatu di belakang mereka, di dapurnya.
+
+## Kekacauan dan Pengungkapan
+
+Saat Renggo masih sibuk memetakan galaksi baru di serbet dan Juminten berputar-putar menarikan penderitaan formulir 7B, kekacauan mulai menyebar. Seorang bapak-bapak di meja sudut, yang tadi dengan tenang menikmati sotonya, tiba-tiba mulai berbicara... mundur. ".enak sungguh ini Soto .terbalik jadi dunia Kenapa" katanya, sambil menatap bingung ke langit-langit. Seorang ibu-ibu di meja lain, yang baru saja menghabiskan mangkuknya, mulai mendengus dan mencoba merumput di bawah meja, bersikeras bahwa dia adalah seekor kapibara yang merindukan padang rumput basah.
+
+Saat itulah saya, Sigit Susahsenyum, akhirnya menyadari bahwa mungkin ada sesuatu yang sedikit... salah dengan Soto Udang Goreng ini. Sesuatu di luar ranah 'inovasi kuliner'. Mata saya mengikuti arah pandang Paman Parto yang terpaku. Di rak bumbu dapur, botol kaca ungu gelap itu terlihat berbeda. Ada retakan halus di sisinya. Dan dari retakan itu, cairan ungu berkilauan menetes perlahan, satu demi satu, jatuh tepat ke dalam panci besar berisi sisa kuah soto di bawahnya. Panci yang sama yang digunakan untuk menyajikan soto kepada Renggo, Juminten, dan pelanggan lainnya.
+
+"Paman..." bisik saya, "Botol... Ekstrak Kejut Semesta itu..."
+
+Paman Parto akhirnya tersentak dari kebekuannya. Wajahnya penuh penyesalan dan kepanikan. "Oh, tidak, tidak, tidak!" erangnya. "Itu... itu bukan pengkilap panci, Git!"
+
+"Lalu apa?" desak saya, sementara di latar belakang, Renggo mulai mencoba berkomunikasi dengan sendoknya dalam bahasa klik dan siulan.
+
+"Itu... itu peninggalan Kakek Buyut Projo! Dia seorang alkemis... yah, alkemis gagal," gagap Paman Parto. "Dia mencoba membuat logam bernyanyi opera! Ekstrak itu seharusnya bereaksi dengan timah, bukan dengan... kaldu ayam dan udang! Aku hanya... aku hanya ingin sotonya terlihat sedikit lebih berkilau, lebih menarik! Aku pikir setetes kecil tidak akan apa-apa!"
+
+Setetes kecil Ekstrak Kejut Semesta, yang dirancang untuk menggetarkan atom logam hingga menghasilkan nada tinggi, ternyata memiliki efek yang jauh lebih... psikoaktif pada bahan organik kompleks seperti kuah soto dan sistem saraf manusia. Pantas saja kuahnya berkilauan aneh. Itu bukan kilauan kaldu yang kaya, tapi kilauan realitas yang mulai bengkok.
+
+## Resolusi Absurd
+
+Kekacauan di Warung Sentosa Sementara mencapai puncaknya ketika Renggo Rumit berhasil 'mengajarkan' sendoknya untuk menyanyikan aria dari opera La Traviata (meskipun nadanya agak fals) dan Ibu Juminten mencapai grand finale tariannya dengan mencoba menggunakan mangkuk soto kosong sebagai topi. Sirene terdengar di kejauhan, mungkin dipanggil oleh tetangga yang bingung melihat kapibara jadi-jadian merumput di depan warung.
+
+Namun, yang terjadi selanjutnya sungguh di luar dugaan. Ketika petugas BSHNA (yang datang untuk menjemput Ibu Juminten dan mungkin menyegel warung) tiba dan menyaksikan pemandangan sureal itu, mereka tidak marah. Mereka malah... tertarik. Setelah beberapa diskusi alot (dan upaya menenangkan Renggo yang kini mencoba menerjemahkan puisi Vogon ke dalam Bahasa Isyarat Sendok), BSHNA mengambil keputusan yang sangat BSHNA-sekali.
+
+Alih-alih menutup Warung Sentosa Sementara, mereka justru menciptakan kategori baru dalam regulasi kuliner nasional: "Hidangan Nusantara dengan Efek Samping Psikoaktif Ringan dan/atau Mengubah Persepsi Realitas Sementara". Soto Udang Goreng Parto Panggul, dengan segala keanehannya, menjadi hidangan percontohan pertama yang disetujui di bawah kategori ini. Tentu saja, dengan beberapa syarat: setiap mangkuk harus disertai label peringatan setebal novel pendek yang menjelaskan potensi efek samping, mulai dari "kecenderungan berbicara mundur" hingga "keinginan tak terkendali untuk menari interpretatif tentang birokrasi".
+
+Renggo Rumit, setelah efek ekstrak mereda (meskipun ia masih sesekali mengklik dan bersiul tanpa sadar), menulis ulasan paling membingungkan dalam sejarah karirnya. Separuh ulasannya ditulis dalam bahasa yang menyerupai suara lumba-lumba yang sedang pilek, namun diakhiri dengan pemberian lima bintang penuh karena "pengalaman transendental yang membuka cakra ketiga, keempat, dan mungkin kelima-belas saya, serta membuat saya menghargai simetri asimetris sendok garpu".
+
+Ibu Juminten Jeli? Ia menemukan panggilan hidupnya yang baru. Ia mengundurkan diri dari BSHNA keesokan harinya dan membuka sebuah studio tari bernama "Gerak Birokrasi Jiwa", yang dengan cepat menjadi populer di kalangan pegawai negeri yang stres dan seniman avant-garde.
+
+Dan Paman Parto? Ia menjadi selebriti kuliner instan. Warungnya ramai dikunjungi orang-orang yang penasaran atau mencari 'pencerahan' singkat. Namun, ketenarannya datang dengan harga: ia kini harus mengisi formulir pelaporan efek samping harian untuk setiap mangkuk soto yang terjual, diawasi ketat oleh divisi baru BSHNA, "Divisi Pengawasan Hidangan Halusinogen Ringan".
+
+Dan begitulah Paman Parto Panggul, sang koki kompulsif, secara tidak sengaja menjadi pahlawan kuliner absurd, membuktikan bahwa kadang-kadang, sedikit kekacauan kosmik adalah bumbu terbaik dalam hidup. Atau mungkin, seperti yang saya curigai sekarang sambil menatap tangan saya yang tampak sedikit berkilauan ungu, itu hanya efek sisa dari Ekstrak Kejut Semesta yang tidak sengaja saya hirup saat mencoba membersihkan tumpahannya di dapur tadi pagi. Siapa tahu? Yang jelas, soto di sini jadi jauh lebih menarik.
+
+---
+**Illustration:** "An absurd, chaotic scene inside a small Indonesian eatery. In the center, food critic Renggo Rumit, eyes swirling hypnotically, is drawing complex star charts on a napkin while holding a spoon that seems to glow faintly. Next to him, bureaucrat Ibu Juminten Jeli is performing a wild interpretive dance, tearing up official forms like confetti, using a soup ladle as a prop. Chef Parto Panggul watches in horror from the kitchen doorway, pointing at a cracked, glowing purple bottle labeled 'Ekstrak Kejut Semesta' dripping into a large soup pot. Other patrons exhibit bizarre behavior: one speaks backwards with speech bubbles reversed, another munches grass under a table like a capybara. The Soto Udang Goreng (soup with fried shrimp) in the bowls looks strangely iridescent. Style: Cartoonish, surreal, reminiscent of Douglas Adams' absurdity."

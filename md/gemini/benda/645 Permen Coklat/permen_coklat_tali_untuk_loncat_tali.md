@@ -1,0 +1,104 @@
+# Balada Kliwon dan Tali Pengikat Nasib Cokelat
+
+Kliwon Saputra, seorang pria yang mendekati usia di mana orang mulai serius mempertimbangkan warna kaus kaki mereka, adalah spesialis. Spesialisasinya, yang tertera dengan tinta agak luntur pada kartu nama yang jarang ia bagikan, adalah "Analis Senior Divisi Klasifikasi Kekenyalan Nougat dan Distribusi Logistik Kacang Mede", sebuah jabatan yang terdengar jauh lebih penting daripada kenyataannya di Pabrik Cokelat Kolosal "Manis Menggigit Jaya Abadi". Sehari-hari, Kliwon lebih banyak berurusan dengan formulir berwarna pastel yang membingungkan dan mesin fotokopi yang sepertinya memiliki dendam pribadi terhadapnya.
+
+Namun, di balik fasad pegawai biasa yang sedikit kusut, bersemayam sebuah jiwa yang dipenuhi hasrat membara. Bukan hasrat akan promosi jabatan atau liburan ke pantai berpasir sintetis (seperti yang ditawarkan paket korporat tahunan), melainkan hasrat akan sebuah kenangan rasa: Coklat Senja Merekah Rasa Teh Melati. Permen legendaris ini, sebuah mahakarya alkimia gula dan kakao dengan sentuhan floral yang halus, sudah lama dihentikan produksinya karena alasan yang hanya diketahui oleh para petinggi pabrik dan mungkin beberapa tikus arsip yang sangat terinformasi. Kliwon meyakini penghentian produksi ini adalah kejahatan terhadap kemanusiaan, atau setidaknya terhadap seleranya.
+
+Suatu Selasa pagi yang lembap, saat Kliwon sedang berjuang meyakinkan mesin penjual minuman otomatis bahwa uang koinnya bukanlah ancaman eksistensial terhadap sistem moneter, selembar memo berwarna magenta mencolok menempel di papan pengumuman komunal. Memo itu mengumumkan "Kompetisi Loncat Tali Antar Departemen Tahunan Ke-37: Melompat Menuju Efisiensi Cokelat!", sebuah acara yang biasanya diabaikan Kliwon dengan efisiensi seorang profesional penghindar aktivitas fisik. Namun, satu baris di bagian bawah memo itu, ditulis dengan font yang hampir tidak terbaca, menarik perhatiannya seperti magnet menarik klip kertas yang kesepian: "Hadiah Utama: Pasokan Seumur Hidup Cokelat Eksperimental 'Nostalgia Nirwana' – Diciptakan untuk Membangkitkan Kenangan Rasa Terindah Anda!"
+
+Jantung Kliwon berdebar lebih kencang daripada mesin pengaduk *ganache* yang terlalu bersemangat. Nostalgia Nirwana! Mungkinkah ini? Reinkarnasi Coklat Senja Merekah? Sebuah harapan tipis, namun cukup kuat untuk membuatnya melakukan sesuatu yang sangat tidak rasional: mengisi formulir pendaftaran. Atau setidaknya, dia *berniat* mengisi formulir pendaftaran. Yang sebenarnya terjadi adalah dia secara tidak sengaja menumpahkan kopi paginya ke tumpukan formulir keluhan tentang sistem ventilasi baru di mejanya, dan dalam kepanikannya membersihkan kekacauan, dia keliru memasukkan formulir pendaftaran kompetisi loncat tali ke dalam amplop internal bertanda "URGENT: Keluhan Suhu Kantor – Segera Proses!".
+
+Beberapa hari kemudian, sebuah interkom di mejanya berderak hidup. "Kliwon Saputra, Divisi Nougat-Mede. Harap segera melapor ke Arena Latihan Sektor 7-Gamma untuk sesi orientasi Kompetisi Loncat Tali. Bawa sepatu yang sesuai. Kegagalan mematuhi akan dianggap sebagai pelanggaran terhadap Klausul Partisipasi Wajib Karyawan Pasal 113 Ayat C Paragraf Biru."
+
+Kliwon membeku. Pasal 113 Ayat C Paragraf Biru? Dia bahkan tidak tahu ada paragraf berwarna. Jelas ada kesalahan. Dia mencoba menjelaskan kesalahpahaman ini kepada suara monoton di interkom, tetapi hanya dijawab dengan suara statis dan klik yang tegas. Tampaknya, nasib dan birokrasi pabrik yang kejam telah berkonspirasi untuk menyeretnya ke dalam dunia atletik amatir yang paling ia hindari.
+
+## Sektor 7-Gamma dan Aroma Ambisi yang Membekas
+
+Sektor 7-Gamma bukanlah tempat yang menyenangkan. Terletak di perut pabrik yang lembap, di antara deretan tangki fermentasi biji kakao raksasa dan jalur pipa beruap yang mengeluarkan desisan misterius, area itu lebih mirip ruang interogasi yang didekorasi ulang oleh badut depresi daripada arena latihan. Lantainya dilapisi karet berwarna cokelat kusam yang lengket, dan udaranya kental dengan aroma aneh campuran keringat gugup, disinfektan beraroma lemon palsu, dan sedikit bau cokelat gosong.
+
+Di tengah ruangan, sekelompok karyawan lain berdiri dengan canggung, mengenakan berbagai tingkat pakaian olahraga yang tidak serasi. Ada seorang wanita dari departemen akuntansi yang memakai *headband* tenis era 80-an, seorang pria kekar dari bagian keamanan yang tampak bingung mengapa celana kargonya dianggap tidak "sesuai", dan sesosok robot pembersih lantai model lama, R0-B3RT, yang berdengung pelan di sudut, tampaknya terdaftar karena kesalahan interpretasi perintah "bersihkan arena".
+
+Dan kemudian ada Blenda van Der Wafel. Jika ambisi bisa diukur dalam kilauan *spandex* dan intensitas senyum kaku, Blenda adalah supernova. Juara bertahan tiga kali, perwakilan Departemen Pemasaran Inovatif (sebuah departemen yang terkenal karena menciptakan slogan-slogan seperti "Cokelat Kami: Tidak Beracun, Mungkin!"), Blenda memancarkan aura kompetitif yang begitu kuat hingga hampir mengental di udara lembap. Sepatu loncat talinya, yang konon dibuat khusus dari kulit ular sintetis dan bertatahkan serpihan *nougat* karamel asli (pelanggaran aturan sanitasi pabrik yang diabaikan secara misterius), berkilauan di bawah lampu neon yang berkedip-kedip.
+
+Seorang pria kecil berkumis tebal yang memperkenalkan dirinya sebagai Pak Dibyo, Koordinator Kompetisi (dan merangkap jabatan sebagai Kepala Divisi Pembuangan Sampah Cokelat Kadaluwarsa), mulai memberikan pengarahan dengan antusiasme yang dipaksakan.
+
+"Selamat datang, para pelompat pemberani! Calon-calon pahlawan efisiensi cokelat!" serunya, suaranya bergema aneh di ruangan itu. "Ingat, kompetisi ini bukan hanya tentang kecepatan atau ketahanan. Ini tentang *semangat*, *sinergi*, dan *kemampuan untuk tidak tersandung kabel sendiri di depan manajemen*!"
+
+Kliwon merasa mual. Dia melirik tali loncat yang dibagikan – seutas tali standar pabrik, terbuat dari polimer daur ulang yang agak kasar, dengan pegangan plastik berwarna oranye pudar. Rasanya dingin dan asing di tangannya. Dia mencoba membayangkan dirinya melompat dengan anggun, tetapi yang muncul di benaknya hanyalah gambar dirinya tersungkur dengan tidak elegan di lantai karet yang lengket.
+
+Saat sesi orientasi berlangsung dengan penjelasan aturan yang membingungkan (aturan 17b: "Penggunaan kilau berlebihan pada alas kaki yang dapat mengganggu konsentrasi lawan dilarang, kecuali pada hari Selasa ketiga setiap bulan ganjil"), Kliwon memperhatikan sesuatu yang aneh di loker usang yang ditugaskan padanya. Di dalamnya, selain bau debu dan keputusasaan samar, tergeletak seutas tali loncat tua. Tali itu berwarna ungu kusam yang aneh, tampak sangat usang, dengan pegangan kayu yang retak-retak. Tidak ada label, tidak ada merek. Hanya tali ungu tua yang terlupakan. Kliwon mengangkat bahu, menganggapnya sampah dari penghuni loker sebelumnya, dan menjejalkannya kembali ke sudut. Detail kecil yang tampak tidak penting, seperti kebanyakan hal dalam hidup Kliwon.
+
+Sebelum babak kualifikasi pertama dimulai, Pak Dibyo membagikan "Permen Penyemangat Juara" kepada setiap peserta. Itu adalah sebongkah cokelat kecil berbentuk bintang yang rasanya... aneh. Bukan tidak enak, tapi juga tidak bisa dibilang lezat. Ada sedikit rasa tanah basah, sedikit rasa logam, dan *aftertaste* seperti baterai 9-volt yang dijilat. Kliwon menelannya dengan ragu, berharap itu setidaknya plasebo. Efeknya, jika ada, tidak langsung terasa.
+
+## Babak Kualifikasi: Rintangan Absurd Menuju Nostalgia Nirwana
+
+Kompetisi Loncat Tali Antar Departemen Tahunan Ke-37 ternyata lebih merupakan serangkaian tes ketahanan psikologis yang disamarkan sebagai acara olahraga. Babak pertama melibatkan loncat tali sambil menyeimbangkan secangkir kecil cokelat cair panas di atas kepala. Pria dari bagian keamanan langsung gugur ketika mencoba melakukan lompatan gaya Rambo dan menyiram dirinya sendiri dengan cairan cokelat panas (yang untungnya tidak terlalu panas, hanya suam-suam kuku dan sangat lengket). Wanita akuntan berhasil beberapa lompatan sebelum *headband*-nya melorot menutupi matanya, menyebabkan dia menabrak dinding dengan bunyi gedebuk yang menyedihkan. R0-B3RT si robot pembersih didiskualifikasi karena sikat berputarnya secara tidak sengaja menyedot tali Pak Dibyo.
+
+Kliwon, entah bagaimana, berhasil lolos. Dia tidak cepat, dia tidak anggun, tetapi dia sangat fokus untuk tidak menumpahkan cokelat cair itu (lebih karena takut harus membersihkannya daripada keinginan untuk menang), sehingga dia melompat dengan kekakuan seorang manekin yang terkejut. Gerakannya begitu lambat dan hati-hati sehingga hampir tidak bisa disebut loncat tali, lebih seperti sedikit bergoyang di tempat. Anehnya, itu berhasil. Blenda, tentu saja, melaluinya dengan mudah, bahkan sempat melakukan beberapa putaran pirouette sambil menjaga cangkirnya tetap stabil, senyumnya tidak pernah goyah.
+
+Babak kedua lebih gila lagi: loncat tali di atas ban berjalan yang bergerak lambat, membawa berbagai macam produk cokelat cacat produksi menuju tempat pembuangan. Para peserta harus melompat di tempat sempit di antara tumpukan cokelat berbentuk aneh dan lolipop yang meleleh. Beberapa peserta gugur karena terpeleset kulit pisang cokelat (produk eksperimental yang gagal total) atau terganggu oleh tatapan kosong mata permen ikan jeli raksasa.
+
+Kliwon mulai merasakan efek aneh dari "Permen Penyemangat Juara". Tangannya sedikit gemetar, dan dia merasakan dorongan aneh untuk mulai menyusun permen-permen cacat di ban berjalan berdasarkan warna. Dia melawan dorongan itu, menyalurkan energi gugupnya ke dalam lompatan-lompatan kecil yang putus asa. Dia melihat Blenda melaju di depannya, melompat lincah di antara permen-permen seolah-olah itu adalah taman bermain pribadinya. Kliwon yakin Blenda sengaja menyenggol tumpukan permen marshmallow berbentuk awan ke arahnya, tapi dia tidak bisa membuktikannya. Mungkin itu hanya paranoianya, atau mungkin efek samping lain dari permen aneh itu. Narasi di kepalanya mulai kabur; apakah dia benar-benar melihat Blenda menyeringai licik, atau itu hanya pantulan lampu neon pada gigi Blenda yang terlalu putih?
+
+Di sela-sela babak, Kliwon sering melihat Pak Bejo, petugas kebersihan pabrik senior dengan wajah keriput dan tatapan mata yang seolah telah menyaksikan pasang surut peradaban cokelat. Pak Bejo tidak banyak bicara, tetapi terkadang dia muncul di saat-saat tak terduga, menyapu lantai dengan sapu ijuknya yang setia, dan menggumamkan sesuatu yang samar. "Tali ungu... jangan diremehkan," gumamnya suatu kali ketika Kliwon sedang mengeluh tentang betapa kakunya tali standar pabrik. Di lain waktu, saat Kliwon hampir menyerah, Pak Bejo menunjuk ke arah Blenda dengan dagunya dan berkata, "Kilau sepatu itu... mengganggu aliran energi *chi* cokelat." Kliwon menganggapnya ocehan orang tua yang terlalu banyak menghirup uap kakao, tetapi kata-kata itu menempel di benaknya.
+
+Babak demi babak berlalu dengan cara yang sama absurdnya. Loncat tali sinkronisasi dengan irama mesin pengemas otomatis (yang temponya berubah-ubah tanpa peringatan), loncat tali dengan mata tertutup sambil menebak aroma ekstrak cokelat yang disemprotkan ke udara, bahkan loncat tali mundur menaiki tangga darurat. Lawan-lawan Kliwon berguguran seperti lalat di depan semprotan insektisida rasa vanila (produk lain yang gagal). Hanya dia dan Blenda yang tersisa untuk babak final. Kliwon tidak tahu bagaimana dia bisa sampai sejauh ini. Keberuntungan? Campur tangan ilahi dari dewa pelindung pegawai rendahan? Atau efek jangka panjang dari permen penyemangat yang membuatnya bergerak dengan koordinasi aneh yang disalahartikan sebagai bakat? Dia sendiri tidak yakin. Yang dia tahu hanyalah dia selangkah lagi dari Nostalgia Nirwana, atau setidaknya, selangkah lagi dari mempermalukan dirinya sendiri di depan seluruh pabrik.
+
+## Final di Ruang Kendali Utama: Lompatan Menuju Ketidakpastian
+
+Babak final diadakan di tempat yang paling tidak terduga: Ruang Kendali Utama Pabrik Manis Menggigit Jaya Abadi. Ini adalah jantung operasi pabrik, sebuah ruangan melingkar yang dipenuhi panel kontrol berkedip, layar monitor yang menampilkan diagram alir produksi cokelat yang rumit, dan tombol-tombol berwarna-warni yang tak terhitung jumlahnya. Udara terasa dingin dan steril, kontras dengan kelembapan Sektor 7-Gamma. Di tengah ruangan, di bawah tatapan mata digital dari puluhan kamera keamanan, sebuah area kecil telah dikosongkan, ditandai dengan selotip berpendar. Di sinilah nasib cokelat Kliwon akan ditentukan.
+
+Pak Dibyo berdiri di samping konsol utama, tampak lebih gugup dari biasanya. Di kursi kehormatan yang menghadap arena mini itu, duduk sesosok figur misterius yang hanya terlihat siluetnya di balik kaca berwarna gelap – diduga kuat Tuan Purnomo Cokroaminoto Coklatmodjo sendiri, sang CEO legendaris yang jarang menampakkan diri. Kehadirannya (atau setidaknya, potensi kehadirannya) menambah lapisan tekanan ekstra pada atmosfer yang sudah tegang.
+
+"Para finalis!" suara Pak Dibyo sedikit bergetar, mungkin karena dekat dengan begitu banyak tombol penting. "Babak terakhir! Loncat tali gaya bebas selama lima menit penuh! Penilaian didasarkan pada kecepatan, gaya, ketahanan, dan *interpretasi artistik terhadap semangat efisiensi cokelat*!"
+
+Blenda melangkah maju, senyumnya lebih lebar dan lebih kaku dari sebelumnya. Dia melakukan peregangan dramatis, sepatunya berkilauan di bawah cahaya panel kontrol. Kliwon menelan ludah, tangannya berkeringat memegang tali standar pabrik yang terasa semakin licin. Dia melirik ke arah loker tempat dia menyimpan barang-barangnya. Tali ungu tua itu... haruskah dia? Tidak, itu konyol. Itu hanya tali tua.
+
+"Tali khusus untuk final!" umum Pak Dibyo, menyodorkan dua tali baru kepada mereka. Tali ini berbeda. Warnanya cokelat pekat, sedikit lengket saat disentuh, dan mengeluarkan aroma samar karamel gosong. "Prototipe terbaru dari Departemen Riset dan Pengembangan Tali!"
+
+Blenda mengambil talinya dengan percaya diri. Kliwon ragu-ragu. Tali standar terasa lebih aman, lebih familiar dalam ketidaknyamanannya. Tapi kemudian dia teringat gumaman Pak Bejo. Dan dorongan aneh untuk melakukan sesuatu yang tidak terduga – mungkin efek permen, mungkin keputusasaan – menguasainya.
+
+"Bolehkah saya... menggunakan tali saya sendiri?" tanya Kliwon, suaranya nyaris tak terdengar.
+
+Pak Dibyo mengerutkan kening. "Aturan 34F menyatakan..." Dia berhenti, melirik ke arah siluet di balik kaca gelap. Siluet itu sedikit mengangguk. "...Penggunaan tali pribadi diizinkan, asalkan tidak dimodifikasi secara ilegal atau mengeluarkan percikan api."
+
+Dengan langkah ragu, Kliwon mengambil tali ungu kusam dari lokernya. Rasanya aneh di tangannya, lebih ringan dari yang dia duga, kayunya terasa hangat. Blenda mendengus meremehkan.
+
+"Mulai!" teriak Pak Dibyo.
+
+Blenda langsung melesat, tali cokelat lengketnya berputar begitu cepat hingga hampir kabur. Dia melakukan lompatan ganda, silang, bahkan beberapa gerakan yang tampak menentang gravitasi ringan, senyumnya terpaku. Kliwon, dengan tali ungu tuanya, memulai dengan lambat. Awalnya canggung, tersandung beberapa kali. Dia bisa merasakan tatapan merendahkan dari Blenda dan (dia membayangkan) kekecewaan dari siluet di balik kaca.
+
+Tapi kemudian sesuatu yang aneh terjadi. Saat dia mulai menemukan ritme – ritme yang lambat dan goyah, memang – tali ungu itu terasa... berbeda. Seolah-olah ada sedikit tarikan ke atas setiap kali tali itu mengayun di bawah kakinya. Lompatannya menjadi sedikit lebih mudah, sedikit lebih tinggi. Apakah ini hanya imajinasinya? Atau apakah tali usang ini benar-benar memiliki properti aneh, seperti yang disiratkan Pak Bejo? Mungkin tali "Anti-Gravitasi Rendah Rasa Licorice" yang gagal itu tidak sepenuhnya gagal?
+
+Sementara itu, efek permen penyemangat kembali muncul dengan kekuatan penuh. Dorongan untuk menyusun barang berdasarkan warna menjadi tak tertahankan. Secara naluriah, saat melompat, mata Kliwon tertuju pada panel kontrol di dekatnya. Begitu banyak tombol berwarna! Merah, hijau, biru, kuning! Tanpa sadar, gerakannya menjadi tidak menentu. Dia mulai melompat ke samping, sedikit maju, sedikit mundur, seolah-olah mencoba "menyusun" posisinya relatif terhadap tombol-tombol itu.
+
+Gerakan aneh dan tidak terduga ini – kombinasi dari efek tali ungu yang sedikit membantu dan obsesi pengorganisasian warna yang dipicu permen – benar-benar membingungkan Blenda. Dia terbiasa dengan lawan yang bisa diprediksi. Ritme Kliwon yang kacau dan perpindahan arah yang tiba-tiba membuatnya kehilangan konsentrasi. Saat mencoba meniru salah satu lompatan diagonal Kliwon yang aneh, tumit sepatu Blenda yang berkilauan tersangkut pada kabel daya yang terlepas dari salah satu monitor. Dengan teriakan tertahan dan semburan kilauan *nougat*, dia jatuh tersungkur.
+
+"Waktu habis!" seru Pak Dibyo tepat saat Blenda jatuh.
+
+Keheningan memenuhi ruang kontrol, hanya dipecah oleh dengungan mesin dan desisan samar dari tali ungu Kliwon yang berhenti berayun. Kliwon berdiri terengah-engah, bingung, dikelilingi oleh tombol-tombol berwarna yang kini tampak mengejeknya. Blenda mengerang di lantai. Siluet di balik kaca tidak bergerak.
+
+Pak Dibyo memeriksa stopwatch-nya, lalu melirik Blenda yang terkapar, lalu ke Kliwon yang tampak sama terkejutnya. "Berdasarkan... eh... durasi lompatan tanpa gangguan... dan interpretasi artistik yang... unik... Pemenangnya adalah... Kliwon Saputra!"
+
+## Rasa Kemenangan yang Aneh
+
+Kemenangan terasa... antiklimaks. Tidak ada sorak-sorai, hanya dengungan mesin pabrik yang konstan. Blenda dibantu berdiri oleh dua petugas keamanan yang muncul entah dari mana, wajahnya merah padam karena marah dan malu, sepatunya kini kehilangan beberapa serpihan *nougat*. Siluet di balik kaca hanya memberikan anggukan singkat sebelum sebuah pintu geser tak terlihat terbuka dan sosok itu menghilang.
+
+Pak Dibyo menyerahkan sebuah kotak besar berwarna emas kepada Kliwon. Kotak itu berat. "Selamat! Pasokan seumur hidup Cokelat Eksperimental 'Nostalgia Nirwana'!"
+
+Dengan tangan gemetar, Kliwon membuka kotak itu. Di dalamnya, tertata rapi, adalah ratusan batang cokelat yang dibungkus kertas perak mengkilap. Dia mengambil satu, membuka bungkusnya dengan antisipasi yang memuncak. Inikah dia? Rasa Coklat Senja Merekah yang telah lama hilang?
+
+Dia menggigitnya.
+
+Rasanya... bukan seperti teh melati. Sama sekali tidak. Rasanya lebih seperti campuran kaus kaki lembap, debu loteng, dan sedikit rasa putus asa yang samar. Ada sedikit jejak rasa ban dalam bekas di *aftertaste*-nya. Kliwon mencoba tersenyum sopan ke arah Pak Dibyo, tetapi otot-otot wajahnya menolak untuk bekerja sama. Ini bukan Nostalgia Nirwana. Ini lebih seperti Mimpi Buruk Hambar.
+
+"Rasanya... unik," Kliwon berhasil berkata.
+
+"Tentu saja!" sahut Pak Dibyo riang. "Dikembangkan menggunakan algoritma prediktif rasa terbaru kami! Menurut data kami, ini adalah rasa yang paling mungkin membangkitkan 'sesuatu' pada subjek uji coba acak!"
+
+Kliwon kembali ke mejanya di Divisi Nougat-Mede, membawa kotak cokelat yang terasa seperti beban eksistensial (meskipun dia berjanji pada dirinya sendiri untuk tidak menggunakan kata itu). Dia kini memiliki reputasi baru sebagai "Juara Loncat Tali Tak Sengaja", sebuah gelar yang membuatnya ngeri sekaligus sedikit geli. Dia juga memiliki pasokan seumur hidup cokelat yang rasanya seperti penyesalan.
+
+Dia meletakkan tali ungu kusam itu di sudut mejanya. Saat dia memalingkan muka untuk menghadapi tumpukan formulir berwarna pastel yang menunggunya, dia hampir yakin melihat tali itu sedikit melayang dari permukaan meja selama sepersekian detik sebelum jatuh kembali dengan bunyi gedebuk lembut. Mungkin hanya matanya yang lelah. Atau mungkin tidak. Di ujung koridor, dia bisa melihat Pak Bejo bersandar pada sapunya, tersenyum samar, senyum seseorang yang tahu lebih banyak daripada yang dia katakan. Hidup di Pabrik Cokelat Kolosal "Manis Menggigit Jaya Abadi" memang tidak pernah membosankan, meskipun seringkali sangat, sangat aneh. Dan Kliwon punya firasat, petualangan absurdnya baru saja dimulai.
+
+---
+**Illustration:** "A bewildered, slightly disheveled middle-aged man (Kliwon) in mismatched office clothes awkwardly holding a dusty purple jump rope in a high-tech factory control room filled with blinking buttons and screens. In the foreground, a glamorous woman (Blenda) in shiny sportswear lies sprawled on the floor, tangled in her sticky brown jump rope, surrounded by scattered nougat chunks. In the background, a janitor (Pak Bejo) leans on his broom, smiling cryptically. The overall mood is chaotic, brightly lit, and absurdly corporate."

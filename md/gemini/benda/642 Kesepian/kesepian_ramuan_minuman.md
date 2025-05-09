@@ -1,0 +1,55 @@
+# Saga Sedotan Stroberi Sisa Semalam
+
+## Babak Pertama: Di Mana Kesunyian Berbunyi Seperti Mesin Cuci Rusak
+
+Barnaby Puttergong adalah pria yang tingkat kesepiannya bisa membuat lubang hitam merasa sedikit sesak. Apartemennya di Kompleks "Harmoni Semu"—nama yang ironisnya hanya bisa diciptakan oleh komite perencanaan kota yang jelas-jelas tidak pernah mencoba hidup berdampingan dengan pipa ledeng yang memiliki ambisi opera—adalah benteng kesendiriannya. Di dalamnya, debu menari balet lambat di bawah cahaya redup lampu 40 watt yang sepertinya juga sedang merenungkan pilihan hidupnya. Satu-satunya suara konsisten adalah dengungan kulkas yang terdengar seperti sedang mencoba mengingat lelucon yang sangat panjang tapi lupa bagian lucunya, dan tentu saja, suara mesin cuci di lantai atas yang beroperasi dengan ritme perkusi avant-garde yang meresahkan.
+
+"Ini tidak bisa terus begini," gumam Barnaby pada koleksi remah roti di atas meja dapurnya. Remah-remah itu tidak menjawab, sebuah sikap yang menurut Barnaby sangat tidak sopan mengingat betapa sering ia curhat pada mereka. Kesepian Barnaby bukanlah jenis kesepian puitis yang melankolis; ini lebih seperti kesepian jenis lengket, sedikit berbau apak, yang menempel di kaus kaki dan membuat teh terasa hambar.
+
+Setelah berminggu-minggu merenung, diselingi dengan menonton ulang serial dokumenter tentang kebiasaan kawin aneh siput laut (yang secara mengejutkan tidak membantu), Barnaby mendapatkan pencerahan. Atau lebih tepatnya, ia menemukan pamflet lusuh terselip di antara tagihan listrik dan katalog diskon pupuk kompos—sebuah kebetulan yang hanya bisa terjadi di alam semesta yang jelas-jelas punya selera humor yang buruk. Pamflet itu, dengan huruf-huruf mencolok yang warnanya sudah pudar menjadi nuansa beige yang muram, mengiklankan "Ramuan Penawar Sunyi Supra-Sonik: Solusi Cair untuk Kekosongan Sosial Anda!"
+
+"Supra-Sonik?" Barnaby mengernyit. "Apakah itu berarti teman yang dihasilkannya akan berbicara sangat cepat? Atau hanya bisa didengar oleh kelelawar?" Pertanyaan-pertanyaan ini, meskipun valid, tidak menghentikannya. Di bagian bawah pamflet, dengan tulisan tangan yang tergesa-gesa, tercantum daftar bahan yang diperlukan. Daftar itu anehnya spesifik dan membingungkan: "Tiga tetes embun pagi dari daun tanaman sukulen yang menghadap persis ke barat daya, sejumput garam Himalaya yang telah diberkati oleh seekor yak yang sedang bersin, esensi kenangan indah masa kecil (disarankan: aroma krayon leleh di bawah sinar matahari), dan, yang paling penting, satu sedotan stroberi bekas pakai dari minuman yang tidak habis semalam."
+
+Barnaby mengangkat alis. "Sedotan stroberi bekas? Spesifik sekali." Ia memeriksa tempat sampahnya. Kosong. Ia bahkan memeriksa bawah sofa, tempat ia terakhir kali melihat sepotong pizza yang secara misterius mengembangkan ekosistemnya sendiri. Tidak ada sedotan. Dengan tekad membara yang biasanya hanya ia cadangkan untuk mencari remote TV yang hilang, Barnaby memulai misinya.
+
+## Babak Kedua: Perburuan Sedotan dan Keajaiban Alkimia Dapur
+
+Mencari sedotan stroberi bekas pakai di kota yang tampaknya lebih peduli pada daur ulang botol plastik daripada artefak kesedihan pribadi ternyata lebih sulit dari yang dibayangkan. Kedai kopi lokal, "Kafein Klandestin", menatapnya curiga ketika ia bertanya apakah mereka punya sedotan bekas yang bisa ia "pinjam untuk proyek sains pribadi". Manajer kedai, seorang wanita dengan kacamata setebal dasar botol soda dan ekspresi permanen seolah baru saja mencium bau kaus kaki basah, hanya menunjuk papan bertuliskan "Kami Hanya Menggunakan Sedotan Kertas Ramah Lingkungan yang Akan Lembek Sebelum Anda Mencapai Setengah Minuman Anda."
+
+Putus asa, Barnaby akhirnya menemukan sumber daya yang tidak terduga: tong sampah besar di belakang restoran cepat saji "Gembira Garing". Setelah pertarungan sengit dengan seekor rakun yang tampaknya memiliki dendam pribadi terhadapnya (atau mungkin hanya sangat menyukai sisa kentang goreng), Barnaby berhasil mengamankan artefak yang didambakannya: sebuah sedotan plastik berwarna merah muda pucat, sedikit penyok, dengan residu samar minuman rasa stroberi artifisial yang menusuk hidung. Di ujungnya, tampak bekas gigitan kecil, seolah pemilik sebelumnya sedang merenungkan makna kehidupan sambil mengunyah plastik. Detail ini, bekas gigitan kecil itu, terasa... signifikan. Tapi Barnaby, dalam euforianya, mengabaikannya. (Ini adalah kesalahan klasik, tentu saja. Alam semesta jarang sekali memberikan detail tanpa alasan, terutama jika melibatkan rakun dan sedotan bekas.)
+
+Kembali di apartemennya, yang kini terasa lebih seperti laboratorium alkemis gila daripada tempat tinggal seorang pria kesepian, Barnaby mulai meracik. Embun pagi didapatkannya dengan susah payah dari kaktus tetangganya yang pemarah, Reginald Fluffernutter, yang selalu mengira Barnaby mencoba mencuri resep acar timun rahasianya. Garam Himalaya bersin yak ia substitusi dengan garam meja biasa yang ia guncang-guncang sambil meniru suara yak bersin (efektivitasnya diragukan). Esensi kenangan indah masa kecil terbukti paling sulit; ia akhirnya menetap pada aroma samar penghapus karet berbentuk buah-buahan yang ditemukannya di dasar laci meja.
+
+Semua bahan dicampur dalam blender tua yang mengeluarkan suara seperti kucing terjepit pintu. Sedotan stroberi bekas ditambahkan terakhir, diaduk perlahan menggunakan "Gimbal Goyang Ganjil"—sebenarnya hanya garpu bengkok yang ditemukannya di jalan. Cairan yang dihasilkan berwarna ungu keruh yang tidak menyenangkan, dengan gelembung-gelembung kecil naik ke permukaan seolah mencoba melarikan diri. Baunya seperti campuran antara stroberi basi, debu, dan harapan yang pupus.
+
+"Inilah saatnya," bisik Barnaby pada dirinya sendiri, mencoba terdengar berani tapi suaranya sedikit bergetar. Ia menuang ramuan itu ke dalam gelas bergambar kartun bebek yang sedang bermain saksofon—satu-satunya gelas bersih yang tersisa. Ia mengangkat gelas itu, ragu sejenak, lalu menenggaknya dalam satu tegukan. Rasanya... aneh. Tidak enak, tapi juga tidak benar-benar buruk. Seperti minum air soda yang sudah kehilangan gasnya dicampur dengan saus tomat dan sedikit keputusasaan.
+
+## Babak Ketiga: Efek Samping yang Tidak Tercantum di Pamflet
+
+Untuk beberapa saat, tidak terjadi apa-apa. Kulkas masih berdengung. Mesin cuci di atas masih melakukan solo drumnya. Debu masih menari. Barnaby merasa sedikit kecewa, dan juga sedikit mual. "Mungkin dosisnya kurang," gumamnya. "Atau mungkin yak-nya harus benar-benar bersin."
+
+Lalu, sesuatu yang aneh mulai terjadi. Bukan, tidak ada teman imajiner yang muncul dengan pakaian gemerlap sambil menawarkan teh dan simpati. Bukan juga teman fisik yang tiba-tiba terbentuk dari udara tipis. Yang terjadi adalah... bayangannya di dinding mulai bergerak tidak sinkron dengannya. Ketika Barnaby mengangkat tangan kanannya, bayangannya mengangkat kaki kirinya. Ketika Barnaby menggaruk hidungnya, bayangannya tampak sedang melakukan tarian robot yang canggung.
+
+"Halo?" kata Barnaby ragu-ragu pada bayangannya.
+Bayangan itu berhenti menari dan membentuk jari di depan bibir (atau setidaknya, area gelap di mana bibir seharusnya berada), seolah menyuruhnya diam.
+
+Kemudian, suara-suara mulai muncul. Bukan suara hantu atau bisikan misterius. Tapi suara benda-benda di sekitarnya yang mulai mengobrol. Teko teh di atas kompor mulai mengeluhkan kualitas air keran. Sofa tua di sudut ruangan mendesah tentang betapa ia merindukan masa mudanya ketika pegasnya masih kencang. Dan yang paling meresahkan, sedotan stroberi bekas yang kini tergeletak di meja dapur mulai bersenandung lirih lagu pop tahun 90-an yang sangat menyebalkan.
+
+"Ini... tidak seperti yang kubayangkan," kata Barnaby, mencoba terdengar tenang meskipun jantungnya berdebar seperti sedang dikejar penagih utang. "Pamflet itu tidak menyebutkan efek samping berupa furnitur cerewet atau bayangan pemberontak."
+
+"Tentu saja tidak," sahut sebuah suara kering dari arah pintu. Itu Reginald Fluffernutter, tetangganya, yang berdiri di ambang pintu yang entah bagaimana terbuka, memegang sekaleng semprotan serangga dengan tatapan penuh tekad. "Pamflet itu ditulis oleh Edgar, keponakan saya yang percaya bahwa bumi itu datar dan dikelola oleh kadal berjubah. Sedotan itu? Itu sedotan bekas *saya*. Saya sedang mengunyahnya sambil memikirkan konspirasi pemerintah tentang fluoride ketika rakun sialan itu merebutnya!"
+
+Barnaby menatap Reginald, lalu ke sedotan yang kini bersenandung lebih keras, lalu ke bayangannya yang sekarang sedang mencoba melakukan *moonwalk*. "Jadi... ramuan ini..."
+
+"Bukan ramuan penawar sunyi, bodoh!" semprot Reginald. "Itu resep lama keluarga Fluffernutter untuk Pembersih Saluran Pipa Psikokinetik! Seharusnya dituangkan ke toilet, bukan diminum! Bahan-bahannya bereaksi dengan residu minuman stroberi dan DNA saya di sedotan itu, menciptakan medan energi aneh yang membuat benda mati di sekitar sumber DNA... yah... sedikit lebih hidup dari biasanya. Dan tampaknya juga memengaruhi persepsi bayangan."
+
+Barnaby terdiam. Jadi, kesepiannya tidak terobati. Alih-alih teman, ia mendapatkan apartemen yang penuh dengan benda-benda mengomel dan bayangan yang punya selera musik buruk. Teko teh mulai berdebat dengan sofa tentang acara TV realitas terbaru. Sedotan stroberi itu kini mencoba melakukan beatbox.
+
+"Tapi..." kata Barnaby perlahan, menatap Reginald, lalu ke sekeliling ruangan yang kini riuh rendah oleh obrolan perabotan. "Setidaknya... tidak sunyi lagi?"
+
+Reginald mendengus. "Terserah kau saja. Sekarang, minggir. Saya perlu menyemprot sofa itu. Dia tahu terlalu banyak tentang rencana saya untuk menguasai asosiasi penghuni."
+
+Saat Reginald mulai menyemprot sofanya yang berteriak protes, Barnaby menatap bayangannya yang kini mencoba breakdance. Mungkin ini bukan teman yang ia harapkan. Mungkin ini adalah efek samping pembersih pipa yang salah sasaran. Tapi untuk pertama kalinya dalam waktu yang lama, apartemen Barnaby Puttergong tidak lagi terasa kosong. Hanya saja... sangat, sangat bising. Dan anehnya, Barnaby merasa sedikit tidak terlalu kesepian. Atau mungkin ia hanya mulai terbiasa dengan percakapan tentang kualitas pegas sofa. Sulit untuk membedakannya. Yang jelas, ia harus mencari cara untuk menghentikan sedotan itu bersenandung. Lagu itu benar-benar mulai membuatnya gila. Mungkin sedikit garam yak asli akan membantu?
+
+---
+**Illustration:** "A dimly lit, cluttered apartment kitchen. A bewildered man, Barnaby Puttergong, stares wide-eyed as his own shadow on the wall performs an awkward robot dance independently. Nearby, a slightly bent pink plastic straw lies on the counter, seemingly vibrating and emitting musical notes. A grumpy neighbor, Reginald Fluffernutter, stands in the doorway holding a can of bug spray menacingly towards a talking armchair in the background. The overall mood is surreal, slightly grimy, and comedic."

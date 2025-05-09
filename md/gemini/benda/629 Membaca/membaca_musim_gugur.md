@@ -1,0 +1,108 @@
+# Balada Kelenjar Ludah dan Daun Maple Sintetis
+
+## Pintu Masuk ke Ketenangan Artifisial
+
+Pungkas Wijatmoko adalah seorang pria yang percaya pada kekuatan struktur. Bukan struktur bangunan megah atau struktur sosial yang rumit, melainkan struktur personal yang dijahit sendiri dari benang-benang kebiasaan sepele dan keyakinan yang dipungut dari rak-rak berdebu. Musim gugur kali ini, struktur personalnya mendapatkan suntikan steroid berupa sebuah buku bersampul kusam berwarna jingga kecoklatan yang ditemukannya terjepit di antara ensiklopedia jamur lumut Antartika dan panduan merajut pelindung teko teh anti-gravitasi. Judulnya terpampang dengan huruf emas yang sebagian sudah terkelupas: *Ritus Ritualistik Relaksasi Resonansi Rerimbunan: Panduan Komprehensif Membaca Optimal di Kala Dedaunan Luruh*. Penulisnya, seorang yang menyebut dirinya Profesor Quibble McDoodle, menjanjikan pencerahan melalui serangkaian prosedur yang, terus terang saja, terdengar seperti daftar tugas asisten laboratorium penyihir yang sedang magang.
+
+Pungkas, yang selama ini merasa ada kekosongan berbentuk daun maple dalam jiwanya setiap kali suhu udara turun di bawah dua puluh lima derajat Celcius, menyambar buku itu seperti tupai menyambar kacang terakhir sebelum hibernasi. Ia membayarnya dengan sejumlah uang receh dan selembar kupon diskon potongan rambut yang sudah kadaluarsa tiga tahun lalu (kasir toko buku bekas itu, seorang wanita muda dengan tindik di alis berbentuk kunci pas mini, menerimanya tanpa berkedip).
+
+Kota Pradangga Raya, tempat Pungkas menghabiskan sebagian besar hidupnya bekerja sebagai penilai risiko untuk perusahaan asuransi yang mengkhususkan diri pada polis kecelakaan akibat kejatuhan buah durian musiman, memang memiliki cara unik dalam merayakan pergantian musim. Musim gugur di Pradangga Raya tidak ditandai dengan semburat warna emas dan merah tembaga yang lembut pada dedaunan. Tidak. Di sini, daun-daun pohon Ginko Biloba di sepanjang jalan protokol serentak berubah warna menjadi hijau neon dan magenta menyilaukan dalam semalam, seolah seseorang menumpahkan cat *glow-in-the-dark* dari helikopter. Angin yang berhembus tidak membawa bisikan lembut alam, melainkan potongan-potongan melodi *jingle* iklan asuransi jiwa dan sesekali, suara samar orang berdebat tentang cara melipat sprei yang benar. Dan hujannya... oh, hujannya bukan air. Itu adalah gerimis lengket berbentuk butiran-butiran jeli transparan dengan rasa labu-rempah artifisial yang samar, meninggalkan lapisan tipis mengkilap di trotoar dan mobil. Warga kota sudah terbiasa, mereka hanya membawa payung yang lebih kokoh dan tisu basah kemana-mana.
+
+Bagi Pungkas, keanehan ini adalah kanvas sempurna untuk menerapkan ajaran Profesor McDoodle. Buku itu, baginya, adalah kunci untuk tidak hanya bertahan, tapi *berkembang* dalam simfoni surealis musim gugur Pradangga Raya. Ia membawanya pulang ke apartemennya yang terletak di lantai tiga sebuah bangunan dengan fasad yang entah sengaja atau tidak, terlihat seperti ekspresi wajah orang yang baru saja menginjak mainan balok dalam gelap.
+
+Interior apartemen Pungkas adalah museum pribadi kekhususan. Rak-rak dipenuhi bukan hanya buku, tapi juga koleksi pembatas buku berdasarkan dekade (favoritnya adalah era 70-an dengan gambar kucing berpakaian disko), tumpukan majalah panduan televisi dari tahun-tahun ketika televisi masih menjadi barang mewah berbentuk kotak kayu, dan sebuah terrarium berisi lumut yang diklaimnya memiliki kemampuan prekognitif ringan (meskipun sejauh ini hanya berhasil memprediksi kapan tagihan listrik akan datang). Di sudut ruangan, teronggok sebuah perangkat audio tua peninggalan kakek buyutnya – sebuah *amplifier* tabung vakum raksasa yang mendesis pelan bahkan ketika tidak dinyalakan, tampak seperti jantung mekanis seekor hewan purba yang sedang beristirahat. Benda ini, menurut Pungkas, lebih banyak menghasilkan panas daripada suara, tapi ia menyimpannya karena alasan sentimental, atau mungkin karena terlalu berat untuk dipindahkan.
+
+## Ritual Pertama: Resonansi Akustik Rerimbunan
+
+Bab pertama buku Profesor McDoodle berjudul "Menciptakan Atmosfer Auditori Optimal: Melampaui Desiran Biasa". Menurut Profesor, suara latar yang tepat adalah fondasi dari pengalaman membaca musim gugur yang mendalam. Bukan sekadar rekaman suara hujan atau api unggun generik yang bisa diunduh dari internet. Oh, tidak. Itu untuk amatir. Profesor McDoodle menuntut *spesifisitas*.
+
+"Anda harus menangkap esensi sonik *daun maple spesifik Anda*," tulis buku itu dengan gaya yang seolah menyiratkan bahwa setiap orang memiliki pohon maple pribadi di halaman belakang, bahkan jika mereka tinggal di apartemen lantai tiga belas. "Carilah daun yang telah mencapai puncak pigmentasi gugurnya, namun belum sepenuhnya kehilangan kelembaban strukturalnya. Desiran yang dihasilkannya saat disentuh angin lembut memiliki frekuensi resonansi unik yang akan menyelaraskan gelombang otak Anda dengan narasi yang sedang Anda baca."
+
+Pungkas, yang halaman belakangnya adalah tempat sampah komunal dan balkonnya cukup untuk menampung satu pot kaktus yang tampak depresi, sedikit bingung. Namun, ia tidak mudah menyerah. Ia menghabiskan sore harinya berkeliaran di taman kota, membawa alat perekam digital murahan dan mikrofon yang ujungnya dibungkus busa berwarna oranye terang. Ia mendekati setiap pohon yang daunnya menunjukkan warna non-hijau (termasuk ungu dan biru langit pudar, karena ini Pradangga Raya), menempelkan mikrofonnya, dan menunggu angin berhembus. Hasilnya adalah kompilasi suara klakson mobil, tawa anak-anak yang bermain kejar-kejaran dengan tupai agresif, dan komentar seorang pejalan kaki yang bertanya apakah Pungkas sedang mencoba berkomunikasi dengan tanaman.
+
+Akhirnya, frustrasi, Pungkas mengambil jalan pintas. Ia membeli sebungkus besar keripik kentang rasa barbekyu, pulang, dan merekam suara remasan bungkusnya dengan saksama. "Ini," gumamnya pada diri sendiri, "memiliki tekstur sonik yang mirip dengan daun kering. Mungkin sedikit lebih renyah, tapi Profesor McDoodle pasti menghargai inisiatif."
+
+Langkah berikutnya adalah memutar rekaman "daun maple" artifisial ini. Di sinilah *amplifier* tabung vakum peninggalan kakek buyutnya masuk ke dalam ritual. Pungkas, setelah perjuangan sengit melawan debu dan kabel yang kusut, berhasil menghubungkan alat perekamnya ke *amplifier* raksasa itu. Ia memutar kenop volume dengan hati-hati. Alih-alih desiran lembut, ruangan itu dipenuhi suara gemerisik keras yang terdengar seperti seratus orang sedang membuka bungkus permen secara bersamaan di dalam gua. Ditambah sedikit desisan statis dari *amplifier* itu sendiri.
+
+"Sempurna," Pungkas menyeringai puas, mengabaikan getaran aneh yang kini terasa di lantai apartemennya dan tatapan bingung dari kaktus di balkon. Ia duduk di kursi bacanya yang reyot, membuka novel detektif Skandinavia yang suram, dan mencoba berkonsentrasi di tengah badai suara keripik kentang. Entah bagaimana, ia merasa lebih... gugur.
+
+## Eskalasi Keanehan dan Kompetisi Labu
+
+Ritual Pungkas tidak berhenti di situ. Buku Profesor McDoodle adalah sumber inspirasi (atau kegilaan) yang tak ada habisnya. Bab-bab berikutnya memperkenalkan prosedur yang semakin rumit dan, terus terang, agak mengkhawatirkan.
+
+"Seni Menyesap Minuman Hangat dengan Sudut Kemiringan Presisi" mengharuskan Pungkas menggunakan busur derajat untuk memastikan cangkir teh jahenya dimiringkan tepat 37,5 derajat saat disesap, konon untuk "memaksimalkan aliran energi hangat ke lobus temporal kiri". Hasilnya adalah beberapa kali teh tumpah ke pangkuannya dan noda permanen di karpet yang berbentuk seperti peta negara kecil yang belum ditemukan.
+
+"Pemilihan Syal Berdasarkan Resonansi Emosional Tekstual" membuatnya menghabiskan waktu berjam-jam di depan cermin, mencoba mencocokkan syal rajutan neneknya yang berpola bebek kuning surealis dengan nuansa melankolis novel Rusia yang sedang dibacanya. Ia akhirnya memutuskan bahwa pola bebek itu paling cocok untuk bagian di mana protagonis mempertimbangkan untuk menjual jiwanya demi semangkuk sup bit hangat.
+
+Lalu ada "Meditasi Dedaunan Kering Menggunakan Teknik Vokal Alikot", yang melibatkan pengumpulan daun-daun (kali ini ia menggunakan daun asli dari taman, meskipun warnanya masih neon) dan mencoba menghasilkan nada dengung tenggorokan yang, menurut buku, akan membuat daun-daun itu bergetar selaras dengan "frekuensi kosmik musim gugur". Yang terjadi hanyalah Pungkas sakit tenggorokan dan tetangganya dari lantai bawah menggedor langit-langit dengan gagang sapu.
+
+Tetangga yang dimaksud bukanlah sembarang tetangga. Dia adalah Pak Broto Sugondo, seorang pensiunan guru olahraga yang mendedikasikan masa tuanya untuk menjadi Juara Musim Gugur Tak Resmi di kompleks apartemen mereka. Setiap tahun, Pak Broto mengubah balkon kecilnya menjadi altar pemujaan labu, lengkap dengan ukiran labu berbentuk tokoh-tokoh sejarah (Napoleon Bonaparte versi labu adalah favoritnya), lampu kelap-kelip oranye, dan aroma pai labu yang dipanggangnya setiap hari (meskipun tidak ada yang pernah melihatnya memakan pai tersebut).
+
+Pak Broto, dari balkonnya yang berseberangan dengan balkon Pungkas, mengamati ritual-ritual aneh tetangganya dengan campuran rasa curiga dan iri. Suara gemerisik keripik kentang yang diperkuat, dengungan tenggorokan yang aneh, tumpahan teh yang artistik – semua itu tampak seperti upaya Pungkas untuk merebut mahkota Juara Musim Gugurnya.
+
+"Apa yang dia lakukan?" gerutu Pak Broto pada istrinya, Bu Tutik, yang sedang sibuk merajut pelindung gagang pintu berbentuk tupai. "Pasti semacam sihir daun! Tidak adil! Aku hanya punya labu!"
+
+Persaingan pun dimulai. Pak Broto mencoba menandingi Pungkas. Jika Pungkas menyeduh teh jahe, Pak Broto akan membuat *latte* labu-rempah raksasa dengan busa setinggi topi pesulap. Jika Pungkas berdengung, Pak Broto akan memainkan rekaman suara angin topan melalui pengeras suara kecil. Jika Pungkas memakai syal berpola bebek, Pak Broto akan mengenakan sweter rajutan dengan gambar seluruh ekosistem hutan gugur di bagian depannya. Kompleks apartemen itu menjadi medan pertempuran pasif-agresif bertema musim gugur.
+
+Sementara itu, keanehan di Pradangga Raya semakin menjadi. Tupai-tupai di taman kota mulai menunjukkan tingkat organisasi yang mengkhawatirkan. Mereka tidak lagi sekadar mencuri kacang; mereka terlihat berbaris dalam formasi, berkomunikasi dengan cicitan terstruktur, dan bahkan membangun struktur mirip benteng kecil dari ranting dan tutup botol di bawah pohon Ginko Biloba neon. Lampu-lampu jalan mulai berkedip mengikuti irama musik polka yang samar, hanya terdengar di antara pukul 2 dan 4 pagi. Dan hujan jeli rasa labu kini datang dengan varian baru: rasa apel-kayu manis dengan *glitter* yang bisa dimakan.
+
+Pungkas, terlalu fokus pada ritualnya, menganggap semua ini sebagai bagian dari "pengalaman musim gugur yang diperkaya" yang dijanjikan Profesor McDoodle. Ia bahkan mulai mencatat pola kedipan lampu jalan, yakin itu adalah pesan tersembunyi yang hanya bisa diuraikan oleh pembaca sejati.
+
+## Perpustakaan, Kebenaran, dan Kebocoran Manis
+
+Di tengah hiruk-pikuk ritualistik dan persaingan labu, ada satu tempat yang tampak seperti mata badai: Perpustakaan Umum Pradangga Raya. Di sanalah Seruni Gendhis, seorang pustakawan dengan rambut sehitam tinta cumi dan tatapan mata yang bisa membekukan kopi panas dari jarak sepuluh langkah, mengamati dunia dengan ketenangan sinis.
+
+Pungkas sesekali mengunjungi perpustakaan, bukan untuk mencari buku baru (ia terlalu sibuk dengan Profesor McDoodle), melainkan untuk berkonsultasi dengan Seruni tentang interpretasi bagian-bagian tersulit dari buku panduannya.
+
+"Mbak Seruni," kata Pungkas pada suatu sore yang mendung jeli, meletakkan buku *Ritus Ritualistik* di meja peminjaman dengan hati-hati. "Bab tujuh, 'Menyelaraskan Medan Energi Buku dengan Aura Diri Melalui Penjajaran Tulang Belakang yang Optimal'. Saya agak kesulitan memahami diagramnya. Apakah tulang belakang saya harus lurus sempurna atau sedikit melengkung seperti tanda tanya terbalik?"
+
+Seruni menatap buku itu, lalu Pungkas, lalu kembali ke buku. Ada kilatan geli yang cepat padam di matanya. "Pak Pungkas," katanya datar, suaranya seperti kerikil yang digulingkan di atas beludru. "Menurut pengalaman saya, cara terbaik menyelaraskan diri dengan buku adalah dengan membacanya. Di kursi yang nyaman. Mungkin dengan sedikit cahaya."
+
+"Tapi Profesor McDoodle bilang..."
+
+"Profesor McDoodle," potong Seruni, nadanya sedikit tajam, "juga mungkin menyarankan Anda untuk berbicara dengan furnitur Anda atau mencoba membayar pajak dengan daun kering. Beberapa buku ditulis bukan untuk diikuti, Pak Pungkas, tapi untuk ditertawakan." Ia berhenti sejenak, lalu menambahkan dengan lebih lembut, "Atau mungkin, untuk mengingatkan kita betapa mudahnya kita mencari makna di tempat yang salah."
+
+Pungkas mengerutkan kening. Keraguan mulai menyelinap masuk, tipis seperti kertas tisu, tapi cukup untuk membuatnya gelisah. Namun, komitmennya pada struktur dan janji pencerahan musim gugur terlalu kuat. Ia menggumamkan terima kasih dan pergi, meninggalkan Seruni yang menghela napas panjang sambil menatap ke luar jendela, ke arah di mana daun-daun magenta berpendar di bawah langit kelabu.
+
+Di dekat jendela perpustakaan, di atas rak majalah, tergeletak sebuah brosur berwarna cerah yang hampir tidak diperhatikan siapa pun. Brosur itu berasal dari "Pabrik Permen Jeli Ceria Cemerlang", yang terletak di pinggiran kota. Gambarnya menunjukkan anak-anak tersenyum memegang permen jeli raksasa berbentuk binatang dan buah-buahan berwarna neon. Di bagian bawah, dengan huruf kecil, tertulis: "Sekarang dengan Varian Rasa Musiman Eksklusif: Labu-Rempah Ajaib dan Apel-Kayu Manis Berkilau! *Pabrik tidak bertanggung jawab atas efek samping ringan seperti perubahan warna sementara pada flora lokal atau gangguan frekuensi radio minor.*" Brosur itu sudah ada di sana selama berminggu-minggu.
+
+## Klimaks Selai dan Frekuensi Aneh
+
+Konflik antara Pungkas dan Pak Broto mencapai puncaknya pada suatu malam ketika hujan jeli turun lebih deras dari biasanya, membuat jalanan berkilauan seperti lantai dansa disko yang ditinggalkan. Pungkas sedang berada di tengah-tengah ritual paling ambisius dari buku McDoodle: "Pembuatan Teh Daun Maple Fermentasi Tiga Purnama Menggunakan Energi Bulan Sintetis". Ini melibatkan merebus daun-daun neon yang telah dikumpulkannya (setelah dicuci bersih dari lapisan jeli, tentu saja) dalam air suling yang telah "diisi energinya" dengan cara diletakkan di bawah sorotan lampu bohlam 100 watt selama delapan jam.
+
+Di balkon seberang, Pak Broto mengamati dengan kacamata malam pinjaman dari keponakannya yang anggota klub pengamat burung. Ia melihat uap mengepul dari jendela Pungkas, mencium aroma samar yang aneh (seperti kaus kaki basah yang direndam dalam sirup maple), dan yakin inilah saatnya Pungkas melancarkan "serangan sihir daun" terakhirnya untuk merebut gelar Juara Musim Gugur.
+
+"Tidak akan kubiarkan!" seru Pak Broto, meraih senjata pamungkasnya: sebuah toples besar berisi selai labu buatannya sendiri, yang teksturnya lebih mirip semen cepat kering daripada olesan roti.
+
+Dengan tekad membara, Pak Broto menyelinap keluar dari apartemennya, menaiki tangga darurat yang licin oleh jeli, dan muncul di depan pintu apartemen Pungkas. Ia menggedor pintu dengan keras.
+
+Pungkas, terkejut dari meditasinya di depan panci rebusan daun, membuka pintu dengan hati-hati. Di depannya berdiri Pak Broto, basah kuyup oleh hujan jeli, memegang toples selai seperti granat.
+
+"Aku tahu apa yang kau lakukan, Wijatmoko!" bentak Pak Broto. "Sihir daunmu tidak akan berhasil! Musim gugur adalah milikku! Milik labu!"
+
+Sebelum Pungkas sempat menjawab (atau bertanya mengapa Pak Broto tiba-tiba memanggil nama belakangnya), Pak Broto mengayunkan toples selai itu. Tujuannya mungkin adalah panci rebusan daun, tapi karena licinnya lantai dan koordinasi yang buruk, selai itu malah mengenai *amplifier* tabung vakum tua di sudut ruangan.
+
+Terjadi ledakan kecil berwarna oranye. Selai labu muncrat ke mana-mana, melapisi dinding, langit-langit, dan Pungkas sendiri dengan lapisan lengket beraroma rempah. *Amplifier* itu mengeluarkan suara mendengung keras yang menyakitkan telinga, lalu hening. Anehnya, bersamaan dengan matinya *amplifier* itu, kedipan lampu jalan di luar tiba-tiba berhenti. Suara polka samar menghilang. Tupai-tupai di taman bawah terdengar mencicit panik, seolah kehilangan sinyal komando.
+
+Pintu apartemen terbuka lagi. Seruni Gendhis berdiri di sana, memegang payung yang ujungnya berbentuk kepala bebek. Di belakangnya, beberapa petugas berseragam dengan logo "Pabrik Permen Jeli Ceria Cemerlang" di punggung jaket mereka tampak kebingungan.
+
+"Sepertinya kami menemukan sumber gangguannya," kata Seruni datar, menunjuk ke *amplifier* yang kini berlumuran selai. Matanya menyapu kekacauan di ruangan itu – Pungkas yang mirip kue labu, Pak Broto yang membeku kaget, rebusan daun yang mulai gosong. "Dan sepertinya, sumbernya baru saja dinetralkan dengan... selai."
+
+## Penjelasan Manis dan Musim Gugur yang (Relatif) Normal
+
+Penjelasan yang terungkap kemudian, sebagian dari Seruni yang ternyata memiliki hobi sampingan sebagai pelacak anomali perkotaan, sebagian dari petugas pabrik permen yang tampak malu-malu, adalah sebagai berikut:
+
+Pabrik Permen Jeli Ceria Cemerlang, dalam semangat inovasi musim gugur, telah bereksperimen dengan zat pewarna neon baru dan perasa labu-rempah sintetis yang sangat kuat. Terjadi kebocoran kecil namun persisten di salah satu tangki penyimpanan mereka. Kebocoran ini melepaskan partikel-partikel mikroskopis ke udara dan sistem air lokal, menyebabkan daun-daun berubah warna aneh dan hujan berubah menjadi jeli. Lebih jauh lagi, proses produksi varian baru ini secara tidak sengaja menghasilkan gelombang frekuensi radio aneh yang memiliki efek samping tak terduga: mempengaruhi perilaku tupai dan mengganggu sirkuit lampu jalan model lama.
+
+*Amplifier* tabung vakum tua milik Pungkas, dengan komponen antiknya yang sensitif dan kebiasaannya mendesis, secara kebetulan sempurna dalam menangkap dan *memperkuat* frekuensi aneh dari pabrik permen tersebut, menyebarkannya dengan lebih intens di sekitar kompleks apartemen. Itulah mengapa keanehan terasa lebih kuat di sekitar Pungkas, dan mengapa ritual-ritualnya (terutama yang melibatkan suara dan getaran) tampak bertepatan dengan eskalasi fenomena tersebut. Buku Profesor McDoodle? Omong kosong belaka, kemungkinan besar ditulis oleh mahasiswa sastra yang bosan saat magang di penerbit kecil, atau mungkin, seperti yang dicurigai Pungkas dalam hati, oleh Seruni sendiri di masa mudanya yang lebih memberontak (Seruni hanya tersenyum misterius ketika ditanya).
+
+Selai labu Pak Broto, dengan konsistensinya yang padat dan kandungan gulanya yang tinggi, secara efektif menyumbat dan memutus sirkuit internal *amplifier* yang sensitif itu, menghentikan penguatan frekuensi dan secara tidak sengaja "menyembuhkan" lingkungan sekitar.
+
+Pak Broto dipuji sebagai pahlawan lokal oleh petugas pabrik (mereka memberinya pasokan permen jeli gratis seumur hidup, yang langsung ditolaknya karena kesetiaannya pada labu). Pabrik ditutup sementara untuk perbaikan (yang melibatkan penggantian beberapa pipa oleh teknisi bertopi beruang gombal dan janji untuk mengurangi kadar "kilau magis" dalam produk mereka).
+
+Pungkas merasa sedikit kempis. Strukturnya runtuh. Pencerahan musim gugurnya ternyata hanyalah efek samping industri permen. Namun, setelah membersihkan selai dari telinganya dan membuang buku Profesor McDoodle (dengan sedikit upacara pelepasan), ia menemukan sesuatu yang baru. Ia duduk di kursinya yang reyot, di tengah keheningan yang kini terasa agak aneh tanpa desisan *amplifier* dan suara gemerisik keripik kentang, membuka kembali novel detektif Skandinavia-nya. Dan ia membaca. Hanya membaca. Tanpa ritual, tanpa sudut kemiringan presisi, tanpa syal yang diselaraskan secara emosional. Anehnya, rasanya cukup... menyenangkan.
+
+Musim gugur di Pradangga Raya perlahan kembali normal – atau senormal mungkin. Daun-daun masih memiliki sedikit semburat warna tak terduga, hujan kadang masih terasa sedikit lengket, dan tupai-tupai sesekali terlihat saling memberi hormat dengan anggukan kepala. Pungkas menemukan kedamaian dalam ketidakpastian itu. Pak Broto menemukan hobi baru: mencoba mengukir wajah Seruni di atas sebuah labu raksasa, sebuah tugas yang terbukti jauh lebih sulit daripada Napoleon. Dan Seruni Gendhis kembali ke perpustakaannya, sesekali melirik ke luar jendela, senyum tipis bermain di bibirnya, seolah ia tahu lebih banyak lelucon kosmik yang sedang menunggu untuk dimainkan di kota kecil mereka yang aneh.
+
+---
+**Illustration:** "An absurdly chaotic apartment living room. A middle-aged man (Pungkas) is covered head-to-toe in thick orange pumpkin jam. An old, massive vacuum tube amplifier in the corner is also splattered with jam and emitting a faint wisp of smoke. Another older man (Pak Broto) stands frozen in shock, holding an empty jam jar like a weapon. Outside the window, neon-colored leaves (magenta, glowing green) are visible, and sticky-looking jelly raindrops are falling. In the doorway stands a stern-looking librarian (Seruni) holding a duck-headed umbrella, looking unimpressed by the chaos. The overall style should be whimsical, slightly grimy, and comedic, capturing the Douglas Adams-esque humor."

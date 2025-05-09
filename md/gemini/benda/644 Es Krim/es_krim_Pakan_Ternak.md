@@ -1,0 +1,82 @@
+# Kudapan Beku Penyebab Kekacauan Agro-Pastoral
+
+## Kedatangan yang Membekukan di Lower Crumpling
+
+Lower Crumpling adalah jenis kota yang namanya terdengar seperti kecelakaan kecil yang melibatkan setumpuk pakaian basah dan gravitasi. Kota ini membanggakan diri atas tingkat kebosanan yang stabil secara seismik; peristiwa paling menarik dalam dekade terakhir adalah ketika walikota secara tidak sengaja mendeklarasikan hari libur nasional untuk merayakan ulang tahun kucingnya yang ke-tujuh belas (dan kemudian harus mencabutnya kembali melalui serangkaian memo birokratis yang membingungkan).
+
+Di jantung ketenangan yang nyaris koma ini berdirilah Rumblegut's Emporium of Everything (and Occasionally Nothing), sebuah toko kelontong yang dijalankan oleh Barnaby Rumblegut. Barnaby adalah pria yang bentuk tubuhnya menyerupai kentang yang mencoba menyamar sebagai manusia, dengan kumis yang tampaknya memiliki agenda tersendiri. Tokonya menjual, seperti namanya, hampir segalanya, mulai dari baut metrik langka hingga selai rasa nostalgia yang samar-samar.
+
+Suatu Selasa pagi yang cerah dan tidak bersemangat, sebuah truk pengiriman tanpa tanda pengenal yang mencolok berhenti di depan Emporium. Dua sosok yang mengenakan overall abu-abu identik menurunkan sebuah peti kemas berpendingin dengan efisiensi robotik, meminta tanda tangan Barnaby pada formulir yang tampaknya ditulis dalam bahasa yang hanya dipahami oleh mesin fotokopi, lalu menghilang secepat mereka datang, meninggalkan Barnaby dengan peti dan rasa ingin tahu yang samar.
+
+Di dalam peti, tersusun rapi, ada ratusan bak kecil berwarna hijau lumpur dengan label yang berani: **EskriMakmur™ - Rasa yang Membuatmu Melenguh!** Di bawahnya, dengan huruf yang lebih kecil dan kurang meyakinkan, tertulis: "Diproduksi oleh Divisi Produk Susu Dingin & Suplemen Ruminansia, AgroNutriChemCorp Consolidated Amalgamated Industries."
+
+"EskriMakmur?" gumam Barnaby pada kumisnya, yang tampak bergetar setuju. "Divisi Suplemen Ruminansia? Kedengarannya... bergizi." Rasa ingin tahu profesionalnya terusik. Dia mengambil salah satu bak. Tutupnya luar biasa rapat. Setelah berjuang dengan beberapa pembuka kaleng standar dan satu linggis kecil, Barnaby teringat pada pusaka keluarga: sendok perak besar peninggalan Nenek Rumblegut, yang konon pernah digunakan untuk mengaduk sup untuk raksasa atau mungkin hanya membuka kaleng acar yang sangat keras kepala. Dengan sedikit usaha, *klik*, tutupnya terbuka. Sendok itu, dengan tepiannya yang aus namun kokoh, adalah satu-satunya alat yang berhasil. (Detail ini, tentu saja, tampak tidak penting saat itu, seperti kebanyakan detail yang ternyata sangat penting di kemudian hari).
+
+Aroma yang menguar dari bak itu... sulit dideskripsikan. Bayangkan aroma padang rumput segar setelah hujan, dicampur dengan sedikit molase, sedikit jerami kering, dan sesuatu yang tak terlukiskan mirip kepuasan sapi setelah makan malam. Barnaby, sebagai penjaga toko yang berdedikasi pada kontrol kualitas (dan karena tidak ada orang lain di sekitar), mengambil sedikit dengan ujung sendok perak warisannya dan mencicipinya. Rasanya... aneh. Tidak buruk, tapi jelas bukan vanila. Ada nada *earthy*, sedikit manis, dengan aftertaste yang membuat bagian belakang otaknya merasa nyaman dan ingin mengunyah sesuatu secara perlahan.
+
+"Hmm," Barnaby bergumam lagi, kali ini lebih ragu. "Mungkin ini tren baru? Makanan *fusion* peternakan?" Dia mengangkat bahu, menempatkan beberapa bak di lemari pendingin pajangan, tepat di antara es krim cokelat standar dan sorbet lemon yang tidak pernah laku.
+
+## Kegemparan Rasa Rumput dan Molase
+
+Awalnya, EskriMakmur™ disambut dengan campuran antara skeptisisme dan jijik ringan oleh penduduk Lower Crumpling. Nyonya Higgins, ketua klub merajut lokal, mengendus bak itu dengan curiga dan menyatakan baunya "seperti sesuatu yang akan disukai oleh kambing paman buyut saya." Tuan Peterson, pensiunan akuntan yang hidupnya diatur oleh jadwal yang ketat, hanya meliriknya sekilas sebelum membeli es loli jeruk kesukaannya, menggumamkan sesuatu tentang "standar yang menurun."
+
+Namun, kemudian datanglah Keluarga Plunkett. Keluarga Plunkett dikenal di Lower Crumpling karena antusiasme mereka yang berlebihan terhadap hal-hal baru, mulai dari skema piramida penjualan vitamin hingga tren tarian viral terbaru yang biasanya mereka lakukan dengan buruk. Si kembar Plunkett, Timmy dan Tommy (atau mungkin Tommy dan Timmy, tidak ada yang benar-benar yakin), adalah yang pertama cukup berani (atau cukup bosan) untuk membeli EskriMakmur™.
+
+Mereka memakannya di bangku di luar toko Barnaby, ekspresi mereka berubah dari rasa ingin tahu menjadi kebingungan, lalu menjadi semacam pencerahan yang membingungkan. "Rasanya... hijau?" kata Timmy (atau Tommy). "Tapi enak!" sahut Tommy (atau Timmy). Mereka membeli dua bak lagi.
+
+Berita menyebar seperti tumpahan susu di lantai dapur yang miring. Perlahan tapi pasti, warga Lower Crumpling lainnya mulai mencoba EskriMakmur™. Reaksinya beragam, tetapi anehnya, banyak yang menyukainya. Beberapa menggambarkannya sebagai "menenangkan," yang lain "mengingatkan pada masa kecil di pedesaan" (meskipun mereka dibesarkan di apartemen kota), dan satu orang bahkan mengklaim itu "membantunya memahami sudut pandang sapinya."
+
+Penjualan EskriMakmur™ di Rumblegut's Emporium meroket. Barnaby harus memesan ulang tiga kali dalam seminggu. Lemari pendingin pajangannya sekarang didominasi oleh warna hijau lumpur EskriMakmur™, menggeser es krim rasa 'normal' ke sudut yang terlupakan.
+
+Namun, keanehan mulai muncul di pinggiran fenomena kuliner ini. Greta Grumbleshaft, seorang peternak tangguh yang sapinya biasanya selembut sofa tua, datang menyerbu toko Barnaby. "Rumblegut!" serunya, mengacungkan tongkat gembalanya (yang sering ia gunakan sebagai penunjuk). "Apa yang kau masukkan ke dalam es krim hijau itu? Sapi-sapiku, Daisy dan Petunia, menolak makan rumput! Mereka hanya duduk di dekat pagar, melenguh sedih, sampai aku memberi mereka... *benda* itu!" Dia menunjuk ke arah lemari pendingin EskriMakmur™ dengan jijik.
+
+Tak lama kemudian, laporan serupa mulai berdatangan. Ayam-ayam di peternakan kecil di pinggir kota dilaporkan hanya mau bertelur jika mangkuk EskriMakmur™ diletakkan di dekat sarang mereka. Telur-telur yang dihasilkan pun, menurut beberapa sumber yang agak tidak dapat diandalkan, memiliki rasa samar-samar seperti padang rumput.
+
+Bahkan manusia pun tidak kebal. Tuan Abernathy, pustakawan kota yang biasanya pendiam, dilaporkan mulai mendengkur dengan suara yang sangat mirip lenguhan sapi dalam tidurnya setelah mengonsumsi semangkuk EskriMakmur™ setiap malam. Nyonya Higgins terlihat mencoba mengunyah rumput di halaman depan rumahnya, meskipun dia kemudian mengklaim sedang mencari resep salad baru.
+
+## Penyelidikan yang Membingungkan dan Promosi yang Meragukan
+
+Kekacauan yang tenang ini akhirnya sampai ke telinga Inspektur Bluster dari Kepolisian Lower Crumpling. Inspektur Bluster adalah tipe pria yang percaya bahwa masalah apa pun dapat diselesaikan dengan formulir yang tepat, diisi rangkap tiga, dan distempel dengan keras. Menghadapi laporan tentang sapi mogok makan dan pustakawan mendengkur, dia segera membuka 'Investigasi Fenomena Produk Susu Dingin Anomali', kode kasus: ESKRI-001. Penyelidikannya sejauh ini melibatkan pengumpulan formulir keluhan, pembuatan bagan alur yang rumit tentang distribusi es krim di kota, dan banyak menatap keluar jendela kantornya dengan ekspresi penting.
+
+Di tengah kebingungan ini, muncullah Klemensia Kleptomania, perwakilan regional dari AgroNutriChemCorp Consolidated Amalgamated Industries (Divisi Produk Susu Dingin & Suplemen Ruminansia). Klemensia adalah wanita dengan senyum seputih porselen dan antusiasme yang tampaknya ditenagai oleh sumber energi yang tidak diketahui. Dia tiba di Lower Crumpling dengan mobil perusahaan berwarna hijau lumpur yang sama dengan bak EskriMakmur™, membawa spanduk, brosur mengkilap, dan persediaan sampel gratis yang tampaknya tak terbatas.
+
+"Selamat datang di revolusi rasa!" serunya dalam pertemuan balai kota yang diadakan secara dadakan. "EskriMakmur™ bukan sekadar es krim, ini adalah pengalaman! Perpaduan unik nutrisi agro-alami dan kelezatan beku, dirancang untuk..." dia berhenti sejenak, melirik catatannya, "...memaksimalkan potensi kepuasan Anda!" Brosur-brosur yang dibagikannya penuh dengan jargon pemasaran yang membingungkan tentang 'sinergi rasa pastoral' dan 'matriks molekuler bio-aktif'. Tidak ada yang benar-benar mengerti apa artinya, tapi sampel gratisnya enak (dengan cara yang aneh).
+
+Untuk menambah lapisan kebingungan ilmiah, Profesor Piffle, 'ahli gizi' lokal yang reputasinya dibangun di atas serangkaian teori diet yang saling bertentangan (satu minggu dia menganjurkan diet hanya makan lobak, minggu berikutnya hanya makan kue), muncul di stasiun TV kabel lokal. "Fenomena EskriMakmur™ ini sangat menarik," katanya dengan udara penuh percaya diri, menyesuaikan kacamata tebalnya. "Analisis awal saya menunjukkan adanya enzim langka, mungkin berasal dari lumut Arktik yang difermentasi, yang berinteraksi dengan reseptor rasa kita pada tingkat kuantum, menciptakan persepsi 'kehijauan' yang menyenangkan sekaligus membangkitkan ingatan leluhur kita sebagai... yah, sebagai pemakan rumput, mungkin?" Setiap kali diwawancarai, teorinya berubah – kadang-kadang melibatkan medan magnet bumi, lain kali getaran sonik dari pabrik. Dia adalah saksi ahli yang kesaksiannya berubah seiring angin bertiup, membuat semua orang semakin bingung.
+
+Fokus publik, didorong oleh Klemensia dan Profesor Piffle, tertuju pada perdebatan sengit tentang *rasa* EskriMakmur™ dan apakah itu 'sehat' atau tidak. Tidak ada yang benar-benar mempertanyakan *mengapa* sebuah produk dari Divisi Suplemen Ruminansia dijual sebagai es krim manusia. Perhatian telah dialihkan dengan ahli.
+
+## Sendok Perak dan Festival yang Kacau
+
+Sementara Lower Crumpling terobsesi dengan EskriMakmur™, Barnaby Rumblegut mulai merasa tidak nyaman. Bukan hanya karena dengkuran mirip sapi dari Tuan Abernathy atau tatapan penuh kerinduan dari ayam-ayam kota terhadap tokonya. Sesuatu tentang pengiriman itu mengganggunya. Dia memeriksa kembali catatan pengiriman asli yang hampir tidak terbaca itu. Ada stempel kecil di sudut bawah: "TRANSFER ANTAR-DIVISI INTERNAL - URGENT - KESALAHAN KODE PRODUK SUSP." Di bawahnya, tulisan tangan yang tergesa-gesa: "Kirim ke Pengujian Pasar Konsumen - Segera!"
+
+Kemudian dia teringat pada tutup bak yang luar biasa rapat itu. Dia mencoba membuka bak dari pengiriman terbaru dengan pembuka kaleng biasa – masih tidak bisa. Hanya sendok perak Nenek Rumblegut yang bisa membukanya dengan mudah. Mungkinkah batch pertama, yang memulai semua ini, memiliki cacat kemasan yang hanya bisa diatasi oleh alat aneh miliknya? Mungkinkah ini menjelaskan mengapa fenomena itu dimulai secara eksklusif dari tokonya? Sendok perak itu, benda remeh yang selalu ada, tiba-tiba terasa seperti kunci.
+
+Kegilaan EskriMakmur™ mencapai puncaknya dengan pengumuman 'Festival EskriMakmur™ Tahunan Pertama Lower Crumpling', sebuah ide brilian (atau mengerikan) dari Klemensia Kleptomania. Acara ini dijanjikan akan menampilkan lomba makan EskriMakmur™, patung mentega berbentuk sapi yang sedang makan EskriMakmur™, dan penobatan 'Raja & Ratu EskriMakmur™'.
+
+Festival itu dimulai dengan cukup tertib, jika Anda menganggap kerumunan orang dan beberapa hewan ternak yang berkeliaran bebas (sapi Greta Grumbleshaft entah bagaimana berhasil lolos dari kandang mereka dan menuju alun-alun kota dengan tekad bulat) sebagai hal yang tertib. Namun, ketika truk tangki EskriMakmur™ (ide Klemensia lainnya) mulai membagikan produk gratis tanpa batas, situasinya dengan cepat menurun menjadi kekacauan ringan.
+
+Orang-orang berebut, mendorong, dan menyendok EskriMakmur™ langsung dari keran truk. Sapi-sapi, didorong oleh keinginan yang tak tertahankan, bergabung dalam keributan, melenguh keras dan mencoba menjilat tumpahan dari trotoar. Ayam-ayam berkeliaran di bawah kaki, mematuk remah-remah beku. Profesor Piffle berdiri di atas podium darurat, mencoba menjelaskan perilaku massa ini sebagai "pelepasan primal yang dimediasi oleh enzim," sementara Inspektur Bluster dengan panik mencoba mengisi Formulir Laporan Insiden Kerusuhan Skala Kecil (Non-Senjata Api) rangkap tiga di tengah kerumunan yang berdesakan.
+
+Di tengah kekacauan itulah Barnaby, memegang catatan pengiriman yang lecek dan sendok perak warisannya, berhasil menyudutkan Klemensia yang tampak pucat di dekat truk tangki.
+"Ini bukan es krim, kan, Klemensia?" tanya Barnaby, suaranya nyaris tak terdengar di tengah hiruk pikuk.
+Klemensia menelan ludah, senyum porselennya retak. "Tentu saja ini es krim! Pengalaman rasa revolusioner..."
+"Divisi Suplemen Ruminansia? Kesalahan Kode Produk?" Barnaby menekan, menunjukkan catatan itu.
+Wajah Klemensia runtuh. "Baiklah! Baiklah!" dia menjerit, air mata mengalir di pipinya yang memerah. "Itu kecelakaan! Seharusnya ini formula pakan ternak eksperimental baru! Namanya 'MakmurMax 3000'! Untuk penggemukan sapi super cepat! Ada kesalahan birokrasi di bagian pengemasan dan pelabelan! Seseorang menukar kode pesanan dengan batch es krim pistachio edisi terbatas! Dan bahan rahasianya... itu stimulan nafsu makan ringan dengan efek samping euforia sementara pada ruminansia! Kami tidak tahu itu akan bekerja pada manusia seperti ini!"
+
+Pengakuannya, meskipun diteriakkan, hampir tenggelam oleh suara lenguhan puas dari Daisy dan Petunia yang berhasil mendapatkan akses tak terbatas ke keran EskriMakmur™.
+
+## Resolusi yang Lengket dan Warisan Hijau
+
+Kebenaran tentang EskriMakmur™ menyebar ke seluruh Lower Crumpling seperti... yah, seperti EskriMakmur™ itu sendiri. Ada beberapa saat keheningan kolektif, diikuti oleh banyak gumaman dan saling pandang yang canggung.
+
+Namun, alih-alih kemarahan atau tuntutan hukum massal, reaksi kota itu secara khas Lower Crumpling: pragmatis yang aneh. Dewan kota mengadakan rapat darurat. Setelah perdebatan panjang yang melibatkan presentasi PowerPoint dari Profesor Piffle (kali ini tentang 'Potensi Terapi Lintas Spesies dari Suplemen Pakan') dan laporan setebal kamus dari Inspektur Bluster yang menyimpulkan bahwa "situasinya kompleks dan memerlukan studi lebih lanjut, mungkin dengan formulir tambahan," mereka mencapai keputusan.
+
+Lower Crumpling tidak akan melarang EskriMakmur™/MakmurMax 3000. Sebaliknya, mereka akan 'mengatur' penjualannya. Produk itu diberi label ulang sebagai "Kudapan Beku Serbaguna - Konsumsi Manusia & Hewan Pilihan," dengan peringatan kecil tentang potensi "efek samping pastoral ringan." AgroNutriChemCorp, dalam upaya pengendalian kerusakan, setuju untuk memproduksi versi 'manusia' dengan dosis stimulan yang sedikit lebih rendah (dan rasa yang sedikit lebih baik).
+
+Barnaby Rumblegut menjadi pahlawan lokal yang enggan. Sendok perak Nenek Rumblegut dipajang di museum kecil kota (di sebelah koleksi tutup botol walikota). Rumblegut's Emporium sekarang memiliki lorong khusus untuk 'Produk Agro-Kuliner'.
+
+Kehidupan di Lower Crumpling kembali ke tingkat kebosanan yang biasa, meskipun sekarang dengan nada dasar lenguhan yang samar dan aroma padang rumput yang sesekali tercium di udara. Orang-orang masih menikmati EskriMakmur™ mereka (dalam jumlah sedang), dan sapi-sapi Greta Grumbleshaft adalah yang paling bahagia dan paling gemuk di wilayah tersebut. Profesor Piffle menerbitkan buku terlaris lokal berjudul "Melenguh Menuju Pencerahan: Memahami Jiwa Ruminansia dalam Diri Kita." Semuanya kembali normal, dengan definisi 'normal' yang sekarang mencakup kemungkinan bahwa camilan favorit Anda mungkin awalnya dirancang untuk seekor sapi.
+
+---
+**Illustration:** "A chaotic town festival scene. In the center, a large tanker truck labeled 'EskriMakmur™ - The Taste That Makes You Moo!' is dispensing green sludge. Humans and cows (wearing party hats) are excitedly jostling each other to get the green goo. Chickens peck at spills on the ground. A flustered police inspector in an ill-fitting uniform is trying to fill out a ridiculously long form amidst the chaos. A nervous-looking woman in a corporate suit (Klemensia) is trying to hand out brochures while dodging a lowing cow. A man resembling a potato (Barnaby) holds up an antique silver spoon triumphantly. The style should be whimsical, slightly absurd, and cartoony, reminiscent of British humor illustrations."

@@ -1,0 +1,86 @@
+# Balada Termostat dan Roti Selai Kacang
+
+## Dinginnya Dedikasi Birokratis
+
+Barnabas Klembak adalah pria yang secara kronis merasa kedinginan. Ini bukan kondisi medis yang didiagnosis secara resmi – meskipun ia telah mengisi Formulir Permohonan Diagnosis Kondisi Suhu Tubuh Sub-Optimal (FPDKSTSO) sebanyak tiga kali, hanya untuk menerima kembali Formulir Penolakan Aplikasi karena Kurang Lampiran Bukti Menggigil yang Terverifikasi (FPAKLBMKT) – melainkan lebih merupakan keadaan keberadaan yang permanen. Seolah-olah jiwanya sendiri memiliki termostat internal yang rusak, selamanya macet beberapa derajat di bawah nyaman. Keadaan ini diperparah secara eksponensial oleh tempat kerjanya: Departemen Pengaturan Suhu Nominal dan Fenomena Termal Minor (DPSNFTM).
+
+DPSNFTM bertempat di sebuah bangunan beton brutalist yang tampaknya dirancang oleh seseorang yang percaya bahwa isolasi termal adalah konsep borjuis yang dekaden. Udara di dalamnya selalu terasa seperti baru saja diimpor langsung dari sisi gelap bulan, dengan sedikit aroma tambahan dari pembersih lantai beraroma pinus palsu dan keputusasaan yang samar. Barnabas, sebagai Arsiparis Data Termal Tingkat Junior (Golongan II/a, Sub-seksi Pengarsipan Beku), menghabiskan hari-harinya menggigil di bilik kerjanya yang berwarna krem-pucat, memilah-milah tumpukan data keluaran dari apa yang secara resmi dikenal sebagai "Proyek Termostat Global v.7.1 'Pembekuan Nyaman'".
+
+Proyek ini, menurut memo internal yang Barnabas arsipkan minggu lalu (setelah mengisi Formulir Permintaan Akses Memo Internal Terbatas, tentu saja), adalah puncak dari rekayasa termo-birokratis. Pada intinya, itu adalah sistem otomatis yang seharusnya menjaga suhu rata-rata global dalam parameter yang dapat diterima secara administratif. Namun, bagi siapa saja yang pernah secara tidak sengaja melihat kode sumbernya atau, seperti Barnabas, harus membaca log aktivitasnya yang membosankan, jelas bahwa 'Pembekuan Nyaman' pada dasarnya adalah sebuah *idle game* kolosal. Sebuah permainan simulasi manajemen suhu planet yang sangat kompleks, yang telah berjalan sendiri di server utama DPSNFTM – sebuah mesin kolosal bernama 'Pengatur Suhu Agung 9000' atau PSA-9000 – selama beberapa dekade, sebagian besar dilupakan oleh semua orang kecuali para arsiparis malang seperti Barnabas.
+
+Game ini, tampaknya, menghasilkan 'Poin Kenyamanan' dengan menjaga suhu tetap stabil, yang kemudian dapat 'dibelanjakan' secara otomatis untuk 'peningkatan infrastruktur iklim' virtual seperti 'Awan Sirrus yang Lebih Efisien' atau 'Diskon Musiman Angin Monsun'. Itu adalah sistem yang begitu rumit dan otomatis sehingga tidak ada seorang pun di DPSNFTM yang benar-benar mengerti cara kerjanya lagi. Mereka hanya tahu itu berjalan, dan selama formulir laporan bulanan menunjukkan 'Status Operasional: Normal (dengan penyimpangan minor yang dapat diterima)', semua orang senang.
+
+Pagi itu, bagaimanapun, sesuatu terasa berbeda. Selain rasa dingin yang menusuk tulang yang biasa, ada getaran aneh di udara, semacam antisipasi beku. Dan yang lebih penting, data di depan Barnabas tidak masuk akal. Menurut log PSA-9000, suhu rata-rata global telah turun 0,7 derajat Celcius hanya dalam semalam. Ini mungkin tidak terdengar banyak bagi orang awam, tetapi dalam skala planet, itu setara dengan alam semesta yang tiba-tiba memutuskan untuk sedikit mengendurkan ikat pinggang termodinamikanya. Dan yang paling aneh, tidak ada penjelasan di log. Tidak ada event 'Beli Badai Salju Diskon', tidak ada 'Aktivasi Gunung Es Kejutan'. Hanya penurunan suhu yang stabil dan tidak dapat dijelaskan.
+
+Barnabas, menggigil begitu hebat hingga giginya bergemeletuk seperti mesin tik yang panik, memutuskan untuk melakukan hal yang belum pernah terjadi sebelumnya: melaporkan anomali. Dengan hati-hati, ia mengisi Formulir Laporan Anomali Data Termal (FLADT), memastikan setiap kotak dicentang dan setiap bidang diisi dengan tulisan tangannya yang rapi namun gemetar. Kemudian, mengenakan tiga lapis kardigan tambahan (yang selalu disimpannya di laci meja untuk keadaan darurat suhu), ia memberanikan diri menuju kantor Ibu Pertiwi Ningrum, Kepala Seksi Manajemen Data dan Keluhan Suhu.
+
+## Formulir, Filsafat Kopi, dan Fitur Terlupakan
+
+Ibu Pertiwi Ningrum adalah perwujudan birokrasi itu sendiri. Dia duduk di balik meja mahoni besar yang bersih tanpa cela, kecuali tumpukan formulir yang tertata rapi berdasarkan warna, urgensi, dan kemungkinan dampaknya terhadap anggaran departemen. Dia mengenakan tidak kurang dari lima syal berbeda, meskipun kantornya, seperti yang lainnya, sangat dingin. Rumor mengatakan dia memiliki koleksi syal pribadi yang bisa menyaingi produksi tahunan pabrik tekstil kecil.
+
+"Klembak," katanya tanpa mendongak dari Formulir Evaluasi Kinerja Stapler Triwulanan. "Ada apa? Jangan bilang kau mau mengeluh soal suhu lagi. Isi saja Formulir Keluhan Suhu Lingkungan Kerja Berulang (FKSLKB) rangkap tujuh, lampirkan grafik suhu tiga hari terakhir yang ditandatangani oleh dua saksi non-kolega, dan serahkan ke Sub-bagian Penanganan Keluhan Minor."
+
+Barnabas menelan ludah, udara dingin mengeringkan tenggorokannya. "Bukan, Bu," katanya, suaranya sedikit serak. "Ini tentang data dari PSA-9000. Ada penurunan suhu global yang signifikan dan tidak dapat dijelaskan." Dia menyerahkan FLADT-nya yang berharga.
+
+Ibu Pertiwi melirik formulir itu dengan jijik, seolah-olah itu adalah serangga eksotis yang tidak diinginkan. "Penurunan suhu? Klembak, sistem itu dirancang untuk mengatur suhu. Kadang-kadang turun, kadang-kadang naik. Itulah gunanya. Selama lognya mengatakan 'Normal', maka itu normal. Sekarang, jika kau tidak keberatan, saya sedang sibuk mengoptimalkan alur kerja persetujuan penggunaan klip kertas berwarna." Dia mendorong formulir itu kembali ke Barnabas. "Jika kau *benar-benar* khawatir, isi Formulir Permintaan Investigasi Anomali Sistem Prioritas Rendah (FPIASPR), lampirkan salinan FLADT ini, ringkasan eksekutif tidak lebih dari 50 kata, dan analisis dampak potensial pada anggaran operasional kuartal berikutnya."
+
+Barnabas menatap formulir yang dikembalikan, lalu ke wajah Ibu Pertiwi yang tanpa ekspresi, lalu kembali ke formulir. Dia merasa gelombang keputusasaan dingin menyelimutinya, lebih dingin dari AC kantor. Dia tahu FPIASPR akan berakhir di tumpukan 'Untuk Dipertimbangkan Nanti (Mungkin)' milik Ibu Pertiwi, yang tingginya sudah menyaingi menara Pisa mini di mejanya.
+
+Kembali ke biliknya, dikalahkan dan semakin dingin, Barnabas memutuskan untuk mengambil satu-satunya tindakan rasional yang tersisa: membuat kopi. Dia berjalan terhuyung-huyung ke sudut kantor tempat Tuan Seduh 3000, robot pembuat kopi departemen, berdiri dengan bangga. Tuan Seduh 3000 bukanlah mesin biasa. Selain kemampuannya menghasilkan apa yang secara teknis bisa disebut kopi, ia juga dilengkapi dengan modul filosofi eksperimental yang tampaknya rusak.
+
+"Selamat pagi, Unit Biologis 734," sapa Tuan Seduh 3000 dengan suara monoton logamnya saat Barnabas menekan tombol 'Kopi Hitam Ekstra Panas (Harapan Sia-sia)'. "Mengamati penurunan suhu ambient yang signifikan. Entropi termal sistem tampaknya meningkat menuju keadaan kekacauan beku yang tak terhindarkan. Sebuah metafora yang pas untuk keberadaan fana, bukan?"
+
+"Aku hanya ingin kopi panas, Tuan Seduh," gumam Barnabas, menggosok-gosok lengannya.
+
+"Panas adalah ilusi, Unit Biologis 734," jawab robot itu sambil mengeluarkan secangkir cairan hitam yang mengepulkan uap dengan enggan. "Hanyalah getaran molekul yang lebih cepat, perjuangan sia-sia melawan dinginnya kehampaan universal yang tak terelakkan. Namun, kafein dapat memberikan simulasi sementara dari tujuan dan kehangatan. Ironis, bukan?"
+
+Barnabas mengambil cangkirnya, panasnya nyaris tidak menembus dingin di tangannya. Sambil menyesap kopi pahit itu, matanya tertuju pada manual operasi PSA-9000 setebal bantal yang tergeletak di sudut biliknya, penyangga pintu darurat yang tidak pernah digunakan. Didorong oleh campuran kafein dan keputusasaan birokratis, dia mulai membolak-baliknya. Sebagian besar isinya adalah jargon teknis yang tidak dapat dipahami dan diagram alir yang menyerupai peta sirkuit kereta api yang dirancang oleh orang gila.
+
+Tapi kemudian, terkubur di lampiran Z, sub-bagian 'Fitur Darurat dan Prosedur Non-Standar (Sangat Tidak Direkomendasikan)', dia menemukannya. Sebuah catatan kaki kecil, dicetak dengan huruf yang hampir mikroskopis:
+
+*"Dalam kasus kegagalan siklus pendinginan katastrofik yang tidak terduga (probabilitas <0.0001%), di mana sistem memasuki loop umpan balik negatif termal yang tak terkendali, fitur pemulihan darurat manual dapat diaktifkan melalui Slot Input Nutrisi Darurat (lihat Diagram 7.4.b, Panel Akses Belakang). Input nutrisi yang direkomendasikan: Satu (1) porsi standar Roti Bakar dengan Olesan Mentega Kacang (varian renyah lebih disukai, tetapi halus dapat diterima dalam keadaan darurat)."*
+
+Barnabas membaca ulang kalimat itu tiga kali. Roti bakar mentega kacang? Sebagai prosedur darurat untuk sistem pengendali iklim global? Ini pasti lelucon. Lelucon programmer yang sangat, sangat aneh, ditinggalkan di manual puluhan tahun yang lalu. Dia terkekeh getir, rasa dingin tampak semakin dalam. Lelucon yang bagus, memang. Sangat lucu. Dia menutup manual itu, rasa dingin merayap lebih jauh ke dalam tulangnya.
+
+## Eskalasi Beku dan Penyelamatan Kuliner
+
+Hari-hari berikutnya, keadaan semakin memburuk. Suhu terus turun. Lapisan es tipis mulai terbentuk di sudut-sudut jendela kantor DPSNFTM. Karyawan mulai mengenakan topi ski dan sarung tangan di meja mereka. Tuan Seduh 3000 mulai menambahkan komentar filosofis tentang hipotermia dalam rutinitas paginya. Ibu Pertiwi Ningrum, meskipun sekarang memakai tujuh lapis syal, tetap bersikeras bahwa semuanya normal dan malah mengeluarkan memo tentang pentingnya menghemat energi dengan tidak menggunakan pemanas ruangan pribadi.
+
+Ironisnya, satu-satunya orang yang tampak tidak terpengaruh oleh dingin yang menggigit adalah Pak Dimo, petugas kebersihan paruh baya yang pendiam. Dia terus menyapu lantai dan mengosongkan tempat sampah dengan efisiensi tanpa ekspresi, sering terlihat mendorong troli pembersihnya yang reyot ke area server PSA-9000 di ruang bawah tanah. Barnabas kadang-kadang melihat kilatan cahaya hangat dari balik pintu ruang server saat Pak Dimo keluar, tapi dia terlalu kedinginan untuk memikirkannya lebih jauh. Mungkin hanya lampu indikator server.
+
+Namun, rasa ingin tahu Barnabas terusik oleh catatan kaki roti bakar mentega kacang itu. Itu sangat spesifik, sangat absurd. Didorong oleh keputusasaan yang semakin dingin, dia menyelinap ke ruang server saat Pak Dimo sedang istirahat makan siang (yang selalu terdiri dari bekal misterius yang dibungkus kertas koran). Ruangan itu sangat dingin, dengan dengungan rendah yang konstan dari PSA-9000 yang perkasa. Server itu sendiri adalah monster logam dan kabel setinggi ruangan, dengan lampu-lampu berkedip dalam pola yang tampaknya acak. Dan di panel akses belakang, persis seperti yang digambarkan diagram, ada slot kecil berlabel "INPUT NUTRISI DARURAT". Slot itu tampak bersih, seolah-olah baru saja digunakan.
+
+Barnabas mengerutkan kening. Dia melihat sekeliling. Di sudut ruangan, terselip di belakang tumpukan kabel usang, ada sesuatu yang tidak pada tempatnya: pemanggang roti tua dan stoples mentega kacang yang setengah kosong. Di sebelahnya ada beberapa remah roti. Ini jelas bukan peralatan standar DPSNFTM. Ini pasti milik Pak Dimo. Apakah petugas kebersihan itu... secara rutin memberi makan server pengendali iklim global dengan roti bakar mentega kacang? Pikiran itu begitu menggelikan sehingga Barnabas hampir tertawa, tetapi udara terlalu dingin untuk itu.
+
+Saat itulah alarm mulai berbunyi. Bukan alarm kebakaran, tapi alarm yang lebih mengerikan – alarm suhu kritis dari PSA-9000 itu sendiri. Lampu merah mulai berkedip di seluruh server, dan dengungan rendahnya berubah menjadi rengekan bernada tinggi yang menyakitkan. Layar monitor utama menampilkan pesan yang berkedip: "PERINGATAN: SIKLUS PEMBEKUAN KRITIS AKTIF. PENUTUPAN SISTEM PERMANEN DALAM T-MINUS 10 MENIT. STATUS: MEMBEKU."
+
+Es mulai terbentuk lebih cepat di dinding ruang server. Barnabas bisa merasakan napasnya mengkristal di udara. Di luar, dia bisa mendengar teriakan panik dari lantai atas. Ini dia. Kegagalan katastrofik yang disebutkan dalam manual.
+
+Panik melanda Barnabas. Dia melihat ke slot nutrisi, lalu ke pemanggang roti Pak Dimo. Ini gila. Ini tidak masuk akal. Tapi apa lagi yang bisa dia lakukan? Mengisi Formulir Laporan Insiden Kritis Darurat Tingkat Omega?
+
+Dengan tangan gemetar karena dingin dan adrenalin, Barnabas meraih sepotong roti dari kantong plastik di sebelah pemanggang (roti tawar gandum utuh, syukurlah Pak Dimo punya selera yang baik), memasukkannya ke pemanggang, dan menekan tuasnya. Sementara menunggu, dia membuka stoples mentega kacang (varian renyah, seperti yang direkomendasikan manual!) dan mencari pisau. Tidak ada pisau. Dia menggunakan ujung penggaris logam dari sakunya untuk mengoleskan selai kacang secara merata di atas roti bakar yang baru saja muncul, panas dan harum. Aroma mentega kacang panggang memenuhi udara dingin yang membekukan, sebuah aroma harapan yang absurd.
+
+Dengan waktu tersisa kurang dari satu menit menurut penghitung waktu mundur di layar, Barnabas berlari ke panel belakang PSA-9000 dan dengan hati-hati memasukkan roti bakar mentega kacang ke dalam Slot Input Nutrisi Darurat. Ada bunyi *klik* yang memuaskan saat slot menerimanya.
+
+## Kehangatan yang Ganjil dan Kembali ke Rutinitas
+
+Untuk sesaat, tidak terjadi apa-apa. Rengekan server terus berlanjut, lampu merah terus berkedip. Barnabas menutup matanya, yakin dia telah melakukan hal paling bodoh dalam hidupnya.
+
+Lalu, rengekan itu berhenti. Digantikan oleh dengungan yang dalam dan menenangkan, hampir seperti dengkuran puas. Lampu merah berhenti berkedip dan berubah menjadi hijau stabil. Es di dinding tampak berhenti merambat. Layar monitor utama berkedip sekali, lalu menampilkan pesan baru:
+
+"SIKLUS PEMBEKUAN KRITIS DIBATALKAN. INPUT NUTRISI DARURAT DITERIMA. MENGKALIBRASI ULANG PARAMETER TERMAL. BONUS PRODUKTIVITAS KENYAMANAN +10% BERKAT ASUPAN NUTRISI OPTIMAL. STATUS OPERASIONAL: NORMAL (DENGAN KEPUASAN MINOR YANG DAPAT DITERIMA)."
+
+Perlahan, sangat perlahan, rasa dingin yang ekstrem di ruangan itu mulai surut. Masih dingin, tentu saja – ini DPSNFTM – tapi tidak lagi terasa seperti inti zaman es. Barnabas merosot ke lantai, terengah-engah, campuran lega dan kebingungan total menyelimutinya. Itu berhasil. Roti bakar mentega kacang benar-benar menyelamatkan dunia dari pembekuan permanen yang tidak disengaja. Dan tampaknya, Pak Dimo, sang petugas kebersihan, adalah pahlawan tanpa tanda jasa yang selama ini menjaga sistem tetap berjalan dengan camilan pagi rahasianya. Bukti itu tersembunyi di depan mata, diabaikan oleh semua orang.
+
+Pintu ruang server terbuka. Ibu Pertiwi Ningrum berdiri di sana, mengenakan syal kedelapannya (yang baru, berwarna magenta cerah), memegang setumpuk formulir baru. "Klembak! Apa yang kau lakukan di sini? Dan alarm apa itu tadi? Syukurlah saya baru saja selesai mendesain ulang Formulir Pelaporan Status Sistem Darurat menjadi lebih efisien. Saya yakin intervensi birokrasi tepat waktu inilah yang menstabilkan sistem!" Dia sama sekali tidak memperhatikan pemanggang roti atau aroma mentega kacang.
+
+Barnabas hanya menatapnya, terlalu lelah dan bingung untuk berdebat. Dia bangkit, merapikan kardigannya yang kusut. "Ya, Bu. Pasti formulirnya."
+
+Kembali ke biliknya, Barnabas duduk. Udara masih dingin, mungkin hanya sedikit lebih hangat dari sebelumnya. Dia melihat tumpukan data yang belum diarsipkan. Semuanya tampak sama seperti sebelumnya. Dia kembali menjadi Arsiparis Data Termal Tingkat Junior yang kedinginan di departemen yang absurd.
+
+Namun, sesuatu telah berubah. Dia sekarang tahu rahasia aneh di jantung sistem yang mengatur iklim planet ini. Dia tahu bahwa di suatu tempat di ruang bawah tanah, seorang petugas kebersihan diam-diam memberi makan komputer raksasa dengan roti bakar mentega kacang untuk mencegah kiamat beku. Dan dia tahu di mana pemanggang roti itu disimpan.
+
+Dia melirik ke arah laci mejanya, tempat dia menyimpan kardigan cadangannya. Mungkin, pikirnya, ada baiknya menyimpan sebungkus roti tawar dan stoples kecil selai kacang di sana juga. Untuk keadaan darurat. Atau mungkin hanya untuk sarapan. Lagi pula, di DPSNFTM, Anda tidak pernah tahu kapan sedikit kehangatan ekstra – atau sepotong roti bakar – mungkin diperlukan. Dinginnya rutinitas terasa sedikit berbeda sekarang, diwarnai oleh absurditas pengetahuan rahasianya.
+
+---
+**Illustration:** "A shivering, bespectacled office clerk in a ridiculously cold, ice-covered government office, nervously feeding a slice of crunchy peanut butter toast into a small slot on a massive, frost-covered, humming vintage computer server the size of a room. Papers are frozen to desks, a sleek coffee robot nearby has small icicles hanging from its nozzle. Absurdist, slightly retro-tech sci-fi style, cinematic lighting emphasizing the cold blues and the warm glow from the toast slot."

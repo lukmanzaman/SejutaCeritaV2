@@ -1,0 +1,88 @@
+# Balada Kelopak Mata yang Enggan Menutup
+
+## Kota Dimana Berkedip Adalah Urusan Serius
+
+Di Kota Klopokrendah, sebuah metropolis yang namanya terdengar seperti seseorang tersedak biskuit kering, berkedip bukanlah sekadar refleks fisiologis. Oh, tidak. Berkedip adalah seni, ilmu pengetahuan, dan yang paling penting, sebuah Peraturan Daerah yang ditegakkan dengan semangat yang biasanya hanya ditemukan pada petugas parkir yang menemukan mobil melanggar batas satu sentimeter. Setiap warga negara yang baik diharapkan, tidak, *diwajibkan*, untuk berkedip dengan frekuensi yang telah ditentukan secara cermat oleh Departemen Sinkronisasi Okular dan Manajemen Retina (DESKOMAR), sebuah lembaga birokrasi yang gedungnya berbentuk seperti sepasang kacamata baca raksasa yang sedikit miring.
+
+Setiap pagi, pukul 07:00 tepat, sirene "Sinkrono-Kedip" akan meraung-raung dari menara jam balai kota (yang ironisnya, jamnya sering mati). Ini adalah penanda dimulainya Ritual Kedipan Pagi Nasional. Seluruh warga, dari bayi yang baru belajar memfokuskan pandangan hingga lansia yang kelopak matanya sudah menyerupai tirai beludru usang, akan berdiri tegak, menghadap ke arah Kantor Pusat DESKOMAR (meskipun tak seorang pun yakin arah pastinya), dan melakukan serangkaian kedipan terkoordinasi mengikuti irama metronom digital yang disiarkan melalui pengeras suara publik. "Satu... dua... KEDIP! Tiga... empat... KEDIP!" begitu instruksi suara monoton yang menggema, seringkali membuat burung-burung dara di alun-alun kota kebingungan dan terbang dengan pola zig-zag yang aneh.
+
+Di tengah masyarakat yang terobsesi dengan keteraturan kelopak mata ini, hiduplah Sudarmin Kliyep. Nama belakangnya, yang secara kebetulan berarti 'mengantuk' dalam dialek lokal yang sudah hampir punah, adalah sebuah ramalan yang terpenuhi dengan presisi menyedihkan. Sudarmin adalah perwujudan berjalan dari rasa kantuk kronis. Bukan kantuk biasa yang bisa diatasi secangkir kopi; ini adalah jenis kantuk purba, kantuk yang meresap hingga ke tulang sumsum, kantuk yang membuat kelopak matanya terasa seperti terbuat dari timah basah yang dilekatkan dengan lem super kedaluwarsa.
+
+Bagi Sudarmin, Ritual Kedipan Pagi adalah siksaan harian. Sementara tetangganya berkedip dengan presisi robotik, kelopak mata Sudarmin seringkali memberontak. Kadang mereka bergetar tak terkendali seperti sayap kupu-kupu yang terjebak dalam stoples selai. Kadang mereka menolak membuka sama sekali setelah satu kedipan, memaksanya menabrak tiang lampu atau pot bunga tetangga (yang terakhir selalu menghasilkan omelan panjang dari Bu Retno Jeling tentang pentingnya kesadaran spasial dan bahaya konspirasi produsen pot bunga). Lebih sering lagi, matanya berkedip terlalu cepat, terlalu lambat, atau – yang paling mengerikan – hanya satu mata yang berkedip, membuatnya tampak seperti sedang mengedipkan mata genit pada dunia yang jelas-jelas tidak tertarik.
+
+## Bayang-Bayang Inspektur dan Koleksi yang Mengkilap
+
+Pekerjaan Sudarmin, sebagai Penyortir Formulir Keluhan Kedipan Tingkat Tiga di Sub-bagian Arsip Keluhan Kedipan Tidak Sinkron DESKOMAR, tidak banyak membantu kondisinya. Setiap hari, ia dikelilingi oleh ribuan lembar kertas berwarna krem pucat, masing-masing merinci pelanggaran kedipan warga: "Subjek dilaporkan berkedip 0.02 detik terlalu dini saat lagu kebangsaan," atau "Pelanggaran berulang: kedipan asimetris saat mengantre roti." Membaca ini sepanjang hari hanya memperburuk rasa kantuknya dan meningkatkan paranoianya terhadap pengawasan.
+
+Figur yang paling menghantui mimpi buruk Sudarmin (yang sering terjadi saat ia terjaga) adalah Inspektur Bejo Kedut. Pak Bejo adalah perwujudan fanatisme birokrasi kedipan. Dengan kumis melintang yang dipangkas rapi menyerupai dua bulu mata raksasa, kacamata berbingkai tebal yang bertengger di ujung hidungnya, dan tatapan tajam yang seolah bisa mendeteksi kedipan ilegal dari jarak lima puluh meter menembus dinding beton, ia adalah momok bagi para pelanggar ritme okular. Legenda urban mengatakan Pak Bejo tidak pernah tidur; ia hanya melakukan serangkaian "kedipan mikro terencana" sepanjang malam untuk menjaga kewaspadaannya.
+
+Suatu Selasa pagi yang muram, saat Sudarmin sedang berjuang keras untuk tetap terjaga sambil menyortir tumpukan formulir FKK-7B (Formulir Keluhan Kedipan saat Bersin), bencana nyaris terjadi. Rasa kantuk menyerangnya seperti gelombang tsunami sirup obat batuk. Kepalanya terkulai, dan matanya, oh, matanya yang malang, melakukan serangkaian kedipan panik yang sama sekali tidak sesuai dengan irama metronom kantor yang berdetak lembut dari interkom. Tiba-tiba, sebuah bayangan jatuh di atas mejanya.
+
+"Kliyep!" Suara Pak Bejo terdengar kering seperti kerupuk basi. "Frekuensi kedipan Anda tampak... *bersemangat* pagi ini. Melebihi kuota standar 0.15 Hz untuk aktivitas penyortiran level tiga."
+
+Jantung Sudarmin serasa melompat ke tenggorokannya dan mulai berkedip di sana. "Ti-tidak, Inspektur," gagapnya, berusaha keras menahan kelopak matanya agar tetap terbuka lebar hingga terasa perih. "Hanya... debu formulir, Inspektur. Sedikit iritasi."
+
+Pak Bejo menyipitkan matanya, sebuah tindakan yang, dalam kode etik DESKOMAR, dianggap setara dengan menodongkan senjata. "Hmmph. Iritasi, katamu? Akan saya catat dalam laporan observasi harian saya. Ingat, Kliyep, keteraturan adalah kunci peradaban. Kedipan yang serampangan adalah langkah pertama menuju anarki sosial." Dengan anggukan kaku, Inspektur Bejo melangkah pergi, meninggalkan Sudarmin yang berkeringat dingin dan kelopak matanya berkedut hebat.
+
+Malam itu, Sudarmin tidak bisa tidur (ironis, bukan?). Bayangan denda, penurunan pangkat, atau bahkan – mimpi terburuknya – sesi "Rekalibrasi Kelopak Mata Wajib" menghantuinya. Dia tahu dia butuh solusi. Dan solusi seringkali datang dari tempat-tempat yang tidak terduga, seperti lorong gelap di belakang apartemennya, tempat Bu Retno Jeling sering terlihat memberi makan kucing liar sambil bergumam tentang reptilian yang menyamar sebagai tukang pos.
+
+Sebagai catatan tambahan, Sudarmin memiliki satu hobi aneh yang memberinya sedikit pelipur lara: mengoleksi kancing antik. Bukan sembarang kancing, tapi kancing-kancing logam yang sangat tua, besar, dan berkilauan. Ada kancing perak berukir rumit dari seragam perwira era kolonial yang terlupakan, kancing kuningan berbentuk kepala singa dari mantel seorang bangsawan eksentrik, dan favoritnya, sebuah kancing baja poles sebesar koin lima ratusan dengan permukaan cembung yang memantulkan cahaya seperti cermin mini. Dia sering memainkannya di sakunya saat gugup, merasakan permukaan logamnya yang dingin dan halus di ujung jarinya. Entah kenapa, tindakan itu sedikit menenangkannya, meski tidak mengurangi rasa kantuknya.
+
+## Ramuan Kadal dan Konsekuensi yang Berwarna-warni
+
+"Kau tampak seperti ikan buntal yang kurang tidur, Darmin," sapa Bu Retno keesokan paginya, saat Sudarmin menyeret kakinya menuju tempat sampah komunal. Mata Bu Retno sendiri bergerak-gerak dengan cara yang tidak menentu, seolah-olah sedang melacak beberapa serangga tak kasat mata di udara.
+
+"Ini Inspektur Bejo, Bu Retno," keluh Sudarmin. "Dia mengawasiku. Kedipanku... mereka tidak kooperatif."
+
+Bu Retno mendekat, menurunkan suaranya menjadi bisikan konspiratif. "Sudah kuduga. Itu semua bagian dari rencana mereka, kau tahu. DESKOMAR itu hanya kedok. Mereka menggunakan frekuensi kedipan untuk mengendalikan pikiran kita! Tapi aku punya sesuatu untukmu." Dari balik lipatan daster bermotif bunga lili airnya yang pudar, dia mengeluarkan sebuah botol kecil berwarna coklat gelap berisi cairan kental kehijauan. "Ramuan Mata Terbuka Cap Kadal Gurun. Resep rahasia turun-temurun dari bibi buyutku yang pernah diculik suku nomaden pengendara kadal."
+
+Sudarmin menatap botol itu dengan curiga. Baunya samar-samar seperti kaus kaki basah dan mint. "Apakah... apakah ini legal, Bu Retno?"
+
+"Legal?" Bu Retno tertawa serak. "Tentu saja tidak! Justru itu yang membuatnya ampuh! Satu tetes di setiap mata sebelum tidur, dan kau akan terjaga selama tiga hari tiga malam. Kedipanmu akan stabil seperti patung perunggu. Tapi hati-hati," tambahnya, matanya menyipit, "jangan sampai overdosis. Efek sampingnya... yah, katakan saja bibi buyutku setelah itu jadi sedikit terobsesi dengan pola ubin kamar mandi."
+
+Putus asa, Sudarmin menerima botol itu, menyelipkannya ke dalam saku di sebelah kancing-kancing kesayangannya. Malam itu, dengan tangan gemetar, dia meneteskan cairan hijau kental itu ke matanya. Rasanya seperti ditusuk ribuan jarum es mini, diikuti sensasi hangat yang aneh menyebar di belakang bola matanya. Anehnya, rasa kantuknya yang biasa langsung lenyap, digantikan oleh kewaspadaan yang hampir menyakitkan. Dia merasa bisa melihat debu menari di udara dan mendengar semut berbaris di bawah lantai.
+
+Keesokan harinya di kantor, Sudarmin adalah model pegawai teladan. Matanya terbuka lebar, fokus, dan yang terpenting, berkedip dengan ritme metronom yang sempurna. Bahkan Inspektur Bejo tampak sedikit terkesan, meskipun dia hanya menggumamkan "Peningkatan yang patut dicatat, Kliyep. Jangan lengah."
+
+Namun, seiring berjalannya hari, efek samping mulai muncul. Sudarmin mulai melihat kilatan warna-warna aneh setiap kali seseorang di dekatnya berkedip. Kedipan rekan kerjanya, Pak Gugun, menghasilkan semburat ungu neon. Kedipan sekretaris direktur, Mbak Laras, memicu ledakan kuning keemasan. Dan kedipan Inspektur Bejo – oh, kedipan Inspektur Bejo – menghasilkan pusaran hitam pekat yang seolah menyedot cahaya dari ruangan.
+
+Lebih aneh lagi, setiap kali Sudarmin *menahan* kedipannya sendiri terlalu lama, dunia di sekitarnya tampak beriak dan berubah bentuk. Meja-meja tampak meleleh seperti lilin, dinding berdenyut pelan, dan potret pendiri DESKOMAR di dinding seolah mengedipkan mata padanya (hanya satu mata, tentu saja). Apakah ini efek ramuan Kadal Gurun? Atau apakah kurang tidur ekstrem (meskipun dia tidak *merasa* mengantuk) akhirnya menggoreng otaknya? Sudarmin tidak yakin, dan ketidakpastian ini hanya menambah kegelisahannya. Dia mulai mencurigai semua orang. Apakah Pak Gugun benar-benar hanya rekan kerja, atau agen rahasia yang menyamar dengan kedipan ungu? Apakah Mbak Laras menyimpan kode rahasia dalam kedipan emasnya? Dan apakah Inspektur Bejo... apakah dia benar-benar manusia?
+
+Sementara itu, Inspektur Bejo, yang awalnya terkesan, kini menjadi curiga. Kestabilan kedipan Sudarmin terlalu sempurna, terlalu... *mekanis*. Dia memutuskan untuk meningkatkan pengawasan. Dia mulai muncul di sudut-sudut tak terduga, memegang stopwatch dan buku catatan, mengamati Sudarmin dengan intensitas seekor elang yang mengincar kelinci yang sangat lambat. Sudarmin merasa tercekik. Dia mulai meminum lebih banyak ramuan Kadal Gurun, berharap bisa mempertahankan fasad normalitasnya, namun ini hanya memperburuk halusinasi visual dan paranoia-nya. Dia sekarang yakin Bu Retno adalah agen ganda yang bekerja untuk kadal gurun pengendali pikiran, dan hilangnya Bu Retno beberapa hari kemudian (yang sebenarnya hanya pergi berlibur ke pantai tanpa memberi tahu siapa pun) hanya memperkuat keyakinannya.
+
+## Klimaks Kancing dan Krisis Kedipan Besar
+
+Puncaknya tiba pada Jumat sore. Inspektur Bejo, dengan senyum tipis yang mengerikan, memasang alat baru di sebelah meja Sudarmin: Detektor Kedipan Presisi Tinggi DX-5000, sebuah perangkat berkilauan terbuat dari krom dan kaca dengan lusinan lensa kecil yang semuanya tertuju pada wajah Sudarmin.
+
+"Hanya prosedur standar, Kliyep," kata Inspektur Bejo, suaranya datar. "Untuk memastikan kepatuhan berkelanjutan terhadap standar okular kuartal ini. Tolong lanjutkan pekerjaan Anda seperti biasa."
+
+Sudarmin merasa panik. Detektor itu berdengung pelan, lampu indikatornya berkedip-kedip mengancam. Dia bisa merasakan efek ramuan mencapai puncaknya. Dinding kantor tampak bergelombang seperti jeli, dan dia bersumpah dia bisa melihat pola sisik halus di kulit Inspektur Bejo. Paranoia dan kurang tidur (meskipun dia tidak merasa mengantuk, hanya... *terlalu* terjaga) membuatnya gemetar.
+
+"Inspektur," bisik Sudarmin, matanya melesat liar, "Apakah Anda pernah... memperhatikan pola ubin di kamar mandi markas DESKOMAR? Mereka... mereka berbicara padaku!"
+
+Inspektur Bejo mengangkat alis (sebuah tindakan yang membutuhkan kontrol otot yang luar biasa). "Kliyep, saya khawatir tingkat stres Anda memengaruhi kinerja kedipan Anda. Mungkin sesi rekalibrasi..."
+
+Saat itulah terjadi. Tangan Sudarmin yang gemetar merogoh sakunya, mencari ketenangan dari kancing-kancingnya. Dalam kegugupannya, jari-jarinya terpeleset. Kancing baja poles favoritnya, yang berkilau seperti cermin mini, terlepas dari genggamannya.
+
+Kancing itu jatuh ke lantai dengan bunyi 'ting' yang nyaring, memantul sekali, lalu mendarat tepat di bawah sorotan lampu neon kantor yang terang benderang. Permukaan cembungnya yang mengkilap menangkap cahaya lampu dan memantulkannya—secara kebetulan yang sempurna—langsung ke lusinan lensa sensitif Detektor Kedipan Presisi Tinggi DX-5000.
+
+Mesin itu seketika menjadi gila.
+
+Sensor-sensornya, yang dirancang untuk mendeteksi gerakan mikro kelopak mata, dibombardir oleh pantulan cahaya kuat yang berkedip-kedip akibat getaran halus bangunan dan pergerakan udara. Layar DX-5000 yang tadinya menampilkan angka "0.98 Kedipan/Menit (Stabil)" tiba-tiba berubah menjadi rentetan angka acak: "9,876 K/M", "ERROR: KEDIPAN SUPERNOVA TERDETEKSI", "45,000,000 K/M", "MEMULAI PROTOKOL KIAMAT KELOPAK MATA?".
+
+Alarm melengking memekakkan telinga mulai berbunyi di seluruh gedung DESKOMAR. Lampu merah berputar-putar. Di ruang kontrol pusat, para teknisi berlarian panik ketika sistem data kedipan seluruh kota dibanjiri dengan data sampah dari DX-5000. Grafik menunjukkan lonjakan kedipan eksponensial yang mengancam akan meruntuhkan seluruh infrastruktur pengawasan okular kota.
+
+Inspektur Bejo terpaku. Dia menatap layar DX-5000 yang menggila, lalu pada kancing mengkilap di lantai, lalu kembali ke layar. Ekspresi wajahnya berubah dari kecurigaan menjadi kebingungan, lalu menjadi... kekaguman ilmiah yang aneh? "Luar biasa..." gumamnya. "Sebuah singularitas kedipan! Fenomena kuantum kelopak mata! Kliyep, apa yang telah kau lakukan?!"
+
+Tetapi Sudarmin tidak mendengar. Momen kekacauan itu, entah bagaimana, memutus ketegangan di otaknya. Gelombang kantuk yang telah ditahannya selama berhari-hari akhirnya menerjangnya dengan kekuatan penuh. Di tengah hiruk-pikuk alarm dan lampu berkedip, Sudarmin Kliyep, Penyortir Formulir Keluhan Kedipan Tingkat Tiga, melakukan hal paling logis yang bisa dia pikirkan: dia menyelinap keluar dari kantor yang kacau, berjalan terhuyung-huyung ke bangku taman terdekat di bawah pohon beringin yang rindang, dan tertidur lelap seketika. Kedipannya, akhirnya, melambat menjadi irama alami yang damai, meskipun sedikit tersendat karena kelelahan absolut.
+
+## Akibat yang Mengantuk
+
+Kota Klopokrendah memasuki periode yang kemudian dikenal sebagai "Krisis Kedipan Besar". Sistem pengawasan lumpuh selama seminggu penuh akibat data anomali yang disebabkan oleh kancing Sudarmin. Inspektur Bejo Kedut, secara ironis, dipromosikan menjadi Kepala Divisi Riset Fenomena Okular Anomali karena "penemuannya" tentang "singularitas kedipan", meskipun dia masih belum tahu persis apa yang menyebabkannya (dia mengembangkan teori rumit yang melibatkan medan magnet bumi dan keju cottage). Dia sekarang menghabiskan hari-harinya menulis makalah akademis yang sangat membosankan tentang potensi efek relativistik pada kecepatan kedipan.
+
+Peraturan kedipan untuk sementara dilonggarkan karena ketidakmampuan sistem untuk memantau. Warga Klopokrendah, untuk pertama kalinya dalam beberapa dekade, merasakan kebebasan berkedip sesuka hati mereka. Ada desas-desus tentang pesta kedip ilegal di ruang bawah tanah dan munculnya seni pertunjukan "kedipan interpretatif".
+
+Sudarmin bangun keesokan siangnya di bangku taman, merasa lebih segar daripada yang pernah dia rasakan selama bertahun-tahun, meskipun sedikit kaku dan bingung. Ingatannya tentang peristiwa klimaks kemarin kabur, tercampur aduk dengan mimpi aneh tentang kadal gurun yang menari dan kancing raksasa yang berbicara. Dia melihat berita utama di koran bekas di sebelahnya: "KRISIS KEDIPAN MELANDA KOTA! INSPEKTUR BEJO TEMUKAN ANOMALI KUANTUM!". Dia hanya menguap. Salah satu kancing favoritnya hilang dari sakunya, tapi dia terlalu mengantuk untuk peduli. Dia memutuskan hal terbaik yang harus dilakukan adalah pulang dan tidur siang lagi. Mungkin setelah itu, dunia akan terasa sedikit lebih... normal. Atau setidaknya, cukup normal untuk ukuran Kota Klopokrendah.
+
+---
+**Illustration:** "An absurdly bureaucratic office setting in chaos. Alarms are flashing red. A sleek, chrome machine labeled 'DX-5000 Precision Blinking Detector' is going haywire, its screen displaying nonsensical numbers and error messages like 'BLINK SUPERNOVA DETECTED'. In front of it, a stiffly uniformed inspector with a huge mustache (Inspektor Bejo Kedut) stares in bewildered awe at the malfunctioning machine. On the floor, a single, large, ridiculously shiny antique button reflects the harsh office light directly into the machine's sensors. The main character, a comically drowsy-looking man (Sudarmin Kliyep), is sneaking away in the background, looking utterly exhausted and confused amidst the pandemonium. The overall style is humorous, slightly surreal, reminiscent of retro-futuristic bureaucracy."

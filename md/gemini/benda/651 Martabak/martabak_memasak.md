@@ -1,0 +1,62 @@
+# Gegap Gempita Adonan Bahagia
+
+## Arena Besi Panas
+
+Kompetisi "Grand Martabak Gauntlet Tahunan ke-37 Setengah" bukanlah acara sembarangan. Ia adalah ajang pembuktian supremasi adonan, pertempuran sengit antara spatula dan ego, di mana kehormatan dipertaruhkan di atas loyang panas membara. Tahun ini, arena yang sengaja dibangun menyerupai replika kawah gunung berapi (lengkap dengan efek asap sulfur murah dan lampu disko bekas) diramaikan oleh dua finalis: Juminten Prawirokromo, seorang visioner kuliner yang resepnya didapat dari mimpi setelah makan tiga porsi nasi uduk basi, dan Pak Bejo Senggolbacok, pria sangar yang lengannya sebagian diganti dengan pengocok telur industri dan meyakini bahwa martabak yang baik harus dimasak dengan sedikit intimidasi.
+
+Penonton—campuran antara penggemar martabak fanatik, kerabat peserta yang terpaksa hadir, dan beberapa orang yang salah mengira ini adalah audisi acara pencarian bakat dangdut—bersorak-sorai tidak jelas. Di podium kehormatan, duduk dewan juri yang reputasinya mendahului kewarasan mereka. Pertama, Profesor Agamemnon Linglung, seorang fisikawan teoritis yang berspesialisasi dalam dinamika fluida adonan dan estetika taburan meses, yang menilai martabak berdasarkan "koherensi kuantum rasa" dan "potensi entropi kenikmatan". Beliau hari ini mengenakan jubah laboratorium berwarna lavender dan sepasang kacamata yang lensanya tampak terbuat dari dasar botol soda.
+
+Di sebelahnya, Nyonya Esmeralda Cucukrowo, mantan diva opera yang kini menjadi kritikus tekstur paling ditakuti se-kecamatan. Ia membawa satu set garpu tala mini yang digunakannya untuk mengetuk-ngetuk permukaan martabak, mengukur kekenyalan dengan presisi sonik yang meresahkan. Konon, ia bisa mendeteksi perbedaan tingkat kematangan adonan hanya dari frekuensi getaran yang dihasilkan oleh sebutir kacang. Hadiah utama tahun ini, selain piala bergilir berbentuk loyang martabak emas (yang sebenarnya hanya kuningan disepuh cat murahan), adalah kontrak suplai eksklusif ke jaringan kantin Departemen Penertiban Hal-Hal Sepele (DPHTS), sebuah badan birokrasi yang terkenal karena formulir pengajuan margarinnya yang setebal kamus.
+
+## Bisikan Serbuk Misterius
+
+Juminten Prawirokromo gemetar bukan karena dingin (arena kawah buatan itu panasnya minta ampun), tapi karena campuran antara ambisi dan teror. Di sakunya, tersembunyi senjata rahasianya: sebuah kantong kecil berisi bubuk berkilauan berwarna jingga pucat. Namanya "Serbuk Gembira Instan", dibelinya dari seorang pria berjubah gelap di gang belakang pasar loak, yang meyakinkannya bahwa sejumput saja cukup untuk membuat pemakannya "melupakan segala duka lara dunia selama tepat tujuh setengah menit". Pria itu juga memberinya diskon karena Juminten bersedia mengambil stok terakhir yang kemasannya sedikit penyok dan berbau samar seperti kapur barus dan penyesalan.
+
+"Hanya sejumput," gumam Juminten pada dirinya sendiri, mencoba menenangkan jantungnya yang berdebar seirama mesin penggiling tebu di kejauhan. "Untuk sentuhan akhir yang tak terlupakan." Ia melirik Pak Bejo di seberang arena, yang sedang menatap tajam loyangnya seolah-olah menantangnya duel sampai mati. Lengan mekanis Pak Bejo berdengung pelan, siap mengocok, membalik, dan mungkin, jika perlu, meluncurkan proyektil adonan ke arah lawan. Juminten tahu ia butuh keajaiban kecil, atau setidaknya, sedikit euforia kimiawi yang diatur dengan hati-hati.
+
+Profesor Linglung mengetuk-ngetuk mikrofon, menghasilkan bunyi *feedback* melengking yang membuat beberapa penonton meringis. "Para kontestan," suaranya bergema dengan nada datar seorang dosen yang menjelaskan termodinamika pada batu nisan, "Waktu Anda dimulai… setelah saya menemukan tombolnya… ah, ini dia… SEKARANG!"
+
+## Orkestra Dapur Kacau
+
+Arena seketika menjadi hiruk-pikuk. Juminten bergerak dengan kecepatan panik, tangannya mencampur tepung antigravitasi (produk gagal dari laboratorium sebelah yang dibelinya kiloan), telur dari ayam yang hanya makan bunga matahari sambil mendengarkan musik gamelan, dan mentega yang diklaim berasal dari sapi perah yang bermeditasi. Di sisi lain, Pak Bejo bekerja dengan efisiensi brutal. Lengan mekanisnya berputar seperti baling-baling helikopter mini, menghasilkan adonan dalam hitungan detik. Ia sesekali melirik sinis ke arah Juminten, lalu dengan sengaja mengarahkan uap panas dari kompornya ke arah stan Juminten, mencoba membuatnya layu seperti daun selada di gurun.
+
+Nyonya Cucukrowo menyipitkan mata, mengeluarkan teropong operanya. "Perhatikan viskositas adonan Juminten," komentarnya ke mikrofon dengan nada dramatis. "Ada... ada ambiguitas tertentu dalam alirannya! Menggoda, namun berbahaya! Seperti tenor yang mencoba nada tinggi tanpa pemanasan!"
+
+Profesor Linglung mengangguk setuju, mencatat sesuatu di buku catatannya. "Secara teoritis, fase transisi dari cair ke semi-padat dalam adonan Juminten menunjukkan potensi keruntuhan struktur pada skala mesoskopik. Menarik. Atau mungkin hanya terlalu banyak air."
+
+Saat itulah bencana kecil terjadi. Dalam usahanya menghindari semburan uap panas dari Pak Bejo, Juminten tersandung kabel listrik yang entah kenapa menjuntai dari langit-langit arena (instalasi di tempat ini memang terkenal serampangan). Kantong Serbuk Gembira Instan di sakunya terlepas, dan isinya—bukan sejumput, tapi hampir seluruhnya—tumpah ruah ke dalam mangkuk adonan martabak manis spesialnya. Terlambat sudah. Dengan gerakan refleks seorang koki yang panik, ia sudah mengaduknya rata sebelum otaknya sempat memproses apa yang terjadi. Adonan itu kini berkilauan lembut dengan rona jingga yang mencurigakan.
+
+"Ah, sudahlah," pikir Juminten putus asa. "Mungkin ini yang namanya takdir kuliner." Ia menuangkan adonan berkilau itu ke loyang panas, mencoba mengabaikan aroma aneh yang mulai menguar—campuran antara vanila, ozon, dan kebahagiaan yang dipaksakan.
+
+## Momen Kebenaran (atau Kekacauan)
+
+Waktu habis. Kedua martabak—kreasi Juminten yang berkilauan ganjil dan martabak Pak Bejo yang tampak kokoh dan sedikit mengancam—disajikan di hadapan dewan juri. Keheningan mencekam menyelimuti arena, hanya terganggu oleh dengung lengan mekanis Pak Bejo yang kini dalam mode siaga.
+
+Nyonya Cucukrowo mengambil garpu tala mini terhalusnya dan mendekati martabak Juminten. Ia mengetuk permukaannya dengan lembut. Alih-alih bunyi 'tuk' yang memuaskan, terdengar dentingan merdu yang samar, seperti lonceng angin di kejauhan. Matanya melebar. "Frekuensi ini... tidak terdaftar dalam katalog tekstur ku!" bisiknya penuh kekaguman dan kengerian.
+
+Profesor Linglung, sementara itu, sudah mengeluarkan alat aneh yang tampak seperti gabungan antara termometer daging dan detektor logam. Ia mengarahkannya ke martabak Juminten. "Pembacaan partikel beta-bahagia sedikit di atas normal," gumamnya. "Tapi fluktuasi kuantum rasanya... secara teoritis... menjanjikan."
+
+Mereka mencicipi. Pertama, martabak Pak Bejo. Nyonya Cucukrowo mengunyah dengan ekspresi datar, lalu mengumumkan, "Teksturnya solid, dapat diandalkan, seperti birokrat senior. Sedikit membosankan, tapi kompeten." Profesor Linglung menambahkan, "Secara struktural stabil. Tidak ada anomali fisika yang menarik. Nilai: 6.8 dari Pi."
+
+Lalu, giliran mahakarya (atau malapetaka) Juminten. Nyonya Cucukrowo mengambil sepotong kecil dengan hati-hati. Profesor Linglung melakukan hal yang sama. Mereka mengunyah dalam diam selama beberapa detik.
+
+Kemudian, segalanya menjadi aneh. Sangat aneh.
+
+## Perspektif Paralel Pesta Pora
+
+**Sudut Pandang Juminten:** Jantung Juminten serasa mau meledak. Ia melihat mata Nyonya Cucukrowo yang tadinya kritis kini berbinar-binar seperti lampu sorot. Senyum lebar merekah di wajah Profesor Linglung, senyum yang tampak tidak pada tempatnya di wajah seorang fisikawan teoritis. Lalu, Nyonya Cucukrowo tiba-tiba melompat dari kursinya. "Teksturnya bernyanyi!" serunya dengan suara sopran yang mengejutkan. "Ia menari di lidahku! Oh, adonan surgawi! Ini bukan makanan, ini… ini adalah *pengalaman*!" Ia mulai melakukan gerakan-gerakan aneh yang mungkin dimaksudkan sebagai tarian interpretatif tentang kekenyalan martabak.
+
+**Sudut Pandang Profesor Linglung:** Saat potongan martabak itu menyentuh lidahnya, alam semesta seolah terurai menjadi persamaan-persamaan indah. Ia bisa melihat lintasan setiap butir meses cokelat sebagai kurva elegan dalam ruang-waktu empat dimensi. Keju parut itu bukan sekadar keju, tapi representasi fraktal dari teori string! "Luar biasa!" pekiknya, meraih buku catatannya. "Koherensi kuantumnya sempurna! Saya bisa… saya bisa merasakan konstanta Planck dalam kerenyahannya! Gravitasi… hanyalah saran!" Ia mulai mencoret-coret rumus kompleks di udara dengan jarinya, tertawa cekikikan.
+
+**Sudut Pandang Mas Paijo (Penonton):** Paijo hanya ingin makan martabak keju cokelat biasa setelah seharian bekerja sebagai penata letak manekin di toko pakaian. Tapi apa yang dilihatnya sekarang? Juri opera menari seperti kesurupan, juri profesor bicara ngelantur soal fisika sambil menunjuk-nunjuk taburan meses, dan Pak Bejo—ya ampun, Pak Bejo yang sangar itu—tiba-tiba berdiri, matanya berkaca-kaca. "Selama ini… aku memendamnya…" isak Pak Bejo. "Aku… aku diam-diam menyukai seni merangkai bunga Krisan!" Ia lalu mulai menjelaskan dengan detail teknik *ikebana* favoritnya kepada tiang penyangga arena. Paijo menghela napas. Mungkin sebaiknya ia pulang dan merebus mi instan saja.
+
+## Akibat Euforia Berlebihan
+
+Kekacauan berlangsung selama tepat tujuh setengah menit, sesuai janji pria berjubah di pasar loak. Setelah efek Serbuk Gembira Instan mereda, Nyonya Cucukrowo mendapati dirinya dalam posisi balet yang canggung, Profesor Linglung bingung mengapa buku catatannya penuh dengan gambar smiley di samping persamaan medan Einstein, dan Pak Bejo tampak sangat malu sambil buru-buru menyembunyikan katalog bunga yang entah bagaimana muncul di tangannya.
+
+Panitia, setelah rapat darurat yang melibatkan banyak kebingungan dan minum teh tawar, memutuskan untuk membatalkan kompetisi tahun ini dengan alasan "insiden euforia massal tak terkendali yang disebabkan oleh kontaminan adonan non-standar," sebagaimana tertulis dalam memo resmi Formulir 12-C/Halusinasi. Juminten didiskualifikasi, tetapi anehnya, ia tidak terlalu sedih. Antrean panjang mulai terbentuk di depan stannya yang setengah hancur. Orang-orang tidak lagi peduli soal kompetisi; mereka ingin mencicipi "Martabak Tujuh Menit Bahagia" itu. Rupanya, ada pasar yang cukup besar untuk pencuci mulut yang bisa membuat orang lupa sejenak bahwa mereka terjebak dalam kemacetan atau dikejar tenggat waktu laporan.
+
+Belakangan, sebuah pamflet ditemukan di dekat tempat sampah arena. Pamflet itu mengiklankan "Serbuk Gembira Instan: Produk Sampingan Eksperimen Pewarna Tekstil Gagal – Sedikit Radioaktif, Sangat Menyenangkan!". Di bagian bawah, tertulis dengan huruf kecil: "Diproduksi oleh Divisi Produk Gagal PT. Kilau Abadi – Mantan Juri Martabak yang Sakit Hati Divisi Penjualan." Rupanya, pria berjubah itu adalah mantan juri yang dipecat karena mencoba menilai martabak berdasarkan keselarasan feng shui-nya. Sabotasenya berhasil, meski tidak seperti yang ia bayangkan. Juminten Prawirokromo mungkin gagal memenangkan piala kuningan, tapi ia tanpa sengaja menemukan ceruk pasar baru yang sangat menguntungkan: katering untuk orang-orang yang butuh dosis kebahagiaan singkat dan artifisial, disajikan dengan taburan keju dan cokelat. Dan loyangnya? Sedikit penyok, tapi penuh potensi.
+
+---
+**Illustration:** "Highly detailed, whimsical illustration in the style of humorous science fiction book covers: An eccentric, elderly professor with mismatched socks (one lavender, one striped) is ecstatically drawing complex physics equations in the air around floating chocolate sprinkles originating from a piece of martabak he holds, while nearby, an overly dramatic woman in slightly disheveled opera attire performs an awkward interpretive dance with a look of pure bliss. In the background, a tough-looking man with a partial robotic whisk-arm looks bewilderedly at a flower catalog he's holding. The setting is a chaotic kitchen stage resembling a cheap volcano crater replica, under disco lights. Bright, slightly surreal colors, comedic atmosphere."

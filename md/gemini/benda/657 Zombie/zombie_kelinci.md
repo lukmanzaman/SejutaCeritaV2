@@ -1,0 +1,146 @@
+# Kegemparan Wortel Terlarang di Kompleks Flamboyan
+
+Kompleks Flamboyan Indah Permai Lestari Sejahtera Abadi, atau KFIPLSA bagi mereka yang menghargai efisiensi suku kata dan kapasitas paru-paru mereka, adalah jenis tempat yang berusaha sangat keras untuk menjadi biasa-biasa saja. Usaha ini begitu gigih sehingga mencapai tingkat keanehan tersendiri. Jalanannya melengkung dengan presisi geometris yang hanya bisa dibayangkan oleh seorang surveyor kota yang sangat bosan atau seekor siput yang menderita gangguan obsesif-kompulsif. Rumah-rumahnya identik dalam desain, hanya dibedakan oleh pilihan warna cat pastel yang tampaknya dipilih dari palet "Kegembiraan yang Dipaksakan". Namun, di balik fasad ketenangan suburbia yang dipoles ini, berdenyut sebuah obsesi kolektif yang aneh: kelinci hias. Bukan sembarang kelinci, tetapi kelinci-kelinci dengan silsilah lebih panjang dari daftar keluhan di rapat RT, bulu lebih terawat daripada rambut para sosialita lokal, dan ego yang bisa menyaingi bintang film bisu era keemasan.
+
+Di tengah pusaran keanehan berbulu ini tinggallah Pak Broto, seorang pria yang masa jayanya dihabiskan di ruang bawah tanah berdebu departemen kearsipan pemerintah, menyusun dokumen-dokumen yang tingkat kepentingannya hanya sedikit di atas resep roti bakar nenek buyut seseorang. Pensiun telah memberinya banyak waktu luang, yang hampir seluruhnya kini ia curahkan untuk Cici Gembul, seekor kelinci Anggora betina dengan tatapan mata yang menyiratkan pemahaman mendalam tentang misteri alam semesta, atau mungkin hanya keinginan mendesak untuk buang air kecil. Hidup Pak Broto relatif damai, hanya terusik oleh dua hal: ambisi tak terucap untuk melihat Cici Gembul mengalahkan rival abadinya di kontes kelinci kompleks, dan keberadaan sebuah kaleng semir sepatu warna magenta menyilaukan di rak sepatunya. Pembelian impulsif yang salah—ia bersumpah rak di toko itu diberi label "Cokelat Klasik"—kaleng itu kini menjadi pengingat konstan akan ketidaksempurnaan dunia dan ketidakmampuannya sendiri dalam membedakan warna di bawah pencahayaan supermarket yang kejam. Benda itu, entah bagaimana, terasa seperti penghinaan pribadi.
+
+Tentu saja, narator ini mungkin sedikit melebih-lebihkan. KFIPLSA mungkin tidak seobsesif itu, dan Pak Broto mungkin hanya pria tua biasa yang menyukai kelincinya. Tapi di mana serunya cerita tanpa sedikit bumbu dramatisasi dan sudut pandang yang agak miring? Lagipula, "normal" adalah konsep yang sangat relatif, terutama ketika Anda akan segera mengetahui apa yang terjadi selanjutnya.
+
+## Invasi Senyap Bergigi Ganjil
+
+Semuanya dimulai dengan cara yang paling membosankan: ketidaknormalan yang merayap perlahan, menyamar sebagai keanehan kecil yang mudah diabaikan. Awalnya adalah mata. Kelinci-kelinci di seantero KFIPLSA mulai menunjukkan warna kemerahan yang aneh di mata mereka. Bu Siska, tetangga sebelah Pak Broto yang rumahnya adalah kuil bagi Lord Fluffington III—kelinci juara bertahan dengan bulu seputih salju Alpen dan kesombongan yang serasi—menyatakan dengan tegas bahwa itu adalah tren terbaru dalam pigmentasi iris kelinci kelas atas. "Ini disebut 'Sorot Mata Rubi Bangsawan'," katanya pada pertemuan arisan kompleks, sambil mengipasi dirinya dengan majalah kelinci edisi terbatas. "Menunjukkan garis keturunan yang unggul dan pencernaan yang sempurna."
+
+Pak Broto, yang Cici Gembul-nya juga mulai menunjukkan semburat merah muda yang mengkhawatirkan, lebih curiga. Ia menduga ini semacam konjungtivitis kelinci jenis baru, mungkin disebabkan oleh serbuk sari dari tanaman hias eksotis yang baru ditanam Pak RT Wiryo di taman balai serbaguna (tanaman yang terlihat mencurigakan seperti gulma raksasa dengan bunga ungu yang berdenyut samar).
+
+Lalu datanglah gerakan itu. Kelinci-kelinci mulai bergerak dengan cara yang... tidak lazim. Alih-alih lompatan anggun yang biasa, mereka mulai tersentak-sentak, kadang-kadang membeku di tempat selama beberapa detik dengan kepala miring pada sudut yang tidak wajar, seolah-olah sedang mencoba menerima sinyal dari stasiun radio antarplanet yang buruk. Beberapa warga yang lebih artistik menyebutnya "tarian interpretatif kelinci modern," sebuah bentuk ekspresi avant-garde yang pasti akan menjadi tren berikutnya setelah Sorot Mata Rubi Bangsawan.
+
+Namun, gejala yang paling mengganggu adalah perubahan pola makan. Wortel, makanan pokok dan simbol universal kelincidom, tiba-tiba kehilangan daya tariknya. Sebaliknya, kelinci-kelinci ini mengembangkan nafsu makan yang rakus untuk hal-hal yang jelas-jelas tidak dapat dimakan. Kabel serat optik menjadi camilan favorit, menyebabkan gangguan internet sporadis yang membuat para remaja KFIPLSA di ambang pemberontakan. Kaki kursi antik Louis XIV milik Bu Siska tiba-tiba memiliki bekas gigitan kecil yang rapi. Tanaman hias berharga—kecuali tanaman aneh Pak RT—digunduli hingga ke akarnya.
+
+Pak Broto pertama kali menyadari ada sesuatu yang *sangat* salah ketika dia memergoki Cici Gembul, kelinci kesayangannya yang biasanya lembut dan penyayang, sedang mencoba dengan gigih menggerogoti kaleng semir sepatu magenta sialan itu. Gigi kecilnya bergemeletuk pada logam dengan intensitas yang mengerikan. "Cici! Tidak!" seru Pak Broto, merebut kaleng itu. Cici Gembul menatapnya dengan mata merahnya yang kini tampak lebih menyala, lalu dengan sengaja melompat dan menggigit ujung celana piyama Pak Broto sebelum melesat pergi dengan gerakan tersentak yang aneh. Pak Broto, masih terguncang, mencoba meyakinkan dirinya sendiri. "Ah, mungkin hanya fase remaja kelinci," gumamnya. "Memberontak terhadap otoritas, menolak norma-norma sosial... dan mencoba memakan semir sepatu." Dia tidak terlalu yakin dengan logika itu, bahkan menurut standarnya sendiri.
+
+Narator ini, yang memiliki akses ke gambaran yang lebih besar (meskipun mungkin terdistorsi oleh bias pribadi dan kurang tidur), mulai curiga bahwa ini bukan sekadar fase remaja atau tren kelinci baru. Ada sesuatu yang lebih sinis sedang terjadi di KFIPLSA, sesuatu yang berbau wortel basi dan firasat buruk. Atau mungkin hanya bau semir sepatu magenta. Sulit dibedakan akhir-akhir ini.
+
+## Rapat Darurat Komite Kelinci Kompleks
+
+Dalam beberapa hari, situasi meningkat dari "aneh" menjadi "benar-benar kacau". Kelinci-kelinci bermata merah dan bergerak kaku itu mulai beroperasi dengan tingkat organisasi yang mengkhawatirkan. Mereka tidak lagi hanya menggerogoti secara acak; mereka bergerak dalam kelompok-kelompok kecil yang senyap, seolah-olah mengikuti perintah tak terlihat. Pagar tanaman Buxus yang dirawat dengan cermat oleh Pak Hardiman di Blok C tiba-tiba terpangkas membentuk pola spiral Fibonacci yang sempurna dalam semalam. Patung taman flamingo pink milik Bu Leni ditemukan tercerabut dan disusun ulang menjadi struktur yang menyerupai model molekul kafein yang belum selesai. Jelas, ini bukan lagi sekadar kelinci biasa yang sedang bosan.
+
+Kepanikan mulai merayap di antara penduduk KFIPLSA seperti jamur di roti tawar yang terlupakan. Percakapan di grup WhatsApp kompleks berubah dari keluhan tentang jadwal pengambilan sampah menjadi teori konspirasi liar yang melibatkan alien reptil, perusahaan makanan kelinci jahat, dan kutukan dari mumi kelinci Firaun yang baru ditemukan. Puncaknya adalah ketika Lord Fluffington III, dalam sebuah acara amal penggalangan dana untuk kelinci kurang beruntung, tiba-tiba berhenti di tengah demonstrasi grooming-nya, menatap penonton dengan mata merahnya yang menyala, dan mulai menggerogoti mikrofon podium dengan semangat yang menakutkan.
+
+Pak RT Wiryo, seorang pria yang keyakinannya pada kekuatan birokrasi hanya dilampaui oleh kecintaannya pada formulir tiga rangkap, akhirnya menyatakan keadaan darurat kelinci. Rapat darurat Komite Kelinci Kompleks (sebuah badan yang keberadaannya sebelumnya hanya bersifat seremonial, kebanyakan bertugas menilai lomba kostum kelinci Paskah) diadakan di balai serbaguna KFIPLSA.
+
+Suasana di dalam balai serbaguna tegang. Udara dipenuhi aroma disinfektan (upaya sia-sia untuk menangkal "wabah" kelinci) dan kopi instan berkualitas rendah. Pak RT Wiryo, duduk di meja utama dengan tumpukan formulir "Laporan Perilaku Kelinci Tidak Biasa" di hadapannya, membuka rapat dengan pidato panjang tentang pentingnya ketertiban, prosedur, dan pengisian formulir yang benar.
+
+"Saudara-saudara sekalian," katanya, menyesuaikan kacamatanya yang tebal. "Kita menghadapi situasi yang... belum pernah terjadi sebelumnya. Laporan-laporan tentang kelinci kita yang bertingkah, eh... *ekspresif*... telah meningkat secara eksponensial. Formulir KP-01/B telah terkumpul sebanyak tujuh belas eksemplar, belum termasuk lampiran foto kerusakan properti."
+
+Apa yang terjadi selanjutnya adalah parade absurditas. Teori-teori beterbangan liar seperti kelinci yang baru saja minum espresso. Pak Joko, seorang penggemar teori konspirasi, bersikeras ini adalah ulah pemerintah yang menyebarkan virus pengendali pikiran melalui wortel GMO. Bu Ida, yang baru saja kembali dari retret spiritual, yakin ini adalah karma kolektif karena warga terlalu materialistis dalam memelihara kelinci mereka. Seorang pemuda bernama Deden, yang menghabiskan terlalu banyak waktu bermain game online, mengusulkan bahwa kelinci-kelinci itu sebenarnya adalah *zombie*.
+
+"Zombie? Omong kosong!" sergah Bu Siska, mengibaskan tangannya dengan jijik. "Lord Fluffington hanya sedang mengalami fase 'seniman pemberontak'. Dia sedang mengeksplorasi batas-batas ekspresi leporidae."
+
+"Ekspresi yang melibatkan penggerogotan kabel internet saya?" balas Pak Broto ketus. Ia kemudian, dengan sedikit ragu, menceritakan insiden Cici Gembul dan kaleng semir sepatu magenta.
+
+"Semir sepatu?" Pak RT Wiryo mengerutkan kening, mencari formulir yang relevan. "Apakah ada formulir untuk insiden terkait semir sepatu? Saya rasa tidak. Mohon tetap pada topik utama, Pak Broto."
+
+Usulan solusi sama liarnya. Membangun tembok tinggi yang terbuat dari wortel di sekeliling kompleks. Mengimpor serigala dari Siberia sebagai pengendali hama alami (usulan ini langsung diveto oleh pecinta hewan). Mengadakan sesi meditasi massal untuk menenangkan aura kelinci. Mengganti semua makanan kelinci dengan kangkung organik yang diberkati oleh dukun kelinci terkenal dari lereng Gunung Salak.
+
+Rapat berakhir tanpa kesimpulan yang jelas, kecuali kesepakatan untuk membentuk sub-komite baru untuk mempelajari dampak formulir KP-01/B dan keputusan untuk mengundang seorang "pakar" kelinci yang direkomendasikan oleh sepupu jauh Pak RT yang bekerja di industri penjualan ensiklopedia. Narator ini, yang mengamati dari sudut ruangan (atau mungkin hanya membayangkannya dari deskripsi yang campur aduk di grup WhatsApp), merasa bahwa harapan untuk solusi rasional baru saja digerogoti hingga habis oleh segerombolan kelinci bermata merah.
+
+## Pakar Kelinci Gadungan dan Teori Setengah Matang
+
+Harapan KFIPLSA kini bergantung pada kedatangan Dr. Erasmus Pigglesworth. Namanya saja sudah terdengar mengesankan, membangkitkan gambaran seorang akademisi Inggris terhormat dengan pengetahuan ensiklopedis tentang segala hal yang berkaitan dengan kelinci. Kenyataannya, "Dr." Pigglesworth (nama aslinya kemungkinan besar Agus atau Udin) adalah seorang penjual ensiklopedia keliling yang kebetulan memiliki satu set ensiklopedia tentang "Fauna Unik Dunia" di bagasi mobilnya dan kemampuan improvisasi yang luar biasa ketika mencium potensi penjualan atau setidaknya makan siang gratis.
+
+Kedatangannya disambut dengan upacara kecil di depan balai serbaguna. Pak RT menyerahkan karangan bunga wortel (yang segera dijauhkan dari jangkauan kelinci mana pun). Dr. Pigglesworth, seorang pria kurus dengan jas lab putih yang jelas kedodoran dan kacamata berbingkai tanduk tebal yang terus melorot di hidungnya, menerima sambutan itu dengan anggukan serius.
+
+"Ah, ya, fenomena yang sangat menarik," katanya setelah mendengarkan ringkasan masalah dari Pak RT, sambil membolak-balik ensiklopedia volume 'K'. "Saya pernah melihat kasus serupa di Patagonia. Kelinci liar di sana mulai menunjukkan agresi teritorial yang tidak biasa setelah terjadi ledakan populasi plankton bioluminesen di lepas pantai." Hubungannya tidak jelas, tapi kedengarannya ilmiah, jadi warga mengangguk setuju.
+
+Setelah melakukan "pemeriksaan" singkat pada beberapa kelinci yang ditangkap (yang sebagian besar melibatkan memandang mereka dari jarak aman dan membuat catatan "hmm" dan "ah" di buku catatannya), Dr. Pigglesworth siap memberikan diagnosisnya. Dia berdiri di podium balai serbaguna, berdeham, dan mengumumkan dengan suara lantang:
+
+"Setelah observasi mendalam dan analisis lintas-spesies komparatif," ia memulai, "Saya menyimpulkan bahwa kelinci-kelinci di Kompleks Flamboyan ini menderita kondisi langka yang saya sebut *Sindrom Kegelisahan Leporidae Akut dengan Kecenderungan Destruktif Oral*, atau disingkat SKLAKDO."
+
+Hening sejenak saat warga mencoba mencerna akronim tersebut.
+
+"Penyebabnya," lanjut Dr. Pigglesworth, menunjuk ke sebuah diagram rumit yang ia gambar cepat di papan tulis (yang tampak mencurigakan seperti peta sistem pencernaan sapi), "adalah ketidakseimbangan neurotransmiter kortikal yang dipicu oleh... eh... fluktuasi medan geomagnetik lokal yang diperparah oleh... hmm... kekurangan asam amino esensial tertentu."
+
+Solusinya, menurut sang "pakar", adalah pendekatan multi-cabang. "Pertama," katanya, "Terapi musik. Khususnya, sonata-sonata biola karya Mozart dan Vivaldi. Getaran frekuensi tinggi terbukti menenangkan korteks serebral leporidae." Kedua, diet khusus. "Hentikan semua wortel komersial! Ganti dengan diet eksklusif biji bunga matahari organik yang diimpor langsung dari lapisan es Antartika. Kandungan mineralnya unik."
+
+Reaksi warga terpecah. Sebagian besar, putus asa mencari solusi, langsung menerima diagnosis dan rekomendasi Dr. Pigglesworth. Dalam beberapa jam, alunan musik klasik mengalun dari banyak rumah di KFIPLSA, sering kali bersaing dengan suara gemeletuk gigi kelinci yang kini mencoba menggerogoti speaker stereo. Pesanan online untuk biji bunga matahari Antartika (dengan harga selangit) membanjiri platform e-commerce.
+
+Pak Broto termasuk golongan skeptis. Musik klasik tampaknya hanya membuat Cici Gembul semakin gelisah, dan ide memberi makan biji dari Antartika terasa tidak masuk akal. "Antartika? Bukankah di sana hanya ada pinguin dan es?" gumamnya pada diri sendiri. "Sejak kapan bunga matahari tumbuh di atas gletser?" Namun, suaranya tenggelam dalam euforia kolektif solusi "ilmiah" yang baru ditemukan.
+
+Narator ini, yang memiliki kecenderungan alami untuk tidak mempercayai siapa pun yang menggunakan akronim lebih dari tiga suku kata, merasa bahwa Dr. Pigglesworth lebih ahli dalam menjual ensiklopedia daripada menyembuhkan kelinci zombie. Tapi siapa yang akan mendengarkan narator yang rendah hati ini ketika ada "pakar" bersertifikat (sertifikatnya mungkin dicetak sendiri) di kota?
+
+## Eksperimen Magenta Pak Broto
+
+Sementara sebagian besar KFIPLSA tenggelam dalam simfoni Mozart dan perburuan biji bunga matahari kutub, Pak Broto merasa semakin frustrasi. Terapi musik tidak berpengaruh pada Cici Gembul, kecuali membuatnya mencoba menggigit busur biola imajiner di udara. Diet biji Antartika (yang berhasil didapatkan Pak Broto sampelnya dari tetangga) ditolak mentah-mentah oleh sang kelinci, yang malah memandanginya dengan tatapan menghina sebelum kembali mencoba menggerogoti gagang pintu.
+
+Ingatan tentang insiden kaleng semir sepatu magenta terus mengganggunya. Itu adalah satu-satunya benda yang Cici Gembul tunjukkan minat destruktif yang begitu spesifik, namun juga satu-satunya hal yang tampaknya... berbeda. Dalam keputusasaannya, sebuah ide gila mulai terbentuk di benak pensiunan arsiparis itu. Ide yang melibatkan kaleng semir sepatu sialan itu.
+
+"Baiklah, Cici," kata Pak Broto pada kelincinya suatu sore, memegang kaleng magenta itu seperti seorang alkemis memegang ramuan misterius. "Mari kita coba pendekatan yang sedikit... tidak konvensional."
+
+Pertama, ia melakukan observasi. Ia menyelinap di sekitar kompleks pada malam hari (tindakan yang membuatnya tampak mencurigakan bagi petugas keamanan kompleks yang terlalu bersemangat), mengamati perilaku kelinci-kelinci "terinfeksi". Ia memperhatikan pola yang aneh: mereka tampaknya secara aktif *menghindari* benda-benda berwarna magenta cerah. Pot bunga magenta milik Bu Retno di Blok D tidak tersentuh, sementara pot terakota di sebelahnya habis digerogoti. Mainan bola magenta anak Pak Budi tergeletak sendirian di taman, sementara bola sepak hijaunya penuh bekas gigitan.
+
+Ini memicu eksperimen pertamanya. Dengan hati-hati, menggunakan kuas cat air lama milik cucunya, Pak Broto mengecat beberapa wortel dengan semir sepatu magentanya. Hasilnya mengejutkan. Ketika ia meletakkan wortel-wortel berwarna aneh itu di halaman belakangnya, Cici Gembul dan beberapa kelinci tetangga yang kebetulan lewat (dan bermata merah) mendekat, mengendus-endus... lalu mundur serempak seolah-olah wortel itu memancarkan medan gaya tolak yang tak terlihat. Seekor kelinci normal yang tersesat dari kompleks sebelah (yang entah bagaimana kebal terhadap wabah ini) justru melompat riang dan melahap wortel magenta itu tanpa ragu.
+
+"Menarik," gumam Pak Broto, mencatat hasilnya di balik tagihan listrik lama.
+
+Eksperimen kedua lebih berani. Dengan sangat hati-hati, ia berhasil menangkap Cici Gembul saat kelinci itu sedang dalam fase "membeku" khas SKLAKDO. Menggunakan kapas, ia mengoleskan sedikit sekali semir sepatu magenta di ujung salah satu telinga panjang Cici Gembul. Reaksinya instan. Kelinci itu tersentak, mengedipkan matanya beberapa kali. Kemerahan di matanya tampak sedikit berkurang. Dan yang paling menakjubkan, ketika Pak Broto menawarkan sepotong wortel biasa (non-magenta), Cici Gembul mulai mengunyahnya dengan ragu-ragu, untuk pertama kalinya dalam beberapa hari.
+
+Pak Broto merasa seperti Archimedes yang baru saja melompat keluar dari bak mandinya, minus handuk dan teriakan "Eureka!". Dia mungkin telah menemukan sesuatu! Sesuatu yang berhubungan dengan warna magenta! Tapi bagaimana cara meyakinkan warga lain yang masih sibuk memutarkan "Eine Kleine Nachtmusik" untuk kelinci mereka yang tuli nada dan memesan biji bunga matahari seharga ginjal? Dia membayangkan reaksi Pak RT: "Semir sepatu, Pak Broto? Apakah sudah mengisi Formulir Penggunaan Bahan Kimia Non-Standar untuk Hewan Peliharaan, Form SS-03/M?"
+
+Narator ini, yang mulai bersimpati pada Pak Broto (meskipun masih menganggap obsesinya pada kelinci agak berlebihan), menyaksikan dilema ini dengan minat. Apakah ini kebetulan belaka? Efek plasebo versi kelinci? Atau apakah pensiunan arsiparis ini benar-benar tersandung pada kunci untuk menghentikan kegilaan berbulu ini, menggunakan senjata paling tidak terduga: semir sepatu murahan?
+
+## Puncak Kekacauan: Malam Seribu Gigitan
+
+Ketidakpedulian kompleks terhadap penemuan potensial Pak Broto memiliki konsekuensi yang cepat dan mengerikan. Sementara warga sibuk dengan terapi Mozart dan diet Antartika, kelinci-kelinci SKLAKDO tampaknya telah mencapai fase berikutnya dalam evolusi aneh mereka: organisasi skala penuh. Jumlah mereka bertambah—rupanya SKLAKDO menular melalui gigitan atau mungkin hanya dengan berada terlalu dekat dengan kelinci yang mendengarkan Vivaldi terlalu keras. Lord Fluffington III, yang pertahanannya akhirnya runtuh (mungkin karena overdosis sonata atau kekurangan wortel), kini terlihat memimpin gerombolan kecil dengan aura otoriter yang menyeramkan.
+
+Puncaknya terjadi pada malam yang ditentukan untuk "Sesi Terapi Musik Kelinci Massal dan Evaluasi Diet Biji Antartika" di balai serbaguna. Hampir seluruh warga KFIPLSA hadir, membawa kelinci mereka dalam gendongan atau kandang mewah. Dr. Pigglesworth berdiri di depan, memimpin sesi dengan tongkat dirigen pinjaman, sementara rekaman "The Four Seasons" menggelegar dari sound system balai. Suasananya surealis: puluhan orang dewasa mencoba menenangkan ratusan kelinci yang gelisah dengan musik barok.
+
+Di luar, di bawah cahaya bulan purnama yang tampak sinis, pasukan kelinci SKLAKDO berkumpul. Dipimpin oleh Lord Fluffington III yang bermata merah menyala, mereka bergerak tanpa suara, mengepung balai serbaguna. Mereka tidak melompat; mereka merayap, perut mereka rendah ke tanah, gigi mereka bergemeletuk pelan.
+
+Kekacauan dimulai dengan suara garukan lembut di pintu dan jendela, yang dengan cepat meningkat menjadi suara kayu digerogoti dengan efisiensi mengerikan. Musik Vivaldi tiba-tiba terputus saat seekor kelinci berhasil menggerogoti kabel speaker utama. Lampu mulai berkedip-kedip.
+
+"Apa itu?" tanya Bu Siska cemas, memeluk Lord Fluffington palsu (boneka yang ia bawa karena Lord asli menolak ikut).
+
+Suara gemeletuk semakin keras. Serpihan kayu mulai berjatuhan dari kusen jendela. Pak RT Wiryo mencoba menenangkan massa. "Tenang, saudara-saudara! Mungkin hanya... tikus yang sangat besar. Saya akan mencari Formulir Laporan Gangguan Hewan Pengerat..."
+
+Saat itulah pintu depan jebol. Puluhan, mungkin ratusan, kelinci bermata merah menyerbu masuk. Mereka tidak menyerang orang, setidaknya belum. Target pertama mereka adalah sumber kebisingan yang mengganggu: sound system dan tumpukan CD musik klasik. Mereka juga menunjukkan minat yang tidak sehat pada tumpukan ensiklopedia Dr. Pigglesworth. Sang "pakar", melihat koleksi berharganya terancam, menjerit dan pingsan.
+
+Bu Siska mencoba bernegosiasi. "Fluffy, sayang! Ini Mama! Ingat kontes kecantikan? Ingat pita birumu?" Dia mencoba melakukan bahasa isyarat kelinci rumit yang melibatkan kedutan hidung dan kibasan tangan. Lord Fluffington III hanya menatapnya kosong sebelum menggerogoti kaki podium.
+
+Di tengah kepanikan, saat warga berebut naik ke atas meja atau bersembunyi di balik tirai panggung, hanya satu orang yang tampak memiliki secercah harapan, meskipun harapan itu berbau kimia aneh. Pak Broto, yang datang terlambat karena mencoba meyakinkan Cici Gembul untuk memakai kerah kecil berwarna magenta (usaha yang gagal total), berdiri di dekat pintu masuk yang kini menganga, memegang satu-satunya senjatanya: kaleng semir sepatu magenta yang setengah kosong. Dia tampak tidak heroik sama sekali; lebih seperti orang tua yang kebingungan membawa barang belanjaan yang salah.
+
+## Resolusi Magenta (atau Bukan?)
+
+Apa yang terjadi selanjutnya tidak akan tercatat dalam sejarah kepahlawanan KFIPLSA sebagai tindakan keberanian yang diperhitungkan, melainkan sebagai contoh klasik dari "tersandung menuju kemenangan". Saat gerombolan kelinci SKLAKDO mulai bergerak maju, tampaknya tertarik oleh getaran kepanikan manusia (atau mungkin bau kopi instan yang tumpah), Pak Broto mengambil langkah mundur. Sayangnya, kakinya tersangkut kabel mikrofon yang tergeletak di lantai (hasil karya destruktif kelinci sebelumnya).
+
+Dengan teriakan kaget yang tidak jantan, Pak Broto kehilangan keseimbangan. Dalam upaya putus asa untuk tidak jatuh, tangannya terayun liar, dan kaleng semir sepatu magenta terlempar dari genggamannya. Kaleng itu terbang melintasi ruangan dalam busur parabola yang anggun sebelum mendarat dengan bunyi 'pletok' tepat di tengah ambang pintu yang rusak, menumpahkan isinya yang berwarna ungu kemerahan terang dalam genangan lengket yang berkilauan di bawah lampu darurat yang berkedip.
+
+Reaksi dari gerombolan kelinci itu serempak dan dramatis. Seolah-olah seseorang baru saja menekan tombol 'mundur' universal untuk kelinci, mereka semua berhenti total. Hidung mereka berkedut panik. Mata merah mereka terbelalak ngeri pada genangan magenta itu. Beberapa kelinci di barisan depan mengeluarkan suara mendesis pelan—suara yang sangat, sangat tidak biasa untuk seekor kelinci dan cukup untuk membuat bulu kuduk berdiri.
+
+Kemudian, sama serempaknya seperti saat mereka menyerbu masuk, mereka berbalik. Dipimpin lagi oleh Lord Fluffington III (yang tampak sangat ingin menjauh dari warna ofensif itu), gerombolan kelinci SKLAKDO mengalir keluar dari balai serbaguna, menghilang ke dalam kegelapan malam secepat mereka datang. Mereka tidak lari tunggang langgang; mereka mundur dengan keteraturan yang aneh, meninggalkan keheningan yang canggung dan bau samar semir sepatu di belakang mereka.
+
+Di dalam balai serbaguna, keheningan pecah menjadi sorak-sorai lega. Warga yang tadinya gemetar ketakutan kini mengerumuni Pak Broto, menepuk punggungnya dan memujinya sebagai penyelamat kompleks.
+
+"Luar biasa, Pak Broto! Keberanian Anda!" seru Pak RT Wiryo, sudah mengeluarkan formulir baru. "Saya akan segera membuat 'Formulir Laporan Insiden Invasi Leporidae Malam Hari dan Solusi Magenta Tak Terduga Berbasis Ketidaksengajaan', Form ILM-TS/KT."
+
+Bu Siska, meskipun sedikit pucat dan malu karena kegagalan diplomasi kelincinya, mendekati Pak Broto. "Saya... saya harus akui, Broto," katanya dengan enggan. "Semir sepatumu... itu... cukup efektif."
+
+Dr. Pigglesworth, yang baru saja siuman, melihat genangan magenta itu dan ensiklopedianya yang aman. "Ah, ya! Tentu saja! Magenta! Itu pasti berinteraksi dengan... resonansi frekuensi Schumann dan menetralkan ketidakseimbangan neurotransmiter! Saya hampir saja menyarankannya!" (Tidak ada yang percaya padanya).
+
+Pak Broto, masih sedikit pusing karena hampir jatuh, hanya bisa mengangguk bingung. Dia adalah pahlawan karena kecelakaan, penyelamat berkat semir sepatu. Rasanya sangat... antiklimaks.
+
+Narator ini, bagaimanapun, tidak bisa tidak merasakan sedikit keraguan di tengah perayaan itu. Apakah masalahnya benar-benar selesai? Apakah semir sepatu itu obat mujarab, atau hanya pengusir sementara? Mengapa warna magenta secara spesifik? Dan ke mana perginya kelinci-kelinci itu? Pertanyaan-pertanyaan itu menggantung di udara, sama lengketnya dengan genangan semir sepatu di lantai balai serbaguna.
+
+Beberapa hari berlalu. Kehidupan di KFIPLSA perlahan kembali ke ritme normalnya yang aneh. Kelinci-kelinci telah kembali ke rumah masing-masing. Mereka tidak lagi agresif, tidak lagi menggerogoti furnitur atau kabel. Namun, mereka tidak sepenuhnya sama. Mata mereka masih memiliki semburat kemerahan samar jika cahaya jatuh dengan cara tertentu. Gerakan mereka terkadang masih terlihat kaku dan tersentak. Dan yang paling mencolok, mereka mengembangkan fobia akut terhadap apa pun yang berwarna magenta. Pot bunga Bu Retno harus dicat ulang. Mainan bola anak Pak Budi disingkirkan. Bahkan logo supermarket lokal yang berwarna magenta kini dijauhi oleh para kelinci pengantar belanjaan (ya, KFIPLSA punya layanan itu, jangan tanya).
+
+Pak Broto, sang pahlawan magenta, sedang membersihkan rak sepatunya ketika ia menemukan sesuatu yang aneh. Terselip di bawah kaleng semir sepatu magenta yang kini hampir kosong (dan dianggap sebagai pusaka kompleks) adalah secarik kertas kecil yang dilipat rapi. Bukan jenis kertas formulir Pak RT. Ini kertas berkualitas tinggi, dengan huruf cetak yang rapi. Isinya singkat dan membingungkan:
+
+*Eksperimen ZK-03 (Proyek 'Zombunny') menunjukkan reaksi aversif kuat terhadap pigmen Rhodamine B (Magenta). Fase Agresi Terkendali. Lanjutkan pemantauan. Tertanda, Lab Riset Biogenetika Tetangga Sebelah (Unit Eksperimental Hewan Peliharaan).*
+
+Pak Broto membaca catatan itu dua kali, lalu tiga kali. Zombunny? Rhodamine B? Lab Riset Biogenetika Tetangga Sebelah? Pandangannya tanpa sadar beralih ke ujung jalan Blok F, ke rumah satu-satunya ilmuwan eksentrik di kompleks itu, Dr. Phileas Foggarty. Seorang pria tertutup yang jarang terlihat, terkenal karena suara-suara aneh dan kilatan cahaya warna-warni yang sering keluar dari garasinya pada jam-jam ganjil. Dan sekarang, Pak Broto memperhatikan untuk pertama kalinya, garasi Dr. Foggarty baru saja dicat ulang. Warnanya? Magenta cerah yang menyilaukan.
+
+Pak Broto memandang Cici Gembul, yang sedang duduk tenang di karpet, mengunyah seledri (bukan wortel, menarik). Mata kelinci itu menangkap cahaya dari jendela, dan untuk sesaat, tampak bersinar merah. Lalu ia memandang kaleng semir sepatu di tangannya. Apakah dia baru saja menghentikan wabah zombie kelinci, atau hanya secara tidak sengaja mengganggu eksperimen sains gila tetangganya? Apakah semir itu obat, atau hanya penolak yang bekerja pada kelinci hasil rekayasa genetika? Apakah "Fase Agresi Terkendali" berarti ini belum berakhir?
+
+Narator ini tidak memiliki jawaban. Cerita ini, seperti banyak hal di KFIPLSA, berakhir bukan dengan titik, melainkan dengan tanda tanya besar berwarna magenta. Dan mungkin, hanya mungkin, dengan seekor kelinci yang diam-diam merencanakan gigitan berikutnya.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a community hall. Elderly man Pak Broto, looking bewildered, has accidentally spilled a can of shocking magenta shoe polish on the floor. Hundreds of small, red-eyed rabbits, previously menacing the terrified suburban residents (hiding under tables, fainting), are now retreating in unison, hissing strangely at the spilled magenta puddle. In the background, a disgraced 'expert' in an oversized lab coat has fainted near a stack of encyclopedias. The style should be comical, slightly surreal, with exaggerated expressions, capturing the moment of accidental heroism and the bizarre rabbit retreat. Douglas Adams-esque visual humor."

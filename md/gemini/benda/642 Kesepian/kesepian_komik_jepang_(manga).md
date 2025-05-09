@@ -1,0 +1,56 @@
+# Balada Rak Buku Yang Murung
+
+## Fenomena Perpustakaan Pribadi Gunawan Merpati
+
+Gunawan Merpati adalah definisi berjalan dari seseorang yang eksistensinya tampak dirancang oleh komite yang sedang kurang tidur dan kehabisan kopi. Ia menghabiskan hari-harinya di sebuah ruangan tanpa jendela di kantor Badan Meteorologi, Klimatologi, dan Entropi Sosial cabang Kecamatan Ngawang-awang, bertugas mengarsipkan data curah hujan hipotetis untuk skenario kiamat yang, menurut atasannya, "sangat tidak mungkin, tapi formulirnya sudah terlanjur dicetak." Sumber kebahagiaan tunggalnya, jika kata 'kebahagiaan' bisa diregangkan maknanya hingga mencakup obsesi kompulsif yang nyaris klinis, adalah koleksi manga miliknya.
+
+Koleksinya bukan sekadar tumpukan buku. Itu adalah ekosistem yang tertata rapi, sebuah monumen kertas bagi pelarian dari realitas yang, sejujurnya, tidak terlalu menarik untuk ditinggali. Rak-rak custom dari kayu jati imitasi berkualitas meragukan memenuhi tiga perempat ruang tamunya yang sempit, diurutkan berdasarkan genre, demografi target, tahun terbit, dan tingkat kecemasan eksistensial yang ditimbulkan pada pembaca (Gunawan punya sistem klasifikasi sendiri yang melibatkan grafik batang dan stiker berwarna pastel). Setiap volume dibungkus plastik kedap udara, diindeks silang dalam spreadsheet yang membutuhkan RAM 16GB untuk dibuka, dan secara rutin dielus-elus dengan kain mikrofiber impor dari negara yang namanya sulit diucapkan dan mungkin tidak ada di peta.
+
+Namun, kesepian adalah jamur yang bandel; ia tumbuh di tempat paling gelap dan lembap di jiwa, bahkan di antara halaman-halaman petualangan ninja antar-dimensi atau kisah cinta segitiga di SMA khusus pengguna kekuatan psikis. Dan di relung kesepian Gunawan inilah, sesuatu yang aneh mulai berfermentasi. Narator kisah ini, yang kebetulan memiliki akses terbatas pada jurnal pikiran Gunawan (sebuah buku catatan bersampul kulit imitasi dengan gambar kucing mengendarai sepeda roda satu), dapat mengonfirmasi bahwa Gunawan mulai merasakan... *sesuatu*. Bukan hantu, bukan alien penyusup pikiran, tapi semacam kesadaran kolektif samar yang memancar dari tumpukan kertas dan tinta di ruang tamunya. Khususnya, dari seri manga *shojo* kesayangannya, "Cinta di Kedai Teh Melankolis," sebuah kisah epik 72 volume tentang barista yang jatuh cinta pada pelanggan regulernya yang ternyata adalah reinkarnasi dari teko teh antik milik neneknya.
+
+Oh, dan jangan lupakan gantungan kunci berbentuk alpukat dengan ekspresi permanen seolah baru saja mendengar lelucon yang sangat tidak lucu. Benda ini menjuntai dari kunci pintu rumah Gunawan, sebuah konstanta kecil dalam hidupnya yang semakin aneh. Alpukat itu tampak selalu menghakimi.
+
+## Intrik Antar Genre dan Birokrasi Tingkat Rukun Tetangga
+
+Masalah dimulai ketika Gunawan, dalam momen kelemahan dompet dan godaan diskon toko buku daring, membeli volume terbaru dari seri *shonen* yang sedang naik daun: "Tinju Naga Berapi di Planet Pangsit." Seri ini penuh dengan ledakan, teriakan nama jurus yang tidak masuk akal, dan karakter sampingan yang eksistensinya hanya untuk menjelaskan kekuatan karakter utama. Secara estetika, itu adalah antitesis dari "Cinta di Kedai Teh Melankolis" yang lembut, penuh dialog introspektif tentang makna gerimis di hari Selasa dan pentingnya memilih jenis gula yang tepat.
+
+Malam setelah "Tinju Naga" mendarat di rak (ditempatkan agak canggung di sebelah rak *shojo*, sebuah keputusan yang kini disesali Gunawan), suasana di ruang tamu terasa... berbeda. Lebih dingin. Lebih tegang. Seolah-olah ada perang dingin tak terucapkan antara faksi romansa lembut dan faksi baku hantam kosmik. Keesokan paginya, Gunawan menemukan volume 34 "Kedai Teh" tergeletak di lantai, sampulnya sedikit tertekuk. Kebetulan? Mungkin. Tapi Gunawan, yang logikanya sudah mulai melunak seperti mochi di bawah terik matahari, yakin ini adalah deklarasi perang.
+
+"Tenang, tenang," Gunawan berbisik pada rak *shojo*-nya, mengelus punggung buku volume 1 dengan gerakan menenangkan. "Dia hanya pendatang baru. Tidak perlu merasa terintimidasi oleh otot-ototnya yang tidak proporsional."
+
+Dari balik tirai jendela tetangga, Bu Laksmi, seorang janda paruh baya yang sumber informasinya adalah kombinasi antara intuisi tajam, pendengaran super sonik, dan grup WhatsApp ibu-ibu kompleks, menyipitkan mata. "Berbicara dengan rak buku lagi," gumamnya sambil mencatat mental untuk bahan gosip sesi arisan berikutnya. "Pasti karena kebanyakan makan mi instan."
+
+Situasi diperumit oleh pengumuman mendadak dari Pak RT Brotoasmoro, seorang pria yang tampaknya percaya bahwa puncak peradaban manusia adalah formulir rangkap tiga yang distempel dengan benar. Beliau mengumumkan "Kompetisi Kolektor Manga Unggulan dan Berdedikasi Tinggi Tingkat RT 07/RW 12: Menuju Masyarakat Literasi Visual Berkemajuan." Hadiahnya? Sebuah plakat akrilik dengan ukiran yang salah eja dan voucher belanja Rp50.000,- di toko kelontong Pak RT sendiri.
+
+Gunawan, terlepas dari keganjilannya (atau mungkin justru karenanya), adalah kandidat utama. Ini adalah kesempatan emas untuk mendapatkan pengakuan, sebuah validasi atas obsesinya. Tapi bagaimana ia bisa menang jika koleksinya sendiri sedang dilanda perang saudara terselubung? Pak RT dikenal sangat detail. Beliau pernah mendiskualifikasi peserta lomba kebersihan selokan karena "ketidakserasian warna lumut di dinding parit." Ketidakharmonisan antar genre di rak buku Gunawan bisa menjadi bencana birokratis.
+
+## Alpukat Sebagai Mediator Diplomatik
+
+Hari-hari berikutnya adalah parade absurditas. Gunawan mencoba berbagai metode "diplomasi" antar manga. Ia membacakan kutipan-kutipan damai dari buku filsafat Jawa kuno (yang ia temukan di bagian obral) kepada kedua rak. Ia mencoba memutarkan musik klasik lembut (yang justru membuat volume "Tinju Naga" tampak bergetar-getar resah). Ia bahkan membuat diagram Venn rumit yang mencoba menemukan irisan tematik antara cinta segitiga barista-teko dan pertarungan antar galaksi demi pangsit terakhir. Hasilnya nihil. "Kedai Teh" tetap dingin dan beberapa halaman "Tinju Naga" ditemukan sedikit sobek di bagian sudut – sebuah agresi mikro yang jelas.
+
+Puncaknya adalah saat inspeksi pra-lomba oleh Pak RT. Pak Brotoasmoro, dengan clipboard dan kacamata yang bertengger di ujung hidung, memeriksa setiap rak dengan cermat. Ia mengukur jarak antar buku dengan penggaris lipat, mengetuk-ngetuk sampul seolah memeriksa kematangan semangka, dan menggumamkan jargon birokrasi yang tidak jelas artinya.
+
+"Hmm, koherensi naratif antar genre tampak... fluktuatif," komentar Pak RT, mencatat sesuatu di formulir F-KLM-RT07-rev.03b. Gunawan menahan napas.
+
+Saat itulah terjadi. Ketika Gunawan sedikit membungkuk untuk menjelaskan sistem pengarsipan berdasarkan warna aura karakter, gantungan kunci alpukat masamnya terlepas dari saku dan jatuh dengan bunyi *klutuk* yang menyedihkan di depan rak "Kedai Teh Melankolis."
+
+Pak RT berhenti menulis. Ia memungut gantungan kunci itu. "Alpukat yang menarik," ujarnya, memutar-mutar benda hijau itu. "Ekspresinya mengingatkan saya pada formulir pajak penghasilan. Penuh kepasrahan eksistensial tapi tetap tegar." Gunawan hanya bisa mengangguk kaku. Pak RT meletakkan alpukat itu di celah antara rak "Kedai Teh" dan rak "Tinju Naga," lalu melanjutkan inspeksinya seolah tidak terjadi apa-apa.
+
+Malam itu, Gunawan, dilanda keputusasaan menjelang penilaian akhir besok, menatap gantungan kunci alpukat yang masih tergeletak di antara dua faksi yang bertikai. Sebuah ide gila, lahir dari kurang tidur dan terlalu banyak kafein, muncul di benaknya. Bagaimana jika... bagaimana jika alpukat ini adalah kuncinya? Alpukat itu tampak netral, sedikit sinis, mungkin bisa menjadi penengah yang sempurna. Dengan tangan gemetar, ia memastikan posisi alpukat itu tepat di tengah, seolah menunjuk ke kedua arah dengan kemasaman yang sama rata.
+
+## Resolusi yang Meragukan dan Kemenangan Tak Terduga
+
+Keesokan paginya, Gunawan terbangun dengan perasaan aneh. Ruang tamunya terasa... tenang. Atmosfer dingin dan tegang lenyap. Ia mendekati rak bukunya dengan hati-hati. Semuanya tampak normal. Volume 34 "Kedai Teh" berdiri tegak. Tidak ada sobekan baru di "Tinju Naga." Apakah mungkin? Apakah alpukat masam itu benar-benar mendamaikan dua dunia fiksi yang berbeda?
+
+Narator kisah ini, sambil menyesap teh kamomil (karena cerita ini mulai sedikit melelahkan), ingin meyakinkan Anda bahwa ya, alpukat itu adalah pahlawan tanpa tanda jasa, sebuah simbol ketidakpedulian universal yang secara ajaib menenangkan gejolak emosional kertas dan tinta. Teori pseudo-ilmiah tentang "resonansi frekuensi objek apatis" dan "medan kuantum ketidakpedulian" hampir saja dituliskan di sini, tapi untungnya, tinta pulpen narator habis.
+
+Penilaian akhir kompetisi berjalan lancar. Pak RT tampak sangat terkesan. "Luar biasa, Pak Gunawan!" serunya sambil memberikan stempel persetujuan terakhir di formulir Z-HASIL-AKHIR-FINAL-v.FINAL. "Saya belum pernah melihat harmoni tematik yang begitu mendalam di antara genre yang berbeda. Ada semacam... keseimbangan filosofis yang tenang di rak ini. Terutama di area tengah itu. Sangat menginspirasi."
+
+Gunawan Merpati memenangkan kompetisi. Plakat akrilik (dengan tulisan "Kolektor Manga Ungguln") kini terpajang bangga di atas televisi tabungnya yang sering berdebu. Voucher belanja Rp50.000,- langsung digunakan untuk membeli stok mi instan rasa baru (kari ayam limau gedang).
+
+Namun, beberapa minggu kemudian, saat membantu Gunawan membersihkan rumah (karena Bu Laksmi merasa kasihan sekaligus ingin mencari bahan gosip baru), ia menemukan buku catatan kecil terselip di bawah sofa. Isinya adalah tulisan tangan Gunawan yang cakar ayam: "Catatan: Atur ulang rak lagi malam ini. Perasaan tidak enak. Mungkin geser 'Tinju Naga' dua sentimeter ke kiri. Beli alpukat baru, yang ini mulai terlihat terlalu optimis." Di halaman lain: "Bicara dengan Pak RT tentang formulir F-KLM? Ide buruk. Dia bisa salah paham."
+
+Jadi, apakah manga itu benar-benar hidup dan bertikai, lalu didamaikan oleh alpukat sinis? Atau apakah semua itu hanyalah manifestasi dari kesepian akut seorang pria yang menemukan pelipur lara dalam menata ulang dunianya, bahkan jika dunia itu hanya terbuat dari kertas? Narator, yang kini sudah berhasil mengisi ulang pulpennya, memilih untuk percaya pada versi alpukat juru damai. Itu cerita yang jauh lebih menarik daripada sekadar pria kesepian yang berbicara pada rak buku. Lagipula, siapa yang bisa benar-benar yakin apa yang terjadi di antara lembaran-lembaran itu ketika lampu dimatikan dan hanya alpukat masam yang berjaga?
+
+---
+**Illustration:** "A middle-aged Indonesian man, Gunawan Merpati, looking anxious, is gently placing a small, grumpy-faced avocado keychain exactly between two towering bookshelves filled with manga comics. One bookshelf clearly holds romance manga ('Love at the Melancholy Tea Shop' visible), emanating a faint, cold blue aura. The other holds action manga ('Fiery Dragon Fist on Planet Dumpling' visible), emanating a faint, aggressive red aura. The room is cramped and slightly messy. In the background, visible through a slightly ajar window, a nosy neighbor woman, Bu Laksmi, is peeking in with binoculars. The style should be whimsical, slightly surreal, and comedic."

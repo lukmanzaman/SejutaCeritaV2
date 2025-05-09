@@ -1,0 +1,64 @@
+# Insiden Lembab di Koridor Tiga
+
+## Prosedur Operasional Standar Kebasahan
+
+Hari Senin di Akademi Preparatori Planktonius Paripurna biasanya dimulai dengan tiga hal: bel masuk yang bunyinya mirip bebek terjepit pintu garasi, aroma samar pemutih dari lantai yang baru dipel (meskipun kadang lebih mirip aroma kaus kaki yang terlupakan di dasar tas olahraga selama liburan musim panas), dan antisipasi samar akan terjadinya sesuatu yang kemungkinan besar melibatkan formulir rangkap tiga. Namaku Gumpalan, sebuah julukan yang menempel entah karena posturku yang cenderung membungkuk saat berpikir keras (yang mana sering kulakukan, terutama saat memikirkan kenapa pola di langit-langit kantin mirip wajah seekor tapir yang kecewa) atau karena kemampuanku menyerap informasi penting seefektif spons kering menyerap lautan Pasifik.
+
+Minggu ini berbeda. Ada lapisan antisipasi keempat, setipis kertas karbon namun seberat harapan akan nilai bagus pada ujian Popokologi Terapan (mata pelajaran wajib yang fokus pada aerodinamika dan daya serap berbagai merek popok bayi sekali pakai). Ini adalah minggu Perang Air Tahunan. Sebuah tradisi sakral, atau setidaknya tradisi yang sangat, sangat basah, yang diatur dengan tingkat kerumitan birokrasi yang biasanya hanya ditemukan pada formulir aplikasi hipotek lintas galaksi atau instruksi perakitan perabot murah dari Swedia.
+
+Profesor Quibble, guru Fisika Terapan Air & Balistik Hidrolik kami (ya, itu mata pelajaran sungguhan, kreditnya setara dengan Sejarah Pembilasan Toilet Abad Pertengahan), sudah membagikan Buku Panduan Perang Air setebal batu bata minggu lalu. Isinya mencakup segalanya: zona tembak yang disetujui (koridor ganjil, taman belakang kecuali area petunia kesayangan Kepala Sekolah, dan ruang ganti tim renang antara pukul 14:07 dan 14:19), jenis air yang diizinkan (hanya air keran standar, air mineral dengan pH di atas 7.2, dan air mata penyesalan siswa kelas akhir – yang terakhir ini agak sulit didapatkan dalam jumlah besar), serta prosedur pengajuan banding jika merasa tertembak secara tidak adil (melibatkan pengisian Formulir 7-B/Aqua, kesaksian minimal dua saksi mata yang tidak buta warna, dan sampel air dari lokasi kejadian untuk analisis laboratorium independen).
+
+Aku pribadi menganggap seluruh acara ini agak… berlebihan. Maksudku, ini cuma air. Tapi bagi sebagian besar siswa Planktonius, ini adalah Olimpiade versi lembab, Piala Dunia versi cipratan. Seraphina Serutan, misalnya. Gadis itu mendekati perang air dengan intensitas seorang ahli bedah saraf yang mencoba mengeluarkan semut dari otak pasien menggunakan sumpit. Tahun lalu, dia berhasil membasahi tiga perempat tim debat hanya dengan satu pistol air model lama yang dimodifikasi dengan nosel presisi dan sistem bidik laser pinjaman dari klub astronomi. Ambisinya tahun ini, kudengar, lebih tinggi lagi.
+
+“Ini bukan sekadar permainan, Gumpalan,” katanya padaku kemarin di kantin, matanya berkilat seperti genangan air di bawah lampu neon. “Ini tentang strategi, kehormatan, dan memastikan Barnaby Botol dari kelas sebelah tidak akan pernah lagi bisa memakai kemeja putih kesayangannya tanpa teringat kekalahannya yang memalukan.”
+
+Aku hanya mengangguk sambil mencoba memutuskan apakah gumpalan misterius di sup kacangku lebih mirip awan kumulonimbus atau ginjal seekor hamster. Perang air. Ya, ya. Terdengar… basah.
+
+Satu hal lagi yang perlu disebutkan, meskipun aku ragu ini penting. Kepala Sekolah Magnifico, seorang pria yang gaya rambutnya menentang gravitasi dan kecintaannya pada sepatu mengkilap hanya disaingi oleh ketidaksukaannya pada suara tawa spontan, memiliki koleksi pensil HB yang sangat langka. Disimpannya dalam etalase kaca antipeluru di kantornya, konon dibuat dari kayu pohon sequoia yang telah punah dan grafitnya digali dari meteorit yang jatuh di Antartika. Entah kenapa detail ini muncul di kepalaku sekarang. Mungkin karena aku baru saja melihat Pak Slamet Pembersih mengelap etalase itu dengan tatapan yang terlalu… berkonsentrasi. Tapi Pak Slamet memang selalu begitu. Misterius dan efisien dalam membasmi debu.
+
+## Babak Penyisihan Cipratan dan Misteri Penghapus Ungu
+
+Perang Air dimulai tepat pukul 09:00 pada hari Selasa, ditandai dengan bunyi peluit Profesor Quibble yang melengking, diikuti suara kolektif dari ratusan pistol air yang diisi dan dikokang. Koridor tiga, zona tembak utama pagi itu, langsung berubah menjadi medan pertempuran hidrolik. Siswa-siswa berlarian, bersembunyi di balik loker, meluncur di lantai yang licin (bertentangan dengan Bagian 4, Ayat 12b Buku Panduan: “Aktivitas meluncur yang tidak perlu dapat mengakibatkan pembatalan partisipasi dan kemungkinan sesi tambahan pelajaran Tata Krama Penggunaan Pel”), dan tentu saja, saling menembak dengan antusiasme yang biasanya hanya diperuntukkan bagi pengumuman libur mendadak.
+
+Aku sendiri memilih strategi bertahan pasif. Berdiri di sudut dekat mesin penjual otomatis yang terkenal sering menelan uang receh dan hanya mengeluarkan udara beraroma vanila, aku mengamati kekacauan dengan detasemen seorang pengamat burung yang bosan melihat jenis burung pipit yang sama untuk keseribu kalinya. Seraphina, seperti yang diduga, mendominasi. Pistol air barunya, yang diberi nama “Pembaptis 3000,” menembakkan semburan air bertekanan tinggi dengan akurasi mengerikan. Barnaby Botol basah kuyup dalam tujuh detik pertama.
+
+Di tengah hiruk-pikuk ini, aku melihat sesuatu yang aneh. Bukan, bukan siswa yang mencoba menggunakan payung sebagai perisai (itu sebenarnya cukup umum dan secara eksplisit dilarang di Lampiran C). Tapi Pak Slamet. Dia mendorong troli pembersihnya melewati medan perang dengan ketenangan seorang biksu di tengah badai. Tidak ada yang menembaknya, seolah-olah ada medan gaya tak terlihat di sekelilingnya. Atau mungkin karena semua orang terlalu sibuk saling membasahi. Yang lebih aneh lagi, gagang pel yang biasa di trolinya tampak digantikan oleh sesuatu yang lain. Sesuatu yang panjang, tipis, dan berkilau aneh di bawah cahaya lampu koridor. Aku mengerjap. Mungkin hanya pantulan cahaya dari genangan air. Lagipula, siapa yang peduli dengan gagang pel?
+
+Sementara itu, bisik-bisik mulai menyebar di antara jeda tembakan. Bukan tentang siapa yang memimpin skor, tapi tentang hal lain. Rautan Legendaris Emas Berujung Intan milik Akademi – artefak keramat yang konon bisa meraut pensil hingga ketajaman yang mampu membelah atom (atau setidaknya membuat tulisan tanganmu terlihat sangat rapi) – hilang dari tempatnya di ruang arsip alat tulis.
+
+“Hilang?” tanya Clarissa Klip Kertas, sambil mengeringkan kacamatanya dengan ujung lengan bajunya yang sudah lembab. “Bagaimana bisa? Ruangan itu dikunci dengan tiga gembok kombinasi dan dijaga oleh hologram Profesor Quibble yang galak!”
+
+“Entahlah,” sahut Budi Buku Tulis. “Tapi rautan itu lenyap. Katanya, terakhir terlihat kemarin sore.”
+
+Aku mendengarkan percakapan mereka dengan setengah telinga. Rautan hilang? Baiklah. Itu memang agak merepotkan kalau kau perlu meraut pensil, kurasa. Tapi apakah sepenting menghindari tembakan air dingin dari Pembaptis 3000? Aku ragu. Fokusku kembali teralih saat semburan air nyaris mengenai sepatuku. Pelakunya, seorang siswa kelas tujuh dengan senyum licik, langsung kabur sebelum aku sempat mengisi Formulir Keluhan 7-B/Aqua. Menyebalkan.
+
+Di tengah kekacauan inilah aku teringat detail lain yang sempat kulihat pagi tadi. Saat melewati meja piket, aku melihat setumpuk penghapus berwarna ungu terang di sudut meja. Aneh, karena peraturan sekolah (Pasal 1138, sub-bagian Zeta) dengan jelas menyatakan bahwa hanya penghapus berwarna putih, merah muda pucat, atau biru keabu-abuan yang diizinkan di lingkungan sekolah pada hari Selasa. Penghapus ungu secara spesifik hanya boleh dibawa pada hari Kamis dan hanya jika disertai surat izin dari dokter gigi. Kenapa ada tumpukan penghapus ungu ilegal di meja piket? Aku mengangkat bahu dalam hati. Mungkin bagian dari dekorasi perang air? Atau mungkin petugas piket sedang mengalami fase pemberontakan kecil-kecilan. Bukan urusanku. Aku lebih khawatir genangan air di dekat sepatuku mulai merembes ke kaus kakiku.
+
+## Klimaks Basah dan Kebenaran yang Diraut
+
+Perang Air mencapai puncaknya pada hari Rabu sore di Aula Serbaguna. Kedua kubu yang tersisa – Faksi Seraphina “Pembaptis” Serutan dan Aliansi Barnaby “Korban Pertama” Botol (yang secara mengejutkan berhasil mengumpulkan sisa-sisa pasukan) – bersiap untuk pertempuran terakhir. Profesor Quibble berdiri di atas panggung, memegang megafon yang bentuknya mirip kerang raksasa, siap memberikan aba-aba. Kepala Sekolah Magnifico duduk di balkon, tampak lebih tertarik memoles sepatunya dengan kain mikrofiber daripada menyaksikan pertarungan di bawah.
+
+Aku, tentu saja, berada di barisan belakang, dekat pintu keluar darurat, memikirkan apakah mesin penjual otomatis di luar aula juga hanya mengeluarkan udara beraroma vanila. Tiba-tiba, mataku menangkap gerakan di sudut ruangan. Pak Slamet lagi-lagi ada di sana, berdiri diam di dekat tirai panggung, troli pembersihnya terparkir rapi. Kali ini aku bisa melihat gagang pel aneh itu dengan lebih jelas. Panjang, berwarna emas, dan ada sesuatu yang berkilau di ujungnya… seperti… intan?
+
+Tunggu sebentar. Emas? Intan? Gagang pel?
+
+Kemudian, kepingan-kepingan informasi acak di kepalaku mulai berbenturan seperti kelereng di dalam kaleng kosong. Rautan Legendaris yang hilang. Gagang pel emas berujung intan. Pak Slamet yang selalu muncul di tempat tak terduga. Penghapus ungu ilegal di meja piket pada hari Selasa. Koleksi pensil HB super langka Kepala Sekolah yang hanya bisa diraut dengan sempurna oleh…
+
+Profesor Quibble mengangkat peluitnya. Seraphina menyeringai penuh kemenangan. Barnaby mengertakkan gigi.
+
+Dan aku? Aku tiba-tiba menyadari sesuatu yang jauh lebih menarik daripada pola langit-langit kantin. Perang Air Tahunan ini… semua keributan, semua formulir, semua cipratan… hanyalah pengalih perhatian. Sebuah *misdirection* kolosal!
+
+Tepat saat peluit Profesor Quibble melengking, aku melihat Pak Slamet bergerak cepat. Dia meraih gagang pel emas itu – yang jelas bukan gagang pel, melainkan Rautan Legendaris yang disamarkan! – dan menyelinap ke balik tirai. Pada saat yang sama, aku melihat kilatan ungu dari saku beberapa siswa di kedua kubu. Penghapus ungu! Itu pasti semacam tanda pengenal rahasia, atau mungkin alat komunikasi ultrasonik yang disamarkan.
+
+Siapa dalangnya? Pak Slamet? Tapi kenapa? Untuk meraut pensil koleksi Kepala Sekolah hingga ketajaman sub-atomik? Atau ada alasan lain yang lebih absurd?
+
+Pertempuran air berkecamuk di aula. Air beterbangan, teriakan membahana. Tapi aku tidak lagi peduli. Aku mencoba mengikuti Pak Slamet, tapi dia sudah menghilang di balik panggung. Ketika aku sampai di sana, yang kutemukan hanyalah koridor kosong dan aroma samar pemutih.
+
+Perang Air berakhir lima belas menit kemudian dengan kemenangan tipis Faksi Seraphina. Semua orang basah kuyup dan kelelahan, terlalu sibuk merayakan atau meratapi nasib untuk menyadari konspirasi alat tulis yang baru saja terjadi di depan mata mereka.
+
+Belakangan, Rautan Legendaris ditemukan kembali di tempatnya semula di ruang arsip, tanpa penjelasan. Kepala Sekolah Magnifico mengumumkan bahwa salah satu pensil HB super langkanya kini memiliki ujung yang luar biasa tajam, mampu menulis di atas permukaan air (meskipun dia tidak yakin apa gunanya). Tidak ada yang pernah membahas Pak Slamet atau gagang pel emasnya lagi. Penghapus ungu juga lenyap secara misterius dari peredaran.
+
+Bagiku, semua itu tetap terasa agak… membosankan. Maksudku, ya, ada konspirasi dan alat tulis legendaris, tapi pada akhirnya, sepatuku tetap basah. Dan mesin penjual otomatis di aula ternyata mengeluarkan udara beraroma stroberi, bukan vanila. Setidaknya ada sedikit variasi. Mungkin tahun depan aku akan ikut serta dalam perang air. Atau mungkin aku akan mencoba mencari tahu apakah pola di langit-langit toilet guru benar-benar mirip peta sistem kereta bawah tanah London. Siapa tahu? Di Akademi Planktonius Paripurna, hal-hal aneh adalah norma. Dan terus terang, aku mulai terbiasa.
+
+---
+**Illustration:** "A chaotic water gun fight scene inside a bizarre school hallway (Planktonius Preparatory Academy). Students in slightly odd uniforms are drenched, hiding behind lockers, slipping on wet floors. In the middle of the chaos, a serene-looking janitor (Pak Slamet) calmly pushes his cleaning trolley, undisturbed by the water splashes. The mop handle in his trolley is conspicuously replaced by a long, ornate, golden object tipped with a sparkling diamond (the disguised Legendary Sharpener). In the foreground, a bored-looking student (Gumpalan) leans against a vending machine, observing the scene with utter detachment, more focused on a damp spot forming on his shoe. The style should be whimsical, absurd, and slightly surreal, reminiscent of cartoons with a touch of bureaucratic absurdity."

@@ -1,0 +1,66 @@
+# Akademi Swafoto Fauna Profesor Kutilang
+
+## Prolog: Ambisi Seekor Rodensia Mungil
+
+Dunia ini, seperti yang seringkali terjadi pada hal-hal yang melibatkan makhluk berbulu dan keinginan untuk tampil menarik di layar kecil, telah mencapai tingkat absurditas baru. Kita tidak sedang membicarakan politisi yang mencoba menjelaskan kebijakan fiskal dengan analogi kue lapis, atau bahkan tren mode terbaru yang melibatkan topi berbentuk teko teh. Bukan, kita sedang membicarakan Akademi Fauna Fotogenik Profesor Kutilang, sebuah institusi pendidikan tinggi (secara harfiah, karena terletak di lantai lima sebuah gedung perkantoran yang liftnya sering rusak) yang didedikasikan untuk satu tujuan mulia: mengajarkan hewan peliharaan cara mengambil foto diri yang sempurna.
+
+Di jantung pusaran ambisi digital ini berdirilah Reginald, seekor hamster Suriah dengan bulu berwarna jahe pudar dan mata yang bersinar dengan intensitas yang biasanya hanya ditemukan pada kolektor perangko langka atau orang yang baru saja menyadari mereka meninggalkan setrika menyala di rumah. Reginald bukanlah hamster biasa. Dia memiliki *visi*. Visi itu melibatkan sudut pengambilan gambar yang tepat, pencahayaan alami yang menyanjung, dan filter "Sepia Dramatis" yang, menurutnya, benar-benar menonjolkan tulang pipinya yang nyaris tak terlihat.
+
+Akademi itu sendiri adalah gagasan Profesor Kutilang, seekor burung beo abu-abu Afrika yang tampaknya hidup dari diet biji bunga matahari, kopi espresso ganda, dan paranoia birokratis. Kantornya dipenuhi tumpukan formulir, memo antar-departemen (padahal hanya ada dua departemen: "Pose Menghadap Depan" dan "Ekspresi Merenung"), dan sebuah mesin faks yang terus-menerus mengeluarkan bunyi aneh seolah sedang mencoba berkomunikasi dengan peradaban lain melalui serangkaian nada bip yang disalahartikan.
+
+"Disiplin, Reginald! Disiplin adalah kunci swafoto yang sukses!" pekik Profesor Kutilang suatu pagi, berputar-putar di tempat bertenggernya yang terbuat dari baja tahan karat. "Dan jangan lupakan Peraturan Sekolah Nomor 347b, sub-bagian C, paragraf keempat: Penggunaan tongkat swafoto tidak boleh melebihi sudut elevasi 45 derajat kecuali jika disertai formulir izin penggunaan properti berisiko tinggi!"
+
+Reginald, yang sedang mencoba menyeimbangkan ponsel pintar seukuran batu bata (versi hewan peliharaan, tentu saja, dengan tombol yang lebih besar dan casing anti-liur) di cakarnya yang mungil, hanya mengangguk gugup. Peraturan 347b selalu membuatnya bingung. Apa sebenarnya "properti berisiko tinggi" itu? Apakah termasuk kincir larinya sendiri? Atau hanya properti sekolah seperti replika Menara Eiffel setinggi tiga puluh sentimeter di ruang properti? Narator ini, sejujurnya, juga tidak yakin. Profesor Kutilang cenderung menciptakan peraturan lebih cepat daripada kemampuannya sendiri untuk mengingatnya, apalagi menjelaskannya.
+
+## Departemen Tatapan Menghina dan Filter Kelinci Merah Jambu
+
+Satu-satunya staf pengajar lain di akademi ini adalah Sastro, seekor kucing ras campuran berwarna oranye pudar dengan ekspresi wajah permanen seolah baru saja mencium bau kaus kaki basah. Sastro mengepalai Departemen Tatapan Menghina dan Seni Ketidakpedulian Kamera, sebuah mata pelajaran yang sangat populer di kalangan siswa kucing dan beberapa reptil yang sinis.
+
+"Intinya," Sastro pernah menjelaskan kepada kelasnya, sambil meregangkan tubuh dengan gerakan lambat yang menyiratkan penghinaan mendalam terhadap hukum fisika, "adalah membuat kamera *merasa* tidak layak mengabadikan kehadiranmu. Tatap lensa seolah-olah itu adalah lalat yang paling mengganggu di alam semesta, yang kebetulan berutang uang padamu."
+
+Reginald tidak pernah mengambil kelas Sastro. Hamster, pada umumnya, tidak pandai dalam penghinaan halus; mereka lebih ke arah panik atau mengunyah. Namun, dia sering melihat Sastro tertidur di bawah meja di ruang staf, terkadang menggunakan tumpukan formulir Profesor Kutilang sebagai bantal. Ada rumor, yang mungkin disebarkan oleh seekor pudel bernama Fifi yang selalu menggunakan filter kelinci merah jambu, bahwa Sastro sebenarnya adalah dalang di balik pemadaman Wi-Fi misterius minggu lalu, tetapi tidak ada yang bisa membuktikannya. Narator ini curiga Sastro hanya terlalu malas untuk meretas apa pun, kecuali mungkin kaleng tuna.
+
+Sementara itu, obsesi Reginald mencapai puncaknya. Dia mulai bereksperimen dengan lokasi swafoto yang ekstrem: di atas dispenser air galon, di dalam pot tanaman kaktus (sebuah keputusan yang segera disesalinya), dan bahkan mencoba menyeimbangkan diri di atas kepala Profesor Kutilang saat sang kepala sekolah sedang mendikte memo tentang pentingnya latar belakang yang tidak berantakan.
+
+"Reginald!" pekik Profesor Kutilang, kehilangan keseimbangan sesaat. "Ini pelanggaran serius terhadap Peraturan 112a: Zona Bebas Swafoto Kepala Sekolah! Akan ada konsekuensinya! Akan ada formulir yang harus diisi!"
+
+Persaingan antar siswa juga memanas. Fifi si pudel terus membanjiri platform media sosial internal sekolah, "Petstagram", dengan foto-foto dirinya yang berfilter kelinci, masing-masing dengan keterangan seperti "Merasa imut, mungkin akan menggonggong nanti #Blessed #PoodleLife". Igor si iguana mengkhususkan diri dalam pose dramatis di bawah lampu sorot, sering kali meniru adegan-adegan dari film noir klasik, meskipun interpretasinya tentang Humphrey Bogart lebih mirip kadal yang kedinginan.
+
+Reginald merasa tertekan. Dia membutuhkan sesuatu yang *lebih*. Sesuatu yang akan membuatnya menonjol. Sesuatu yang akan membuatnya mendapatkan "Like" terbanyak dalam sejarah Petstagram. Dan saat itulah dia menemukan aplikasi filter eksperimental yang tersembunyi di folder "Jangan Dibuka Kecuali Darurat Eksistensial (atau Bosan)" di server sekolah. Narator ini, tentu saja, tidak tahu siapa yang menaruh folder itu di sana. Mungkin Sastro? Mungkin petugas kebersihan yang punya selera humor aneh? Misteri ini, seperti banyak hal di akademi ini, mungkin tidak akan pernah terpecahkan.
+
+## Insiden Tongkat Swafoto dan Komite Investigasi yang Meragukan
+
+Aplikasi filter itu bernama "Realitas Remix 5000". Deskripsinya samar: "Mengubah perspektif Anda... secara harfiah." Reginald, didorong oleh ambisi dan mungkin sedikit gula dari biskuit wortel yang dia curi dari dapur, menginstalnya.
+
+Hasilnya... spektakuler, dalam artian yang paling kacau. Filter pertama yang dicobanya, "Gravitasi Terbalik", membuat semua benda lepas di dekatnya melayang ke langit-langit, termasuk topi wisuda mini milik Fifi dan setumpuk formulir penting Profesor Kutilang. Filter kedua, "Distorsi Wajah Lucu Tingkat Lanjut", secara tidak sengaja menukar wajah Reginald dengan wajah Igor si iguana selama lima belas menit penuh, menyebabkan kepanikan massal di koridor.
+
+Puncaknya terjadi ketika Reginald, dalam upaya putus asa untuk mendapatkan swafoto epik di depan jendela kantor Profesor Kutilang, memutuskan untuk mengabaikan Peraturan 347b. Dia menggunakan tongkat swafoto sepanjang dua meter (bagaimana dia mendapatkannya adalah misteri lain; mungkin dipesan online dengan kartu kredit curian milik Profesor Kutilang? Narator ini hanya berspekulasi) dan mengaktifkan filter "Ledakan Pelangi Berkilau".
+
+Apa yang terjadi selanjutnya agak kabur, bahkan bagi narator yang berusaha keras untuk tetap objektif (meskipun objektivitas adalah konsep yang licin seperti belut yang dilumuri mentega di akademi ini). Ada kilatan cahaya pelangi yang membutakan, suara mirip seratus balon meletus bersamaan, dan teriakan melengking dari Profesor Kutilang. Ketika debu (dan glitter pelangi) mereda, Reginald ditemukan tergantung terbalik di lampu gantung, tongkat swafotonya tertekuk menjadi bentuk pretzel, dan semua hewan di lantai itu memiliki bulu atau sisik berwarna pelangi sementara. Yang paling aneh, mesin faks Profesor Kutilang mulai mencetak puisi limerick tentang keju.
+
+"Ini... ini... ini membutuhkan sebuah komite!" seru Profesor Kutilang, bulu pelangi di kepalanya berdiri tegak karena panik dan kemarahan birokratis. "Saya mengumumkan pembentukan Komite Investigasi Insiden Swafoto Tak Terencana, disingkat KIIST! Ketua: Sastro!"
+
+Sastro, yang secara ajaib berhasil tidur sepanjang kekacauan itu (kemungkinan besar karena kemampuan alaminya untuk mengabaikan apa pun yang membutuhkan usaha), membuka satu matanya. "Apakah akan ada makanan ringan di rapat komite?"
+
+"Mungkin!" pekik Profesor Kutilang.
+
+"Baiklah," kata Sastro, lalu kembali menutup matanya.
+
+Investigasi KIIST berjalan persis seperti yang diharapkan: lambat, penuh formulir rangkap tiga, dan sama sekali tidak efektif. Fokus utama, tentu saja, diarahkan pada Reginald, yang sekarang duduk di "sel observasi" (sebenarnya kandang hamster cadangan dengan label "Pelaku Swafoto Berisiko Tinggi"). Fifi bersaksi bahwa dia melihat Reginald "tertawa maniak" sebelum insiden itu, meskipun kesaksiannya agak diragukan karena dia terus-menerus mencoba memasukkan filter kelinci ke dalam rekaman resmi. Igor memberikan kesaksian dramatis tentang "aura kekacauan berwarna pelangi" yang mengelilingi Reginald, lengkap dengan jeda teatrikal.
+
+Namun, narator ini, dengan aksesnya yang terbatas pada pikiran karakter (atau mungkin hanya imajinasi yang terlalu aktif), mulai mencurigai ada sesuatu yang tidak beres. Mengapa Sastro begitu tenang? Mengapa Profesor Kutilang tampak sedikit terlalu tertarik pada efek filter pelangi pada bulu hewan ("Potensi merchandising yang luar biasa!" gumamnya pada satu titik)? Dan mengapa Peraturan 347b, yang begitu sering dikutip, tiba-tiba tampak dilupakan?
+
+## Kebenaran yang Aneh dan Resolusi yang Lebih Aneh
+
+Jawaban datang dalam bentuk memo yang salah kirim. Memo itu ditujukan untuk "Divisi Riset & Pengembangan Filter Rahasia" (sebuah divisi yang keberadaannya bahkan tidak diketahui oleh Profesor Kutilang sendiri, yang cukup mengkhawatirkan) tetapi secara tidak sengaja berakhir di kandang Reginald.
+
+Memo itu, yang ditulis dengan gaya birokratis yang sangat mirip Profesor Kutilang tetapi ditandatangani dengan inisial "S.", merinci keberhasilan "Uji Coba Lapangan Kekacauan Terkendali Beta" menggunakan aplikasi "Realitas Remix 5000". Rupanya, filter itu dirancang oleh Sastro saat dia bosan selama liburan musim panas, sebagai cara untuk "menyuntikkan sedikit ketidakpastian yang menarik" ke dalam rutinitas akademi yang monoton. Profesor Kutilang, setelah secara tidak sengaja menemukan aplikasi itu, melihat potensi komersialnya dan diam-diam mengizinkan "insiden" kecil untuk menguji efeknya. Tongkat swafoto super panjang itu? Disediakan oleh Profesor Kutilang melalui pemasok properti teater yang meragukan. Peraturan 347b? Ternyata memiliki klausul tersembunyi di sub-bagian Z ayat 12 yang memungkinkan "pengecualian diskresioner untuk tujuan penelitian pasar yang disetujui secara diam-diam".
+
+Reginald, membaca memo itu dengan cakar gemetar, tidak tahu harus merasa marah, lega, atau hanya bingung. Dia telah menjadi kambing hitam dalam eksperimen filter gila yang didalangi oleh kucing pemalas dan burung beo kapitalis.
+
+Resolusi dari semua ini, seperti yang bisa diduga, sama sekali tidak konvensional. Reginald dibebaskan dari sel observasi tetapi dihukum (atau mungkin dihadiahi?) untuk mengelola akun Petstagram sekolah, dengan instruksi khusus untuk "memaksimalkan keterlibatan melalui konten yang sedikit tidak stabil secara visual." Sastro, atas "dedikasinya yang luar biasa" dalam memimpin KIIST (yaitu, tidur melalui sebagian besar rapat), secara mengejutkan dipromosikan menjadi Wakil Kepala Sekolah Bidang Ketidakpedulian Strategis. Profesor Kutilang segera meluncurkan lini filter baru bernama "Kekacauan Menggemaskan by PipitCorp", yang langsung menjadi hit di kalangan hewan peliharaan yang bosan dengan filter bunga dan kelinci standar. Mesin faks masih sesekali mencetak puisi limerick tentang produk susu.
+
+Kehidupan di Akademi Fauna Fotogenik Profesor Kutilang kembali normal, atau setidaknya, ke tingkat absurditas yang biasa mereka jalani. Hewan-hewan terus belajar cara terbaik untuk menatap kamera, meskipun sekarang dengan sedikit kewaspadaan ekstra terhadap filter baru dan tongkat swafoto yang mencurigakan. Dan Reginald? Dia menemukan ceruk pasarnya: swafoto surealis yang diambil dari sudut pandang hamster yang baru saja menyadari bahwa alam semesta mungkin hanyalah simulasi yang dijalankan oleh kucing pemalas dengan akses ke kode sumber. Swafotonya tidak selalu mendapatkan "Like" terbanyak, tetapi mereka pasti membuat orang (dan hewan) berpikir. Atau setidaknya, sedikit pusing.
+
+---
+**Illustration:** "A hyperactive African Grey parrot wearing a tiny professor's mortarboard hat, screeching bureaucratic nonsense amidst swirling, rainbow-colored chaos inside a classroom. A small, ginger-furred hamster hangs upside down from a chandelier, tangled in an absurdly long, bent selfie stick. Other pets (a poodle with pink bunny ears filter glitching, an iguana striking a dramatic noir pose) look on in confusion, covered in rainbow glitter. A lazy orange cat naps peacefully under a desk amidst the mayhem. The scene is filled with floating forms and nonsensical memos flying around."

@@ -1,0 +1,48 @@
+# Manual Darurat Kolam Renang Naga
+
+## Riak-Riak Kecurigaan di Tirta Gemericik
+
+Kolam Renang Umum Tirta Gemericik, pada suatu Selasa pagi yang seharusnya biasa saja, mendadak terasa kurang biasa. Bukan karena airnya yang hari itu memiliki gradasi warna hijau-keunguan yang mencurigakan—itu sudah biasa, konon efek samping dari “Formula Anti-Lumut Super Ekonomis” terbaru dari Dinas Kebersihan—tapi karena sesuatu yang lain. Sesuatu yang besar, bersisik (kata beberapa saksi mata yang histeris), dan jelas-jelas melanggar Peraturan Kolam No. 3: "Dilarang membawa pelampung pribadi berukuran melebihi seekor kuda nil dewasa ukuran sedang."
+
+Barnaby Krupuk, penjaga kolam renang dengan dedikasi setingkat ksatria abad pertengahan yang menjaga cawan suci (dalam hal ini, cawan sucinya terbuat dari plastik murahan dan berisi peluit), berdiri tegak di menara jaganya. Matanya yang terlatih, biasa mengawasi anak-anak yang mencoba menyelundupkan es loli ke dalam kolam atau bapak-bapak yang keliru mengira area anak-anak adalah jacuzzi pribadi, kini terpaku pada riak-riak aneh di ujung kolam yang paling dalam. Riak itu terlalu besar untuk sekadar akibat dari tendangan gaya katak yang buruk. Terlalu… berirama. Dan, jika Barnaby tidak salah dengar di antara teriakan riang dan suara air terciprat, ada semacam bunyi geraman rendah, seperti mesin cuci tua yang sedang memprotes muatan berlebih berisi handuk basah dan ambisi yang tak tercapai.
+
+Narator cerita ini, yang kebetulan sedang mencoba menikmati es potong rasa durian di pinggir kolam (keputusan yang kini sangat disesalinya), harus mengakui bahwa situasinya memang agak membingungkan. Penampakan itu sendiri sulit dideskripsikan. Kadang tampak seperti bayangan panjang berwarna gelap lumut, kadang seperti kilatan perunggu di bawah permukaan air yang keruh. Baunya? Campuran aneh antara klorin, belerang halus, dan sesuatu yang samar-samar mengingatkan pada nangka yang difermentasi terlalu lama di bawah terik matahari. Sangat tidak sesuai dengan standar kebersihan kolam renang manapun, bahkan Tirta Gemericik sekalipun.
+
+## Perdebatan Sengit Antara Pelampung dan Palaentologi
+
+"Itu pasti Pratama lagi!" Suara melengking Ibu Puspita memecah ketegangan sesaat. Wanita sepuh dengan kacamata tebal dan sanggul sekeras batok kelapa itu menunjuk-nunjuk ke arah riak dengan payung lipatnya. "Keponakan saya itu! Saya sudah bilang, jangan uji coba pelampung robot ciptaannya di sini! Selalu saja bikin onar!"
+
+Pratama, seorang remaja kurus berkacamata dengan rambut acak-acakan dan ekspresi wajah campuran antara panik dan bangga, muncul dari balik ruang pompa. Ia memegangi sebuah remote control besar yang penuh tombol dan antena. "Bukan, Tante! Kali ini beda! Ini… ini mungkin anomali kriptozoologi akuatik!" serunya, matanya berbinar di balik lensa tebal. Beberapa saat sebelumnya, narator (yang selalu berusaha memperhatikan detail tidak penting) melihat Pratama menyeret sebuah jeriken besar berlabel ambigu "Pupuk Organik Super Naga Plus - Aroma Nangka" ke dekat ruang pompa. Detail yang saat itu terasa sama sekali tidak relevan, seperti warna kaus kaki penjual tiket yang belang sebelah.
+
+Barnaby Krupuk turun dari menaranya dengan sigap, buku peraturan tergenggam erat. "Tidak peduli itu pelampung atau anomali prasejarah!" bentaknya, peluitnya siap di bibir. "Jika ukurannya melebihi standar dan tidak memiliki sertifikat SNI Pelampung Hias, benda itu harus keluar! Peraturan nomor 7B, sub-seksi 3, paragraf keempat!"
+
+Di tengah kebingungan itu, Pak Lurah Bismo datang tergopoh-gopoh, perutnya yang buncit bergoyang-goyang mendahuluinya. Ia baru saja mendapat telepon panik dari stafnya. "Tenang, tenang semua!" katanya, mencoba terdengar berwibawa walau keringat membasahi peci hitamnya. "Jangan panik! Mungkin hanya… pipa bocor yang besar? Atau… efek gas rawa musiman?" Pak Lurah lebih khawatir citra kelurahannya tercoreng oleh berita "Monster Kolam Renang" daripada kemungkinan nyata adanya makhluk aneh di wilayahnya. Ia segera memerintahkan Barnaby untuk "mengatasi situasi" tanpa menimbulkan kehebohan lebih lanjut, sebuah instruksi yang sama jelasnya dengan resep dokter yang ditulis saat gempa bumi.
+
+Fokus semua orang terpecah. Sebagian yakin itu ulah Pratama dan pelampung gilanya. Sebagian mulai percaya pada teori gas rawa Pak Lurah. Beberapa anak kecil malah mulai mencari-cari di mana bisa membeli tiket untuk "Wahana Naga Tirta Gemericik". Barnaby, di sisi lain, bersikeras bahwa apa pun itu, ia melanggar setidaknya lima peraturan berbeda, termasuk larangan membawa hewan peliharaan eksotis tanpa surat izin karantina dari tiga departemen berbeda. Perhatian teralihkan dari sifat asli makhluk di dalam air.
+
+## Penampakan yang Mengecewakan (dan Berbau Buah)
+
+Dan kemudian, makhluk itu muncul. Dengan sebuah gerakan lamban yang antiklimaks, bagian yang diduga kepala itu menyembul dari permukaan air berwarna hijau keruh. Tidak ada raungan dahsyat. Tidak ada semburan api. Yang ada hanyalah bentuk lonjong berwarna hijau kecoklatan dengan beberapa tonjolan aneh yang tampak seperti… bekas las yang tidak rapi? Dua lampu LED merah kecil berkedip-kedip di tempat yang seharusnya mata, salah satunya sedikit korslet. Sisik? Lebih mirip panel logam tipis yang dicat dengan buruk, beberapa sudah mulai terkelupas, memperlihatkan lapisan dempul di bawahnya. Bau nangka fermentasi kini menjadi sangat kuat, bercampur dengan aroma ozon dari korsleting kecil.
+
+Makhluk itu mengeluarkan suara lagi. Bukan geraman, lebih seperti bunyi ‘*kerrr-pokk… kerrr-pokk… zzzzt*’ yang menyedihkan, diikuti semburan kecil air dan busa dari lubang yang tampak seperti hidung.
+
+Kerumunan terdiam. Pak Lurah mengerjap. Ibu Puspita memutar bola matanya. Pratama meringis.
+
+Barnaby Krupuk meniup peluitnya sekuat tenaga. "ANDA!" teriaknya pada makhluk logam berbau buah itu. "DILARANG KERAS MENIMBULKAN POLUSI SUARA DAN BAU DI AREA KOLAM! INI PERINGATAN PERTAMA!"
+
+Pratama akhirnya angkat bicara, suaranya lirih. "Um… itu Naga Mekanik V.2 saya, Pak Barnaby. Sepertinya ada sedikit… masalah kompatibilitas antara sistem propulsi berbasis bio-etanol nangka dengan kadar klorin tinggi." Ia menunjuk jeriken "Pupuk Organik Super Naga Plus" yang kini isinya tinggal separuh. "Saya hanya ingin menguji sensor sonar bawah airnya."
+
+Ternyata, "Pupuk Organik" itu adalah bahan bakar eksperimental Pratama, hasil fermentasi nangka busuk dari halaman belakang rumahnya. Reaksi kimia antara etanol nangka pekat, klorin kolam, dan sistem kelistrikan Naga Mekanik V.2 yang dirakit seadanya (menggunakan suku cadang dari blender bekas dan radio rusak) telah menciptakan reaksi berantai yang menghasilkan busa aneh, bau belerang-nangka, dan gerakan sporadis yang—jika dilihat dari jauh oleh orang yang baru saja makan sosis bakar meragukan dari kantin kolam—bisa *disalahartikan* sebagai naga sungguhan. Jeriken itu, yang tampak tak penting sebelumnya, adalah kunci dari seluruh misteri.
+
+## Penutupan Sementara dan Klausul Baru
+
+Kolam Renang Tirta Gemericik segera ditutup untuk umum dengan alasan "Pembersihan Mendalam dan Perawatan Filter Tingkat Lanjut". Pak Lurah Bismo berhasil meyakinkan wartawan lokal bahwa insiden itu hanyalah "uji coba sistem keamanan kolam yang baru" yang sedikit keluar jalur. Tidak ada yang benar-benar percaya, tapi setidaknya tidak ada berita utama tentang "Invasi Reptil Prasejarah di Fasilitas Publik".
+
+Ibu Puspita menyeret Pratama pulang sambil mengomel tanpa henti tentang bahaya mencampur sains amatir dengan buah tropis. Pratama, meskipun dimarahi habis-habisan dan Naga Mekanik V.2-nya disita sementara oleh petugas kebersihan (yang berencana menggunakannya sebagai pajangan unik di kantor), diam-diam merasa sedikit puas. Setidaknya, sistem geraknya berfungsi, walau dengan efek samping yang tidak terduga.
+
+Barnaby Krupuk menghabiskan sisa harinya merevisi Buku Peraturan Kolam Renang Tirta Gemericik. Di bawah Bab Pelampung dan Alat Bantu Renang, ia menambahkan Klausul 7C dengan tulisan tangan yang rapi namun tegas: "Dilarang keras membawa, mengoperasikan, atau membiarkan masuk ke dalam area kolam segala bentuk simulakra kriptozoologi bertenaga bio-kimia reaktif, terutama yang melibatkan derivatif fermentasi buah Artocarpus heterophyllus."
+
+Narator cerita ini memutuskan bahwa es potong durian dan kolam renang umum bukanlah kombinasi yang baik, terutama jika ada kemungkinan bertemu dengan produk sampingan dari ambisi ilmiah seorang remaja yang kelewat kreatif. Mungkin lain kali, berenang di bak mandi saja sudah cukup menantang. Setidaknya di sana, satu-satunya "makhluk" tak terduga hanyalah bebek karet kuning yang sudah sedikit kempes. Dan itu pun, kemungkinan besar, tidak akan berbau seperti nangka.
+
+---
+**Illustration:** "Absurdist scene at a murky public swimming pool. A stern-faced lifeguard, Barnaby Krupuk, in full uniform, stands by the pool edge blowing his whistle furiously at a bizarre, semi-submerged, crudely built mechanical dragon made of dull metal panels and wires. The 'dragon' is sputtering foam, has blinking red LED eyes (one flickering), and emits a faint greenish haze smelling faintly of overripe jackfruit and chlorine. Confused and slightly scared swimmers are seen in the background, while a flustered official in a peci hat (Pak Lurah Bismo) facepalms nearby. A large, half-empty plastic jerrican labeled 'Pupuk Organik Super Naga Plus - Aroma Nangka' sits discarded near the pool pump house."

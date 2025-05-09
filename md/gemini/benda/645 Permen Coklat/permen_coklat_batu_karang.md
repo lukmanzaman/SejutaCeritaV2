@@ -1,0 +1,105 @@
+# Geologi Gastronomi Gugus Geraham
+
+Pulau Tropigula adalah sejenis tempat yang muncul di brosur wisata yang terlalu banyak diedit atau dalam mimpi demam setelah mengonsumsi keju kedaluwarsa. Pulau ini membanggakan dua ekspor utama yang sama-sama tidak mungkin: permen coklat yang konon dibuat dengan resep kuno melibatkan debu bintang (atau mungkin hanya gula yang digiling sangat halus, tergantung siapa yang Anda tanya) dan formasi batu karang di pantai selatannya yang secara kolektif dikenal sebagai 'Gugus Geraham Nenek'. Nama ini, harus diakui, lebih deskriptif daripada menarik secara komersial, tetapi penduduk setempat bersikeras mempertahankannya dengan tingkat keras kepala yang biasanya hanya ditemukan pada keledai atau komite perencanaan kota.
+
+Di pulau inilah Profesor Agamemnon Glukosa, seorang pria yang tubuhnya tampaknya merupakan upaya alam yang agak setengah hati untuk menampung hasratnya yang tak terbatas pada kakao olahan, mendapati dirinya terdampar. Bukan terdampar dalam arti klasik 'kapal karam dan pesan dalam botol', melainkan lebih ke arti modern 'penerbangan dibatalkan tanpa batas waktu karena perselisihan serikat kerja yang melibatkan hak burung camar untuk mencuri kentang goreng'. Profesor Glukosa, seorang ahli geologi dengan spesialisasi yang semakin sempit pada sedimen pasca-glasial di cekungan samudra dangkal (sebuah bidang yang, terus terang, tidak memiliki banyak peminat bahkan di antara ahli geologi lainnya), seharusnya hanya singgah sebentar dalam perjalanannya ke konferensi tentang, yah, sedimen pasca-glasial. Namun, takdir, atau lebih tepatnya, jadwal penerbangan yang kacau, punya rencana lain.
+
+Rencananya melibatkan banyak waktu luang, pantai yang dipenuhi batu-batu aneh berbentuk seperti peralatan gigi raksasa, dan, yang paling penting bagi Profesor Glukosa, pabrik coklat lokal yang dikelola oleh Seruni Maniswara. Coklat 'Karang Renyah' buatannya adalah legenda lokal, terkenal karena teksturnya yang anehnya berpasir namun memuaskan dan rasa mineral yang samar, yang oleh Profesor Glukosa, dalam kapasitas profesionalnya, digambarkan sebagai "mirip dengan ortoklas feldspar, tetapi jauh lebih enak." Dia menghabiskan sebagian besar waktunya memetakan Gugus Geraham Nenek, atau setidaknya, itulah yang dia katakan pada siapa saja yang bertanya. Kenyataannya, sebagian besar 'pemetaan'-nya melibatkan duduk di atas salah satu 'geraham' yang lebih datar, membuka bungkus Karang Renyah keenamnya hari itu, dan merenungkan misteri geologis yang terkandung dalam setiap gigitan manis. Dia selalu membawa persediaan kecil permen coklat merek lain – 'Orbit Coklat Rasa Nebula Persik' – favoritnya dari kampung halaman, yang bungkusnya berwarna perak mencolok dengan spiral ungu neon. Dia menganggapnya sebagai 'kontrol' ilmiah untuk eksperimen rasa Karang Renyah-nya.
+
+## Kegelisahan Manis dan Penjaga Pantai Apatis
+
+Seruni Maniswara, pewaris tunggal kerajaan coklat Tropigula (yang pada dasarnya adalah sebuah bangunan dua lantai dengan mesin penggiling tua yang berisik dan bau manis yang samar-samar mencurigakan), memandang kedatangan Profesor Glukosa dengan campuran antara harapan komersial dan paranoia murni. Di satu sisi, seorang ilmuwan terkenal (yah, terkenal di kalangan penggemar sedimen) yang memuji coklatnya bisa menjadi publisitas gratis yang luar biasa. Di sisi lain, obsesi Profesor terhadap 'rasa mineral' dan kebiasaannya mengorek-ngorek batu karang membuatnya curiga.
+
+"Dia mengincar resepku, Bu," keluh Seruni pada potret buram nenek buyutnya yang tergantung miring di dinding kantornya. Potret itu tidak menjawab, karena memang sifat potret buram. "Aku yakin dia mencoba mencari tahu bahan rahasiaku! 'Ortoklas feldspar', katanya? Omong kosong! Itu hanya... yah, itu rahasia!" Dia mondar-mandir di depan mesin pembungkus yang sesekali mengeluarkan bunyi 'klang' yang mengkhawatirkan. Bahan rahasianya, yang sebenarnya adalah sejumput kecil debu batu karang lokal yang digiling halus (sepenuhnya legal, diuji keamanannya setiap enam bulan oleh lembaga sertifikasi yang meragukan di daratan utama, dan memberikan tekstur khas itu), adalah sesuatu yang dia jaga lebih ketat daripada penjaga bank menjaga brankas emas.
+
+Sementara itu, di pantai, Pak Bronto Karangjati, penjaga pantai resmi Pulau Tropigula (sebuah jabatan yang sebagian besar melibatkan duduk di menara kayu reyot dan sesekali meniup peluit pada kepiting yang terlalu agresif), menjalani harinya dengan tingkat antusiasme yang biasanya diasosiasikan dengan menunggu giliran di kantor pajak. Gugus Geraham Nenek, bagi Pak Bronto, hanyalah sekumpulan batu besar yang menghalangi pemandangan laut yang sempurna dan, yang lebih buruk, menjadi tempat persembunyian tutup botol langka yang mungkin terdampar. Koleksi tutup botolnya adalah kebanggaan dan kegembiraannya, diatur dengan cermat berdasarkan warna, tahun, dan tingkat kelangkaan yang hanya bisa dipahami olehnya dan mungkin dua orang lain di seluruh planet ini.
+
+"Profesor itu," gumam Pak Bronto pada dirinya sendiri sambil memoles tutup botol 'Limun Laut Biru edisi 1978' dengan kain khusus, "kerjaannya hanya makan coklat dan menatap batu. Aneh. Kenapa tidak mencari tutup botol saja? Jauh lebih memuaskan." Dia mengamati Profesor Glukosa dari kejauhan, yang saat itu sedang menjilati jari-jarinya dengan penuh konsentrasi setelah menghabiskan sebatang Karang Renyah, sambil sesekali membuat catatan di buku lapangannya yang tebal. Di dekat Profesor, tergeletak beberapa bungkus perak dengan spiral ungu neon yang mencolok. Pak Bronto mendengus. Sampah visual.
+
+Kemudian ada Brenda Kwok. Brenda adalah tipe turis yang datang ke tempat seperti Tropigula bukan untuk keindahannya yang tenang atau pesona lokalnya, tetapi karena dia sudah pernah ke tempat lain yang lebih terkenal dan membutuhkan lokasi baru untuk latar belakang foto Instagram-nya. Dia menginap di satu-satunya resor 'mewah' di pulau itu (yang kemewahannya sebagian besar terdiri dari adanya AC yang berfungsi sebagian dan handuk yang tidak terlalu kasar), dan menghabiskan waktunya mengeluh tentang kurangnya sinyal Wi-Fi, kualitas koktail buah yang mengecewakan ("terlalu banyak buah asli, kurang esens buatan"), dan kebosanan umum. Dia memiliki bros berbentuk kepiting bertatahkan 'berlian' (yang dibelinya seharga dua puluh dolar di kios bandara) yang dia kenakan ke mana-mana sebagai tanda ironis atas ketidaksukaannya pada kehidupan laut yang sebenarnya.
+
+## Hilangnya Geraham Ketujuh dan Tuduhan Berlapis Coklat
+
+Krisis dimulai pada suatu Selasa pagi yang cerah dan berangin, jenis pagi yang biasanya hanya menandakan kemungkinan jemuran cepat kering. Namun, pagi ini berbeda. Profesor Glukosa, dalam perjalanan paginya menuju 'lokasi penelitian' (baca: tempat makan coklat favoritnya), berhenti mendadak. Salah satu 'geraham' yang paling menonjol, yang secara tidak resmi dia juluki 'Geraham Impaksi Mayor', tampak... hilang. Bukan sekadar tertutup pasir atau sebagian terendam air pasang. Hilang. Lenyap. Seolah-olah dicabut oleh dokter gigi kosmik raksasa.
+
+Kepanikan, dalam bentuknya yang khas Profesor Glukosa (yaitu, sedikit gemetar dan keinginan mendadak untuk makan coklat jenis apa pun), mulai merayapinya. "Tidak mungkin," gumamnya. "Struktur batuan sedimen karbonat seperti ini tidak mungkin hilang begitu saja! Kecuali... kecuali teoriku benar!" Teorinya, yang dia simpan rapat-rapat karena takut ditertawakan oleh komunitas geologi (yang sudah cenderung menertawakannya karena alasan lain), adalah bahwa Pulau Tropigula bukanlah pulau vulkanik atau karang biasa, melainkan sisa-sisa peradaban kuno yang membangun struktur raksasa dari bahan mirip nougat yang entah bagaimana membatu selama ribuan tahun. Hilangnya Geraham Impaksi Mayor bisa menjadi bukti... atau hanya berarti seseorang mencurinya. Dan siapa yang paling mungkin mencuri batu karang aneh? Tentu saja, pembuat coklat lokal yang paranoid!
+
+Di pabrik coklatnya, Seruni Maniswara menerima berita hilangnya batu karang dari seorang nelayan yang kebetulan lewat. Reaksi pertamanya bukanlah kekhawatiran geologis, melainkan keyakinan instan bahwa ini adalah bagian dari rencana jahat Profesor Glukosa. "Dia mengambilnya!" serunya, hampir menjatuhkan sekantong bubuk kakao. "Dia pasti mengambil sampel batu itu untuk dianalisis! Untuk mencuri rahasiaku! 'Ortoklas feldspar' pantatku! Dia tahu itu batu karang asli! Dia akan mereplikasi Karang Renyah-ku dan menjualnya dengan nama 'Glukosa Granit' atau semacamnya!" Visinya tentang rak-rak supermarket yang dipenuhi coklat tiruan membuatnya bergidik.
+
+Sementara itu, Pak Bronto, yang sedang menyisir pantai agak jauh dari Gugus Geraham Nenek untuk mencari tutup botol 'Soda Jeruk Senja' yang sulit dipahami, sama sekali tidak menyadari drama geologis yang sedang berlangsung. Namun, dia melihat sesuatu yang sedikit aneh. Di dekat jalur menuju menara pengawasnya, tersangkut di semak berduri, ada bungkus permen kosong berwarna perak dengan spiral ungu neon. "Huh," gumamnya, "Profesor itu benar-benar jorok." Dia mengambil bungkus itu dengan ujung tongkat pengaitnya, berniat membuangnya nanti, tetapi perhatiannya segera teralih oleh kilauan samar di bawah semak lain. Sebuah tutup botol! Bukan Soda Jeruk Senja, tapi 'Air Mineral Murni Mata Air Gunung Palsu' edisi terbatas dengan gambar yeti bermain ukulele. Hari yang baik! Dia dengan hati-hati memasukkan temuannya ke dalam kantong beludru kecilnya, sama sekali melupakan bungkus permen itu, yang sekarang tertiup angin sedikit lebih jauh ke bawah pantai.
+
+Brenda Kwok, di sisi lain, memiliki krisisnya sendiri. Bros kepiting 'berlian'-nya hilang. Dia yakin dia memakainya saat sarapan prasmanan (di mana dia mengeluh tentang kurangnya pilihan roti bebas gluten), tetapi sekarang bros itu lenyap dari blusnya yang berwarna flamingo. Kepanikan Brenda bersifat lebih vokal dan menuntut. Dia menyerbu lobi resor, menuntut untuk berbicara dengan manajer, kepala keamanan, dan siapa saja yang tampak cukup penting untuk disalahkan. "Pasti dicuri!" pekiknya. "Pulau terpencil ini penuh dengan pencuri! Aku melihat penjaga pantai itu berkeliaran di pantai tadi pagi, bertingkah aneh! Dia pasti mengambilnya!" Dia tidak memiliki bukti apa pun, tentu saja, selain fakta bahwa Pak Bronto tampak 'mencurigakan' (yang, bagi Brenda, berarti siapa saja yang tidak memakai pakaian desainer atau tidak segera menanggapi keluhannya). Dia ingat melihat Pak Bronto membungkuk di dekat semak-semak, mengambil sesuatu yang berkilau, saat dia sedang putus asa mencari satu bar sinyal Wi-Fi untuk mengunggah foto avokad toast-nya.
+
+## Sudut Pandang yang Bertabrakan dan Investigasi Amatir
+
+Hari itu berubah menjadi komedi kesalahan absurd yang melibatkan empat orang dengan empat sudut pandang yang sama sekali berbeda dan tingkat kompetensi investigasi yang mendekati nol.
+
+**Perspektif Profesor Glukosa:** Berbekal palu geologi kecil, kaca pembesar, dan sisa terakhir Orbit Coklat Rasa Nebula Persik-nya (untuk 'energi'), Profesor Glukosa memulai 'penyelidikan' di sekitar lokasi Geraham Impaksi Mayor yang hilang. Dia menemukan jejak kaki yang tidak meyakinkan (yang bisa jadi miliknya sendiri dari hari sebelumnya), beberapa cangkang kerang biasa, dan bau samar kakao di udara (yang mungkin juga berasal darinya). Keyakinannya bahwa Seruni adalah pelakunya semakin kuat. "Dia pasti menggunakan semacam alat berat untuk mengangkatnya," renungnya. "Mungkin dimodifikasi dari mesin penggiling coklatnya. Licik!" Dia memutuskan untuk menyusup ke pabrik coklat malam itu untuk mencari bukti.
+
+**Perspektif Seruni Maniswara:** Dilanda paranoia, Seruni memutuskan tindakan terbaik adalah pertahanan. Dia mengunci pintu pabrik, menutup jendela, dan mulai menyusun rencana untuk membuat 'umpan' batu karang palsu dari campuran coklat putih yang gagal dan pewarna makanan abu-abu. "Jika Profesor itu kembali untuk mengambil sampel lagi," gumamnya sambil mengaduk adonan lengket itu, "dia akan mendapatkan kejutan geologis yang tidak akan dia lupakan!" Dia juga menyuruh salah satu karyawannya (seorang remaja bernama Didu yang lebih tertarik pada video game daripada coklat) untuk mengawasi Profesor dari kejauhan.
+
+**Perspektif Pak Bronto:** Setelah kegembiraan menemukan tutup botol yeti ukulele mereda, Pak Bronto kembali ke menaranya. Dia mengeluarkan koleksinya, mengagumi tambahan barunya. Saat dia memoles tutup botol yeti itu, dia melihat ada sesuatu yang aneh menempel di bagian dalamnya – semacam serat merah muda cerah. "Aneh," pikirnya, "Pasti dari bunga liar." Dia dengan hati-hati mencabut serat itu dan menjentikkannya ke luar jendela, sama sekali tidak menyadari bahwa serat itu sangat cocok dengan warna blus flamingo Brenda Kwok. Dia kemudian menghabiskan sisa sore itu mencoba mengidentifikasi tahun pasti tutup botol 'Cola Klasik Kapten Karbonasi' yang sedikit berkarat. Batu karang yang hilang? Bros yang hilang? Itu masalah orang lain.
+
+**Perspektif Brenda Kwok:** Setelah gagal mendapatkan simpati (atau bahkan perhatian penuh) dari manajer resor, Brenda memutuskan untuk mengambil tindakan sendiri. Berbekal smartphone-nya (yang baterainya hampir habis) dan tekad membara untuk mendapatkan ganti rugi (atau setidaknya voucher spa gratis), dia berbaris menuju pantai, berniat untuk 'menginterogasi' Pak Bronto. Dia yakin penjaga pantai itu menyembunyikan brosnya di menara pengawas reyotnya. "Dia mungkin mengira itu berlian asli!" pikirnya marah. "Dasar penduduk lokal udik!"
+
+## Klimaks di Gugus Geraham: Coklat, Tutup Botol, dan Kebenaran yang Tersembunyi
+
+Menjelang sore, semua pihak yang berseteru tanpa sadar berkumpul kembali di dekat lokasi Geraham Impaksi Mayor yang sekarang kosong, masing-masing didorong oleh motivasi mereka yang salah arah.
+
+Profesor Glukosa tiba lebih dulu, masih memegang palu geologinya, mencari tanda-tanda 'aktivitas penggalian coklat'. Dia melihat sesuatu yang berkilauan di pasir dekat tempat batu karang itu dulu berada. Dengan penuh semangat, dia membungkuk untuk mengambilnya. Itu adalah bros kepiting imitasi Brenda. "Aha!" serunya. "Ini pasti bagian dari mekanisme pencurian! Semacam komponen elektronik yang disamarkan! Cerdik, Maniswara, cerdik!"
+
+Tepat pada saat itu, Brenda Kwok muncul, terengah-engah karena berjalan di pasir dengan sandal berhak tinggi. Matanya langsung tertuju pada bros di tangan Profesor. "ITU DIA!" pekiknya. "ANDA PENCURI! Kembalikan bros saya!"
+
+Sebelum Profesor Glukosa bisa menjelaskan teorinya tentang komponen elektronik yang disamarkan, Seruni Maniswara menyerbu ke tempat kejadian, membawa 'batu karang' palsu buatannya yang tampak lebih mirip gumpalan adonan kue yang gagal. "Jangan sentuh itu, Profesor!" teriaknya. "Itu umpan! Aku tahu kau akan kembali untuk mendapatkan lebih banyak bukti geologis untuk meniru coklatku!"
+
+"Coklatmu?" dengus Profesor. "Aku sedang menyelidiki hilangnya artefak geologis yang tak ternilai harganya, yang mungkin membuktikan keberadaan peradaban nougat kuno, dan kau menuduhku tertarik pada resep sederhanamu?"
+
+"Sederhana?!" Seruni tampak sangat tersinggung.
+
+Di tengah kekacauan itu, Pak Bronto dengan santai berjalan mendekat, baru saja menyelesaikan sesi identifikasi tutup botolnya. Dia melihat keributan itu dengan minat yang samar. "Ada apa ini?" tanyanya datar. "Kalian semua berisik sekali. Mengganggu konsentrasi tutup botolku."
+
+"Dia mencuri brosku!" tuduh Brenda, menunjuk Profesor.
+"Dia mencuri batu karangku!" tuduh Seruni, menunjuk Profesor.
+"Aku tidak mencuri apa pun!" bantah Profesor. "Aku menemukan artefak ini! Dan batu karang itu hilang karena aktivitas tektonik nougat... atau karena dia!" dia balas menunjuk Seruni.
+
+Pak Bronto menghela napas. "Oh, batu karang itu," katanya, seolah baru teringat sesuatu yang tidak penting. "Yang besar di ujung itu? Aku sedikit menggesernya kemarin pagi."
+
+Semua orang terdiam dan menatapnya.
+
+"Kau... menggesernya?" tanya Profesor Glukosa tidak percaya. "Batu seberat beberapa ton?"
+
+Pak Bronto mengangkat bahu. "Tidak juga. Hanya bagian atasnya. Agak goyah. Aku sedang mencari tutup botol langka di celahnya, dan tidak sengaja menyenggolnya. Jatuh ke belakang, terguling sedikit ke bawah lereng pasir di sana. Tertutup rumput laut." Dia menunjuk dengan acuh tak acuh ke gundukan rumput laut besar sekitar sepuluh meter jauhnya, yang memang samar-samar berbentuk seperti geraham raksasa jika Anda menyipitkan mata dan memiliki imajinasi yang terlalu aktif. "Aku berniat mengembalikannya nanti, tapi lupa."
+
+Hening sejenak, hanya dipecahkan oleh suara deburan ombak dan dengungan samar dari pabrik coklat di kejauhan.
+
+"Jadi," kata Seruni perlahan, menatap gundukan rumput laut itu, "batu itu tidak dicuri?"
+"Dan itu bukan bukti peradaban nougat?" tambah Profesor, tampak kecewa.
+
+"Lalu bagaimana dengan brosku?" tuntut Brenda, merebut bros kepiting dari tangan Profesor yang kebingungan. "Kau bilang kau menemukannya di sini!"
+
+Pak Bronto mengerutkan kening. "Bros? Yang berkilau itu? Oh, aku melihat sesuatu seperti itu kemarin. Menempel di... apa ya namanya... bungkus permen ungu aneh yang dibuang Profesor di dekat semak-semak. Aku pikir itu bagian dari bungkusnya."
+
+Mata Profesor Glukosa melebar. Dia merogoh sakunya dan mengeluarkan bungkus Orbit Coklat Rasa Nebula Persik terakhirnya. "Bungkus ini?"
+
+"Bukan yang itu," kata Pak Bronto. "Yang sudah kosong. Yang aku lihat tersangkut di semak dekat menara tadi pagi. Yang ada serat merah mudanya."
+
+Brenda melihat blus flamingo-nya, lalu ke Pak Bronto. "Serat merah muda?"
+
+Pak Bronto tiba-tiba teringat. "Oh iya! Aku menemukannya di dalam tutup botol yeti ukulele-ku! Aku pikir itu dari bunga!"
+
+Kebenaran, yang tersembunyi di tempat terbuka di antara bungkus permen yang dibuang, serat kain yang tidak pada tempatnya, dan tutup botol langka, akhirnya terungkap dalam segala kemegahannya yang absurd. Bros Brenda pasti jatuh saat dia mencari sinyal Wi-Fi, tersangkut pada bungkus permen Profesor yang dibuang sembarangan oleh angin, lalu entah bagaimana terlepas dan berakhir di dalam tutup botol yang ditemukan Pak Bronto, yang kemudian membuang satu-satunya bukti (serat) karena mengira itu tidak penting. Batu karang itu tidak pernah benar-benar hilang, hanya dipindahkan oleh penjaga pantai yang lebih peduli pada tutup botol daripada geologi monumental. Dan paranoia Seruni serta teori liar Profesor sama sekali tidak berdasar.
+
+## Akibat yang Tidak Terlalu Penting
+
+Profesor Glukosa, meskipun sedikit kecewa karena tidak menemukan peradaban nougat, berhasil mendapatkan sampel dari 'Geraham Impaksi Mayor' yang ditemukan kembali (dengan izin Pak Bronto yang acuh tak acuh) dan menemukan bahwa komposisinya memang sedikit tidak biasa, memberinya cukup bahan untuk makalah akademis yang mungkin akan dibaca oleh tiga orang. Dia juga membawa pulang persediaan Karang Renyah seumur hidup.
+
+Seruni Maniswara merasa lega karena resepnya aman, meskipun sedikit malu karena paranoid. Dia memutuskan untuk meluncurkan varian baru: 'Karang Renyah Edisi Geologis', dengan klaim samar tentang 'mineral alami' pada kemasannya.
+
+Pak Bronto mendapatkan kembali tutup botol yeti ukulele-nya (setelah Brenda selesai memeriksanya untuk mencari sisa-sisa berlian imitasi) dan kembali ke dunianya yang tenang, mengabaikan batu karang dan turis yang gelisah.
+
+Brenda Kwok mendapatkan brosnya kembali, meskipun sedikit tergores. Dia segera check out dari resor, meninggalkan ulasan bintang satu di semua platform online yang bisa dia temukan, yang menggambarkan Pulau Tropigula sebagai "lubang neraka yang aneh dengan coklat mencurigakan, batu karang yang bergerak sendiri, dan penjaga pantai kleptomania yang terobsesi dengan sampah." Namun, ulasannya yang sangat detail dan penuh kemarahan justru menarik jenis turis baru yang mencari pengalaman 'unik dan eksentrik'.
+
+Dan Gugus Geraham Nenek? Tetap berdiri di sana, diam dan berbatu, menyimpan rahasianya sendiri, sama sekali tidak terpengaruh oleh drama manusia yang singkat dan tidak masuk akal yang terjadi di kakinya. Pulau Tropigula terus berjalan, sedikit lebih aneh dari sebelumnya, yang sebenarnya tidak terlalu mengejutkan.
+
+---
+**Illustration:** "An absurd scene on a tropical beach next to bizarre, tooth-shaped rock formations ('Gugus Geraham Nenek'). A flustered geology professor in a lab coat holds a small geological hammer and an imitation crab brooch, looking confused. A woman in a chef's hat brandishes a large, lumpy, greyish fake rock made of bad chocolate towards him accusingly. A bored-looking, uniformed beach guard examines a rare bottle cap ('Yeti playing ukulele' edition) intently, ignoring the chaos. A wealthy, annoyed tourist in bright pink flamingo attire points accusingly at the beach guard. In the background, one of the large tooth-shaped rocks is half-covered in seaweed, looking slightly out of place. Scattered near the beach guard are flashy silver candy wrappers with neon purple spirals ('Orbit Coklat Rasa Nebula Persik'). The overall style is whimsical, slightly chaotic, and humorous."

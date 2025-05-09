@@ -1,0 +1,92 @@
+# Kantuk Kolektif Kertas Kamar Kecil
+
+## Audit Tidur dan Aroma Ungu Misterius
+
+Sigit Pramuja menguap. Ini bukan sembarang menguap; ini adalah jenis menguap yang bisa mengguncang fondasi gedung perkantoran kelas menengah, sebuah ekspresi kebosanan dan kelelahan yang begitu murni hingga nyaris menjadi bentuk seni. Sigit adalah Auditor Junior di Kementerian Pengelolaan Barang Sisa Produksi Kertas (KPBSPK), sebuah lembaga pemerintah yang keberadaannya sering dipertanyakan bahkan oleh para pegawainya sendiri, terutama saat jam tiga sore ketika energi kolektif mereka anjlok ke level koma ringan.
+
+Hari ini, bagaimanapun, rasa kantuk terasa berbeda. Bukan sekadar kantuk pasca-makan siang atau kantuk akibat rapat pembahasan revisi formulir F-78b/Lampiran III (tentang Klasifikasi Ketebalan Serat Amplop Coklat). Ini adalah kantuk yang pekat, lengket, dan menular seperti gosip terbaru tentang perselingkuhan kepala sub-bagian Pengarsipan Dokumen Kadaluwarsa. Hampir seluruh lantai tujuh, tempat divisi Sigit bernaung, tampak seperti medan perang melawan Morfeus, dan Morfeus jelas sedang menang telak. Pak Broto dari bagian Logistik tertidur dengan wajah menempel di keyboard, meninggalkan jejak liur berbentuk huruf 'G' dan 'H'. Bu Ratmi, sekretaris direktur, ditemukan terlelap di dalam lemari arsip, memeluk erat tumpukan map berlabel "SANGAT SEGERA (Tapi Tidak Terlalu)".
+
+Sigit, yang memiliki ketahanan alami terhadap kebosanan berkat latihan bertahun-tahun mengaudit faktur pembelian klip kertas, masih berjuang. Matanya terasa berat seperti dua buah kelapa gading yang dipaksa menyeimbangkan piringan hitam di atasnya. Fokusnya kabur, dan angka-angka di layar komputernya mulai menari tango dengan huruf-huruf di papan namanya. Satu-satunya hal yang membuatnya tetap terjaga adalah tugas barunya yang aneh: mengaudit efisiensi penggunaan tisu toilet di seluruh gedung KPBSPK.
+
+Ini bukan tugas glamor, tentu saja. Tapi bagi Sigit, ini adalah tantangan. Dia mendekati setiap gulungan tisu toilet dengan keseriusan seorang ahli bedah saraf yang akan mengangkat tumor seukuran kacang polong dari otak seorang negarawan penting. Dia mencatat jumlah lembar per gulung, kecepatan habisnya, bahkan tingkat kelembutan rata-rata (menggunakan skala subjektifnya sendiri dari "Amplas Halus" hingga "Awan Bayi").
+
+Dan di sinilah keanehan dimulai, bahkan melampaui epidemi kantuk massal. Suplai tisu toilet baru yang datang minggu ini, dari pemasok tunggal bernama "Koperasi Serat Sejahtera" yang dijalankan oleh seorang wanita eksentrik bernama Madam Zubaidah, terasa... ganjil. Beberapa gulungan memiliki aroma lavender yang samar namun menusuk hidung. Aroma ini tidak konsisten; kadang ada, kadang tidak, seperti janji politisi setelah pemilu. Sigit mencatatnya di buku catatannya yang tebal, di bawah kolom "Anomali Sensorik Tak Terduga". Ini mungkin tidak penting, pikirnya sambil menahan kuap lain yang mengancam merobek rahangnya. Detail kecil yang tak berarti dalam skema besar audit tisu toilet.
+
+Namun, jauh di lubuk hatinya yang mulai terbuai kantuk, sebuah alarm kecil berbunyi. Alarm yang sama yang pernah berbunyi ketika ia menemukan ketidaksesuaian senilai tiga rupiah dalam anggaran pembelian tinta stempel lima tahun lalu. Alarm yang mengatakan, "Ada sesuatu yang salah dengan kertas kamar kecil ini."
+
+## Investigasi Setengah Sadar dan Teori Serat Laten
+
+Epidemi kantuk di KPBSPK mencapai proporsi yang mengkhawatirkan. Rapat-rapat dibatalkan karena semua peserta tertidur serempak. Produktivitas, yang biasanya sudah mendekati nol, kini berhasil menembus batas negatif – orang-orang mulai melakukan kesalahan dalam tidur mereka, mengirim email kosong ke alamat yang salah, atau tanpa sadar menyetujui anggaran untuk proyek fiktif seperti "Pembangunan Jembatan Selat Sunda dari Kertas Origami Bekas".
+
+Pemerintah, dalam kepanikannya yang lamban dan birokratis, akhirnya memutuskan untuk bertindak. Mereka memanggil Profesor Arman Wibisono dari Universitas Terlelap Indah, seorang pakar hipnologi dan gangguan tidur yang reputasinya sedikit ternoda oleh kecenderungannya sendiri untuk tertidur di tengah seminar atau saat diwawancara televisi.
+
+Profesor Arman tiba di KPBSPK dengan mata setengah terpejam, membawa koper berisi bantal leher, selimut darurat, dan sebuah mesin white noise portabel berbentuk burung hantu. "Fenomena yang... *menguap*... menarik," gumamnya kepada wartawan yang berkumpul di lobi, sebelum hampir tersandung kakinya sendiri. "Kemungkinan besar ini adalah kasus... *zzzz*... histeria massal yang dipicu oleh... oleh... apa tadi?"
+
+Sementara Profesor Arman memulai "penelitiannya" (yang sebagian besar terdiri dari tidur siang di berbagai sudut kantor dengan dalih "mengobservasi lingkungan pemicu kantuk"), Sigit Pramuja melanjutkan investigasi pribadinya terhadap misteri tisu toilet. Didorong oleh kafein dosis tinggi dan rasa tanggung jawab yang berlebihan terhadap sanitasi perkantoran, Sigit mulai memetakan distribusi gulungan beraroma lavender.
+
+Dia menemukan pola yang membingungkan. Toilet di sayap timur lantai tujuh, yang paling parah dilanda kantuk, secara konsisten menerima gulungan beraroma. Toilet di lantai tiga, yang relatif lebih terjaga (para pegawainya kebanyakan dari divisi Humas yang terlalu sibuk memoles citra lembaga untuk sempat tidur), hampir tidak pernah mendapatkan suplai beraroma. Tapi ada pengecualian acak. Kadang-kadang, satu gulungan lavender muncul di toilet lantai dasar dekat kantin, menyebabkan antrian makan siang yang biasanya riuh menjadi sunyi senyap karena semua orang tertidur sambil memegang piring nasi rames.
+
+"Ini bukan kebetulan," gumam Sigit pada dirinya sendiri, sambil menatap grafik distribusi tisu toilet yang rumit di layarnya. Angka-angka itu tampak berputar seperti galaksi mini. "Ada metode dalam kegilaan ini. Atau kegilaan dalam metode ini."
+
+Dia memutuskan untuk menghadapi sumbernya langsung: Madam Zubaidah dari Koperasi Serat Sejahtera. Kantor koperasinya terletak di sebuah ruko sempit yang terjepit di antara toko reparasi jam antik dan warung soto yang asapnya selalu berbau seperti kaus kaki basah. Kantor itu dipenuhi tumpukan kertas bekas, sampel tisu toilet dalam berbagai warna dan tekstur (termasuk satu yang berkilauan dalam gelap), dan poster-poster motivasi aneh seperti "Tidur Adalah Produktivitas Baru" dan "Biarkan Serat Membawamu ke Alam Mimpi".
+
+Madam Zubaidah sendiri adalah seorang wanita paruh baya dengan rambut ditata seperti sarang burung gereja yang baru saja terkena angin puting beliung. Dia mengenakan kacamata berlensa tebal yang membuatnya tampak seperti serangga bijak dari planet lain.
+
+"Ah, Tuan Auditor!" sapanya dengan suara melengking yang anehnya menenangkan. "Ada masalah dengan pasokan serat selulosa kami? Kurang lembut? Terlalu kasar? Atau mungkin... terlalu membangkitkan semangat?" Dia terkekeh, suara tawanya seperti gemerisik kertas tisu yang diremas.
+
+Sigit, berusaha menjaga kewaspadaan di tengah aura kantuk yang memancar dari ruangan itu (dan mungkin dari Madam Zubaidah sendiri), langsung ke pokok persoalan. "Madam Zubaidah, saya menemukan inkonsistensi pada produk Anda. Beberapa gulungan memiliki aroma lavender. Bisakah Anda jelaskan?"
+
+Madam Zubaidah menyesuaikan kacamatanya. "Lavender? Ah, ya. Itu... varian eksperimental kami. Untuk relaksasi. Kami percaya pada kekuatan penyembuhan holistik dari serat alami. Lavender membantu menenangkan jiwa birokrat yang lelah."
+
+"Tapi distribusinya acak," potong Sigit. "Dan tampaknya berkorelasi dengan tingkat kantuk di gedung kami."
+
+Mata Madam Zubaidah berbinar di balik lensanya. "Korelasi tidak sama dengan kausalitas, Tuan Auditor Muda. Mungkin saja jiwa-jiwa yang paling lelah secara alami tertarik pada toilet dengan pasokan lavender kami? Mungkin serat itu sendiri merasakan kebutuhan mereka? Alam semesta bekerja dengan cara yang misterius." Dia kemudian meluncur ke dalam penjelasan panjang lebar tentang teori konspirasinya mengenai "energi tidur laten" yang terperangkap dalam serat selulosa daur ulang, medan bio-elektromagnetik tisu toilet, dan bagaimana siklus bulan purnama mempengaruhi kualitas penyerapan kertas.
+
+Sigit meninggalkan kantor Koperasi Serat Sejahtera dengan kepala lebih pusing dan lebih mengantuk dari sebelumnya. Jawaban Madam Zubaidah lebih membingungkan daripada membantu. Apakah wanita itu benar-benar percaya omong kosongnya, atau dia menyembunyikan sesuatu?
+
+Di sudut lain kota, Profesor Arman Wibisono sedang mempresentasikan temuan awalnya kepada komite pemerintah darurat (yang tiga dari lima anggotanya sudah tertidur). "Setelah observasi mendalam," katanya sambil menahan kuap, "saya menyimpulkan bahwa ini adalah... *zzzz*... Sindrom Kantuk Birokratis Akut. Dipicu oleh kombinasi... *menguap lagi*... pencahayaan neon yang monoton, desain interior yang depresif, dan kemungkinan... kemungkinan adanya spora jamur tak terlihat yang berasal dari... dari sistem ventilasi yang mungkin... perlu dibersihkan..." Dia kemudian tertidur pulas di podium, mimpinya mungkin dipenuhi formulir dan diagram alir.
+
+Sementara itu, Briptu Poltak Simanjuntak, polisi yang ditugaskan berjaga di lobi KPBSPK, dengan tekun mengisi teka-teki silang di koran kemarin. Ketika Sigit mencoba melaporkan kecurigaannya tentang tisu toilet dan Madam Zubaidah, Briptu Poltak hanya mengangguk tanpa mengalihkan pandangan dari kolom TTS-nya. "Tisu ya? Beraroma? Menarik. Tujuh huruf mendatar, 'Sumber Air di Padang Pasir'?" Dia mengetuk-ngetukkan pulpennya ke dagu. "Oase... Bukan. Kurang satu huruf. Mungkin 'WC Umum'?" Dia mencatat keluhan Sigit di margin halaman koran, tepat di sebelah iklan obat kuat. Keamanan negara, tampaknya, bergantung pada penyelesaian teka-teki silang terlebih dahulu.
+
+Dari sudut pandang narator yang maha tahu (atau setidaknya, sok tahu), tampak jelas bahwa ada sesuatu yang sedang terjadi. Pasokan tisu toilet beraroma lavender itu memang tidak acak. Sebuah sistem, yang entah bagaimana dikendalikan dari balik layar, mengatur pengirimannya. Sistem yang kadang-kadang melakukan kesalahan, mengirimkan gulungan penidur ke tempat yang salah, menciptakan kekacauan kantuk lokal yang tidak terduga. Siapa atau apa yang mengendalikan sistem ini? Apakah hanya algoritma aneh di komputer Koperasi Serat Sejahtera, atau ada tangan tak terlihat yang lebih sengaja bermain?
+
+## Pengungkapan di Gudang Gulungan dan Tidur Panjang Sang Auditor
+
+Sigit Pramuja tidak menyerah. Semakin dia memikirkannya, semakin yakin dia bahwa tisu toilet lavender adalah kuncinya. Aroma itu... entah bagaimana memicu kantuk ekstrem. Itu adalah satu-satunya variabel baru yang signifikan di lingkungan KPBSPK. Tapi bagaimana caranya? Dan mengapa?
+
+Didorong oleh campuran putus asa, kafein, dan kemungkinan halusinasi ringan akibat kurang tidur, Sigit memutuskan untuk melakukan tindakan nekat. Malam itu, ketika gedung KPBSPK sunyi senyap (lebih sunyi dari biasanya, karena bahkan petugas keamanan malam pun tertidur di posnya), Sigit menyelinap keluar dan menuju ruko Koperasi Serat Sejahtera.
+
+Dia berhasil membobol kunci pintu belakang (keahlian yang secara mengejutkan dia pelajari dari seminar "Pengamanan Aset Tidak Bergerak" yang pernah diikutinya) dan masuk ke dalam gudang koperasi. Gudang itu adalah labirin rak-rak logam yang menjulang tinggi, dipenuhi ribuan gulungan tisu toilet dalam segala bentuk dan ukuran. Udara terasa pengap, dipenuhi aroma samar kertas, debu, dan... ya, lavender.
+
+Di sudut gudang, tersembunyi di balik tumpukan gulungan tisu berwarna pink neon yang tampaknya tidak laku, Sigit menemukan sebuah ruangan kecil. Di dalamnya ada sebuah mesin yang tampak rumit, dengan selang-selang, tabung-tabung kaca berisi cairan ungu, dan panel kontrol yang berkedip-kedip. Mesin itu terhubung ke ban berjalan yang membawa gulungan-gulungan tisu toilet standar. Saat gulungan lewat di bawah nosel tertentu, semburan kabut ungu halus disemprotkan ke atasnya.
+
+Dan di samping mesin itu, tergeletak sebuah buku catatan bersampul kulit imitasi murahan. Sigit membukanya. Itu adalah jurnal Madam Zubaidah.
+
+Tulisan tangannya rapi namun sedikit miring, seolah ditulis saat sedang menahan kantuk. Isinya adalah campuran catatan bisnis, resep kue (yang anehnya melibatkan serat bambu), dan halaman demi halaman teori konspirasi yang semakin liar. Tapi di bagian akhir, Sigit menemukan apa yang dicarinya.
+
+"Eksperimen Tahap Gamma," tulis Madam Zubaidah. "Penyebaran Aroma Relaksasi Laten (ARL) melalui medium selulosa higienis. Hipotesis: Peningkatan paparan ARL akan menurunkan tingkat stres kolektif dan agresi di lingkungan kerja dengan kepadatan birokrasi tinggi. Metodologi: Distribusi acak terkontrol (menggunakan algoritma cuaca lama saya yang dimodifikasi) ke titik-titik sanitasi strategis di Gedung KPBSPK. Subjek: Pegawai Negeri Sipil yang tidak curiga (dan mungkin kurang dihargai)."
+
+Di halaman berikutnya, ada catatan yang lebih mengkhawatirkan. "Efek samping tak terduga: tingkat kantuk yang signifikan. Jauh melampaui proyeksi awal. Algoritma distribusi tampaknya memiliki 'bug' minor, menyebabkan konsentrasi ARL yang tidak merata. Atau... mungkinkah ini bukan bug? Mungkinkah alam semesta memberitahu saya bahwa tidur massal adalah jawaban sebenarnya? Dunia yang tidur adalah dunia yang damai... perlu penelitian lebih lanjut. Mungkin tingkatkan dosis?"
+
+Sigit menatap mesin penyemprot lavender itu dengan ngeri bercampur rasa... kantuk yang luar biasa. Aroma di ruangan itu sangat pekat. Dia menyadari sekarang. Madam Zubaidah, dalam usahanya yang sesat untuk menciptakan kedamaian dunia melalui tisu toilet, secara tidak sengaja (atau mungkin setengah sengaja?) telah menciptakan senjata tidur massal. 'Tangan tak terlihat' yang mengatur distribusi adalah algoritma cuaca lamanya yang rusak, sebuah hantu digital dari karir peramal cuacanya yang gagal. Dan tisu toilet lavender itu... itu adalah 'senjata'nya. Detail kecil yang dia catat di awal, kini menjadi pusat dari seluruh kekacauan ini.
+
+Dengan sisa-sisa kesadarannya, Sigit mencari tombol darurat di mesin itu. Dia melihat sebuah tombol merah besar bertuliskan "HENTIKAN PENYEBARAN KEDAMAIAN SERAT". Tangannya gemetar saat meraihnya. Udara terasa semakin berat, kelopak matanya seperti ditimpa beban beton. Dia berhasil menekan tombol itu tepat sebelum kesadarannya benar-benar hilang.
+
+Hal terakhir yang dilihat Sigit sebelum terlelap adalah tumpukan formulir audit tisu toilet yang entah bagaimana terbawa masuk ke dalam gudang itu. Dia ambruk di atasnya, kepalanya mendarat dengan lembut di atas kertas-kertas yang merinci jumlah lembar dan tingkat kelembutan. Mimpi Sigit malam itu dipenuhi gulungan tisu toilet raksasa yang menari balet diiringi musik gamelan.
+
+## Normalitas Baru yang Sedikit Mencurigakan
+
+Keesokan paginya, epidemi kantuk di KPBSPK mulai mereda secara misterius. Orang-orang terbangun di meja mereka, di lorong, di lemari arsip, dengan perasaan bingung dan sedikit pegal. Mereka kembali bekerja dengan semangat yang... yah, sama seperti biasanya, yang berarti tidak terlalu bersemangat, tapi setidaknya mereka terjaga.
+
+Profesor Arman Wibisono terbangun di podium ruang rapat, mengumumkan dengan penuh kemenangan bahwa teorinya tentang spora jamur dan ventilasi udara pasti benar, meskipun tidak ada bukti sama sekali. Dia segera menerbitkan makalah di jurnal akademik obscur berjudul "Analisis Fenomenologis Tidur Sinkron dalam Konteks Lingkungan Birokrasi Pascaindustrial", yang kemudian dikutip oleh tiga orang di seluruh dunia, dua di antaranya adalah ibunya dan editor jurnal itu sendiri.
+
+Madam Zubaidah, ketika ditanya oleh beberapa wartawan gigih yang berhasil menemukannya, menyangkal segala keterlibatan. "Lavender? Oh, itu hanya batch yang salah produksi. Kesalahan pabrik. Sungguh disayangkan," katanya dengan senyum polos yang tidak mencapai matanya. Dia segera menghentikan produksi varian lavender dan kembali menjual tisu toilet putih polos standar (meskipun beberapa orang bersumpah kadang-kadang masih mencium aroma samar lavender saat angin bertiup dari arah rukonya).
+
+Sigit Pramuja ditemukan beberapa jam kemudian oleh petugas kebersihan pagi, tertidur lelap di gudang Koperasi Serat Sejahtera, memeluk tumpukan formulir audit seolah-olah itu adalah harta karun paling berharga. Dia terbangun dengan sakit kepala hebat dan ingatan yang kabur tentang mesin aneh dan buku catatan. Ketika dia mencoba menjelaskan penemuannya kepada atasannya, ceritanya terdengar begitu absurd sehingga atasannya hanya menepuk pundaknya dan menyuruhnya mengambil cuti sakit. Laporan audit tisu toiletnya tidak pernah selesai.
+
+Briptu Poltak Simanjuntak akhirnya berhasil menyelesaikan teka-teki silangnya ("Sumber Air di Padang Pasir" ternyata adalah "FATAMORGANA", yang secara teknis bukan sumber air, tapi Briptu Poltak merasa itu cukup dekat). Dia menyimpan koran itu sebagai bukti keberhasilannya. Beberapa hari kemudian, saat membersihkan kacamatanya, dia menemukan selembar tisu kusut di saku seragamnya. Tisu itu memiliki aroma lavender yang samar. Tanpa pikir panjang, dia menggunakannya untuk mengelap lensa. Tiba-tiba, dia merasa sangat, sangat ingin tidur siang. Mungkin di pos jaga saja, sebentar. Tidak ada yang akan tahu, kan?
+
+Kehidupan di KPBSPK kembali ke ritme normalnya yang lamban dan sedikit membosankan. Epidemi kantuk menjadi legenda urban kantor, bahan cerita saat jam istirahat. Tidak ada yang benar-benar tahu apa penyebabnya, atau mengapa itu berhenti. Tapi sejak saat itu, setiap kali seseorang masuk ke toilet dan melihat gulungan tisu toilet baru, mereka akan mengendusnya sedikit dengan hati-hati. Hanya untuk memastikan. Karena kau tidak pernah tahu kapan kedamaian serat akan menyerang lagi.
+
+---
+**Illustration:** "A dimly lit, cluttered warehouse filled floor-to-ceiling with toilet paper rolls of various colors. In the center, a junior office auditor in a slightly rumpled suit (Sigit Pramuja) is fast asleep, slumped over a complex, steampunk-looking machine with tubes filled with purple liquid and a nozzle spraying purple mist onto passing toilet rolls. He is using a thick stack of official-looking audit forms as a pillow. The machine has a large red button labeled 'HENTIKAN PENYEBARAN KEDAMAIAN SERAT'. The overall atmosphere is absurdly bureaucratic yet mysteriously sleepy. Style: slightly surreal, detailed cartoonish realism."

@@ -1,0 +1,108 @@
+# Kronik Kekisruhan Kuliner Blok Cendana
+
+## Bab Satu: Awal Mula yang Lengket dan Sedikit Mencurigakan
+
+Semua bermula, sejauh yang bisa saya rekonstruksi dengan presisi pustakawan katalog purnabakti yang saya miliki, pada hari Selasa. Atau mungkin Rabu. Catatan harian saya sedikit tercoreng saus barbekyu pada entri hari itu, sebuah anomali yang biasanya tidak akan pernah saya tolerir, namun belakangan ini, toleransi saya terhadap anomali telah meregang melebihi batas elastisitas katalog kartu yang paling usang sekalipun. Blok Cendana, tempat tinggal saya yang terhormat—atau setidaknya, dulu terhormat sebelum insiden yang akan saya jabarkan ini—selalu menjadi tempat yang relatif tenang, jika Anda bisa mengabaikan dengung konstan dari unit pendingin udara Pak Haryono di lantai dua yang terdengar seperti paus beluga sedang mencoba menyanyikan lagu keroncong, atau kebiasaan aneh Nyonya Santoso di lantai empat yang menjemur koleksi kaus kaki berpola alpukat miliknya tepat di depan jendela kamar tidur saya.
+
+Nama saya Sudiro Parman, dan selama tiga puluh tujuh tahun, hidup saya didedikasikan untuk memerangi entropi informasi di Perpustakaan Daerah. Kini, di masa pensiun, saya menemukan diri saya memerangi entropi yang jauh lebih visceral, lebih lengket, dan terus terang, lebih berbau bawang putih: kekacauan kuliner yang melanda Blok Cendana.
+
+Pemicu awalnya, menurut analisis retrospektif saya yang cermat (meskipun terhalang oleh beberapa lubang ingatan yang mencurigakan dan noda saus misterius), tampaknya adalah hilangnya Puding Vanila Spesial milik Pak Jatmiko Susilo dari lantai dasar. Pak Jatmiko, seorang pria gempal dengan kumis melintang yang bisa menyaingi gagang sapu dan temperamen yang bisa mendidihkan air tanpa kompor, adalah mantan koki kapal pesiar yang kini menjalankan usaha katering rumahan berskala nano. Puding Vanila Spesialnya bukan sekadar puding; itu adalah magnum opus kulinernya, sebuah simfoni lembut dari telur, susu, vanila asli (bukan esens, beliau sangat menekankan hal ini), dan sejumput rahasia yang katanya hanya diketahui olehnya dan seekor albatros bijak yang pernah ditemuinya di Samudra Hindia.
+
+Pagi itu, Pak Jatmiko meletakkan satu loyang penuh mahakaryanya di ambang jendela dapur untuk mendingin, sebuah praktik yang telah dilakukannya selama bertahun-tahun tanpa insiden. Namun, ketika beliau kembali dari mengambil persediaan pala parut—sebuah proses yang, menurutnya, membutuhkan konsentrasi penuh dan meditasi singkat menghadap ke timur—loyang itu kosong melompong. Yang tersisa hanyalah jejak lengket samar dan aroma vanila yang menggoda namun kini terasa mengejek.
+
+Kecurigaan Pak Jatmiko langsung tertuju ke segala arah, seperti semprotan air dari selang yang lepas kendali. Pertama, dia mencurigai gravitasi, menuduhnya melakukan tindakan diskriminatif terhadap puding buatannya. Kemudian, dia mencurigai Bu Retno Wulandari, Ketua RT kami yang energik namun mudah tersulut, menuduhnya melakukan sabotase karena persaingan tidak sehat dalam kontes "Hidangan Penutup Terfavorit Blok Cendana" tahun lalu (yang dimenangkan Bu Retno dengan Kue Lapis Legit Tujuh Dimensi miliknya, sebuah kemenangan yang masih diperdebatkan sengit di beberapa sudut gelap lorong).
+
+"Pasti dia! Wanita itu iri dengan tekstur lembut puding saya!" raung Pak Jatmiko di koridor, suaranya memantul dari dinding-dinding bercat krem pucat. "Dia tahu dunia belum siap untuk Puding Vanila saya!"
+
+Bu Retno, yang kebetulan sedang menginspeksi kebersihan keset depan pintu apartemen 1B dengan intensitas seorang ahli bedah saraf, tentu saja tidak terima. "Jaga bicaramu, Jatmiko! Kue Lapis Legit saya adalah hasil kerja keras, dedikasi, dan resep warisan leluhur yang melibatkan bisikan pada bulan purnama! Tidak seperti pudingmu yang... yang... terlalu goyang!"
+
+Pertukaran kata-kata tajam ini adalah percikan pertama. Saya, dari jendela apartemen saya di lantai tiga (3C, sektor yang relatif aman, setidaknya pada awalnya), mengamati dengan minat akademis. Saya mulai membuat catatan mental, mencoba menerapkan Sistem Klasifikasi Dewey Decimal pada jenis-jenis argumen yang digunakan. Argumen Bu Retno jelas masuk kategori 153.42 (Pemikiran Kreatif dan Imajinasi), sementara Pak Jatmiko lebih ke 641.86 (Hidangan Penutup dan Permen).
+
+Namun, perhatian saya sedikit teralih oleh pemandangan Gembul, kucing oranye gembrot milik Bu Retno, yang berlari melintasi halaman dengan sesuatu yang berkilauan di mulutnya. Tampak seperti... sendok? Ah, mungkin hanya imajinasi saya. Gembul memang terkenal suka "meminjam" benda-benda kecil. Saya kembali fokus pada pertikaian di bawah.
+
+## Bab Dua: Eskalasi Saus dan Pengumuman yang Membingungkan
+
+Situasi memanas lebih cepat dari panci presto yang ditinggal di atas api besar. Kabar hilangnya puding menyebar seperti gosip murahan di grup WhatsApp ibu-ibu kompleks (yang, ironisnya, memang menjadi salah satu medium penyebarannya). Setiap penghuni tampaknya memiliki teori sendiri, seringkali melibatkan tetangga yang paling tidak mereka sukai. Pak Haryono menuduh Nyonya Santoso menggunakan alpukat busuk sebagai senjata biologis untuk mengganggu konsentrasinya saat mencoba menirukan suara paus beluga. Nyonya Santoso balas menuduh Pak Haryono sengaja mengarahkan dengungan AC-nya untuk merusak pola jemuran kaus kakinya.
+
+Di tengah kebingungan yang meningkat ini, Bu Retno memutuskan untuk mengambil tindakan tegas. Beliau mengaktifkan sistem interkom lorong, sebuah perangkat kuno yang biasanya hanya digunakan untuk pengumuman rapat RT atau peringatan pemadaman listrik bergilir. Namun, ada satu masalah kecil: sistem interkom tersebut terkenal rewel dan seringkali mengeluarkan suara statis yang lebih dominan daripada suara pembicaranya. Ditambah lagi, ada keluhan kronis tentang pipa air yang bocor tepat di atas panel kontrol interkom di lantai tiga, dekat unit saya. Keluhan yang selalu ditanggapi Bu Retno dengan, "Akan segera kami tindak lanjuti setelah dana swadaya terkumpul," yang dalam bahasa birokrasi Blok Cendana berarti "mungkin setelah peradaban baru bangkit dari reruntuhan kita."
+
+Maka, ketika suara Bu Retno akhirnya menggelegar—atau lebih tepatnya, berderak dan mendesis—melalui pengeras suara di setiap lantai, pesannya menjadi sedikit... terdistorsi.
+
+"Perhatian... *kssshhhk*... warga Blok Cendana... *brrrzzzt*... terjadi insiden... *ngiiiik*... puding... vanilla... sangat penting... *ksssh*... semua warga diharap... *zzzzttt*... waspada terhadap... lemparan... *krrrk*... tak terduga... segera amankan... *bzzzzzz*... properti masing-masing... terutama... *kssshhhk*... saus tomat... ulangi... waspada lemparan... *ngokkk*... saus tomat!"
+
+Pesan yang seharusnya menenangkan itu justru memicu kepanikan massal. Kata "lemparan tak terduga" dan "saus tomat" (yang mungkin aslinya adalah "sesuatu yang manis" atau entah apa) ditafsirkan sebagai deklarasi perang terbuka. Dalam beberapa menit, koridor lantai dua menjadi zona pertempuran pertama. Tepung terigu beterbangan seperti badai salju mini, diikuti oleh rentetan tembakan kacang polong kalengan dari arah apartemen Pak Haryono. Seseorang membalas dengan semprotan kecap manis dari botol yang dimodifikasi.
+
+Saya mengintip dari lubang pintu saya, merasa seperti seorang naturalis yang mengamati ritual kawin spesies yang sangat agresif dan tidak higienis. Saya mencatat jenis-jenis "amunisi" yang digunakan:
+*   Tepung Terigu (Serbaguna, Kelas C): Efektif untuk pengaburan visual dan membuat lawan terbatuk.
+*   Kacang Polong (Kalengan, Ukuran Medium): Proyektil balistik jarak pendek, akurasi rendah.
+*   Kecap Manis (Botol Semprot): Senjata cair lengket, efek psikologis tinggi.
+*   Saus Sambal (Sachet): Granat mini, menyebabkan iritasi mata ringan dan keinginan kuat untuk memesan mi instan.
+
+Sementara itu, Lintang Ayu Prameswari, mahasiswi seni rupa eksentrik dari lantai lima, tampaknya melihat kekacauan ini sebagai peluang artistik. Dia turun ke lantai dua dengan membawa seember besar selai kacang dan mulai melukis mural abstrak raksasa di dinding koridor yang sebelumnya bersih. Lukisannya menampilkan pusaran warna cokelat dan krem yang agresif, dengan beberapa gumpalan kacang utuh yang tertanam sebagai aksen tekstural. Beberapa penghuni yang terjebak dalam baku tembak tepung mengira itu adalah bagian dari serangan, menambah kebingungan.
+
+"Ini bukan serangan! Ini ekspresi jiwa yang terfragmentasi dalam masyarakat konsumeris pasca-industri!" teriak Lintang, sambil mengoleskan selai kacang dengan kuas palet selebar penggaris. Tak ada yang mendengarkan. Sebutir telur melayang nyaris mengenai kepalanya, hanya untuk pecah di atas mural selai kacangnya, menciptakan efek visual baru yang mungkin akan dia klaim sebagai "intervensi tak terduga yang memperkaya narasi karya."
+
+Saya memutuskan untuk mundur ke benteng pertahanan apartemen saya. Situasi ini jelas telah melampaui kapasitas pemahaman Dewey Decimal saya. Saya perlu menyusun strategi. Mungkin sistem Klasifikasi Library of Congress lebih cocok untuk jenis kekacauan ini? Kategori TX (Home Economics) tampaknya relevan, tetapi ada juga elemen dari U (Military Science) dan N (Fine Arts). Ini membingungkan.
+
+## Bab Tiga: Benteng Panci dan Tangen tentang Sendok
+
+Hari-hari berikutnya, Blok Cendana berubah menjadi zona demiliterisasi kuliner. Aliansi terbentuk dan pecah secepat mayones di bawah sinar matahari. Lantai ganjil (1, 3, 5) membentuk "Aliansi Manisan", bersenjatakan selai, madu, dan sisa-sisa puding yang berhasil diselamatkan. Lantai genap (2, 4, 6 – Pak Jatmiko di lantai dasar menyatakan netralitas bersenjata) membentuk "Poros Gurih", mengandalkan saus, bumbu instan, dan stok mi kering yang melimpah.
+
+Saya, Sudiro Parman, mencoba mempertahankan netralitas akademis saya di lantai tiga. Namun, posisi strategis apartemen saya (tepat di tengah) membuatnya menjadi target potensial dari kedua belah pihak. Saya terpaksa mendirikan barikade darurat di depan pintu menggunakan tumpukan ensiklopedia tua (yang ternyata sangat efektif menyerap proyektil cair) dan beberapa panci besar warisan almarhumah istri saya. Benteng Panci, begitu saya menamakannya dalam catatan saya.
+
+Bu Retno, dalam upaya putus asa untuk mengendalikan situasi, membentuk "Pasukan Keamanan Sukarela Blok Cendana" (PKSBC), yang sebagian besar terdiri dari bapak-bapak pensiunan yang lebih tertarik membahas pertandingan catur daripada menghentikan perang makanan. Seragam mereka adalah rompi oranye bekas petugas parkir dan helm sepeda anak-anak. Senjata standar mereka adalah peluit dan tatapan penuh kebingungan. Efektivitas mereka mendekati nol absolut, bahkan mungkin negatif, karena kehadiran mereka seringkali memicu eskalasi baru hanya karena ada yang tidak sengaja meniup peluit terlalu keras saat mencoba membersihkan remah biskuit darinya.
+
+Di tengah kekacauan ini, saya mulai memperhatikan pola-pola aneh. Gembul si kucing oranye tampak semakin berani, mondar-mandir di medan pertempuran seolah-olah memiliki kekebalan diplomatik. Dia terlihat beberapa kali membawa benda-benda kecil di mulutnya – bukan hanya sendok, tapi juga tutup botol, kunci yang tampak familiar, bahkan sekali waktu, sebuah sosis koktail utuh yang kemungkinan besar "dibebaskan" dari dapur salah satu kombatan. Saya mencatat ini di bawah sub-bagian "Anomali Felin", tetapi belum melihat relevansinya. Perhatian saya lebih terfokus pada upaya mengklasifikasikan berbagai jenis noda makanan yang kini menghiasi langit-langit koridor lantai tiga. Ada noda saus tomat yang menyerupai peta Australia, percikan kari ayam yang samar-samar berbentuk wajah Winston Churchill, dan jejak misterius berwarna ungu yang saya duga berasal dari jus buah naga.
+
+Oh, tentang sendok. Ini mungkin hanya sebuah *tangent* (penyimpangan topik singkat yang relevan secara humor, begitu istilah teknisnya dalam ilmu naratologi, meskipun saya berjanji tidak akan menggunakan istilah teknis), tetapi ada sejarah menarik tentang sendok di keluarga saya. Kakek buyut saya konon adalah seorang kolektor sendok sup dari era Dinasti Ming. Dia percaya bahwa setiap sendok memiliki jiwa dan menyimpan kenangan dari makanan terakhir yang disentuhnya. Koleksinya hilang secara misterius selama periode yang disebut keluarga kami sebagai "Insiden Kecap Asin Besar tahun 1928", sebuah peristiwa yang detailnya selalu diceritakan dengan nada berbisik dan saling bertentangan. Apakah ini relevan dengan situasi saat ini? Kemungkinan besar tidak. Tapi Gembul yang membawa sendok itu... entahlah. Otak saya yang terlatih untuk mencari koneksi terkadang melihat pola di tempat yang hanya ada kekacauan acak. Atau mungkin memang ada pola?
+
+Sementara itu, Pak Jatmiko, yang masih berduka atas pudingnya, memutuskan untuk mengubah kesedihannya menjadi inovasi persenjataan kuliner. Dari dapurnya terdengar suara blender berkecepatan tinggi, dentuman oven, dan sesekali teriakan "Eureka!" yang diikuti bau hangus. Rumor beredar bahwa dia sedang mengembangkan "Meriam Lasagna", sebuah senjata yang mampu menembakkan lapisan pasta, saus daging, dan keju leleh dengan kecepatan supersonik. Atau mungkin "Bom Nitrogen Cair Es Krim Durian". Sulit untuk memastikannya, karena dapurnya kini dijaga ketat oleh barikade karung tepung dan papan bertuliskan "Zona Pengembangan Kuliner Rahasia - Pelanggar Akan Dijadikan Bahan Percobaan."
+
+## Bab Empat: Klimaks Lengket di Lobi Utama
+
+Perang makanan mencapai puncaknya pada hari Jumat sore. Pemicunya, sejauh yang bisa saya kumpulkan dari berbagai laporan saksi mata yang saling bertentangan (efek Rashomon dalam skala mikro-komunitas apartemen), adalah tuduhan bahwa seseorang dari Aliansi Manisan telah menyabotase pasokan garam Poros Gurih dengan gula halus. Ini dianggap sebagai pelanggaran berat terhadap "Konvensi Jenewa Kuliner Tak Tertulis Blok Cendana" (sebuah dokumen yang tidak pernah ada tapi sering dikutip).
+
+Pertempuran terakhir terjadi di lobi utama, sebuah ruang yang biasanya tenang dengan beberapa pot tanaman plastik dan sofa kulit imitasi yang sedikit robek. Kini, tempat itu berubah menjadi medan pembantaian gastronomi.
+
+Saya menyaksikan dari balkon lantai tiga, merasa seperti sejarawan militer yang mengamati Pertempuran Waterloo, hanya saja kali ini melibatkan lebih banyak saus bolognese. Poros Gurih melancarkan serangan pembuka menggunakan ketapel raksasa yang dibuat dari tiang pel dan karet ban dalam, melontarkan kentang rebus utuh ke arah barikade Aliansi Manisan yang terbuat dari tumpukan kotak sereal.
+
+Aliansi Manisan membalas dengan semprotan sirup maple dari alat penyiram tanaman yang dimodifikasi dan lemparan donat berlapis gula yang lengket. Lintang Ayu Prameswari berada di tengah-tengah, tidak lagi melukis, tetapi menari-nari dengan anggun sambil menghindari proyektil, sesekali menangkap sepotong kue tart buah dan memakannya dengan ekspresi pencerahan artistik. Dia menyebutnya "Partisipasi Performatif dalam Diskursus Kekacauan Temporer." Yang lain menyebutnya "gila."
+
+Pak Haryono muncul dengan senjata pamungkasnya: selang pemadam kebakaran mini yang dihubungkan ke galon air soda raksasa, menyemprotkan gelembung karbonasi ke segala arah. Nyonya Santoso, dari posisi yang aman di balik pilar, melemparkan alpukat matang dengan presisi mematikan. PKSBC pimpinan Bu Retno mencoba menengahi, meniup peluit mereka dengan putus asa, tetapi suara mereka tenggelam oleh hiruk-pikuk lemparan spageti dan ledakan kecil dari botol acar yang dijadikan granat improvisasi.
+
+Dan kemudian, di puncak kekacauan, Pak Jatmiko muncul dari lift barang, mendorong troli besar yang ditutupi kain. Dengan sorot mata fanatik, dia menyibakkan kain itu, memperlihatkan… bukan Meriam Lasagna, bukan Bom Nitrogen Cair Es Krim Durian, melainkan sebuah replika Menara Eiffel setinggi satu meter yang seluruhnya terbuat dari kroket kentang.
+
+"Lihatlah!" raungnya. "Keindahan! Keteraturan! Struktur! Inilah jawaban atas kekacauan ini! Mari kita semua bersatu dalam apresiasi terhadap seni kroket!"
+
+Hening sejenak. Semua mata tertuju pada menara kroket yang mengkilap karena minyak. Kemudian, sebutir tomat ceri nyasar, yang kemungkinan ditembakkan dari arah lantai dua, menghantam puncak menara, meruntuhkannya dalam hujan remah kentang goreng.
+
+Itu adalah titik puncaknya. Seolah-olah runtuhnya Menara Kroket menyadarkan semua orang akan absurditas situasi. Pertempuran melambat, lalu berhenti. Para kombatan berdiri terpaku di tengah genangan saus dan serpihan makanan, terengah-engah, saling pandang dengan tatapan kosong penuh kebingungan. Kelelahan kolektif yang lengket menyelimuti lobi.
+
+## Bab Lima: Penyelesaian oleh Kucing dan Kebenaran yang Agak Mengecewakan
+
+Saat itulah Gembul si kucing oranye beraksi. Dengan keanggunan seekor ninja berbulu, dia melompat ke atas meja resepsionis yang kini tertutup lapisan tipis selai stroberi. Di mulutnya, tergenggam bukan sendok, bukan tutup botol, melainkan sebuah kunci kecil yang berkilauan. Kunci yang sangat mirip dengan kunci panel kontrol sistem interkom di lantai tiga.
+
+Dia meletakkan kunci itu dengan hati-hati di depan Bu Retno, yang menatapnya dengan mulut ternganga. Kemudian, dengan santai, Gembul mulai menjilati cakarnya, seolah baru saja menyelesaikan tugas paling penting di alam semesta.
+
+Semua mata kini tertuju pada kunci dan panel interkom di lantai tiga yang terkenal suka bocor itu. Pak Jatmiko, yang masih terpaku pada reruntuhan menara kroketnya, tiba-tiba tersadar.
+
+"Tunggu sebentar," katanya pelan. "Panel interkom itu... bukankah pipanya bocor tepat di atasnya?"
+
+Bu Retno mengangguk pelan, wajahnya pucat pasi.
+
+Seorang teknisi (yang dipanggil dengan susah payah setelah PKSBC berhasil membersihkan jalan melalui barikade makanan) kemudian mengkonfirmasi kecurigaan yang mulai terbentuk. Kebocoran pipa kronis di lantai tiga akhirnya menyebabkan korsleting parah pada sistem interkom tepat pada pagi hari Selasa (atau Rabu?) itu. Korsleting itu tidak hanya mendistorsi pengumuman Bu Retno menjadi ajakan perang saus tomat, tetapi juga, entah bagaimana, memicu serangkaian fluktuasi listrik aneh di seluruh gedung.
+
+Salah satu fluktuasi ini, menurut sang teknisi yang tampak sama bingungnya dengan kami semua, secara tidak sengaja mengaktifkan fitur "penghangat otomatis" pada oven mini di dapur Pak Jatmiko. Fitur yang bahkan Pak Jatmiko sendiri tidak tahu ada. Penghangat otomatis itu, yang aktif hanya beberapa menit, cukup untuk membuat Puding Vanila Spesial yang sedang mendingin di ambang jendela menjadi terlalu panas, meleleh, dan mengalir keluar dari loyang, meninggalkan jejak lengket dan aroma vanila yang mengecoh.
+
+Jadi, tidak ada pencurian. Tidak ada sabotase. Hanya kombinasi absurd dari pipa bocor, interkom rewel, fitur oven tersembunyi, dan seekor kucing kleptomania yang kebetulan mencuri kunci panel kontrol pada saat yang paling tidak tepat (atau paling tepat, tergantung sudut pandang).
+
+Kebenaran itu begitu... biasa. Begitu... mengecewakan. Setelah berhari-hari terlibat dalam perang kuliner epik, ternyata penyebabnya adalah masalah perawatan gedung yang terabaikan dan sedikit ketidakberuntungan teknologi.
+
+Bu Retno, merasa sangat malu, mengumumkan gencatan senjata permanen dan program "Kerja Bakti Pembersihan Besar-besaran Blok Cendana". Pak Jatmiko, meskipun lega pudingnya tidak dicuri, tampak sedikit murung karena tidak ada konspirasi besar di baliknya. Lintang Ayu Prameswari menyatakan bahwa keseluruhan insiden adalah "metafora kuat tentang rapuhnya struktur sosial dalam menghadapi disrupsi infrastruktur yang tak terduga," dan mengusulkan agar mural selai kacangnya (yang kini dihiasi telur pecah dan percikan saus) dijadikan monumen permanen. Usulannya, secara mengejutkan, diterima dengan suara bulat oleh penghuni yang terlalu lelah untuk berdebat.
+
+Saya sendiri, Sudiro Parman, kembali ke apartemen saya, ke Benteng Panci saya. Saya mencatat kesimpulan akhir dalam buku catatan saya, meskipun dengan sedikit rasa tidak puas. Rasanya terlalu sederhana. Mungkin masih ada lapisan konspirasi yang belum terungkap? Mungkin Gembul bukan sekadar kucing, tapi agen rahasia dari sindikat pencinta puding internasional? Atau mungkin fluktuasi listrik itu adalah sinyal dari peradaban luar angkasa yang mencoba berkomunikasi melalui resep hidangan penutup?
+
+Saya menatap noda saus tomat berbentuk Australia di langit-langit koridor. Mungkin saya perlu sistem klasifikasi baru. Sistem yang bisa mengakomodasi kemungkinan pipa bocor sebagai pemicu perang antar-lantai, dan kucing sebagai pembawa kunci perdamaian. Dunia ini, tampaknya, jauh lebih lengket dan membingungkan daripada yang pernah saya bayangkan di balik rak-rak buku perpustakaan yang teratur. Dan terus terang, meskipun kacau, mungkin sedikit lebih menarik.
+
+---
+**Illustration:** "An extremely chaotic apartment lobby scene. Food is splattered everywhere: sauce drips from the ceiling, spaghetti hangs from light fixtures, puddles of soup cover the floor. In the center, a one-meter tall replica of the Eiffel Tower made entirely of potato croquettes is dramatically collapsing after being hit by a cherry tomato. Residents in makeshift armor (pot helmets, colander shields) look on in stunned silence or exhaustion amidst the food debris. An eccentric woman in paint-splattered clothes is gleefully dancing through the mess. A fat orange cat sits calmly on the reception desk, proudly holding a small, shiny key in its mouth. The style should be absurd, slightly cartoonish, capturing the ridiculous aftermath of a massive food fight."

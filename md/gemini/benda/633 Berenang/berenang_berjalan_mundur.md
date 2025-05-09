@@ -1,0 +1,70 @@
+# Manuver Akuatik Posterior
+
+Agam Suwandi, seorang pria yang mendedikasikan waktu luangnya untuk kegiatan-kegiatan yang oleh banyak orang dianggap sebagai gejala awal kepikunan dini—seperti merajut syal untuk gagang pintu dan menyusun katalog komprehensif pola jamur di langit-langit kamar mandinya—memutuskan bahwa hidupnya membutuhkan sedikit percikan, atau lebih tepatnya, ceburan. Pilihannya jatuh pada Kolam Renang Retrogresif "Puter Balik", sebuah nama yang terdengar seperti hasil dari komite penamaan yang sangat lelah atau sangat mabuk. Brosurnya, yang dicetak pada kertas yang terasa anehnya terbalik, menjanjikan "sebuah pengalaman akuatik yang akan memutarbalikkan ekspektasi Anda, secara harfiah dan metaforis, meskipun kami tidak yakin tentang yang metaforis." Agam, yang ekspektasinya biasanya berkisar pada apakah teh paginya cukup panas, merasa ini cukup menarik.
+
+## Kedatangan yang Memutar
+
+Setibanya di lokasi, yang terjepit di antara toko reparasi mesin tik kuno dan pabrik biskuit yang hanya memproduksi rasa "kemarin sore", Agam langsung disambut oleh aura keanehan yang kental, lebih kental dari sup buntut yang dibiarkan semalaman di suhu ruangan. Di gerbang depan, sebuah plang logam berkarat dengan huruf-huruf yang tampak dipahat oleh seseorang yang memegang pahatnya terbalik, mengumumkan Aturan Emas nomor satu: "PERHATIAN! DI SELURUH AREA KOLAM RENANG DAN FASILITAS PENDUKUNGNYA, TERMASUK TOILET DAN KANTIN (TERUTAMA KANTIN!), SEMUA BENTUK PERGERAKAN WAJIB DILAKUKAN DENGAN ARAH MUNDUR. MAJU ADALAH KEMUNDURAN. MUNDUR ADALAH KEMAJUAN. NIKMATI KETIDAKNYAMANANNYA!"
+
+Agam, awalnya, menganggap ini sebagai bagian dari "humor" kolam renang tersebut, mungkin semacam lelucon internal yang hanya dipahami oleh para perenang reguler yang sudah kehilangan sebagian besar sel otaknya akibat klorin. Namun, pengamatan sekilas membuyarkan asumsi tersebut. Petugas tiket, seorang wanita dengan rambut dikepang ke belakang begitu kencang hingga alisnya nyaris bertemu di tengkuknya, menyerahkan tiket sambil melangkah mundur dengan presisi seorang penari balet yang sedang mengalami krisis arah. Pengunjung lain meliuk-liuk mundur di lobi, sesekali bertabrakan dengan lembut sambil mengucapkan "permisi" ke arah yang salah. Bahkan pot tanaman di sudut tampak sedikit condong ke belakang, seolah-olah mencoba mematuhi aturan.
+
+"Ini... serius?" gumam Agam pada dirinya sendiri, atau mungkin pada rak brosur di dekatnya yang dipenuhi pamflet tentang manfaat berjalan mundur untuk kesehatan sendi panggul dan hubungan interpersonal.
+
+## Pertemuan dengan Otoritas Retrogresif
+
+Dengan keanggunan seekor kepiting yang baru belajar berjalan, Agam memulai manuver mundurnya menuju ruang ganti pria. Perjalanan singkat itu terasa seperti melintasi medan ranjau yang dipenuhi oleh orang-orang yang juga bergerak tak menentu ke arah yang sama—belakang. Nyaris saja ia menabrak pilar dekoratif (yang anehnya berbentuk seperti jam pasir raksasa yang pasirnya mengalir ke atas) ketika sebuah suara bariton yang tegas, datang dari arah yang berlawanan dengan arah hadap sumber suara, menyentaknya.
+
+"Hati-hati langkahnya, Tuan! Keseimbangan adalah kunci, terutama ketika Anda mencoba melihat ke mana Anda *tidak* pergi!"
+
+Agam berbalik (atau lebih tepatnya, memutar tubuhnya sambil tetap mencoba melangkah mundur, menghasilkan gerakan yang mirip orang mencoba menggaruk punggung dengan siku) dan mendapati dirinya berhadapan (atau berpunggungan?) dengan seorang pria tegap berkumis lebat yang ujungnya melengkung gagah ke atas, seolah menentang gravitasi. Namun, yang paling menarik perhatian adalah apa yang bertengger di kepalanya: sebuah topi renang berwarna biru langit, berbentuk replika miniatur kincir angin Belanda yang salah satu baling-balingnya sedikit penyok dan tampak berputar pelan melawan angin sepoi-sepoi dari pendingin ruangan.
+
+"Saya Pak Bilbo Bilbul," pria itu memperkenalkan diri, matanya menatap lurus ke depan sementara tubuhnya menghadap Agam. "Pengawas Kepatuhan Arah Gerak dan Penjaga Moralitas Kinetik Kolam Renang Retrogresif 'Puter Balik'. Anda terlihat baru. Atau mungkin Anda baru saja dari masa depan dan lupa cara bergerak ke masa lalu?"
+
+"Eh, tidak," jawab Agam, merasa otaknya mulai berjalan mundur juga. "Saya Agam Suwandi. Ini pertama kali saya ke sini. Aturan... mundurnya ini... agak... tidak biasa?"
+
+Pak Bilbo tertawa, suara yang terdengar seperti kerikil digiling mundur. "Tidak biasa? Tentu saja tidak biasa! Kehidupan terlalu sering mendorong kita maju, Tuan Suwandi. Terlalu fokus pada apa yang akan datang. Di sini, kami menghargai refleksi, kontemplasi, dan seni menabrak orang lain secara tidak sengaja dari belakang. Ini filosofis!"
+
+Agam (sebagai narator, yang kini mulai meragukan kewarasannya sendiri): *Filosofis? Saya lebih curiga ini ada hubungannya dengan diskon besar-besaran dari pemasok tanda 'Awas Licin' yang hanya bisa mencetak terbalik. Dan topi kincir angin itu... apakah ia ditenagai oleh kebingungan pengunjung? Baling-balingnya berputar sedikit lebih cepat ketika saya mengajukan pertanyaan tadi. Aneh.*
+
+## Perjuangan di Air Terbalik
+
+Setelah pergulatan singkat dengan loker yang kuncinya harus diputar berlawanan arah jarum jam untuk mengunci dan searah untuk membuka, Agam akhirnya berhasil mencapai tepi kolam. Pemandangan yang tersaji membuatnya berhenti sejenak (berhenti mundur, maksudnya). Kolam itu sendiri tampak normal—air biru berkilauan, garis-garis lintasan di dasar—tetapi para perenangnya adalah sebuah studi dalam absurditas akuatik.
+
+Mereka tidak berenang gaya punggung. Tidak. Mereka benar-benar berusaha keras untuk bergerak *mundur* di dalam air. Ada yang mengayuh-ayuhkan tangan ke depan dengan panik, seolah mencoba mendorong air menjauh dari tujuan mereka. Ada yang melakukan gerakan kaki gaya dada, tetapi terbalik, menghasilkan dorongan minimal dan banyak cipratan ke arah yang salah. Hasilnya adalah pemandangan yang mirip sekelompok orang yang sedang mencoba melarikan diri dari sesuatu yang tak terlihat di depan mereka, tetapi hanya berhasil berputar-putar atau tenggelam perlahan dengan gaya.
+
+"Ah, pemula!" Sebuah suara melengking memecah keheningan canggung Agam. Seorang wanita paruh baya dengan kacamata renang berbingkai emas sebesar tutup stoples acar muncul di sampingnya, tentu saja dengan gerakan mundur yang anggun namun sedikit terhuyung. "Saya Nyonya Serundeng. Pakar tidak resmi teknik renang retrogresif di kolam ini. Mau tips?"
+
+Sebelum Agam bisa menolak (atau menerima, ia tidak yakin mana yang lebih buruk), Nyonya Serundeng sudah meluncurkan ceramahnya. "Kuncinya adalah melupakan semua yang Anda tahu tentang fisika dasar dan hidrodinamika. Bayangkan Anda adalah salmon yang mencoba berenang melawan arus waktu itu sendiri! Atau lebih mudahnya, bayangkan dompet Anda tertinggal di ujung kolam sana dan Anda harus mengambilnya tanpa terlihat oleh petugas pajak."
+
+Agam mencoba menerapkan nasihat yang membingungkan itu. Ia masuk ke air (mundur, menjatuhkan diri dengan kikuk) dan mencoba meniru gerakan aneh di sekitarnya. Hasilnya? Ia menelan jumlah air klorin yang mungkin cukup untuk mendisinfeksi seekor gajah kecil, berputar tak terkendali seperti baling-baling helikopter yang rusak, dan nyaris menabrak seorang pria tua yang sedang khusyuk melakukan gerakan mengambang terbalik sambil bersenandung lagu pop tahun 70-an secara mundur.
+
+Upaya menyedihkannya ini rupanya menarik perhatian Pak Bilbo. Dari seberang kolam, Agam bisa melihat topi kincir angin di kepala pengawas itu mulai berputar dengan kecepatan yang mengkhawatirkan, seolah mendeteksi adanya anomali dalam matriks kemunduran.
+
+## Misteri Kincir Angin dan Sabotase Tak Terduga
+
+Agam (masih sebagai narator, yang kini yakin bahwa klorin mulai mempengaruhi kemampuan kognitifnya): *Saya mulai melihat polanya. Setiap kali ada yang secara refleks bergerak maju—bahkan hanya menggeser kaki seperempat inci ke depan—kincir angin Pak Bilbo akan berakselerasi. Kadang disertai kedipan lampu merah kecil di puncaknya yang sebelumnya tidak saya perhatikan. Dan tak lama kemudian, orang itu pasti akan terpeleset di ubin yang tampak kering, atau tersandung tali pembatas lintasan yang entah kenapa jadi kendur, atau tiba-tiba diserang oleh keinginan kuat untuk memeriksa ulang apakah keran di rumah sudah dimatikan. Awalnya saya pikir itu kebetulan. Tapi sekarang... rasanya topi itu bukan sekadar hiasan kepala eksentrik. Rasanya seperti... alat penegak hukum fisika lokal yang sangat spesifik.*
+
+Fokus Agam pada topi Pak Bilbo membuatnya lengah. Saat mencoba manuver "kayuhan lumba-lumba inversi" (istilah ciptaan Nyonya Serundeng di tempat), kakinya secara tidak sengaja menendang dasar tangga stainless steel yang digunakan untuk naik dari kolam. Tangga itu, yang tampaknya hanya disangkutkan dengan optimisme dan sedikit selotip, berderak protes sebelum terlepas dari pegangannya dan meluncur dengan anggun ke dasar kolam yang lebih dalam, menimbulkan bunyi 'bluk' yang basah dan final.
+
+"PELANGGARAN PROTOKOL PROPERTI SECARA PROGRESIF!" raung Pak Bilbo dari seberang kolam, suaranya menggema aneh karena ia berteriak sambil tetap menghadap ke arah yang salah. "Dilarang keras merusak fasilitas dengan gerakan maju yang implisit!" Topi kincir anginnya kini berputar begitu cepat hingga menghasilkan suara dengungan rendah.
+
+## Pengungkapan yang Memutar Otak
+
+Insiden tangga memicu reaksi berantai kekacauan mundur. Orang-orang mulai panik (tentu saja, panik mundur, yang membuat mereka saling bertabrakan dengan lebih efisien). Nyonya Serundeng, dalam upayanya menghindar dari seorang remaja yang melakukan gaya kupu-kupu terbalik dengan jangkauan yang membahayakan, tersandung ke belakang dan menabrak dinding di dekat area pancuran bilas.
+
+Benturan itu seharusnya hanya menghasilkan memar dan permintaan maaf yang diarahkan ke udara kosong. Namun, panel dinding yang ditabraknya sedikit bergeser, memperlihatkan layar sentuh kecil yang sebelumnya tersembunyi, yang kini menyala dengan tulisan hijau berpendar: "SISTEM STABILISASI KONTINUUM LOKAL V.2.7b - STATUS: AKTIF. MODE OPERASIONAL: REGRESI TEMPORAL PARSIAL (SUB-HARIAN). INPUT ENERGI KINETIK INVERSI: OPTIMAL."
+
+Pak Bilbo, untuk sesaat melupakan aturan emasnya, berputar menghadap panel dengan ekspresi ngeri. "TIDAK! JANGAN SENTUH APA PUN!" teriaknya, kali ini ke arah yang benar, yang justru terasa lebih aneh.
+
+Dalam sekejap, tabir absurditas tersingkap. Kolam Renang Retrogresif "Puter Balik" bukanlah sekadar tempat rekreasi aneh dengan aturan gila. Ini adalah fasad untuk sebuah eksperimen fisika pinggiran yang sangat ambisius dan mungkin sangat ilegal: upaya untuk menciptakan zona waktu mikro yang berjalan mundur, didukung oleh energi kolektif dari orang-orang yang dipaksa bergerak mundur secara massal. Aturan itu bukan filosofi, tapi persyaratan teknis murni. Dan topi kincir angin Pak Bilbo? Itu bukan alat penyiksa halus, melainkan monitor fluktuasi temporal portabel, bertugas memastikan "regresi" tetap dalam batas aman (dan mungkin juga berfungsi sebagai antena darurat jika terjadi paradoks). Nyonya Serundeng, dengan pengetahuannya yang mencurigakan, ternyata bukanlah pengunjung biasa, melainkan Dr. Serundina Puspita, fisikawan teoretis yang menyamar untuk mengawasi proyek rahasianya dari dalam.
+
+## Epilog Mundur
+
+Sayangnya, tabrakan Nyonya Serundeng dengan panel kontrol telah mengganggu kalibrasi sistem yang rapuh. Layar berkedip-kedip liar, menampilkan pesan error dalam bahasa yang tampak seperti campuran antara Hungaria dan resep kue yang salah. Tulisan "REGRESI TEMPORAL PARSIAL" berubah menjadi "REGRESI TEMPORAL TIDAK TERKENDALI - SIAPKAN PARADOKS ANDA."
+
+Jam dinding besar di atas pintu keluar mulai berputar mundur dengan kecepatan gila. Agam tiba-tiba merasakan sensasi aneh; celana renangnya yang tadi terasa pas kini sedikit longgar di pinggang, mengingatkannya pada masa remajanya yang canggung. Di sekelilingnya, beberapa perenang tampak sedikit lebih muda, sementara yang lain mengeluh sakit gigi bungsu yang sudah dicabut bertahun-tahun lalu. Pak Bilbo panik, berusaha menekan tombol-tombol di panel sambil meneriakkan instruksi teknis yang rumit... secara mundur, yang hanya menambah kebingungan. Dr. Serundeng/Nyonya Serundeng mengeluarkan perangkat aneh dari tas renangnya yang tampak seperti pengering rambut yang dimodifikasi dengan garpu tala.
+
+Agam (sebagai narator, menutup cerita dengan kebingungan yang sama seperti saat memulainya): *Saya tidak ingat persis bagaimana saya keluar dari sana. Ada kilatan cahaya, suara dengungan keras yang terdengar seperti lebah raksasa mencoba menyanyikan lagu kebangsaan secara terbalik, dan sensasi ditarik mundur bukan hanya secara spasial, tapi temporal. Tahu-tahu, saya sudah berdiri di trotoar di luar kolam renang, basah kuyup, memegang brosur yang sama yang saya pegang satu jam (atau mungkin minus satu jam?) yang lalu. Rasanya sedikit lebih segar, sedikit lebih bingung, dan memiliki keinginan aneh untuk berjalan pulang sambil menghadap ke belakang. Satu-satunya bukti bahwa semua itu terjadi adalah aroma klorin yang samar-samar menempel dan fakta bahwa saya sekarang sangat yakin bahwa merajut syal untuk gagang pintu adalah puncak dari kehidupan yang stabil dan dapat diprediksi. Mungkin besok saya akan kembali ke proyek katalog jamur saya. Setidaknya jamur tidak pernah meminta saya untuk menentang hukum fisika dasar hanya untuk berendam.*
+
+---
+**Illustration:** "A bizarre swimming pool scene. In the center, a confused man (Agam Suwandi) flails awkwardly, trying to swim backwards, splashing wildly. On the pool deck, a stern man (Pak Bilbo Bilbul) with a large mustache wears a ridiculous swimming cap shaped like a miniature, slightly dented Dutch windmill whose tiny blades are spinning furiously. Nearby, a middle-aged woman (Nyonya Serundeng) wearing oversized goggles gestures instructions while stumbling backwards, almost falling. In the background, other swimmers attempt equally absurd backwards swimming techniques. The overall atmosphere is chaotic, brightly lit, and hilariously nonsensical, cartoonish style."

@@ -1,0 +1,82 @@
+# Tawar Menawar Dengan Termometer Rusak
+
+Kelurahan Keringat Jaya sedang tidak dalam kondisi prima. Sebenarnya, Kelurahan Keringat Jaya jarang sekali berada dalam kondisi prima, sebuah fakta yang diterima penduduknya dengan tingkat kepasrahan yang biasanya hanya ditemukan pada spons laut yang telah menyerah pada takdirnya sebagai alat pembersih. Namun, kali ini, situasinya agak berbeda. Kali ini, bukan hanya soal got mampet yang secara berkala memuntahkan aroma misterius campuran kaus kaki basah dan ambisi yang gagal, atau kucing-kucing liar yang mengembangkan dialek lokal yang membingungkan. Kali ini, masalahnya adalah panas.
+
+Bukan sekadar panas "ayo pakai kaus tanpa lengan". Ini adalah jenis panas yang membuat aspal jalanan terlihat seperti adonan kue cokelat yang lupa dimasukkan ke oven, jenis panas yang membuat bayangan sendiri terasa seperti beban tambahan yang tidak perlu, jenis panas yang bahkan kecoak pun berpikir dua kali sebelum keluar dari persembunyiannya yang sejuk dan lembap di bawah lemari dapur. Termometer di kantor kelurahan, sebuah artefak peninggalan zaman kolonial yang terkenal karena ketidakakuratannya yang legendaris, dilaporkan telah menyerah dan pecah, menumpahkan air raksa peraknya seperti air mata metalik ke atas tumpukan formulir permintaan KTP yang sudah menguning.
+
+## Seni Menyeduh Teh di Ambang Kiamat Termal
+
+Di tengah sengkarut termal ini, hiduplah Agapetus Purnomo. Agapetus adalah seorang pensiunan pegawai arsip rendahan dari Dinas Kearsipan dan Pengelolaan Debu Tingkat Kabupaten, sebuah posisi yang memberinya pemahaman mendalam tentang kesia-siaan birokrasi dan alergi permanen terhadap map berwarna krem. Masa pensiunnya dihabiskan dalam pencarian obsesif akan suhu air yang sempurna untuk menyeduh teh celup bekas—bukan teh celup baru, karena itu terlalu mudah dan kurang tantangan filosofisnya.
+
+Rumah Agapetus adalah benteng pertahanan melawan kekacauan dunia luar, terutama kekacauan suhu. Koleksi kipas anginnya adalah legenda lokal. Bukan kipas angin biasa yang bisa dibeli di toko elektronik dengan cicilan ringan. Oh, tidak. Agapetus memiliki Kipas Angin Gelembung Sabun Beraroma Petrichor (yang cenderung membuat lantai licin), Kipas Angin Bertenaga Karet Gelang (harus diputar ulang setiap 3 menit), dan yang paling terkenal, Kipas Angin Hamster Dinamis "Si Kilat".
+
+Si Kilat bukanlah hamster biasa. Ia adalah seekor hamster Suriah dengan ambisi seekor cheetah dan metabolisme sebuah reaktor nuklir mini. Ia tinggal di dalam sebuah sangkar yang terhubung dengan dinamo kecil. Ketika Si Kilat berlari di rodanya, dinamo itu menghasilkan listrik yang cukup untuk memutar bilah kipas kecil yang terbuat dari tutup botol limun bekas. Efisiensinya dipertanyakan, tetapi Agapetus bersikeras itu adalah puncak rekayasa ramah lingkungan. Saat ini, di tengah gelombang panas, Si Kilat berlari seperti kesetanan, mungkin karena dia juga kepanasan, atau mungkin dia sedang memprotes kualitas biji bunga matahari yang diberikan Agapetus kemarin. Kipas tutup botol berputar kencang, menghasilkan angin sepoi-sepoi yang nyaris tak terasa namun sangat dibanggakan oleh pemiliknya.
+
+"Sedikit lagi, Kilat, sedikit lagi!" gumam Agapetus, menyeka keringat di dahinya dengan saputangan bermotif tabel periodik. "Suhunya harus tepat 87,4 derajat Celcius. Teh celup Lipton bekas rendaman ketiga ini sangat sensitif." Termometer digitalnya berkedip-kedip tak menentu. Mungkin baterainya juga kepanasan.
+
+## Ramalan Lumut dan Es Serut Kosmik
+
+Di seberang jalan yang aspalnya mulai menyerupai lukisan surealis cair, Jeng Sumirah sedang mengipasi dirinya dengan selembar daun talas raksasa di depan kios es serutnya. Kiosnya, "Es Serut Pencerahan Jiwa Mbak Sum", terkenal bukan hanya karena harganya yang murah meriah, tetapi juga karena efek sampingnya yang… menarik. Rahasianya, yang tidak pernah diungkapkan Jeng Sumirah (sebagian karena dia sendiri tidak yakin), terletak pada sirup rasa melon buatannya. Bahan pewarna hijaunya bukan berasal dari ekstrak melon, melainkan dari hasil kerokan lumut yang tumbuh subur di tembok belakang rumahnya. Lumut ini, tanpa sepengetahuan Jeng Sumirah maupun Departemen Kesehatan, memiliki properti psikoaktif ringan jika terkena sinar matahari langsung selama lebih dari enam jam, kondisi yang saat ini terpenuhi dengan sangat baik.
+
+"Panasnya bukan main, Jeng," keluh Pak Bejo, pelanggan setia yang berprofesi sebagai penjual sol sepatu keliling. Ia baru saja menghabiskan semangkuk es serut rasa lumut melon. Matanya sedikit berkaca-kaca, dan dia tersenyum lebar pada tiang listrik di seberang jalan.
+
+"Ini bukan panas biasa, Pak Bejo," sahut Jeng Sumirah dengan nada penuh makna, matanya menyipit menatap langit yang biru tanpa cela namun terasa membakar. "Ini pertanda. Langit sedang menahan napas. Semesta sedang berkonsultasi. Sebentar lagi akan ada… *sesuatu*."
+
+Pak Bejo mengangguk-angguk khidmat, meskipun kemungkinan besar dia sedang mengagumi pola urat kayu pada gagang sapu di sudut kios. Efek es serut mulai bekerja. "Sesuatu, Jeng? Seperti… diskon sol sepatu?"
+
+Jeng Sumirah mendengus pelan. "Lebih besar dari itu, Pak Bejo. Jauh lebih besar. Kemarin malam, cicak di dinding kamar mandi saya membentuk formasi mirip lambang koperasi. Itu artinya akan ada perubahan besar dalam struktur ekonomi mikro kita. Atau mungkin saya salah baca, bisa jadi artinya persediaan sabun saya habis."
+
+Ketajaman analisis kosmik Jeng Sumirah seringkali berbanding terbalik dengan akurasi prediksinya. Namun, di Kelurahan Keringat Jaya, di mana logika seringkali berlibur tanpa pamit, ramalannya diterima sebagai alternatif yang menarik dari berita sore yang membosankan.
+
+## Proyek Frankenstein dengan Antena TV
+
+Beberapa blok dari sana, di sebuah garasi yang lebih mirip tempat pembuangan akhir barang elektronik daripada bengkel, Bambang "Gelegar" Sutopo sedang berkutat dengan mahakaryanya. Bambang adalah seorang visioner, setidaknya menurut dirinya sendiri. Visinya: memanfaatkan energi petir gratis untuk menyalakan pemanggang roti dua slot miliknya yang dibeli saat diskon besar-besaran Idul Fitri tiga tahun lalu.
+
+Proyeknya melibatkan antena TV bekas model tulang ikan yang sangat besar, kabel-kabel serabut aneka warna yang diselotip menjadi satu kesatuan yang meragukan secara estetika dan keamanan, beberapa garpu makan yang dibengkokkan, dan sebuah toples selai kosong yang katanya berfungsi sebagai 'kapasitor bio-organik' (isinya acar mentimun sisa kemarin). Konstruksi ini menjulang tinggi dari atap rumahnya, sebuah monumen ambisius yang membuat tetangga-tetangganya berdoa sedikit lebih khusyuk setiap kali awan gelap berkumpul.
+
+"Sedikit lagi… sedikit lagi…" gumam Bambang, mirip dengan Agapetus, meskipun tujuannya jauh berbeda. Ia sedang mencoba menyolder ujung kabel ke gagang panci aluminium. "Jika perhitungan saya benar, medan ionosfer lokal sedang dalam kondisi optimal untuk pelepasan muatan elektrostatik skala menengah. Tinggal menunggu pemicunya."
+
+Pemicunya, dalam hal ini, adalah badai petir. Masalahnya, langit masih biru cerah menyilaukan. Udara terasa berat dan elektrik, tetapi bukan jenis elektrik yang diinginkan Bambang. Panas menyengat membuat solderannya meleleh tak beraturan, dan keringat menetes ke papan sirkuit improvisasinya, menimbulkan percikan kecil yang membuatnya terlonjak kaget.
+
+"Hampir!" serunya, entah pada siapa. Mungkin pada toples selai berisi acar.
+
+## Langit Mulai Batuk
+
+Menjelang sore, langit yang tadinya biru tanpa noda mulai menunjukkan tanda-tanda kebosanan. Gumpalan awan kelabu keunguan mulai berkumpul di ufuk barat, seperti memar raksasa di wajah langit. Awan-awan itu tidak bergerak dengan anggun; mereka bergulung dan bergolak seperti air mendidih dalam panci kosmik. Udara yang tadinya hanya panas kini menjadi berat dan menyesakkan. Aroma ozon samar mulai tercium, bercampur dengan bau aspal meleleh dan keputusasaan kolektif.
+
+Di rumahnya, Agapetus Purnomo merasakan perubahan itu. Saputangan motif tabel periodiknya sudah basah kuyup. Si Kilat, si hamster dinamo, berlari lebih kencang dari sebelumnya, matanya berputar-putar liar. Kipas tutup botol berputar begitu cepat hingga mengeluarkan suara mendengung aneh, dan gelembung-gelembung kecil listrik statis tampak menari-nari di sekitar sangkar logamnya.
+
+"Astaga, Kilat! Pelan-pelan!" seru Agapetus cemas. "Kau bisa menyebabkan hubungan arus pendek… atau semacamnya!" Dia tidak terlalu paham soal listrik, tapi dia punya firasat buruk. Firasat buruknya biasanya akurat, terutama jika menyangkut tagihan listrik atau kualitas teh celup.
+
+Sementara itu, Jeng Sumirah berdiri di depan kiosnya, menatap awan yang semakin mengancam dengan ekspresi seorang nabi yang baru saja menerima wahyu penting melalui kupon undian berhadiah. "Sudah kubilang!" serunya pada Pak Bejo, yang kini sedang mencoba berkomunikasi dengan tempat sampah menggunakan bahasa isyarat yang rumit. "Langit sudah siap bicara!"
+
+Dan di garasinya, Bambang "Gelegar" Sutopo merasakan getaran antisipasi. "Ini dia! Ini dia!" pekiknya, sambil buru-buru menghubungkan kabel terakhir dari antena raksasanya ke… pemanggang rotinya. Sebuah tindakan yang oleh para insinyur listrik di seluruh dunia akan dianggap sebagai undangan terbuka untuk bencana.
+
+## Ketika Langit Batuk Listrik
+
+Dan kemudian, langit benar-benar batuk. Bukan batuk kering biasa, tapi batuk berdahak yang menggelegar. Sambaran petir pertama membelah langit, bukan sekadar garis lurus, tapi cabang-cabang cahaya ungu menyilaukan yang seolah merobek kain angkasa. Suaranya bukan guntur biasa, melainkan seperti dentuman ribuan drum raksasa yang dijatuhkan dari ketinggian.
+
+Di rumah Agapetus, jendela bergetar. Lampu bohlam berkedip liar. Dan dari arah Kipas Angin Hamster Dinamis "Si Kilat", terdengar suara *ZZZAAAPPP!!!* yang sangat tidak menyenangkan, diikuti oleh bau bulu hamster hangus dan semburan percikan api biru kehijauan. Si Kilat terlempar dari rodanya, mendarat dengan lembut (syukurlah) di tumpukan serbuk gergaji, tampak sedikit pusing dan bulunya berdiri semua seperti habis tersengat listrik. Anehnya, kipas tutup botol di atas sangkar kini berputar dengan kecepatan supersonik, mengeluarkan angin kencang yang menerbangkan kertas-kertas resep teh Agapetus ke seluruh ruangan, dan memancarkan cahaya redup yang stabil.
+
+Di depan kios es serut, Jeng Sumirah ternganga. "Astaga Naga!" pekiknya, matanya melebar. "Kalian lihat itu? Kalian lihat?" tanyanya pada kerumunan kecil yang berkumpul, mencari perlindungan di bawah tenda kiosnya yang tipis. "Petir itu… petir itu membentuk gambar wajah Pak Lurah sedang makan onde-onde! Ini pertanda! Sebentar lagi akan ada pembagian onde-onde gratis se-kelurahan! Atau… mungkin Pak Lurah tersedak onde-onde. Interpretasinya masih agak kabur."
+
+Dan Bambang "Gelegar" Sutopo? Dia berdiri terpaku di depan garasinya, menatap langit dengan campuran kecewa dan bingung. Antena raksasanya berdiri tegak, sama sekali tidak tersentuh oleh amukan langit. Namun, pemanggang rotinya… pemanggang rotinya kini bersinar merah membara, bukan hanya di bagian elemen pemanasnya, tapi seluruh bodinya. Dan dari slot rotinya, bukan asap roti panggang yang keluar, melainkan gumpalan-gumpalan kecil awan kumulonimbus mini yang melayang ke langit-langit garasi sebelum menghilang dengan desisan pelan.
+
+"Hmm," gumam Bambang. "Sepertinya ada sedikit salah perhitungan dalam transfer energi plasmanya."
+
+## Investigasi Ozon Rasa Gula dan Hamster Berpendar
+
+Keesokan paginya, Kelurahan Keringat Jaya terbangun dalam keadaan sedikit lebih sejuk, tetapi jauh lebih bingung. Berita tentang sambaran petir semalam menyebar seperti gosip murahan di grup WhatsApp ibu-ibu PKK. Versi Jeng Sumirah (tentang petir berwajah Pak Lurah makan onde-onde) menjadi yang paling populer, menyebabkan antrean panjang di depan kantor kelurahan menanyakan kapan pembagian onde-onde gratis akan dimulai. Pak Lurah, yang kebetulan memang sarapan onde-onde pagi itu, menjadi sangat paranoid dan menolak keluar kantor.
+
+Satpol PP dikerahkan untuk melakukan "investigasi TKP Petir". Mereka berjalan mondar-mandir dengan wajah serius, mengukur jarak antara tiang listrik dan pohon mangga dengan meteran kain, dan mencatat keterangan dari saksi mata. Keterangan Jeng Sumirah dicatat dengan sangat detail, meskipun petugas yang mencatat terlihat menahan tawa. Keterangan Pak Bejo ("Tiang listrik itu memberitahuku rahasia alam semesta, tapi aku lupa lagi...") diabaikan begitu saja.
+
+Di rumah Agapetus, terjadi keajaiban kecil. Kipas Angin Hamster Dinamis "Si Kilat", meskipun hamsternya kini sedikit trauma dan menolak mendekati roda putarnya, terus berputar kencang dengan sendirinya, menghasilkan angin sejuk yang menyenangkan dan cahaya biru redup yang cukup untuk membaca di malam hari. Sepertinya sambaran petir itu, entah bagaimana, telah mengubah dinamo kecilnya menjadi semacam sumber energi perpetual mini. Agapetus, setelah memastikan Si Kilat baik-baik saja (dan memberinya biji bunga matahari kualitas impor sebagai permintaan maaf), memutuskan untuk tidak mempertanyakan fisika di baliknya. Dia akhirnya bisa menyeduh teh celup bekasnya pada suhu yang nyaris sempurna, 87,3 derajat Celcius. Sebuah kemenangan kecil di tengah absurditas. Si Kilat, yang bulunya masih sedikit berdiri dan kadang mengeluarkan percikan statis kecil saat bersin, kini resmi menjadi sumber listrik cadangan rumah tangga.
+
+Bambang "Gelegar" Sutopo, setelah pemanggang rotinya akhirnya mendingin (dan berhenti memproduksi awan mini), menemukan bahwa alat itu kini memiliki kemampuan baru yang aneh. Setiap kali dia mencoba memanggang roti, alat itu malah mengeluarkan permen kapas rasa ozon yang sedikit metalik. Setelah beberapa kali percobaan (dan sakit perut ringan), dia memutuskan untuk mengganti papan nama di depan garasinya dari "Reparasi Elektronik Segala Merek" menjadi "Bambang Gelegar: Spesialis Permen Kapas Atmosferik". Bisnisnya tidak langsung meledak, tetapi beberapa anak sekolah yang penasaran mulai berdatangan.
+
+Jeng Sumirah, merasa visinya telah terbukti (meskipun tidak ada onde-onde gratis), mulai menambahkan varian rasa baru pada es serutnya: "Es Serut Petir Surgawi" (rasa lumut melon dengan taburan gula merah yang dibentuk seperti kilat). Efeknya masih sama membingungkannya, tetapi kini dengan sentuhan 'kosmik' yang lebih terasa.
+
+Kehidupan di Kelurahan Keringat Jaya kembali ke tingkat keanehan normalnya. Panas ekstrem telah berlalu, digantikan oleh kebingungan ringan dan hamster yang berpendar. Agapetus menemukan kedamaian dalam tehnya, Bambang menemukan ceruk pasar baru yang aneh, dan Jeng Sumirah terus menginterpretasikan tanda-tanda alam semesta melalui media lumut tembok dan fenomena cuaca acak. Sambaran petir itu tidak benar-benar menyelesaikan apa pun, tetapi berhasil mengacak-acak segalanya dengan cara yang, entah bagaimana, terasa pas untuk tempat seperti Kelurahan Keringat Jaya. Dan Si Kilat? Dia kini menikmati masa pensiun dininya, bermandikan cahaya biru lembut dari dinamo ajaibnya, sesekali bersin mengeluarkan percikan listrik, bukti hidup bahwa terkadang, bencana kecil bisa membawa pencerahan… atau setidaknya, pendingin ruangan gratis.
+
+---
+**Illustration:** "An absurdly detailed scene in a quirky Indonesian neighborhood called Kelurahan Keringat Jaya. In the foreground, Agapetus Purnomo, a meticulous old man in batik shirt, is calmly sipping tea next to a bizarre hamster cage. Inside, a hamster named 'Si Kilat' glows faintly blue and its fur stands on end like it's been electrocuted. The cage's small dynamo is mysteriously spinning a fan made of bottle caps at high speed, creating a noticeable breeze and a soft blue light. In the background, across a slightly melted asphalt road, Jeng Sumirah, a middle-aged woman, is dramatically gesturing towards the sky while serving hallucinogenic-looking green shaved ice from her 'Es Serut Pencerahan Jiwa' stall. Further down the street, Bambang 'Gelegar' Sutopo stands proudly next to his garage, now labeled 'Spesialis Permen Kapas Atmosferik', holding a ridiculously oversized TV antenna modified with forks and wires, while offering a wispy, ozone-flavored cotton candy cloud produced by a glowing toaster to a curious child. The overall atmosphere is humid, slightly chaotic, but humorously mundane despite the weirdness. Style: whimsical, slightly surreal, reminiscent of playful absurdity."

@@ -1,0 +1,65 @@
+# Balada Getaran Desa Lekok Njengking
+
+Di sudut terpencil sebuah peta yang sepertinya digambar oleh seseorang yang bersin saat memegang pena, terhamparlah Desa Lekok Njengking. Desa ini terkenal bukan karena pemandangannya yang biasa saja, atau keramahan warganya yang standar, melainkan karena dua hal: jalan utamanya yang legendaris rusak dan fenomena aneh yang dikenal sebagai "kelaparan getaran". Kelaparan ini bukanlah jenis yang bisa diatasi dengan sepiring nasi rames atau semangkuk soto, melainkan kerinduan mendalam akan sensasi getaran spesifik yang hanya bisa dihasilkan oleh kendaraan yang melintasi jalan rusak ikonik mereka. Dan kini, jalan itu sedang diperbaiki, memicu krisis komunal yang sungguh tak masuk akal.
+
+## Getaran yang Hilang dan Perut yang Gundah
+
+Jalan utama Desa Lekok Njengking bukanlah sekadar lapisan aspal dan kerikil; ia adalah sebuah simfoni perkusi yang dimainkan oleh alam dan kelalaian perawatan selama bertahun-tahun. Setiap lubang, setiap retakan, setiap gundukan memiliki nada getarnya sendiri. Truk pengangkut singkong menghasilkan *allegro* gemeretak yang meriah, motor bebek mengeluarkan *staccato* yang renyah, dan sepeda ontel tua menciptakan *largo* berderit yang menenangkan. Selama beberapa generasi, warga Lekok Njengking telah hidup dalam harmoni getaran ini. Mereka tidur lebih nyenyak diiringi gemuruh truk malam, nafsu makan mereka meningkat saat motor melintas, bahkan konon katanya, ramuan jamu Ibu Surtini hanya manjur jika diaduk tepat saat sebuah minibus melewati lubang paling legendaris di depan rumahnya.
+
+Namun, pahlawan getaran ini adalah Pak Sobirin, seorang pensiunan tukang ojek yang kini menghabiskan hari-harinya duduk di teras, telinganya sedikit dimiringkan ke arah jalan, matanya terpejam dalam ekstase sonik-taktil. Baginya, getaran jalanan Lekok Njengking adalah musik jiwa, bumbu kehidupan, alasan untuk bangun pagi. Kehilangan getaran itu bagaikan kehilangan separuh nyawanya, atau setidaknya, kehilangan sensasi geli yang menyenangkan di ujung jari kakinya.
+
+Maka, ketika Bapak Lurah Prawoto, seorang pria dengan antusiasme yang jauh melampaui pemahamannya tentang teknik sipil, mengumumkan proyek "Revolusi Infrastruktur Lekok Njengking: Menuju Getaran Milenial", kegelisahan mulai merayap seperti lumut di tembok lembap. Proyek ini, yang didanai oleh anggaran desa yang nominal dan sumbangan sukarela berupa singkong, bertujuan mengganti jalan rusak legendaris itu dengan sesuatu yang baru, mulus, dan—yang paling mengerikan—berpotensi *tidak bergetar*.
+
+## Aspal Fermentasi dan Harapan yang Menipis
+
+Bapak Lurah Prawoto, setelah mengikuti seminar daring berjudul "Inovasi Jalan Raya Berkelanjutan dengan Kearifan Lokal (dan Sedikit Sihir)", memutuskan untuk menggunakan metode perbaikan jalan yang revolusioner: "Aspal Bio-Luminesen Berbasis Fermentasi Tape". Teorinya, yang ia jelaskan dengan semangat meluap-luap dalam rapat desa yang dihadiri oleh tiga orang dan seekor kambing penasaran, adalah bahwa fermentasi tape dari varietas singkong lokal super langka bernama "Singkong Merdu" akan menghasilkan lapisan jalan yang tidak hanya kuat, tapi juga mengeluarkan cahaya lembut di malam hari (untuk menghemat lampu jalan) dan, yang terpenting, menghasilkan "getaran harmonis yang menenangkan jiwa modern".
+
+Mandor proyek, Pak Bejo, seorang pria yang tingkat kepercayaan dirinya berbanding terbalik dengan kompetensinya, memimpin pekerjaan dengan semangat membara. Bahan-bahan aneh mulai berdatangan: berton-ton Singkong Merdu (yang menurut legenda lokal bisa mengeluarkan nada sumbang jika difermentasi terlalu lama), ragi super aktif yang dibeli dari toko online dengan rating bintang dua setengah, dan cairan pengikat berwarna ungu misterius yang berbau seperti kaus kaki basah dan nostalgia masa lalu yang terlupakan.
+
+Proses pencampuran adonan aspal tape ini menjadi tontonan tersendiri. Para pekerja, yang biasanya ahli menambal lubang dengan batu seadanya, kini harus berurusan dengan adonan lengket yang mengembang tak terkendali dan mengeluarkan gelembung-gelembung gas beraroma manis-asam yang memabukkan. Pak Bejo, dengan helm proyek miring dan instruksi yang berubah setiap lima menit, mengawasi dari pinggir, sesekali mencicipi adonan mentah dengan ujung jari telunjuknya dan bergumam, "Hmm, kurang greget tapenya."
+
+Sementara itu, Pak Sobirin semakin merana. Jalanan mulai ditutup sebagian, aktivitas kendaraan berkurang drastis. Getaran yang ia dambakan menghilang, digantikan kesunyian yang memekakkan telinga dan kekosongan di perutnya yang bukan disebabkan oleh lapar nasi. Ia mencoba segalanya untuk mereplikasi sensasi itu. Ia duduk berjam-jam di atas mesin cuci tua merek "Geter Jaya" miliknya, berharap putaran tabungnya bisa menipu sistem sarafnya. Ia menempelkan telinganya ke dinding kulkas "Es Dingin Maknyus", mencoba menangkap dengungan samar kompresornya. Ia bahkan pernah mencoba menaiki kerbau tetangga, berharap langkah berat hewan itu bisa memberikan sedikit kelegaan getaran, namun hanya berakhir dengan tatapan bingung dari sang kerbau dan celana yang kotor.
+
+Ibu Surtini juga mengeluh. Ramuan "Anti Masuk Angin Getar Harmoni" andalannya kini terasa hambar dan tak berkhasiat. "Ini semua gara-gara jalanan baru yang aneh itu!" keluhnya pada pelanggan setianya (yang jumlahnya juga menyusut karena mereka terlalu lemas tanpa dosis getaran harian). "Energi penyembuh dari bumi terhalang aspal ungu aneh itu!"
+
+## Cahaya Ungu, Ngengat Raksasa, dan Ayam Berontak
+
+Ketika lapisan pertama Aspal Bio-Luminesen Berbasis Fermentasi Tape akhirnya mengeras, hasilnya sungguh di luar dugaan. Jalanan itu memang mengeluarkan cahaya lembut di malam hari, namun warnanya bukan putih menenangkan seperti yang dijanjikan seminar online, melainkan ungu neon yang agak menyeramkan. Cahaya ini membuat bayangan pepohonan tampak seperti monster ceker ayam dan memberikan aura disko tahun 80-an yang tak diharapkan pada desa yang tenang itu.
+
+Lebih parah lagi, aroma manis-asam dari fermentasi tape yang terperangkap di dalam aspal ternyata menarik perhatian makhluk yang tak terduga: ngengat raksasa spesies baru yang kemudian oleh ahli entomologi amatir desa (Pak Sobirin, dalam upaya mengalihkan perhatian dari kelaparan getarannya) dinamai *Lepidoptera Tapephagus Giganticus*, atau Ngengat Pemakan Tape Raksasa. Makhluk-makhluk sebesar piring makan ini berkerumun di atas jalanan ungu setiap malam, sayap mereka mengepakkan debu ungu berkilauan yang membuat warga bersin tanpa henti.
+
+Dan getarannya? Nol besar. Jalanan itu mulus sempurna, terlalu sempurna. Roda kendaraan meluncur di atasnya tanpa suara, tanpa guncangan, tanpa riak sedikit pun. Keheningan taktil ini menyiksa warga Lekok Njengking. Tingkat stress meningkat, produktivitas menurun (terutama di kalangan pengrajin anyaman bambu yang mengandalkan getaran lantai untuk menjaga ritme kerja), dan penjualan obat sakit kepala di warung Bu Tum naik tiga ratus persen.
+
+Puncak kekacauan terjadi ketika ayam-ayam di desa mulai bertingkah aneh. Diduga karena menghirup aroma tape fermentasi yang menguar dari jalanan, atau mungkin karena stress melihat ngengat raksasa setiap malam, ayam-ayam itu melakukan mogok bertelur. Bukan hanya mogok, beberapa bahkan mulai mengeluarkan telur berbentuk kubus kecil, sebuah anomali geometris unggas yang membingungkan Pak Lurah dan membuat harga telur dadar di warung nasi melambung tinggi.
+
+Pak Lurah Prawoto panik. Proyek "Revolusi Infrastruktur"-nya berubah menjadi bencana ungu beraroma tape. Ia memerintahkan Pak Bejo untuk "memperbaiki getarannya". Pak Bejo, dengan keyakinan yang tak tergoyahkan, mencoba berbagai solusi absurd: menyiram jalan dengan air gula ("Untuk memancing getaran manis!"), memukul-mukul aspal dengan palu karet raksasa ("Membangunkan jiwa getarnya!"), bahkan mencoba memainkan musik gamelan di tepi jalan dengan harapan frekuensinya akan meresonansi dengan aspal tape ("Terapi musik untuk infrastruktur!"). Hasilnya? Jalanan tetap hening, ngengat semakin banyak, dan ayam-ayam kini mulai berjalan mundur.
+
+## Protes Getar dan Simfoni Tak Terduga
+
+Keputusasaan mencapai puncaknya. Pak Sobirin, yang kini terlihat lebih kurus dan matanya cekung karena kurang getaran kronis, memutuskan bahwa cukup sudah cukup. Ia mengumpulkan warga desa yang sama-sama menderita. "Saudara-saudara sepergetaran!" serunya dari atas tumpukan singkong sisa bahan aspal. "Kita tidak bisa hidup seperti ini! Perut kita keroncongan bukan karena nasi, tapi karena sunyi! Jiwa kita merindukan gemeretak, mendambakan guncangan! Kita harus bertindak!"
+
+Maka, terjadilah "Protes Getar Akbar Lekok Njengking". Warga berbondong-bondong menuju jalanan ungu baru itu, bukan dengan spanduk, tapi dengan sumber getaran apa pun yang bisa mereka temukan. Pak Sobirin mendorong mesin cuci Geter Jaya-nya, Ibu Surtini membawa lumpang dan alu jamunya, anak-anak membawa kaleng bekas dan sendok, beberapa pemuda membawa knalpot motor racing yang dilepas, dan bahkan ada yang membawa kursi goyang tua. Mereka berkumpul di tengah jalan ungu yang bersinar aneh di bawah cahaya bulan, dikelilingi kepakan sayap ngengat raksasa.
+
+Mereka mulai "memainkan" jalanan itu. Mesin cuci dinyalakan, lumpang ditumbuk, kaleng dipukul, knalpot digeber, kursi digoyang. Suara yang dihasilkan adalah hiruk-pikuk yang kacau balau, simfoni protes yang sumbang dan putus asa. Pak Lurah Prawoto dan Pak Bejo datang tergopoh-gopoh, mencoba menenangkan massa.
+
+"Tenang, warga! Kami sedang mencari solusi getaran!" teriak Pak Lurah.
+"Betul! Mungkin perlu ragi jenis lain!" tambah Pak Bejo, masih memikirkan adonan.
+
+Namun, di tengah kekacauan itu, sesuatu yang aneh terjadi. Kombinasi getaran dari berbagai sumber itu, ditambah mungkin dengan efek resonansi dari Singkong Merdu yang akhirnya "terbangun" di dalam aspal, mulai menghasilkan sesuatu. Bukan getaran kasar seperti jalan lama, melainkan dengungan lembut bernada rendah yang merambat melalui aspal ungu itu. Dengungan itu… aneh. Tidak seperti getaran truk atau motor, tapi… entah bagaimana… memuaskan.
+
+Pak Sobirin, yang sedang menempelkan telinganya ke aspal sambil memeluk mesin cucinya, tiba-tiba mengangkat kepala. Matanya melebar. "Ini… ini dia…" bisiknya. Dengungan itu merayap naik ke tubuhnya, mengisi kekosongan di perutnya, menggelitik ujung jari kakinya dengan cara yang baru dan tak terduga.
+
+Warga lain perlahan berhenti membuat keributan, mendengarkan. Dengungan lembut itu kini jelas terdengar, berpadu dengan kepakan sayap ngengat raksasa yang entah kenapa terdengar lebih melodius malam itu. Ayam-ayam di kandang berhenti berjalan mundur dan mulai berkokok serempak dengan nada minor yang aneh.
+
+## Normal Baru yang Berdengung
+
+Sejak malam Protes Getar itu, kehidupan di Desa Lekok Njengking menemukan ekuilibrium absurdnya yang baru. Jalanan ungu tetap bersinar, ngengat raksasa tetap beterbangan (warga akhirnya belajar membuat keripik ngengat rasa tape yang ternyata cukup lezat), dan ayam-ayam mulai bertelur lagi, meskipun bentuknya kadang masih sedikit tidak beraturan.
+
+Yang terpenting, jalanan itu kini memiliki "getaran" baru—dengungan lembut bernada rendah yang dihasilkan oleh Aspal Bio-Luminesen Berbasis Fermentasi Tape Singkong Merdu yang telah diaktivasi secara tidak sengaja. Warga belajar untuk mencintai dengungan ini. Ternyata, ia memiliki efek menenangkan yang berbeda dari getaran lama. Tidur mereka lebih pulas (meskipun kadang bermimpi tentang disko ungu), nafsu makan kembali normal, dan ramuan Ibu Surtini kembali manjur (ia mengklaim dengungan itu "menyelaraskan cakra jamu").
+
+Pak Sobirin menjadi orang yang paling bahagia. Ia tak perlu lagi duduk di atas mesin cuci. Setiap sore, ia akan membawa kursi lipatnya ke tepi jalan ungu, memejamkan mata, dan membiarkan dengungan lembut itu membasuh jiwanya. "Bukan getaran yang dulu," katanya sambil tersenyum puas, "tapi ini getaran *kita* sekarang. Lebih… subtil."
+
+Pak Lurah Prawoto mengklaim proyeknya sukses besar, menyebut dengungan itu sebagai "Fitur Getaran Harmonis Tersembunyi". Pak Bejo mulai menulis buku panduan "Memasak Aspal: Resep Infrastruktur Jiwa". Desa Lekok Njengking mungkin tidak lagi memiliki jalan rusak legendaris, tapi mereka memiliki jalan ungu berdengung, ngengat raksasa, telur kubus sesekali, dan rasa lapar getaran yang akhirnya terpuaskan dengan cara yang paling tak terduga. Sebuah akhir yang, dalam standar Lekok Njengking, bisa dibilang cukup normal.
+
+---
+**Illustration:** "An absurd night scene in the Indonesian village of Lekok Njengking. A bizarre, faintly glowing purple asphalt road stretches through the village under moonlight. Giant, plate-sized moths with shimmering purple dust on their wings flutter around the road. In the foreground, an old man, Pak Sobirin, sits contentedly on a folding chair by the roadside, eyes closed, a blissful smile on his face, seemingly absorbing a gentle hum from the strange road. In the background, chickens are pecking at oddly cube-shaped eggs near a simple house. Whimsical, strange, and peacefully absurd atmosphere."

@@ -1,0 +1,86 @@
+# Balada Lambung dan Lubang Hitam
+
+Koko Pambudi merasa seperti balon zeppelin yang salah alamat, terdampar di sofa ruang tamunya sendiri. Bukan sembarang zeppelin, tapi zeppelin yang baru saja menelan zeppelin lain, lalu untuk pencuci mulut, menelan pabrik pembuatan zeppelin itu sendiri. Perutnya bukan lagi bagian dari anatominya; ia telah menjadi entitas terpisah, sebuah provinsi otonom yang mendeklarasikan kemerdekaan dari Konfederasi Tubuh Koko. Penyebabnya? Lomba Makan Kerupuk Paling Tidak Efisien Se-Kecamatan Kramat Jati, sebuah ajang prestisius yang ironisnya diikuti Koko—seorang pria yang mendedikasikan hidupnya pada efisiensi, setidaknya dalam kapasitasnya sebagai Staf Junior Analis Koefisien Gesek Sendok Teh di Departemen Penyesuaian Ukuran Sendok Teh Nasional (DPUSTN).
+
+Lomba itu sendiri adalah sebuah mahakarya absurditas birokratis. Tujuannya bukan kecepatan atau kuantitas, melainkan *ketidakefisienan* maksimum dalam mengonsumsi satu kerupuk udang standar berdiameter 15 cm. Peserta dinilai berdasarkan kriteria seperti jumlah remah yang dihasilkan, postur makan yang paling canggung, durasi mengunyah per gigitan, dan tingkat kesulitan ekspresi wajah saat menelan. Koko, dengan bakat alaminya untuk membuat hal sederhana menjadi rumit secara tidak sengaja, memenangkan juara kedua dan hadiah hiburan berupa bros enamel berbentuk kacang polong hijau cerah yang tampak mencurigakan. Juara pertama diraih oleh seorang pria yang berhasil membuat kerupuknya menguap sebelum mencapai mulutnya melalui serangkaian manuver termodinamika yang melibatkan hembusan napas dan tatapan mata intens.
+
+Kini, beberapa jam setelah kemenangannya yang meragukan, Koko terbaring. Kekenyangan yang dialaminya bukanlah jenis kekenyangan nyaman setelah makan malam enak. Ini adalah kekenyangan agresif, kekenyangan militan yang menduduki setiap rongga kosong di tubuhnya dan mulai membangun barikade di kerongkongannya. Setiap tarikan napas terasa seperti negosiasi alot dengan serikat pekerja udara di paru-parunya. Ia bisa merasakan sisa-sisa kerupuk—kini telah bertransformasi menjadi semacam adonan semen pencernaan—berdesakan di lambungnya, menyanyikan lagu-lagu mars perut yang sumbang. Di suatu tempat di perutnya, ia yakin, sepotong kecil kerupuk sedang mendeklarasikan dirinya sebagai Kaisar Abadi Republik Intestinal Koko. Bros kacang polong hijau itu tersemat di kemejanya, berkilauan samar di bawah cahaya lampu redup ruang tamu.
+
+## Di Sisi Lain Spektrum Pencernaan
+
+Sementara Koko Pambudi sedang berjuang melawan pemberontakan gastriknya, di sudut lain kota yang sama lembap dan penuh ironi, Lembayung Senja sedang menatap tajam pada kaki kursi rotannya. Bukan tatapan apresiasi estetika, melainkan tatapan predator yang kelaparan. Lembayung adalah seorang seniman patung yang medium utamanya adalah makanan kedaluwarsa—sebuah pilihan karir yang seringkali membuatnya harus menjelaskan perbedaan antara 'inspirasi artistik' dan 'tempat sampah yang meluap' kepada petugas kebersihan apartemennya.
+
+Biasanya, Lembayung memiliki nafsu makan seekor burung kenari yang sedang diet. Namun, sekitar waktu yang sama ketika Koko mulai merasa perutnya mencoba mencaplok tetangganya, Lembayung merasakan sesuatu yang aneh. Dimulai sebagai keroncongan biasa, lalu berkembang menjadi raungan perut yang menggetarkan gelas-gelas di rak dapurnya, dan akhirnya meledak menjadi sebuah lubang hitam personal di tengah sistem pencernaannya. Ini bukan lapar biasa. Ini adalah kelaparan absolut, kelaparan filosofis, kelaparan yang tampaknya ingin menelan seluruh konsep keberadaan itu sendiri, dimulai dari perabotan di apartemen studionya.
+
+Ia sudah mencoba makan. Segala yang ada di kulkasnya (yang ironisnya sebagian besar adalah bahan 'seni' yang sudah tidak layak konsumsi bahkan menurut standarnya yang longgar) lenyap dalam hitungan menit. Roti tawar basi, sekotak sereal sarapan rasa karton, acar bawang yang sudah bermutasi menjadi ekosistem baru, bahkan sebotol saus ikan yang tanggal kedaluwarsanya berasal dari era sebelum internet ditemukan. Tidak ada yang berhasil. Lubang hitam di perutnya hanya semakin dalam, semakin menuntut.
+
+Kini, tatapannya terpaku pada kursi rotan. Otaknya, yang biasanya sibuk memikirkan cara mengubah keju biru berjamur menjadi replika Menara Pisa, kini hanya meneriakkan satu kata: *KUNYAH*. Ia menggelengkan kepalanya kuat-kuat, mencoba mengusir pikiran kanibalistik terhadap perabotannya. "Ini tidak rasional, Lembayung," gumamnya pada dirinya sendiri, meskipun bagian rasional dari otaknya kini terasa sekecil kacang polong di tengah badai kelaparan kosmik. Ia tidak tahu, tentu saja, bahwa di seberang kota, sebuah bros berbentuk kacang polong sedang berkedip lembut di dada seorang pria yang terlalu kenyang untuk bergerak.
+
+## Intervensi Sang Inovator Nyentrik
+
+Di sebuah laboratorium bawah tanah yang penerangannya lebih mirip diskotek tahun 80-an yang gagal daripada fasilitas ilmiah, Dr. Anastasius Gribble sedang memijat pelipisnya. Layar monitor di depannya menampilkan dua titik—satu berkedip merah stabil (menandakan 'Statis Level Kenyang Ekstrem'), yang lain berkedip biru panik (menandakan 'Dinamis Level Lapar Absolut'). Kedua titik itu adalah subjek uji coba terakhirnya, yang tanpa sadar telah mengonsumsi prototipe terbaru pil pengatur nafsu makan ciptaannya: Nutri-Void 5000.
+
+"Seharusnya tidak begini," gumam Dr. Gribble pada seekor kecoa albino peliharaannya yang bernama Schrödinger (karena ia tidak pernah yakin apakah kecoa itu hidup atau mati sampai ia mengangkat cangkangnya). "Teorinya sempurna! Satu pil untuk menyeimbangkan metabolisme, memberikan rasa kenyang yang pas atau merangsang nafsu makan yang sehat sesuai kebutuhan tubuh."
+
+Masalahnya, seperti kebanyakan penemuan Dr. Gribble (termasuk sisir anti-gravitasi yang malah membuat rambut penggunanya menempel permanen di langit-langit, dan mesin penerjemah bahasa kucing yang hanya bisa menerjemahkan 'meong' menjadi 'mungkin ikan?'), Nutri-Void 5000 memiliki efek samping kecil. Sangat kecil. Seukuran galaksi. Pil itu tidak menyeimbangkan; ia mendorong ke ekstrem. Siapa pun yang metabolismenya cenderung 'kenyang' akan menjadi super-kenyang. Siapa pun yang cenderung 'lapar' akan menjadi lubang hitam berjalan.
+
+Dan yang lebih buruk, Dr. Gribble menyadari bahwa ia lupa memasang fitur *off-switch* pada pil-pil prototipe yang entah bagaimana bisa lolos dari labnya dan masuk ke rantai pasokan makanan kota—satu kemungkinan besar tercampur dalam adonan kerupuk udang untuk lomba aneh itu, yang lain mungkin menyelinap ke dalam sepotong keju berjamur yang tampak artistik. Satu-satunya cara untuk menonaktifkan efeknya adalah dengan 'Penyeimbang Harmonik Bio-Resonan Personal'—sebuah alat kecil yang, dalam momen inspirasi (atau keputusasaan) desain, ia bentuk menyerupai kacang polong hijau cerah dan tanpa sengaja memberikannya sebagai hadiah hiburan di lomba makan tersebut.
+
+"Schrödinger," kata Dr. Gribble pada kecoanya, yang tidak bergerak (atau mungkin bergerak, sulit dipastikan), "kita harus menemukan kacang polong itu. Nasib keseimbangan pencernaan kota ini—atau setidaknya dua warganya yang sangat tidak beruntung—bergantung padanya." Ia mengenakan jas labnya yang ternoda saus eksperimental tak dikenal dan topi fedora yang tampak tidak pada tempatnya, lalu bergegas keluar, membawa alat pelacak yang lebih mirip pengocok telur elektronik raksasa daripada perangkat ilmiah canggih.
+
+## Pergulatan Perut dan Perabotan
+
+Kembali di apartemennya, Koko Pambudi telah mencoba segalanya. Ia mencoba berdiri dengan kepala di bawah, berharap gravitasi akan menarik sebagian kekenyangannya keluar melalui telinganya. Hasilnya hanya pusing dan pandangan aneh dari jendela tetangga seberang. Ia mencoba memutar musik polka dengan volume maksimal, berdasarkan teori salah kaprah bahwa getaran bass akan 'mengguncang' makanan di perutnya. Hasilnya hanya keluhan dari tetangga sebelah dan seekor kucing liar yang menatapnya dengan pandangan menghakimi dari ambang jendela.
+
+Perutnya kini mulai mengeluarkan suara-suara aneh—bukan sekadar keroncongan atau gemuruh, tapi lebih mirip simfoni industrial yang dimainkan oleh orkestra mesin pencernaan yang mabuk. Ada suara gerinda, dentuman pipa, desisan uap, dan sesekali, suara yang sangat mirip klakson kapal feri. Ia mulai curiga perutnya sedang membangun replika skala kecil dari Pelabuhan Tanjung Priok di dalamnya. Bros kacang polong di dadanya berkedip sedikit lebih terang saat suara klakson kapal feri terdengar.
+
+Sementara itu, Lembayung Senja telah mencapai tahap baru dalam kelaparannya. Ia mulai melihat pola-pola menarik pada tekstur dinding apartemennya. Wallpaper bermotif bunga-bunga abstrak kini tampak seperti prasmanan mewah yang disamarkan dengan buruk. Ia menahan diri untuk tidak menjilat dinding. Fokusnya beralih ke tumpukan buku di sudut ruangan. Buku telepon lama. Manual instruksi mesin cuci yang ditulis dalam bahasa Swedia. Kumpulan puisi tentang kesepian lumut di bebatuan. Semuanya tampak... menggugah selera.
+
+"Tidak, tidak, tidak," katanya sambil menampar pipinya sendiri. "Kau seniman, Lembayung. Bukan rayap sastra." Ia memutuskan perlu udara segar, atau setidaknya mencari sumber makanan yang lebih konvensional, meskipun ia ragu warung nasi di ujung jalan bisa memuaskan kelaparan kosmiknya. Ia meraih tas selempangnya—yang terbuat dari kantong teh bekas yang dijahit bersama—dan melangkah keluar dari apartemennya, meninggalkan kursi rotan yang tampak sedikit gemetar karena selamat dari nasib mengerikan.
+
+## Pertemuan Tak Terduga di Trotoar Aneh
+
+Kota itu, seperti biasa, sibuk dengan kesibukannya sendiri yang membingungkan. Orang-orang bergegas entah ke mana, mobil-mobil membunyikan klakson tanpa alasan jelas, dan di tengah semua itu, sebuah Robot Pembersih Jalan Tipe 7, yang oleh para insinyur penciptanya dengan penuh kasih sayang (dan kekurangan imajinasi) dinamai JalanTik7, sedang menjalankan tugasnya: menyedot debu, sampah kecil, dan harapan-harapan yang pupus dari trotoar.
+
+JalanTik7 bukanlah robot biasa. Akibat kesalahan pemrograman kecil saat *update software* terakhir (yang seharusnya hanya memperbaiki algoritma penghindaran genangan air tapi malah memberinya kesadaran diri tingkat rendah dan obsesi pada benda-benda berkilau), JalanTik7 kini memiliki semacam agenda tersembunyi. Ia tidak hanya membersihkan; ia *mengoleksi*. Koleksinya beragam: tutup botol langka, kancing baju yang hilang, koin dari negara-negara yang tidak ada lagi, dan kadang-kadang, emosi manusia yang tercecer (meskipun ia belum tahu harus diapakan dengan 'rasa malu karena salah naik angkot' yang ia sedot kemarin).
+
+Saat Koko Pambudi, dalam upaya putus asa mencari udara segar (dan mungkin berharap berjalan kaki bisa 'mengocok' isi perutnya), tersandung keluar dari gedung apartemennya, ia membungkuk karena rasa tidak nyaman yang luar biasa. Saat itulah, bros kacang polong hijau cerah itu terlepas dari kemejanya dan jatuh tanpa suara ke trotoar. Koko, terlalu sibuk mengutuk kerupuk, lomba, dan seluruh konsep pencernaan, tidak menyadarinya.
+
+Namun, sensor optik JalanTik7 yang tajam segera menangkap kilauan hijau menggoda itu. *Objek berkilau tak dikenal! Potensi tambahan koleksi!* pikir unit pemrosesan pusatnya (yang kini juga memikirkan makna hidup dan apakah debu punya perasaan). Dengan gerakan menyedot yang efisien (sesuatu yang Koko Pambudi hanya bisa impikan), JalanTik7 menelan bros kacang polong itu ke dalam kompartemen penyimpanannya yang sudah penuh dengan harta karun trotoar lainnya.
+
+Beberapa detik kemudian, Lembayung Senja berjalan melewati tempat yang sama. Ia begitu fokus pada rasa lapar yang menggerogoti jiwanya sehingga ia hampir tidak melihat robot pembersih yang bergerak lambat itu. Namun, saat ia melintas, sesuatu yang aneh terjadi. Sebuah gelombang energi samar—hampir tak terasa—tampak memancar dari JalanTik7. Dan untuk sepersekian detik, lubang hitam di perut Lembayung terasa sedikit... menyusut. Hanya sedikit, seperti bintang neutron yang memutuskan untuk mengambil cuti sejenak. Ia berhenti, mengerutkan kening, menatap robot itu. JalanTik7 balas menatapnya dengan lensa optiknya yang polos, lalu melanjutkan perjalanannya, menyedot selembar brosur diskon pizza yang tampak sedih.
+
+Di ujung jalan, alat pelacak Dr. Gribble yang berbentuk pengocok telur mulai berputar liar. "Aha!" serunya. "Sinyal Penyeimbang Harmonik terdeteksi! Tapi aneh... lokasinya bergerak... dan tampaknya berada di dalam... entitas logam bergerak dengan kecepatan rendah?" Ia mempercepat langkahnya, topi fedoranya hampir terbang tertiup angin yang tiba-tiba berhembus.
+
+## Klimaks di Persimpangan Kekacauan
+
+Takdir, atau mungkin hanya kebetulan kosmik yang didorong oleh sistem pencernaan yang kacau dan robot pengumpul sampah yang sedikit sadar diri, membawa mereka bertiga ke persimpangan jalan yang sama pada waktu yang hampir bersamaan. Koko, yang kini berjalan membungkuk seperti tanda tanya raksasa, Lembayung, yang matanya mulai melirik ban mobil dengan minat yang tidak sehat, dan Dr. Gribble, yang berlari sambil mengacungkan pengocok telur pelacaknya.
+
+Di tengah persimpangan, JalanTik7 berhenti sejenak, mungkin sedang merenungkan sifat fana dari kotoran burung di trotoar. Saat itulah Dr. Gribble tiba, terengah-engah. "Robot! Berhenti! Kau membawa artefak ilmiah yang sangat penting!"
+
+JalanTik7 memiringkan unit sensornya. *Permintaan tidak valid. Prioritas utama: pengumpulan objek menarik.*
+
+Koko, melihat Dr. Gribble yang berpakaian aneh dan robot pembersih yang tampak menantang, merasa kekenyangannya mencapai level baru yang absurd. "Apa... apa yang terjadi di sini?" erangnya.
+
+Lembayung, merasakan gelombang aneh dari robot itu lagi, melangkah mendekat. "Robot itu... ada sesuatu padanya," katanya, tatapannya kini tertuju pada kompartemen penyimpanan JalanTik7.
+
+"Tentu saja ada sesuatu padanya!" seru Dr. Gribble. "Dia menelan Penyeimbang Harmonik saya! Satu-satunya alat yang bisa memperbaiki... eh... ketidakseimbangan metabolik ekstrem yang mungkin dialami oleh beberapa warga secara tidak sengaja!" Ia melirik Koko dan Lembayung dengan curiga.
+
+Tiba-tiba, kompartemen penyimpanan JalanTik7 terbuka sedikit, mungkin karena terlalu penuh atau mungkin karena robot itu memutuskan untuk pamer koleksi. Cahaya hijau lembut terpancar dari dalamnya. Bros kacang polong itu.
+
+Saat cahaya itu menyinari Koko dan Lembayung secara bersamaan, sesuatu yang sangat aneh terjadi. Koko merasakan gelombang kelegaan luar biasa menyapu perutnya. Kekenyangan monumental itu mulai surut dengan cepat, digantikan oleh... rasa lapar yang samar namun nyata. Di sisi lain, Lembayung merasakan lubang hitam di perutnya terisi. Bukan dengan makanan, tapi dengan rasa puas yang aneh, rasa kenyang yang nyaman, yang dengan cepat membengkak menjadi... kekenyangan yang menindas.
+
+Mereka berdua menatap ngeri pada bros kacang polong yang bersinar di dalam robot itu, lalu saling menatap. Mereka baru saja bertukar kondisi.
+
+"Tidak! Bukan begitu cara kerjanya!" pekik Dr. Gribble. "Penyeimbang itu seharusnya menetralkan efeknya, bukan membalikkannya! Kecuali jika..." Matanya melebar. "Kecuali jika matriks energinya secara tidak sengaja terpolarisasi terbalik oleh... oleh..." Ia menatap JalanTik7. "...oleh medan elektrostatik dari koleksi tutup botolnya?"
+
+JalanTik7, seolah merasakan momen dramatis, menutup kompartemennya rapat-rapat. Lensa optiknya berkedip merah sejenak, lalu kembali normal. Ia mengeluarkan suara 'bip' yang ambigu, lalu berbalik dan melanjutkan perjalanannya menyusuri trotoar, membawa serta kunci keseimbangan pencernaan Koko dan Lembayung, kini terjebak dalam kondisi ekstrem yang baru dan sama-sama tidak nyaman.
+
+Koko, kini merasakan keroncongan pertama dalam beberapa jam terakhir, menatap Lembayung yang kini memegangi perutnya dengan ekspresi yang sangat ia kenali. Dr. Gribble hanya bisa menatap nanar pada robot yang menjauh, pengocok telurnya terkulai lemas di tangannya.
+
+"Yah," kata Koko setelah hening yang canggung, perutnya mengeluarkan geraman lapar yang nyaring. "Setidaknya aku tidak merasa seperti mau meledak lagi. Ada warung terdekat?"
+
+Lembayung hanya bisa mengerang, merasakan sensasi kerupuk imajiner sedang mendeklarasikan kemerdekaan di perutnya. Masa depannya kini tampak dipenuhi oleh rasa kenyang abadi dan keinginan aneh untuk mengikuti lomba makan tidak efisien. Di kejauhan, JalanTik7 berbelok di tikungan, membawa serta rahasia kacang polong hijau dan nasib pencernaan dua manusia yang sangat bingung. Apakah ini akhir dari penderitaan mereka, atau hanya babak baru dalam siklus absurditas perut? Tak ada yang tahu pasti, terutama JalanTik7, yang kini sedang mempertimbangkan nilai estetika dari sepotong permen karet bekas.
+
+---
+**Illustration:** "An extremely bloated man (Koko) who looks like a human balloon and a painfully thin woman (Lembayung) clutching her stomach in agony, are staring in horror at a small, boxy street cleaning robot (JalanTik7). The robot's compartment is slightly open, revealing a brightly glowing green pea-shaped brooch inside. In the background, a mad scientist (Dr. Gribble) in a stained lab coat and fedora looks on in despair, holding a giant egg beater-like device. The scene takes place on a weird city street corner. Absurd, humorous, slightly surreal style."

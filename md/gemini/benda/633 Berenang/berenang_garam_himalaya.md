@@ -1,0 +1,76 @@
+# Ketika Air Kolam Terasa Lebih Bijaksana Dari Biasanya
+
+Di Kota Sumber Asin, sebuah permukiman yang namanya terdengar seperti lelucon geologis namun dianggap sangat normal oleh penduduknya, terdapat sebuah fasilitas publik yang menjadi episentrum keanehan lokal: Kolam Renang Umum Tirta Nirwana Merah Jambu. Bukan karena arsitekturnya yang menyerupai kue lapis raksasa yang sedikit meleleh, bukan pula karena jadwal aerobik airnya yang menggunakan musik gambus-disko eksperimental. Keunikannya terletak pada airnya. Alih-alih klorin yang menusuk hidung atau air sumur biasa, kolam ini diisi larutan pekat garam Himalaya murni, yang dijaga pada suhu konstan 37,7 derajat Celcius dengan sistem pemanas geotermal yang ditenagai oleh semangat kolektif warga saat menonton pertandingan bulu tangkis tingkat RT. Berenang di sini bukan sekadar olahraga, melainkan sebuah pengalaman transendental yang ambigu.
+
+## Penjaga Garam dan Rutinitas Merah Jambu
+
+Pak Sobirin adalah Maestro Garam, gelar tidak resmi yang ia sematkan sendiri, untuk posisi resminya sebagai kepala penjaga dan petugas kebersihan Kolam Renang Tirta Nirwana Merah Jambu. Pria paruh baya dengan kumis yang bentuknya selalu berubah tergantung tingkat keasinan udara ini memperlakukan pekerjaannya dengan keseriusan seorang filsuf yang merenungkan sifat alam semesta, atau setidaknya, sifat butiran garam. "Ini bukan sekadar menjaga kolam," sering ia berkata pada siapa saja yang mau (atau tidak mau) mendengar, biasanya pada patung lumba-lumba keramik di dekat pancuran bilas, "Ini menjaga keseimbangan vibrasi kosmik lokal. Garam ini... dia punya perasaan."
+
+Rutinitas Pak Sobirin melibatkan pengukuran kadar garam dengan hidrometer antik yang ia warisi dari kakeknya (seorang pembuat acar legendaris), membersihkan filter partikel garam berukuran nano dengan sikat gigi elektrik bekas yang dimodifikasi, dan sesekali berbicara menenangkan pada pompa air jika terdengar suara "mengerang" yang menurutnya adalah tanda "kelelahan eksistensial pompa". Ia juga memiliki ritual rahasia: mengumpulkan kristal garam merah jambu berukuran sempurna yang kadang terdampar di pinggir kolam untuk ia bawa pulang. Konon, garam ini membuat rasa mi instan di rumahnya mencapai level "pencerahan rasa bintang lima".
+
+Para pengunjung kolam ini adalah kumpulan individu yang tak kalah eksentrik. Mereka datang bukan hanya untuk mengapung dengan gaya aneh akibat daya apung air garam yang tinggi, tapi juga mengejar berbagai "manfaat" yang lebih sering beredar dari mulut ke mulut daripada terbukti secara ilmiah. Kolam ini adalah magnet bagi mereka yang mencari solusi cepat untuk masalah kehidupan yang rumit, atau sekadar ingin merasakan sensasi kulit yang terasa seperti diasinkan secara perlahan.
+
+## Para Pencari Makna dalam Larutan Garam
+
+Salah satu pelanggan tetap yang paling mencolok adalah Bu Lilis. Seorang wanita paruh baya yang selalu tampil modis meskipun hanya untuk berendam di air asin, Bu Lilis adalah penganut setia setiap tren kesehatan alternatif yang muncul di majalah gaya hidup atau grup percakapan daring. Baginya, Kolam Tirta Nirwana Merah Jambu adalah kuil detoksifikasi dan peremajaan. Ia yakin seratus persen bahwa berendam setiap pagi pukul 07:13 (tidak boleh lebih, tidak boleh kurang) akan memberikannya kulit sehalus sutra Langka dan kemampuan prekognisi ringan.
+
+"Kemarin aku tahu persis kapan Pak RT akan kehabisan pulsa listriknya," bisiknya penuh kemenangan pada Pak Sobirin suatu pagi, sambil memeluk erat pelampung kesayangannya yang berbentuk flamingo berwarna jingga pucat—sebuah benda yang tampaknya selalu menemaninya, seolah bagian dari ritualnya. Pelampung itu sendiri terlihat sedikit lelah, warnanya agak pudar di beberapa bagian, dan matanya yang terbuat dari plastik hitam menatap kosong ke arah permukaan air yang berkilauan merah jambu. Sejauh ini, "kekuatan" Bu Lilis memang belum bisa meramal nomor lotre atau mencegah ban motornya kempes, tapi kemampuannya menebak menu makan siang kucing tetangga memang semakin akurat.
+
+Lain lagi dengan Joko, seorang pemuda berwajah sendu yang dijuluki "Si Penyelam Pikiran" oleh beberapa pengunjung usil. Joko menemukan bahwa air garam Himalaya pekat ini memiliki efek samping aneh padanya: ia bisa mendengar potongan-potongan pikiran acak dari orang-orang di sekitarnya. Sayangnya, alih-alih mendapatkan akses ke rahasia besar atau pemikiran mendalam, yang ia dengar kebanyakan adalah keluhan tentang tagihan listrik, rasa gatal di punggung yang tidak terjangkau, atau lirik lagu dangdut koplo yang terus berulang di kepala seseorang. "Ternyata isi kepala orang kebanyakan sama membosankannya dengan acara televisi tengah malam," keluhnya pada dirinya sendiri, sambil berusaha mengapung telentang dan mengabaikan suara internal kolektif yang membicarakan harga cabai yang naik. Pengalaman ini, bukannya mencerahkan, malah membuatnya semakin yakin bahwa kesendirian adalah kemewahan.
+
+Di sudut kolam yang paling tenang, sering terlihat Profesor Arundati sedang sibuk dengan peralatannya yang tampak seperti gabungan antara alat laboratorium kimia dan perkakas dapur. Profesor Arundati, seorang akademisi dari Universitas Lokal Entah Di Mana dengan fokus riset pada "Metafisika Garam Terapan", menyewa area tersebut untuk eksperimennya yang ambisius. Ia membawa tabung reaksi, gelas ukur, dan sesekali sebuah pemanggang roti listrik yang ia klaim berfungsi sebagai "stabilisator medan kuantum". Teorinya adalah bahwa garam Himalaya, dengan struktur kristal uniknya, merupakan portal ke dimensi lain atau setidaknya dapat digunakan untuk mengirim pesan singkat ke masa lalu (sejauh ini, pesan terkirim yang terkonfirmasi hanyalah "jangan lupa beli terasi" yang secara misterius muncul di daftar belanja istrinya kemarin). "Kita berada di ambang penemuan besar!" serunya pada Pak Sobirin, sambil mengukur pH air kolam dengan kertas lakmus yang kemudian ia cicipi sedikit. "Atau setidaknya, kita bisa membuat acar mentimun yang sangat enak."
+
+## Ketika Flamingo Berbisik dan Air Berpantun
+
+Suatu Selasa pagi yang cerah dan asin seperti biasanya, sesuatu yang aneh terjadi di Kolam Tirta Nirwana Merah Jambu. Keanehan ini bahkan melampaui standar keanehan yang sudah tinggi di tempat itu. Dimulai sekitar pukul 09:00 pagi, tepat setelah sesi senam air lansia yang dipimpin oleh instruktur robotik bernama "BugarBot 3000". Semua orang yang berada di dalam atau baru saja keluar dari kolam tiba-tiba mendapati diri mereka hanya bisa berbicara dalam bentuk pantun. Bukan pantun berkualitas tinggi, tentu saja, melainkan pantun dadakan yang seringkali tidak nyambung dan sedikit memaksa.
+
+"Air asin terasa di kulit ari," kata seorang bapak-bapak yang sedang membilas diri, "Dompetku tipis di akhir hari."
+
+"Berenang pagi badan pun segar," sahut istrinya dari bilik sebelah, "Nanti siang masak tumis agar-agar."
+
+Pak Sobirin, yang sedang mencoba memperbaiki keran air yang menetes dengan irama polka, mendapati dirinya berseru, "Keran ini bocor sungguh menyebalkan / Semoga gajiku segera dinaikkan!" Ia langsung menutup mulutnya, kaget dengan refleks verbalnya sendiri.
+
+Bu Lilis, yang baru saja selesai dengan ritual rendamannya, mencoba mengeluh tentang fenomena aneh ini kepada Profesor Arundati, namun yang keluar adalah, "Profesor, lihatlah tingkah polah / Bicara normal kok jadi susah?"
+
+Profesor Arundati, bukannya panik, malah terlihat bersemangat. "Fenomena linguistik sungguh menarik / Mungkin ini efek medan magnetik?" jawabnya sambil mencatat dengan cepat di buku notes anti-airnya. "Atau mungkin garamnya lagi puitik?"
+
+Joko Si Penyelam Pikiran merasakan hal yang lebih aneh lagi. Pikiran-pikiran yang ia dengar kini juga berbentuk pantun. 💭 *Perut keroncongan minta diisi / Nasi uduk pakai teri.* 💭 *Cicilan motor kapan lunasnya / Kepala pusing mikirinnya.* Hal ini membuat kepalanya semakin berdenyut.
+
+Kepanikan ringan mulai menyebar. Orang-orang mencoba berbicara normal, tapi setiap kalimat secara otomatis terstruktur menjadi sampiran dan isi. Diskusi serius terdengar seperti pertunjukan lenong yang gagal. Bahkan pengumuman dari pengeras suara yang biasanya membacakan tata tertib kolam, kini terdengar seperti ini: "Buah nangka buah kedondong / Dilarang keras berlari di lorong. Burung dara terbang melayang / Jaga barang bawaan masing-masing, sayang."
+
+## Investigasi Puitis dan Teori Asin
+
+Pak Sobirin, sebagai penanggung jawab tertinggi (setidaknya dalam pikirannya), merasa perlu mengambil tindakan. "Harus kita cari sumber masalah / Sebelum semua orang jadi gila!" gumamnya (tentu saja, dalam bentuk pantun). Ia memulai investigasinya dengan memeriksa panel kontrol suhu dan kadar garam. Semuanya tampak normal, kecuali lampu indikator "Mood Garam" yang biasanya berwarna merah jambu tenang, kini berkedip-kedip dengan warna nila ceria. Manual operasional tidak menjelaskan apa arti warna nila ceria.
+
+Bu Lilis punya teori sendiri. "Pasti ini garamnya oplosan / Kualitasnya sudah diturunkan!" tuduhnya sambil menunjuk-unjuk ke arah tumpukan karung garam di gudang penyimpanan. "Kemarin rasanya lebih nendang / Sekarang bikin lidah jadi tegang!" Ia mencurigai pemasok garam baru yang menawarkan harga lebih murah dengan janji "vibrasi positif ekstra".
+
+Joko, meskipun pusing, mencoba berkonsentrasi mendengarkan "pikiran" air garam itu sendiri. Setelah beberapa saat mengerutkan kening dan sesekali bergumam "ikan sepat ikan gabus...", ia melaporkan temuannya: "Garamnya tidak marah atau sedih / Tapi dia merasa sedikit... geli?" Ini tentu saja tidak membantu, tapi setidaknya konsisten dengan tingkat absurditas situasi.
+
+Profesor Arundati adalah yang paling sistematis. Ia mengambil sampel air, mengukurnya dengan berbagai alat aneh, dan bahkan mencoba "berkomunikasi" dengan air menggunakan seruling bambu yang ia klaim dapat menghasilkan frekuensi resonansi garam. "Struktur molekul H2O tampak stabil / Namun ada anomali tak kasatmata tapi riil!" jelasnya. "Mungkin ada kebocoran interdimensional minor / Atau... jangan-jangan ini ulah si flamingo?"
+
+Semua mata tertuju pada pelampung flamingo jingga pucat milik Bu Lilis yang sedang mengapung tenang di sudut kolam. "Flamingo saya tak mungkin berulah / Dia hanya pelampung yang tak bersalah!" protes Bu Lilis, memeluk pelampungnya lebih erat.
+
+Pak Sobirin mendekati pelampung itu dengan curiga. Ia teringat sesuatu. Beberapa hari yang lalu, saat membersihkan kolam, ia melihat Bu Lilis menambal sebuah lubang kecil di pelampung itu dengan selotip berwarna pelangi dan semacam lem super beraroma permen karet. "Bu Lilis, lem apa yang dipakai / Untuk menambal si flamingo ini?" tanyanya, nadanya serius meski tetap berpantun.
+
+Bu Lilis tampak gugup. "Itu lem super edisi spesial / Katanya mengandung partikel kristal..." jawabnya terbata-bata. "Dapat bonus waktu beli vitamin herbal / Katanya bisa bikin awet dan kekal."
+
+Profesor Arundati langsung menyambar pelampung itu (setelah meminta izin dengan pantun: "Pinjam sebentar si unggas plastik / Untuk dianalisis secara saintifik"). Dengan hati-hati, ia mengupas selotip pelangi itu. Di bawahnya, terlihat bekas lem yang kini tampak sedikit menggelembung dan mengeluarkan buih-buih halus saat bersentuhan dengan air garam. "Aha!" seru Profesor Arundati. "Lem ini... komposisi kimianya sangat ganjil! Ada *Polyvinyl Absurdateta*, *Ekstrak Tawa Terbahak-bahak Sintetis*, dan... astaga... sedikit *bubuk rima instan*!"
+
+## Normalitas yang Kembali Aneh
+
+Ternyata, lem super edisi spesial itu adalah produk eksperimental dari sebuah perusahaan rintisan yang gagal, yang mencoba menggabungkan teknologi perekat dengan "terapi humor kuantum". Kandungan *bubuk rima instan*-nya, yang seharusnya tidak aktif, bereaksi secara tak terduga dengan konsentrasi tinggi garam Himalaya dan suhu air yang spesifik. Reaksi kimia aneh ini melepaskan gas tak berwarna dan tak berbau (tapi sangat puitis) ke dalam air, yang kemudian memengaruhi pusat bahasa di otak siapa saja yang menghirup uapnya atau bersentuhan dengan airnya.
+
+Solusinya ternyata cukup sederhana, meskipun tetap aneh. Profesor Arundati, setelah melakukan perhitungan rumit yang melibatkan konstanta Planck dan resep bolu kukus neneknya, menyimpulkan bahwa reaksi kimia tersebut bisa dinetralkan dengan menambahkan sedikit cuka apel dan membacakan prosa yang sangat membosankan (seperti laporan pajak tahunan) ke dalam air melalui pengeras suara bawah air.
+
+Pak Sobirin segera melaksanakan instruksi tersebut. Ia menuangkan sebotol cuka apel ke dalam kolam (membuat aromanya jadi seperti acar raksasa) dan membacakan manual perawatan pompa air halaman 57-62 dengan nada monoton. Perlahan tapi pasti, efek pantun mulai memudar. Orang-orang mulai bisa berbicara normal lagi, meskipun dengan sedikit efek samping berupa keinginan aneh untuk makan rujak cingur atau tiba-tiba memahami lelucon bapak-bapak.
+
+Bu Lilis merasa lega sekaligus sedikit malu karena pelampung kesayangannya menjadi biang keladi. Namun, ia segera menemukan "hikmah" di balik kejadian itu. "Setidaknya sekarang aku punya cerita seru / Untuk dibagikan di grup arisan ibu-ibu!" katanya ceria. Pelampung flamingonya kini disimpan di loker, digantikan sementara oleh pelampung donat biasa.
+
+Joko Si Penyelam Pikiran adalah yang paling bersyukur. Suara-suara di kepalanya kembali menjadi gumaman acak yang membosankan, bukan lagi rentetan pantun yang menyiksa. Ia bahkan merasa sedikit lebih optimis tentang kemanusiaan, atau setidaknya, tentang kemampuan otaknya untuk memfilter kebisingan.
+
+Profesor Arundati mencatat semua kejadian itu dengan detail, berencana menulis makalah berjudul "Pengaruh Perekat Humor Kuantum terhadap Struktur Linguistik dalam Larutan Garam Himalaya Jenuh: Studi Kasus Kolam Renang Tirta Nirwana Merah Jambu". Ia yakin ini akan membuatnya memenangkan Penghargaan Ig Nobel.
+
+Pak Sobirin kembali ke rutinitasnya, meskipun sekarang ia sedikit lebih waspada terhadap pelampung berbentuk binatang dan produk berlabel "edisi spesial". Lampu indikator "Mood Garam" kembali berwarna merah jambu tenang. Kehidupan di Kolam Renang Tirta Nirwana Merah Jambu kembali normal—atau setidaknya, senormal mungkin untuk sebuah tempat di mana airnya lebih asin dari lautan dan konon bisa membuatmu berbicara dengan perabotan jika kau berendam cukup lama di bawah bulan purnama. Tapi itu cerita untuk hari lain.
+
+---
+**Illustration:** "A slightly surreal swimming pool filled with pink, sparkling Himalayan salt water. In the center, a middle-aged woman (Bu Lilis) wearing a fashionable swim cap is awkwardly trying to stay afloat next to a large, slightly deflated, pale orange flamingo floatie that has rainbow-colored tape on it. Around them, other swimmers look confused; one man (Pak Sobirin) in a guard uniform is cautiously poking the flamingo floatie with a pool skimmer, while another man (Joko) floats on his back looking melancholic, and a woman in a lab coat (Professor Arundati) excitedly takes notes using a waterproof notepad near a bizarre setup of beakers and a toaster oven at the pool's edge. The pool architecture resembles a slightly melted layer cake."

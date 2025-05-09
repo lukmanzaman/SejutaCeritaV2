@@ -1,0 +1,78 @@
+# Riwayat Warna-warni dan Tekanan Hidrolik di Kota Garis Bawah
+
+Pak Bronto adalah seorang pria yang hidupnya ditata serapi tumpukan kertas HVS A4 kuarto 80 gram dalam lemari arsip anti-rayapnya. Di Kota Garis Bawah, sebuah metropolis yang terkenal karena trotoarnya yang selalu tampak seperti baru digarisbawahi dengan kapur ajaib, Pak Bronto bekerja sebagai akuntan spesialis rekonsiliasi selisih nol koma nol satu rupiah. Namun, gairah sejatinya terletak pada koleksi highlighter—atau stabilo, sebagaimana ia lebih suka menyebutnya—yang memenuhi satu rak khusus di ruang kerjanya, diurutkan berdasarkan spektrum warna yang bahkan lebih presisi daripada diagram kromatisitas CIE 1931. Di antara rutinitas menghitung dan mengurutkan, ia ditemani Kliwon, seekor kapibara peliharaan yang memiliki bakat aneh dalam menilai tekanan air dan ketahanan material plastik.
+
+## Penemuan yang Mencerahkan (Secara Harfiah dan Metaforis)
+
+Suatu Selasa sore yang gerimisnya turun dengan irama ketukan mesin tik manual, Pak Bronto sedang meninjau kembali laporan pengeluaran dana konsumsi rapat koordinasi panitia festival sendok garpu tingkat kecamatan. Merasa perlu menandai pos anggaran "Kerupuk Udang Super Jumbo Istimewa", ia meraih stabilo kuning neon kesayangannya, merek "Cahaya Permanen Abadi". Ketika ujung serat stabilo itu meluncur di atas kertas, sesuatu yang aneh terjadi. Laporan setebal 50 halaman itu terasa... lebih ringan.
+
+Awalnya, Pak Bronto mengira itu hanya efek plasebo akibat kelelahan mata atau mungkin pengaruh teh melati tubruk yang baru diseduhnya. Tapi rasa penasarannya, yang biasanya hanya terpicu oleh ketidaksesuaian angka di neraca lajur, kini bangkit. Ia mencoba menyorot staples besi di mejanya. Staples itu tidak melayang, tentu saja, tapi ketika diangkat, terasa ada pengurangan bobot yang subtil, seolah-olah gravitasi sedang berbaik hati memberinya diskon kecil.
+
+Eksperimen pun dimulai. Stabilo merah jambu? Objek yang disorot mengeluarkan aroma samar permen karet rasa stroberi selama beberapa menit. Stabilo biru langit? Sentuhan pada area yang disorot memberikan efek ketenangan sesaat, mirip perasaan setelah berhasil menemukan kuitansi yang hilang. Stabilo hijau lumut? Membuat tanaman hias di dekatnya tumbuh 0.05 milimeter lebih cepat dalam satu jam (diukur dengan kaliper digital presisi tinggi). Stabilo oranye? Menyebabkan kelupaan minor sesaat – seperti lupa di mana meletakkan kacamata padahal sedang dipakai.
+
+Pak Bronto, seorang pria yang dunianya dibangun di atas kepastian angka dan keteraturan absolut, kini berhadapan dengan ketidakpastian kuantum dalam bentuk alat tulis kantor. Alih-alih panik, jiwa akuntannya justru melihat potensi efisiensi. Map berisi dokumen pajak yang berat? Sorot dengan kuning neon. Kliwon gelisah karena suara mesin pemotong rumput tetangga? Sorot alas tidurnya dengan biru langit. Kehabisan pengharum ruangan? Sedikit sentuhan merah jambu pada tirai jendela. Dunia Pak Bronto menjadi sedikit lebih ringan, lebih tenang, dan kadang-kadang beraroma artifisial.
+
+## Persaingan Alat Tulis yang Sengit
+
+Kabar mengenai keajaiban kecil di ujung stabilo Pak Bronto entah bagaimana menyebar di kalangan kolektor alat tulis eksentrik Kota Garis Bawah. Mungkin melalui forum daring tersembunyi bernama "PapirusMania" atau sekadar obrolan di toko kertas langganan yang dindingnya dipenuhi contoh warna pulpen gel. Yang jelas, berita itu sampai ke telinga Ibu Jenggala.
+
+Ibu Jenggala adalah rival tak resmi Pak Bronto dalam hal kelangkaan koleksi. Jika Pak Bronto fokus pada presisi warna stabilo, Ibu Jenggala mengoleksi penghapus dengan bentuk-bentuk aneh – dari replika miniatur Candi Borobudur hingga penghapus berbentuk brokoli yang diklaim dapat menghapus kenangan pahit masa lalu (klaim yang belum terverifikasi secara ilmiah, tentu saja). Mendengar tentang stabilo berkhasiat milik Pak Bronto, ambisinya terusik. Ia membayangkan potensinya: menyorot peta kota dengan warna tertentu untuk mengatur ulang rute migrasi burung merpati atau mungkin menyorot tagihan listrik agar terasa lebih ringan saat dibayar.
+
+Pendekatan pertama Ibu Jenggala terbilang halus. Ia mengirim utusan, seorang kurir bersepeda yang mengenakan helm berbentuk rautan pensil raksasa, untuk menawarkan harga yang tidak masuk akal untuk satu set stabilo "Cahaya Permanen Abadi" edisi vintage. "Ibunda Jenggala bersedia menukar dengan tiga penghapus berbentuk tapir langka dan satu set pensil warna edisi terbatas yang tintanya terbuat dari sari bunga pukul empat," demikian pesan yang tertulis di kertas memo beraroma kayu cendana.
+
+Pak Bronto, yang menganggap stabilo-stabilo ajaibnya sebagai bagian dari sistem keteraturan barunya, menolak dengan sopan namun tegas. Ia menulis surat balasan di atas kertas folio bergaris, menjelaskan bahwa nilai sentimental dan fungsional stabilo tersebut melampaui nilai tukar material apa pun, bahkan jika itu melibatkan penghapus tapir yang sangat menggiurkan.
+
+Penolakan itu hanya memicu determinasi Ibu Jenggala. Ia beralih ke taktik yang lebih... langsung. Pernah suatu pagi, Pak Bronto menemukan seekor merpati pos hinggap di jendela ruang kerjanya, bukan membawa surat, tapi sebuah spanduk mini bertuliskan, "Jual Stabilomu atau Hadapi Konsekuensi Kromatik!" Di lain waktu, saat acara "Debu Bersama Serentak" tahunan Kota Garis Bawah (sebuah tradisi di mana seluruh warga membersihkan debu di rumah masing-masing pada jam yang sama untuk menciptakan efek angin mikro yang konon baik untuk sirkulasi udara kota), Ibu Jenggala, menyamar sebagai petugas sensus kebersihan, mencoba menyelinap dan menukar stabilo ajaib Pak Bronto dengan stabilo biasa merek "Terang Benderang Sekali". Untungnya, Kliwon, dengan indra penciumannya yang tajam terhadap aroma plastik berkualitas rendah, mengeluarkan suara mendengus curiga yang menggagalkan upaya tersebut.
+
+Menyadari koleksinya dalam bahaya, Pak Bronto merasa perlu meningkatkan pertahanan. Ia tidak mungkin membawa rak stabilo-nya ke mana-mana. Solusinya datang dalam bentuk sebuah pistol air. Bukan sembarang pistol air, melainkan model kustom bernama "Hidro-Deflektor 5000", yang dirancangnya sendiri dengan bantuan tutorial daring dan konsultasi teknis dari Kliwon (yang memberikan masukan berharga mengenai tekanan optimal dan jenis nozel yang paling efisien untuk cipratan defensif jarak menengah). Pistol air itu diisi dengan air mineral murni, kadang-kadang dicampur setetes tinta stabilo biru untuk efek menenangkan target secara halus, atau setetes tinta kuning untuk membuat pistolnya terasa sedikit lebih ringan saat digenggam.
+
+## Duel Basah di Bawah Naungan Garis Trotoar
+
+Konfrontasi antara Pak Bronto dan Ibu Jenggala tak terhindarkan. Pertemuan pertama terjadi di Taman Aksara, sebuah taman kota yang bangku-bangkunya berbentuk huruf-huruf alfabet raksasa. Ibu Jenggala, membawa payung yang dimodifikasi menjadi perisai dan sebuah pistol air model lama berbentuk ikan badut, mencoba menyergap Pak Bronto yang sedang menikmati bekal roti lapis sambil membaca jurnal akuntansi terbaru.
+
+"Serahkan stabilo-stabilo itu, Bronto! Mereka pantas mendapatkan pemilik yang visinya lebih berwarna!" seru Ibu Jenggala, sambil melepaskan tembakan air pertama yang mendarat di ujung sepatu Pak Bronto.
+
+Pak Bronto, dengan ketenangan seorang auditor yang menemukan ketidaksesuaian, mengangkat Hidro-Deflektor 5000-nya. "Stabilo ini berada dalam yurisdiksi keteraturan saya, Ibu Jenggala. Mundur, atau rasakan kekuatan hidrolik yang terkalibrasi!"
+
+Maka dimulailah duel pistol air paling absurd dalam sejarah Kota Garis Bawah. Cipratan air (sebagian beraroma samar permen karet atau berefek menenangkan) melesat di antara bangku huruf 'G' dan 'H'. Beberapa pengunjung taman berhenti sejenak, mengira itu bagian dari pertunjukan seni jalanan interaktif, sebelum melanjutkan aktivitas mereka. Kliwon, yang duduk tenang di bawah bangku 'K', sesekali mengangguk menilai teknik semprotan Pak Bronto. Duel berakhir imbang ketika keduanya kehabisan amunisi dan menyadari bahwa mereka membuat halaman buku Pak Bronto basah kuyup. Mereka saling menatap dengan sengit, lalu mengangguk singkat sebelum berpisah, masing-masing merencanakan strategi berikutnya.
+
+Duel-duel kecil terus terjadi di lokasi-lokasi tak terduga: di antrean toko kelontong saat membeli kecap manis, di perpustakaan daerah (di mana mereka ditegur keras oleh pustakawan karena menciptakan kelembaban berlebih di dekat rak buku langka), bahkan di tengah seminar motivasi bertajuk "Menemukan Warna Sejati dalam Hidup Anda" (ironisnya). Persaingan mereka menjadi semacam legenda urban lokal, "Perang Tinta dan Air Kota Garis Bawah".
+
+Pak Bronto terus menyempurnakan Hidro-Deflektor 5000-nya, menambahkan fitur pengatur tekanan variabel dan kompartemen kecil untuk menyimpan stabilo darurat. Ibu Jenggala, di sisi lain, mulai bereksperimen dengan aditif air yang aneh – pernah ia mencoba mencampur airnya dengan jus bit (untuk efek warna dramatis) dan ekstrak daun mint (untuk sensasi dingin yang mengganggu). Kliwon menjadi semacam wasit tidak resmi, kehadirannya yang tenang di pinggir arena duel seringkali menjadi penentu kapan gencatan senjata sementara harus dilakukan (biasanya saat waktunya makan camilan wortel).
+
+## Klimaks Kromatik di Festival Stabilo Meriah
+
+Puncak perseteruan terjadi saat Festival Stabilo Meriah tahunan. Ini adalah acara terbesar di Kota Garis Bawah, di mana warga merayakan kecintaan mereka pada alat tulis berwarna cerah. Ada lomba mewarnai raksasa, parade kendaraan hias berbentuk stabilo, dan tentu saja, pameran koleksi alat tulis langka. Pak Bronto, sebagai kolektor terhormat, diundang untuk memamerkan sebagian kecil koleksinya (yang non-ajaib, tentu saja).
+
+Namun, Ibu Jenggala punya rencana lain. Ia tahu Pak Bronto pasti akan membawa setidaknya beberapa stabilo ajaibnya untuk keperluan pribadi (menenangkan diri sebelum pidato pembukaan pameran, misalnya). Di puncak acara, saat semua mata tertuju pada pelepasan balon udara berbentuk stabilo raksasa, Ibu Jenggala berencana melancarkan serangan pamungkas.
+
+Ia telah menyiapkan sebuah meriam air skala besar, disamarkan sebagai bagian dari dekorasi panggung utama. Meriam itu diisi dengan air yang dicampur tinta stabilo oranye dalam konsentrasi tinggi. Teorinya: semprotan massal akan menyebabkan kelupaan singkat pada semua orang di area utama, termasuk Pak Bronto, memberinya kesempatan untuk mengambil alih stabilo-stabilo berharga itu tanpa perlawanan.
+
+Saat momen pelepasan balon tiba, dan perhatian semua orang terangkat ke langit, Ibu Jenggala memberi isyarat. Meriam air mulai berputar, mengarah ke panggung kehormatan tempat Pak Bronto berdiri, tampak sedikit cemas. Namun, Pak Bronto, yang selalu waspada terhadap potensi ketidakteraturan, telah merasakan ada sesuatu yang janggal. Ia melihat kilatan oranye di dalam nozel meriam palsu itu.
+
+"Kliwon, Protokol Pelangi Darurat!" bisik Pak Bronto ke arah kapibara yang duduk di dekat kakinya, pura-pura mengunyah brosur festival. Kliwon, dengan cekatan yang mengejutkan untuk seekor hewan pengerat besar, mengaktifkan pompa mini yang terhubung ke Hidro-Deflektor 5000, yang kali ini diisi penuh dengan air bertinta stabilo biru langit.
+
+Tepat saat meriam Ibu Jenggala menembakkan semburan air oranye, Pak Bronto mengarahkan Hidro-Deflektor 5000 ke atas, ke arah jam menara kota yang besar di alun-alun. Dengan bantuan tekanan ekstra dari pompa Kliwon, semburan air biru pekat melesat tinggi, mengenai permukaan jam raksasa itu.
+
+Efeknya tidak terduga. Air oranye dari meriam Ibu Jenggala memang menyebar, menyebabkan kerumunan, termasuk Ibu Jenggala dan Pak Bronto sendiri, tiba-tiba mengerutkan kening, mencoba mengingat mengapa mereka ada di sana atau apa yang baru saja terjadi. Tapi cipratan air biru di jam menara, alih-alih hanya mewarnainya, tampaknya menyebarkan gelombang ketenangan lembut ke seluruh alun-alun.
+
+Orang-orang yang tadinya bingung karena efek oranye, kini merasa damai secara aneh. Mereka saling tersenyum tanpa alasan jelas. Ibu Jenggala menatap meriam airnya, lalu ke Pak Bronto, dan berkata, "Pistol air Anda modelnya bagus sekali, Pak. Tekanannya tampak stabil."
+
+Pak Bronto, masih sedikit linglung tapi merasakan kedamaian biru, menjawab, "Terima kasih, Ibu. Meriam Anda... sangat oranye. Warna yang ceria."
+
+Kliwon, tidak terpengaruh oleh kekacauan warna-warni itu, dengan tenang menggigit sepotong mentimun yang entah didapatnya dari mana.
+
+## Gencatan Senjata Berwarna dan Keseharian yang Digarisbawahi
+
+Kabut oranye kelupaan dan gelombang biru ketenangan akhirnya memudar setelah beberapa menit. Ingatan tentang persaingan kembali perlahan, tetapi intensitasnya berkurang drastis. Pak Bronto dan Ibu Jenggala saling pandang, bukan lagi dengan permusuhan, melainkan dengan semacam pengertian absurd yang baru ditemukan.
+
+Mereka tidak menjadi sahabat karib, tentu saja. Tapi mereka mencapai gencatan senjata alat tulis. Mereka setuju bahwa kekuatan stabilo ajaib terlalu aneh untuk diperebutkan secara agresif. Sebagai gantinya, mereka membuat perjanjian informal: sesekali, untuk proyek-proyek yang sangat spesifik dan saling menguntungkan, mereka akan bertukar pinjaman efek stabilo.
+
+Misalnya, Pak Bronto meminjamkan stabilo kuningnya kepada Ibu Jenggala untuk meringankan beban koleksi penghapus berbentuk gajah miliknya saat dipindahkan. Sebagai gantinya, Ibu Jenggala mengizinkan Pak Bronto menggunakan stabilo birunya (yang efek menenangkannya sedikit berbeda, lebih seperti ketenangan setelah minum cokelat panas di hari hujan) untuk menenangkan Kliwon saat ada parade drumben lewat di depan rumah. Stabilo oranye? Disimpan rapat-rapat, hanya digunakan dalam keadaan darurat absolut, seperti saat ingin melupakan episode serial TV yang sangat buruk.
+
+Kehidupan di Kota Garis Bawah kembali normal, atau senormal mungkin di kota yang trotoarnya selalu rapi dan memiliki festival tahunan untuk merayakan stabilo. Pak Bronto kembali ke rutinitas akuntansinya, meskipun kini mejanya sedikit lebih berwarna dan kadang-kadang beraroma permen karet. Ia masih merawat Hidro-Deflektor 5000-nya, seringkali di bawah pengawasan Kliwon yang kini dianggap sebagai ahli hidrolik kapibara terkemuka di lingkungan itu. Ibu Jenggala terus memperluas koleksi penghapusnya, sesekali mengirim kartu pos kepada Pak Bronto yang menampilkan penghapus berbentuk landmark dunia yang baru didapatnya.
+
+Kota Garis Bawah tetap menjadi tempat di mana hal-hal biasa seperti alat tulis bisa menjadi sumber keajaiban kecil dan persaingan sengit namun anehnya sopan. Dan di suatu tempat, di antara angka-angka dan garis-garis, Pak Bronto, Ibu Jenggala, dan Kliwon menemukan keseimbangan mereka sendiri, sebuah harmoni kromatik dalam dunia yang absurd, selalu rapi, dan digarisbawahi dengan baik.
+
+---
+**Illustration:** "A meticulously dressed accountant, Pak Bronto, holding a custom-made, overly engineered water pistol ('Hidro-Deflektor 5000'). He's aiming a thin stream of blue water towards a giant, slightly glowing city clock tower. Beside him, a large capybara, Kliwon, wearing tiny safety goggles, calmly operates a small, attached water pump. In the background, slightly out of focus, a woman (Ibu Jenggala) stands beside a large, orange-colored water cannon disguised as festival decoration, looking momentarily confused amidst a crowd experiencing a wave of calmness. The scene is set in a quirky town square ('Kota Garis Bawah') during a vibrant festival celebrating highlighters ('Festival Stabilo Meriah')."

@@ -1,0 +1,82 @@
+# Elegi Sepotong Taring di Gang Senggol Maut
+
+Reginald "Regi" Van Der Pijp adalah definisi berjalan dari antitesis stereotip. Sebagai seorang vampir—ya, makhluk malam penghisap darah yang legendaris itu—ia justru memiliki kecemasan sosial akut, alergi terhadap bulu kucing (terutama yang berwarna jingga terang), dan obsesi yang hampir patologis terhadap kebersihan serta ketertiban administratif. Kepindahannya ke Gang Senggol Maut, sebuah lorong terlupakan di sudut paling berdebu dan berbau kombinasi aneh antara oli bekas dan melati basi di kota metropolis yang hiruk pikuk, bukanlah pilihan gaya hidup yang glamor. Itu adalah hasil dari kenaikan harga sewa peti mati di pusat kota yang sudah tidak masuk akal, bahkan untuk standar makhluk abadi.
+
+Gang Senggol Maut sendiri adalah anomali geografis. Namanya yang mengancam sama sekali tidak sesuai dengan realitasnya yang membosankan. Satu-satunya 'maut' yang mungkin mengintai di sana adalah risiko tersandung tumpukan ban bekas atau terperosok ke dalam lubang got yang penutupnya hilang secara misterius tiga tahun lalu dan belum pernah diganti karena, menurut dinas tata kota, formulir permohonan penggantian penutup got hilang dalam sistem. Di ujung gang, terjepit di antara gudang onderdil mobil bekas yang dijaga seorang pria bernama Bejo dan sebuah tembok tinggi berlumut yang dihiasi grafiti abstrak menyerupai spageti tumpah, berdirilah bangunan sempit bertingkat dua yang kini menjadi kediaman baru Regi. Bangunan itu dulunya mungkin toko kelontong, atau mungkin tempat reparasi jam, atau mungkin keduanya sekaligus; sejarahnya kabur seperti ingatan Regi tentang abad ke-17.
+
+Hal pertama yang dilakukan Regi setelah memindahkan peti mati mahoni custom-nya (lengkap dengan lapisan beludru anti-alergi dan rak buku mini internal) adalah menata koleksi prangkon langka bergambar jamur-jamur Eropa Timur miliknya. Ia kemudian menghabiskan sore pertama dengan mencoba memahami instruksi manual mesin pembuat kopi *single-serve* barunya, yang tampaknya lebih rumit daripada perjanjian damai antar klan vampir di Transylvania era pertengahan. Di depan pintu masuknya, sebagai sentuhan dekoratif yang ia anggap 'modern minimalis', Regi meletakkan sebuah patung flamingo plastik berwarna pink pudar yang ia temukan di obralan toko barang antik. Salah satu kakinya patah, membuatnya berdiri miring dengan gaya yang Regi anggap artistik, namun orang lain mungkin anggap sebagai tanda kerusakan struktural yang menyedihkan.
+
+## Saksi Mata Berkumis dan Laporan Penuh Imajinasi
+
+Pak Bejo, penjaga malam gudang onderdil "Jaya Abadi Motor" (yang ironisnya tampak tidak jaya maupun abadi), adalah orang pertama yang menyadari kehadiran penghuni baru di bangunan sebelah. Pak Bejo adalah pria gempal berkumis tebal yang hidupnya berputar di antara tiga hal: kopi hitam kental, teka-teki silang koran kemarin, dan keyakinan bahwa dunia ini penuh konspirasi aneh yang hanya dia yang cukup jeli untuk melihatnya.
+
+Malam pertama Regi tinggal di Gang Senggol Maut, Pak Bejo melaporkan kepada ketua RT setempat (melalui pesan singkat yang penuh typo) bahwa ia melihat "sosok tinggi pucat berjubah hitam melayang-layang di depan jendela lantai dua, matanya merah menyala seperti bara api neraka." Kenyataannya, Regi hanya sedang kesulitan memasang tirai baru dan tidak sengaja menyalakan senter ponselnya ke arah matanya sendiri saat mencari sekrup yang jatuh. Jubah hitam itu? Itu hanya selimut tebal yang ia sampirkan di bahu karena pendingin ruangan barunya disetel terlalu dingin.
+
+Laporan Pak Bejo berikutnya lebih dramatis. Ia mengklaim mendengar "jeritan mengerikan diikuti tawa jahat membahana" dari bangunan sebelah sekitar pukul tiga pagi. Sebenarnya, itu adalah suara Regi yang frustrasi karena kalah main catur online melawan akun bernama 'PawnDestroyer69', diikuti dengan suara tawa kaleng dari sitkom lawas yang ia tonton untuk menenangkan diri.
+
+Ketua RT, Pak Sugeng, yang sudah kebal dengan laporan-laporan fantastis Pak Bejo (minggu lalu Pak Bejo mengklaim melihat alien berbentuk donat mencoba mencuri antena TV-nya), hanya membalas pesan itu dengan emoji jempol dan saran agar Pak Bejo mengurangi konsumsi kopi setelah jam makan malam. Ini membuat Pak Bejo semakin yakin bahwa ada konspirasi yang lebih besar untuk menutupi aktivitas mengerikan di Gang Senggol Maut. Ia mulai melakukan 'investigasi' sendiri, yang sebagian besar melibatkan mengintip dari balik tumpukan velg bekas dengan teropong mainan anaknya dan mencatat hal-hal 'mencurigakan' seperti Regi membuang kantong sampah yang tampak "terlalu berat untuk ukuran manusia normal" (itu berisi botol-botol kosong sirup maple impor kesukaannya) atau melihat "kelelawar raksasa" terbang keluar masuk jendela (itu adalah Kliwon, kelelawar buah peliharaan Regi yang ukurannya normal tapi terlihat besar karena Pak Bejo pakai teropong mainan).
+
+Sementara itu, Regi sama sekali tidak menyadari dirinya sedang menjadi objek investigasi amatir. Ia terlalu sibuk beradaptasi dengan lingkungan barunya. Masalah terbesarnya saat ini adalah menemukan sumber darah golongan O Rhesus Negatif berkualitas baik di kota ini. Bank darah lokal mensyaratkan formulir donor yang rumit dan Regi, dengan etiketnya yang kaku, merasa tidak sopan untuk sekadar 'mampir' ke UGD rumah sakit terdekat. Ia bahkan sempat mempertimbangkan untuk membuka program donor darah sukarela khusus di Gang Senggol Maut, lengkap dengan suvenir mug bergambar Kliwon, tapi kemudian menyadari potensi masalah logistik dan perizinan yang membuatnya pusing duluan. Ia juga selalu membawa sebotol kecil semprotan anti-serangga beraroma lavender ke mana-mana, sebuah kebiasaan aneh yang tak pernah ia jelaskan, bahkan pada Kliwon.
+
+## Inspeksi dari Departemen Pengawasan Makhluk Malam Hari
+
+Ketidaknyamanan Regi memuncak ketika ia menerima surat resmi—lengkap dengan stempel holografik bergambar bulan sabit dan gigi taring—dari Departemen Pengawasan Makhluk Malam Hari (DPMMH). Surat itu memberitahukan akan adanya inspeksi mendadak untuk memastikan kepatuhan terhadap Regulasi Vampir Urban Pasal 17 Ayat 3b tentang "Pengelolaan Limbah Non-Organik Berbasis Peti Mati" dan Pasal 29 Ayat 1c mengenai "Batas Maksimal Kebisingan Gema Tawa Malam Hari."
+
+Inspeksi dilakukan oleh Ibu Ratmi Sulastri, seorang birokrat paruh baya dengan kacamata berbingkai tebal, sanggul ketat yang menentang gravitasi, dan ekspresi wajah permanen seolah ia baru saja menelan lemon utuh. Ibu Ratmi tiba tepat pukul 23:59, membawa koper berisi formulir, stempel, meteran laser, dan alat pengukur desibel yang tampak mengintimidasi.
+
+"Selamat malam, Bapak Reginald Van Der Pijp," sapa Ibu Ratmi tanpa senyum, suaranya datar seperti laporan keuangan akhir tahun. "Saya Ratmi dari DPMMH, Divisi Kepatuhan Lingkungan Tinggal Nokturnal. Mohon siapkan dokumen identitas makhluk, izin tinggal peti mati terbaru, sertifikat bebas rabies untuk hewan peliharaan eksotis, dan bukti pembayaran pajak bayangan tiga bulan terakhir."
+
+Regi, yang sudah mempersiapkan semua dokumen dalam map plastik bening berlabel rapi, menyerahkannya dengan sedikit gemetar. "Selamat malam, Ibu Ratmi. Silakan masuk. Maaf jika sedikit berantakan, saya baru pindah."
+
+"Berantakan adalah konsep relatif, Bapak Van Der Pijp," sahut Ibu Ratmi sambil menyapu pandangannya ke seluruh ruangan, tatapannya berhenti sejenak pada patung flamingo plastik yang berdiri miring di dekat pintu. "Namun, debu di sudut rak prangko itu melebihi ambang batas partikulat udara yang diizinkan menurut Peraturan DPMMH No. 113/XII/2019 tentang Higienitas Area Istirahat Makhluk Abadi."
+
+Inspeksi berlangsung selama hampir dua jam. Ibu Ratmi mengukur dimensi peti mati Regi ("Sedikit menyimpang 0.3 cm dari spesifikasi yang terdaftar, tapi masih dalam batas toleransi revisi formulir F-PTM-08 Rev. 4"), memeriksa kandungan zat besi dalam persediaan 'minuman' darurat Regi (sirup kurma organik, bukan darah), dan menguji tingkat kebisingan kepakan sayap Kliwon saat terbang di dalam ruangan ("Sedikit di atas ambang batas untuk zona hunian tenang, saya sarankan pelatihan aerodinamika senyap untuk peliharaan Anda").
+
+Masalah muncul ketika Ibu Ratmi menanyakan tentang pengelolaan limbah. "Formulir L-VMP-04 tentang Pembuangan Benda Tajam Sekali Pakai—dalam kasus Anda, mungkin pecahan taring susu atau semacamnya—belum Anda serahkan bulan ini, Bapak."
+
+"Taring susu?" Regi mengerutkan kening. "Maaf, Ibu, tapi setahu saya vampir tidak mengalami pergantian gigi seperti... mamalia lain?"
+
+"Ah, ketidaktahuan tidak membebaskan Anda dari kewajiban administratif, Bapak," kata Ibu Ratmi sambil mengetuk-ngetuk pulpennya di formulir. "Pasal 7 ayat 9 Regulasi Kesehatan Gigi Nokturnal secara eksplisit menyebutkan potensi 'fragmentasi taring minor akibat konsumsi makanan bertekstur keras secara tidak sengaja'. Departemen perlu memastikan fragmen tersebut dibuang sesuai prosedur untuk mencegah penyalahgunaan oleh pihak ketiga yang tidak bertanggung jawab, misalnya untuk perhiasan gotik imitasi atau sebagai bahan dalam ritual pemanggilan arwah tingkat rendah."
+
+Regi hanya bisa menghela napas panjang. "Saya... saya tidak punya fragmen taring untuk dibuang, Ibu."
+
+"Kalau begitu, Anda wajib mengisi Formulir Pernyataan Nihil Fragmen Taring, F-PNFT-01, rangkap tiga, bermeterai," jawab Ibu Ratmi tanpa jeda, seolah kalimat itu sudah ia hafal di luar kepala.
+
+Di tengah kekacauan birokrasi itu, Pak Bejo, yang mengintip dari balik celah pintu gudangnya, melihat Ibu Ratmi menggunakan meteran laser. Ia segera mengirim pesan lagi ke Pak Sugeng: "Gawat! Orang berjubah tadi sekarang ditembak sinar laser oleh agen rahasia pemerintah! Pasti mau ditangkap!" Pak Sugeng membalas dengan gambar GIF kucing menguap.
+
+## Invasi Bebek Liar dan Kegunaan Flamingo Patah
+
+Masalah birokrasi dengan Ibu Ratmi akhirnya selesai (Regi berjanji akan segera mengirimkan Formulir F-PNFT-01 via pos tercatat), namun kedamaian Regi di Gang Senggol Maut tidak berlangsung lama. Beberapa hari kemudian, muncul masalah baru yang jauh lebih nyata dan jauh lebih berisik: invasi bebek liar.
+
+Entah dari mana asalnya, sekawanan bebek—sekitar dua lusin jumlahnya—tiba-tiba menjadikan Gang Senggol Maut sebagai markas baru mereka. Mereka berkotek-kotek dengan riang (atau mungkin marah, sulit dibedakan) sepanjang malam, meninggalkan jejak kotoran di mana-mana, dan yang paling parah, mereka tampaknya sangat tertarik pada kilauan velg bekas di gudang Pak Bejo dan juga pada patung flamingo plastik Regi yang berdiri miring.
+
+"Ini pasti ulah dia!" tuduh Pak Bejo sambil menunjuk ke arah bangunan Regi saat bertemu dengannya di depan gang suatu pagi (Regi baru pulang dari membeli koran pagi dan sekantong roti gandum utuh). "Sejak kau pindah ke sini, semua jadi aneh! Pertama suara-suara seram, sekarang bebek! Pasti kau pakai sihir hitam untuk memanggil mereka!"
+
+"Saya jamin, Pak Bejo, saya tidak punya afiliasi apa pun dengan unggas domestik maupun liar," jawab Regi dengan sopan, meskipun sedikit lelah. "Saya sendiri merasa terganggu dengan kebisingan mereka. Mungkin kita bisa mencari solusi bersama?"
+
+Pak Bejo mendengus. "Solusinya usir mereka! Atau usir kau sekalian!"
+
+Upaya pengusiran dimulai. Pak Bejo mencoba menghalau bebek-bebek itu dengan sapu lidi, yang hanya membuat mereka semakin agresif dan mengejarnya sampai ke pintu gudang. Regi mencoba pendekatan yang lebih diplomatis: ia berdiri di tengah gang pada malam hari dan membacakan kutipan dari buku etiket klasik tentang pentingnya menjaga ketenangan lingkungan, yang tentu saja diabaikan oleh para bebek. Ia bahkan mencoba memutar musik klasik (Bach, bukan Wagner, karena Wagner dianggap terlalu provokatif) dengan harapan menenangkan mereka, tapi bebek-bebek itu malah tampak menikmatinya dan mulai berbaris mengelilingi patung flamingo seolah sedang melakukan ritual aneh.
+
+Situasi mencapai puncaknya ketika Ibu Ratmi kembali melakukan inspeksi mendadak, kali ini terkait laporan "kerumunan makhluk non-nokturnal yang mengganggu ketertiban di zona hunian makhluk malam hari," yang ironisnya dilaporkan oleh Pak Bejo sendiri (yang masih menyalahkan Regi).
+
+"Bapak Van Der Pijp, Peraturan DPMMH No. 204/V/2021 tentang Pengendalian Fauna Liar di Area Sensitif Nokturnal jelas menyatakan bahwa penghuni bertanggung jawab untuk menjaga area steril minimal 5 meter dari pintu masuk utama," kata Ibu Ratmi sambil menatap kawanan bebek yang sedang asyik mematuki tali sepatu botnya. "Ini jelas pelanggaran serius."
+
+"Tapi Bu, ini bukan salah saya!" protes Regi. "Mereka datang sendiri!"
+
+"Dan flamingo plastik itu?" tanya Ibu Ratmi, menunjuk patung yang kini dikelilingi bebek. "Apakah itu terdaftar sebagai 'struktur penarik perhatian unggas' dalam inventaris properti Anda?"
+
+Saat itulah Regi teringat sesuatu. Semprotan anti-serangga lavender yang selalu dibawanya. Ia pernah membaca di sebuah jurnal entomologi obskur (bagian dari risetnya untuk koleksi prangkon jamur) bahwa aroma lavender pekat, meskipun menenangkan bagi sebagian besar mamalia, ternyata sangat tidak disukai oleh jenis tungau air tertentu yang sering hinggap di bulu bebek liar perkotaan. Itu adalah hipotesis yang belum teruji, tapi dalam situasi putus asa ini, patut dicoba.
+
+Dengan gerakan cepat, Regi mengeluarkan botol semprotannya dan menyemprotkan cairan beraroma lavender itu ke udara di sekitar patung flamingo dan kerumunan bebek. Awalnya tidak terjadi apa-apa. Pak Bejo mencibir. Ibu Ratmi mulai menulis di formulir pelanggaran.
+
+Namun kemudian, satu per satu bebek mulai bersin. Mereka menggeleng-gelengkan kepala, tampak tidak nyaman. Pemimpin bebek, seekor pejantan besar dengan jambul aneh, mengeluarkan kotekan panik dan mulai berjalan menjauh dari patung flamingo, diikuti oleh seluruh kawanannya. Mereka bergerak serempak, keluar dari Gang Senggol Maut, seolah baru saja menerima perintah evakuasi darurat dari markas besar perbebekan. Dalam beberapa menit, gang itu kembali sunyi, hanya menyisakan aroma lavender yang samar dan beberapa bulu bebek yang tertinggal.
+
+Pak Bejo ternganga. Ibu Ratmi menurunkan pulpennya, tampak sedikit bingung—emosi yang jarang terlihat di wajahnya. "Metode pengendalian yang... tidak konvensional, Bapak Van Der Pijp. Tapi efektif. Saya akan mencatatnya sebagai 'Inisiatif Mandiri Pengelolaan Fauna dengan Aroma Terapi Non-Standar'." Ia memutuskan untuk tidak mengeluarkan surat peringatan, mungkin karena ia juga sedikit lega bebek-bebek itu pergi.
+
+Regi sendiri tersenyum tipis. Mungkin hidup di pojok terpencil kota ini tidak seburuk itu. Masih ada tantangan, tentu saja—ia masih harus mengirimkan Formulir F-PNFT-01 dan mencari cara mendapatkan suplai darah O Rhesus Negatif yang etis—tapi setidaknya ia berhasil mengatasi krisis bebek liar. Dan patung flamingo plastik yang patah itu? Ternyata ia punya fungsi juga, sebagai titik fokus aroma terapi pengusir bebek. Sungguh sebuah misteri bagaimana detail-detail kecil dalam hidup bisa saling terkait dengan cara yang paling tidak terduga.
+
+Pak Bejo, meskipun masih curiga, kini punya teori baru: Regi bukan hanya vampir, tapi juga Dukun Pengendali Bebek Aroma Lavender. Itu jauh lebih menarik daripada sekadar vampir biasa, pikirnya sambil kembali ke pos jaganya, siap menulis laporan terbaru untuk Pak Sugeng, lengkap dengan deskripsi dramatis tentang "awan ungu ajaib pengusir unggas." Kehidupan di Gang Senggol Maut, ternyata, tidak pernah benar-benar membosankan. Setidaknya, tidak jika kau punya imajinasi seperti Pak Bejo, atau tetangga vampir dengan alergi dan obsesi pada formulir.
+
+---
+**Illustration:** "A well-dressed, slightly anxious vampire (Regi Van Der Pijp) awkwardly holding a lavender-scented bug spray bottle, standing in a grimy, narrow city alley (Gang Senggol Maut). Next to him, a portly security guard (Pak Bejo) with a thick mustache stares wide-eyed, holding a flimsy broom. A stern-looking middle-aged bureaucrat (Ibu Ratmi) with thick glasses is lowering a clipboard, looking slightly confused. In the background, a flock of ducks is comically marching away from a broken pink plastic flamingo statue leaning against a decaying building wall. A single pet fruit bat (Kliwon) is perched on the vampire's shoulder, nibbling a piece of fruit. The overall mood is absurdly bureaucratic and slightly chaotic."

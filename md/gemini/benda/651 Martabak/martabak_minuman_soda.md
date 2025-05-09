@@ -1,0 +1,61 @@
+# Nasib Terlipat Dalam Adonan Malam
+
+## Pertemuan Pertama dengan Karbohidrat Kosmik
+
+Bambang Purbawisesa bukanlah tipe orang yang percaya pada takdir, kebetulan kosmik, atau bahkan diskon beli-dua-gratis-satu yang tampak terlalu bagus untuk jadi kenyataan. Sebagai seorang akuntan junior di firma "Untung Rugi Seimbang (Kurang Lebih)", dunianya terdiri dari angka, kolom, dan teror halus saat saldo akhir tidak cocok dengan saldo awal, meskipun selisihnya hanya nol koma nol nol satu rupiah yang misterius. Hari itu, setelah delapan jam berdebat dengan spreadsheet yang tampaknya memiliki dendam pribadi terhadapnya, Bambang membutuhkan sesuatu yang nyata, sesuatu yang bisa digenggam, dan idealnya, sesuatu yang mengandung jumlah lemak jenuh yang tidak bertanggung jawab. Dia butuh martabak.
+
+Perjalanannya membawanya ke sudut jalan di kota kecil Kramat Jati Senggol Kanan, tempat dia baru saja pindah demi pekerjaan yang menjanjikan "tantangan baru" (baca: gaji sedikit lebih tinggi untuk tingkat stres yang sama). Di sana, di bawah kerlip lampu neon yang berkedip dengan ritme yang meresahkan, berdiri sebuah gerobak martabak yang memancarkan aura… yah, aura martabak. Tapi ada sesuatu yang lain. Mungkin bau mentega wisman yang dicampur dengan aroma kemenyan samar? Atau mungkin papan nama yang dicat tangan dengan huruf-huruf bergaya kaligrafi Jawa campur Comic Sans: **Martabak Takdir Rasa - Gondo Sukamaju: Kami Tidak Hanya Menggoreng Adonan, Kami Menggoreng Ekspektasi Anda.**
+
+Di sebelah gerobak martabak, hampir seperti *afterthought* kosmik, ada penjual minuman keliling dengan sepeda roda tiga yang dimodifikasi. Pendinginnya berisi botol-botol soda merek lokal yang belum pernah Bambang dengar: "Glegek Bahagia - Rasa Kejutan Tropis (dan Mungkin Sedikit Penyesalan)". Penjualnya, seorang pria kurus dengan kumis melintang yang tampak digambar dengan spidol permanen, hanya mengangguk singkat saat Bambang mendekat.
+
+"Selamat malam, Pak," sapa Bambang ke arah penjual martabak, seorang pria gempal dengan senyum lebar dan mata yang berbinar seolah baru saja memahami lelucon alam semesta yang hanya dia yang tahu.
+"Selamat datang di persimpangan nasib dan karbohidrat!" balas Gondo Sukamaju, sambil membalik adonan di loyang dengan ketangkasan seorang ninja dapur. "Ingin memesan martabak biasa, atau berani mencoba menentukan arah hidup Anda melalui pilihan topping?"
+Bambang mengerjap. "Maaf?"
+"Martabak Takdir Rasa, Nak," Gondo menjelaskan dengan sabar, seolah berbicara pada anak kecil yang baru pertama kali melihat sendok. "Anda pilih basisnya – manis atau telur – lalu biarkan intuisi membimbing jari Anda menunjuk kombinasi topping. Keju melambangkan stabilitas finansial, cokelat adalah romansa yang rumit, kacang berarti perjalanan tak terduga, wijen… ah, wijen itu misteri, bisa jadi keberuntungan atau tagihan pajak mendadak."
+Bambang, seorang pria yang logikanya sekaku papan setrika, merasa otaknya mulai sedikit terkilir. "Saya… saya pesan martabak manis spesial saja. Keju, cokelat, kacang, wijen. Semuanya." Dia memutuskan untuk bermain aman, mencakup semua kemungkinan takdir sekaligus. Mungkin ini semacam strategi diversifikasi risiko versi kuliner.
+"Ah, pilihan seorang pragmatis yang diam-diam mendambakan kekacauan!" seru Gondo, tampak senang. "Baiklah! Sementara menunggu takdir Anda dipanggang sempurna, silakan segarkan diri." Dia menunjuk ke arah penjual soda.
+
+Bambang, merasa sedikit pusing entah karena lapar, lelah, atau paparan filosofi martabak yang tak terduga, membeli sebotol "Glegek Bahagia". Warnanya hijau neon yang mencurigakan, dan gelembungnya tampak bergerak dengan tujuan yang tak bisa dijelaskan. Dia membukanya – *psssst* – dan meneguknya. Rasanya… aneh. Seperti campuran nanas, pandan, dan sedikit rasa baterai bekas. Tapi dingin dan berkarbonasi, jadi Bambang terus minum.
+
+## Gelembung Kebingungan dan Regulasi Rasa
+
+Saat Gondo dengan khidmat menaburkan topping di atas martabak Bambang, melakukan gerakan tangan yang rumit seolah sedang melakukan ritual pemanggilan arwah leluhur pembuat kue, Bambang mulai merasa efek soda itu. Dunia tampak sedikit lebih cerah, sedikit lebih… berpola. Ubin trotoar yang pecah tampak membentuk peta harta karun yang samar. Kedipan lampu neon di atas gerobak Gondo sepertinya mengirimkan pesan Morse tentang resep rahasia acar timun.
+
+"Nah, lihat ini," gumam Gondo, menunjuk ke arah lelehan keju dan taburan cokelat di martabak Bambang. "Pola yang menarik. Garis keju ini, melengkung tepat di sebelah gugusan kacang… ini bisa berarti Anda akan menemukan solusi untuk masalah pelik di tempat kerja. Tapi ada taburan wijen yang terisolasi di sudut sana… hati-hati dengan printer kantor hari Selasa."
+Bambang biasanya akan mendengus skeptis. Tapi sekarang, di bawah pengaruh "Glegek Bahagia", dia menyipitkan mata. Dan demi neraka spreadsheet, dia *bisa* melihatnya. Pola itu memang ada. Garis keju itu memang tampak… signifikan. Printer kantor? Dia memang baru saja mengalami paper jam yang sangat ganas pagi tadi. Kebetulan? Atau… martabak?
+
+Tiba-tiba, sebuah mobil sedan berwarna krem kusam berhenti mendadak di tepi jalan. Seorang wanita paruh baya dengan setelan kaku berwarna beige dan kacamata berbingkai tebal turun dengan membawa sebuah koper aluminium kecil. Dia berjalan lurus ke arah gerobak Gondo dengan ekspresi wajah seseorang yang baru saja menemukan kesalahan ketik fatal dalam undang-undang perpajakan.
+"Gondo Sukamaju?" tanyanya, suaranya datar seperti laporan audit.
+Gondo, yang sedang melipat martabak Bambang dengan presisi bedah, menoleh. "Tergantung siapa yang bertanya, dan apakah Anda membawa surat perintah penggeledahan takdir?"
+Wanita itu tidak terkesan. "Saya Ibu Retno Wulandari dari Agen Peraturan Minuman Berkarbonasi dan Standarisasi Sensasi Kuliner cabang Kramat Jati Senggol Kanan," katanya, menunjukkan lencana yang tampak rumit dan mungkin sedikit berlebihan. "Kami menerima laporan anonim mengenai potensi ketidakstabilan kuantum pada produk minuman dan penyimpangan metafisik pada layanan makanan di area ini."
+
+Mata Ibu Retno tertuju pada botol "Glegek Bahagia" di tangan Bambang, lalu ke martabak yang baru saja dibungkus. "Ah, tersangka utama."
+Bambang merasa perlu mengatakan sesuatu, tapi yang keluar hanyalah, "Gelembungnya agak… aktif."
+Ibu Retno mengangguk serius. "Itu yang kami khawatirkan. Standar SNI-GB-007/Psi menetapkan tingkat aktivitas gelembung maksimum pada 3.7 KiloBubbles per detik per sentimeter kubik pada suhu 25 derajat Celsius. Lebih dari itu, dapat menyebabkan distorsi persepsi ringan hingga keyakinan sementara bahwa sayuran bisa bergosip." Dia membuka kopernya, mengeluarkan alat yang tampak seperti gabungan termometer daging, pengocok telur listrik, dan teleskop mini. "Saya perlu mengambil sampel soda Anda, Tuan…?"
+"Bambang Purbawisesa," jawab Bambang, merasa semakin terperosok dalam situasi yang tidak ada dalam buku panduan akuntansi mana pun.
+"Dan Anda, Pak Gondo," lanjut Ibu Retno, kini mengarahkan alat anehnya ke arah martabak yang dibungkus kertas cokelat. "Regulasi baru SK/MARTABAK-TAKDIR/XII mengharuskan pengukuran 'Indeks Keyakinan Rasa' atau IKR. Harus berada dalam rentang aman 0.2 hingga 0.8 Omnom per Gigitan. Terlalu rendah, pelanggan tidak akan kembali. Terlalu tinggi, mereka mungkin mulai mencoba membayar dengan puisi atau barter ayam hidup."
+
+Gondo tampak tidak terganggu. "IKR saya selalu pas, Bu. Dikalibrasi dengan fase bulan dan harga cabai di pasar induk."
+Sementara Ibu Retno dengan serius menusukkan probe alatnya ke dalam botol soda Bambang (yang mengeluarkan bunyi *bloop* protes), lalu mencoba 'memindai' bungkusan martabak (yang membuat alatnya berdengung pelan), Bambang menatap lekat-lekat noda minyak yang merembes di kertas pembungkus martabaknya. Pola noda itu… anehnya… mengingatkannya pada struktur file audit besar yang sedang dikerjakannya. Audit Perusahaan Manufaktur Mainan Edukasi "Cerdas Ceria Cemerlang" yang terkenal licin.
+
+## Wahyu Berminyak dan Kesimpulan Karbonasi
+
+"Hmm," gumam Ibu Retno, membaca tampilan digital di alatnya. "Aktivitas gelembung soda 'Glegek Bahagia' ini 4.1 KiloBubbles. Sedikit di atas ambang batas, tapi masih dalam toleransi deviasi musiman. Mungkin hanya… terlalu bahagia." Dia mencatat sesuatu di formulir rangkap lima. "Sekarang, IKR martabak ini…" Alatnya berbunyi *bip-bip-boop*. "0.78 Omnom per Gigitan. Nyaris mendekati batas atas, Pak Gondo. Anda bermain dengan api metafisik di sini."
+Gondo hanya tersenyum misterius. "Risiko adalah bumbu kehidupan, Bu. Sama seperti meses."
+
+Saat itulah Bambang melihatnya dengan jelas di noda minyak itu. Sebuah pola yang menyerupai diagram alir. Ada 'kotak' yang mewakili departemen produksi, 'panah' ke departemen pengemasan, tapi ada satu 'jalur' berminyak yang menyimpang, mengarah ke 'lingkaran' kecil tersembunyi yang diberi label samar oleh remah kacang: "Divisi Balon Tiup Bentuk Bebek Yang Sebenarnya Adalah Brankas Rahasia".
+Jantung Bambang berdebar. Dia ingat pernah melihat sekilas memo internal aneh di meja bosnya pagi itu, menyebutkan 'Optimalisasi Aset Bentuk Unggas'. Dia mengira itu lelucon kantor. Tapi sekarang… noda martabak ini… apakah mungkin?
+
+"Printer kantor hari Selasa…" gumam Bambang pelan. "Mungkinkah maksudnya… data audit yang *dicetak*… disembunyikan di file tentang… Bebek?" Kedengarannya gila. Tapi soda "Glegek Bahagia" masih bergolak lembut di perutnya, dan aroma manis martabak bercampur kemenyan memenuhi udara. Kewarasan terasa seperti konsep yang jauh dan agak membosankan.
+
+"Baiklah," kata Ibu Retno, menutup kopernya. "Semuanya tampak… cukup anomali untuk dianggap normal di Kramat Jati Senggol Kanan. Pak Gondo, tolong isi Formulir 7-K/TKR (Tinjauan Keyakinan Rasa Konsumen) ini dan kirimkan kembali dalam tiga hari kerja lunar. Tuan Bambang, saya sarankan Anda tidak mengoperasikan alat berat atau mencoba meramal cuaca dengan roti tawar setidaknya selama satu jam ke depan." Dengan itu, dia kembali ke mobilnya dan melaju pergi, meninggalkan Bambang dan Gondo dalam keheningan yang hanya dipecah oleh suara *bloop* terakhir dari botol soda Bambang.
+
+Bambang menatap martabak di tangannya, lalu ke Gondo. "Jadi… apakah ini benar-benar bisa meramal masa depan?"
+Gondo terkekeh. "Siapa tahu, Nak? Mungkin martabaknya, mungkin sodanya, mungkin hanya pikiranmu yang lelah mencari pola dalam kekacauan. Yang penting, rasanya enak, kan?" Dia menyerahkan kembalian Bambang. "Hati-hati di jalan. Dan perhatikan bebek-bebek itu."
+
+Bambang berjalan pulang, kebingungan melandanya seperti saus cokelat kental. Dia duduk di apartemennya yang sepi, membuka bungkus martabak. Aromanya surgawi. Dia melihat lagi noda minyak itu. Pola bebek itu masih ada. Dia mengambil sepotong, rasanya luar biasa. Manis, gurih, sedikit misterius dari wijen. Dia lalu mengambil botol "Glegek Bahagia" yang tersisa setengah. Di bawah cahaya lampu, dia memperhatikan sesuatu di label belakang, tercetak sangat kecil dan terbalik: *"Peringatan: Dapat menyebabkan peningkatan sementara pada apresiasi pola acak, keyakinan sesaat pada takhayul kuliner, dan keinginan mendadak untuk membeli barang pecah belah berbentuk buah."*
+
+Bambang tertawa, tawa yang sedikit histeris. Dia tidak tahu apakah dia baru saja mendapat petunjuk audit penting dari martabak atau hanya mengalami halusinasi akibat soda berperisa aneh. Dia tidak yakin lagi apakah dia benar-benar seorang akuntan atau hanya produk sampingan dari industri makanan dan minuman yang terlalu kreatif. Tapi saat dia menggigit lagi martabaknya, satu hal yang pasti: setidaknya, kebingungan ini rasanya enak sekali. Dan besok, dia akan memeriksa file 'Optimalisasi Aset Bentuk Unggas' itu. Untuk jaga-jaga.
+
+---
+**Illustration:** "An anxious-looking young accountant in office attire, sitting alone in a sparsely furnished apartment at night. He is staring wide-eyed at a greasy pattern on the paper wrapping of a half-eaten Indonesian martabak that vaguely resembles a flow chart leading to a duck shape. Next to him is a half-empty bottle of lurid green soda labeled 'Glegek Bahagia'. The scene should have a humorous, slightly surreal, and mundane absurdity vibe. Douglas Adams style."

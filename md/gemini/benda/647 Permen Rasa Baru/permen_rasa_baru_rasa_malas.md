@@ -1,0 +1,74 @@
+# Balada Lamban dari Kota Kembang Gula
+
+Di Kota Malasari, waktu berjalan seperti molase yang mencoba mendaki bukit di musim hujan. Bukan karena jam-jam dindingnya bermasalah—meskipun beberapa memang sengaja disetel mundur oleh pemiliknya yang merasa hari berjalan terlalu cepat—tapi lebih karena filosofi kolektif penduduknya yang menganggap kecepatan adalah konsep yang agak kurang sopan. Di kota inilah Profesor Agam Tanjung, seorang pria dengan kacamata setebal dasar botol limun dan antusiasme yang berbanding terbalik dengan tingkat energi rata-rata penduduk, memutuskan untuk meluncurkan inovasi terbarunya: permen rasa malas. Sebuah konsep yang, bagi sebagian besar dunia luar, terdengar seperti menjual es ke kutub utara, tapi bagi Profesor Agam, ini adalah puncak pencapaian biokimia rekreasional.
+
+## Kelahiran Kuda Rebahan
+
+Profesor Agam Tanjung bukanlah ilmuwan biasa. Laboratoriumnya, yang terletak di lantai dua sebuah ruko yang lantai satunya menjual pempek basi secara eksklusif (konon sebagai sumber inspirasi aroma), lebih mirip gudang barang antik yang terkena ledakan pabrik tekstil. Di tengah tumpukan jurnal kedokteran abad ke-19, manekin peraga busana yang kehilangan sebelah kaki, dan koleksi bungkus mi instan langka, Profesor Agam menyempurnakan mahakaryanya.
+
+"Ini bukan sekadar permen!" serunya pada suatu sore kepada cicak yang kebetulan menempel di dinding, satu-satunya makhluk hidup yang tampaknya cukup lamban untuk mendengarkan ceramahnya. "Ini adalah katalisator menuju pencerahan melalui prokrastinasi! Aku menyebutnya: Permen Rasa Malas Cap Kuda Rebahan!"
+
+Nama itu, menurut Profesor Agam, terinspirasi dari visi filosofisnya tentang seekor kuda yang mencapai nirwana dengan cara menolak untuk berdiri. Cicak di dinding tidak berkomentar, mungkin sedang bermeditasi atau sekadar kekenyangan nyamuk.
+
+Permen itu sendiri tampak tidak berbahaya. Berbentuk seperti bantal sofa mini berwarna ungu pucat dengan bintik-bintik hijau lumut, dan mengeluarkan aroma samar seperti buku lama yang lembap dan teh melati yang sudah dingin. "Setiap bintik hijau," Profesor Agam menjelaskan pada peluncuran produk perdana di alun-alun kota (yang dihadiri tujuh orang, dua kucing, dan sebuah gerobak siomay tanpa penjual), "mengandung nanopartikel penunda motivasi yang dirancang secara cermat untuk menginduksi keadaan inersia yang membahagiakan."
+
+Sambutan awal, bisa ditebak, agak... lamban. Penduduk Malasari sudah cukup ahli dalam seni tidak melakukan apa-apa tanpa perlu bantuan permen. Namun, rasa penasaran, ditambah harga promosi "Beli Satu, Gratis Pandangan Kosong," perlahan mulai menarik minat.
+
+## Efek Samping yang Aneh dan Spesifik
+
+Budi Pekerti, pemilik warung kelontong "Sedia Segala Sebelum Lupa," adalah salah satu pembeli pertama. Ia bukan orang yang ambisius; tujuan hidup utamanya adalah memastikan stok kerupuk kulitnya tidak pernah di bawah level kritis dan mengingat di mana ia meletakkan kunci warung setiap pagi. Ia mencoba permen Kuda Rebahan sepulang kerja, sambil duduk di teras rumahnya, memandangi Jembatan Setengah Hati yang terkenal itu.
+
+Jembatan Setengah Hati adalah ikon Kota Malasari. Proyek infrastruktur yang dimulai sekitar… yah, tidak ada yang ingat pasti kapan dimulainya. Yang jelas, konstruksinya berhenti tepat di tengah sungai, menghasilkan struktur beton megah yang menjorok ke air tanpa tujuan yang jelas, seperti sebuah tanda tanya eksistensial raksasa yang dibangun oleh dinas pekerjaan umum yang sedang kurang bersemangat. Orang-orang bilang, mandornya keburu lelah di hari ketiga dan memutuskan istirahat panjang yang belum berakhir hingga kini. Jembatan itu, menurut catatan yang agak kabur dari kelurahan (yang penyusunannya sendiri memakan waktu tiga tahun karena panitia sering ketiduran saat rapat), dibangun menggunakan kayu Ulin jenis khusus yang, menurut legenda urban setempat, hanya bisa dimakan oleh rayap-rayap filsuf.
+
+Budi mengunyah permen ungu itu. Rasanya aneh, seperti campuran debu loteng dan harapan yang pupus, dengan sedikit *aftertaste* vanila. Beberapa menit kemudian, tidak terjadi apa-apa. Budi mengangkat bahu, merasa sedikit tertipu. Lalu, ia mencoba berdiri untuk masuk ke rumah.
+
+Aneh. Kakinya terasa seperti dipaku ke lantai dengan paku marshmelo raksasa. Bukan sakit, tapi ada semacam penolakan fundamental dari otot-ototnya untuk bekerja sama dengan otaknya. Ia ingin masuk, tapi tubuhnya berkata, "Nanti saja, Pak. Kursi ini nyaman. Dan coba lihat, semut itu sedang membawa remah biskuit yang ukurannya tiga kali lipat darinya. Inspiratif, bukan?"
+
+Selama satu jam berikutnya, Budi mengalami serangkaian kelambanan spesifik yang membingungkan. Ia merasa terlalu malas untuk mengedipkan mata secara bersamaan, jadi ia mulai mengedip bergantian seperti sedang memberi kode rahasia. Menggaruk hidung yang gatal terasa membutuhkan perencanaan strategis selevel invasi militer skala kecil. Puncaknya adalah ketika ia merasa haus, melihat segelas air di meja hanya satu meter darinya, dan memutuskan bahwa dehidrasi mungkin bukan hal yang buruk-buruk amat dibandingkan upaya meraih gelas itu.
+
+Narator cerita ini, yang mungkin adalah saya sendiri atau mungkin juga hanya gema pikiran kolektif warga Malasari yang sedang mengantuk, merasa sedikit tidak yakin apakah Budi benar-benar mengalami ini semua atau hanya imajinasinya yang terlalu aktif setelah makan pempek basi dari ruko Profesor Agam. Tapi kesaksian serupa mulai bermunculan di seluruh kota.
+
+## Wabah Kemalasan Kreatif
+
+Permen Kuda Rebahan menjadi sensasi lokal. Bukan karena membuat orang lebih malas—itu sulit diukur di Malasari—tapi karena membuat kemalasan mereka menjadi lebih *spesifik* dan kadang-kadang *aneh*.
+
+Ibu Komariah, ratu gosip kompleks perumahan "Griha Tentram Damai Sentosa Sejahtera (dan Agak Ngantuk)," biasanya menghabiskan paginya berkeliling dari rumah ke rumah untuk menyebarkan berita terbaru. Setelah mencoba permen Kuda Rebahan, ia mendapati dirinya terlalu malas untuk berjalan. Namun, hasratnya untuk bergosip tetap membara. Solusinya? Ia melatih tiga ekor kucing liar untuk menjadi kurir gosip. Ia akan menulis pesan di secarik kertas kecil, mengikatkannya ke kalung darurat dari benang wol, lalu membisikkan alamat tujuan ke telinga si kucing. Tingkat keberhasilannya sekitar 15%, tapi Ibu Komariah menganggap itu sudah cukup efisien. "Setidaknya saya tidak perlu pakai sepatu," katanya bangga.
+
+Di kantor kelurahan, Pak Lurah Setiawan mencoba mengatasi fenomena ini. Beliau adalah pria terhormat yang mottonya adalah "Jangan tunda sampai besok apa yang bisa kamu delegasikan ke lusa." Beliau mencoba mengeluarkan surat edaran tentang potensi bahaya permen Kuda Rebahan. Namun, proses pengetikan surat itu terhenti di paragraf kedua karena stafnya, setelah mengonsumsi permen tersebut (konon untuk "riset"), merasa bahwa memilih jenis huruf yang tepat adalah beban mental yang terlalu berat. Mereka akhirnya memutuskan untuk menggunakan *Comic Sans* dan *Wingdings* secara bergantian, yang membuat surat edaran itu lebih mirip teka-teki silang avant-garde daripada peringatan resmi.
+
+Pak Lurah sendiri, setelah secara tidak sengaja memakan sebiji permen yang dikiranya kismis di dalam mangkuk kacang campur saat rapat (rapat tentang pentingnya tidak makan sembarangan saat rapat), mendapati dirinya tidak mampu menandatangani dokumen apa pun. Bukan karena tangannya kaku, tapi karena ia tiba-tiba merasa bahwa tanda tangan adalah konsep yang terlalu permanen dan penuh tanggung jawab. Ia mulai menggunakan cap jempol kaki sebagai gantinya, yang menimbulkan masalah baru saat musim hujan tiba dan lantai kantor menjadi becek.
+
+Kota Malasari memasuki era baru: Era Kemalasan Kreatif. Orang-orang tidak berhenti beraktivitas, mereka hanya menemukan cara-cara yang luar biasa rumit dan tidak efisien untuk melakukan tugas-tugas sederhana demi meminimalkan usaha fisik atau mental langsung. Seorang tukang pos menciptakan sistem katrol dan merpati pos semi-terlatih untuk mengantarkan surat tanpa harus turun dari sepeda motornya (yang seringkali kehabisan bensin karena ia lupa mengisinya). Seorang guru SD mengajarkan perkalian menggunakan wayang kulit yang digerakkan oleh kipas angin kecil, sementara ia sendiri berbaring di pojok kelas.
+
+Bahkan dunia kriminalitas pun terpengaruh. Sekelompok pemuda mencoba merampok warung Budi Pekerti. Namun, setelah berbagi sebungkus permen Kuda Rebahan untuk "membangun keberanian," mereka akhirnya hanya duduk di depan warung, berdebat tentang metode paling hemat energi untuk memecahkan kaca etalase. Salah satu usul melibatkan penggunaan sinar matahari yang difokuskan melalui botol air mineral, sebuah rencana yang ambisius tapi agak terkendala oleh fakta bahwa saat itu tengah malam. Mereka akhirnya ketiduran di trotoar dan baru ditemukan keesokan paginya oleh Budi, yang terlalu malas untuk marah dan malah menawarkan mereka kopi.
+
+## Puncak Filosofi Jembatan Setengah Hati
+
+Profesor Agam Tanjung, sang pencipta, tampak sangat puas dengan perkembangan ini. Ia sering terlihat duduk di tepi sungai, memandangi Jembatan Setengah Hati dengan senyum penuh teka-teki. Ia bahkan mulai menjual edisi terbatas permennya: "Kuda Rebahan Edisi Kontemplasi Jembatan," yang diklaim memiliki dosis nanopartikel penunda motivasi ganda dan bonus aroma lumut sungai.
+
+"Mereka akhirnya mengerti!" gumamnya pada suatu senja, kali ini kepada sekelompok bebek yang sedang asyik tidur siang di permukaan air. "Kecepatan membutakan kita dari keindahan sejati. Keindahan dalam ketidaksempurnaan. Keindahan dalam ketidakselesaian. Lihatlah jembatan itu!"
+
+Dan memang, Jembatan Setengah Hati kini menjadi pusat perhatian baru. Orang-orang akan berkumpul di tepian sungai, bukan untuk piknik atau memancing, tapi hanya untuk duduk diam, mengunyah permen Kuda Rebahan, dan menatap struktur beton yang terbengkalai itu. Ada yang bilang mereka bisa melihat pola-pola kosmik dalam retakan betonnya. Ada yang mengklaim mendengar bisikan angin yang melewati tiang-tiangnya membawa pesan tentang relativitas waktu. Atau mungkin itu hanya efek samping dari terlalu banyak mengonsumsi permen rasa debu loteng. Siapa yang tahu pasti? Narator ini sendiri mulai merasa agak mengantuk hanya dengan memikirkannya.
+
+Suatu hari, terjadi krisis kecil yang menguji batas kemalasan kolektif Malasari. Seekor anak kucing—bukan salah satu kurir gosip Ibu Komariah, tapi seekor pendatang baru yang naif—memanjat salah satu tiang penyangga Jembatan Setengah Hati dan tidak bisa turun. Tangisannya yang menyayat hati terdengar di seluruh penjuru kota yang biasanya sunyi.
+
+Orang-orang berkumpul. Mereka prihatin. Mereka bersimpati. Tapi gagasan untuk mengambil tangga, memanjat, atau bahkan menelepon pemadam kebakaran (yang mungkin juga sedang terlalu malas untuk menjawab telepon) terasa sangat… melelahkan.
+
+Selama beberapa jam, mereka hanya berdiri di sana, menatap anak kucing itu, sambil bertukar ide solusi hemat energi. Ada yang mengusulkan untuk menunggu sampai kucing itu cukup lapar untuk melompat (dianggap tidak etis). Ada yang menyarankan menggunakan drone pengantar makanan untuk mengirimkan permen Kuda Rebahan ke kucing itu agar ia tenang (dianggap tidak praktis).
+
+Saat itulah Budi Pekerti, yang kebetulan sedang berada di lokasi setelah melakukan perjalanan epik selama dua jam untuk membeli sebungkus garam (warungnya sendiri kehabisan, dan ia terlalu malas untuk memesan stok baru), mendapatkan ilham. Ia teringat pada koleksi bungkus mi instan langka Profesor Agam dan sistem katrol si tukang pos.
+
+Dengan upaya kolektif yang luar biasa lamban—melibatkan banyak istirahat, diskusi filosofis tentang hukum gravitasi, dan setidaknya tiga sesi tidur siang singkat—warga berhasil merakit sebuah alat penyelamat darurat. Alat itu terdiri dari: seutas tali jemuran panjang, sebuah ember bekas cat, beberapa bungkus mi instan kosong sebagai pemberat (merk "Mi Goreng Rasa Rindu Mantan," konon memiliki kepadatan yang pas), dan mekanisme katrol yang dibuat dari roda sepeda bekas dan gagang sapu patah.
+
+Dengan presisi yang mengherankan (atau mungkin hanya keberuntungan murni), mereka berhasil menurunkan ember ke dekat anak kucing itu. Setelah dibujuk dengan sepotong ikan asin kering (yang membutuhkan petualangan tersendiri untuk mendapatkannya dari warung terdekat), anak kucing itu akhirnya masuk ke dalam ember dan berhasil diturunkan dengan selamat, diiringi tepuk tangan yang sangat pelan dan hemat energi dari kerumunan.
+
+Profesor Agam Tanjung, yang menyaksikan seluruh prosesi itu dari kejauhan sambil mengelus dagunya, tersenyum lebar. "Lihat?" katanya kepada siapa saja yang cukup dekat dan terjaga untuk mendengar. "Bukan kemalasan yang menghambat kemajuan. Tapi ketidaksabaran! Dengan cukup waktu, cukup ketenangan, dan cukup keengganan untuk melakukan hal-hal dengan cara biasa, solusi paling elegan akan muncul dengan sendirinya. Seperti lumut di Jembatan Setengah Hati ini!"
+
+Ia menunjuk ke arah jembatan, di mana sepetak lumut hijau subur kini tampak jelas di salah satu pilar beton, tumbuh subur dalam kelambanan abadi struktur tersebut. Inilah, rupanya, tujuan akhir Profesor Agam. Bukan untuk membuat orang malas, tapi untuk membuat mereka cukup lambat sehingga akhirnya bisa menghargai keindahan pertumbuhan lumut di sebuah jembatan yang tidak pernah selesai. Sebuah tujuan yang absurd, spesifik, dan entah bagaimana, sangat cocok untuk Kota Malasari.
+
+Kota Malasari tidak pernah benar-benar berubah kembali. Permen Kuda Rebahan menjadi bagian dari diet lokal, seperti sambal atau kerupuk. Orang-orang tetap lamban, tapi sekarang dengan sentuhan kreativitas yang aneh. Jembatan Setengah Hati tetap berdiri kokoh, menjadi monumen kemalasan sekaligus sumber inspirasi tak terduga. Budi Pekerti masih menjalankan warungnya, kadang-kadang lupa di mana ia meletakkan barang, tapi sekarang ia melihatnya sebagai kesempatan untuk melatih daya ingat spasialnya dengan lebih santai. Ibu Komariah terus menyebarkan gosip melalui kurir kucingnya, kini dengan tingkat keberhasilan yang sedikit meningkat menjadi 18%.
+
+Dan narator ini? Saya pikir saya butuh tidur siang sebentar. Menulis tentang kemalasan ternyata cukup melelahkan. Atau mungkin saya hanya perlu sebiji Permen Kuda Rebahan. Sulit untuk memastikannya.
+
+---
+**Illustration:** "A slightly blurry, pastel-colored scene in the fictional Indonesian-esque town of Malasari. In the foreground, Budi Pekerti sits slumped on a porch chair, attempting to blink one eye at a time with immense effort. In the mid-ground, Ibu Komariah is trying to tie a tiny scroll onto the collar of a very disinterested-looking stray cat. In the background looms the absurdly unfinished 'Jembatan Setengah Hati' bridge, stopping abruptly mid-river, with a single, vibrant patch of green moss growing prominently on one concrete pillar under a hazy, lazy afternoon sun."

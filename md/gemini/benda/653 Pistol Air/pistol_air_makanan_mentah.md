@@ -1,0 +1,64 @@
+# Pertarungan Proyektil Penuh Protein
+
+## Babak Satu: Akuisisi Amunisi Cair yang Meragukan
+
+Barnaby Grumblesnatch bukanlah tipe pria yang sengaja mencari masalah. Masalah, tampaknya, memiliki radar khusus untuknya, seringkali menemukannya sedang melakukan hal-hal paling membosankan, seperti mencoba memutuskan apakah kaus kaki bergaris biru atau hijau polos lebih cocok untuk rapat anggaran tahunan Divisi Penyesuaian Debet Regional Ketiga. Hari itu, masalah datang dalam bentuk sebuah pistol air plastik berwarna oranye neon dan ungu limau yang mencolok, tergeletak dengan sedih di antara tumpukan porselen retak dan jam kakek tanpa jarum di toko barang antik "Kenangan Kemarin yang Agak Terlupakan".
+
+Barnaby tidak butuh pistol air. Kaktusnya, Reginald (dinamai demikian karena durinya yang tampak menghakimi), lebih menyukai disiram dengan cerek berkarat tuanya. Namun, ada sesuatu yang menarik pada pistol air itu. Mungkin desainnya yang agresif, seolah-olah dirancang oleh insinyur mainan yang baru saja menonton terlalu banyak film aksi anggaran rendah sambil mengonsumsi minuman energi dalam jumlah yang tidak direkomendasikan oleh otoritas kesehatan mana pun. Atau mungkin labelnya yang setengah terkelupas: "Hydro-Havoc 7000: Kekuatan Semprotan yang Bertanggung Jawab Secara Sosial (Hasil Bervariasi)". Dengan dorongan impulsif yang biasanya ia cadangkan untuk membeli selai rasa baru, Barnaby membelinya seharga tiga ribu rupiah dan sekantong kancing bekas.
+
+Setibanya di apartemennya yang sempit dan berbau samar seperti kubis rebus, Barnaby memutuskan untuk menguji mainan barunya pada Reginald. Mengisinya dengan air keran, dia mengarahkannya ke pot terakota. Namun, alih-alih semprotan air yang menyegarkan, yang keluar adalah gumpalan kehijauan pucat yang mengenai pangkal Reginald dengan bunyi *'splutch'* yang tidak memuaskan. Baunya menyengat hidung Barnaby - pedas, tajam, familier... wasabi? Dia mengendus moncong pistol itu. Memang, residu pasta hijau menempel di sana. "Aneh," gumam Barnaby. "Mungkin pemilik sebelumnya adalah penggemar sushi yang sangat, sangat antusias." Dia mengangkat bahu, membersihkan pistol itu, dan meletakkannya di dekat jendela, tidak menyadari ukiran kecil berbentuk ikan buntal yang hampir tak terlihat di gagangnya.
+
+## Babak Dua: Undangan yang Tidak Disengaja ke Tempat yang Sangat Salah
+
+Beberapa hari kemudian, saat sedang membersihkan debu (aktivitas yang menempati peringkat tinggi dalam daftar kegiatan menarik Barnaby), jarinya secara tidak sengaja menekan ukiran ikan buntal itu. Terdengar bunyi klik lembut, dan sepotong kertas kecil terlipat meluncur keluar dari kompartemen tersembunyi di gagang. Kertas itu berisi alamat sebuah restoran bernama "Sushi Nirvana Zen Garden & Underground Water Warfare Emporium" dan sebuah kata sandi: "Rumput Laut Lebih Hijau di Sisi Lain Kolam".
+
+"Emporium Perang Air Bawah Tanah?" Barnaby membaca ulang, alisnya terangkat begitu tinggi hingga hampir menyatu dengan garis rambutnya yang mulai mundur. "Pasti semacam gimmick pemasaran yang sangat aneh." Rasa ingin tahu, emosi yang biasanya ia tekan dengan laporan keuangan dan jadwal tidur yang ketat, mulai menggelitiknya. Mungkin mereka memberikan sampel sushi gratis? Didorong oleh kemungkinan makanan gratis (motivasi yang jauh lebih kuat daripada rasa ingin tahu), Barnaby memutuskan untuk menyelidikinya sepulang kerja.
+
+Restoran itu terletak di gang belakang yang remang-remang, diapit oleh tempat sampah yang meluap dan grafiti kucing bermata satu yang tampak filosofis. Pintunya terbuat dari bambu tebal, dan tidak ada tanda-tanda "Emporium Perang Air" yang dijanjikan. Barnaby ragu-ragu, lalu mengetuk. Pintu itu berderit terbuka, menampakkan seorang pria pendek berkacamata tebal dengan celemek berlumuran sesuatu yang tampak seperti kecap asin.
+
+"Kata sandi?" tanya pria itu dengan suara rendah dan serak, seolah-olah pita suaranya terbuat dari nori kering.
+"Eh... Rumput Laut Lebih Hijau di Sisi Lain Kolam?" jawab Barnaby, merasa konyol.
+Mata pria itu melebar di balik lensanya. "Ah, Tuan Grumblesnatch! Ditunggu kedatangannya. Hydro-Havoc 7000, bukan? Klasik. Silakan masuk, silakan masuk! Arena sudah hampir siap."
+
+Sebelum Barnaby bisa memproses kata "arena", dia didorong masuk ke dalam restoran yang ternyata jauh lebih besar di dalam. Interiornya adalah perpaduan membingungkan antara taman zen minimalis dan bunker militer bawah tanah. Kolam koi beriak tenang di satu sudut, sementara di sudut lain, rak-rak logam dipenuhi dengan berbagai macam pistol air dengan ukuran dan bentuk yang absurd. Beberapa tampak dimodifikasi dengan selang tambahan, tabung tekanan, dan bahkan pemandangan laser. Dan di tengah ruangan, sebuah arena melingkar ditandai dengan garis-garis putih, dihiasi dengan target berbentuk ikan tuna plastik dan boneka gurita karet. Beberapa orang berpenampilan serius berdiri di sekeliling, memegang pistol air mereka dengan sikap khidmat.
+
+## Babak Tiga: Sudut Pandang Seorang Maestro Sushi dan Semprotan Strategis
+
+Chef Kenjiro 'Kenny' Tanaka mengamati para pesertanya dengan tatapan tajam seorang seniman yang menilai mahakaryanya. Baginya, "Aqua Gastronomica", kompetisi pistol air bawah tanah tahunannya, bukanlah sekadar permainan. Itu adalah perpaduan luhur antara seni kuliner dan peperangan cair, sebuah balet presisi di mana 'amunisi' sama pentingnya dengan bidikan. Peserta tidak hanya menembakkan air; mereka menembakkan emulsi ponzu yang dibuat khusus, reduksi shoyu berusia tiga tahun, atau bahkan semprotan yuzu-miso yang halus. Tujuannya bukan hanya mengenai target, tetapi melakukannya dengan gaya, keanggunan, dan percikan yang sempurna secara estetika.
+
+Kenny mendirikan Sushi Nirvana bukan hanya sebagai kuil untuk ikan mentah, tetapi juga sebagai tempat perlindungan bagi para penggemar peperangan air yang serius, sebuah komunitas yang sering disalahpahami dan diejek oleh masyarakat umum yang puas dengan pistol air murahan dari supermarket. Hydro-Havoc 7000 adalah legenda di kalangan ini, bukan karena kekuatannya, tetapi karena kemampuannya yang dikabarkan untuk menyemprotkan cairan dengan 'jiwa' yang tak tertandingi. Menemukan pemilik baru pistol legendaris itu (yang dia lacak melalui jaringan informan pasar loak yang rumit) adalah kudeta besar baginya.
+
+Kedatangan Barnaby Grumblesnatch, pria yang tampak seperti baru saja tersesat dalam perjalanan ke kantor pos, sedikit membingungkan Kenny. Dia tidak terlihat seperti petarung air berpengalaman. Pakaiannya terlalu... krem. Tapi dia membawa Hydro-Havoc 7000. Itu sudah cukup.
+
+"Selamat datang di Kuil Kelembaban Kompetitif, Tuan Grumblesnatch," sapa Kenny dengan anggukan hormat. "Pilihan amunisi Anda malam ini? Kami memiliki batch baru *dashi*-delima yang sangat menjanjikan."
+
+Barnaby hanya bisa menatap kosong. "Dashi... delima? Saya... saya pikir saya hanya akan menggunakan air keran biasa."
+
+Keheningan canggung menyelimuti ruangan. Beberapa peserta terkesiap. Seorang wanita dengan kacamata hitam di dalam ruangan menjatuhkan pistol air berbentuk belutnya. Kenny tampak seolah-olah Barnaby baru saja menyarankan untuk menyajikan *nigiri* dengan saus tomat.
+
+"Air... keran?" ulang Kenny, suaranya bergetar karena ngeri. "Tuan Grumblesnatch, itu... itu barbar! Tidak beradab! Tidak memiliki *umami* sama sekali!"
+
+## Babak Empat: Interupsi Birokratis dan Kekacauan Saus
+
+Tepat ketika Kenny hendak memberikan kuliah panjang lebar tentang pentingnya viskositas cairan dan profil rasa dalam peperangan air taktis, pintu bambu itu kembali terbuka. Kali ini, seorang pria jangkung kurus dengan setelan abu-abu yang tidak pas dan membawa papan klip masuk. Dia adalah Reginald Quibble dari Departemen Pengawasan Kelembaban Perkotaan dan Regulasi Proyektil Cairan Ringan.
+
+"Aha!" seru Quibble, matanya menyapu ruangan dengan kemenangan birokratis. "Aktivitas pelepasan cairan tanpa izin! Saya punya laporan tentang penggunaan air non-standar di area ini!"
+
+Situasi memanas dengan cepat. Para peserta, yang tadinya tegang karena kehadiran Barnaby si pengguna air keran, kini panik karena kedatangan birokrasi. Kenny berteriak dalam bahasa Jepang tentang kehormatan dan perizinan yang tepat (yang sebenarnya tidak dia miliki). Penelope Piffle, jurnalis investigasi yang menyamar sebagai penggemar sushi ekstrem (dan berdiri canggung di dekat kolam koi), mulai mengambil foto dengan ponselnya secara diam-diam.
+
+Dalam kekacauan itu, Quibble mencoba menyita Hydro-Havoc 7000 milik Barnaby sebagai barang bukti. Barnaby, yang naluri bertahan hidupnya akhirnya terbangun oleh kombinasi aneh antara ancaman penyitaan pistol air dan aroma samar jahe acar di udara, secara refleks menarik pelatuknya. Semburan air keran yang jernih dan tidak berasa mengenai dada Quibble, membuatnya terhuyung ke belakang dengan teriakan kaget.
+
+Itu adalah percikan yang menyulut tong mesiu (atau, lebih tepatnya, tong kecap). Pertempuran pecah. Pistol air ditembakkan ke segala arah, menciptakan badai berwarna coklat, kuning, dan oranye dari berbagai saus eksotis. Ponzu berhamburan di dinding, shoyu menetes dari langit-langit bambu, dan gumpalan wasabi (dari pistol air peserta lain yang rupanya lebih berani) terbang seperti peluru nyasar. Barnaby merunduk di belakang meja saji, basah kuyup oleh campuran cairan yang berbau seperti salad dressing yang sangat mahal.
+
+Di tengah hiruk-pikuk itu, Barnaby melihat sesuatu. Ukiran ikan buntal di pistolnya bersinar samar. Secara naluriah, dia menempelkannya pada pola ubin di lantai yang secara aneh juga berbentuk ikan buntal. Ada bunyi *'klik-wussshhh'* yang memuaskan, dan pistol air itu mulai menyedot semua saus dan air yang beterbangan di udara seperti lubang hitam mini yang sangat spesifik. Dalam hitungan detik, ruangan itu kembali tenang, meskipun basah, lengket, dan berbau sangat aneh. Pistol di tangan Barnaby terasa berat dan berdenyut pelan.
+
+## Babak Lima: Penjelasan yang Tidak Terduga dan Efek Samping Sayuran
+
+Kenny Tanaka menatap Hydro-Havoc 7000 dengan kagum. "Jadi... legenda itu benar," bisiknya. Dia menjelaskan kepada Barnaby (dan Quibble yang basah kuyup dan bingung, serta Penelope yang kameranya basah kuyup) bahwa pistol itu bukanlah senjata legendaris. Itu adalah 'Pembersih Noda Gastronomis Prototipe 7', sebuah alat yang diciptakan oleh kakek buyutnya, seorang penemu eksentrik dan ahli noda kecap, untuk membersihkan tumpahan saus yang paling membandel sekalipun. Kompetisi Aqua Gastronomica hanyalah cara rumit Kenny untuk mencoba menemukan kembali alat yang hilang itu, dengan harapan salah satu penggemar pistol air akan menemukannya. Ukiran ikan buntal adalah kuncinya.
+
+Kenny sangat gembira alat itu ditemukan sehingga dia membatalkan semua tuntutan (termasuk potensi denda dari Quibble, yang terlalu bingung untuk mengisi formulir apa pun) dan memberi Barnaby voucher makan sushi gratis seumur hidup di Sushi Nirvana (dengan syarat dia tidak pernah membawa air keran lagi). Penelope mendapatkan cerita yang luar biasa aneh, meskipun editornya kemudian menolaknya dengan alasan "terlalu banyak ikan mentah, kurang masuk akal".
+
+Barnaby pulang ke rumah, sedikit lengket tetapi merasa lega. Dia meletakkan Hydro-Havoc 7000 (yang sekarang hanya berfungsi sebagai penyedot debu cair yang sangat efisien) di samping Reginald si kaktus. Saat dia duduk, dia merasakan keinginan aneh yang tak tertahankan. Bukan untuk sushi, bukan untuk tidur. Dia tiba-tiba sangat, sangat ingin mengunyah kuntum brokoli mentah. Dia membuka kulkasnya, menemukan sebonggol brokoli yang sudah agak layu, dan mulai mengunyahnya dengan penuh semangat. Rupanya, tersedot dan dikompresi bersama berbagai macam saus Jepang oleh alat pembersih abad lalu memiliki efek samping neurologis yang sangat spesifik dan tidak terdokumentasi. Di seluruh kota, peserta Aqua Gastronomica lainnya juga menemukan diri mereka tiba-tiba mendambakan sayuran mentah. Pasar petani lokal akan mengalami lonjakan permintaan brokoli yang belum pernah terjadi sebelumnya minggu itu.
+
+---
+**Illustration:** "A chaotic, dimly lit underground room styled as a mix between a Japanese zen garden and a bunker. Several serious-looking people in strange attire are firing wildly elaborate water guns filled with brown and yellow sauces (soy sauce, ponzu). In the center, a bewildered middle-aged man in a beige suit (Barnaby) ducks behind a sushi counter, drenched in sauce, holding a brightly colored retro water gun (Hydro-Havoc 7000) that is emitting a faint glow and sucking streams of sauce out of the air like a vacuum cleaner. A tall, thin bureaucrat in a dripping grey suit (Quibble) looks shocked, holding a clipboard. A koi pond is visible in the background, possibly with a plastic tuna target floating in it. The style should be comedic, absurd, and slightly cartoonish, capturing the chaotic energy."

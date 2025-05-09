@@ -1,0 +1,80 @@
+# Hikayat Bolam Rendang yang Menggetarkan Jiwa
+
+Di Kota Kecil Amplang Kering, di mana gerimis adalah kondisi cuaca standar dan debu sepertinya memiliki jadwal piket tetap, hiduplah seorang pria bernama Pak Tedjo. Beliau adalah pensiunan penemu barang-barang rumah tangga yang—meskipun terdengar sepele—memiliki tingkat keawetan yang mencurigakan, seperti sendok yang bisa memoles dirinya sendiri atau sisir anti kusut yang juga berfungsi sebagai antena radio AM darurat. Kehidupannya berjalan tenang, diiringi suara rintik hujan dan desisan samar dari koleksi sendoknya yang sedang bekerja.
+
+## Penemuan yang Tidak Sengaja Gurih
+
+Suatu Selasa sore yang lembapnya terasa sampai ke tulang sumsum, Pak Tedjo sedang bereksperimen di dapur mininya. Tujuannya hari itu adalah menciptakan lem super kuat dari ekstrak terasi dan getah nangka, sebuah proyek yang beliau anggap "berpotensi merevolusi industri perbaikan sandal jepit". Namun, seperti banyak penemuan besar lainnya dalam sejarah—atau setidaknya dalam sejarah Kota Kecil Amplang Kering—takdir punya rencana lain yang melibatkan bumbu rendang sisa kemarin.
+
+Entah bagaimana, dalam serangkaian kecelakaan kecil yang melibatkan tabung reaksi berisi ekstrak energi kinetik jangkrik (proyek sampingan lainnya), sebongkah gula batu murni dari Cirebon, dan cipratan kuah rendang yang cukup signifikan, terciptalah sebuah substansi aneh. Substansi itu berbentuk bulat kecil, berwarna coklat keemasan misterius, dan mengeluarkan aroma samar perpaduan antara daging sapi yang dimasak lama dan sengatan listrik statis.
+
+Penasaran, dan karena memang belum makan sore, Pak Tedjo mencicipinya. Rasanya... kompleks. Awalnya seperti permen jahe biasa, lalu perlahan berubah menjadi gurih rendang yang autentik, lengkap dengan sensasi pedas yang menggelitik ujung lidah. Tapi bukan itu yang aneh. Setelah menelan permen sebesar kelereng itu, Pak Tedjo merasakan sensasi hangat menjalar dari perutnya, diikuti oleh getaran halus di ujung jari. Lampu neon di dapurnya yang biasanya berkedip-kedip manja kini menyala terang benderang seolah baru ganti starter. Lebih aneh lagi, koleksi sendok pemoles dirinya di rak sebelah mulai berputar dengan kecepatan dua kali lipat, mengeluarkan dengungan puas.
+
+"Wah," gumam Pak Tedjo, merasakan energi yang tak biasa. "Ini bukan sekadar permen." Beliau menamainya "Permen Kilat Gurih Rasa Rendang Listrik," sebuah nama yang beliau anggap cukup deskriptif dan sedikit dramatis.
+
+## Kabar Angin dan Kipas Angin Bertenaga Permen
+
+Kabar tentang permen ajaib Pak Tedjo menyebar lebih cepat dari diskon minyak goreng di supermarket. Awalnya hanya sebatas bisik-bisik antar tetangga. "Katanya Pak Tedjo bisa menyalakan radio pakai permen?" "Bukan cuma radio, kemarin saya lihat lampu terasnya terang sekali, padahal meteran listriknya muternya pelan kayak siput kekenyangan."
+
+Ibu Ratmi, Ratu Gosip Komplek Melati III sekaligus pemegang rekor arisan tak terputus selama 17 tahun, adalah orang pertama yang melakukan investigasi mendalam. Berbekal sepiring pisang goreng hangat sebagai sogokan halus, beliau bertamu ke rumah Pak Tedjo. Dengan mata yang berbinar penuh rasa ingin tahu (dan sedikit rasa iri karena mesin jahit tuanya sering jeglek kalau dipakai lebih dari dua jam), Ibu Ratmi berhasil menyaksikan demonstrasi kecil. Pak Tedjo memasukkan sebutir permen ke dalam sebuah alat modifikasi mirip tempat baterai, lalu menyambungkannya ke kipas angin kecil. Kipas itu berputar kencang, menghasilkan angin sepoi-sepoi beraroma rendang tipis.
+
+"Ya ampun, Pak Tedjo! Ini... ini luar biasa!" seru Ibu Ratmi, otaknya langsung berputar membayangkan kemungkinan tak terbatas. Mesin jahit tanpa henti! Blender tanpa khawatir tagihan listrik! Setrika yang bisa dipakai sambil nonton sinetron marathon! Beliau pulang dengan tekad baja: mendapatkan pasokan permen itu, atau setidaknya resepnya.
+
+Di sudut lain Kota Kecil Amplang Kering, seorang pemuda bernama Mas Didit juga mendengar kabar itu. Mas Didit adalah seorang visioner lokal yang bercita-cita membangun mesin gerak abadi dari suku cadang sepeda bekas dan kaleng kerupuk. Masalah utamanya selama ini adalah sumber energi awal yang efisien. Mendengar tentang permen energi Pak Tedjo, Mas Didit merasa inilah jawaban atas doa-doanya (yang biasanya ia panjatkan di sela-sela mencari baut yang cocok di tumpukan rongsokan).
+
+Maka, dimulailah era baru di Kota Kecil Amplang Kering: era perburuan Permen Kilat Gurih Rasa Rendang Listrik.
+
+## Operasi Senyap Agen Kumat dan Cicak Misterius
+
+Berita tentang sumber energi alternatif murah meriah (dan gurih) ini tak pelak sampai juga ke telinga pihak-pihak yang lebih besar, atau setidaknya pihak yang merasa dirinya besar. Perusahaan Listrik Negara Tetangga Sebelah (PLNTS), sebuah entitas korporat yang dikenal karena logo petirnya yang sedikit miring dan tagihan yang sering datang terlambat tapi dendanya tepat waktu, merasa sedikit terusik. Mereka tidak suka kompetisi, terutama kompetisi yang rasanya seperti masakan Padang.
+
+PLNTS pun mengutus agen lapangan terbaik mereka—atau mungkin satu-satunya yang sedang tidak cuti atau sakit perut—Agen Kumat. Nama aslinya konon Sumanto, tapi beliau lebih suka dipanggil Kumat karena terdengar lebih misterius dan, menurutnya, "memiliki unsur kejutan". Agen Kumat ditugaskan untuk menyelidiki kebenaran permen energi ini dan, jika memungkinkan, "mengamankan" teknologinya demi "stabilitas pasokan energi nasional" (dan bonus akhir tahun departemennya).
+
+Agen Kumat tiba di Kota Kecil Amplang Kering dengan penyamaran yang menurutnya brilian: sebagai pedagang sapu lidi keliling. Sayangnya, sapu lidi yang dibawanya terlalu baru dan bersih, dan logat bicaranya terlalu formal untuk ukuran pedagang sapu lidi sungguhan. Warga kota, yang sudah terbiasa dengan keanehan, hanya menganggapnya sebagai pendatang baru yang kurang kerjaan.
+
+Sementara itu, Pak Tedjo mulai menyadari ada pengamat lain yang tertarik pada permennya, namun bukan dari jenis manusia. Seekor cicak berukuran tidak wajar, mungkin sebesar lengan bawah orang dewasa, sering terlihat merayap di dinding luar dapurnya, terutama di dekat jendela tempat beliau menyimpan stoples permen. Cicak ini memiliki pola kulit yang aneh, hampir seperti batik Mega Mendung, dan tatapan matanya terlihat... cerdas? Pak Tedjo, dalam imajinasinya yang kadang terlalu aktif, memberinya nama Gregor Samsudin. Anehnya, Gregor Samsudin tampak lebih tertarik pada bungkus permen yang berkilauan daripada permennya itu sendiri. Ini adalah detail kecil yang Pak Tedjo catat di buku agendanya, di antara sketsa desain pembuka botol otomatis dan resep sambal terasi eksperimental. Detail yang, seingat saya, akan menjadi penting nantinya.
+
+## Manuver Tetangga dan Proposal Absurd
+
+Hari-hari berikutnya di Kota Kecil Amplang Kering dipenuhi dengan manuver-manuver subtil dan tidak terlalu subtil untuk mendekati Pak Tedjo dan permennya. Ibu Ratmi mencoba berbagai pendekatan: mengirim rantang berisi opor ayam (yang sedikit keasinan), menawarkan jasa menyetrika baju Pak Tedjo (dengan harapan bisa mengintip ke dapur), bahkan mencoba menjodohkan Pak Tedjo dengan keponakannya yang baru lulus kursus tata rias pengantin (sebuah ide yang ditolak halus oleh Pak Tedjo dengan alasan alergi bedak).
+
+Mas Didit, di sisi lain, lebih frontal. Setiap sore, ia muncul di depan pagar rumah Pak Tedjo, membawa prototipe terbarunya. "Pak Tedjo! Lihat ini! Mesin pembuat kerupuk otomatis bertenaga putaran ban sepeda! Tinggal kasih adonan, goes sepedanya, kerupuk matang keluar!" Atau, "Pak Tedjo! Alat penyiram tanaman otomatis berbasis sensor kelembaban tanah dari kaleng susu kental manis! Efisien, Pak!" Tawarannya selalu sama: salah satu penemuannya ditukar dengan beberapa butir permen energi, atau lebih baik lagi, bocoran resepnya. Pak Tedjo selalu menolak dengan sopan, meskipun kadang tergoda oleh ide mesin kerupuk otomatis itu.
+
+Agen Kumat, dalam penyamarannya sebagai penjual sapu lidi, mencoba teknik intelijen klasik: menguping pembicaraan di warung kopi, bertanya-tanya tentang "penemu lokal yang hebat itu" dengan nada sok kasual, dan sesekali mencoba menyelinap ke halaman belakang rumah Pak Tedjo di malam hari, hanya untuk dikejar oleh ayam jago peliharaan Pak Tedjo yang bernama Jenderal Sudirman. Penyamarannya semakin tidak meyakinkan ketika ia kepergok sedang mencatat sesuatu di buku notes kecil setelah bertanya arah ke pasar.
+
+Di tengah semua kekacauan halus ini, Gregor Samsudin si cicak raksasa tetap setia pada posisinya di dinding luar dapur, matanya yang besar berkedip pelan, seolah mengamati drama manusia dengan ketertarikan reptilian yang tenang. Kadang, ia terlihat menjulurkan lidahnya ke arah bungkus permen kosong yang tertiup angin di halaman.
+
+## Puncak Ketegangan di Pasar Malam Tahunan
+
+Kota Kecil Amplang Kering memiliki satu tradisi tahunan yang ditunggu-tunggu: Pasar Malam Amplang Kering Vaganza. Acara ini adalah puncak kalender sosial kota, menampilkan lomba makan kerupuk amplang tercepat, kontes karaoke dangdut dengan hadiah utama dispenser, dan tentu saja, berbagai jajanan dan wahana permainan sederhana. Tahun ini, panitia berhasil meyakinkan Pak Tedjo untuk mendemonstrasikan kekuatan Permen Kilat Gurih Rasa Rendang Listriknya sebagai atraksi utama. Rencananya: menyalakan lampu hias di sebuah patung bebek karet raksasa setinggi tiga meter hanya dengan energi dari segenggam permen.
+
+Malam puncak Pasar Malam tiba. Udara dipenuhi aroma jagung bakar, arum manis, dan tentu saja, gerimis tipis yang setia menemani. Panggung utama didirikan di tengah lapangan, di sebelahnya berdiri megah patung bebek karet kuning raksasa, matanya yang kosong menatap kerumunan dengan ketidakpedulian plastik.
+
+Pak Tedjo, sedikit gugup namun bangga, naik ke panggung membawa stoples permennya dan sebuah konverter energi buatannya yang tampak seperti gabungan antara blender bekas dan sangkar burung. Di antara kerumunan, Ibu Ratmi berdiri di barisan depan, matanya terpaku pada stoples permen, tangannya menggenggam erat sebungkus dodol Garut yang mencurigakan bentuknya. Mas Didit ada di dekatnya, mendorong sepedanya yang kini dilengkapi berbagai kabel dan kumparan, tampak siap melakukan sesuatu yang impulsif. Agen Kumat, masih dengan sapu lidinya (yang sekarang sedikit kotor karena dipakai menyapu sungguhan untuk menjaga penyamaran), bersembunyi di balik tiang tenda, matanya mengawasi setiap gerakan Pak Tedjo.
+
+Dan di dinding tenda terdekat, hampir tak terlihat dalam keremangan, Gregor Samsudin merayap pelan, matanya yang besar merefleksikan cahaya lampu pasar malam.
+
+Saat Pak Tedjo mulai menjelaskan cara kerja permennya, suasana menjadi tegang. Ibu Ratmi maju selangkah, bersiap menukar stoples permen dengan dodolnya saat Pak Tedjo lengah. Mas Didit mulai mengayuh sepedanya perlahan, menyebabkan beberapa lampu kecil di stangnya berkedip-kedip. Agen Kumat bersiap melancarkan "Operasi Comot Resep" yang melibatkan jaring penangkap kupu-kupu dan semprotan merica (yang ia beli di toko perlengkapan pramuka).
+
+Tepat ketika Pak Tedjo hendak memasukkan permen pertama ke konverternya, terjadi kekacauan. Mas Didit, terlalu bersemangat, mengayuh sepedanya terlalu kencang. Rangkaian listrik daruratnya kelebihan beban, menghasilkan percikan api kecil dan suara "pletok!" yang cukup keras, membuat beberapa penonton terkejut. Memanfaatkan momen kebingungan itu, Agen Kumat melompat ke arah panggung, jaring teracung. Ibu Ratmi juga bergerak maju, tangannya meraih stoples permen.
+
+Namun, sebelum salah satu dari mereka berhasil, sesuatu yang lebih aneh terjadi. Gregor Samsudin, dengan kecepatan yang mengejutkan untuk seekor cicak (bahkan yang berukuran besar), melompat dari dinding tenda, mendarat tepat di atas meja tempat stoples permen diletakkan. Dengan gerakan cepat lidahnya yang panjang, ia menyapu bersih segenggam permen yang sudah dikeluarkan Pak Tedjo.
+
+Sesaat, tidak terjadi apa-apa. Lalu, Gregor Samsudin mulai... bersinar. Kulitnya yang berpola batik Mega Mendung memancarkan cahaya hijau lembut, semakin terang setiap detiknya. Matanya berkedip cepat. Kemudian, dengan suara mirip dengungan trafo listrik kecil, ia mengeluarkan sendawa kecil yang beraroma rendang dan ozon. Cahaya dari tubuhnya menyilaukan semua orang di sekitar panggung selama beberapa detik.
+
+Ketika cahaya mereda, Gregor Samsudin sudah menghilang, meninggalkan sedikit aroma hangus dan beberapa penonton yang kebingungan. Agen Kumat tersandung kabel mikrofon dan jatuh tersungkur. Ibu Ratmi secara refleks memasukkan dodolnya ke mulut sendiri. Mas Didit berhenti mengayuh, sepedanya mengeluarkan asap tipis. Pak Tedjo, dalam kekacauan itu, dengan sigap mengamankan stoples berisi sisa permen dan resep yang disimpannya di saku.
+
+## Kembali ke Kenormalan (yang Relatif)
+
+Demonstrasi energi permen dibatalkan karena "insiden teknis tak terduga yang melibatkan fauna lokal". Patung bebek raksasa tetap gelap gulita malam itu. Agen Kumat, setelah diperiksa oleh tim medis pasar malam (yang terdiri dari seorang mantri sunat dan instruktur senam lansia), dilaporkan kembali ke markas PLNTS dengan laporan misi yang sangat membingungkan dan sedikit hangus di ujung rambutnya. Karirnya sebagai agen lapangan, konon, tidak pernah sama lagi.
+
+Ibu Ratmi, setelah menyadari bahwa dodolnya tidak memiliki efek energi apa pun selain menambah lingkar pinggang, kembali fokus pada arisan dan mesin jahitnya yang rewel. Mas Didit, terinspirasi oleh cicak bercahaya, mulai merancang "Generator Energi Bio-Luminiscence Berbasis Reptil" (proyek yang segera ditinggalkannya karena kesulitan menangkap cicak yang mau bekerja sama).
+
+Pak Tedjo, setelah merenungkan potensi kekacauan yang bisa ditimbulkan oleh permennya, memutuskan untuk tidak memproduksinya secara massal. Beliau merasa dunia—atau setidaknya Kota Kecil Amplang Kering—belum siap untuk energi sekuat itu yang dibungkus dalam rasa rendang. Namun, beliau membuat versi yang jauh lebih encer, "Permen Secercah Gurih Rasa Rendang Redup," yang hanya cukup kuat untuk mengisi daya ponsel selama lima menit atau membuat lampu LED kecil berkedip. Permen versi aman ini cukup populer sebagai oleh-oleh khas kota, bersaing ketat dengan kerupuk amplang.
+
+Resep asli Permen Kilat Gurih Rasa Rendang Listrik disimpan rapat oleh Pak Tedjo. Sesekali, jika sedang malas memoles sendok atau jika lampu rumahnya padam karena pemadaman bergilir dari PLNTS, beliau akan mengunyah sebutir, merasakan kehangatan energi rendang menjalar di tubuhnya, sambil tersenyum tipis.
+
+Adapun Gregor Samsudin, ia tidak pernah terlihat lagi di sekitar rumah Pak Tedjo. Namun, beberapa warga melaporkan kadang-kadang melihat kilatan cahaya hijau aneh di atap rumah pada malam hari, atau menemukan tumpukan kecil bungkus permen berkilauan yang tertata rapi di sudut-sudut terpencil kota. Kehidupan di Kota Kecil Amplang Kering pun kembali normal, dalam artian tetap diiringi gerimis tipis, debu yang terjadwal, dan keanehan-keanehan kecil yang membuat hidup di sana tidak pernah benar-benar membosankan. Dan entah kenapa, populasi jangkrik di kota itu menurun drastis tahun itu, tapi itu mungkin cerita untuk lain waktu.
+
+---
+**Illustration:** "A slightly nervous middle-aged Indonesian man (Pak Tedjo) standing on a makeshift stage at a night market, holding a jar of glowing, rendang-colored candies. Beside him, a giant inflatable yellow duck statue stands unlit. In the foreground, chaos ensues: another man (Agen Kumat) in a poor disguise as a broom seller stumbles with a butterfly net, an elderly woman (Ibu Ratmi) looks shocked mid-reach, and a young man (Mas Didit) pedals a bicycle contraption sparking slightly. The most prominent element is a ridiculously oversized gecko (Gregor Samsudin) with batik-like skin patterns, glowing bright green after eating some candies, hovering slightly above a table and emitting a visible energy aura, causing everyone around to squint."

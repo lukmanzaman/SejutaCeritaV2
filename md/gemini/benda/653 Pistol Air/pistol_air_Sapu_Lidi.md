@@ -1,0 +1,72 @@
+# Pertarungan Demi Kehormatan Hidran Kebakaran
+
+Di sudut Kompleks Perumahan Anyelir Berduri yang tata ruangnya dirancang oleh arsitek yang tampaknya sedang mengalami krisis paruh baya dan terobsesi dengan labirin, hiduplah Pak Bronto. Pensiunan tukang pos ini mengisi hari-harinya bukan dengan memilah perangko langka atau merajut syal untuk kucing liar, melainkan dengan mengasah kemahirannya dalam seni duel pistol air. Obsesinya ini berpusat pada sebuah pistol air plastik berwarna biru langit yang ia beri nama "Tirta Sakti," dan keyakinan teguh bahwa sapu lidi kesayangannya, Lidi Sastro, memiliki kesadaran dan strategi tempur yang melampaui pemahaman manusia biasa. Kisah ini adalah tentang ambisi, persaingan sengit antar tetangga, dan peran tak terduga sebatang sapu lidi dalam kejuaraan paling basah se-kompleks.
+
+## ## Senjata Pamungkas dan Penasihat Berdiam Diri
+
+Pak Bronto memperlakukan Tirta Sakti bukan sekadar mainan. Baginya, itu adalah perpanjangan jiwa, sebuah artefak kuno (meskipun label harga dari toko mainan "Ceria Selalu" masih samar terlihat di gagangnya jika dilihat dari sudut tertentu) yang mampu menyalurkan kekuatan air murni. Setiap pagi, ia melakukan ritual pembersihan dengan air mineral galon merek "Sumber Sejuk Pegunungan Entah Dimana," sambil membisikkan afirmasi positif pada lubang moncongnya. "Hari ini kita akan menaklukkan kekeringan, Tirta Sakti," gumamnya, "atau setidaknya membuat pot kaktus Bu Laksmi sedikit lebih lembab dari yang dia inginkan."
+
+Namun, bintang sesungguhnya dalam persiapan Pak Bronto adalah Lidi Sastro. Sapu lidi yang sudah agak reyot itu disandarkan dengan khidmat di sudut teras, menghadap taman. Pak Bronto seringkali berdiskusi panjang lebar dengannya mengenai taktik. "Menurutmu, Lidi Sastro," tanyanya pada suatu sore, sambil mengelap Tirta Sakti dengan kain mikrofiber, "apakah manuver 'Siraman Kiri Mengecoh' lebih efektif melawan Bu Laksmi, atau sebaiknya aku langsung menggunakan 'Tembakan Lurus Membelah Angin'?"
+
+Lidi Sastro, tentu saja, tidak menjawab. Ia hanya berdiri tegak, beberapa helai lidinya bergoyang sedikit ditiup angin sepoi-sepoi. Bagi Pak Bronto, ini adalah tanda persetujuan yang halus, atau mungkin saran untuk mempertimbangkan arah angin. Interpretasinya bergantung pada tingkat kafein dalam tubuhnya dan fase bulan saat itu. Kadang, jika sehelai lidi jatuh, Pak Bronto akan menganggapnya sebagai pertanda buruk atau saran untuk mengganti strategi secara drastis. Tetangga lain hanya melihatnya sebagai sapu lidi yang memang sudah waktunya diganti.
+
+Latihan Pak Bronto melibatkan serangkaian manuver yang rumit di halaman belakang rumahnya. Ia memasang target berupa kaleng bekas biskuit dan boneka taman kurcaci yang ekspresinya tampak selalu jengkel. "Hiyah!" serunya, melompat ke balik pot bugenvil sambil melepaskan semburan air presisi ke arah kaleng. "Rasakan kekuatan Tirta Sakti!" Kadang, ia berlatih menembak sambil melakukan gerakan tari Jaipong yang dimodifikasi, meyakini bahwa unsur kejutan artistik dapat membingungkan lawan. Lidi Sastro, dalam perannya sebagai penasihat strategis, hanya diam mengamati dari sudut teras. Pak Bronto yakin sapu itu sedang menganalisis setiap gerakannya, mencatat kelemahan, dan merumuskan strategi balasan yang brilian dalam keheningannya yang bijaksana.
+
+## ## Grand Prix Kelembaban Kompleks: Sebuah Tradisi Basah
+
+Obsesi Pak Bronto memuncak menjelang acara tahunan paling bergengsi di Kompleks Perumahan Anyelir Berduri: Grand Prix Kelembaban Kompleks. Ini bukan balapan mobil atau kontes menyanyi, melainkan kejuaraan duel pistol air yang diikuti dengan keseriusan yang berlebihan oleh para penghuni. Hadiah utamanya adalah Piala Siraman Emas, sebuah piala berbentuk teko penyiram tanaman berwarna emas (yang sebenarnya terbuat dari plastik disemprot cat emas murahan) dan hak untuk menyombong selama setahun penuh.
+
+Sejarah Grand Prix ini agak kabur. Beberapa mengatakan dimulai dari pertengkaran dua bapak-bapak soal batas tanah yang tidak sengaja terselesaikan saat mereka saling semprot dengan selang air. Yang lain bersikeras itu adalah inisiatif dari ketua RT pertama yang merasa kompleks terlalu kering dan butuh "kegiatan penyegaran komunal." Apapun asal-usulnya, Grand Prix telah menjadi ajang pembuktian diri, pelampiasan dendam terpendam antar tetangga, dan alasan yang sah untuk bermain air di usia dewasa tanpa dianggap kekanak-kanakan.
+
+Peraturan Grand Prix Kelembaban Kompleks sangatlah spesifik dan absurd. Poin tidak hanya diberikan untuk tembakan yang mengenai lawan (hanya area torso dan lengan yang sah), tetapi juga untuk gaya, orisinalitas manuver, dan "tingkat kebasahan dramatis" yang ditimbulkan. Ada poin bonus jika tembakan secara tidak sengaja (atau sengaja tapi terlihat tidak sengaja) menyirami tanaman hias milik panitia yang ditempatkan secara strategis di sekitar arena. Penggunaan air berwarna dilarang keras setelah insiden "Pelangi Petaka" tahun 2017 yang menyebabkan taman Pak RT berubah warna menjadi ungu selama tiga bulan.
+
+Pesertanya pun beragam. Ada Pak Guntur, seorang akuntan, yang menggunakan pistol air berbentuk kalkulator raksasa. Ada Ibu Ratmi, guru TK, yang pistol airnya berbentuk bebek karet dan menembakkan air sambil mengeluarkan bunyi "kwek-kwek" yang memekakkan telinga. Namun, rivalitas paling sengit selalu terjadi antara Pak Bronto dan Bu Laksmi.
+
+## ## Bu Laksmi dan Dendam Hortikultura
+
+Bu Laksmi, tetangga sebelah Pak Bronto, adalah seorang fanatik hortikultura. Taman depannya adalah sebuah mahakarya presisi botani, di mana setiap helai daun aglaonema diatur posisinya dan setiap kelopak mawar dihitung jumlahnya. Baginya, Grand Prix Kelembaban Kompleks adalah gangguan serius terhadap keseimbangan pH tanah dan ancaman langsung pada koleksi hidrangea langka miliknya. Namun, rasa kompetitifnya yang membara membuatnya tak bisa menahan diri untuk ikut serta, dengan tujuan utama mengalahkan Pak Bronto dan melindungi tanamannya dari semprotan air liar.
+
+Senjatanya adalah sebuah mahakarya kamuflase: sebuah teko penyiram tanaman antik dari porselen (yang ternyata dimodifikasi secara diam-diam dengan mekanisme pompa tekanan tinggi dan nosel tersembunyi). Ia menamainya "Flora Fatale." Strateginya berfokus pada pertahanan kokoh di balik barisan pot terakota besarnya dan serangan balik presisi yang diarahkan untuk membuat lawan terpeleset di genangan air.
+
+"Pria tua itu dan sapu lidinya," gerutu Bu Laksmi suatu pagi sambil memangkas bonsai beringinnya dengan gunting berujung runcing. "Dia pikir duel air itu seni. Padahal itu hanyalah gangguan terstruktur terhadap ketertiban alam semesta... atau setidaknya ketertiban taman saya." Ia melirik ke arah rumah Pak Bronto, di mana ia bisa melihat siluet Pak Bronto sedang melakukan peregangan aneh sambil memegang pistol airnya. "Tahun ini," bisiknya pada bunga anggrek bulan di dekatnya, "Flora Fatale akan menunjukkan padanya arti sebenarnya dari kelembaban yang terkontrol."
+
+Persiapan Bu Laksmi melibatkan perhitungan cermat sudut tembak, analisis pola angin berdasarkan pergerakan daun palem kipas di ujung jalan, dan latihan mengisi ulang Flora Fatale dengan kecepatan kilat menggunakan selang taman yang terhubung ke filter air khusus. Ia bahkan mengembangkan manuver bernama "Badai Anggrek," di mana ia berputar sambil menembakkan air dalam pola spiral yang dirancang untuk membingungkan sekaligus menyirami petunia di sekitarnya secara merata.
+
+## ## Hari Penentuan: Arena Rumput Berembun
+
+Hari Grand Prix Kelembaban Kompleks tiba dengan langit cerah dan sedikit semilir angin—kondisi ideal menurut komentator dadakan, yaitu dua ekor kucing kampung yang duduk di atas tembok pembatas sambil sesekali mengeong seolah memberi analisis taktis. Arena duel adalah sepetak rumput di taman kompleks yang telah dipotong rapi dan diberi batas dengan tali rafia berwarna-warni. Para penonton, terdiri dari penghuni kompleks lainnya, membawa payung dan jas hujan, bukan hanya untuk melindungi diri dari kemungkinan hujan (yang tidak diramalkan BMKG alias Badan Meteorologi Kompleks Guyub), tapi juga dari potensi semprotan air nyasar.
+
+Pak Bronto tiba dengan gagah berani, Tirta Sakti terselip di sabuk kain batiknya. Di tangan kirinya, ia menggenggam Lidi Sastro seperti tongkat komando. Ia mengangguk singkat ke arah penonton, lalu menatap Lidi Sastro sejenak, seolah menerima instruksi terakhir. Bu Laksmi memasuki arena dari sisi berlawanan, membawa Flora Fatale dengan anggun, seolah hendak menyiram bunga, bukan terlibat dalam pertempuran air bertekanan tinggi.
+
+Wasit, Pak RT yang memakai topi renang dan peluit, meniup peluitnya tiga kali. Pertarungan dimulai!
+
+Pak Bronto langsung melancarkan serangan pembuka, "Siraman Kiri Mengecoh," melompat ke kanan sambil menembakkan air ke kiri. Bu Laksmi dengan tenang menghindar di balik pot kembang sepatu raksasa miliknya yang sengaja dibawa dari rumah. Ia membalas dengan tembakan presisi rendah yang mengenai mata kaki Pak Bronto. "Poin pertama untuk Bu Laksmi!" seru salah satu kucing komentator (atau begitulah yang diyakini oleh beberapa penonton).
+
+Pertarungan berlangsung sengit. Pak Bronto menggunakan manuver-manuver anehnya: "Lompatan Katak Tergenang," "Putaran Gasing Basah," dan "Tembakan Belakang Tanpa Melihat (dan Hampir Mengenai Pak RT)." Bu Laksmi membalas dengan ketenangan mematikan, tembakannya terukur dan efisien, sesekali diiringi senyum tipis penuh kemenangan saat airnya mengenai target. Skor silih berganti. Penonton bersorak sorai, sebagian besar lebih tertarik pada kemungkinan Pak Guntur terpeleset karena pistol air kalkulatornya yang berat atau bunyi "kwek-kwek" dari pistol bebek Ibu Ratmi yang semakin histeris.
+
+Di tengah duel, Pak Bronto melakukan manuver berisiko: "Salto Air Mancur." Ia melompat, berputar di udara sambil menembakkan air ke segala arah. Manuver ini spektakuler, mendapat poin gaya tinggi, namun membuatnya mendarat dengan posisi yang kurang menguntungkan, tepat di depan Bu Laksmi. Bu Laksmi melihat kesempatannya. Ia mengangkat Flora Fatale, siap melepaskan tembakan pamungkas "Siraman Final Hortikultura" yang terkenal akurat dan bertenaga.
+
+## ## Intervensi Tak Terduga dari Sebatang Sapu
+
+Pak Bronto terpojok. Tirta Sakti hampir kosong. Ia menatap Bu Laksmi yang menyeringai, lalu pandangannya beralih ke Lidi Sastro yang sejak tadi ia letakkan bersandar di sebuah patung flamingo plastik di tepi arena. Dalam keputusasaan, ia berteriak, "Lidi Sastro, sekarang!"
+
+Tentu saja, sapu lidi itu tidak bergerak. Namun, tepat pada saat itu, seekor anak ayam milik Bu Wati dari blok C, yang entah bagaimana lepas dari kandangnya dan tertarik oleh kilauan air, berlari melintasi arena. Dalam kepanikannya dikejar oleh pemiliknya, anak ayam itu menabrak patung flamingo plastik. Patung itu oleng dan menyenggol Lidi Sastro.
+
+Apa yang terjadi selanjutnya adalah rangkaian kebetulan yang absurd dan sempurna. Lidi Sastro jatuh. Ujung gagangnya menghantam sebuah kerikil kecil di tanah. Kerikil itu melenting, mengenai tombol "semprotan ekstra" pada Flora Fatale milik Bu Laksmi yang tidak sengaja terpasang oleh cucunya saat bermain kemarin. Flora Fatale menyemprotkan air dengan deras ke atas, tepat ke wajah Bu Laksmi, membuatnya kaget dan kehilangan keseimbangan.
+
+Saat Bu Laksmi terhuyung mundur, kakinya tersandung selang air miliknya sendiri yang tergeletak di rumput. Ia jatuh terduduk dengan bunyi "gedebuk" yang cukup keras, diikuti oleh bunyi "kwek!" kaget dari pistol air bebek Ibu Ratmi di bangku penonton. Flora Fatale terlepas dari tangannya, mendarat di genangan air dan mengeluarkan bunyi desisan pelan seolah menyerah.
+
+Pak Bronto, yang masih terpaku di tempatnya, perlahan menurunkan Tirta Sakti. Wasit (Pak RT) meniup peluitnya panjang. "Pemenangnya... Pak Bronto!"
+
+Pak Bronto tidak langsung bersorak. Ia berjalan perlahan ke arah Lidi Sastro yang tergeletak di rumput. Ia mengambilnya dengan hati-hati, membersihkan debu dari gagangnya. "Kerja bagus, kawan," bisiknya penuh haru. "Strategimu memang tidak ada duanya. Menggunakan anak ayam sebagai pemicu... jenius!" Ia sama sekali tidak menyadari rangkaian kebetulan yang sebenarnya terjadi. Baginya, ini adalah bukti tak terbantahkan akan kecerdasan taktis Lidi Sastro.
+
+## ## Kejayaan, Dendam, dan Keheningan Lidi
+
+Upacara penyerahan hadiah berlangsung meriah (atau setidaknya se-meriah yang bisa diharapkan dari acara penyerahan teko penyiram tanaman plastik berlapis cat emas). Pak Bronto menerima Piala Siraman Emas dengan bangga, mengangkatnya tinggi-tinggi bersama Lidi Sastro. "Kemenangan ini bukan milik saya semata," katanya dalam pidato singkatnya, "tapi juga milik penasihat strategis saya yang pendiam namun brilian ini!" Ia menunjuk Lidi Sastro. Para penonton bertepuk tangan, sebagian karena sopan santun, sebagian lagi karena lega akhirnya bisa pulang dan mengeringkan baju.
+
+Bu Laksmi, sambil dibantu berdiri oleh beberapa tetangga, menatap Pak Bronto dan sapu lidinya dengan tatapan membara. "Tahun depan," desisnya pada bunga anyelir di dekatnya, "aku akan kembali. Dan aku akan memastikan setiap helai lidi itu merasakan kekuatan pembalasan botani!"
+
+Malam itu, Pak Bronto meletakkan Piala Siraman Emas di sebelah Lidi Sastro di sudut teras. Tirta Sakti digantung dengan hormat di dinding. Ia duduk di kursi rotannya, memandangi kedua benda itu dengan puas. Angin malam berhembus lembut, membuat beberapa helai lidi pada Lidi Sastro berdesir pelan. Bagi Pak Bronto, itu adalah suara kemenangan, bisikan strategi untuk Grand Prix tahun depan, dan konfirmasi bahwa di dunia yang penuh ketidakpastian ini, setidaknya ia bisa mengandalkan kebijaksanaan diam dari sebatang sapu lidi tua. Lidi Sastro sendiri, sebagai objek non-sentien yang kebetulan terlibat dalam drama kompleks perumahan, hanya terus diam, menyerap kelembaban malam, mungkin sedikit lebih reyot dari hari kemarin.
+
+---
+**Illustration:** "A middle-aged Indonesian man (Pak Bronto) in a batik shirt triumphantly holding aloft a golden watering can trophy in one hand and an old, slightly battered 'sapu lidi' (palm-leaf rib broomstick) in the other. Beside him, his blue plastic water gun ('Tirta Sakti') is tucked into his belt. In the background, a disgruntled woman (Bu Laksmi) is being helped up from a puddle, glaring at the man and the broomstick. The setting is a suburban Indonesian lawn decorated with colorful strings, plastic flamingos, and annoyed-looking garden gnomes. A few stray water droplets hang comically in the air."

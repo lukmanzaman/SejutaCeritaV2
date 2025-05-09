@@ -1,0 +1,86 @@
+# Invasi Masam di Awetmasam
+
+Kota Awetmasam, sejujurnya, adalah tempat yang namanya sudah menjelaskan segalanya. Didirikan di atas fondasi ambisi pengawetan makanan dan endapan batu kapur yang melimpah (yang secara kebetulan sangat baik untuk menumbuhkan jenis mentimun tertentu yang luar biasa renyah jika diacar), kota ini hidup dan bernapas dalam aroma asam cuka. Industri utamanya adalah Pabrik Acar & Cuka “Keabadian Renyah”, sebuah bangunan batu bata merah muram yang terus-menerus mengeluarkan uap berbau tajam ke udara, yang oleh penduduk setempat dianggap sebagai parfum kota. Mereka bangga akan keasaman mereka. Mereka menjual kaos bertuliskan “Awetmasam: Kecut Sejak 1888”. Mereka bahkan punya festival tahunan “Ratu Acar”, di mana mahkotanya terbuat dari acar mentimun raksasa yang diawetkan dalam resin epoksi.
+
+Di tengah pusaran kebanggaan asinan inilah Agam Pertiwiyoso menjalani hidupnya dengan keteraturan yang nyaris menyakitkan. Agam bukanlah pembuat acar. Agam adalah Kepala Divisi Sanitasi Lanskap Perkotaan Sektor 7B, sebuah jabatan yang ia pegang dengan keseriusan seorang ahli bedah saraf yang menangani bom waktu. Baginya, Awetmasam bukanlah tentang acar, melainkan tentang permukaan yang bisa dilap, sudut yang bisa disikat, dan noda yang harus dilenyapkan dari muka bumi. Obsesinya terhadap kebersihan bersifat legendaris. Rekan-rekannya sering berbisik bahwa Agam bisa mendeteksi sidik jari dari jarak sepuluh meter dan pernah mengajukan memo setebal 40 halaman tentang protokol pembersihan tumpahan saus tomat di trotoar. Apartemennya steril seperti ruang operasi, perabotannya dibungkus plastik, dan ia punya jadwal rotasi untuk sandal rumahnya.
+
+Kehidupan Agam yang tertata rapi mulai berantakan pada suatu Selasa pagi yang cerah dan, ironisnya, berbau sangat cuka. Dimulai dengan laporan aneh dari Sektor 3A: beberapa warga berjalan sangat lambat, mengerang pelan, dan, yang paling mengerikan bagi Agam, meninggalkan jejak lengket berwarna kehijauan di mana pun mereka melangkah. Awalnya, Agam mengira ini hanyalah kasus vandalisme jus acar yang sangat buruk. Tapi kemudian laporan serupa datang dari Sektor 5C, lalu 2D, lalu menyebar seperti noda kopi di kemeja putih baru.
+
+Orang-orang ini, yang segera dijuluki media lokal sebagai “Si Lamban Lengket” (sebelum akhirnya beralih ke istilah yang lebih sensasional: “Zombie Acar”), tidak menunjukkan minat pada otak atau daging manusia. Mereka hanya berjalan tanpa tujuan, menabrak tiang lampu dengan desahan pelan, dan yang terpenting, mereka *kotor*. Bukan sekadar kotor biasa, tapi jenis kotor yang lengket, berbau asam, dan meninggalkan residu yang sulit dibersihkan. Bagi Agam, ini bukan kiamat. Ini adalah bencana sanitasi tingkat tertinggi. Mimpi buruk terburuknya yang menjadi kenyataan: dunia yang secara aktif berusaha mengotori dirinya sendiri.
+
+## Kekacauan dan Kebingungan Berbasis Cuka
+
+Dalam beberapa hari, Awetmasam berubah. Jalanan yang biasanya ramai dengan warga yang terburu-buru ke toko acar favorit mereka, kini dipenuhi makhluk-makhluk lamban yang mengerang. Pemerintah kota, yang lebih terbiasa menangani sengketa batas kebun mentimun atau protes tentang harga cuka yang naik, benar-benar lumpuh. Mereka membentuk “Komite Tanggap Darurat Fenomena Kelengketan Abnormal” (KTDFKA), yang rapat pertamanya menghabiskan tiga jam memperdebatkan jenis biskuit yang akan disajikan dan apakah “kelengketan” adalah istilah yang cukup serius.
+
+Agam, sementara itu, berada di ambang kehancuran saraf. Setiap pagi, ia melihat kotanya semakin kotor. Jejak hijau itu ada di mana-mana: di dinding, di bangku taman, bahkan di patung perunggu pendiri kota, Jeremias A. Pickle (nama asli, bukan lelucon). Suatu pagi, saat sedang melakukan inspeksi rutin dengan membawa persenjataan lengkapnya (botol semprot berisi larutan pembersih super kuat buatannya sendiri, sikat berbagai ukuran, dan kain mikrofiber dengan kode warna berdasarkan jenis permukaan), ia berpapasan dengan salah satu “zombie acar” di gang sempit di belakang toko roti.
+
+Makhluk itu, yang dulunya mungkin adalah Pak Broto si tukang pos, kini hanya bayangan kotor dirinya sendiri. Ia bergerak maju dengan kecepatan glasier, tangannya terulur, bukan untuk menyerang, tapi sepertinya hanya karena gravitasi menariknya ke depan. Bau acar basi begitu kuat hingga membuat mata Agam berair. Dan yang terburuk, ada noda besar berwarna lumpur di jaket seragam posnya yang compang-camping.
+
+“Tidak bisa ditolerir,” gumam Agam, lebih pada noda itu daripada pada Pak Broto yang telah berubah. Tanpa pikir panjang, didorong oleh naluri kebersihan yang mendarah daging, Agam mengangkat botol semprot andalannya – ramuan rahasia berbasis cuka konsentrasi tinggi yang biasanya ia gunakan untuk kerak kapur membandel – dan menyemprotkannya tepat ke dada zombie itu.
+
+Hasilnya tidak terduga. Zombie Pak Broto tidak meleleh, tidak meledak, tidak berteriak kesakitan. Ia berhenti. Mengerangnya lenyap. Perlahan, kepalanya menunduk, menatap noda di jaketnya yang kini basah oleh semprotan cuka Agam. Lalu, dengan gerakan kaku yang canggung, ia mulai mencoba… menggosok noda itu dengan jarinya. Ekspresi wajahnya, jika bisa disebut begitu, tampak seperti kebingungan yang bercampur dengan kesadaran baru akan kekotoran dirinya sendiri. Ia bahkan mencoba meludahi jarinya (ludah zombie ternyata lebih mirip gel hijau) untuk membantu proses pembersihan.
+
+Agam tertegun. Lalu, sebuah gagasan mulai terbentuk di benaknya yang terobsesi kebersihan. Jika cuka adalah penyebab masalah (bau acar basi yang menyelimuti para zombie), mungkinkah cuka juga solusinya? Bukan sebagai senjata, tapi sebagai… pembersih?
+
+## Pahlawan Kebersihan dan Perdebatan Asam
+
+Berita tentang “metode pembersihan” Agam menyebar lebih cepat daripada wabah itu sendiri. Dalam semalam, Agam Pertiwiyoso berubah dari petugas kebersihan yang sedikit aneh menjadi harapan terakhir Awetmasam. Orang-orang mulai keluar dari rumah mereka, bukan dengan senapan atau tongkat baseball, tapi dengan botol semprot berisi cuka dapur, pembersih jendela berbasis cuka, bahkan acar mentimun sisa yang airnya mereka gunakan.
+
+Alun-alun kota menjadi medan pertempuran yang aneh. Gerombolan zombie yang lamban dihadapi oleh barisan warga yang menyemprotkan berbagai jenis cuka. Hasilnya beragam. Cuka murah dari supermarket tampaknya hanya membuat zombie sedikit lebih basah dan bingung. Cuka anggur merah meninggalkan noda ungu yang mengerikan. Cuka balsamik, yang dicoba oleh seorang *foodie* kaya, hanya membuat zombie berbau seperti salad mahal.
+
+Namun, ada satu jenis cuka yang tampaknya bekerja paling efektif dalam “menenangkan” para zombie, membuat mereka berhenti mengerang dan fokus pada kebersihan diri mereka yang menyedihkan: cuka apel organik spesial milik Agam. Cuka ini bukan sembarang cuka. Itu adalah warisan dari neneknya, Nenek Pertiwi, seorang wanita eksentrik yang menghabiskan masa tuanya bereksperimen dengan fermentasi herbal dan ramuan tradisional di kebun belakang rumahnya. Setiap tahun, Nenek Pertiwi memberi Agam sebotol besar cuka apel buatannya, dengan instruksi samar untuk “menggunakannya hanya saat benar-benar perlu, untuk membersihkan noda yang paling membandel di jiwa.” Agam selalu menganggapnya sebagai kiasan, dan hanya menggunakannya untuk membersihkan keran kamar mandinya yang paling berkerak.
+
+Sekarang, cuka apel Nenek Pertiwi menjadi komoditas paling dicari di Awetmasam. Orang-orang memohon, menawarkan uang, bahkan mencoba mencuri botol berharga itu dari apartemen Agam yang super steril. Tapi Agam enggan membagikannya. “Ini warisan keluarga,” katanya tegas. “Dan petunjuknya sangat spesifik. Hanya untuk noda yang *sangat* membandel.” Ia merasa zombie-zombie ini, meskipun kotor, belum memenuhi kriteria “noda jiwa” yang dimaksud neneknya.
+
+Sementara itu, kekacauan cuka ini menarik perhatian dua tokoh eksentrik lainnya. Yang pertama adalah Dr. Fungi Spora, seorang mikologiwan (ahli jamur) yang dipecat dari universitas lokal karena teorinya bahwa keju *cheddar* sebenarnya adalah bentuk kehidupan cerdas yang berkomunikasi melalui bau. Dr. Spora muncul di Balai Kota dengan membawa mikroskop portabel dan toples berisi sesuatu yang tampak seperti acar berjamur.
+
+“Ini bukan virus!” serunya kepada Komite Tanggap Darurat yang sedang memperdebatkan apakah masker wajah harus diwajibkan bagi zombie. “Ini spora! Spora jamur *Acetobacter Mutans Giganteus* yang berevolusi di tangki fermentasi tua di pabrik cuka yang terbengkalai di pinggir kota! Pabrik Keabadian Renyah yang asli, sebelum mereka pindah ke lokasi baru!”
+
+Teori Dr. Spora adalah bahwa kebocoran dari pabrik tua itu telah mencemari pasokan acar lokal, dan siapa pun yang memakannya akan terinfeksi spora yang membuat mereka terobsesi secara samar pada keasaman (mengerang) dan secara tidak sengaja mengeluarkan lendir fermentasi (lengket dan kotor). Solusinya, menurut Dr. Spora, bukanlah lebih banyak asam (cuka), melainkan basa. “Kita butuh baking soda!” ia mengumumkan dengan penuh semangat. “Berton-ton baking soda untuk menetralisir sumbernya!”
+
+Tokoh kedua yang muncul adalah Melati Sucihati, pendiri dan satu-satunya anggota kelompok aktivis “Sahabat Awetmasam Berlendir” (SABER). Melati, seorang seniman performans yang karyanya sering melibatkan melumuri dirinya dengan selai, melihat para zombie bukan sebagai ancaman, tapi sebagai bentuk ekspresi baru yang disalahpahami.
+
+“Penggunaan cuka ini tidak manusiawi!” protes Melati di depan Balai Kota, sambil memegang spanduk bertuliskan “Biarkan Mereka Lengket!”. “Kalian merampas identitas unik mereka! Kekotoran mereka adalah bagian dari siapa mereka! Kita harus menawarkan dialog, pengertian, dan mungkin… lap basah yang lembut.”
+
+Situasi semakin absurd. Pasar gelap cuka oplosan muncul, dengan pedagang kaki lima menawarkan “Cuka Super Pembasmi” yang ternyata hanya air keran dengan sedikit pewarna kuning dan ekstrak bawang putih. Beberapa zombie yang terkena cuka oplosan ini dilaporkan mulai menunjukkan perilaku aneh, seperti mencoba mengatur lalu lintas atau menyanyikan lagu-lagu pop tahun 80-an dengan nada datar. Pemerintah kota, dalam upaya mengendalikan situasi, mengumumkan “Ransum Cuka Nasional” yang mengharuskan warga mendaftar dan mengisi formulir tiga rangkap untuk mendapatkan jatah cuka mingguan mereka.
+
+## Pertempuran di Pabrik Keabadian Renyah
+
+Agam, yang kini secara de facto menjadi komandan “Pasukan Kebersihan Awetmasam” (terdiri dari sukarelawan bersenjatakan pel, sikat toilet, dan botol semprot), merasa situasinya semakin tidak terkendali. Meskipun metode cukanya berhasil menenangkan para zombie dan membuat mereka terobsesi membersihkan diri, ini bukanlah solusi jangka panjang. Kota itu mungkin menjadi lebih bersih secara paradoks, tetapi wabahnya sendiri belum berhenti.
+
+Dr. Spora berhasil meyakinkan (atau lebih tepatnya, membingungkan) Komite Tanggap Darurat untuk mendanai ekspedisinya ke pabrik cuka tua yang terbengkalai. Agam dan pasukannya ditugaskan sebagai pengawal, sementara Melati Sucihati ikut serta sebagai “negosiator antar-spesies”, membawa sekeranjang lap microfiber organik.
+
+Pabrik Keabadian Renyah yang asli adalah tempat yang mengerikan. Dindingnya berlumut, udaranya berat dengan bau cuka yang lebih tua dan lebih pekat dari apa pun di kota. Tangki-tangki fermentasi raksasa berkarat menjulang seperti menara-menara aneh. Dan di tengah pabrik, di sekitar tangki terbesar yang bocor dan mengeluarkan kabut hijau berkilauan, berkumpul gerombolan zombie terbesar yang pernah mereka lihat. Mereka tidak hanya berdiri di sana; mereka tampak… bekerja. Dengan gerakan lamban dan kikuk, mereka mencoba membersihkan karat dari tangki, menyapu lantai dengan tangan kosong, dan mengatur botol-botol pecah menjadi tumpukan yang (relatif) rapi.
+
+Di atas platform di sebelah tangki yang bocor, berdiri sesosok zombie yang tampak berbeda. Lebih besar, lebih tegak, dan mengenakan sisa-sisa seragam manajer pabrik yang robek dan bernoda. Di kepalanya bertengger mahkota yang terbuat dari tutup botol cuka berkarat. Inilah “Ratu Zombie Acar”, atau setidaknya, begitulah Dr. Spora menjulukinya.
+
+“Itu dia sumbernya!” seru Dr. Spora, menunjuk ke tangki yang bocor. “Kita harus menuangkan baking soda ke dalamnya! Reaksi kimia akan menetralisir spora!” Ia sudah menyiapkan beberapa karung baking soda industri.
+
+“Tunggu!” teriak Melati. “Kita harus mencoba berkomunikasi! Mungkin dia hanya ingin lingkungan kerja yang lebih bersih!” Melati maju dengan lap mikrofiber terangkat seperti bendera putih.
+
+Ratu Zombie menoleh perlahan. Matanya yang keruh terpaku pada Melati, lalu pada lap di tangannya. Ia mengeluarkan suara mengerang yang lebih dalam dan lebih resonan dari zombie lainnya.
+
+Agam melihat pemandangan itu. Kekacauan. Kekotoran yang terorganisir. Dan botol cuka apel organik Nenek Pertiwi yang berat di tasnya. Ia teringat kata-kata neneknya: “Untuk noda yang paling membandel di jiwa.” Mungkin ini saatnya. Zombie ini jelas memiliki “noda” – noda fisik dan mungkin, secara metaforis, noda pada keberadaan mereka.
+
+Sementara Dr. Spora bersiap melemparkan karung baking soda pertama dan Melati mencoba menawarkan lap kepada Ratu Zombie, Agam membuat keputusan. Ia berlari ke depan, memanjat platform dengan kelincahan yang mengejutkan bagi seorang petugas kebersihan, membuka botol cuka apel neneknya, dan menyiramkannya ke seluruh tubuh Ratu Zombie.
+
+## Era Baru Kebersihan Masam
+
+Apa yang terjadi selanjutnya tidak seperti yang diharapkan siapa pun. Ratu Zombie tidak menjadi lebih bersih atau lebih tenang. Ia juga tidak larut atau meledak. Sebaliknya, ia berdiri tegak. Kabut di matanya lenyap, digantikan oleh kilatan… kecerdasan? Ia melihat ke tangannya yang basah oleh cuka apel, lalu ke sekeliling pabrik yang kotor, lalu ke Agam.
+
+Dan kemudian, ia berbicara. Bukan mengerang, tapi berbicara dengan suara serak namun jelas. “Standar kebersihan di sini… benar-benar tidak dapat diterima.”
+
+Cuka apel Nenek Pertiwi, yang ternyata tidak hanya mengandung asam asetat tetapi juga campuran herbal peningkat kognisi yang diracik secara rahasia oleh sang nenek, tidak menetralisir spora zombie. Itu malah berinteraksi dengannya, meningkatkan fungsi otak inangnya secara eksponensial sambil mempertahankan (bahkan memperkuat) obsesi bawaan spora terhadap… keteraturan dan kebersihan.
+
+Dalam beberapa jam, pabrik itu berubah. Ratu Zombie, yang ternyata adalah mantan manajer pabrik bernama Ibu Sudarmi sebelum insiden acar basi, mulai mengorganisir para zombie lainnya. Mereka tidak lagi bergerak lamban; mereka bergerak dengan efisiensi yang dingin dan terukur. Mereka membersihkan pabrik dengan kecepatan luar biasa, memperbaiki mesin, dan bahkan memulai kembali lini produksi cuka – kali ini dengan standar kebersihan yang melampaui impian terliar Agam.
+
+Wabah berakhir, bukan karena disembuhkan, tetapi karena… ditingkatkan. Para “Zombie Acar” kini adalah “Warga Higienis Awetmasam” (WHA), komunitas yang berdedikasi pada kebersihan mutlak. Mereka mengambil alih pengelolaan pabrik cuka, mengubahnya menjadi pusat riset sanitasi dan spa detoksifikasi lendir. Mereka bahkan mulai membersihkan seluruh kota, bekerja sama dengan departemen sanitasi manusia.
+
+Kota Awetmasam menjadi kota terbersih di planet ini. Begitu bersihnya hingga turis datang hanya untuk mengagumi trotoar yang berkilauan dan tempat sampah yang didisinfeksi setiap jam. Agam Pertiwiyoso dipromosikan menjadi Kepala “Departemen Kolaborasi Kilap Antar-Spesies”. Ia seharusnya bahagia. Kotanya akhirnya bersih sempurna. Tapi ada sedikit rasa kesal yang mengganjal. Para WHA itu… mereka membersihkan *lebih baik* darinya. Standar mereka nyaris mustahil dicapai manusia biasa. Kadang-kadang, ia merasa merekalah yang sekarang menilai kebersihannya.
+
+Dr. Fungi Spora, setelah gagal meledakkan pabrik dengan baking soda (yang dengan sopan dikembalikan oleh para WHA dengan catatan terima kasih dan saran penggunaan yang lebih baik untuk membuat kue), membuka toko roti yang khusus menjual roti soda dan muffin baking soda. Melati Sucihati mendirikan “Pusat Dukungan bagi Korban Trauma Kebersihan Berlebihan”, membantu warga asli Awetmasam mengatasi kecemasan hidup di kota yang terlalu bersih.
+
+Dan Agam? Ia masih membawa botol cuka apel cadangan dari neneknya, berjaga-jaga kalau ada noda yang benar-benar membandel muncul. Ia masih belum sepenuhnya yakin apa yang telah ia lakukan hari itu di pabrik. Apakah ia menyelamatkan kota, atau hanya mengganti satu jenis kekacauan dengan jenis keteraturan yang sama gilanya? Yang ia tahu pasti, setidaknya, tidak ada lagi jejak lengket berwarna kehijauan di Sektor 7B. Dan bagi Agam Pertiwiyoso, itu sudah cukup. Untuk saat ini.
+
+---
+**Illustration:** "An overly meticulous city sanitation worker named Agam Pertiwiyoso, wearing a pristine uniform and wielding a comically large spray bottle labeled 'Grandma Pertiwi's Organic Apple Cider Vinegar', leads a ragtag militia of ordinary people armed with mops and buckets. They are comically facing off against a horde of goofy-looking zombies in a town square littered with vinegar brand advertisements. Some zombies look confusedly at stains on their own clothes, trying to scrub them off awkwardly. The scene is absurdly clean despite the zombie presence, bright daylight, style reminiscent of humorous science fiction book covers."

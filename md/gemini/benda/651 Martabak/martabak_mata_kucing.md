@@ -1,0 +1,62 @@
+# Kudapan Malam yang Mengamati Segalanya
+
+Pak Slamet menatap adonan martabak manis di loyang panas dengan intensitas seorang ahli bedah saraf yang sedang menangani aneurisma serebral pada seekor capung langka. Keringat sebesar biji jagung mengalir di pelipisnya, bukan karena panas dari kompor gas yang menderu lembut, melainkan karena beban keputusan yang akan segera diambilnya. Di tangan kanannya yang sedikit gemetar, tergenggam sebuah benda kecil, bulat, dan berkilauan aneh di bawah cahaya lampu neon warungnya: sebuah mata kucing. Bukan kelereng jenis mata kucing, tetapi benda yang, menurut legenda keluarga yang samar-samar diingatnya dari bibi buyutnya yang berkomunikasi lewat kedipan mata sinkronisasi, adalah *benar-benar* mata seekor kucing. Kucing yang mana, bibi buyutnya tak pernah mengedipkannya secara spesifik.
+
+"Ini saatnya," gumam Pak Slamet pada dirinya sendiri, atau mungkin pada kaleng susu kental manis di sebelahnya yang tampak mengangguk setuju (meskipun itu mungkin hanya getaran dari lemari es tua). "Untuk melampaui batas keju parut dan meses cokelat. Untuk mencapai Martabak Pencerahan." Di seberang gang sempit, dari gerobak kue cubitnya yang dihiasi lampu kelap-kelip berlebihan, Bu Siti menyipitkan mata. Curiga. Selalu curiga. Persaingan di antara pedagang kudapan malam di Gang Jambu Biji memang setajam silet cukur yang baru diasah, meskipun manifestasinya lebih sering berupa perang dingin tatapan dan penempatan strategis botol saus sambal.
+
+## Misteri Benda Bulat Berkilau dari Masa Lalu
+
+Benda itu, yang kini siap menjadi topping paling revolusioner (atau paling gila) dalam sejarah permartabakan Indonesia, telah menjadi milik Pak Slamet selama bertahun-tahun. Ditemukannya bukan di peti harta karun bajak laut atau di kuil tersembunyi, melainkan terselip di dalam sebuah kamus Bahasa Walanda kuno yang dibelinya di pasar loak seharga sebungkus kerupuk kulit. Awalnya, ia mengira itu hanya kelereng antik yang indah. Warnanya hijau zamrud dengan pupil hitam vertikal yang seolah bisa menyusut dan melebar tergantung suasana hati pengamatnya (atau mungkin hanya efek cahaya).
+
+Pak Slamet menyimpannya di laci kasir reyotnya, di antara koin receh, karet gelang, dan nota-nota lama yang tintanya sudah luntur menjadi abstraksi ungu pudar. Benda itu menjadi semacam jimat keberuntungan personal, saksi bisu transaksi martabak keju-cokelat-kacang-wijen yang tak terhitung jumlahnya. Namun, beberapa minggu terakhir, hal-hal aneh mulai terjadi. Pelanggan mulai melaporkan pengalaman-pengalaman ganjil setelah menyantap martabak Pak Slamet. Seorang mahasiswa mengaku melihat rumus kalkulus integral melayang-layang di atas kepalanya selama tiga detik setelah gigitan pertama martabak spesialnya. Seorang ibu rumah tangga bersumpah bahwa ia sempat mendengar percakapan rahasia antara dua cicak di dinding kamarnya setelah menghabiskan separuh loyang martabak keju.
+
+Pak Slamet, seorang pria yang logikanya seringkali berkelok-kelok seperti jalanan pegunungan di musim hujan, mulai menghubungkan titik-titik yang sebenarnya tidak ada. Pasti ada sesuatu di martabaknya. Tapi apa? Resepnya tidak berubah selama dua puluh tahun. Bahan-bahannya sama. Cara memasaknya identik. Kecuali... mungkin bukan *di dalam* martabaknya, tapi *di dekatnya*. Matanya tertuju pada laci kasir, pada benda bulat berkilauan itu. Mungkinkah? Mungkinkah benda yang dikiranya kelereng itu memancarkan semacam aura metafisik yang mempengaruhi molekul adonan? Hipotesis ini terdengar sangat masuk akal baginya, sama masuk akalnya dengan gagasan bahwa kucing bisa menjadi akuntan pajak jika diberi pelatihan yang tepat.
+
+Maka, lahirlah sebuah ide: bagaimana jika aura itu dimasukkan *langsung* ke dalam martabak? Bukan hanya di dekatnya, tapi menjadi bagian integral darinya? Menjadi topping pamungkas? Ide ini begitu cemerlang, begitu absurd, sehingga Pak Slamet yakin ini adalah jalan menuju Martabak Pencerahan yang selama ini dicarinya. Martabak yang tidak hanya mengenyangkan perut, tapi juga membuka mata ketiga (atau setidaknya membuat orang melihat rumus kalkulus).
+
+## Persiapan Ritual Kuliner Absurd
+
+Malam ini adalah malam eksekusi. Setelah pelanggan terakhir, seorang pria misterius berjubah mandi yang hanya memesan "bagian pinggirannya saja, yang paling gosong," pergi, Pak Slamet memulai persiapannya. Ia membersihkan loyang martabaknya dengan khidmat, menggunakan lap khusus yang hanya dipakai pada malam bulan purnama (atau jika lap lainnya sedang dicuci). Adonan dibuat dengan konsentrasi penuh, setiap takaran tepung, gula, dan telur diukur dengan presisi seorang apoteker yang meracik obat untuk firaun.
+
+"Satu sendok teh ekstrak vanila untuk aroma surgawi," gumamnya, menuangkan cairan bening itu. "Sedikit soda kue untuk pengembangan diri adonan yang optimal." Ia mengaduk adonan searah jarum jam, lalu berlawanan arah, lalu dengan pola angka delapan tak terhingga, meyakini bahwa gerakan ini akan menyelaraskan energi kosmik adonan dengan frekuensi vibrasi mata kucing tersebut.
+
+Saat adonan mulai mengembang dan membentuk sarang-sarang lembut di permukaan loyang panas, jantung Pak Slamet berdegup lebih kencang. Ia menaburkan gula pasir seperti sedang menabur benih harapan di ladang metafisika. Lalu, dengan tangan yang kini lebih mantap, ia mengambil mata kucing itu dari wadah beludru kecil yang ditemukannya di laci yang sama (ia lupa pernah memilikinya). Benda itu terasa dingin dan anehnya hidup di telapak tangannya.
+
+"Wahai Mata Kucing Misterius," bisiknya, setengah berdoa, setengah memberi instruksi pada bahan makanan. "Bersatulah dengan adonan ini. Ungkapkan potensimu. Jadilah katalisator transendensi rasa!" Dengan gerakan dramatis yang dipelajarinya dari sinetron laga India di televisi tetangga, ia meletakkan mata kucing itu tepat di tengah-tengah permukaan martabak yang setengah matang. Benda itu tenggelam sedikit ke dalam adonan yang menggelegak lembut, pupil hitamnya menatap lurus ke langit-langit warung yang dipenuhi jaring laba-laba artistik.
+
+Di seberang gang, Bu Siti mendengus. "Paling-paling pakai kismis impor," gumamnya sinis pada gerobaknya. "Gayanya selangit, rasanya gitu-gitu aja." Ia lalu dengan sengaja menyusun botol kecap manisnya membentuk formasi piramida terbalik, sebuah manuver psikologis yang rumit dalam perang dingin mereka.
+
+## Momen Kebenaran (yang Agak Mengecewakan)
+
+Martabak itu matang dengan sempurna. Pinggirannya garing kecokelatan, permukaannya bersarang indah, dan aroma manisnya memenuhi udara malam Gang Jambu Biji. Mata kucing itu kini tertanam kuat di tengah, dikelilingi lelehan mentega dan taburan gula, tampak seperti artefak kuno yang ditemukan dalam sebuah penggalian arkeologi kuliner.
+
+Pak Slamet mengangkat martabak itu dari loyang dengan hati-hati, menggunakan dua sodet besar seolah sedang memindahkan bayi panda yang baru lahir. Ia meletakkannya di atas talenan kayu langganannya, yang sudah memiliki peta kontur dari ribuan irisan martabak sebelumnya. Ia menatap mahakaryanya. Inilah dia. Martabak Pencerahan. Ia bisa merasakannya. Udara di sekitarnya terasa bergetar, atau mungkin itu hanya efek dari lemari es tua yang sedang berjuang mempertahankan suhu dinginnya.
+
+Dengan pisau martabak andalannya (yang diasahnya setiap pagi sambil merenungkan makna kehidupan dan harga cabai rawit), Pak Slamet memotong martabak itu menjadi beberapa bagian. Potongan pertama, tentu saja, adalah potongan yang mengandung mata kucing itu. Ia mengangkatnya dengan penuh hormat.
+
+"Dan sekarang," katanya pada seekor kecoa yang kebetulan lewat, "kita akan menyaksikan keajaiban." Ia membuka mulutnya lebar-lebar, siap menerima wahyu dalam bentuk karbohidrat dan lemak.
+
+Namun, sebelum gigitan pertama sempat terjadi, sesuatu yang aneh mulai berlangsung. Mata kucing di potongan martabak itu tiba-tiba bersinar lebih terang. Bukan cahaya lembut, tapi cahaya yang tajam dan fokus, seperti proyektor mini. Cahaya itu menyorot ke dinding di belakang gerobak Bu Siti. Dan di dinding itu, muncul sebuah gambar bergerak. Bukan rumus kalkulus atau visi masa depan. Bukan pula percakapan cicak.
+
+Yang muncul adalah serangkaian gambar kucing. Kucing-kucing berbagai ras dan warna, semuanya tampak mengenakan kacamata hitam kecil dan membawa papan nilai seperti juri kontes bakat. Satu per satu, gambar kucing itu muncul, melihat ke arah warung Pak Slamet, lalu ke arah warung Bu Siti, lalu ke arah beberapa pejalan kaki yang kebetulan melintas, sebelum akhirnya mengangkat papan nilai.
+
+Pak Slamet melongo. Proyeksi pertama menunjukkan seekor kucing Persia dengan papan nilai bertuliskan "Gaya Rambut: 4/10. Terlalu klimis." Proyeksi itu mengarah pada Pak Slamet. Proyeksi berikutnya, seekor kucing kampung belang tiga, mengangkat papan "Pilihan Warna Lampu Kelap-kelip: 2/10. Norak." yang jelas ditujukan pada dekorasi gerobak Bu Siti. Bu Siti, yang awalnya mengintip, kini berdiri tegak dengan wajah merah padam.
+
+Proyeksi terus berlanjut. Seorang pemuda yang lewat dengan gaya rambut *mohawk* diberi nilai "Keberanian: 8/10, Eksekusi: 3/10." Seorang bapak-bapak bersepeda dengan sarung kotak-kotak mendapat komentar "Koordinasi Warna: Mengejutkan. 6/10." Martabak Mata Kucing itu, alih-alih memberikan pencerahan spiritual, ternyata berfungsi sebagai proyektor holografik untuk panel juri fesyen kucing yang sangat kritis.
+
+## Penerimaan Absurditas dan Tren Baru
+
+Pak Slamet menatap potongan martabak di tangannya, lalu ke proyeksi kucing siam yang sedang menilai pilihan alas kaki seorang wanita (Sandal jepit? Di malam hari? 1/10.), lalu kembali ke martabak. Ada jeda keheningan yang canggung, hanya dipecah oleh suara dengungan proyektor mini dari mata kucing dan desisan kompor Bu Siti yang kini terdengar seperti tawa tertahan.
+
+Lalu, Pak Slamet tertawa. Bukan tawa kemenangan, bukan tawa pencerahan, tapi tawa seseorang yang baru saja menyadari betapa absurdnya alam semesta, terutama jika melibatkan martabak dan bagian tubuh kucing. Ia tidak mencapai Martabak Pencerahan, tapi ia menciptakan Martabak Pengkritik Fesyen.
+
+"Yah," katanya sambil mengangkat bahu, "setidaknya ini unik." Ia akhirnya menggigit potongan martabak itu. Rasanya... seperti martabak biasa. Enak, manis, legit. Mata kucing itu sendiri terasa keras seperti batu kecil, tidak bisa dikunyah. Agak antiklimaks, secara gastronomi. Tapi pengalaman visualnya? Tak tertandingi.
+
+Malam itu, warung Pak Slamet mendadak ramai. Bukan karena janji pencerahan, tapi karena orang-orang penasaran ingin melihat gaya mereka dinilai oleh panel juri kucing holografik. Beberapa orang bahkan sengaja berdandan aneh-aneh hanya untuk melihat reaksi para kucing virtual itu. Pak Slamet, dengan cerdik, menaikkan harga "Martabak Mata Kucing Penilai Gaya" dua kali lipat dari martabak biasa.
+
+Bu Siti, meskipun awalnya kesal karena nilai dekorasinya yang rendah, akhirnya mengakui keunikan konsep rivalnya. Diam-diam, ia mulai bertanya-tanya apakah mata kodok bisa digunakan untuk memprediksi cuaca jika dicampur ke dalam adonan kue cubitnya.
+
+Mata kucing itu tetap menjadi pusat atraksi di warung Pak Slamet. Terkadang, pupilnya tampak berkedip iseng pada pelanggan tertentu. Pak Slamet tidak pernah tahu dari mana asalnya, atau mengapa ia bisa memproyeksikan juri kucing. Ia hanya menerima absurditas itu sebagai bagian dari pesona Gang Jambu Biji. Pencerahan mungkin tidak datang dalam bentuk visi kosmik, tapi mungkin dalam penerimaan bahwa hal teraneh sekalipun bisa menjadi sumber tawa, dan tentu saja, keuntungan tambahan. Dan mungkin, hanya mungkin, para kucing penilai itu benar soal pilihan lampu kelap-kelip Bu Siti.
+
+---
+**Illustration:** "A slightly chaotic Indonesian street food stall at night. In the center, a martabak vendor (Pak Slamet), looking bewildered but amused, holds a slice of martabak. Embedded in the martabak slice is a glowing green cat's eye which is projecting a small, holographic image onto the wall behind a rival food vendor's stall (Bu Siti, looking annoyed). The hologram shows a cartoonish cat wearing sunglasses and holding up a sign that reads 'Fashion Score: 3/10'. The stall is dimly lit by a single neon bulb, with quirky details like a calendar showing only Tuesdays and a cat sleeping peacefully atop an old refrigerator."

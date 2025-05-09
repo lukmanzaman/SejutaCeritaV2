@@ -1,0 +1,64 @@
+# Gerakan Tak Sinkron Di Perairan Dangkal
+
+## Obsesi Sebuah Jaring dan Aroma Amis yang Menghantui
+
+Barnabas Kembung bukanlah nelayan biasa. Tentu, ia memiliki kapal (sebuah perahu reyot bernama "Harapan Tenggelam" yang ironisnya lebih sering terapung daripada yang diharapkan), janggut yang menyimpan remah-remah sarapan kemarin (dan mungkin lusa), serta tatapan mata jauh yang biasanya dimiliki orang-orang yang terlalu sering menatap cakrawala atau tagihan kartu kredit. Namun, Barnabas memiliki satu keunikan fatal bagi profesinya: ia membenci ikan. Bukan sekadar tidak suka, tapi membenci dengan intensitas yang biasanya hanya ditujukan untuk politisi yang tidak menepati janji atau acara televisi realitas tentang orang kaya yang mengeluh.
+
+Bau amis adalah musuh bebuyutannya. Aroma itu menempel di jaringnya seperti kutukan purba, meresap ke dalam serat-serat nilon dengan kegigihan yang membuat lumut di dinding kamar mandinya tampak seperti tamu yang sopan. Setiap pagi, sebelum fajar menyingsingkan tirai kelabunya di atas lautan, Barnabas melakukan ritual pembersihan jaring yang melibatkan sabun colek batangan beraroma melati (satu-satunya aroma yang menurutnya cukup kuat untuk melawan amis), sikat WC berbulu kaku, dan gumaman doa-doa improvisasi yang memohon agar ikan-ikan hari itu memutuskan untuk mogok makan atau pindah ke perairan yang lebih apresiatif terhadap privasi jaring.
+
+Maka, ketika sebuah pamflet lusuh berwarna biru pudar mendarat di dek kapalnya suatu pagi, tertiup angin yang membawa aroma garam dan sedikit polusi industri ringan, Barnabas nyaris mengabaikannya sebagai sampah visual lainnya. Namun, satu frasa menarik perhatiannya, tercetak tebal dengan jenis huruf yang tampak seperti didesain oleh seseorang yang baru saja menemukan efek 'WordArt' di komputer kantor: **"HADIAH UTAMA: JARING IKAN 'AROMA-NIHIL' SEUMUR HIDUP!"**
+
+Jantung Barnabas, organ yang biasanya berdetak dengan ritme malas seorang pemalas profesional, tiba-tiba berpacu seperti hamster di atas roda kafein. Jaring anti-bau? Seumur hidup? Ini bukan sekadar hadiah, ini adalah panggilan takdir, jawaban atas doa-doa beraroma melatinya. Ia membaca detailnya dengan napas tertahan. Lomba ini diselenggarakan oleh entitas yang terdengar sama meragukannya dengan janjinya: "Kejuaraan Renang Sinkronisasi Antar-Spesies Tingkat Kelurahan Pesisir: Manusia & Sarden", disponsori oleh Kementerian Kelautan dan Perikanan cabang Departemen Absurditas Lokal (yang keberadaannya saja sudah merupakan sebuah absurditas).
+
+Ada satu masalah kecil. Selain masalah besar bahwa Barnabas membenci ikan, ia juga tidak bisa berenang. Kemampuannya mengapung lebih mirip batu bata yang sedang merenungkan pilihan hidupnya daripada seorang perenang. Tapi demi jaring 'Aroma-Nihil', Barnabas rela mempertaruhkan martabatnya, dan mungkin beberapa liter air laut yang tertelan. Di sudut pamflet, tertulis kecil: "Peserta wajib membawa pelampung pribadi jika merasa kemampuan akuatiknya setara dengan jangkar." Barnabas teringat pelampung bebek karet oranye neon memalukan yang diberikan keponakannya tahun lalu sebagai hadiah ulang tahun ironis. Benda itu teronggok di gudang, memancarkan aura kekonyolan yang nyaris radioaktif. Mungkin ini saatnya sang bebek mendapatkan momen kejayaannya.
+
+## Instruksi Tentakel Beraksen Prancis dan Logika Bengkok
+
+Pelatihan diadakan di kolam renang umum yang airnya memiliki tingkat kekeruhan mencurigakan, seolah seseorang baru saja membilas kaus kaki kotor dalam jumlah besar di sana. Instrukturnya, Profesor Klepto, adalah seekor gurita Pasifik raksasa yang mengenakan baret Prancis miring di atas kepalanya yang bulat dan licin. Ia duduk di kursi tinggi di tepi kolam, delapan tentakelnya bergerak-gerak gelisah, sesekali 'tanpa sengaja' menyenggol dompet atau kacamata hitam peserta lain yang tergeletak di dekatnya.
+
+"Bonjour, mes amis ikan darat!" sapanya dengan aksen Prancis yang begitu kental dan palsu, seolah ia mempelajarinya dari menonton kartun Pepe Le Pew secara berulang. "Hari ini, kita akan menyelami seni agung dari *la natation synchronisée* bersama sahabat-sahabat bersisik kita, *les sardines*!"
+
+Barnabas, yang sudah mengenakan pelampung bebek oranye neonnya dengan perasaan campur aduk antara malu dan tekad baja, menatap Profesor Klepto dengan curiga. "Profesor," ujarnya hati-hati, "bagaimana cara kita berkomunikasi dengan sarden? Apakah mereka mengerti bahasa Prancis?"
+
+Profesor Klepto tertawa, suara tawa yang mirip gelembung udara meletus di lumpur. "Ah, *mon cher* Barnabas! Komunikasi verbal itu terlalu... *pedestrian*. Kita berkomunikasi melalui getaran jiwa! Melalui ritme kosmik! Dan, tentu saja, melalui frekuensi sonar khusus yang dipancarkan dari alat kecil ini," katanya sambil mengangkat sebuah benda yang tampak seperti remote AC dimodifikasi dengan antena radio rusak dan beberapa kancing warna-warni. "Tapi jangan khawatirkan detail teknisnya. Fokus pada *passion*! Pada *élan*!"
+
+Instruksi selanjutnya semakin membingungkan. Profesor Klepto mendemonstrasikan gerakan-gerakan yang seharusnya mereka tiru, menggunakan delapan tentakelnya dengan keluwesan yang mustahil ditiru oleh makhluk bertulang belakang mana pun. Ada gerakan "Putaran Camar Mabuk", "Formasi Bintang Laut Bingung", dan puncaknya, "Manuver Kepiting Menghindari Pajak". Barnabas, yang masih berjuang untuk sekadar mengapung tanpa terbalik, merasa putus asa. Pelampung bebeknya membuatnya tampak seperti korban mode karnaval yang tersesat.
+
+Sementara itu, dari sudut lain kolam, Ibu Puspita Garing dari Departemen Absurditas Lokal mengamati dengan kacamata berbingkai tebalnya. Ia memegang clipboard dan pulpen dengan cengkeraman maut. Pikirannya tidak tertuju pada keindahan gerakan sinkronisasi (yang nihil) atau keselamatan peserta (yang meragukan). Ia sedang menghitung potensi pendapatan dari penjualan tiket penonton (yang nihil), biaya asuransi jika ada yang digigit sarden (secara teknis tidak mungkin, tapi formulirnya ada), dan apakah warna pelampung bebek Barnabas sesuai dengan peraturan palet warna acara nomor 7B ayat 3C. "Oranye neon," gumamnya sambil mencatat, "agak menyimpang dari kode warna 'Biru Laut Tenang' atau 'Hijau Lumut Bersahaja'. Perlu memo teguran."
+
+## Simfoni Sarden yang Membingungkan dan Bebek Penyelamat (Atau Bukan?)
+
+Hari perlombaan tiba. Acara dipindahkan ke sebuah teluk kecil yang airnya sedikit lebih jernih dari kolam renang, meskipun masih ada aroma samar deterjen melati dari arah kapal Barnabas yang tertambat tak jauh dari situ. Kawanan sarden yang dijanjikan sudah menunggu, berkilauan di bawah sinar matahari pagi seperti konfeti perak hidup. Jumlahnya ribuan, bergerak serempak dengan presisi yang menakutkan, seolah dikendalikan oleh satu pikiran kolektif yang sangat menyukai formasi geometris.
+
+Barnabas, dengan pelampung bebeknya yang kini terasa seperti satu-satunya teman sejatinya di dunia ini, berdiri di dermaga reyot bersama peserta lain – beberapa nelayan lain yang sama putus asanya, seorang akuntan yang mengaku sedang mencari 'pengalaman keluar zona nyaman', dan seorang wanita paruh baya yang membawa tongkat mayoret tahan air.
+
+Profesor Klepto, kini dengan topi kapten kecil menggantikan baretnya, mengangkat remote sonar anehnya. "Baiklah, para seniman akuatik! Ingat instruksi saya! Ikuti irama sarden! Rasakan getaran laut! Dan yang terpenting... jangan tenggelam sebelum penilaian akhir!"
+
+Dengan bunyi 'bip' dan 'boop' yang aneh dari remote, kawanan sarden mulai bergerak. Mereka membentuk spiral, lalu persegi panjang, lalu sesuatu yang samar-samar mirip wajah politisi lokal yang tidak populer. Para peserta melompat ke air (atau dalam kasus Barnabas, terjatuh dengan gaya yang tidak elegan). Kekacauan pun terjadi.
+
+Barnabas, alih-alih mencoba meniru gerakan sarden yang rumit, lebih fokus untuk menjaga kepalanya tetap di atas air dan bebek oranyenya tidak terlepas. Ia menggapai-gapai, menendang-nendang tanpa arah, menciptakan riak-riak panik yang sama sekali tidak sinkron dengan apa pun. Para peserta lain tidak jauh lebih baik. Akuntan itu mencoba menerapkan prinsip debit-kredit pada gerakannya, sementara wanita bertongkat mayoret berusaha memimpin sarden dengan lambaian tongkatnya, yang tentu saja diabaikan sepenuhnya oleh ikan-ikan itu.
+
+Dari sudut pandang sarden (jika sarden punya sudut pandang, yang menurut Profesor Klepto pasti punya, mungkin sedikit sarkastik), manusia-manusia ini tampak seperti kumpulan mainan rusak yang dilempar ke dalam akuarium mereka. Gerakan mereka yang acak dan tidak terduga justru menjadi semacam hiburan aneh.
+
+Tiba-tiba, sesuatu yang aneh terjadi. Ketika Barnabas, dalam kepanikannya, tanpa sengaja menekan paruh bebek karetnya, benda itu mengeluarkan bunyi 'kwek' yang nyaring dan melengking. Anehnya, saat bunyi itu terdengar, kawanan sarden berhenti bergerak sejenak, lalu tiba-tiba membentuk formasi sempurna menyerupai... bebek karet oranye raksasa.
+
+Profesor Klepto menjatuhkan remote-nya karena kaget. Ibu Puspita Garing mendongak dari formulirnya, matanya melebar di balik kacamata. Para peserta lain berhenti menggapai-gapai, terpana. Barnabas sendiri terlalu sibuk mencoba bernapas untuk menyadari apa yang terjadi.
+
+## Resolusi Ganjil dan Misteri Bawah Air
+
+"Luar biasa! *Magnifique!*," seru Profesor Klepto, tentakelnya bertepuk tangan (atau setidaknya membuat suara percikan yang mirip tepuk tangan). "Barnabas Kembung! Anda... Anda telah berkomunikasi dengan jiwa sarden! Anda telah menemukan *le canard cosmique*! Formasi Bebek Oranye Ilahi!"
+
+Barnabas, yang baru saja berhasil menstabilkan napasnya, menatap bingung. "Bebek... kosmik?"
+
+"Tentu saja!" kata Profesor Klepto dengan antusiasme yang dibuat-buat. "Gerakan panik Anda yang tampaknya acak, dipadukan dengan intervensi sonik dari artefak bebek suci Anda, telah membuka saluran komunikasi antar-spesies yang belum pernah terjadi sebelumnya! Anda memenangkan jaring 'Aroma-Nihil'!"
+
+Barnabas ternganga. Ia menang? Karena panik dan bebek karet? Dunia ini memang jauh lebih aneh daripada yang ia kira.
+
+Namun, sementara Barnabas merayakan (dengan cara yang sangat canggung dan basah) kemenangannya yang tidak disengaja, Ibu Puspita Garing memperhatikan sesuatu yang lain. Saat formasi bebek sarden itu terbentuk, sesuatu yang besar dan gelap bergerak cepat di bawah permukaan air, tepat di bawah formasi ikan tersebut, lalu menghilang ke kedalaman. Sesuatu yang jelas bukan sarden. Ia melihat ke arah Profesor Klepto, yang dengan cepat menyembunyikan senyum tipis di wajahnya (jika gurita bisa tersenyum).
+
+Mungkin, pikir Ibu Puspita sambil kembali mencatat di formulirnya (kali ini di bagian 'Observasi Anomali Tak Terduga'), lomba renang sinkronisasi ini hanyalah pengalihan perhatian. Mungkin 'getaran jiwa' dan 'bebek kosmik' hanyalah kedok untuk sesuatu yang lain. Mungkin bunyi 'kwek' dari bebek oranye itu bukanlah komunikasi dengan sarden, melainkan sinyal untuk operasi bawah air yang dirahasiakan – penangkapan, penelitian, atau mungkin hanya pengiriman pizza bawah laut ilegal. Ia melirik pelampung bebek oranye Barnabas, yang kini tampak sedikit kurang konyol dan sedikit lebih mencurigakan. Benda itu, yang tadinya tampak seperti detail kecil yang memalukan, kini terasa seperti kunci dari sebuah teka-teki yang lebih besar dan lebih basah.
+
+Barnabas, tentu saja, tidak menyadari semua ini. Ia hanya senang akhirnya bisa mendapatkan jaring yang tidak berbau seperti mimpi buruk seorang pencinta parfum. Saat ia mendayung kembali ke kapalnya, memeluk jaring barunya yang masih terbungkus plastik, ia bersumpah tidak akan pernah lagi mendekati kompetisi renang apa pun, terutama yang melibatkan ikan atau gurita beraksen Prancis. Ia tidak tahu bahwa pelampung bebek oranye kesayangannya mungkin baru saja memainkan peran kunci dalam insiden internasional bawah air yang sangat rahasia, sebuah insiden yang melibatkan spesies kraken pemalu yang alergi terhadap formasi sarden berbentuk politisi. Tapi hei, setidaknya jaringnya wangi.
+
+---
+**Illustration:** "A middle-aged, panicked fisherman named Barnabas Kembung, wearing an absurdly bright orange rubber duck floatie, flailing awkwardly in the water. He's surrounded by a large school of shiny sardines swimming in the perfect, unexpected shape of a giant rubber duck. Nearby, perched on a rickety wooden dock, an octopus wearing a tiny tilted captain's hat (Professor Klepto) claps several tentacles together enthusiastically. In the background, a stern-looking woman in glasses (Ibu Puspita Garing) furiously takes notes on a clipboard, ignoring the spectacle. The scene is chaotic, brightly colored, sunny, and highly humorous. Cartoonish, slightly surreal art style."
