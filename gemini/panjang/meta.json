@@ -1,0 +1,194 @@
+{
+  "name": "panjang",
+  "path": "gemini/panjang",
+  "files": [],
+  "folders": [
+    {
+      "name": "000 Pengantar Fotografi",
+      "path": "gemini/panjang/000 Pengantar Fotografi",
+      "metadataPath": "gemini/panjang/000 Pengantar Fotografi/meta.json",
+      "totalFileCount": 109,
+      "totalReadingTimeMinutes": 3523
+    },
+    {
+      "name": "001 Pelajaran Bisnis Dasar",
+      "path": "gemini/panjang/001 Pelajaran Bisnis Dasar",
+      "metadataPath": "gemini/panjang/001 Pelajaran Bisnis Dasar/meta.json",
+      "totalFileCount": 758,
+      "totalReadingTimeMinutes": 22413
+    },
+    {
+      "name": "002 Susahnya Menulis Entri Ensiklopedia",
+      "path": "gemini/panjang/002 Susahnya Menulis Entri Ensiklopedia",
+      "metadataPath": "gemini/panjang/002 Susahnya Menulis Entri Ensiklopedia/meta.json",
+      "totalFileCount": 844,
+      "totalReadingTimeMinutes": 25623
+    },
+    {
+      "name": "003 Marketing Dasar",
+      "path": "gemini/panjang/003 Marketing Dasar",
+      "metadataPath": "gemini/panjang/003 Marketing Dasar/meta.json",
+      "totalFileCount": 762,
+      "totalReadingTimeMinutes": 22532
+    },
+    {
+      "name": "004 Ketika Seluruh Jajaran Pemerintahan Diganti Ini",
+      "path": "gemini/panjang/004 Ketika Seluruh Jajaran Pemerintahan Diganti Ini",
+      "metadataPath": "gemini/panjang/004 Ketika Seluruh Jajaran Pemerintahan Diganti Ini/meta.json",
+      "totalFileCount": 785,
+      "totalReadingTimeMinutes": 21421
+    },
+    {
+      "name": "005 Pengalaman Berlangganan",
+      "path": "gemini/panjang/005 Pengalaman Berlangganan",
+      "metadataPath": "gemini/panjang/005 Pengalaman Berlangganan/meta.json",
+      "totalFileCount": 831,
+      "totalReadingTimeMinutes": 24517
+    },
+    {
+      "name": "006 Influencer Medsos",
+      "path": "gemini/panjang/006 Influencer Medsos",
+      "metadataPath": "gemini/panjang/006 Influencer Medsos/meta.json",
+      "totalFileCount": 798,
+      "totalReadingTimeMinutes": 22110
+    },
+    {
+      "name": "007 Kuliah Bahan Pangan dan Gizi",
+      "path": "gemini/panjang/007 Kuliah Bahan Pangan dan Gizi",
+      "metadataPath": "gemini/panjang/007 Kuliah Bahan Pangan dan Gizi/meta.json",
+      "totalFileCount": 777,
+      "totalReadingTimeMinutes": 23141
+    },
+    {
+      "name": "008 Studi terhadap Dunia Non-Sihir",
+      "path": "gemini/panjang/008 Studi terhadap Dunia Non-Sihir",
+      "metadataPath": "gemini/panjang/008 Studi terhadap Dunia Non-Sihir/meta.json",
+      "totalFileCount": 788,
+      "totalReadingTimeMinutes": 20188
+    },
+    {
+      "name": "009 Pertahanan terhadap Ilmu Hitam",
+      "path": "gemini/panjang/009 Pertahanan terhadap Ilmu Hitam",
+      "metadataPath": "gemini/panjang/009 Pertahanan terhadap Ilmu Hitam/meta.json",
+      "totalFileCount": 844,
+      "totalReadingTimeMinutes": 22772
+    },
+    {
+      "name": "010 Kuliah Dasar Hubungan Internasional",
+      "path": "gemini/panjang/010 Kuliah Dasar Hubungan Internasional",
+      "metadataPath": "gemini/panjang/010 Kuliah Dasar Hubungan Internasional/meta.json",
+      "totalFileCount": 767,
+      "totalReadingTimeMinutes": 22611
+    },
+    {
+      "name": "011 Masalah di Kantin Sekolah",
+      "path": "gemini/panjang/011 Masalah di Kantin Sekolah",
+      "metadataPath": "gemini/panjang/011 Masalah di Kantin Sekolah/meta.json",
+      "totalFileCount": 718,
+      "totalReadingTimeMinutes": 19213
+    },
+    {
+      "name": "012 Pengantar Desain Produk",
+      "path": "gemini/panjang/012 Pengantar Desain Produk",
+      "metadataPath": "gemini/panjang/012 Pengantar Desain Produk/meta.json",
+      "totalFileCount": 784,
+      "totalReadingTimeMinutes": 23226
+    },
+    {
+      "name": "013 Pengantar DKV",
+      "path": "gemini/panjang/013 Pengantar DKV",
+      "metadataPath": "gemini/panjang/013 Pengantar DKV/meta.json",
+      "totalFileCount": 712,
+      "totalReadingTimeMinutes": 20937
+    },
+    {
+      "name": "014 Belajar Bahasa Latin bagi Pemula",
+      "path": "gemini/panjang/014 Belajar Bahasa Latin bagi Pemula",
+      "metadataPath": "gemini/panjang/014 Belajar Bahasa Latin bagi Pemula/meta.json",
+      "totalFileCount": 823,
+      "totalReadingTimeMinutes": 24624
+    },
+    {
+      "name": "015 Belajar Bahasa Jepang bagi Pemula",
+      "path": "gemini/panjang/015 Belajar Bahasa Jepang bagi Pemula",
+      "metadataPath": "gemini/panjang/015 Belajar Bahasa Jepang bagi Pemula/meta.json",
+      "totalFileCount": 818,
+      "totalReadingTimeMinutes": 24340
+    },
+    {
+      "name": "016 Dunia Tengah dan Pembawa Cincin",
+      "path": "gemini/panjang/016 Dunia Tengah dan Pembawa Cincin",
+      "metadataPath": "gemini/panjang/016 Dunia Tengah dan Pembawa Cincin/meta.json",
+      "totalFileCount": 845,
+      "totalReadingTimeMinutes": 24181
+    },
+    {
+      "name": "017 Kisah 1001 Malam",
+      "path": "gemini/panjang/017 Kisah 1001 Malam",
+      "metadataPath": "gemini/panjang/017 Kisah 1001 Malam/meta.json",
+      "totalFileCount": 834,
+      "totalReadingTimeMinutes": 25244
+    },
+    {
+      "name": "018 Dunia Hari Tukang Gerabah Si Bocah Sihir",
+      "path": "gemini/panjang/018 Dunia Hari Tukang Gerabah Si Bocah Sihir",
+      "metadataPath": "gemini/panjang/018 Dunia Hari Tukang Gerabah Si Bocah Sihir/meta.json",
+      "totalFileCount": 880,
+      "totalReadingTimeMinutes": 21744
+    },
+    {
+      "name": "019 Kisah Masa Lalu Nusantara",
+      "path": "gemini/panjang/019 Kisah Masa Lalu Nusantara",
+      "metadataPath": "gemini/panjang/019 Kisah Masa Lalu Nusantara/meta.json",
+      "totalFileCount": 786,
+      "totalReadingTimeMinutes": 23739
+    },
+    {
+      "name": "035 Alasan Dinosaurus Punah",
+      "path": "gemini/panjang/035 Alasan Dinosaurus Punah",
+      "metadataPath": "gemini/panjang/035 Alasan Dinosaurus Punah/meta.json",
+      "totalFileCount": 826,
+      "totalReadingTimeMinutes": 22330
+    },
+    {
+      "name": "036 Bangsa Galia dan Bangsa Romawi",
+      "path": "gemini/panjang/036 Bangsa Galia dan Bangsa Romawi",
+      "metadataPath": "gemini/panjang/036 Bangsa Galia dan Bangsa Romawi/meta.json",
+      "totalFileCount": 844,
+      "totalReadingTimeMinutes": 25255
+    },
+    {
+      "name": "037 Retro Science Fiction",
+      "path": "gemini/panjang/037 Retro Science Fiction",
+      "metadataPath": "gemini/panjang/037 Retro Science Fiction/meta.json",
+      "totalFileCount": 927,
+      "totalReadingTimeMinutes": 29887
+    },
+    {
+      "name": "038 Hard Science Fiction",
+      "path": "gemini/panjang/038 Hard Science Fiction",
+      "metadataPath": "gemini/panjang/038 Hard Science Fiction/meta.json",
+      "totalFileCount": 902,
+      "totalReadingTimeMinutes": 25569
+    },
+    {
+      "name": "039 Kartun Bebek",
+      "path": "gemini/panjang/039 Kartun Bebek",
+      "metadataPath": "gemini/panjang/039 Kartun Bebek/meta.json",
+      "totalFileCount": 894,
+      "totalReadingTimeMinutes": 28096
+    },
+    {
+      "name": "999 Penyesalan (Panjang) Kuliah S3",
+      "path": "gemini/panjang/999 Penyesalan (Panjang) Kuliah S3",
+      "metadataPath": "gemini/panjang/999 Penyesalan (Panjang) Kuliah S3/meta.json",
+      "totalFileCount": 716,
+      "totalReadingTimeMinutes": 23194
+    }
+  ],
+  "fileCount": 0,
+  "readingTimeMinutes": 0,
+  "totalFileCount": 20372,
+  "totalReadingTimeMinutes": 592430,
+  "lastUpdated": "2025-05-09T03:46:40.161136+00:00"
+}
