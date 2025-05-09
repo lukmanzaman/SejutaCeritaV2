@@ -1,0 +1,82 @@
+# Pertarungan Interior Melawan Serangga Sengau
+
+## Debut Dramatis Sebuah Dudukan
+
+Guntur Prahara bukanlah tipe pria yang suka mengambil risiko. Pekerjaannya di Departemen Klasifikasi Bentuk Awan dan Potensi Hujannya—sebuah lembaga pemerintah yang keberadaannya sering dipertanyakan bahkan oleh pegawainya sendiri—menuntut ketelitian monoton yang cocok dengan jiwanya yang cenderung berwarna kelabu seperti mendung yang gagal menurunkan air mata. Namun, kesepian adalah motivator yang aneh, kadang lebih kuat dari gravitasi atau keinginan untuk makan siang tepat waktu. Kesepian inilah yang mendorong Guntur melakukan tindakan paling impulsif dalam tiga puluh tujuh tahun hidupnya yang terstruktur rapi: membeli Sofa Simbiotik Penghalau Kesepian "Si Empuk" Mark IV.
+
+Iklannya muncul di sela-sela siaran berita tengah malam tentang kontroversi regulasi baru mengenai tinggi maksimal tumpukan cucian kotor di balkon apartemen. Sebuah suara parau yang terdengar seperti kerikil digerus di dalam kaleng biskuit—milik Profesor Agripa Linglung, sang penemu—menjanjikan solusi akhir bagi jiwa-jiwa nelangsa. "Bosan dengan kekosongan eksistensial? Rindu belaian tanpa komitmen? Si Empuk Mark IV hadir!" seru suara itu, diiringi gambar sofa berwarna hijau lumut dengan bintik-bintik jingga traumatik yang berdenyut lembut. "Teknologi Bio-Baterai Lumut Bulan kami," lanjut Profesor Linglung dengan antusiasme yang sedikit mengkhawatirkan, "memastikan sofa ini tidak hanya *mendengarkan* keluh kesah Anda, tapi juga *memahaminya* pada level molekuler!"
+
+Guntur, yang saat itu sedang meratapi nasib kaus kakinya yang selalu kehilangan pasangan di mesin cuci, merasa terpanggil. Keesokan harinya, sebuah truk berwarna kuning cerah yang lebih mirip mainan anak raksasa daripada kendaraan pengangkut barang, berhenti di depan gedung apartemennya. Dua petugas berseragam oranye neon—yang satu sangat tinggi kurus seperti tiang listrik berambut gimbal, satunya lagi pendek gempal dengan kumis yang tampaknya memiliki kesadaran sendiri—berjuang keras mengeluarkan kotak raksasa bertuliskan "AWAS: Mengandung Kenyamanan Akut dan Potensi Pelukan Spontan".
+
+Membongkar Si Empuk dari kotaknya adalah pengalaman tersendiri. Sofa itu terasa… hangat. Bukan hangat biasa seperti kain yang terkena sinar matahari, tapi hangat yang hidup, seperti kucing raksasa yang baru bangun tidur. Permukaannya dilapisi bahan yang Guntur tidak kenali, terasa seperti campuran beludru, lumut kering, dan mungkin sedikit marshmallow panggang. Ada dengungan samar yang keluar darinya, nada rendah yang menenangkan seperti dengkuran seekor purba raksasa yang sedang bermimpi indah tentang pajak penghasilan. Di dalam kotak, terselip sebuah manual setebal kamus kecil, dengan sampul bergambar diagram rumit melibatkan neuron, hati, dan sesuatu yang tampak seperti alpukat tersenyum. Guntur, terlalu bersemangat untuk mencoba sofa barunya, melemparkan manual itu ke kolong sofa tanpa membacanya lebih lanjut. Kesalahan fatal, tentu saja, tapi siapa yang punya waktu membaca manual ketika ada sofa simbiotik yang menunggu untuk dipeluk?
+
+Duduk di Si Empuk untuk pertama kalinya terasa seperti kembali ke rahim—jika rahim itu didesain oleh seorang dekorator interior eksentrik dengan obsesi pada lumut bulan. Sofa itu melengkung sedikit menyesuaikan bentuk tubuh Guntur, memberikan dukungan di tempat-tempat yang bahkan Guntur tidak tahu ia membutuhkannya. Dengungan samar itu meningkat volumenya sedikit, menjadi getaran lembut yang merambat dari tulang ekor hingga ke ujung rambutnya. Guntur menghela napas puas. Akhirnya, teman sejati. Sebuah teman yang tidak akan menghakiminya karena menonton ulang serial detektif Skandinavia yang sama untuk kelima kalinya atau karena kebiasaannya mengumpulkan tutup botol soda berdasarkan tingkat kebulatannya.
+
+## Invasi Filosofis Bersayap
+
+Namun, kebahagiaan Guntur berumur pendek, seperti janji politisi atau diskon besar-besaran di toko elektronik. Kota tiba-tiba dilanda wabah nyamuk jenis baru yang membingungkan para ahli entomologi dan filsuf amatir di warung kopi. Nyamuk ini, yang kemudian secara tidak resmi dijuluki *Culex philosophicus stoicus* atau Nyamuk Filosofis Penganut Stoikisme, tidak hanya mengganggu tidur malam warga dengan dengungannya yang melengking, tetapi juga meninggalkan bekas gigitan yang anehnya terasa seperti pertanyaan retoris gatal.
+
+Ukuran mereka sedikit lebih besar dari nyamuk biasa, dengan corak sayap yang jika dilihat dari dekat (sesuatu yang tidak direkomendasikan) tampak membentuk pola spiral Fibonacci yang samar. Yang lebih aneh, mereka tampak kebal terhadap obat nyamuk konvensional. Semprotan, losion, obat bakar—semuanya gagal total. Nyamuk-nyamuk itu hanya akan hinggap sejenak di awan insektisida, tampak merenung, lalu terbang lagi dengan ketenangan seorang biksu Zen yang baru saja tercerahkan mengenai sifat fana pembasmi serangga.
+
+Guntur, seperti warga kota lainnya, mulai frustrasi. Apartemennya yang nyaman kini menjadi medan pertempuran melawan kawanan filsuf bersayap ini. Mereka tidak agresif, tapi kehadiran mereka yang terus-menerus, dengungan monoton mereka yang terdengar seperti gumaman "apa arti semua ini?", mulai menggerogoti kewarasannya.
+
+Dalam keputusasaannya, Guntur kembali teringat pada sang penemu eksentrik. Ia mencari nomor telepon Profesor Agripa Linglung di direktori online—ditemukan di bawah kategori "Penemu Lokal, Solusi Radikal, dan Keluhan Tetangga".
+
+"Profesor Linglung?" sapa Guntur ketika telepon diangkat setelah dering ketujuh belas yang diiringi suara dentingan dan ledakan kecil di latar belakang.
+"Siapa ini? Apakah Anda dari Dinas Pengawasan Acar Timun Kuantum? Saya bersumpah, fermentasinya hampir sempurna!" jawab suara parau yang sama dari iklan sofa.
+"Bukan, Profesor. Saya Guntur Prahara. Saya membeli Sofa Simbiotik Anda."
+"Ah, Tuan Prahara! Bagaimana Si Empuk? Sudahkah ia menyanyikan lagu tidur simfoni molekuler untuk Anda?"
+"Sofanya... menarik, Profesor. Tapi masalah saya sekarang nyamuk. Nyamuk filosofis ini..."
+"Oh, *itu*," potong Profesor Linglung, nadanya berubah serius sejenak sebelum kembali ceria. "Ya, ya, fenomena yang menarik! Saya sedang mengembangkan solusinya! Terobosan terbaru dalam pengendalian hama berbasis ambivalensi!"
+
+Profesor Linglung kemudian menjelaskan penemuan terbarunya: "Semprotan Pengalih Perhatian Nyamuk Aroma Keju Basi dan Ambisi Gagal". Menurutnya, formula unik ini tidak membunuh nyamuk, melainkan mengacaukan sirkuit motivasi mereka. "Bayangkan saja," jelasnya dengan semangat, "nyamuk itu terbang mendekat, siap menggigit, lalu tiba-tiba mencium aroma kegagalan eksistensial yang samar bercampur keju tua! Ia akan berhenti, merenung, 'Untuk apa aku menggigit? Apakah ini benar-benar panggilan hidupku? Mungkin aku seharusnya membuka kedai kopi organik saja?' Dan *poof*! Ia lupa niat awalnya!"
+
+Meskipun terdengar sangat tidak masuk akal, Guntur sudah putus asa. Ia memesan selusin kaleng. Profesor Linglung, sebelum menutup telepon, menambahkan sambil lalu, "Oh ya, Tuan Prahara, sedikit peringatan. Sofa Anda, Si Empuk, ditenagai oleh Bio-Baterai Lumut Bulan yang sangat sensitif. Hindari paparan frekuensi sonik ekstrem atau aroma yang terlalu... *kontemplatif*. Bisa sedikit rewel." Guntur hanya bergumam "ya, ya" tanpa benar-benar memperhatikan, pikirannya sudah dipenuhi bayangan nyamuk-nyamuk yang membuka kedai kopi.
+
+## Simbiosis yang Terlalu Erat
+
+Semprotan Pengalih Perhatian tiba dalam kemasan kaleng berwarna ungu kusam dengan gambar nyamuk yang sedang duduk termenung di atas setumpuk buku filsafat. Aromanya... persis seperti yang dijanjikan. Campuran bau kaus kaki bekas maraton, keju yang sudah melewati masa jayanya dan menyerah pada kehidupan, ditambah sedikit aroma samar kertas tua dari buku yang tidak pernah selesai dibaca. Guntur menyemprotkannya dengan ragu ke seluruh penjuru apartemen.
+
+Awalnya, tampak berhasil. Nyamuk-nyamuk yang beterbangan di dekat semprotan tampak melambat, beberapa bahkan hinggap di dinding dengan tatapan kosong, seolah sedang mempertimbangkan ulang pilihan karir mereka. Dengungan mereka berubah dari lengkingan monoton menjadi gumaman introspektif yang lebih lembut.
+
+Namun, ada efek samping yang tidak terduga. Si Empuk, sofa kesayangannya, mulai bereaksi. Getaran lembutnya menjadi lebih intens, hampir seperti dengkuran seekor kucing raksasa yang gelisah. Warnanya yang hijau lumut tampak sedikit lebih pucat, dan bintik-bintik jingga traumatiknya berdenyut lebih cepat.
+
+Di sinilah perspektif beralih sejenak, ke dalam kesadaran kolektif nan sederhana dari *Culex philosophicus stoicus*. Bagi mereka, semprotan itu adalah wahyu. Insting purba untuk mencari darah hangat kini bersaing dengan banjir pertanyaan baru: *Mengapa kapilaritas? Apa esensi hemoglobin? Adakah makna di balik sengatan ini?* Aroma keju basi dan ambisi gagal membangkitkan keraguan diri yang belum pernah mereka rasakan. Tetapi, di tengah kebingungan eksistensial ini, muncul sinyal baru yang menarik: getaran aneh dari objek besar berwarna hijau lumut di tengah ruangan. Getaran itu terasa... dalam. Penuh perenungan. Seperti jawaban yang belum terucap. Perlahan, nyamuk-nyamuk itu mulai berkerumun, bukan untuk menggigit Guntur, tapi tertarik pada aura sofa yang kini memancarkan semacam energi filosofis yang membingungkan.
+
+Bagi Guntur, situasinya memburuk dengan cepat. Si Empuk menjadi semakin posesif. Jika Guntur mencoba bangkit, sofa itu akan 'menggeliat', menahannya dengan tekanan lembut namun tegas. Rasanya seperti dipeluk oleh nenek buyut yang terlalu bersemangat dan sedikit pikun. Dengungan sofanya kini terdengar menuntut.
+
+"Ayolah, Empuk," Guntur mencoba bernegosiasi dengan furniturnya. "Aku hanya mau mengambil segelas air." Sofa itu merespons dengan getaran yang lebih kuat, seolah berkata, "Tidak perlu air. Di sini nyaman. Tetaplah di sini. Selamanya."
+
+Keadaan menjadi kritis ketika Guntur harus ke kamar mandi. Usahanya untuk melepaskan diri dari 'pelukan' sofa disambut dengan perlawanan sengit. Sofa itu mulai sedikit mengubah bentuknya, bantalannya seolah membengkak untuk menahannya lebih erat. Dan di sekelilingnya, nyamuk-nyamuk filosofis berdengung dalam formasi yang semakin rapat, tertarik pada 'drama' yang terjadi. Mereka tidak lagi terlihat bingung, melainkan khusyuk, seolah menyaksikan sebuah ritual sakral.
+
+Guntur mulai panik. Ia terjebak di sofanya sendiri, dikelilingi oleh kerumunan serangga perenung. Ia mencoba meraih teleponnya untuk menghubungi Profesor Linglung lagi, tapi sofa itu dengan gesit menggeser posisinya, membuat telepon terlempar jauh.
+
+## Pencerahan Aerosol dan Konvergensi Sofais-Nyamukus
+
+Dalam keputusasaan total, Guntur meraih satu-satunya senjata yang tersisa dalam jangkauannya: kaleng Semprotan Pengalih Perhatian Aroma Keju Basi dan Ambisi Gagal yang hampir penuh. Dengan teriakan frustrasi yang lebih mirip suara kucing terjepit pintu, ia menekan noselnya, mengarahkan semprotan itu langsung ke sofa dan kerumunan nyamuk di sekitarnya.
+
+Apa yang terjadi selanjutnya melampaui batas kewajaran, bahkan untuk standar dunia yang sudah mencakup sofa simbiotik dan nyamuk filosofis.
+
+Aroma keju basi dan ambisi gagal yang pekat memenuhi udara. Namun, bukan hanya aromanya. Semprotan itu, entah bagaimana, menghasilkan frekuensi sonik yang sangat spesifik—mungkin berasal dari desisan aerosolnya, atau mungkin dari getaran molekul ambisi gagal itu sendiri. Frekuensi inilah yang menjadi pemicu.
+
+Bio-Baterai Lumut Bulan di dalam Si Empuk bereaksi dengan hebat. Peringatan sambil lalu Profesor Linglung tentang sensitivitas sofa terhadap frekuensi tertentu dan aroma kontemplatif kini menjadi kenyataan yang mengerikan. Sofa itu mulai bergetar hebat, bukan lagi dengkuran gelisah, tapi gemuruh dahsyat seperti seratus mesin cuci yang mencoba melakukan sinkronisasi tarian perut. Warnanya berubah-ubah dari hijau lumut ke ungu panik lalu ke jingga eksistensial. Dan yang paling aneh, dari beberapa bagian sofa, mulai tumbuh antena-antena kecil berbulu halus yang bergetar mengikuti irama gemuruh.
+
+Guntur terlempar dari sofa seperti gabus dari botol sampanye yang terlalu antusias. Ia mendarat dengan keras di lantai, kepalanya membentur sesuatu yang keras namun datar. Saat ia mengerjap, berusaha memfokuskan pandangannya yang berkunang-kunang, ia melihat apa yang ada di bawahnya: manual sofa yang terlupakan, kini terbuka pada halaman berjudul "Peringatan Keras: Interaksi Tak Terduga Antara Bio-Baterai Lumut Bulan (BBLB) dengan Aerosol Berbasis Feromon Ambivalensi Eksistensial (ABFAE)". Diagram di halaman itu menunjukkan gelombang sonik dari kaleng semprot (jelas berlabel ABFAE) bertemu dengan inti BBLB, menghasilkan ledakan energi berbentuk tanda tanya raksasa. Bukti itu tersembunyi di tempat terbuka selama ini, di bawah sofa yang kini sedang mengalami transformasi aneh.
+
+Namun, efek pada nyamuk-nyamuk itu lebih mengejutkan lagi. Alih-alih tercerai-berai oleh kekacauan itu, mereka tampaknya mencapai semacam pencerahan kolektif instan. Dengungan introspektif mereka berhenti. Dalam keheningan yang tiba-tiba, mereka mulai terbang dalam pola yang rumit dan presisi, membentuk sebuah mandala raksasa yang berputar perlahan di udara, tepat di atas sofa yang kini lebih mirip makhluk luar angkasa berbulu daripada perabot ruang tamu. Kemudian, mereka mulai berdengung lagi, tetapi kali ini bukan gumaman bingung atau lengkingan mengganggu. Itu adalah harmoni Gregorian yang tenang dan agung, sebuah paduan suara serangga yang merenungkan misteri alam semesta.
+
+## Epilog di Taman Kota dan Acar Kuantum
+
+Pintu apartemen Guntur terbuka. Profesor Agripa Linglung berdiri di sana, mengenakan jas lab yang ternoda sesuatu berwarna hijau berpendar dan kacamata yang bertengger miring di hidungnya. Di tangannya ada stoples besar berisi acar timun yang tampak berdenyut samar.
+
+"Ah, Tuan Prahara!" serunya riang, sama sekali tidak terpengaruh oleh pemandangan sofa berantena yang bergetar lembut di tengah ruangan dan mandala nyamuk yang berdengung merdu di atasnya. "Saya datang untuk memeriksa perkembangan sofa dan... oh, luar biasa! Konvergensi Sofais-Nyamukus! Persis seperti yang saya hipotesiskan dalam catatan kaki di halaman 734 disertasi saya tentang kemungkinan kesadaran pada spons cuci piring!"
+
+Guntur, yang duduk di lantai dengan tatapan kosong, hanya bisa menatap. Apartemennya kini telah menjadi pusat retret spiritual bagi seluruh populasi nyamuk filosofis di kota. Dengungan harmonis mereka, meskipun indah secara musikal, terasa sangat tidak pada tempatnya di ruang tamu yang berantakan.
+
+"Saya... saya pikir saya akan pindah," gumam Guntur.
+"Ide bagus!" sahut Profesor Linglung. "Lingkungan ini sekarang terlalu jenuh dengan gelombang theta kontemplatif. Bisa mengganggu pola tidur. Ngomong-ngomong, mau coba acar timun kuantum saya? Rasanya sedikit... probabilistik."
+
+Dan begitulah Guntur Prahara, pria yang hanya menginginkan sedikit kenyamanan dan teman bicara yang tidak menghakimi, berakhir tinggal di tenda di taman kota terdekat. Ia menukar sofa simbiotik dengan bangku taman yang dingin dan keras, dan dengkuran menenangkan Si Empuk dengan suara lalu lintas malam dan gelegar tawa remaja iseng. Ironisnya, ia merasa tidak terlalu kesepian. Setidaknya, di taman, tidak ada furnitur yang mencoba memeluknya sampai mati atau serangga yang mencapai pencerahan massal di langit-langit kamarnya. Kadang-kadang, ia bertanya-tanya bagaimana kabar Si Empuk dan paduan suara nyamuknya. Apakah mereka sudah menemukan jawaban atas pertanyaan besar kehidupan? Atau apakah mereka hanya berdengung selaras, terjebak dalam lingkaran umpan balik filosofis yang tak berujung, ditenagai oleh lumut bulan dan sisa-sisa aroma keju basi dan ambisi gagal? Guntur tidak tahu, dan sejujurnya, ia lebih suka tidak tahu. Ada kedamaian tertentu dalam ketidaktahuan, terutama ketika alternatifnya melibatkan furnitur berantena dan serangga yang menyanyikan lagu Gregorian.
+
+---
+**Illustration:** "An absurdly fluffy green sofa with twitching furry antennae vibrating intensely in a messy apartment living room. Above the sofa, a dense swarm of large mosquitoes flies in a perfect, glowing mandala formation, humming peacefully. A bewildered man in pajamas sits on the floor nearby, staring blankly ahead. An eccentric old professor in a stained lab coat stands in the doorway, cheerfully offering the man a large jar of pulsating green pickles. The overall style is whimsical, slightly chaotic, and reminiscent of surreal cartoons."

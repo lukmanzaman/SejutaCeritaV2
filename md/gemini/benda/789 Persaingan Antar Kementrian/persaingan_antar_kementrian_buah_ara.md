@@ -1,0 +1,80 @@
+# Epik Perebutan Prematur Pohon Plontos
+
+## Prolog Absurditas Birokratis
+
+Di jantung kota metropolis yang hiruk pikuk oleh klakson taksi dan dengungan pendingin ruangan gedung-gedung pencakar langit yang ambisius, berdiri sebuah kompleks perkantoran yang secara arsitektural membingungkan dan secara birokratis memusingkan: Kompleks Graha Karya Gemilang Terpadu (KGKGT). Di dalamnya, tersembunyi di balik lapisan-lapisan formulir, memo internal, dan jadwal rapat yang tak pernah benar-benar menghasilkan apa-apa, bersemayamlah dua entitas pemerintahan yang persaingannya telah mencapai tingkat legenda—atau setidaknya, tingkat bahan gosip di kantin pegawai saat jam makan siang yang diperpanjang secara tidak resmi.
+
+Kementerian Sinkronisasi Sendok Garpu (KSSG), dipimpin oleh Tuan Probo Angkoso yang terhormat (setidaknya menurut papan nama di mejanya), adalah lembaga yang didedikasikan untuk memastikan bahwa setiap sendok dan garpu di negeri ini—mulai dari sendok teh di warung kopi terpencil hingga garpu perak di jamuan kenegaraan—bergerak dalam harmoni yang sempurna. Mereka percaya, dengan keyakinan yang nyaris fanatik, bahwa ketidakselarasan perkakas makan adalah akar dari segala keresahan sosial dan penurunan indeks kebahagiaan nasional. Tuan Probo sendiri adalah perwujudan obsesi ini; ia dikenal bisa mendeteksi perbedaan sudut lengkungan garpu dari jarak lima meter dan memiliki koleksi sendok sup antik yang diasuransikan dengan nilai fantastis. Konon, ia pernah pingsan saat melihat seseorang menggunakan sendok makan untuk mengaduk kopi. Alerginya terhadap staples berwarna perak juga menjadi legenda tersendiri, seringkali memaksa departemen pengadaan mencari staples berlapis emas atau, dalam kasus darurat anggaran, staples plastik berwarna ungu neon yang mengerikan.
+
+Di seberang koridor yang dilapisi karpet bermotif geometris membosankan, berdirilah rival abadi KSSG: Departemen Urusan Lipatan Sprei (DULS). Dipimpin oleh Ibu Rumbai Melati, seorang wanita dengan tatapan setajam lipatan sudut sprei hotel bintang lima dan suara monoton yang bisa membuat mesin fotokopi tertidur, DULS memiliki misi yang tak kalah luhur: menjamin bahwa setiap sprei di tanah air, dari sprei katun sederhana di rumah susun hingga sprei sutra di istana kepresidenan, terlipat dengan presisi matematis dan ketegangan permukaan yang optimal. Ibu Rumbai percaya bahwa lipatan sprei yang sempurna adalah fondasi keteraturan kosmik. Ia selalu membawa meteran lipat berbahan titanium dan sering terlihat mengukur sudut lipatan taplak meja di ruang rapat, menggumamkan angka-angka desimal yang rumit. Stafnya dilatih dalam seni melipat origami tingkat lanjut menggunakan kain perca sebelum diizinkan menyentuh sprei sungguhan.
+
+Persaingan antara KSSG dan DULS biasanya berkisar pada hal-hal sepele: perebutan mesin fotokopi berwarna paling efisien, klaim atas dispenser air galon dengan suhu paling ideal, atau siapa yang berhak mendapatkan pasokan klip kertas jumbo terbaru. Namun, ketegangan baru-baru ini mencapai titik didih yang belum pernah terjadi sebelumnya, semua gara-gara satu objek yang tampaknya tidak berbahaya: sebatang pohon ara dalam pot keramik besar.
+
+## Munculnya Sang Primadona Berdaun
+
+Pohon ara itu tiba suatu pagi yang mendung, diangkut oleh dua petugas logistik yang tampak kebingungan dan membawa formulir pengiriman yang lebih tebal dari kamus saku. Tidak ada yang tahu siapa yang memesannya atau mengapa. Memo pengantar hanya menyatakan: "Untuk Peningkatan Estetika dan Produktivitas Koridor Sayap Cemerlang." Sayap Cemerlang, tentu saja, adalah koridor netral yang memisahkan wilayah kekuasaan KSSG dan DULS.
+
+Awalnya, pohon itu diabaikan, dianggap sebagai bagian dari program penghijauan kantor yang setengah hati dan mungkin akan layu dalam seminggu. Namun, semua berubah ketika seorang staf junior KSSG, seorang pemuda bernama Guntur Halilintar (orang tuanya rupanya penggemar cuaca ekstrem), secara tidak sengaja menumpahkan kopi ke formulir rangkap lima yang baru saja ia selesaikan. Dalam kepanikannya, ia menyobek sehelai daun ara dari pohon itu untuk mengelap tumpahan. Ajaibnya—atau mungkin hanya kebetulan yang luar biasa—tinta pada formulir itu tidak luntur sama sekali, malah tampak lebih jelas dan rapi setelah dilap.
+
+Guntur, yang bercita-cita menjadi Kepala Sub-Seksi Sinkronisasi Sendok Es Krim, segera melaporkan penemuannya kepada atasannya, yang kemudian melaporkannya ke atasannya lagi, hingga kabar itu sampai ke telinga Tuan Probo Angkoso. Tuan Probo, yang selalu mencari cara untuk meningkatkan efisiensi dokumentasi (terutama setelah insiden staples perak yang membuatnya trauma), melihat potensi revolusioner pada daun ara tersebut. "Ini bisa mengubah paradigma pengarsipan!" serunya dalam rapat darurat, sambil mengabaikan fakta bahwa tisu kualitas baik sebenarnya lebih efektif dan tidak meninggalkan residu getah lengket.
+
+Sementara itu, di kubu DULS, seorang staf bernama Sekar Wangi (yang ironisnya alergi terhadap hampir semua jenis bunga) memperhatikan bahwa getah dari ranting pohon ara yang patah secara tidak sengaja memiliki kemampuan aneh untuk membuat lipatan pada kertas—dan mungkin juga sprei—menjadi lebih kaku dan tahan lama. Penemuan ini sampai ke Ibu Rumbai Melati, yang matanya langsung berbinar (sesuatu yang jarang terjadi dan biasanya menandakan ide birokratis baru yang rumit). "Ini adalah kunci menuju Lipatan Abadi!" bisiknya dengan nada datar yang mengandung antusiasme terpendam. Ia membayangkan sprei-sprei di seluruh negeri yang lipatannya takkan pernah kusut, bahkan setelah ditiduri oleh gajah sirkus sekalipun.
+
+Maka dimulailah "Perang Ara Dingin" antara KSSG dan DULS. Pohon ara dalam pot itu mendadak menjadi properti paling strategis di seluruh KGKGT.
+
+## Eskalasi Absurditas: Dari Memo Hingga Sabotase Halus
+
+Persaingan dimulai dengan perang memo. KSSG mengirimkan memo setebal novel ke DULS, mengutip pasal-pasal obskur dalam Tata Tertib Internal Gedung tentang "Pemanfaatan Flora Kantor untuk Keperluan Administratif," yang secara implisit mengklaim hak eksklusif atas daun ara untuk keperluan pengelapan formulir. DULS membalas dengan memo yang lebih tebal lagi, dilipat dengan teknik origami rumit berbentuk angsa (yang entah bagaimana masih bisa dibaca), mengutip peraturan lain tentang "Optimalisasi Sumber Daya Alam Gedung untuk Peningkatan Kualitas Tekstil Nasional," yang jelas merujuk pada potensi getah ara untuk melipat sprei.
+
+Narator cerita ini, yang kebetulan adalah seorang petugas arsip paruh waktu bernama Bambang Sutjipto yang seringkali lebih tertarik pada teka-teki silang di koran kemarin daripada intrik kantor, hanya bisa mengamati dengan geli bercampur bingung. Bambang, dari sudut pandangnya di ruang arsip yang berdebu (dan sesekali salah menaruh dokumen penting), merasa bahwa kedua belah pihak sama-sama kehilangan akal sehat. *"Mereka berdebat soal pohon,"* tulis Bambang di buku catatan pribadinya yang disamarkan sebagai laporan inventaris, *"Padahal kemarin Tuan Probo panik karena sendok garpunya tidak sejajar 0.01 milimeter, dan Ibu Rumbai menghabiskan tiga jam mengukur kelurusan tirai jendela. Mungkin pohon ini hanya pengalihan isu dari kebosanan birokrasi yang akut."* Bambang tidak menyadari betapa dekatnya (atau jauhnya) dugaannya dengan kenyataan.
+
+Ketika perang memo tidak membuahkan hasil, taktik yang lebih licik mulai diterapkan. Suatu pagi, seluruh pasokan sendok teh di pantry KSSG menghilang secara misterius, digantikan oleh garpu kue yang jelas-jelas tidak sinkron. Tuan Probo murka, menuduh DULS melakukan "sabotase perkakas makan tingkat tinggi." Sebagai balasan, keesokan harinya, semua sprei di ruang istirahat DULS (yang biasanya terlipat rapi seperti karya seni) ditemukan dalam keadaan kusut masai, seolah baru saja digunakan sebagai arena gulat sumo miniatur. Ibu Rumbai hanya menatap pemandangan itu dengan dingin, lalu memerintahkan investigasi internal dengan menggunakan formulir laporan insiden setebal 30 halaman.
+
+Di tengah kekacauan ini, sebuah detail kecil mulai muncul berulang kali, meski awalnya tak ada yang memperhatikan. Tuan Probo Angkoso memiliki kebiasaan aneh lainnya selain alergi staples dan obsesi sinkronisasi: ia selalu membawa sebuah pemotong kuku antik berlapis emas murni di saku rompinya. Ia menggunakannya bukan hanya untuk merapikan kukunya, tetapi juga untuk membuka surat, memotong selotip, bahkan sesekali mengorek kotoran di sela-sela keyboard komputernya. Benda itu tampak tidak relevan dengan konflik buah ara. Atau begitukah?
+
+## Sayembara Agung Buah Ara
+
+Ketegangan memuncak ketika manajemen KGKGT, yang dipimpin oleh Direktur Fasilitas Umum yang sangat lelah bernama Bapak Lesmono Adidaya (yang impian terbesarnya adalah pensiun dini dan beternak lele), memutuskan untuk menyelesaikan sengketa ini sekali dan untuk selamanya. Setelah melalui serangkaian rapat komite antar-kementerian yang melelahkan dan menghabiskan persediaan kopi gedung selama seminggu, diumumkanlah sebuah "Sayembara Agung Pemanfaatan Buah Ara Secara Inovatif dan Produktif."
+
+Sayembara ini akan diadakan di aula serbaguna KGKGT, dihadiri oleh perwakilan dari kedua kementerian, serta juri independen yang terdiri dari: seorang profesor botani yang tampak lebih tertarik pada pola jamur di langit-langit aula, seorang pakar efisiensi waktu yang terus-menerus melihat jam tangannya, dan seorang seniman instalasi konseptual yang membawa sangkar burung kosong.
+
+KSSG, di bawah arahan Tuan Probo, mempersiapkan presentasi megah tentang "Sistem Pengarsipan Berbasis Daun Ara Ramah Lingkungan," lengkap dengan grafik batang, diagram alir yang membingungkan, dan demonstrasi langsung pengelapan tinta menggunakan daun ara segar (yang diam-diam mereka petik dari pohon saat tidak ada yang melihat). Mereka bahkan menciptakan prototipe mesin stempel otomatis yang menggunakan getah ara sebagai pengganti tinta—meskipun mesin itu lebih sering macet daripada berfungsi.
+
+DULS, dipimpin oleh Ibu Rumbai, tak mau kalah. Mereka menyiapkan pameran "Revolusi Lipatan Tekstil: Era Baru Sprei Anti-Kusut Berkat Getah Ara," menampilkan berbagai contoh sprei yang dilipat dengan presisi milimeter menggunakan getah ara sebagai pengaku alami. Puncak presentasi mereka adalah demonstrasi melipat sprei ukuran king-size menjadi bentuk buah ara raksasa dalam waktu kurang dari dua menit—sebuah prestasi yang disambut dengan keheningan canggung oleh para hadirin.
+
+Di tengah presentasi yang semakin absurd, sesuatu yang aneh terjadi. Pohon ara di tengah panggung, yang telah menjadi saksi bisu persaingan konyol ini, tiba-tiba mulai bergetar. Bukan getaran biasa, tapi getaran mekanis yang disertai suara dengungan rendah. Para hadirin terdiam. Tuan Probo dan Ibu Rumbai saling pandang dengan curiga, masing-masing mengira ini adalah trik sabotase terbaru dari pihak lawan.
+
+## Pembongkaran Kebenaran (Yang Lebih Absurd)
+
+Getaran semakin kuat. Pot keramik besar itu retak, memperlihatkan lapisan logam di bawahnya. Daun-daun ara mulai berguguran, menampakkan rangka kawat dan kabel-kabel berwarna-warni. Pohon ara itu ternyata... palsu. Sebuah kamuflase mekanis yang rumit.
+
+Dari dalam 'batang' pohon yang terbuka, muncul sesosok figur kecil yang mengenakan seragam petugas kebersihan KGKGT. Itu adalah Pak Sodikun, petugas kebersihan senior yang selama ini dikenal pendiam dan selalu membersihkan koridor Sayap Cemerlang dengan efisiensi tanpa cela. Di tangannya, ia memegang sebuah remote kontrol kecil.
+
+"Maaf mengganggu, Bapak-bapak, Ibu-ibu," kata Pak Sodikun dengan suara tenang, kontras dengan kekacauan di sekelilingnya. "Tapi 'pohon ara' ini sebenarnya adalah unit penyaring udara eksperimental generasi terbaru, disamarkan agar tidak menarik perhatian."
+
+Semua orang ternganga. Tuan Probo tergagap, "Penyaring... udara?"
+
+"Betul, Pak," jawab Pak Sodikun. "Didesain oleh Divisi Riset dan Pengembangan Fasilitas Tersembunyi KGKGT. Daun palsu itu dilapisi polimer khusus yang menyerap polutan udara dan debu mikro—termasuk spora jamur penyebab alergi staples perak, Pak Probo." Tuan Probo membelalak. "Dan getah sintetis yang keluar dari rantingnya adalah perekat nano yang dirancang untuk menangkap partikel alergen di udara, bukan untuk mengeraskan lipatan sprei, Bu Rumbai." Ibu Rumbai mengerjapkan matanya, sesuatu yang lebih jarang lagi terjadi daripada matanya berbinar.
+
+"Lalu... bagaimana dengan kemampuan daunnya membersihkan tinta?" tanya Guntur Halilintar, masih memegang formulir bernoda kopinya.
+
+"Ah, itu," kata Pak Sodikun sambil tersenyum tipis. "Itu hanya kebetulan. Polimer penyerapnya kebetulan bereaksi baik dengan jenis tinta standar formulir kita. Tapi fungsi utamanya tetap menyaring udara. Kami menaruhnya di koridor ini karena ini titik pertemuan dua sistem ventilasi yang berbeda."
+
+Seluruh aula hening. Persaingan sengit, memo tebal, sabotase halus, sayembara agung—semuanya didasarkan pada kesalahpahaman total tentang sebuah penyaring udara yang disamarkan dengan buruk.
+
+Tiba-tiba, Bapak Lesmono Adidaya, Direktur Fasilitas Umum yang lelah itu, tertawa terbahak-bahak. Tawa yang meledak-ledak, penuh kelegaan dan keputusasaan sekaligus. "Jadi... selama ini... kita berebut... pembersih udara?" ia terengah-engah di antara tawanya.
+
+Para juri saling pandang. Profesor botani mengangkat bahu. Pakar efisiensi waktu melihat jamnya lagi. Seniman konseptual meletakkan sangkar burung kosongnya di atas panggung, seolah itu adalah bagian dari pertunjukan.
+
+Tuan Probo dan Ibu Rumbai berdiri mematung, wajah mereka campuran antara malu, marah, dan kebingungan eksistensial (meskipun mereka tidak akan pernah menggunakan kata itu).
+
+Di sudut ruangan, Bambang Sutjipto, sang narator/petugas arsip, mencatat kejadian itu di buku catatannya. *"'Perang Ara' berakhir antiklimaks. Ternyata hanya soal alat elektronik nyentrik. Entah kenapa, ini terasa lebih masuk akal daripada alasan sebenarnya mereka bertengkar. Omong-omong, siapa yang menyangka Pak Sodikun dari divisi tersembunyi? Aku kira dia hanya petugas kebersihan biasa. Mungkin aku harus mulai memperhatikan orang-orang di sekitar sini."*
+
+Namun, saat semua orang mulai mencerna absurditas situasi, Pak Sodikun mendekati Tuan Probo. "Ngomong-ngomong, Pak Probo," katanya pelan, "Remote kontrol unit ini agak macet. Boleh saya pinjam pemotong kuku emas Bapak sebentar? Ada sekrup kecil yang perlu saya kencangkan di bagian baterainya."
+
+Tuan Probo, masih shock, secara otomatis menyerahkan pemotong kuku emasnya. Pak Sodikun dengan cekatan menggunakannya untuk membuka kompartemen baterai remote tersebut. Pemotong kuku emas itu, detail kecil yang tampak tidak relevan, ternyata memiliki fungsi krusial di akhir cerita—meskipun fungsi yang sama sekali tidak heroik atau dramatis. Hanya untuk memperbaiki remote kontrol penyaring udara berbentuk pohon ara palsu.
+
+Perang Ara Dingin berakhir bukan dengan kemenangan salah satu pihak, tetapi dengan kesadaran kolektif akan kesia-siaan birokrasi dan betapa mudahnya obsesi kecil mengarah pada kekonyolan berskala besar. Pohon ara palsu itu akhirnya dipindahkan ke gudang, dan koridor Sayap Cemerlang kembali menjadi zona netral yang membosankan. KSSG dan DULS, untuk sementara waktu, sepakat untuk gencatan senjata—setidaknya sampai pasokan penjepit kertas berwarna baru tiba minggu depan.
+
+---
+**Illustration:** "An absurdly bureaucratic scene in a dull office corridor. Two comically serious officials, one male obsessed with cutlery (Tuan Probo Angkoso), one female obsessed with folded linens (Ibu Rumbai Melati), are arguing vehemently in front of a large potted fig tree that is revealed to be a bizarre mechanical air purifier with wires and metal showing through fake leaves. A quiet, unassuming janitor (Pak Sodikun) stands beside the 'tree' holding a remote control, looking slightly amused. Other office workers in the background look bewildered or utterly bored. Use a slightly surreal, dry humor visual style reminiscent of bureaucratic satire."

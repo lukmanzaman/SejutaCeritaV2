@@ -1,0 +1,72 @@
+# Saga Kembang Tahu Paling Berharga di Semesta Raya
+
+Pak Purnomo Wignyosudarmo, seorang pria paruh baya yang menghabiskan tiga puluh tahun karirnya sebagai penilai kualitas gabah Kelas III-B di dinas logistik daerah, tidak pernah menyangka hidupnya akan berubah drastis hanya karena sebuah pamflet mengilap yang terselip di antara tagihan PBB dan brosur kredit panci. Pamflet itu mengiklankan "Pameran Lemak Nabati Elit Internasional Tahunan ke-7", sebuah acara yang, terus terang, terdengar seperti lelucon yang dirancang oleh seseorang yang terlalu banyak mengonsumsi margarin kedaluwarsa. Namun, sesuatu dalam deskripsi tentang "Harmoni Viskositas Sempurna" dan "Kilau Molekuler Tak Tertandingi" menggelitik rasa ingin tahu Pak Purnomo yang selama ini hanya berkutat pada kadar air dan persentase butir patah.
+
+## Gelombang Kejut di Pameran Lemak
+
+Aula pameran itu sungguh pemandangan yang ganjil. Udara terasa berat, bukan oleh parfum mahal, melainkan oleh aroma samar-samar kacang panggang, kelapa sangrai eksotis, dan sesuatu yang tak teridentifikasi namun mengingatkan Pak Purnomo pada bau bengkel sepeda di hari yang panas. Orang-orang berkerumun bukan di depan etalase perhiasan, melainkan di depan tabung-tabung kaca berisi cairan kental berwarna kuning pucat, emas keruh, hingga hijau lumut yang aneh. Mereka berbisik-bisik dengan nada penuh hormat, menunjuk-nunjuk gelembung udara yang terperangkap dengan kekaguman yang biasanya diperuntukkan bagi karya seni agung atau saldo rekening bank yang membengkak.
+
+Di sinilah Pak Purnomo pertama kali mendengar legenda itu, dibisikkan dari satu kolektor ke kolektor lain, tentang Minyak Kembang Tahu Subuh. Bukan sembarang minyak kembang tahu yang dijajakan di gerobak pagi hari, tentu saja. Ini adalah *crème de la crème*, atau lebih tepatnya, *oleum de la oleum* dari dunia lemak nabati. Kriterianya begitu ketat, begitu absurd, hingga membuatnya terdengar seperti mitos.
+
+"Harus berasal dari bunga Pohon Rintik Senja," seorang pria berkacamata tebal berbisik kepada rekannya, sambil menunjuk sebuah hologram kecil yang menampilkan pohon meranggas dengan daun berwarna perak. "Dan pohon itu hanya tumbuh di Lembah Keluh Kesah, yang, seperti Anda tahu, aksesnya lebih sulit daripada mencoba menjelaskan teori relativitas pada seekor tapir."
+
+"Dan proses ekstraksinya," tambah wanita berkalung mutiara imitasi seukuran bola bekel, "Metode Ekstraksi Sentrifugal Bisikan Angin. Hanya bisa dilakukan saat bulan purnama kembar siam, oleh teknisi yang hatinya sedang tidak galau karena masalah percintaan."
+
+Pak Purnomo mendengarkan dengan mulut setengah terbuka. Sebagai orang yang terbiasa menilai gabah berdasarkan parameter yang jelas dan terukur, konsep menilai lemak berdasarkan kondisi emosional teknisi dan fase bulan yang mustahil terdengar sangat... menyegarkan. Di sudut lain, ia melihat seorang wanita flamboyan dengan kacamata hitam seukuran piring kecil sedang mendebat seorang kurator tentang "tingkat kejernihan trans-lipid" sampel minyak biji bunga matahari albino. Wanita itu adalah Ibu Rengganis Hartaningtyas, seorang sosialita yang kabarnya baru saja beralih dari mengoleksi perangko edisi terbatas bergambar serangga langka menjadi penggila lemak nabati eksotis. Tatapannya tajam, dompetnya tebal, dan seleranya, tampaknya, sangat spesifik. Pak Purnomo merasakan getaran persaingan yang aneh. Obsesi baru mulai berakar di hatinya yang polos.
+
+## Menuju Lembah Keluh Kesah
+
+Meninggalkan pameran dengan pikiran berkecamuk, Pak Purnomo memutuskan. Hidupnya terlalu datar. Gabah bisa menunggu. Dunia membutuhkan seseorang untuk membuktikan keberadaan—dan, jika mungkin, memperoleh—Minyak Kembang Tahu Subuh. Risetnya dimulai dengan serangkaian pencarian internet yang membawanya ke forum-forum daring yang sangat aneh, didedikasikan untuk "Pomologi Alternatif" dan "Geografi Mistis Kuliner". Dari utas-utas diskusi yang dipenuhi teori konspirasi tentang margarin dan resep rahasia minyak jelantah, ia akhirnya menemukan petunjuk: Lembah Keluh Kesah terletak di sebuah wilayah pegunungan terpencil yang bahkan tidak terdaftar di peta pariwisata standar, hanya dikenal oleh para pencari madu hutan dan penggembala kambing gunung yang cenderung pendiam.
+
+Perjalanan ke sana adalah epopea tersendiri. Melibatkan tiga kali ganti angkutan desa yang sopirnya lebih tertarik membahas pola migrasi burung prenjak daripada tujuan penumpangnya, satu perjalanan menumpang gerobak sapi yang ditarik oleh sapi bernama Sutresno yang jelas-jelas sedang mengalami krisis identitas (ia terus mencoba meniru suara klakson truk), dan akhirnya, pendakian berjalan kaki selama dua hari melewati jalur setapak yang lebih mirip saran daripada jalan yang sebenarnya. Udara semakin tipis, dan suara-suara aneh mulai terdengar – bukan hanya desah angin, tetapi juga sesuatu yang mirip keluhan panjang dan samar, yang menjelaskan nama lembah tersebut.
+
+Lembah Keluh Kesah sendiri bukanlah tempat yang menyeramkan, melainkan membingungkan. Tanahnya ditutupi lumut berwarna biru elektrik, sungainya mengalir ke hulu pada hari Selasa dan Kamis ganjil, dan bebatuan di sana tampaknya memiliki preferensi musik—beberapa berdengung pelan saat mendengar keroncong, yang lain bergetar hebat jika ada yang bersiul lagu pop terbaru. Dan di tengah lembah, di samping sebuah gubuk reyot yang terbuat dari bambu dan harapan, tumbuhlah sekelompok pohon aneh dengan daun perak berkilauan: Pohon Rintik Senja.
+
+## Mbah Juminten dan Filosofi Lemak
+
+Penghuni gubuk itu adalah Mbah Juminten, seorang wanita tua dengan keriput yang tampak menyimpan peta dunia alternatif dan tatapan mata yang bisa melihat kadar kolesterol seseorang dari jarak sepuluh meter. Ia adalah penjaga lembah, sekaligus satu-satunya orang yang mengetahui rahasia Minyak Kembang Tahu Subuh.
+
+"Jadi, sampeyan cari minyak kembang tahu paling rewel sedunia, toh?" kata Mbah Juminten datar, sambil mengunyah sirih dengan kecepatan metronom. "Banyak yang datang. Kemarin ada ibu-ibu pakai kacamata segede jendela, nawarin tas kulit buaya buat ditukar resep. Tasnya sekarang jadi pot bunga kaktus saya." Rupanya Ibu Rengganis sudah mendahuluinya.
+
+Mbah Juminten tidak tertarik pada uang atau harta benda duniawi. Syaratnya untuk membagikan pengetahuan jauh lebih absurd. Pak Purnomo harus terlebih dahulu membuktikan "kemurnian niat lemak"-nya. Ini melibatkan serangkaian tugas yang tampaknya tidak berhubungan: menyusun batu sungai berdasarkan tingkat kekecewaan mereka (Mbah Juminten bersikeras batu punya perasaan), menafsirkan mimpi seekor bajing yang tinggal di atap gubuk, dan, yang paling menantang, mempelajari "Tarian Penghormatan Lemak"—sebuah rangkaian gerakan canggung yang melibatkan jongkok, berputar pelan sambil memegang sehelai daun Rintik Senja, dan mengeluarkan suara dengungan rendah yang seharusnya menenangkan molekul lipid.
+
+Pak Purnomo, yang puncak karir menarinya adalah saat ikut lomba joget balon tujuh belasan di kantor kelurahan tiga puluh tahun lalu, merasa sangat konyol. Ia merindukan kepastian angka kadar air gabah. Namun, bayangan kilau keemasan Minyak Kembang Tahu Subuh, dan mungkin sedikit keinginan untuk mengalahkan Ibu Rengganis, membuatnya bertahan. Ia berlatih tarian itu setiap subuh, di bawah tatapan menilai Mbah Juminten dan dengusan skeptis dari Sutresno si Sapi (yang entah bagaimana berhasil mengikutinya sampai ke lembah).
+
+Mbah Juminten juga mulai berbagi filosofinya tentang lemak. "Lemak itu bukan sekadar energi, Nak," katanya suatu sore, sambil menatap Pohon Rintik Senja yang daunnya berkilauan aneh. "Lemak adalah penyimpan memori. Setiap molekul trigliserida menyimpan cerita tentang matahari yang menyinarinya, tanah yang menumbuhkannya, angin yang membisikkannya. Minyak Kembang Tahu Subuh ini istimewa karena ia hanya mau dipanen saat pohonnya sedang dalam mood puitis, biasanya setelah mendengar suara rintik hujan pertama setelah kemarau panjang, DAN saat bulan purnama kembar siam terlihat di ufuk timur."
+
+Kriteria itu semakin gila. Purnama kembar siam? Pak Purnomo mulai curiga Mbah Juminten hanya mempermainkannya. Namun, ia sudah terlanjur basah kuyup dalam absurditas ini. Ia bahkan mulai merasa bisa merasakan "perasaan" batu-batu sungai (kebanyakan terdengar agak bosan).
+
+## Ujian Kesabaran dan Sabotase Amatir
+
+Menunggu kondisi ideal membutuhkan kesabaran tingkat dewa. Pak Purnomo menghabiskan waktunya membantu Mbah Juminten—memperbaiki atap gubuk yang bocornya hanya terjadi saat ada berita politik di radio, mengajari Sutresno si Sapi cara membedakan rumput biasa dengan rumput yang punya opini kuat tentang pupuk organik, dan sesekali berdebat filsafat lemak dengan Mbah Juminten.
+
+Suatu hari, saat sedang berlatih Tarian Penghormatan Lemak dengan konsentrasi penuh (ia hampir berhasil menguasai bagian putaran tanpa kehilangan keseimbangan atau daun), Pak Purnomo melihat kilatan mencurigakan dari balik semak-semak. Ibu Rengganis, dengan pakaian safari desainer yang tampak sangat tidak pada tempatnya, sedang mengendap-endap, membawa sesuatu yang tampak seperti sekantong bubuk cabai. Rencananya jelas: sabotase. Mungkin ia berniat menaburkannya pada bunga Rintik Senja, berharap Pak Purnomo bersin tak terkendali saat momen krusial.
+
+Namun, rencananya gagal total karena ia tersandung akar pohon yang (menurut Mbah Juminten) memang terkenal usil, menyebabkan bubuk cabai itu terbang dan mengenai dirinya sendiri. Ibu Rengganis melarikan diri sambil menjerit-jerit dan mengipas-ngipas wajahnya dengan kipas dari kulit ular palsu, meninggalkan Pak Purnomo yang terheran-heran dan Mbah Juminten yang terkekeh pelan. "Orang kota," gumam Mbah Juminten. "Selalu terburu-buru, bahkan saat mau berbuat jahat."
+
+Akhirnya, setelah penantian yang terasa seperti selamanya (atau setidaknya tiga siklus bulan biasa dan satu gerhana matahari cincin yang membuat ayam-ayam di lembah jadi penganut aliran kepercayaan baru), kondisi ideal itu tiba. Langit malam cerah, dua bulan purnama bersinar dengan intensitas aneh (bagaimana bisa? Jangan tanya), dan terdengar suara rintik hujan pertama yang lembut di kejauhan. Pohon Rintik Senja tampak bergetar pelan, daun-daun peraknya berdengung dengan nada harmonis.
+
+## Panen Agung dan Ekstraksi Bisikan Angin
+
+Proses panennya sendiri adalah ritual yang khusyuk dan sedikit menggelikan. Pak Purnomo, mengenakan jubah tenun dari serat nanas liar yang dipinjamkan Mbah Juminten (agak gatal), harus mendekati pohon terpilih dengan langkah-langkah Tarian Penghormatan Lemak yang sudah disempurnakan. Ia harus memetik tepat tujuh kuntum bunga yang paling bersinar, sambil membisikkan puisi pendek tentang keindahan struktur asam lemak tak jenuh ganda.
+
+Kemudian, bunga-bunga itu dibawa ke sebuah alat aneh di belakang gubuk: Ekstraktor Sentrifugal Bisikan Angin. Alat itu tampak seperti persilangan antara mesin jahit tua, pemutar piringan hitam, dan sarang lebah logam. Mbah Juminten memutar engkolnya perlahan, sambil menyanyikan lagu nina bobo dalam bahasa yang tidak Pak Purnomo kenali. Udara dipenuhi aroma manis dan sedikit pedas, seperti jahe bertemu melati di tengah perpustakaan tua. Tetes demi tetes, cairan keemasan yang berkilau mulai terkumpul di sebuah wadah kecil dari batu giok tembus pandang.
+
+Hanya menghasilkan sekitar lima mililiter. Lima mililiter Minyak Kembang Tahu Subuh, hasil dari penantian panjang, tarian absurd, dan kondisi astronomi yang mustahil. Pak Purnomo menatap vial kecil itu dengan perasaan campur aduk antara kemenangan, kelelahan, dan pertanyaan besar: *untuk apa sebenarnya semua ini?*
+
+## Kemewahan yang Sesungguhnya
+
+Dengan hati-hati membawa vial berharga itu, Pak Purnomo kembali ke peradaban. Ia membayangkan reaksi para kolektor di pameran berikutnya. Ia membayangkan wajah Ibu Rengganis yang masam karena kalah. Ia merasa seperti pahlawan dalam sebuah epos yang sangat, sangat aneh.
+
+Ia memutuskan untuk mengunjungi Mbah Juminten sekali lagi sebelum benar-benar pergi, untuk mengucapkan terima kasih. Ia menemukan Mbah Juminten sedang duduk santai di beranda gubuknya, mengoleskan setetes kecil Minyak Kembang Tahu Subuh pada engsel kursi goyangnya yang berderit.
+
+"Lho, Mbah? Minyak semahal dan selangka itu dipakai buat engsel?" tanya Pak Purnomo, tak percaya.
+
+Mbah Juminten tersenyum, keriput di sudut matanya semakin dalam. "Mahal? Langka? Itu kan kata orang kota, Nak. Buat Mbah, ini minyak paling bagus buat bikin kursi Mbah berhenti mengeluh. Sudah tua dia, sama seperti Mbah. Kemewahan itu bukan soal harga atau kelangkaan," Mbah Juminten berhenti sejenak, menatap Pak Purnomo. "Kemewahan itu saat sesuatu bekerja persis seperti yang *kamu* butuhkan, seaneh apapun kebutuhan itu. Kursi goyang Mbah sekarang bisa berayun tanpa suara, Mbah bisa tidur lebih nyenyak. Buat Mbah, itu lebih mewah daripada semua tas kulit buaya di dunia."
+
+Pak Purnomo terdiam. Ia memandang vial kecil di tangannya. Lima mililiter cairan keemasan yang didapat dengan susah payah. Ia tiba-tiba teringat pada suara decitan aneh yang selalu dikeluarkan oleh laci meja kerjanya di kantor dinas logistik, laci tempat ia menyimpan alat pengukur kadar air gabah kesayangannya. Decitan itu selalu mengganggunya selama bertahun-tahun.
+
+Mungkin, pikir Pak Purnomo, kemewahan sejati bukanlah memiliki minyak paling eksklusif di dunia. Mungkin kemewahan sejati adalah akhirnya bisa membuka laci meja tanpa suara berdecit yang menyebalkan. Ia tersenyum. Perjalanan ini mungkin tidak memberinya status di mata kolektor lemak nabati elit, tapi memberinya sesuatu yang jauh lebih berharga: perspektif baru, cerita yang luar biasa absurd, dan solusi potensial untuk masalah laci mejanya. Ia menyimpan vial itu baik-baik. Setidaknya, ini akan menjadi oleh-oleh terbaik dari Lembah Keluh Kesah.
+
+---
+**Illustration:** "A middle-aged Indonesian man, Pak Purnomo, awkwardly performing a complex, ridiculous dance ('Tarian Penghormatan Lemak') involving balancing a single glowing silver flower, in the strange 'Lembah Keluh Kesah' valley under two full moons. An ancient, cryptic woman, Mbah Juminten, watches sternly from a simple hut porch made of bamboo. Nearby grows the bizarre 'Pohon Rintik Senja' tree with shimmering silver leaves. The valley floor has patches of electric blue moss and strangely shaped rocks. Absurd, mystical, humorous, detailed scene."

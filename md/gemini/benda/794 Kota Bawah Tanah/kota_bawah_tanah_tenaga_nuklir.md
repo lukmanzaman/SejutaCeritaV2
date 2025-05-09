@@ -1,0 +1,118 @@
+# Balada Bohlam Berkedip dan Durian Terlarang
+
+Di kedalaman perut bumi yang lembap dan diterangi secara artifisial, tepatnya di bawah lapisan lempung yang konon dulunya merupakan tempat parkir pusat perbelanjaan yang sangat tidak populer, berdirilah Kota Terowonganqu. Alasan pasti mengapa leluhur penduduk Terowonganqu memutuskan untuk menggali ke bawah alih-alih, katakanlah, pindah ke pinggir kota atau mencoba berkebun, telah hilang ditelan sejarah dan birokrasi. Beberapa arsip yang ditemukan – terselip di antara memo tentang penggantian saringan udara dan keluhan mengenai kualitas lumut dinding – menyebutkan sesuatu tentang "menghindari iuran televisi" atau "alergi massal terhadap warna langit biru," namun kebenarannya, seperti kebanyakan hal di Terowonganqu, kemungkinan besar jauh lebih rumit dan secara signifikan lebih konyol.
+
+Kehidupan di Terowonganqu berjalan dengan ritme yang aneh, diatur oleh dengungan konstan generator geotermal cadangan dan, yang lebih penting, oleh denyut jantung kota: Reaktor Nuklir Inti Perkasa 7. Reaktor ini, sebuah keajaiban teknologi yang dirakit dari suku cadang bekas mesin cuci industri dan ambisi berlebihan, menyediakan daya untuk lampu neon abadi, mesin pembuat hujan dalam ruangan (yang cenderung macet di mode gerimis menyebalkan), dan, yang paling vital, pemanas air untuk mesin kopi di kantor Walikota Purbakala Setiawan.
+
+Protagonis kita dalam kekacauan yang akan datang ini adalah Gandrung Wiguna, seorang pria yang nasibnya tampaknya terikat erat pada formulir rangkap tiga dan ketakutan irasional terhadap jamur berpendar. Gandrung bekerja di Departemen Keamanan Radiasi dan Formulir Tumpang Tindih (DKRFTT), sebuah lembaga yang lebih banyak menghabiskan waktu memastikan margin pada laporan sesuai standar daripada benar-benar memantau tingkat radiasi. Ambisinya dalam hidup adalah suatu hari nanti berhasil mengisi Formulir 17-B/Lampiran Zeta tanpa ada satu pun coretan atau penggunaan tipe-x. Di apartemennya yang sempit di Distrik Batu Apung (dinamai demikian bukan karena batunya mengapung, tetapi karena pendirinya salah mengeja "Batu Runtuh"), satu-satunya teman setianya adalah Koko, seekor kecoa berukuran tidak wajar yang selamat dari insiden tumpahan limbah pendingin minor beberapa tahun lalu. Koko tampaknya kebal radiasi dan memiliki ketertarikan aneh pada kabel berwarna kuning. Keberadaannya adalah anomali kecil yang sering diabaikan Gandrung, terlalu sibuk mengkhawatirkan kemungkinan salah menempatkan koma pada laporan inventaris dosimeter.
+
+## Kedipan yang Mengganggu Keheningan Semu
+
+Semuanya dimulai pada suatu Selasa pagi yang lembap seperti biasanya (di Terowonganqu, setiap hari terasa seperti Selasa pagi yang lembap). Gandrung sedang dalam misi penting: mengantarkan setumpuk Formulir Persetujuan Penggunaan Stapler Baru (Model Ergonomis 3000X) ke ruang kontrol Inti Perkasa 7. Ini adalah tugas yang dia benci, bukan karena potensi bahaya radiasi – DKRFTT meyakinkannya bahwa tingkat radiasi di ruang kontrol "secara statistik tidak lebih berbahaya daripada memakan pisang setiap hari selama seribu tahun" – tetapi karena Kepala Teknisi, Basirun Kedip.
+
+Basirun adalah seorang pria dengan kumis melintang yang tampaknya hidup dalam frekuensi berbeda dari orang kebanyakan. Dia percaya bahwa Inti Perkasa 7 berkomunikasi dengannya melalui pola kedipan lampu indikator, dengungan trafo, dan kadang-kadang, melalui suara aneh yang dibuat oleh mesin penjual minuman di lorong. Dia sering ditemukan sedang bercakap-cakap mesra dengan panel kontrol utama, menawarinya kopi, atau membacakan puisi karyanya sendiri tentang keindahan fisi nuklir.
+
+Saat Gandrung tiba, dengan hati-hati memegang formulir agar tidak lecek, dia mendapati Basirun sedang menatap intens ke arah lampu indikator terbesar di panel: sebuah bola kaca buram berlabel "Status Operasional Optimal (Semoga)". Lampu itu, yang biasanya bersinar hijau stabil dan menenangkan (atau setidaknya, hijau agak kekuningan yang menurut Basirun berarti reaktor sedang "merasa sedikit melankolis"), kini berkedip-kedip dengan pola yang tidak menentu. Merah-kuning-hijau-mati-merah-merah-kuning.
+
+"Selamat pagi, Pak Basirun," sapa Gandrung ragu-ragu, meletakkan formulirnya di atas tumpukan manual instruksi setebal batu bata. "Formulir stapler..."
+
+Basirun tidak menoleh. Matanya terpaku pada lampu. "Ssst," desisnya. "Dia sedang mencoba memberitahuku sesuatu."
+
+"Siapa?" tanya Gandrung, melirik ke sekeliling ruang kontrol yang penuh kabel kusut dan bau ozon samar.
+
+"Inti Perkasa 7, tentu saja!" jawab Basirun, seolah itu adalah hal paling jelas di dunia. "Pola kedipannya... Merah-kuning-hijau-mati-merah-merah-kuning. Itu bukan kode standar. Ini... ini bahasa baru! Mungkin dia sedang mengungkapkan kerinduan kosmiknya pada Nebula Kepiting?"
+
+Gandrung, yang pengetahuannya tentang fisika nuklir terbatas pada brosur keselamatan yang dibacanya setengah hati, merasakan keringat dingin mulai membasahi kerahnya. Kedipan lampu di reaktor nuklir biasanya bukan pertanda baik, terlepas dari interpretasi puitis Basirun. "Pak," katanya, mencoba terdengar tenang, "Apakah... apakah itu normal? Menurut buku manual..."
+
+"Buku manual ditulis oleh orang-orang yang tidak memahami jiwa mesin!" potong Basirun. "Mereka pikir reaktor hanyalah tumpukan logam dan batang kendali. Tapi aku tahu lebih baik. Ada... ada perasaan di sana." Dia mencondongkan tubuh lebih dekat ke panel. "Merah-merah... Mungkinkah itu peringatan? Atau dia hanya sedang kesal karena kopi pagi ini terlalu encer?"
+
+Di sudut lain panel kontrol, sebuah plakat logam kecil yang sedikit berkarat menarik perhatian Gandrung. Plakat itu memuat Peraturan Kota No. 47B, Ayat 3, Paragraf C: "Demi menjaga kestabilan sensor optik ultra-sensitif dan mencegah anomali data yang tidak perlu, dilarang keras membawa, menyimpan, atau mengonsumsi buah *Durio zibethinus* (Durian) atau produk turunannya dalam radius 50 (lima puluh) meter dari Panel Kontrol Utama Reaktor Inti Perkasa 7." Gandrung selalu menganggap peraturan ini sebagai salah satu contoh terbaik dari keanehan birokrasi Terowonganqu. Siapa pula yang akan membawa durian ke ruang kontrol nuklir? Pikiran itu membuatnya bergidik samar, bukan karena bahayanya, tapi karena kombinasi bau yang tak terbayangkan.
+
+Sementara Basirun terus bergumam tentang kemungkinan reaktor menginginkan oli baru atau sekadar ingin didengarkan curhatnya, Gandrung merasakan firasat buruk yang semakin kuat, firasat yang terasa jauh lebih nyata daripada kerinduan kosmik sebuah reaktor. Lampu itu terus berkedip: Merah-kuning-hijau-mati-merah-merah-kuning.
+
+## Kepanikan Birokratis dan Sup Nuklir
+
+Berita tentang kedipan misterius menyebar lebih cepat daripada gosip tentang model rambut baru Nyonya Seruni Debuwati (yang kabarnya terinspirasi dari formasi stalaktit di Gua Lumut Lembap). Namun, penyebaran berita ini tidak diiringi dengan tindakan efisien, melainkan dengan gelombang kepanikan birokratis yang khas Terowonganqu.
+
+Walikota Purbakala Setiawan segera mengadakan Rapat Darurat Tingkat Tinggi di Balai Kota Bawah Tanah (sebuah ruangan megah yang didekorasi dengan tiruan air terjun dari plastik dan lukisan pemandangan permukaan yang sangat tidak akurat). Namun, agenda utama rapat bukanlah potensi ledakan nuklir yang bisa mengubah Terowonganqu menjadi kawah berpendar, melainkan "Dampak Estetika Kedipan Lampu Reaktor Terhadap Skema Pencahayaan Umum Distrik Inti".
+
+"Saudara-saudara," kata Walikota Purbakala, menyesuaikan dasi kupu-kupunya yang bermotif diagram atomik, "Kedipan ini... sangat tidak selaras dengan palet warna ambien yang telah kita tetapkan dalam Perda Pencahayaan No. 1138. Merah dan kuning? Bersama hijau? Ini kekacauan visual! Bagaimana kita bisa mengharapkan warga merasa tenang dan produktif jika skema warna di pusat kota kita terlihat seperti lampu disko yang rusak?"
+
+Kepala Departemen Tata Ruang dan Estetika Terowongan, seorang wanita bernama Laksmi Ornamen, mengangguk setuju. "Benar sekali, Bapak Walikota. Kami sudah menerima tiga keluhan dari warga Distrik Inti mengenai gangguan tidur akibat 'polusi cahaya yang tidak harmonis'. Belum lagi dampaknya pada nilai properti gua."
+
+Sementara itu, Gandrung, yang dipanggil sebagai saksi mata (karena kebetulan mengantar formulir stapler), mencoba menyela. "Tapi, Bapak Walikota, Ibu Laksmi... bagaimana jika ini serius? Maksud saya, ini reaktor nuklir..."
+
+"Ah, Tuan Wiguna," sela Walikota dengan senyum meremehkan. "Serius atau tidak, prosedur harus diikuti. Apakah Anda sudah mengisi Formulir Laporan Insiden Awal 7-K? Dengan tinta biru atau hitam? Dan apakah lampirannya sudah dijilid spiral sesuai standar?"
+
+Gandrung tergagap. "Saya... saya belum sempat, Pak. Situasinya tampak mendesak..."
+
+"Mendesak?" Walikota mendengus. "Yang mendesak adalah memastikan notulen rapat ini diformat dengan benar. Sekretaris, tolong catat: Walikota menekankan pentingnya format notulen. Gunakan font Arial ukuran 11, spasi 1.5."
+
+Di sudut lain kota, kepanikan mengambil bentuk yang berbeda. Nyonya Seruni Debuwati, tetangga Gandrung yang eksentrik dan kolektor debu profesional (dia mengklaim bisa membedakan debu dari era geologis yang berbeda hanya dengan menjilatnya), terlihat sibuk dengan penyedot debu mini di dekat lubang ventilasi utama. "Ini debu panik!" serunya pada siapa saja yang mau mendengarkan. "Teksturnya kasar, warnanya agak keabu-abuan. Sangat langka! Akan jadi koleksi yang bagus di sebelah debu kebosanan dari tahun lalu."
+
+Pak Jajang, pemilik warung "Sup Jamur Pendar Pak Jajang", melihat peluang bisnis. Dia dengan cepat memasang papan baru: "BARU! SUP PENENANG NUKLIR! Rasa Timah & Lemon – Menenangkan Saraf Anda di Ambang Kehancuran Atomik!" Antrean segera terbentuk, lebih karena penasaran daripada keyakinan pada khasiat sup tersebut.
+
+Narator cerita ini, yang saat itu sedang menghirup uap dari sistem pendingin sekunder reaktor (konon baik untuk kejernihan pikiran, meskipun efek sampingnya termasuk kecenderungan untuk percaya bahwa tupai bisa merajut), mulai merasa yakin bahwa kedipan lampu itu sebenarnya adalah sinyal dari peradaban bawah tanah lain yang lebih dalam, yang berkomunikasi melalui modulasi frekuensi termonuklir. Mereka mungkin ingin meminjam secangkir gula atau mengeluh tentang kebisingan dari atas. Atau mungkin mereka hanya ingin tahu resep Sup Penenang Nuklir Pak Jajang. Kebenaran, seperti biasa di Terowonganqu, menjadi semakin licin dan sulit dipahami.
+
+## Investigasi Absurd dan Umpan Merah Berlendir
+
+Didorong oleh campuran antara rasa tanggung jawab yang samar dan ketakutan akut akan kemungkinan harus mengisi Formulir Penjelasan Ketidakpatuhan Prosedur (Formulir 88-Omega, yang terkenal sulit), Gandrung memutuskan untuk melakukan investigasinya sendiri. Tentu saja, dia pertama-tama mengisi Formulir Permohonan Izin Investigasi Mandiri Skala Kecil (Formulir 12-Alfa/Revisi 3), mendapatkan tiga tanda tangan yang diperlukan (termasuk satu dari petugas kebersihan yang kebetulan lewat), dan melaminatingnya untuk daya tahan ekstra.
+
+Langkah pertamanya adalah kembali ke ruang kontrol, berharap Basirun sudah berhenti menafsirkan kedipan lampu sebagai soneta cinta antar-dimensi. Dia menemukan Basirun sedang mencoba menenangkan reaktor dengan memainkan rekaman suara paus bungkuk melalui interkom. "Dia tampak sedikit gelisah hari ini," jelas Basirun tanpa diminta. "Mungkin tekanan atmosfer bawah tanah."
+
+Gandrung mengabaikannya dan mulai memeriksa panel kontrol dengan hati-hati, formulir izinnya dipegang erat-erat. Matanya menyapu deretan tombol, pengukur, dan kabel yang tampak seperti spaghetti logam raksasa. Tiba-tiba, dia melihat sesuatu yang mencurigakan di bawah konsol utama: sekelompok kabel tampak terkoyak, ujung-ujungnya berjumbai.
+
+"Aha!" seru Gandrung dalam hati, merasa seperti detektif sungguhan (meskipun detektif yang lebih peduli pada kerapian TKP daripada menangkap penjahat). "Sabotase!" Dia membayangkan tikus mutan sebesar kucing, produk sampingan dari eksperimen genetika yang salah di laboratorium biologi kota (yang terkenal karena pernah secara tidak sengaja menciptakan brokoli yang bisa berteriak), menggerogoti kabel vital reaktor.
+
+Dia segera melaporkan temuannya kepada Basirun, yang untuk sesaat teralihkan dari komunikasinya dengan reaktor. Basirun memeriksa kabel itu dengan kacamata bacanya yang tebal. "Hmm," gumamnya. "Kabel ini... warnanya ungu dan hijau toska. Ini kan kabel untuk sistem telepon internal model lama yang sudah tidak dipakai sejak Walikota Purbakala memutuskan bahwa komunikasi telepati lebih efisien (meskipun belum ada yang berhasil melakukannya)." Ternyata itu hanya kabel telepon usang, mungkin digerogoti oleh tikus biasa yang bosan. Umpan merah pertama.
+
+Gandrung merasa sedikit kecewa, tetapi tidak putus asa. Dia kemudian teringat tentang kelompok bawah tanah radikal yang menamakan diri mereka "Pecinta Sinar Matahari Asli" (PSMA). Mereka adalah kelompok kecil tapi vokal yang percaya bahwa hidup di bawah tanah tidak alami dan menuntut pembangunan terowongan transparan raksasa ke permukaan (sebuah proyek yang dianggap tidak praktis secara finansial dan struktural, terutama karena akan mengganggu habitat cacing tanah raksasa yang dilindungi). Mungkinkah mereka menyabotase reaktor sebagai bentuk protes?
+
+Dia menghabiskan sore harinya melacak anggota PSMA, yang ternyata sedang melakukan aksi duduk damai di depan kantor Departemen Penerangan Buatan, memprotes kualitas lampu UV spektrum penuh yang baru dipasang ("Warnanya terlalu kuning kehijauan! Kami ingin biru langit yang otentik!"). Mereka membantah keras terlibat dalam insiden reaktor, meskipun salah satu dari mereka mengaku pernah melempar tomat busuk ke ventilasi DKRFTT sebagai protes terhadap formulir yang terlalu rumit. Umpan merah kedua.
+
+Kembali ke ruang kontrol, Gandrung mendapati Basirun sedang menyeduh teh herbal untuk panel kontrol. "Saya pikir dia mungkin hanya butuh relaksasi," kata Basirun. "Tapi kemudian saya punya teori baru! Bagaimana jika... bagaimana jika reaktor ini cemburu pada mesin kopi di kantor Walikota? Mesin kopi itu kan model terbaru, impor dari permukaan. Mungkin Inti Perkasa 7 merasa tersaingi?"
+
+Gandrung menatap Basirun, lalu ke lampu yang masih berkedip dengan pola gila: Merah-kuning-hijau-mati-merah-merah-kuning. Dia mulai curiga bahwa masalahnya mungkin jauh lebih sederhana, dan jauh lebih aneh, daripada sabotase tikus mutan, protes pecinta matahari, atau kecemburuan antar mesin. Dia teringat kembali pada Peraturan 47B. Durian. Mungkinkah? Tapi itu terlalu absurd, bahkan untuk Terowonganqu. Atau justru karena terlalu absurd, itu menjadi kemungkinan yang paling masuk akal?
+
+Sementara itu, narator (yang kini yakin bahwa kedipan itu adalah kode Morse dari koloni semut cerdas yang hidup di dalam dinding reaktor, meminta resep kue bolu) terus memberikan komentar yang semakin tidak membantu, seperti menjelaskan secara rinci sejarah evolusi jamur berpendar di Terowonganqu dan kaitannya dengan tren mode topi tahun lalu. Pengalihan fokus ini, disengaja atau tidak, membuat misteri kedipan lampu terasa semakin membingungkan dan jauh dari solusi rasional.
+
+## Klimaks Kulit Durian dan Kecoa Pahlawan
+
+Malam turun di Terowonganqu, yang berarti lampu-langsung di sepanjang terowongan utama diredupkan sedikit untuk mensimulasikan malam hari (meskipun tidak ada yang benar-benar tidur pada jam yang sama, menciptakan siklus 24 jam yang agak membingungkan). Rapat darurat di Balai Kota masih berlangsung, kini berdebat tentang apakah pengumuman resmi mengenai "anomali visual sementara pada fasilitas vital" harus menggunakan kata "sementara" atau "berpotensi berkelanjutan".
+
+Gandrung, muak dengan birokrasi dan didorong oleh secangkir kopi instan ekstra kuat (yang ironisnya berasal dari mesin yang sama yang dicemburui Basirun), memutuskan untuk mengambil tindakan nekat. Dengan Koko si kecoa bersembunyi di sakunya (Koko tampaknya tertarik pada bau ozon samar dari DKRFTT), Gandrung menyelinap kembali ke ruang kontrol Inti Perkasa 7.
+
+Dia menemukan Basirun tertidur di kursinya, kepalanya bersandar pada manual berjudul "Berkomunikasi dengan Mesin Pemanggang Roti Anda: Panduan Pemula". Lampu indikator masih berkedip liar: Merah-kuning-hijau-mati-merah-merah-kuning. Ruangan itu sunyi kecuali dengungan mesin dan suara kedipan lampu yang kini terdengar seperti detak jantung yang panik.
+
+Gandrung mendekati panel kontrol utama dengan hati-hati. Dia mengamati lampu indikator besar itu. Itu adalah bola kaca buram, mungkin seukuran buah jeruk besar. Di belakangnya, dia bisa melihat mekanisme sensor optik yang rumit, penuh lensa dan kabel fiber optik tipis. Dia menyipitkan mata, mencoba melihat lebih jelas. Dan kemudian dia melihatnya.
+
+Menyangkut di salah satu lensa sensor, hampir tidak terlihat di bawah cahaya kedipan, ada sepotong benda kecil berwarna kuning kehijauan dengan tekstur berduri yang familiar. Itu tampak seperti... ya, tidak salah lagi. Sepotong kecil kulit durian.
+
+Pikiran Gandrung berputar. Peraturan 47B. Seseorang pasti telah melanggarnya. Mungkin petugas kebersihan yang malas berjalan ke tempat sampah yang benar? Atau mungkin Basirun sendiri, mencoba menawarkan "camilan eksotis" kepada reaktor kesayangannya? Siapa pun pelakunya, sepotong kecil sampah organik yang beraroma tajam itu telah mengganggu sensor optik ultra-sensitif, menyebabkan pembacaan status yang kacau dan memicu kedipan lampu gila-gilaan. Seluruh kepanikan kota, rapat darurat, teori konspirasi, sup penenang nuklir – semuanya disebabkan oleh sepotong kulit durian. Absurditas situasi itu begitu murni, begitu khas Terowonganqu, hingga Gandrung hampir tertawa.
+
+Tapi bagaimana cara menyingkirkannya? Sensor itu terletak di dalam wadah kaca yang tersegel. Membukanya membutuhkan kunci khusus dan tiga formulir berbeda yang mungkin baru akan disetujui minggu depan.
+
+Saat itulah Koko mulai bergerak di sakunya. Kecoa itu merangkak keluar, antena kecilnya berkedut, seolah merasakan sesuatu yang menarik. Koko berlari cepat melintasi panel kontrol, mengabaikan tombol-tombol berbahaya, dan berhenti tepat di depan wadah kaca lampu indikator. Ada celah kecil di bagian bawah wadah, mungkin selebar sehelai rambut, tempat kabel masuk. Koko, dengan kelincahan yang hanya bisa dimiliki oleh serangga yang telah bermutasi ringan oleh limbah nuklir, menyelipkan dirinya melalui celah itu.
+
+Gandrung menahan napas. Di dalam wadah kaca, Koko mendekati kulit durian yang menyangkut di lensa. Dengan rahang kecilnya, Koko mulai menggigit dan menarik potongan kulit itu. Butuh beberapa saat, tapi akhirnya, dengan satu sentakan terakhir, potongan kulit durian itu terlepas dan jatuh ke dasar wadah.
+
+Seketika, lampu indikator berhenti berkedip. Cahayanya berubah menjadi hijau stabil yang menenangkan (atau setidaknya, hijau agak kekuningan yang familiar). Dengungan ruang kontrol terasa lebih tenang. Inti Perkasa 7, tampaknya, sudah tidak lagi "merasa melankolis" atau "mengirim pesan kosmik".
+
+Koko merangkak keluar dari celah, tampak puas, dan berlari kembali ke saku Gandrung. Gandrung menatap panel kontrol yang kini normal, lalu ke kecoa di sakunya. Seekor kecoa baru saja menyelamatkan Terowonganqu dari kepanikan massal (dan mungkin dari keputusan bodoh yang dibuat oleh para birokrat).
+
+Basirun terbangun oleh keheningan yang tiba-tiba. Dia melihat lampu hijau stabil. Matanya melebar. "Dia... dia sudah tenang!" serunya. "Mungkin puisi nuklirku berhasil! Atau mungkin dia hanya butuh tidur siang." Dia sama sekali tidak menyadari drama kecil yang baru saja terjadi.
+
+## Akibat yang Bisa Diprediksi dan Peraturan Baru yang Tidak Perlu
+
+Gandrung Wiguna dipuji sebagai pahlawan. Semacam. Ketika dia melaporkan bahwa "anomali sensor telah teratasi dengan sendirinya" (dia memutuskan untuk tidak menyebutkan peran kecoa atau kulit durian, khawatir akan membutuhkan formulir tambahan), Walikota Purbakala memberinya piagam penghargaan kecil (dicetak di kertas daur ulang berkualitas rendah). Namun, kegembiraan itu berumur pendek. Ketika Gandrung menyerahkan Formulir Laporan Akhir Insiden (Formulir 99-Gamma/Final), dia secara tidak sengaja menggunakan pulpen berwarna biru kehijauan alih-alih biru standar atau hitam pekat, sebagaimana diatur dalam Memo Internal No. 451-C. Akibatnya, dia menerima teguran tertulis dan hampir diturunkan pangkat menjadi "Asisten Junior Pengarsip Debu Formulir".
+
+Walikota Purbakala, setelah diberi tahu (secara samar) tentang kemungkinan penyebab insiden itu, segera mengeluarkan Peraturan Kota Baru No. 55C: "Tentang Pengadaan dan Penempatan Tempat Sampah Khusus Limbah *Durio zibethinus* Berpendar di Seluruh Wilayah Terowonganqu". Peraturan ini menetapkan spesifikasi tempat sampah (harus terbuat dari paduan timah-titanium, dilengkapi sensor bau, dan memainkan nada peringatan yang menenangkan jika mendeteksi durian dalam radius 5 meter) dan membentuk komite baru untuk mengawasi implementasinya.
+
+Basirun Kedip, yakin bahwa reaktor telah memberinya "ujian" dan dia telah lulus (dengan bantuan puisi dan teh herbal), mulai mencoba menerapkan metode komunikasinya pada mesin-mesin lain. Dia terlihat menghabiskan waktu berjam-jam berbicara dengan mesin penjual otomatis di lorong, mencoba memahami "keinginan terdalamnya akan koin receh".
+
+Kehidupan di Terowonganqu kembali normal, yang berarti kembali ke tingkat absurditas yang biasa. Penduduk lupa tentang kedipan lampu reaktor secepat mereka melupakan tren topi jamur tahun lalu. Nyonya Seruni menyimpan debu paniknya dalam toples berlabel, dan Pak Jajang kembali menjual sup jamur pendar regulernya (meskipun dia menyimpan beberapa kaleng Sup Penenang Nuklir untuk "keadaan darurat eksistensial di masa depan").
+
+Gandrung Wiguna kembali ke mejanya di DKRFTT, dikelilingi tumpukan formulir yang tak ada habisnya. Dia kadang-kadang melirik Koko, yang sedang membersihkan antenanya di sudut meja. Mungkin hidup di kota bawah tanah yang ditenagai oleh reaktor nuklir temperamental yang dikelola oleh birokrat gila dan teknisi eksentrik tidaklah seburuk itu. Setidaknya, selama persediaan kopi cukup, formulir diisi dengan benar, dan tidak ada yang membawa durian ke dekat panel kontrol. Dan mungkin, hanya mungkin, memiliki kecoa peliharaan yang kebal radiasi bukanlah ide yang buruk sama sekali. Narator, setelah pulih dari efek uap pendingin, setuju dengan sentimen ini, sebelum terganggu oleh teori baru bahwa awan buatan di langit-langit gua sebenarnya adalah entitas sadar yang mengamati mereka semua. Tapi itu cerita untuk hari lain.
+
+---
+**Illustration:** "A dimly lit, cluttered nuclear reactor control room deep underground. In the center, a large, round, frosted glass indicator light labeled 'Status Operasional Optimal (Semoga)' glows a steady, slightly yellowish-green. A comically large, mutated cockroach (Koko) is triumphantly crawling out of a tiny crack at the base of the indicator light housing. Nearby, a nervous, bespectacled office worker in a slightly-too-tight uniform (Gandrung Wiguna) stares in disbelief, holding a stack of official-looking forms. In the background, another technician with a wild mustache (Basirun Kedip) is fast asleep in his chair, oblivious, next to a steaming mug of tea placed carefully on the control panel. A small, discarded, spiky piece of durian peel lies inconspicuously inside the glass housing of the now-calm indicator light. The overall mood is absurdly mundane despite the high-tech (and slightly dilapidated) setting. Style: retro sci-fi cartoon absurdity."

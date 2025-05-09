@@ -1,0 +1,132 @@
+# Batu yang Merindukan Keheningan yang Salah
+
+Kenjiro Wakamatsu bukanlah tipe orang yang Anda harapkan menemukan pencerahan spiritual di dasar sungai yang dangkal dan agak berlumpur di pinggiran Prefektur Gunma. Sampai tiga bulan lalu, puncak pengalaman transendentalnya adalah ketika ia berhasil menyeimbangkan buku besar pengeluaran perusahaan impor-ekspor *widget* presisi tempatnya bekerja, tepat pada saat mesin kopi otomatis mengeluarkan *double espresso* yang sempurna. Namun, segalanya berubah pada hari Selasa yang menentukan itu, hari ketika divisi Akuntansi Keuangan Terperinci dipindahkan ke gedung baru yang memiliki jendela menghadap langsung ke tempat sampah daur ulang Departemen Kebersihan Kota. Depresi ringan yang dipicu oleh pemandangan itu, dikombinasikan dengan seminar manajemen stres wajib yang secara ironis menampilkan instruktur yang tampak di ambang kehancuran saraf, mendorong Kenjiro mencari pelarian. Dan ia menemukannya, anehnya, dalam bentuk *suiseki* – seni menghargai batu.
+
+Bukan sembarang batu, tentu saja. Kenjiro terjun ke dunia *suiseki* dengan semangat seorang misionaris yang baru menemukan kafein. Apartemennya yang tadinya rapi kini dipenuhi kerikil berbagai ukuran, masing-masing diletakkan di atas *daiza* (dudukan kayu kecil) yang ia ukir sendiri dengan tingkat presisi yang biasanya ia curahkan untuk formulir pajak. Ia membaca buku-buku tebal tentang filosofi batu, tentang bagaimana lekukan halus sebuah diorit bisa mencerminkan ketidakkekalan alam semesta, atau bagaimana kilauan kuarsa bisa menyanyikan lagu sunyi tentang waktu geologis. Masalahnya, Kenjiro mendekati Zen dengan mentalitas seorang akuntan. Ia membuat *spreadsheet* untuk melacak "Tingkat Keheningan Intrinsik" setiap batu, menggunakan skala subjektif 1 hingga 10 yang entah bagaimana melibatkan pengukuran suhu permukaan dan jumlah lumut per sentimeter persegi. Ia bahkan mencoba menggunakan penunjuk laser untuk "mengkalibrasi pusat gravitasi spiritual" batu-batunya, sebuah praktik yang tidak ditemukan dalam teks Zen kuno mana pun tetapi tampak sangat logis baginya saat itu.
+
+Lalu datanglah Batu Itu. Ia menemukannya bukan melalui perenungan tenang di tepi sungai yang indah, melainkan ketika seekor burung bangau yang tampak kesal menjatuhkan kotak bento makan siangnya langsung ke sungai kecil di belakang kuil lokal. Saat membungkuk untuk mengambil sisa-sisa tamagoyaki yang basah, tangannya menyentuh sesuatu yang halus, berbentuk aneh, dan terasa... berdenyut? Batu itu tidak besar, seukuran telur angsa yang sedikit penyok, berwarna abu-abu kehijauan dengan urat-urat gelap yang tampak seperti peta jalan yang digambar oleh seseorang yang sangat tersesat. Tapi yang paling aneh adalah sensasi getaran halus itu, hampir seperti dengungan bernada sangat rendah, yang tampaknya berasal dari dalamnya. Kenjiro, dalam kebijaksanaannya yang baru ditemukan (atau mungkin hanya kekurangan oksigen setelah membungkuk terlalu lama), segera menyimpulkan bahwa ini bukan batu biasa. Ini adalah Batu Pencerahan Tertinggi, Batu Yang Berbicara Dalam Diam, Batu Yang Akan Mengantarnya ke Nirvana (atau setidaknya memenangkan Kompetisi Taman Batu Prefektur Gunma).
+
+Di apartemennya, Batu Itu menjadi pusat alam semesta Kenjiro. Ia meletakkannya di atas *daiza* mahoni yang diukir paling rumit, di bawah sorotan lampu LED khusus yang seharusnya menonjolkan "aura ketenangannya". Dengungan itu terus berlanjut, kadang-kadang terasa lebih kuat, terutama saat Kenjiro memutar musik *enka* dengan volume rendah. Ia mulai mencatat fenomena aneh di sekitar Batu Itu. Pot bunga bonsainya tampak sedikit lebih miring ke arah batu setiap pagi. Koleksi prangko langka bergambar capung miliknya secara misterius berpindah dari album ke laci kaus kaki. Kenjiro, tentu saja, menafsirkan semua ini sebagai tanda-tanda komunikasi halus dari Batu Itu, bisikan kosmik tentang harmoni universal. Ia bahkan mulai berbicara kepada Batu Itu, menceritakan keluh kesahnya tentang inflasi, tetangga sebelah yang bermain terompet dengan buruk, dan dilema memilih antara mochi rasa *matcha* atau *azuki*. Batu itu, tentu saja, hanya berdengung sebagai jawaban, yang dianggap Kenjiro sebagai nasihat bijak yang tak terlukiskan. Satu hal yang ia perhatikan, namun dengan cepat ia abaikan, adalah ruam aneh yang terkadang muncul di lengannya jika ia memegang batu itu terlalu lama sambil secara bersamaan berada di dekat lumut hias jenis *Cladophora* yang ia coba tanam di akuarium kecilnya – sebuah proyek sampingan yang gagal total. Alergi konyol, pikirnya.
+
+## Pertemuan Tak Terduga di Kuil Debu dan Teh Pahit
+
+Upaya Kenjiro untuk mendapatkan pengakuan atas Batu Itu membawanya ke Kuil Zuiryoku-ji yang berdebu, rumah bagi Master Ishikawa yang legendaris. Legenda mengatakan Master Ishikawa bisa mencapai pencerahan hanya dengan menatap setetes embun selama tiga hari, atau bermeditasi begitu dalam hingga ia secara tidak sengaja melewatkan seluruh Era Meiji. Kenyataannya sedikit lebih membingungkan. Master Ishikawa memang tua, keriput seperti buah prem kering, dan sering ditemukan dalam keadaan meditasi mendalam yang mencurigakan mirip tidur siang.
+
+"Master," Kenjiro memulai dengan hormat, membungkuk dalam-dalam sambil memegang Batu Itu dengan hati-hati di atas kain sutra. "Saya telah menemukan... sesuatu. Sebuah wadah keheningan kosmik."
+
+Master Ishikawa membuka satu mata. Matanya yang keruh menatap Batu Itu, lalu ke wajah Kenjiro. "Ah," katanya dengan suara serak. "Biji *go* yang sangat besar. Apakah kamu membawakan aku camilan? Aku sedang ingin *senbei* udang."
+
+"Bukan, Master," kata Kenjiro, sedikit kecewa. "Ini adalah batu. Batu yang istimewa. Ia berdenyut dengan energi alam semesta."
+
+Master Ishikawa mengambil Batu Itu. "Berat," gumamnya. "Bagus untuk menindih kertas kaligrafi saat angin bertiup. Atau mungkin melempar anjing liar yang mencoba mencuri sandal biksu muda itu lagi. Siapa namamu, anak muda?" Ia tampak sudah melupakan Kenjiro sepenuhnya.
+
+Merasa usahanya sia-sia, Kenjiro memutuskan untuk mencari nasihat di tempat lain. Takdir, atau mungkin hanya kebetulan konyol, membawanya ke kedai teh kecil bernama "Secangkir Ketenangan yang Dipertanyakan", yang dikelola oleh Aiko Suzuki. Aiko adalah seorang master teh dengan reputasi kesempurnaan seremonial yang hanya dilampaui oleh sarkasmenya yang terasah halus dan kebenciannya yang mendalam terhadap teh itu sendiri. Baginya, upacara minum teh adalah kedok yang rumit untuk mendanai hasrat sejatinya: kompetisi tidur siang sinkronisasi tingkat nasional, sebuah olahraga yang menuntut ketenangan absolut, postur sempurna, dan kemampuan untuk mendengkur dalam harmoni dengan rekan satu tim.
+
+Kenjiro masuk saat Aiko sedang dengan enggan mendemonstrasikan cara yang tepat untuk mengaduk *matcha* kepada sekelompok turis yang tampak bingung. "Permisi," kata Kenjiro, memegang Batu Itu. "Apakah Anda ahli dalam hal energi halus dan getaran misterius?"
+
+Aiko berhenti mengaduk, menatap Batu Itu, lalu Kenjiro, dengan ekspresi seseorang yang baru saja menemukan kecoa di kue berasnya. "Energi halus biasanya berasal dari tagihan listrik," katanya datar. "Getaran misterius cenderung menjadi pertanda ponsel saya berdering saat saya mencoba bermeditasi... maksud saya, tidur siang. Ada yang bisa saya bantu, Tuan... Pembawa Kerikil Berdengung?"
+
+Entah bagaimana, Kenjiro berhasil menjelaskan situasinya, atau setidaknya versinya yang penuh dengan istilah Zen yang disalahpahami dan keyakinan teguh pada keunikan Batu Itu. Aiko mendengarkan dengan kesabaran yang dipaksakan, matanya sesekali melirik ke sudut ruangan di mana sebuah poster mengiklankan Kejuaraan Tidur Siang Sinkronisasi Nasional mendatang. Tema tahun ini adalah "Harmoni Akuatik", dan timnya sangat membutuhkan komponen estetika kunci: lumut *Marimo* bulat sempurna yang sangat langka.
+
+Tiba-tiba, sebuah nama yang disebutkan Kenjiro menarik perhatian Aiko. "...dan kemudian saya mencoba mendapatkan beberapa saran dari Pak Burhan, importir lumut itu, tapi dia lebih tertarik pada batu saya..."
+
+"Pak Burhan?" ulang Aiko, matanya menyipit. "Burhan Santoso? Pria Indonesia eksentrik yang menjalankan 'Toko Kelontong Flora & Fauna Subtil' di ujung jalan? Dia punya *Marimo*?"
+
+"Saya tidak tahu tentang *Marimo*," kata Kenjiro. "Dia terus berbicara tentang 'resonansi geomagnetik' dan 'keseimbangan ionik'. Dia menawarkan untuk menukar batu saya dengan persediaan lumut 'penenang saraf' selama setahun."
+
+Mata Aiko berbinar dengan perhitungan dingin. Pak Burhan adalah satu-satunya pemasok *Marimo* berkualitas kompetisi di seluruh prefektur. Dan dia menginginkan batu aneh milik pria ini? Rencana mulai terbentuk di benak Aiko, sebuah rencana yang melibatkan sedikit manipulasi, banyak teh pahit, dan kemungkinan besar, mendekati pria Batu Berdengung ini.
+
+"Menarik," kata Aiko, senyum tipis tersungging di bibirnya untuk pertama kalinya. "Mungkin batu Anda memang istimewa. Mungkin Anda hanya perlu... *membimbing* energinya. Kebetulan, saya mengenal seseorang di dewan kota. Departemen yang sangat... spesifik. Mungkin mereka bisa membantu Anda mendapatkan pengakuan resmi untuk harta karun Anda ini." Dia tahu persis departemen mana yang harus dituju – departemen yang terkenal paling birokratis dan absurd di seluruh Gunma.
+
+## Birokrasi Batu dan Ujian Konyol
+
+Departemen yang dimaksud Aiko adalah Departemen Geologi Sonik dan Feng Shui Emosional Kota (DGSAFEK), sebuah lembaga yang keberadaannya merupakan bukti hidup kemampuan birokrasi untuk menciptakan kebutuhan yang tidak pernah ada sebelumnya. Kantor DGSAFEK terletak di ruang bawah tanah balai kota, di antara gudang arsip pajak properti tahun 1970-an dan ruang istirahat petugas kebersihan yang berbau samar pemutih dan keputusasaan. Kepala departemennya adalah Tuan Tanaka, seorang pria dengan kumis lebat yang tampaknya menyerap semua cahaya di ruangan dan kecenderungan untuk berbicara dalam bentuk formulir tiga rangkap.
+
+"Ah, Tuan Wakamatsu," kata Tuan Tanaka, menyesuaikan kacamatanya yang tebal. "Nona Suzuki telah memberi tahu kami tentang... *artefak mineral resonan* Anda. Sangat menarik. Sangat... berpotensi mengganggu keseimbangan Feng Shui emosional trotoar di depan gedung apartemen Anda. Kami memerlukan penilaian menyeluruh."
+
+Penilaian menyeluruh, ternyata, melibatkan serangkaian tes yang tampaknya dirancang oleh komite yang terdiri dari fisikawan kuantum yang bosan, penyair haiku yang frustrasi, dan insinyur sipil yang terlalu banyak minum sake. Pertama, Kenjiro harus menyeimbangkan Batu Itu di puncak menara Jenga yang goyah sementara Tuan Tanaka mensimulasikan gempa bumi skala kecil dengan memukul-mukul meja menggunakan palu karet. Batu itu berdengung lebih keras tetapi, secara ajaib, tetap di tempatnya.
+
+Tes kedua adalah komposisi haiku. "Tangkap keheningan batin batu," instruksi Tuan Tanaka. "Lima-tujuh-lima suku kata. Harus mencerminkan ketidakberwujudan suaranya." Ini terbukti sulit, karena Batu Itu jelas-jelas *tidak* hening. Setelah beberapa kali mencoba ("Batu abu-abu / Dengungan aneh di tangan / Waktunya makan siang?"), Kenjiro akhirnya menghasilkan sesuatu yang diterima dengan enggan oleh Tuan Tanaka:
+
+*Getar di telapak*
+*Apakah ini Zen sejati?*
+*Atau hanya getar?*
+
+Tes terakhir adalah yang paling aneh: mendapatkan Sertifikat Non-Interferensi dari Asosiasi Jangkrik Peduli (AJP). Rupanya, ada kekhawatiran bahwa dengungan Batu Itu dapat mengganggu pola kawin jangkrik lokal. Kenjiro harus membawa Batu Itu ke pertemuan AJP di taman terdekat, di mana seorang wanita tua yang sangat serius bernama Nyonya Sato menggunakan garpu tala dan stetoskop untuk "mendengarkan keluhan jangkrik" di hadapan Batu Itu. Setelah lima belas menit yang menegangkan, di mana satu-satunya suara adalah dengungan Batu Itu dan dengungan samar dari alat bantu dengar Nyonya Sato, sertifikat itu diberikan. Jangkrik-jangkrik itu tampaknya tidak peduli.
+
+Selama proses yang melelahkan ini, Aiko tetap berada di sisi Kenjiro, menawarkan dorongan semangat yang terdengar agak hampa dan sesekali "secara tidak sengaja" menumpahkan teh ke formulir yang salah untuk memperlambat proses, memberinya lebih banyak waktu untuk mendekati Pak Burhan. Sementara itu, Pak Burhan, pria Indonesia bertubuh kecil dengan senyum lebar dan mata yang terus bergerak, mulai muncul di tempat-tempat tak terduga. Ia terlihat mengintip dari balik pot bonsai di kantor DGSAFEK, menyamar (dengan buruk) sebagai tukang ledeng di luar apartemen Kenjiro, dan bahkan mencoba menukar Batu Itu dengan kerikil taman biasa saat Kenjiro lengah di pertemuan AJP. Usahanya selalu gagal, tetapi kegigihannya mengkhawatirkan.
+
+"Dia sangat menginginkan batu ini," kata Kenjiro kepada Aiko suatu sore, sambil menempelkan plester pada jari yang tergores saat mengukir *daiza* baru. "Dia bilang ini 'kunci frekuensi' untuk 'penstabil suasana hati geomagnetik'-nya. Kedengarannya agak... tidak Zen."
+
+"Kedengarannya seperti omong kosong," gumam Aiko, lebih pada dirinya sendiri. Tapi dia tahu dia harus mendapatkan *Marimo* itu sebelum Burhan melakukan sesuatu yang lebih drastis, atau sebelum batu aneh ini melakukan sesuatu yang lebih aneh lagi.
+
+## Yodel Kucing dan Kaus Kaki yang Berpindah Tempat
+
+Sesuatu yang lebih aneh memang mulai terjadi. Dengungan Batu Itu tidak lagi hanya menjadi getaran halus; ia mulai memanifestasikan efek yang lebih nyata, meskipun sangat tidak koheren, pada lingkungan sekitarnya. Awalnya kecil-kecil. Merpati di taman di seberang jalan mulai mengalami serangan kebutaan warna sementara, menabrak patung perunggu walikota dengan frekuensi yang mengkhawatirkan. Kemudian, kucing-kucing di lingkungan itu – biasanya makhluk yang pendiam dan bermartabat – secara spontan mulai melakukan yodel singkat dan melengking pada jam-jam ganjil.
+
+Di apartemen Kenjiro sendiri, fenomena itu menjadi lebih pribadi dan membingungkan. Setiap pagi, ia menemukan laci kaus kakinya telah diatur ulang secara spontan berdasarkan warna, tekstur, dan "potensi kenyamanan pergelangan kaki" (sebuah kategori yang bahkan tidak ia sadari ada). Koleksi sumpitnya mulai melayang beberapa milimeter di atas meja saat ia mencoba makan malam. Dan yang paling mengganggu, setiap kali ia mencoba mendengarkan ramalan cuaca di radio, penyiar tiba-tiba beralih ke pembacaan puisi Vogon yang sangat buruk (sebuah fenomena yang ia anggap sebagai gangguan sinyal atmosfer yang aneh).
+
+Kenjiro, yang kini sepenuhnya berada dalam cengkeraman narasinya sendiri tentang Batu Pencerahan, menafsirkan semua ini sebagai bukti kemajuan spiritualnya. Kebutaan warna merpati? Jelas sebuah metafora tentang ilusi dunia material. Yodel kucing? Seruan jiwa yang merindukan kebebasan. Kaus kaki yang tertata? Manifestasi keteraturan kosmik yang mulai meresap ke dalam hidupnya. Puisi Vogon? Yah, itu sedikit membingungkan, tapi mungkin itu adalah ujian ketahanan batin. Alerginya terhadap lumut *Cladophora* juga semakin parah setiap kali ia menghabiskan waktu lama di dekat Batu Itu *dan* akuariumnya yang gagal, tetapi ia mengabaikannya sebagai "pemurnian fisik" yang menyertai pencerahan.
+
+Aiko, di sisi lain, semakin panik. Dia tidak peduli tentang keteraturan kosmik; dia peduli tentang Kejuaraan Tidur Siang Sinkronisasi Nasional yang semakin dekat dan fakta bahwa batu sialan itu tampaknya mengubah lingkungan mereka menjadi episode serial komedi situasi surealis. Kucing yodel mungkin lucu pada awalnya, tapi ketika kucing pemilik apartemennya mulai mencoba menyanyikan opera Wagner pada pukul tiga pagi, kesabarannya menipis. Dia harus mendapatkan *Marimo* itu dari Burhan, sekarang.
+
+Master Ishikawa, ketika dikonsultasikan lagi (kali ini Kenjiro membawakannya sekotak *senbei* udang sebagai tindakan pencegahan), hanya menawarkan nasihat yang lebih membingungkan. "Ah, batu yang bernyanyi," katanya sambil mengunyah kerupuk dengan keras. "Seperti katak di musim semi. Atau ketel yang lupa dimatikan. Sungai mengalir, bahkan ketika ikan lupa di mana ia memarkir sepedanya. Jangan khawatirkan kaus kakimu, anak muda. Mode itu fana."
+
+Sementara itu, Tuan Tanaka dari DGSAFEK, setelah menerima semua sertifikat dan hasil tes yang absurd, akhirnya memberikan izin sementara kepada Kenjiro untuk memamerkan Batu Itu. Dengan satu syarat: Batu Itu harus dipamerkan kepada publik untuk "penilaian dampak sosial dan harmonisasi komunal" pada acara besar berikutnya – Festival Bon Odori tahunan kota. Ini adalah kesempatan sempurna bagi Kenjiro untuk berbagi "kebijaksanaan" Batu Itu dengan dunia. Bagi Aiko, ini adalah tenggat waktu terakhir untuk merebut *Marimo* dari Burhan. Dan bagi Pak Burhan, ini adalah kesempatan emas untuk akhirnya mendapatkan batu resonan yang sangat ia dambakan. Panggung telah disiapkan untuk malam yang pasti akan menjadi... menarik. Atau mungkin hanya sangat, sangat aneh.
+
+## Ikebana Massal di Festival Lentera
+
+Festival Bon Odori dimulai seperti biasa: lautan yukata berwarna-warni, aroma manis takoyaki dan gula kapas panggang, dentuman drum taiko yang ritmis, dan ratusan orang menari dalam lingkaran yang agak tidak sinkron di sekitar panggung yagura pusat. Kenjiro, dengan izin DGSAFEK yang baru dicetak terselip rapi di sabuk obinya, mendirikan stan kecil di pinggir area festival. Batu Itu diletakkan dengan bangga di atas *daiza* mahoni terbaiknya, diterangi oleh lentera kertas kecil. Dengungan Batu Itu tampak lebih kuat malam ini, berdenyut seirama dengan musik festival yang ceria.
+
+Aiko mengamati dari kejauhan, matanya memindai kerumunan mencari Pak Burhan. Dia melihatnya di dekat stan permainan lempar cincin, menyamar (sekali lagi, dengan buruk) sebagai penjual topeng kitsune, matanya terpaku pada stan Kenjiro. Di tangannya, Aiko melihat sebuah remot kontrol kecil dengan antena yang mencurigakan.
+
+Saat musik mencapai puncaknya dan tarian menjadi lebih energik, Pak Burhan mengangkat remot kontrolnya. Sebuah patung tanuki seukuran anjing kecil, yang tadinya berdiri diam di dekat stan Kenjiro, tiba-tiba hidup. Matanya bersinar merah, dan ia mulai bergerak kikuk ke arah Batu Itu, sebuah jaring kecil terulur dari salah satu cakarnya.
+
+Kenjiro, terlalu sibuk menjelaskan "filosofi getaran" Batu Itu kepada seorang wanita tua yang lebih tertarik pada apakah batu itu bisa digunakan untuk mengganjal pintu dapurnya, tidak menyadari bahaya yang mendekat. Tetapi Batu Itu menyadarinya. Atau setidaknya, ia bereaksi terhadap frekuensi aneh yang dipancarkan oleh remot kontrol Pak Burhan dan energi hiruk pikuk festival.
+
+Dengungannya meningkat menjadi suara siulan bernada tinggi. Kemudian, sesuatu yang sangat aneh terjadi. Itu tidak dimulai dengan ledakan atau kilatan cahaya. Itu dimulai dengan seorang pria paruh baya yang sedang menari dengan penuh semangat tiba-tiba berhenti, mengambil tusuk sate yakitori bekas dari tempat sampah terdekat, dan dengan hati-hati menancapkannya ke dalam segumpal permen kapas yang jatuh. Kemudian, seorang wanita muda di sebelahnya melakukan hal yang sama dengan lampion kertas dan sedotan minuman. Dalam beberapa detik, seluruh kerumunan penari Bon Odori – ratusan orang – berhenti menari dan secara kompulsif mulai membuat rangkaian bunga *ikebana* darurat menggunakan apa pun yang bisa mereka temukan: tusuk sate, lampion, kipas kertas, bahkan beberapa ikan mas mainan yang dimenangkan dari permainan *kingyo sukui*. Mereka melakukannya dengan konsentrasi serius, menciptakan instalasi seni dadakan yang surealis di tengah alun-alun festival. Kucing-kucing berhenti yodel, digantikan oleh keheningan yang dipenuhi suara tusuk sate yang ditancapkan ke dalam makanan ringan.
+
+Dalam kekacauan yang tenang dan artistik ini, Aiko melihat kesempatannya. Dia bergegas menuju Pak Burhan, yang terlalu terpana oleh kegagalan rencana tanuki-nya (patung itu sekarang sedang digunakan sebagai vas bunga darurat) untuk melarikan diri.
+
+"Burhan!" seru Aiko. "Apa yang sebenarnya terjadi? Apa yang kamu lakukan dengan batu itu?"
+
+Pak Burhan tergagap, remot kontrolnya jatuh dari tangannya. "Saya... saya hanya mencoba mengambilnya! Batu itu... frekuensinya tidak stabil malam ini! Alat saya..."
+
+"Alat apa? Penstabil suasana hati geomagnetik?" Aiko mendengus. "Berhenti bicara omong kosong. Aku butuh *Marimo* itu!"
+
+Pak Burhan menatapnya, kepanikan di matanya digantikan oleh pemahaman yang tiba-tiba. "Tunggu... *Marimo*? Anda tahu tentang efek penyerapan *Cladophora*?"
+
+Aiko mengerutkan kening. "*Cladophora*? Itu nama ilmiah *Marimo*? Aku hanya butuh untuk properti estetika kompetisi tidur siangku!"
+
+"Estetika?" Pak Burhan tertawa getir. "Nona Suzuki, *Marimo* itu bukan sekadar hiasan! Spesies *Cladophora* tertentu, seperti *Marimo* berkualitas tinggi yang saya miliki, secara alami menyerap jenis radiasi frekuensi rendah yang dipancarkan batu itu! 'Penstabil suasana hati' saya sebenarnya adalah wadah penahanan! Batu itu bukan artefak Zen, itu... yah, sejujurnya saya curiga itu semacam pemberat navigasi yang tidak sengaja dijatuhkan oleh turis antar galaksi yang ceroboh. Sedikit mengganggu medan kuantum lokal, menyebabkan... yah, *ini*," ia menunjuk ke arah massa yang sedang ber-*ikebana*.
+
+Aiko menatap kerumunan, lalu ke Batu Itu yang masih bersiul pelan di stan Kenjiro, lalu kembali ke Pak Burhan. Tidur siang sinkronisasi tiba-tiba tampak sangat tidak penting.
+
+## Lumut Penyelamat dan Origami Dodekahedron
+
+Insiden *ikebana* massal di festival secara resmi dijelaskan sebagai "efek samping tak terduga dari sistem pencahayaan LED eksperimental yang dikombinasikan dengan histeria massa ringan akibat konsumsi gula berlebih". Penjelasan yang cukup masuk akal dalam konteks kota yang memiliki Departemen Geologi Sonik dan Feng Shui Emosional.
+
+Kenjiro, berdiri di tengah-tengah karya seni dadakan yang aneh itu, merasa campur aduk. Di satu sisi, Batu Itu jelas memiliki kekuatan luar biasa. Di sisi lain, kekuatan itu tampaknya lebih cenderung mengarah pada penataan bunga yang kompulsif daripada pencerahan nirwana. Kekecewaan mulai merayap masuk, menggantikan obsesinya. Ketika Pak Burhan, didampingi oleh Aiko yang tampak lelah namun bertekad, mendekatinya dan menjelaskan (dengan versi yang sedikit disederhanakan tentang turis antar galaksi dan frekuensi kuantum) sifat asli Batu Itu, Kenjiro hanya mengangguk pelan.
+
+"Jadi... bukan Zen?" tanyanya, lebih pada dirinya sendiri.
+
+"Lebih seperti... sampah luar angkasa yang sedikit radioaktif," kata Aiko datar.
+
+Anehnya, Kenjiro merasa lega. Beban untuk mencapai pencerahan melalui sebuah batu yang berdengung telah terangkat. Ia menyerahkan Batu Itu kepada Pak Burhan tanpa banyak protes. Sebagai imbalannya, Pak Burhan, dengan rasa terima kasih yang meluap-luap karena akhirnya mendapatkan "komponen kunci"-nya, memberikan sekantong penuh lumut *Marimo* bulat sempurna kepada Aiko.
+
+Aiko membawa lumut itu bukan ke arena kompetisi tidur siang, melainkan ke toko kecil Pak Burhan. Bersama-sama, mereka menempatkan Batu Itu dan lumut *Marimo* ke dalam "Penstabil Suasana Hati Geomagnetik" – sebuah perangkat yang tampak seperti persilangan antara sangkar burung tembaga dan pemanggang roti tua. Dengungan Batu Itu segera mereda menjadi bisikan yang nyaris tak terdengar. Siulan bernada tinggi berhenti.
+
+Kemudian, sebuah kesadaran menghantam Kenjiro saat ia melihat Aiko menangani lumut *Marimo*. *Cladophora*. Alerginya. Ruam yang muncul setiap kali ia berada di dekat Batu Itu *dan* akuarium *Cladophora*-nya yang gagal. Itu bukan pemurnian fisik. Itu adalah reaksi! Jika saja ia membiarkan lumut itu tumbuh subur, atau hanya memegang Batu Itu sambil berdiri di dekat akuariumnya, efek Batu Itu padanya mungkin akan ternetralisir. Obsesinya, keyakinannya pada kekuatan Zen batu itu, mungkin tidak akan pernah berkembang sejauh ini. Kunci untuk mengendalikan batu itu, atau setidaknya efeknya pada dirinya, telah ada di apartemennya selama ini, tersembunyi di balik kegagalan proyek sampingannya. Ironi itu begitu tebal hingga hampir bisa diukir menjadi *daiza*.
+
+Beberapa minggu kemudian, Aiko memutuskan bahwa tidur siang sinkronisasi, meskipun tenang, agak membosankan. Dia malah membuka sebuah toko kecil yang menjual "Seni Lumut yang Sedikit Menenangkan", menggunakan sisa *Marimo* dari Pak Burhan dan beberapa batu sungai biasa (yang dijamin tidak berdengung atau menyebabkan yodel pada kucing) untuk menciptakan terarium minimalis yang secara mengejutkan populer.
+
+Kenjiro meninggalkan dunia *suiseki* sama cepatnya seperti ia memasukinya. Ia menemukan pelarian baru dalam kerumitan presisi origami, khususnya melipat bentuk-bentuk geometris kompleks. Ia menjadi sangat ahli dalam membuat dodekahedron kertas, mengklaim bahwa dua belas sisi itu mewakili dua belas langkah menuju penerimaan absurditas kehidupan (atau mungkin hanya karena terlihat keren).
+
+Pak Burhan terus menjalankan bisnis impor-ekspornya yang aneh, sesekali menyetel "Penstabil Suasana Hati"-nya ketika Batu Itu tampak sedikit gelisah (yang biasanya bertepatan dengan munculnya laporan tentang penduduk kota yang mengalami serangan kedipan mata sinkronisasi singkat).
+
+Master Ishikawa ditemukan tertidur lelap di dekat tempat Kenjiro biasa memajang Batu Itu di kuil, bergumam tentang kehilangan pemberat kertas favoritnya.
+
+Kehidupan di pinggiran Prefektur Gunma kembali normal, atau setidaknya versi normal yang sekarang mencakup kemungkinan kecil wabah *ikebana* spontan dan kesadaran samar bahwa tidak semua batu diciptakan sama, terutama jika mereka mungkin telah melakukan perjalanan sedikit lebih jauh dari sekadar hilir sungai. Dan terkadang, solusi untuk masalah kosmik kecil mungkin hanya melibatkan jenis lumut yang tepat dan kesediaan untuk menerima bahwa alam semesta jauh lebih aneh, dan jauh lebih konyol, daripada yang bisa dijelaskan oleh *spreadsheet* mana pun.
+
+---
+**Illustration:** "A chaotic scene at a Japanese Bon Odori festival at night. Hundreds of people in colorful yukatas are completely ignoring the dance and instead are intensely focused on creating impromptu ikebana flower arrangements using discarded items like takoyaki skewers, paper lanterns, plastic fans, and toy goldfish. In the foreground, a small, nervous Indonesian man (Pak Burhan) stares in shock at a remote control in his hand, while a small tanuki statue nearby has flowers stuck onto it. A cynical-looking woman in a yukata (Aiko) confronts him. In the background, a man in a yukata (Kenjiro) stands beside a small glowing, humming green-grey stone on a wooden stand, looking utterly bewildered. The style should be vibrant, slightly surreal, and comedic."

@@ -1,0 +1,107 @@
+# Pergulatan Dadu Di Lantai Tujuh Belas
+
+Griya Geometris Goyah bukanlah jenis bangunan yang Anda temukan di brosur properti mengkilap. Brosurnya mungkin ada, tapi kemungkinan besar dicetak miring di atas kertas yang agak lembap dan menggunakan font yang membuat mata Anda ingin mengajukan surat pengunduran diri. Bangunan itu sendiri, terletak di sudut kota yang tampaknya dilupakan oleh para perencana tata ruang dan dewa keberuntungan, memiliki kecenderungan yang mengkhawatirkan untuk condong sedikit ke barat daya saat angin bertiup dari arah yang salah, atau bahkan dari arah yang benar sekalipun. Manajemennya, sebuah entitas yang lebih sering berkomunikasi melalui memo samar yang ditempel dengan selotip kedaluwarsa di pintu lift yang sering macet, dikenal karena kebijakannya yang tampaknya dihasilkan oleh generator kata acak yang sedang mabuk.
+
+Di antara penghuni yang menghuni labirin koridor yang membingungkan dan unit-unit yang tampaknya menentang hukum fisika dasar, hiduplah beberapa jiwa yang patut dicatat. Ada Pak Probo di unit 7B, seorang pensiunan pegawai arsip pemerintah tingkat rendah yang menghabiskan masa tuanya mengembangkan teori konspirasi yang rumit tentang pola pertumbuhan jamur di dinding kamar mandi dan hubungannya dengan fluktuasi harga lobak di pasar internasional. Di seberangnya, di unit 7A, tinggal Ibu Laila, seorang praktisi Feng Shui amatir yang gigih, yang keyakinannya pada aliran energi Chi begitu kuat sehingga ia pernah mencoba mengatur ulang posisi tempat sampah umum di lobi menggunakan kompas dan pendulum kristal, yang mengakibatkan perselisihan sengit selama tiga hari dengan petugas kebersihan.
+
+Lalu ada Jatmiko, mahasiswa fisika kuantum abadi di lantai 12, yang jarang terlihat tanpa kalkulator kuantum genggamnya yang berdengung samar. Ia mendekati kehidupan sehari-hari—mulai dari memilih sereal sarapan hingga memutuskan apakah akan naik tangga atau menunggu lift yang temperamental—sebagai serangkaian persamaan probabilitas kompleks yang melibatkan variabel tak terbatas dan konstanta yang meragukan. Di lantai teratas, Nyonya Rosalinda, seorang wanita paruh baya dengan tatapan mata yang bisa mengawetkan seekor ngengat di udara, mengabdikan hidupnya untuk mengoleksi dan mengkatalog sampel debu langka dari seluruh penjuru apartemen, masing-masing diberi label dengan asal-usul dan komposisi spektral yang dicatat dengan cermat dalam buku besar bersampul kulit imitasi.
+
+Dan tentu saja, ada Kuncoro, petugas keamanan yang bertugas di lobi. Seorang pria bertubuh gempal dengan seragam yang selalu tampak sedikit terlalu ketat di bagian bahu, Kuncoro menyimpan ambisi rahasia untuk menjadi konduktor orkestra simfoni. Ia sering terlihat mengarahkan lalu lintas penghuni yang keluar masuk lift dengan gerakan tangan yang dramatis, sambil mendengarkan rekaman Konserto Biola Brahms melalui earphone yang tersembunyi di balik kerah bajunya.
+
+Kehidupan di Griya Geometris Goyah biasanya mengalir dalam ritme kekacauan yang dapat diprediksi—lift macet pada hari Senin, kebocoran pipa misterius pada hari Rabu, dan debat sengit tentang siapa yang bertanggung jawab atas bau aneh di lorong lantai 5 pada hari Jumat. Namun, suatu Selasa pagi yang luar biasa lembap, sebuah memo baru muncul di pintu lift, ditulis tangan dengan spidol ungu di bagian belakang tagihan listrik yang sudah lewat jatuh tempo.
+
+Memo itu, dalam gaya manajemen yang khas—campuran antara birokrasi yang tidak perlu dan ketidakjelasan total—mengumumkan dimulainya "Turnamen Tahunan Penentuan Nasib Ular-Tangga Griya Geometris Goyah".
+
+## Peraturan Permainan Yang Mungkin Tidak Sepenuhnya Dipikirkan
+
+Pengumuman itu menimbulkan kehebohan yang setara dengan penemuan koloni baru semut api di dapur bersama lantai 3. Telepon interkom berdengung tanpa henti. Grup WhatsApp penghuni meledak dengan spekulasi, tuduhan, dan emoji bingung.
+
+"Ini pasti akal-akalan manajemen!" geram Pak Probo kepada siapa saja yang mau mendengarkan (yang biasanya adalah gagang pintu apartemennya). "Mereka ingin menyingkirkan kita! Ular-tangga ini hanyalah kedok untuk menaikkan biaya layanan secara sewenang-wenang atau, lebih buruk lagi, mengevaluasi kelayakan kita sebagai penyewa berdasarkan lemparan dadu!" Ia mulai menyusun grafik kompleks yang menghubungkan nomor unit dengan frekuensi keluhan kebisingan dan potensi bias dalam desain papan permainan.
+
+Ibu Laila, di sisi lain, melihatnya sebagai tantangan kosmik. "Ini semua tentang aliran energi, Jeng," katanya kepada Nyonya Rosalinda melalui interkom, sementara Nyonya Rosalinda sibuk mencoba menangkap partikel debu unik yang melayang di dekat ventilasi udara. "Posisi melempar dadu sangat krusial. Arah Utara-Timur Laut membawa energi kemakmuran, tapi hanya jika dilakukan sambil berdiri dengan satu kaki dan memikirkan warna hijau limau."
+
+Jatmiko segera mengeluarkan kalkulator kuantumnya. "Menurut perhitungan awal saya," gumamnya pada dirinya sendiri, "probabilitas mendarat di kotak 'Tangga Menuju Bonus Diskon Laundry' adalah 0.037% lebih tinggi jika dadu dilempar dengan sudut 42.8 derajat relatif terhadap medan magnet lokal, dengan asumsi dadu tersebut tidak memiliki cacat produksi inheren dan tidak dipengaruhi oleh pikiran kolektif penghuni lain yang mungkin secara tidak sadar memancarkan gelombang keinginan negatif." Kalkulatornya berdengung setuju, atau mungkin hanya butuh diisi daya.
+
+Nyonya Rosalinda lebih khawatir tentang dampak logistik. "Semua pergerakan ini... orang-orang berlarian di koridor... akan mengganggu lapisan debu sedimen yang berharga. Saya baru saja menemukan spesimen Debu Koridor Zaman Renovasi 2008 yang sangat menjanjikan di dekat unit 9C."
+
+Aturan permainan, seperti yang dijelaskan dalam lampiran memo (dicetak di atas serbet kertas bekas dengan noda saus misterius), memang absurd. Papan permainannya adalah seluruh bangunan Griya Geometris Goyah itu sendiri. Setiap unit apartemen, setiap bagian koridor, ruang utilitas, bahkan sudut-sudut tergelap di basement, mewakili sebuah kotak di papan permainan raksasa ini. Pionnya? Para penghuni itu sendiri.
+
+Melempar dadu tidak dilakukan dengan dadu biasa. Metode pelemparan ditentukan secara acak sebelum setiap giliran oleh Kuncoro, sang wasit dadakan, yang akan menarik instruksi dari topi petugas keamanannya yang agak penyok. Instruksi bisa berupa "Jatuhkan buah kesemek matang dari balkon lantai 5 ke target lingkaran kapur di halaman" atau "Tebak jumlah kancing yang hilang dari seragam Kuncoro minggu ini" atau "Nyanyikan lagu pop tahun 90-an dengan gaya opera sambil menyeimbangkan sendok di hidung". Hasilnya menentukan berapa "kotak" (yaitu, berapa langkah menyusuri koridor atau naik/turun lantai) pion-penghuni harus bergerak.
+
+"Tangga" dalam permainan ini adalah momen keberuntungan langka di Griya Geometris Goyah: menemukan lift yang benar-benar berfungsi dan bergerak ke arah yang benar, menerima paket kiriman tanpa kerusakan, atau berhasil memasak air tanpa membuat sekring listrik seluruh lantai putus. "Ular", sebaliknya, adalah malapetaka sehari-hari yang diperbesar: terjebak dalam lift selama satu jam dengan tetangga yang terlalu banyak bicara, menemukan kebocoran baru di langit-langit kamar mandi, atau secara tidak sengaja memicu alarm kebakaran saat mencoba memanggang roti. Ada juga kotak-kotak spesial dengan instruksi aneh: "Tukar gosip terbaru dengan kucing liar di tempat sampah belakang", "Bantu Ibu Laila menata ulang pot kaktusnya di lobi (risiko tertusuk duri: tinggi)", "Dengarkan teori konspirasi terbaru Pak Probo selama 15 menit tanpa menyela".
+
+Hadiah bagi pemenang juga sama anehnya: hak eksklusif menggunakan satu-satunya mesin cuci yang berfungsi di lantai 10 selama sebulan penuh, voucher diskon 5% untuk layanan pengendalian hama (yang ironisnya sering dibutuhkan setelah acara seperti ini), atau—hadiah utama yang paling didambakan—sebuah plakat bertuliskan "Penghuni Paling Beruntung (Secara Statistik) Griya Geometris Goyah Tahun Ini" yang bisa dipajang dengan bangga di pintu unit. Bagi yang kalah telak, hukumannya bisa berupa kewajiban membersihkan filter AC sentral atau dilarang menggunakan microwave selama dua minggu.
+
+## Dimulainya Kekacauan Berdadu
+
+Turnamen dimulai pada hari Sabtu pagi. Suasana di Griya Geometris Goyah terasa seperti campuran antara pesta blok yang canggung dan eksperimen sosial yang salah arah. Kuncoro, dengan topi wasitnya yang kini dihiasi bulu ayam palsu, berdiri di lobi yang penuh sesak, mencoba menjaga ketertiban sambil sesekali mengarahkan gerakan imajiner mengikuti irama musik klasik di kepalanya.
+
+Giliran pertama jatuh pada Pak Probo. Kuncoro menarik secarik kertas dari topinya. "Instruksi pelemparan: Hitung jumlah retakan di ubin lobi sebelah kiri pintu masuk utama!"
+
+Pak Probo, dengan semangat seorang detektif yang memecahkan kasus abad ini, segera berlutut, mengeluarkan kaca pembesar dari sakunya, dan mulai menghitung dengan saksama, sesekali bergumam tentang pola retakan yang mencurigakan dan kemungkinan adanya pesan tersembunyi dari "mereka". Setelah lima menit yang menegangkan, ia mengumumkan hasilnya: "Tiga puluh tujuh! Dan salah satunya jelas membentuk huruf 'Z'!"
+
+Kuncoro mengangguk tanpa ekspresi. "Tiga puluh tujuh. Anda bergerak maju tiga puluh tujuh langkah."
+
+Pak Probo, dengan peta denah apartemen hasil fotokopi di tangan, mulai menghitung rutenya. Tiga puluh tujuh langkah membawanya menyusuri koridor lantai dasar, melewati ruang surat (kotak 5), belok di dekat tangga darurat (kotak 12), naik satu lantai (kotak 20), dan berakhir tepat di depan pintu unit Ibu Laila (kotak 37), yang kebetulan merupakan kotak "Ular: Terjebak dalam Diskusi Feng Shui Selama 10 Menit". Pak Probo mengerang. Ibu Laila, yang kebetulan sedang menyiram tanaman lidah mertuanya di dekat pintu, tersenyum penuh kemenangan.
+
+Permainan berlanjut dengan serangkaian peristiwa yang semakin absurd. Jatmiko, setelah berhasil menebak berat gabungan tiga buah donat basi dari kantin terdekat (metode lemparan dadu gilirannya), melaju kencang melewati beberapa kotak, hanya untuk mendarat di "Tangga: Menemukan Kaus Kaki yang Hilang di Mesin Cuci Umum Lantai 8". Ia melesat naik beberapa "level", merasa puas karena probabilitasnya terbukti akurat, meskipun ia tidak ingat pernah kehilangan kaus kaki.
+
+Nyonya Rosalinda mendapat giliran dengan instruksi "Sebutkan tiga jenis jamur yang tumbuh di sudut lembap basement". Dengan pengetahuannya yang ensiklopedis tentang mikroorganisme apartemen, ia menyebutkan *Aspergillus Niger*, *Penicillium Roqueforti* (yang ia curigai berasal dari keju yang dilupakan seseorang di lemari es umum), dan "spesies tak dikenal berwarna jingga neon yang tampak berpendar dalam gelap". Jawaban ini memberinya enam langkah, yang dengan hati-hati ia ambil sambil membawa jaring penangkap debu kecilnya, berharap menemukan spesimen baru di sepanjang jalan.
+
+Konflik mulai muncul. Pot kaktus besar milik Ibu Laila di lobi, yang menurut Pak Probo sengaja diletakkan untuk menghalangi jalur strategis menuju "Tangga Lift Cepat", menjadi titik pertikaian utama. Pak Probo menuduh Ibu Laila menggunakan "energi negatif kaktus" untuk menyabotase permainannya. Ibu Laila balas menuduh Pak Probo diam-diam menyirami kaktusnya dengan air garam. Pertengkaran mereka, penuh dengan terminologi Feng Shui yang meragukan dan teori konspirasi yang tidak berdasar, menjadi tontonan tersendiri bagi penghuni lain, mengalihkan perhatian dari esensi permainan itu sendiri. Ini adalah pengalih perhatian yang sempurna, sebuah opera sabun mini di tengah kekacauan ular-tangga raksasa.
+
+Sementara itu, Jatmiko semakin asyik dengan kalkulator kuantumnya. Angka-angka probabilitas yang muncul semakin aneh. Ia mulai mencatat korelasi yang tampaknya tidak mungkin antara lemparan dadu, nomor unit apartemen, dan frekuensi suara dengungan misterius yang berasal dari ruang mesin di atap. "Ada pola," gumamnya, matanya terpaku pada layar kecil yang berkedip. "Ada sesuatu yang tidak acak dalam sistem ini. Entropinya... terlalu teratur."
+
+## Penemuan Di Gudang Arsip
+
+Kuncoro, di tengah tugasnya sebagai wasit, menyadari bahwa earphone kanannya mulai mengeluarkan suara kresek-kresek yang mengganggu simfoni Mahler di telinganya. Mengingat ia menyimpan sepasang earphone cadangan di suatu tempat di gudang arsip manajemen yang jarang terjamah di basement, ia memutuskan untuk mengambil istirahat sejenak dari tugas wasitnya (yang toh tidak ada yang benar-benar memperhatikan).
+
+Gudang arsip itu adalah tempat di mana dokumen-dokumen terlupakan pergi untuk mati perlahan di bawah lapisan debu tebal (Nyonya Rosalinda akan senang di sini). Rak-rak logam berkarat penuh dengan map-map kusam bertuliskan label seperti "Keluhan Kebisingan 1998-2002", "Perbaikan Pipa (Gagal)", dan "Memo Internal - Sangat Rahasia (Jangan Dibaca)". Saat mencari kotak bertuliskan "Barang Sitaan Petugas Keamanan (Mayoritas Earphone Rusak)", tangannya menyenggol sebuah tabung karton tebal yang terguling dari rak paling atas.
+
+Tabung itu terbuka saat jatuh, mengeluarkan gulungan kertas kalkir besar yang sudah menguning. Karena penasaran, Kuncoro membukanya. Itu adalah cetak biru asli Griya Geometris Goyah. Tapi ada sesuatu yang aneh. Di samping gambar-gambar teknis struktur bangunan, terdapat anotasi-anotasi tulisan tangan yang rumit, panah-panah yang menghubungkan berbagai ruangan, dan angka-angka yang tampak seperti skor. Di sudut bawah, sebuah catatan kecil tertulis dengan tinta yang hampir pudar:
+
+*"Proyek GGG: Papan Permainan Ultima. Taruhan: Kontrak Konstruksi vs. Koleksi Perangko Antik Almarhum Paman Mildred. Aturan Terlampir (lihat Lampiran 7b: Protokol Reset Keberuntungan Tahunan). Arsitek: Barn... (nama belakang tidak terbaca, tercoret-coret)... Penjudi & Visioner."*
+
+Di bawahnya, terlampir beberapa lembar kertas yang merinci sistem "Ular" dan "Tangga" yang sangat mirip dengan aturan turnamen saat ini, menyebutnya sebagai "Mekanisme Penyeimbangan Karma Bangunan". Tujuannya, tampaknya, bukan untuk hiburan penghuni, tetapi sebagai ritual tahunan yang dirancang oleh arsitek eksentrik (dan jelas seorang penjudi) untuk "mereset" keberuntungan atau nasib buruk yang terkumpul di gedung itu selama setahun. Permainan ini, secara harfiah, adalah cara bangunan itu sendiri berjudi dengan nasibnya.
+
+Kuncoro menatap cetak biru itu, lalu ke langit-langit basement yang berdebu. Tiba-tiba, semua keanehan Griya Geometris Goyah—kemiringan strukturnya, lift yang temperamental, kebocoran yang berpindah-pindah—terasa seperti bagian dari desain yang disengaja, fitur dari papan permainan raksasa yang hidup. Turnamen ini bukan sekadar acara iseng manajemen; itu adalah bagian integral dari fungsi (atau disfungsi) bangunan itu sendiri. Informasi ini mengubah segalanya. Kekacauan di lantai atas bukan lagi sekadar permainan konyol antar tetangga; itu adalah ritual kosmik skala apartemen.
+
+## Klimaks Kuantum dan Kebenaran Kaktus
+
+Kuncoro kembali ke lobi, cetak biru tersembunyi di balik seragamnya, tepat saat permainan mencapai puncaknya. Hanya tersisa tiga pemain utama: Pak Probo, Ibu Laila, dan Jatmiko. Mereka semua berada di koridor lantai 15, hanya beberapa langkah dari "Kotak Finis" yang ambigu (ditandai dengan X besar dari selotip hitam di depan pintu unit kosong 15F, yang menurut rumor pernah dihuni oleh pemain trombon jazz yang menghilang secara misterius).
+
+Pak Probo dan Ibu Laila masih terlibat dalam perdebatan sengit tentang pot kaktus, yang entah bagaimana telah berpindah tempat lagi dan kini menghalangi akses ke tangga darurat. "Saya melihat Anda memindahkannya tadi malam!" tuduh Pak Probo. "Anda menggunakan energi negatif tanaman itu untuk menciptakan medan gaya penghalang!"
+"Omong kosong!" balas Ibu Laila. "Justru Anda yang mencoba meracuni aura positifnya dengan getaran paranoid Anda! Kaktus ini adalah penjaga energi baik lobi!"
+
+Sementara mereka berdebat, Jatmiko berdiri diam, menatap kalkulator kuantumnya dengan intensitas yang mengkhawatirkan. Kalkulator itu berdengung lebih keras dari biasanya, layarnya menampilkan serangkaian simbol dan persamaan yang berputar cepat.
+
+"Ini dia," bisik Jatmiko. "Saya menemukannya. Pola dalam kekacauan. Cetak biru yang ditemukan Kuncoro... itu mengkonfirmasi hipotesis saya. Bangunan ini bukan sekadar struktur pasif. Ini adalah sistem probabilistik yang kompleks, dan permainan ini adalah mekanisme kalibrasinya."
+
+Kuncoro menyerahkan cetak biru itu kepada Jatmiko. Mata Jatmiko melebar saat ia melihat anotasi arsitek. "Ya Tuhan... arsiteknya... dia mencoba membangun mesin keberuntungan! Dan kalkulator ini..." Ia menunjuk perangkat di tangannya. "Ini bukan sekadar kalkulator. Ini adalah warisan dari proyek penelitian ayah saya yang bekerja di departemen yang sama dengan Pak Probo dulu, mencoba memodelkan sistem kompleks. Saya pikir ini hanya prototipe... tapi sepertinya ini bisa... berinteraksi dengan matriks probabilitas bangunan ini."
+
+Giliran Jatmiko untuk melempar dadu. Instruksi dari topi Kuncoro: "Prediksi cuaca besok dengan tingkat akurasi minimal 80%."
+
+Jatmiko tidak ragu. "Besok akan cerah, dengan kemungkinan 12.7% hujan lokal singkat antara pukul 14:03 dan 14:17, disebabkan oleh anomali tekanan rendah mikro yang dipicu oleh pelepasan energi kolektif dari turnamen ini. Dan... ada probabilitas 98.2% bahwa kalkulator ini akan mencapai batas operasionalnya jika saya mencoba memanipulasi hasil lemparan berikutnya."
+
+Kuncoro, yang tidak tahu apa-apa tentang cuaca tapi terkesan dengan keyakinan Jatmiko, mengumumkan, "Angka... katakanlah... lima!"
+
+Jatmiko bergerak lima langkah. Ia mendarat tepat di depan Kotak Finis. Namun, sebelum ia bisa dinyatakan sebagai pemenang, kalkulator kuantum di tangannya mulai bergetar hebat. Layarnya berkedip menampilkan pesan: "PERINGATAN: PARADOKS PROBABILITAS TERDETEKSI. MEMULAI PROSEDUR PENYEIMBANGAN DARURAT."
+
+Tiba-tiba, semua lampu di Griya Geometris Goyah berkedip-kedip liar, lift mengeluarkan suara erangan yang menyakitkan, dan dari suatu tempat di basement terdengar bunyi *gedebuk* keras, diikuti oleh suara air mengalir deras. Sistem kelistrikan apartemen padam total, menjerumuskan koridor ke dalam kegelapan pekat, hanya diterangi oleh cahaya redup dari layar kalkulator Jatmiko yang sekarat dan pendaran samar dari stiker bintang-bintang Nyonya Rosalinda di langit-langit unitnya.
+
+## Epilog Dalam Kegelapan (dan Sedikit Bau Amis)
+
+Ketika lampu darurat akhirnya menyala beberapa menit kemudian, memancarkan cahaya oranye yang menakutkan, pemandangan di koridor lantai 15 telah berubah. Jatmiko berdiri terpaku, kalkulator kuantumnya kini hanya seonggok plastik mati. Pak Probo dan Ibu Laila berhenti berdebat, terlalu kaget oleh pemadaman mendadak.
+
+Tidak ada pemenang yang jelas. Permainan itu berakhir bukan dengan kemenangan, tetapi dengan gangguan sistemik total. Kotak Finis tetap kosong dan tidak tercapai.
+
+Keesokan paginya, kehidupan di Griya Geometris Goyah perlahan kembali normal—atau setidaknya, ke tingkat kekacauan normal yang baru. Listrik kembali menyala, meskipun sekarang semua televisi hanya bisa menangkap siaran saluran belanja berbahasa Esperanto. Lift mulai berfungsi lagi, tetapi kini memainkan musik akordeon tanpa henti. Dan bau amis misterius (ternyata pipa akuarium raksasa yang dilupakan di basement pecah) merembes ke seluruh gedung.
+
+Cetak biru asli menghilang secara misterius dari tangan Jatmiko saat pemadaman listrik, kemungkinan besar diambil kembali oleh "tangan tak terlihat" bangunan itu sendiri, atau mungkin hanya terselip di bawah tumpukan brosur pizza basi. Kalkulator kuantum Jatmiko tidak pernah berfungsi lagi, menjadi artefak bisu dari malam yang aneh itu.
+
+Pak Probo dan Ibu Laila mencapai gencatan senjata sementara mengenai kaktus, terutama setelah kaktus itu sendiri menghilang dari lobi, diduga dicuri oleh sindikat merpati pencinta sukulen. Nyonya Rosalinda gembira menemukan lapisan debu baru yang menarik pasca-pemadaman, yang ia beri nama "Debu Paradoks Probabilitas". Kuncoro kembali ke posnya, kini mencoba mengarahkan simfoni dari suara tetesan air dan dengungan kulkas yang tidak sinkron.
+
+Tidak ada yang pernah secara resmi membahas Turnamen Ular-Tangga lagi. Manajemen tidak pernah mengeluarkan memo lanjutan. Seolah-olah peristiwa itu hanyalah mimpi demam kolektif. Namun, para penghuni Griya Geometris Goyah sekarang berjalan di koridor dengan kesadaran baru yang samar, perasaan bahwa mereka bukan hanya tinggal di sebuah bangunan, tetapi juga menjadi bagian dari permainan kosmik yang jauh lebih besar, lebih aneh, dan jauh lebih tidak dapat diprediksi daripada yang pernah mereka bayangkan. Dan terkadang, saat angin bertiup kencang dan bangunan itu condong sedikit ke barat daya, mereka bersumpah bisa mendengar suara samar dadu raksasa yang dilempar di suatu tempat di antara dimensi.
+
+---
+**Illustration:** "In a wonky, slightly tilted apartment building hallway (Griya Geometris Goyah), a young man (Jatmiko) stares intensely at a smoking, dead quantum calculator. Nearby, an old paranoid man (Pak Probo) and a middle-aged woman obsessed with Feng Shui (Ibu Laila) glare at an empty spot where a large cactus used to be. The emergency lights cast an eerie orange glow. The scene is chaotic yet strangely mundane. Style: Absurdist cartoon, reminiscent of illustrations in humorous science fiction novels, detailed background showing architectural oddities."

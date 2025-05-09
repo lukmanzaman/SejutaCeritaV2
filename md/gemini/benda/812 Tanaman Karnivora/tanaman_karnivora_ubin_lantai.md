@@ -1,0 +1,70 @@
+# Konspirasi Keramik Berduri
+
+## Obsesi Geometris dan Akuisisi Berduri
+
+Barnaby Flutterwing memiliki hubungan yang rumit dengan permukaan horizontal tempatnya berpijak. Bukan karena takut ketinggian atau fobia aneh terhadap gravitasi, melainkan karena obsesinya yang nyaris patologis terhadap pola ubin lantai. Baginya, dunia adalah kanvas geometris raksasa yang sayangnya sering kali dirusak oleh pilihan desain interior yang serampangan dan, lebih buruk lagi, ubin yang retak atau longgar. Rumah sewanya saat ini, sebuah apartemen di lantai tiga sebuah bangunan yang arsitekturnya tampak seperti hasil kompromi antara gaya Art Deco dan keputusasaan, memiliki lantai dapur dengan pola kotak-kotak hitam putih yang nyaris sempurna. *Nyaris*. Satu ubin putih di dekat lemari es sedikit terangkat di sudutnya, sebuah cacat minor yang menusuk jiwa perfeksionis Barnaby setiap kali matanya melirik ke arah sana.
+
+Di tengah penderitaan estetisnya inilah Barnaby memutuskan untuk menambah koleksi tanamannya. Bukan karena dorongan botani murni – minatnya pada flora lebih bersifat teoritis dan sering kali terdistraksi oleh katalog ubin terbaru – tetapi karena ia menemukan sebuah pot keramik kecil di toko barang bekas yang warnanya hijau lumut dengan aksen bintik-bintik cokelat. Warna dan teksturnya, menurut analisis Barnaby yang mendalam selama tujuh belas menit di lorong toko yang remang-remang, akan sangat serasi dengan ubin di kamar mandinya (yang polanya, syukurlah, masih utuh). Satu-satunya masalah adalah pot itu sudah berisi sesuatu: spesimen Venus Flytrap yang tampak lesu namun memiliki aura… lapar. Varietasnya, menurut label yang ditulis tangan dengan buruk, adalah *Dionaea muscipula 'Mandibula Grotesqua'*. Barnaby, yang pengetahuannya tentang tanaman karnivora terbatas pada kartun masa kecil dan peringatan samar dari ibunya tentang tidak memasukkan jari ke dalam stoples acar, memutuskan untuk membawanya pulang. Ia menamakannya Cecil.
+
+Agnes Periwinkle, tetangga sebelah Barnaby yang memiliki keyakinan kuat bahwa semua bentuk kehidupan yang tidak bisa diajak mengobrol tentang cuaca kemungkinan besar sedang merencanakan sesuatu yang jahat, langsung curiga. Dari balik tirai renda berwarna krem pucat miliknya, ia mengamati Barnaby membawa masuk pot hijau berbintik itu dengan tatapan mata seorang ahli teori konspirasi yang baru saja menemukan bukti pendaratan alien di kebun belakangnya. "Tanaman bergigi," gumamnya pada kucingnya yang gemuk dan apatis, Tuan Fluffernutter. "Tidak ada yang baik datang dari tanaman bergigi." Tuan Fluffernutter hanya mendengkur, lebih tertarik pada prospek makan malam daripada ancaman botani lintas dinding.
+
+## Getaran Ganjil dan Teori Kuantum Keramik
+
+Awalnya, Cecil berperilaku seperti Venus Flytrap pada umumnya. Ia menangkap lalat sesekali dengan kecepatan yang mengagumkan, dan sebagian besar waktunya dihabiskan untuk… yah, menjadi tanaman. Namun, Barnaby mulai memperhatikan keanehan. Saat ia menyiram Cecil, salah satu 'mulut' tanaman itu terkadang 'mengatup' sedikit terlalu dekat dengan ujung jarinya, seolah-olah sedang mempertimbangkan apakah jari manusia termasuk dalam menu dietnya. Yang lebih aneh, Cecil tampak bereaksi terhadap ubin lantai. Ketika Barnaby berjalan melintasi dapur, terutama di dekat ubin putih yang longgar itu, Cecil di ambang jendela akan bergetar sedikit, daun-daunnya seperti meremang.
+
+"Mungkin hanya angin," kata Barnaby pada dirinya sendiri, sambil mencoba mengabaikan fakta bahwa jendela tertutup rapat dan tidak ada angin sama sekali. Fokusnya tetap terpaku pada ubin sialan itu. Ia sudah mencoba menekannya kembali ke tempatnya, tetapi ubin itu keras kepala, menolak untuk rata dengan tetangganya. Ini merusak simetri. Ini mengganggu harmoni visual. Ini, dalam kosakata pribadi Barnaby, adalah sebuah Kejahatan Estetika Tingkat Pertama.
+
+Suatu sore, Profesor Quentin Quibble datang berkunjung. Profesor Quibble adalah mantan mentor Barnaby dari Departemen Botani Universitas Puddleton – sebuah institusi yang lebih dikenal karena kafetaria dengan standar kebersihan yang meragukan dan insiden ledakan pupuk kompos tahun 1998 yang secara misterius mengubah warna semua tupai di kampus menjadi ungu selama seminggu. Profesor Quibble adalah seorang pria dengan kacamata tebal, rambut acak-acakan yang menentang gravitasi, dan kecenderungan untuk menerapkan prinsip-prinsip fisika kuantum pada masalah-masalah hortikultura yang paling sepele sekalipun.
+
+"Ah, Barnaby, anakku!" seru Profesor Quibble, matanya langsung tertuju pada Cecil. "Spesimen *Mandibula Grotesqua* yang menarik! Pernahkah kau mempertimbangkan efek resonansi Schrödinger pada penyerapan nutrisinya?"
+
+Barnaby, yang lebih ingin mendiskusikan tragedi ubin longgarnya, mencoba mengalihkan pembicaraan. Tapi Profesor Quibble sudah terlanjur bersemangat. Ia mengamati Cecil, lalu mengamati pola ubin lantai dapur.
+
+"Menarik," gumamnya, mengetuk-ngetuk dagunya. "Pola kotak-kotak ini… dan tanaman karnivora… ada kemungkinan terjadi keterikatan kuantum antara matriks silikat dalam glasir ubin dan struktur selulosa fotosintetik tanaman. Terutama jika ada ketidaksempurnaan dalam kisi kristal ubin…" Ia menunjuk ke arah ubin yang longgar. "Seperti itu!"
+
+Menurut teori Profesor Quibble yang semakin rumit dan semakin tidak mungkin, getaran sub-atomik dari ubin yang tidak stabil itu menciptakan 'fluktuasi vakum nutrisi' di sekitar Cecil, membuatnya mengalami semacam 'kelaparan spasial' yang memanifestasikan dirinya sebagai perilaku agresif dan getaran simpatik. "Pada dasarnya," simpulnya dengan bangga, "tanamanmu tidak hanya lapar lalat, Barnaby, tapi juga lapar akan stabilitas geometris fundamental alam semesta yang direpresentasikan oleh lantai dapurmu!"
+
+Barnaby hanya bisa mengangguk pelan, bertanya-tanya apakah Profesor Quibble pernah mempertimbangkan untuk mengurangi asupan kopinya. Sementara itu, Agnes Periwinkle, yang telinganya tampaknya mampu menembus dinding bata, mendengar kata 'agresif' dan 'lapar'. Ia segera menyusun surat keluhan resmi kepada Asosiasi Penyewa Kondominium Ketenangan Semu, merinci 'ancaman flora predator yang diperparah oleh kondisi lantai yang tidak aman'. Formulir keluhan yang dikirimkan sebagai tanggapan setebal novel perang dan damai, dan harus diisi rangkap tiga dengan tinta biru permanen.
+
+## Benda Hilang dan Pesan Merambat
+
+Keadaan menjadi semakin aneh. Benda-benda kecil mulai menghilang dari sekitar apartemen Barnaby, terutama dari area dekat Cecil. Sebuah pensil gambar favoritnya. Sendok teh perak warisan bibinya yang bahkan tidak pernah ia gunakan. Kunci cadangan untuk kotak surat. Barnaby awalnya menyalahkan kebiasaannya yang pelupa dan kekacauan kreatifnya. "Pasti terselip di suatu tempat," gumamnya, sambil mengobrak-abrik tumpukan buku tentang sejarah ubin mosaik Romawi.
+
+Cecil, di sisi lain, tampak semakin 'berisi'. Mulut-mulutnya lebih sering tertutup rapat, dan tanaman itu mengeluarkan dengungan rendah yang aneh saat tidak ada orang yang melihat (atau setidaknya, saat Barnaby tidak melihat). Getaran sebagai respons terhadap langkah kaki di dekat ubin longgar semakin kentara.
+
+Puncaknya terjadi pada suatu Selasa pagi yang muram. Didorong oleh kombinasi frustrasi estetika dan keinginan putus asa untuk membuktikan bahwa setidaknya *satu* hal dalam hidupnya bisa diperbaiki, Barnaby memutuskan untuk menghadapi ubin longgar itu sekali dan untuk selamanya. Ia mengambil pisau dempul tua dan dengan hati-hati mulai mencoba mencongkel ubin itu dari tempatnya, berniat untuk membersihkan bagian bawahnya dan merekatkannya kembali dengan benar.
+
+Ubin itu terangkat dengan bunyi 'plop' yang memuaskan. Tapi apa yang ada di bawahnya membuat Barnaby terdiam. Ada rongga kecil yang dangkal, tersembunyi di bawah ubin. Dan di dalam rongga itu terdapat… koleksi barang-barang kecil yang hilang: pensilnya, sendok teh perak, kunci kotak surat. Dan, yang paling membingungkan, ada secarik kertas kecil yang tampak sobek dari buku catatan, dengan tulisan tangan yang miring dan seperti tanaman merambat. Bunyinya:
+
+*BERIKAN AKU UBIN ITU. MOTIFNYA COCOK DENGAN BINTIK-BINTIKKU. JIKA TIDAK, AKU AKAN MENGUNGKAPKAN KEPADA NONA PERIWINKLE SIAPA YANG SEBENARNYA MENGHABISKAN PUDING KARAMEL TERAKHIR DARI KULKAS BERSAMA SEMALAM.*
+
+Barnaby menelan ludah. Puding karamel itu memang misteri. Ia menoleh perlahan ke arah Cecil di ambang jendela. Salah satu mulut tanaman itu tampak sedikit melengkung ke atas di sudut-sudutnya, sebuah ekspresi yang dalam kondisi normal tidak mungkin terjadi pada tumbuhan, tetapi saat ini terlihat sangat mirip dengan senyum licik. Dengungan rendah itu kembali terdengar, lebih keras kali ini.
+
+Narator cerita ini merasa perlu menyela sejenak untuk mempertimbangkan beberapa kemungkinan. Mungkinkah Cecil benar-benar mengembangkan kesadaran dan kemampuan menulis karena paparan energi kuantum aneh dari ubin yang rusak, seperti teori Profesor Quibble (yang secara mengejutkan mungkin ada benarnya)? Atau mungkinkah Agnes Periwinkle yang licik menyelinap masuk saat Barnaby tidur dan menanam bukti palsu untuk mengusir 'tanaman iblis' itu? Atau mungkin, dan ini yang paling masuk akal dalam konteks ketidakmasukakalan ini, Cecil hanyalah tanaman Venus Flytrap biasa yang kebetulan ditempatkan di atas tempat persembunyian rahasia seekor tikus yang sangat terorganisir dan memiliki selera humor yang aneh serta kecanduan puding karamel? Kebenaran, seperti sering kali terjadi dalam kehidupan dan lantai ubin yang tidak rata, mungkin tersembunyi di suatu tempat di antaranya, atau mungkin di tempat lain sama sekali.
+
+## Negosiasi Keramik dan Kedamaian Sementara
+
+Menghadapi ancaman pemerasan botani (atau mungkin tikus sastrawi), Barnaby Flutterwing melakukan satu-satunya hal yang bisa dipikirkan oleh seorang pria yang prioritas utamanya adalah harmoni visual: dia mencoba bernegosiasi.
+
+"Baiklah, Cecil," katanya, berbicara pada tanaman itu dengan nada serius seolah-olah sedang membahas perjanjian perdagangan internasional. "Aku mengerti kau menyukai ubin ini." Ia mengangkat ubin putih itu. "Secara estetika, aku bisa melihat daya tariknya. Polos, bersih, kontras yang bagus dengan lantai hitam."
+
+Cecil bergetar sebagai respons. Atau mungkin hanya angin sepoi-sepoi yang entah bagaimana berhasil menyelinap masuk.
+
+"Tapi," lanjut Barnaby, mengambil serbet kertas dari meja dapur dan pensilnya yang baru ditemukan. "Bagaimana jika aku menawarkanmu sesuatu yang lebih baik? Sesuatu dengan… dinamisme visual yang lebih?" Dengan cepat, ia mulai membuat sketsa pola ubin baru di serbet: desain chevron yang rumit dengan sentuhan warna hijau lumut dan cokelat berbintik, meniru warna pot Cecil sendiri. "Lihat? Ini akan melengkapi skema warnamu dengan sempurna! Jauh lebih menarik daripada kotak putih polos ini!"
+
+Terjadi keheningan yang menegangkan. Cecil tampak 'mempertimbangkan' tawaran itu. Beberapa mulutnya membuka dan menutup perlahan. Kemudian, tanaman itu mengeluarkan serangkaian desisan dan getaran berirama. Barnaby, dalam keadaan paniknya, memilih untuk menafsirkannya sebagai persetujuan.
+
+Tepat pada saat itu, Profesor Quibble muncul di pintu, membawa setumpuk grafik rumit yang konon membuktikan teorinya. "Barnaby! Aku punya bukti! Resonansi fermionik antara kloroplas dan..." Ia berhenti, melihat Barnaby yang sedang memegang serbet bergambar dan berbicara dengan sungguh-sungguh kepada Venus Flytrap. "...apa yang terjadi di sini?"
+
+"Terobosan, Profesor!" seru Barnaby, sedikit terlalu antusias. "Kami sedang melakukan negosiasi antar-spesies berbasis preferensi estetika keramik! Cecil setuju untuk mengembalikan barang-barangku dan berhenti mengancamku soal puding, sebagai ganti janji pola lantai masa depan yang lebih menarik!"
+
+Profesor Quibble tampak terpesona. "Luar biasa! Komunikasi melintasi batas kingdom! Ini lebih besar dari penemuan efek fotolistrik! Aku harus mempublikasikannya!" Ia mulai mencatat dengan panik di buku catatannya.
+
+Barnaby, merasa lega, mengambil tutup stoples selai kacang kosong dari tempat sampah daur ulang dan memasangnya di lubang tempat ubin longgar itu dulu berada. Secara estetika, itu adalah bencana total. Lingkaran merah terang di tengah lautan kotak hitam putih. Tapi anehnya, Cecil tampak tenang. Getarannya berhenti. Dengungannya lenyap. Tanaman itu bahkan tampak 'mengatupkan' salah satu mulutnya pada formulir keluhan rangkap tiga dari Asosiasi Penyewa yang tergeletak di dekatnya dan mulai 'mengunyahnya' perlahan.
+
+Agnes Periwinkle, yang mengintip lagi, melihat tutup stoples selai kacang itu dan memutuskan bahwa meskipun tanaman bergigi itu aneh, selera desain tetangganya jauh lebih mengerikan. Ia memutuskan brokoli aman untuk saat ini, tetapi mulai mengembangkan kecurigaan baru terhadap pola *herringbone*.
+
+Barnaby Flutterwing, akhirnya bebas dari tirani ubin longgar (meskipun dengan solusi yang mengerikan), duduk dan mulai merenungkan pilihan ubin untuk proyek kamar mandi berikutnya. Bunga atau kotak-kotak? Mungkin garis-garis diagonal? Dunia pilihan geometris terbentang di hadapannya, sementara di sudut ruangan, Cecil si Venus Flytrap dengan tenang mencerna birokrasi, satu lembar formulir pada satu waktu. Kedamaian, betapapun absurdnya, telah kembali ke apartemen lantai tiga itu. Untuk saat ini.
+
+---
+**Illustration:** "An anxious man (Barnaby Flutterwing) awkwardly kneeling on a black and white checkered kitchen floor, holding up a loose white tile. Before him sits a ridiculously large Venus Flytrap (Cecil) in a moss-green speckled pot on a windowsill, appearing to 'smile' menacingly. Scattered around the loose tile cavity are small lost items: a pencil, a silver teaspoon, a key. The man is holding a napkin with a hastily sketched chevron tile pattern towards the plant, as if negotiating. In the background, a dishevelled professor (Prof. Quibble) with wild hair and thick glasses excitedly takes notes in a notepad. The overall style is quirky, slightly surreal, and comedic."

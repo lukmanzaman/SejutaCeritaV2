@@ -1,0 +1,78 @@
+# Kisah Pel Lantai yang Ogah Basah dan Tumbuhan Pemakan Lalat yang Cerewet
+
+Pak Bambung adalah pria yang mencintai keteraturan melebihi cintanya pada diskon akhir tahun di toko swalayan langganannya. Tinggal di Kompleks Perumahan Kembang Sepatu Abstrak, sebuah area pemukiman di pinggiran Bandung yang terkenal dengan peraturan tata tertibnya yang ditulis dalam gaya puisi haiku dan kewajiban warganya untuk menyiram tanaman tetangga jika bulan purnama jatuh pada hari Selasa Kliwon, Pak Bambung merasa dunianya nyaris sempurna. Nyaris, karena selalu ada debu mikroskopis yang lolos dari inspeksi hariannya, atau sehelai daun kering yang berani-beraninya mendarat di terasnya yang sudah disapu tiga kali. Obsesinya pada kebersihan bukan lagi hobi, melainkan sebuah panggilan jiwa yang diresponsnya dengan koleksi alat kebersihan yang lebih lengkap daripada inventaris petugas kebersihan kota.
+
+## Babak Pertama: Kedatangan Sang Primadona Berduri
+
+Suatu hari, ketika sedang menjelajahi relung-relung terdalam internet—sebuah tempat yang biasanya ia hindari karena potensi kekacauan digitalnya—Pak Bambung menemukan sebuah situs eksotis bernama "Flora Berbisik Nusantara". Situs ini menjual tanaman-tanaman yang diklaim memiliki 'kepribadian unik' dan 'kemampuan interaksi tingkat lanjut'. Tertarik oleh deskripsi puitis dan foto-foto yang menampilkan tanaman dengan tatapan (entah bagaimana caranya) penuh makna, Pak Bambung memesan spesimen langka: *Dionaea Muscipularia Cerebralis Varietas Bandungensis*. Deskripsinya menjanjikan tanaman ini tidak hanya memangsa serangga, tetapi juga mampu memberikan "umpan balik estetika" terhadap lingkungan sekitarnya. "Ah," pikir Pak Bambung, "akhirnya ada makhluk hidup yang akan mengapresiasi kebersihan rumahku!"
+
+Paket tiba seminggu kemudian, dibungkus dalam kotak kardus yang dihiasi gambar capung sedang bermain catur. Di dalamnya, teronggok pot keramik sederhana berisi tanaman hijau dengan beberapa perangkap berbentuk rahang bergerigi di ujung daunnya. Tampak biasa saja, pikir Pak Bambung sedikit kecewa. Namun, begitu ia meletakkannya di sudut ruang tamu yang paling strategis (sudut dengan pencahayaan optimal dan aliran udara minimal untuk mencegah debu beterbangan), tanaman itu mulai berulah. Awalnya hanya getaran halus pada daunnya setiap kali Pak Bambung menyapu di dekatnya. Lama-kelamaan, getaran itu menjadi lebih intens, disertai bunyi gemerisik yang polanya terasa… menuntut?
+
+Pak Bambung, dengan kepekaannya yang terasah oleh tahun-tahun mendeteksi noda samar di permukaan mengkilap, mulai mencoba menafsirkan bahasa sang tanaman. Gemerisik cepat dan pendek sepertinya berarti "Tidak suka!". Getaran panjang bergelombang bisa jadi "Kurang bersih di sebelah sini!". Suatu sore, setelah Pak Bambung selesai mengepel lantai dengan cairan pembersih beraroma pinus kesukaannya, tanaman itu bergetar hebat seolah mengalami kejang artistik, diakhiri dengan satu perangkapnya menjepit udara dengan bunyi 'klak!' yang dramatis. Pak Bambung mengernyit. Ia mencoba berbagai merek pembersih lain—lemon, lavender, bahkan aroma eksotis 'lautan tropis setelah badai'—namun reaksi tanaman tetap sama: getaran ketidakpuasan.
+
+Setelah berminggu-minggu observasi intens dan dialog satu arah yang sebagian besar terdiri dari Pak Bambung bertanya "Apa maumu?" dan tanaman menjawab dengan gemerisik ambigu, Pak Bambung sampai pada sebuah kesimpulan yang absurd: Tanaman ini tidak menyukai alat pel standarnya. Ia menginginkan sesuatu yang spesifik. Melalui serangkaian 'tanya jawab' menggunakan metode anggukan (Pak Bambung mengangkat alat pembersih, tanaman bergetar jika 'tidak') dan gelengan (tanaman diam jika 'ya', mungkin?), Pak Bambung berhasil mempersempit keinginan sang *Dionaea*. Bukan sapu ijuk, bukan kemoceng bulu ayam, bukan lap mikrofiber. Sang tanaman, melalui serangkaian gemerisik paling kompleks yang pernah didengarnya, seolah mengeja sebuah nama merek alat pel legendaris yang sudah lama hilang dari peredaran: Pel Lantai Merk 'Kinclong Abadi'.
+
+## Babak Kedua: Perburuan Artefak Kebersihan
+
+Mencari Pel Lantai Merk 'Kinclong Abadi' ternyata lebih sulit daripada mencari jarum di tumpukan jerami yang sedang terbakar sambil mengenakan sarung tangan tinju. Merek ini populer di era 80-an, terkenal dengan gagang aluminiumnya yang kokoh dan kepala pel kapasnya yang konon bisa menyerap tumpahan kopi dari jarak satu meter. Namun, produksinya sudah berhenti puluhan tahun lalu. Pak Bambung memulai perburuannya di toko-toko kelontong tua, pasar loak, hingga gudang-gudang terlupakan di pelosok kota. Nihil.
+
+Putus asa, ia kembali ke dunia maya, kali ini menyelami forum-forum daring para kolektor barang antik rumah tangga—sebuah subkultur yang keberadaannya saja sudah cukup absurd. Di sebuah forum bernama "Nostalgia Alat Gosok & Sapu", ia menemukan secercah harapan. Seorang pengguna dengan nama alias "Raja_Kain_Pel_Bekas" mengklaim memiliki satu unit 'Kinclong Abadi' dalam kondisi "mint, nyaris tak tersentuh air sabun". Harganya? Setara dengan cicilan sepeda motor matic terbaru.
+
+Pak Bambung ragu sejenak. Haruskah ia menghabiskan uang sebanyak itu demi alat pel untuk memuaskan tanaman karnivora rewel? Tapi kemudian ia teringat getaran ketidakpuasan sang *Dionaea*, tatapan menghakimi (yang ia proyeksikan sendiri) dari daun-daun hijaunya. Demi kedamaian rumah tangga dan kebersihan paripurna, ia pun menghubungi sang Raja Kain Pel. Transaksi berlangsung alot, melibatkan pertukaran foto detail kondisi kepala pel, negosiasi ongkos kirim yang memperhitungkan berat jenis aluminium gagang, dan sumpah bahwa alat pel itu tidak pernah digunakan untuk membersihkan tumpahan cat minyak.
+
+Akhirnya, paket kedua tiba. Kali ini dibungkus lebih heboh lagi, menggunakan bubble wrap berlapis-lapis dan kotak kayu kecil yang disegel dengan lak berwarna merah marun. Di dalamnya, terbaringlah ia: Pel Lantai Merk 'Kinclong Abadi'. Gagangnya berkilau samar, kepala pel kapasnya masih putih bersih, meski sedikit berbau kapur barus. Pak Bambung membawanya dengan khidmat ke hadapan sang *Dionaea*.
+
+Tanaman itu bergeming sesaat, seolah menginspeksi. Lalu, daun-daunnya mulai berdesir lembut, sebuah melodi gemerisik yang terdengar… puas? Pak Bambung tersenyum lega. Misi berhasil. Namun, kelegaan itu hanya sesaat. Ketika ia mencoba mencelupkan kepala pel ke dalam ember berisi air sabun wangi lavender, alat pel itu tiba-tiba bergetar! Gagangnya bergidik, dan terdengar bunyi 'Skriiikkk!' pelan tapi tegas dari sambungan antara gagang dan kepala pel. Pak Bambung tertegun. Jangan-jangan… alat pel ini juga…?
+
+Ya. Pel Lantai Merk 'Kinclong Abadi' itu ternyata juga memiliki kesadaran. Dan berdasarkan getaran protes serta bunyi decitan ketidaksukaannya, ia jelas-jelas membenci dua hal: basah dan kotor. Sebuah ironi kosmik untuk sebuah alat pel.
+
+## Babak Ketiga: Mediasi Antara Flora Cerewet dan Alat Kebersihan Pemalas
+
+Kehidupan Pak Bambung kini memasuki fase baru yang lebih rumit. Ia menjadi mediator antara tanaman karnivora yang menuntut kebersihan absolut di sekitarnya dan alat pel antik yang fobia terhadap pekerjaan utamanya. Setiap pagi, ritual dimulai. Sang *Dionaea*, setelah sarapan lalat buah atau sesekali ngemil laba-laba kecil, akan mulai bergemerisik menuntut area di sekitar potnya dibersihkan dari remah-remah mangsanya atau serbuk sari yang rontok.
+
+Pak Bambung kemudian akan mendekati Pel Lantai 'Kinclong Abadi' yang bersandar malas di sudut ruangan.
+"Ayolah, Tuan Pel," bujuk Pak Bambung sambil mengelus gagang aluminiumnya. "Hanya sebentar. Area kecil saja."
+Pel itu akan merespons dengan decitan panjang yang terdengar seperti keluhan orang tua disuruh naik tangga. 'Ngggiiiiikkkk…' (Artinya kira-kira: *Ogah ah, lagi enak senderan.*)
+"Tapi Nona Dionaea sudah mulai rewel," Pak Bambung menunjuk ke arah tanaman yang perangkapnya mulai membuka-menutup dengan tidak sabar.
+Pel itu akan sedikit bergoyang, menghasilkan bunyi 'Skrek-skrek' pendek. (Artinya: *Bukan urusanku kalau dia berantakan.*)
+
+Dialog ini bisa berlangsung berjam-jam. Pak Bambung mencoba berbagai taktik: membujuk dengan janji akan mengeringkannya dengan handuk paling lembut, menawarkan polesan khusus untuk gagang aluminiumnya, bahkan mencoba menyogoknya dengan pembersih lantai aroma baru (yang langsung ditolak dengan getaran jijik).
+
+Sementara itu, Bu Susi, tetangga sebelah yang telinganya setajam radar kelelawar dan rasa ingin tahunya sebesar lubang hitam mini, mulai curiga. Ia sering mendengar suara-suara aneh dari rumah Pak Bambung: gemerisik konstan, decitan melengking, dan gumaman Pak Bambung yang terdengar seperti sedang bernegosiasi dengan perabotan rumah.
+"Pak Bambung itu sekarang aneh ya, Bu," bisik Bu Susi pada suaminya suatu malam. "Kemarin saya lihat dia lagi ngobrol serius sama alat pel di teras. Dielus-elus lagi gagangnya."
+Suaminya hanya mendengus. "Mungkin dia lagi latihan buat lomba pidato antar-RT, Sus. Temanya 'Pentingnya Kebersihan Alat Kebersihan'."
+
+Situasi memuncak pada suatu sore yang mendung. Seekor serangga raksasa yang belum pernah Pak Bambung lihat sebelumnya—mungkin spesies baru hasil mutasi polusi udara Bandung, sejenis Kumbang Badak Berkalung Mutiara Imitasi—terbang masuk melalui jendela yang lupa ditutup. Sang *Dionaea*, melihat mangsa sebesar itu, bereaksi dengan antusiasme predator. Perangkap terbesarnya menjepit si kumbang dengan bunyi 'KLAP!' yang memuaskan. Namun, perlawanan si kumbang cukup sengit. Cairan lengket berwarna hijau neon muncrat ke lantai, beberapa potong kaki kumbang terlempar, dan serbuk sari emas dari 'kalung mutiara' si kumbang bertebaran di area sekitar pot. Kekacauan total.
+
+Sang *Dionaea* langsung bergetar hebat, gemerisiknya kini bernada panik dan marah. Ia menuntut pembersihan segera, sekarang juga, detik ini juga, dengan menggunakan Pel Lantai 'Kinclong Abadi'. Tidak ada negosiasi.
+
+Pak Bambung menghampiri si Pel dengan gugup. "Tuan Pel, ini darurat. Ada… insiden."
+Pel 'Kinclong Abadi' hanya diam membisu, gagangnya terasa dingin dan kaku. Ia seolah berkata, "Jangan harap."
+"Tapi lihat kekacauan ini!" Pak Bambung menunjuk genangan hijau neon dan serpihan emas. "Nona Dionaea bisa stres!"
+Pel itu berdecit pendek, 'Tsik!' (Artinya: *Masa bodoh.*)
+
+Pak Bambung hampir putus asa. Tanaman rewel di satu sisi, alat pel mogok kerja di sisi lain. Rumahnya yang dulu merupakan kuil kebersihan kini terancam menjadi zona bencana biologis mini. Tiba-tiba, matanya tertuju pada sebuah kotak di rak pajangan: koleksi tutup botol limun antik miliknya. Ia ingat pernah membaca di forum kolektor alat kebersihan bahwa beberapa model 'Kinclong Abadi' generasi awal memiliki ketertarikan aneh pada benda-benda kecil berkilau, sisa dari fungsi sampingannya yang gagal sebagai pendeteksi logam mulia. Sebuah ide gila terlintas.
+
+## Babak Keempat: Harmoni Aneh di Kembang Sepatu Abstrak
+
+Dengan hati-hati, Pak Bambung mengambil tutup botol limun paling mengkilap dari koleksinya, sebuah edisi terbatas dari tahun 1978 dengan gambar pesawat jet supersonik. Ia mendekati Pel 'Kinclong Abadi'.
+"Tuan Pel," katanya dengan suara sepelan mungkin, "lihat apa yang saya punya." Ia mengacungkan tutup botol itu.
+
+Terjadi keheningan sesaat. Lalu, gagang aluminium Pel 'Kinclong Abadi' sedikit bergetar. Bukan getaran protes, tapi getaran… tertarik? Kepala pelnya sedikit miring, seolah mengamati tutup botol itu. Terdengar bunyi 'klik' kecil dari mekanisme internalnya.
+
+Pak Bambung mengerti. "Bagaimana kalau… Anda bersihkan sedikit saja area itu," ia menunjuk lantai yang kotor, "dan tutup botol ini jadi milik Anda? Saya akan poles sampai kinclong seperti baru."
+
+Pel itu diam lagi, seolah menimbang tawaran. Sang *Dionaea* masih bergemerisik tidak sabar. Akhirnya, Pel 'Kinclong Abadi' mengeluarkan bunyi 'Ngik-ngok' pelan, yang kali ini terdengar seperti persetujuan enggan.
+
+Maka, dimulailah proses pembersihan paling aneh dalam sejarah Kompleks Kembang Sepatu Abstrak. Pak Bambung dengan hati-hati membasahi ujung kepala pel (hanya ujungnya, sesuai kesepakatan) dengan air sabun lavender. Pel 'Kinclong Abadi', sambil sesekali berdecit mengeluh, mulai membersihkan area sekitar pot dengan gerakan kaku dan lambat. Sang *Dionaea* mengawasi dengan seksama, sesekali mengeluarkan gemerisik koreksi jika ada bagian yang terlewat. Setelah selesai, Pak Bambung segera mengeringkan kepala pel dengan handuk terlembutnya dan menyerahkan tutup botol limun berkilau itu. Pel 'Kinclong Abadi' menerimanya dengan getaran puas, dan entah bagaimana caranya, tutup botol itu kini menempel erat di dekat sambungan gagangnya, bagaikan lencana kehormatan.
+
+Sejak hari itu, sebuah gencatan senjata yang rapuh terjalin di rumah Pak Bambung. Pel 'Kinclong Abadi' setuju untuk melakukan tugas pembersihan minimal di sekitar area *Dionaea*, tetapi hanya jika diberi imbalan benda berkilau (koleksi tutup botol Pak Bambung menyusut drastis) dan hanya menggunakan air sabun lavender pada suhu suam-suam kuku. Sang *Dionaea* belajar untuk sedikit lebih toleran terhadap remah-remah kecil, meski masih sering melayangkan protes gemerisik jika standar kebersihannya dilanggar terlalu jauh.
+
+Pak Bambung sendiri menemukan dirinya berubah. Obsesinya pada kebersihan absolut perlahan terkikis, digantikan oleh semacam penerimaan terhadap kekacauan terkendali. Rumahnya mungkin tidak lagi steril seperti ruang operasi, tapi kini memiliki dinamika yang unik. Ia belajar menafsirkan decitan alat pel dan gemerisik tanaman seperti seorang diplomat ulung menavigasi hubungan internasional yang rumit. Ia bahkan mulai menemukan humor dalam situasi tersebut, terkekeh sendiri saat harus menengahi perdebatan tentang apakah noda getah serangga lebih menjijikkan daripada bau air sabun pinus.
+
+Bu Susi tetap menganggap Pak Bambung semakin aneh, terutama setelah ia melihat Pak Bambung menempelkan kancing baju berkilauan ke gagang alat pelnya sambil berbisik, "Kerja bagus hari ini, Tuan Pel." Namun, karena tidak ada peraturan kompleks yang secara eksplisit melarang berkomunikasi intens dengan alat kebersihan atau memberikan penghargaan pada flora karnivora, Bu Susi hanya bisa menggelengkan kepala dan kembali fokus memastikan warna genteng rumahnya sesuai dengan palet warna yang disetujui rapat RT (yaitu, gradasi warna terakota senja).
+
+Di sudut ruang tamu Pak Bambung, *Dionaea Muscipularia Cerebralis Varietas Bandungensis* mencerna lalat terakhirnya dengan puas, sementara Pel Lantai Merk 'Kinclong Abadi' bersandar dengan angkuh, tutup botol limun berkilauan di gagangnya. Sebuah harmoni yang aneh, namun entah bagaimana, terasa pas di Kompleks Perumahan Kembang Sepatu Abstrak. Pak Bambung tersenyum tipis. Mungkin sedikit kekacauan tidak seburuk itu, asalkan alat pel Anda bahagia dan tanaman Anda tidak terlalu cerewet.
+
+---
+**Illustration:** "An interior scene in a slightly cluttered but otherwise tidy living room. In the foreground, a middle-aged Indonesian man (Pak Bambung) is awkwardly mediating between a large, potted carnivorous plant (*Dionaea*) with several traps, one visibly messy from capturing a large, fantastical beetle (Kumbang Badak Berkalung Mutiara Imitasi), and an antique-looking mop ('Kinclong Abadi') leaning sulkily against a wall. The mop has a shiny vintage bottle cap stuck near its handle. Pak Bambung is holding out another shiny bottle cap towards the mop with a pleading expression. The plant looks demanding, rustling its leaves. The overall atmosphere is absurdly domestic and tense."

@@ -1,0 +1,94 @@
+# Opera Sabotase Rasa Popcorn
+
+Republik Garam Manis, sebuah negara yang namanya terdengar seperti menu pencuci mulut eksperimental yang gagal, memiliki birokrasi yang berfungsi dengan presisi sebuah jam kukuk yang tersedak bulu burung unta. Efisien dalam menciptakan ketidakefisienan, rumit dalam menyederhanakan kerumitan, dan di atas segalanya, sangat, sangat serius dalam menangani hal-hal yang paling tidak penting. Dan saat ini, hal yang paling tidak penting namun dianggap paling krusial adalah jagung.
+
+Bukan sembarang jagung, tentu saja. Di Republik Garam Manis, jagung bukan sekadar tanaman pangan. Ia adalah simbol, ia adalah ambisi, ia adalah sumber perselisihan antar-kementerian yang skalanya bisa menyaingi perang saudara skala kecil, hanya saja senjatanya adalah memo internal, formulir tiga rangkap berwarna pastel menyakitkan mata, dan rapat berkepanjangan yang didominasi aroma kopi basi dan keputusasaan.
+
+Episentrum badai jagung ini adalah dua kementerian yang bertetangga secara fisik di Gedung Pusat Administrasi Megah (yang sebenarnya tidak megah, hanya besar dan berwarna krem kusam), namun bermusuhan secara ideologis dalam segala hal menyangkut biji-bijian berwarna kuning (atau kadang-kadang ungu, tapi nanti kita bahas itu).
+
+## Para Ksatria Tongkol Jagung
+
+Di sudut pertama, kita punya Kementerian Pertanian, Pangan, dan Perkakas Dapur (Kementanpakadapur). Namanya saja sudah menyiratkan cakupan tugas yang membingungkan, seolah pendirinya tidak bisa memutuskan apakah fokus pada traktor, resep sup buntut, atau diskon spatula silikon. Kementerian ini dipimpin oleh Yang Terhormat (gelar wajib, meskipun seringkali ironis) Menteri Probo Pranoto Wignyosubroto III. Probo adalah seorang pria di usia senja kariernya, dengan rambut putih yang ditata rapi menutupi sebagian besar kepalanya kecuali area landasan pacu kecil di tengah. Ia memiliki keyakinan fanatik bahwa jagung adalah jawaban atas *semua* masalah dunia. Kelaparan? Jagung. Krisis energi? Bahan bakar bio-jagung (roket pribadinya yang ditenagai sari pati jagung meledak tiga kali di halaman belakang kementerian, meninggalkan kawah beraroma popcorn gosong). Konflik internasional? Kirim delegasi dengan membawa jagung rebus sebagai simbol perdamaian (sejauh ini belum berhasil). Di sakunya, alih-alih ponsel pintar atau dompet, selalu terselip sebuah tongkol jagung rebus sebagai jimat keberuntungan dan camilan darurat.
+
+Di sudut kedua, berdiri Kementerian Riset, Teknologi, dan Resep Nenek Moyang (Kemenristeknenek). Lagi-lagi, sebuah nama yang membangkitkan citra laboratorium canggih yang bersebelahan dengan dapur berasap tempat seorang nenek sedang mengulek bumbu misterius. Pemimpinnya adalah Dr. Aurora Sinar Rembulan, seorang ilmuwan muda yang brilian namun eksentrik. Kacamata tebalnya sering melorot ke ujung hidung, dan rambut hitamnya yang diikat ekor kuda tampak permanen seperti baru saja terkena ledakan statis kecil (yang mungkin memang sering terjadi di labnya). Aurora memandang jagung bukan sebagai solusi purba, melainkan kanvas kosong untuk rekayasa genetika yang revolusioner. Mimpi terbesarnya? Menciptakan jagung "PopOpera" – popcorn yang tidak hanya meletup, tapi juga menyanyikan aria-aria terkenal dari opera Italia. Ia yakin ini akan merevolusi industri hiburan dan, yang lebih penting, mengamankan Hadiah Nobel kategori "Sains Kuliner Musikal" (kategori yang hanya ada dalam imajinasinya).
+
+Persaingan mereka memperebutkan dana Proyek Jagung Nasional Unggulan (PJNU), sebuah inisiatif pemerintah dengan anggaran yang cukup untuk membeli beberapa pulau kecil atau membiayai misi ke bulan (jika saja Republik Garam Manis punya program luar angkasa selain roket jagung Menteri Probo). Siapa pun yang memenangkan PJNU akan mengendalikan masa depan jagung negara, dan secara implisit, masa depan negara itu sendiri (setidaknya menurut memo internal mereka).
+
+## Benih Perselisihan dan Biji Ungu Misterius
+
+Persaingan dimulai dengan cara-cara birokratis yang halus: saling mengkritik proposal anggaran lawan dalam rapat dewan antar-kementerian, "meminjam" staf ahli kunci dari kementerian saingan dengan janji tunjangan kinerja berupa voucer pijat refleksi, dan menyebarkan rumor halus tentang kebiasaan aneh menteri lawan (Probo dikabarkan berbicara dengan tongkol jagungnya; Aurora dituduh menggunakan tikus lab sebagai penyanyi latar untuk eksperimen PopOpera-nya).
+
+Namun, ketegangan meningkat ketika sebuah laporan dari dinas pertanian daerah terpencil di Provinsi Lembah Subur (nama yang ironis mengingat tanahnya lebih cocok untuk menanam kaktus) menyebutkan penemuan varietas jagung baru yang aneh. Petani setempat, seorang pria bernama Pak Kumis Melintang (karena kumisnya memang tumbuh secara horizontal melintasi wajahnya), melaporkan bahwa beberapa tanaman jagungnya menghasilkan tongkol dengan biji berwarna ungu pekat, hampir hitam. Yang lebih aneh, menurut laporan Pak Kumis yang ditulis tangan di atas kertas pembungkus nasi uduk, biji-biji ungu ini tampak *berpendar* samar di malam hari, terutama jika di dekatnya ada yang memainkan musik keroncong.
+
+Berita ini, yang seharusnya ditanggapi dengan skeptisisme ilmiah atau setidaknya investigasi lapangan yang layak, malah menjadi bahan bakar baru bagi persaingan Kementanpakadapur dan Kemenristeknenek.
+
+"Jelas ini bukti kekuatan alam jagung!" seru Menteri Probo dalam konferensi pers dadakan yang hanya dihadiri oleh dua wartawan magang dari koran lokal "Suara Garam Manis" dan seekor kucing belang tiga yang sedang tidur di podium. "Jagung leluhur kita memiliki kearifan tersembunyi! Pendaran ungu itu pasti semacam energi bio-alami yang bisa kita manfaatkan untuk... untuk..." Ia terdiam sejenak, mengunyah ujung tongkol jagung di sakunya. "...untuk membuat senter ramah lingkungan! Atau mungkin senjata laser bertenaga jagung!"
+
+Sementara itu, Dr. Aurora mencemooh interpretasi Probo sebagai "pemikiran pra-ilmiah yang menggelikan." Dalam rilis persnya sendiri (yang dicetak di atas kertas berwarna neon dan beraroma ozon samar), ia menyatakan, "Fenomena pendaran ini jelas merupakan mutasi genetik spontan yang menarik. Tim saya di Kemenristeknenek sudah mulai menyusun proposal untuk mengisolasi gen 'pendar ungu' dan 'respons keroncong'. Bayangkan potensinya! Popcorn yang tidak hanya bernyanyi, tapi juga menyala dalam gelap! Ini akan merevolusi pengalaman menonton bioskop!"
+
+Kedua kementerian segera mengirim tim "ekspedisi ilmiah" ke Provinsi Lembah Subur. Tim Kementanpakadapur terdiri dari beberapa ahli agronomi paruh baya yang lebih tertarik pada kualitas tanah dan sistem irigasi (yang buruk), dipimpin oleh seorang deputi menteri yang membawa buku tebal berjudul "Teori Konspirasi Jagung Kuno". Tim Kemenristeknenek, sebaliknya, lebih mirip kru film fiksi ilmiah anggaran rendah: ilmuwan muda berjas lab putih bersih (yang cepat kotor oleh debu), membawa peralatan aneh yang berkedip dan berbunyi bip, dan dipimpin oleh seorang peneliti senior yang terobsesi mengambil sampel DNA dari segala sesuatu, termasuk lalat yang hinggap di jagung ungu.
+
+Hasil ekspedisi ini, seperti yang bisa diduga, sangat kontradiktif dan hanya memperkeruh suasana. Tim Probo melaporkan bahwa jagung ungu itu "memiliki aura mistis" dan mungkin terhubung dengan "ley lines energi bumi". Tim Aurora mengklaim telah mengidentifikasi "penanda genetik unik" tetapi membutuhkan "dana penelitian lebih lanjut" (kode birokrasi untuk "kami belum menemukan apa-apa tapi beri kami lebih banyak uang"). Satu-satunya kesepakatan adalah bahwa jagung ungu itu memang ada, memang ungu, dan memang agak aneh. Pak Kumis Melintang sendiri hanya menggaruk-garuk kepalanya yang tidak gatal dan bertanya apakah pemerintah bisa membantu memperbaiki saluran irigasinya yang mampet. Permintaannya dicatat dalam formulir Z-78/B Pendaftaran Keluhan Minor Petani, yang kemudian hilang di suatu tempat antara divisi pengarsipan dan mesin fotokopi yang rusak.
+
+Jagung ungu misterius itu, untuk sementara waktu, menjadi fokus perhatian. Menteri Probo memerintahkan pembuatan prototipe "Senter Jagung Ungu Patriotik", sementara Dr. Aurora mulai mengerjakan "PopOpera Luminoso". Keduanya lupa bahwa mereka seharusnya bersaing untuk PJNU secara keseluruhan, yang melibatkan ribuan hektar jagung *biasa*. Perhatian mereka teralih pada objek berkilauan ungu yang aneh.
+
+## Rapat Kabinet Beraroma Gosong dan Intrik Tak Terduga
+
+Puncak persaingan terjadi dalam Rapat Kabinet Terbatas Evaluasi Proposal PJNU. Ruangan itu pengap, beraroma campuran debu arsip, AC yang kurang dingin, dan samar-samar bau popcorn gosong yang merembes dari ventilasi (kemungkinan besar dari lab Dr. Aurora di lantai bawah). Presiden Republik Garam Manis, seorang pria bernama Pak Sastro Lunglai yang terkenal karena kemampuannya tidur dengan mata terbuka selama presentasi panjang, duduk di kepala meja, tampak sudah setengah terlelap meskipun rapat baru dimulai.
+
+Menteri Probo memulai presentasinya dengan penuh semangat, membentangkan peta Republik Garam Manis yang ditandai dengan ratusan titik lokasi penanaman jagung potensial. "Dengan PJNU di tangan Kementanpakadapur," ia bergemuruh, sesekali menunjuk dengan tongkol jagung andalannya, "kita akan mencapai swasembada jagung dalam tiga tahun! Kita akan memberi makan bangsa, menggerakkan industri dengan bio-etanol jagung, dan bahkan, saya berani katakan, mengembangkan teknologi pertahanan berbasis jagung yang akan membuat negara lain gemetar!" Ia kemudian menampilkan slide buram berisi gambar konsep "Tank Lapis Baja Kulit Jagung" dan "Meriam Pelontar Jagung Berondong Panas".
+
+Kemudian giliran Dr. Aurora. Ia melangkah maju dengan laptop ramping dan senyum penuh percaya diri. "Dengan segala hormat kepada kolega saya yang terhormat," katanya, melirik sinis ke arah Probo, "fokus pada kuantitas saja adalah pemikiran abad ke-20. Masa depan adalah kualitas dan inovasi! Proposal Kemenristeknenek tidak hanya menjanjikan peningkatan hasil melalui rekayasa genetika presisi, tapi juga menciptakan produk jagung bernilai tambah tinggi yang akan menempatkan Republik Garam Manis di peta inovasi global!" Ia memutar video simulasi 3D yang menampilkan butiran-butiran popcorn melayang di udara sambil menyanyikan refrain lagu kebangsaan dengan suara sopran digital. Di akhir video, muncul slogan: "Jagung: Tidak Hanya Mengenyangkan, Tapi Juga Menghibur!"
+
+Para menteri lain tampak sama bingungnya. Menteri Keuangan mengernyit melihat proyeksi anggaran yang fantastis dari kedua proposal. Menteri Perdagangan Dalam Negeri dan Barang Antik Palsu, Basuki Cendol Dawet, yang diam-diam menyelipkan katalog "Jagung Antik Pra-Kolonial (Replika Kualitas Tinggi)" di bawah meja, tiba-tiba angkat bicara. "Yang Mulia Presiden, para kolega menteri," katanya dengan senyum licin. "Saya melihat potensi sinergi di sini. Bagaimana jika Kementanpakadapur memproduksi jagung ungu berpendar dalam jumlah besar, Kemenristeknenek membuatnya bisa menyanyikan lagu daerah, dan Kemendagantik mengekspornya sebagai 'Lampu Hias Organik Musikal Khas Garam Manis' ke pasar internasional?"
+
+Proposal Basuki disambut dengan keheningan canggung, hanya dipecah oleh suara dengkuran halus dari arah Presiden Lunglai.
+
+Di tengah kekacauan presentasi dan perdebatan sengit tentang apakah popcorn bernyanyi lebih penting daripada tank kulit jagung, seorang pegawai rendahan dari Kantor Statistik Nasional, bernama Bambang Kertaslipat, mencoba menyela. Bambang adalah tipe pria yang keberadaannya seringkali baru disadari ketika ia tidak sengaja menumpahkan kopi ke dokumen penting. Ia membawa setumpuk kertas grafik yang tampak rumit.
+
+"Permisi, Yang Mulia Presiden, para menteri," katanya dengan suara gemetar. "Saya... saya dari Statistik Nasional. Ada sedikit... eh... klarifikasi mengenai data awal kebutuhan jagung nasional yang menjadi dasar alokasi anggaran PJNU."
+
+Namun, sebelum Bambang bisa melanjutkan, terjadi kepanikan kecil. Salah satu prototipe "Senter Jagung Ungu Patriotik" milik Menteri Probo, yang diletakkan di atas meja sebagai properti presentasi, tiba-tiba mulai berasap dan mengeluarkan suara mendesis aneh. Semua mata tertuju pada tongkol jagung ungu yang kini berpendar semakin terang dan bergetar hebat.
+
+"Mundur semua!" teriak kepala keamanan, seorang pria berperut buncit yang tampak lebih terbiasa menangani masalah parkir ilegal daripada potensi ledakan jagung.
+
+Ruangan rapat dievakuasi dengan panik, meninggalkan Bambang Kertaslipat dan tumpukan grafiknya yang terlupakan di tengah kekacauan. Tongkol jagung ungu itu terus mendesis, lalu dengan suara *plop* yang antiklimaks, ia hanya mengeluarkan kepulan asap kecil beraroma karamel aneh dan berhenti berpendar. Alarm palsu.
+
+Namun, insiden kecil ini cukup untuk mengalihkan perhatian dari klarifikasi Bambang. Rapat ditunda tanpa batas waktu, status PJNU kembali menggantung, dan kedua menteri merasa mendapat angin segar untuk melanjutkan persaingan mereka, kini dengan argumen tambahan tentang "keamanan produk jagung inovatif".
+
+## Kebenaran di Balik Tumpukan Kertas
+
+Beberapa minggu berlalu dalam ketidakpastian. Menteri Probo menyalahkan "sabotase teknologi" atas insiden senter jagungnya, sementara Dr. Aurora mengklaim itu adalah bukti "ketidakstabilan inheren dari pendekatan non-ilmiah" terhadap jagung. Mereka kembali saling melempar memo tuduhan dan mengadakan konferensi pers yang saling bertentangan.
+
+Sementara itu, Bambang Kertaslipat, merasa bertanggung jawab karena gagal menyampaikan informasinya, memutuskan untuk bertindak. Dengan keberanian yang dikumpulkan dari tiga cangkir kopi instan dan rasa frustrasi yang memuncak, ia mendatangi kantor kedua menteri secara terpisah, berhasil menyelinap melewati sekretaris yang sibuk mengurus formulir cuti sakit.
+
+Kepada Menteri Probo, Bambang menunjukkan grafik konsumsi jagung nasional. "Pak Menteri," katanya gugup, menunjuk garis tren yang menurun tajam. "Data kami menunjukkan... konsumsi jagung per kapita sebenarnya terus menurun selama lima tahun terakhir. Orang-orang lebih suka makan mie instan dan roti gandum impor. Proyeksi kebutuhan jagung yang dijadikan dasar PJNU... sepertinya... ada kesalahan ketik di laporan awal. Kelebihan satu nol di belakang angka."
+
+Menteri Probo menatap grafik itu, lalu menatap Bambang, lalu menatap tongkol jagung di sakunya. "Kesalahan ketik? Satu nol? Jadi... kita tidak butuh jagung sebanyak itu?"
+
+"Sebenarnya, Pak," lanjut Bambang, semakin berani. "Dengan tingkat produksi saat ini saja, kita sudah surplus jagung yang cukup untuk mengisi sepuluh kolam renang ukuran Olimpiade setiap tahun. Itulah mengapa harga jagung di tingkat petani anjlok."
+
+Probo terdiam, wajahnya pucat. Visi tank kulit jagung dan swasembada pangan berderak runtuh di benaknya.
+
+Kemudian, Bambang mendatangi Dr. Aurora. Ia menunjukkan grafik yang sama, ditambah data survei preferensi konsumen. "Ibu Menteri," katanya. "Data ini menunjukkan... minat publik terhadap popcorn musikal... eh... sangat rendah. Kurang dari 0,1% responden menyatakan tertarik. Sebagian besar lebih memilih popcorn rasa karamel atau keju biasa. Dan soal jagung berpendar... tampaknya orang lebih khawatir tentang potensi efek samping radiasi daripada nilai estetikanya."
+
+Dr. Aurora melepas kacamatanya, memijat pangkal hidungnya. "Jadi... tidak ada pasar untuk PopOpera Luminoso?"
+
+"Sepertinya... belum ada, Bu. Mungkin jika dinyanyikan lagu dangdut koplo populer?" Bambang mencoba menghibur, tapi gagal.
+
+Kebenarannya sederhana dan membosankan, seperti kebanyakan kebenaran birokrasi: seluruh persaingan epik, proyek-proyek ambisius, sabotase halus, dan fokus pada jagung ungu misterius (yang ternyata hanya varietas alami langka dengan kandungan fosfor sedikit lebih tinggi, sama sekali tidak mistis atau revolusioner) didasarkan pada kesalahan ketik sepele di laporan statistik awal. Fokus pada *siapa* yang akan mengelola produksi jagung besar-besaran itu telah mengalihkan perhatian semua orang dari pertanyaan yang lebih mendasar: *apakah* produksi sebesar itu memang dibutuhkan?
+
+## Epilog: Kembalinya Kenormalan Absurd
+
+Pengungkapan Bambang Kertaslipat tidak menyebabkan revolusi atau reformasi birokrasi besar-besaran. Itu terlalu logis untuk Republik Garam Manis. Sebaliknya, berita itu disembunyikan dalam rapat komite tertutup yang menghasilkan laporan setebal 500 halaman (dengan banyak lampiran grafik berwarna) yang kesimpulannya adalah "perlu kajian lebih lanjut".
+
+PJNU diam-diam dibatalkan, diganti dengan "Program Diversifikasi Pangan Nasional Menuju Era Roti Gandum Unggul (PDPMERGU)". Anggaran dialihkan, dan fokus persaingan antar kementerian bergeser ke gandum. Menteri Probo mulai berbicara tentang potensi "traktor bertenaga adonan roti" sementara Dr. Aurora mulai meneliti kemungkinan "roti tawar yang bisa menceritakan dongeng sebelum tidur".
+
+Jagung ungu dari Provinsi Lembah Subur menjadi atraksi wisata lokal kecil-kecilan. Pak Kumis Melintang akhirnya mendapatkan perbaikan saluran irigasi (setelah formulir Z-78/B-nya secara ajaib ditemukan terselip di dalam mesin pembuat kopi kantor Menteri Perdagangan). Bambang Kertaslipat dipromosikan menjadi Kepala Sub-Bagian Verifikasi Angka Desimal, posisi yang membuatnya sangat bahagia karena ia bisa memastikan tidak ada lagi kesalahan ketik nol yang memicu krisis nasional.
+
+Menteri Perdagangan Basuki Cendol Dawet mencoba menjual surplus jagung nasional ke negara tetangga, Republik Acar Timun, dengan slogan "Jagung Garam Manis: Lebih Kuning, Lebih Banyak!". Namun, negosiasi gagal ketika perwakilan Republik Acar Timun bertanya apakah jagung itu bisa difermentasi menjadi acar.
+
+Dan Republik Garam Manis terus berjalan, sebuah mesin birokrasi absurd yang ditenagai oleh ambisi pribadi, kesalahpahaman kolektif, dan sesekali, secangkir kopi yang sangat kuat. Persaingan antar kementerian tetap ada, hanya komoditasnya yang berganti. Karena pada akhirnya, di Republik Garam Manis, bukan *apa* yang Anda perebutkan yang penting, tapi *bagaimana* Anda merebutkannya – dengan formulir yang tepat, memo yang menyindir, dan sesekali, ledakan kecil beraroma popcorn gosong.
+
+---
+**Illustration:** "In a dimly lit, dusty government archive room, a nervous, nondescript bureaucrat (Bambang Kertaslipat) timidly shows a complex statistical chart with a dramatically falling line graph to two stunned ministers. One minister (Probo, old, holding a wilting corn cob) looks pale and shocked. The other minister (Aurora, young scientist, glasses askew) stares in disbelief. In the background, shelves overflow with nonsensical files labeled 'Corn Conspiracy Theories' and 'Popcorn Musical Scores'. Absurdist cartoon style, slightly melancholic humor, muted colors except for the chart line."

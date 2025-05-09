@@ -1,0 +1,108 @@
+# Saga Umbi Ungu dari Ngawur Jaya
+
+## Awal Mula Kegemparan Kentangoid
+
+Di Kota Ngawur Jaya, sebuah pemukiman yang namanya terdengar seperti hasil lempar dadu yang kurang beruntung oleh dewan perencanaan kota, kehidupan biasanya berjalan dengan ritme yang bisa diprediksi seperti jadwal kereta api yang selalu terlambat tiga menit. Normalitas adalah komoditas yang melimpah, membosankan, namun menenangkan. Sampai, tentu saja, Profesor Almeric Lumpiang memutuskan untuk memperkenalkan varietas singkong terbarunya kepada dunia, atau setidaknya kepada Ngawur Jaya, karena dunia yang lebih luas cenderung sibuk dengan masalahnya sendiri seperti kaus kaki yang hilang di mesin cuci atau arti sebenarnya dari acara televisi realitas.
+
+Profesor Lumpiang bukanlah ilmuwan tipikal Anda. Laboratoriumnya lebih mirip dapur nenek yang baru saja dilewati angin topan kecil, penuh dengan blender yang dimodifikasi, oven microwave yang mengeluarkan bunyi aneh seperti paus terdampar, dan tumpukan umbi-umbian yang diberi label dengan tulisan tangan yang hanya bisa diuraikan oleh apoteker kuno atau ahli kriptografi yang sangat bosan. Obsesinya adalah umbi-umbian, dan dia percaya bahwa di dalam pati sederhana terkandung kunci untuk membuka potensi manusia yang tersembunyi. Atau setidaknya, kunci untuk membuat keripik yang sangat renyah.
+
+Penemuan terbarunya, yang ia beri nama bombastis Singkong Varietas 'Kilat Ungu Menggelegar' (disingkat dengan penuh optimisme sebagai KV KUM), adalah pusat dari kegemparan terbaru. Warnanya ungu pekat, begitu pekat hingga tampak menyerap cahaya di sekitarnya seperti lubang hitam mini versi karbohidrat. Profesor Lumpiang mengklaim, dengan mata berbinar dan antusiasme yang biasanya hanya diperuntukkan bagi penemuan obat awet muda atau diskon besar-besaran di toko perkakas, bahwa KV KUM bukan sekadar singkong biasa. Ini adalah *superfood* generasi berikutnya.
+
+"Ini bukan sekadar pati, Tuan-tuan dan Nyonya-nyonya!" serunya pada pertemuan warga yang diadakan secara dadakan di balai desa (yang juga berfungsi sebagai lapangan bulu tangkis dan tempat penitipan anak tidak resmi). "Ini adalah katalisator bio-kinetik! Pengoptimal matriks seluler! Di dalamnya terkandung potensi untuk... yah, untuk hal-hal yang luar biasa!" Ketika didesak untuk lebih spesifik, Profesor hanya melambaikan tangannya dengan samar dan bergumam tentang "resonansi kuantum pati" dan "penyelarasan medan energi umbi," yang membuat sebagian besar hadirin mengangguk sopan sambil diam-diam bertanya-tanya apakah makan malam sudah siap di rumah.
+
+## Munculnya Manusia Super (Versi Lokal)
+
+Orang pertama yang berani (atau cukup penasaran) untuk mencoba KV KUM secara teratur adalah Bambang Prakoso, seorang mantan atlet gulat lokal yang masa jayanya sudah berlalu seiring bertambahnya lingkar pinggang. Bambang, yang kemudian dikenal dengan julukan kurang imajinatif "Si Ubi," berharap singkong super ini bisa mengembalikan kejayaannya di atas matras gulat, atau setidaknya membantunya membuka toples selai kacang yang selalu macet itu.
+
+Hasilnya... tidak terduga. Bambang memang merasakan perubahan. Dia tidak tiba-tiba bisa mengangkat mobil atau melompati gedung (yang mungkin akan berguna), tetapi dia mengembangkan kemampuan supranatural yang sangat spesifik: dia bisa memutar tutup botol jenis apa pun dengan kekuatan dan kecepatan yang mencengangkan. Tutup botol air mineral, saus sambal, selai, bahkan tutup botol oli bekas di bengkel sebelah – semuanya menyerah pada sentuhan Bambang dalam hitungan milidetik. Selain itu, ia juga mendapati dirinya mampu melipat cucian dengan kecepatan supersonik, menghasilkan tumpukan kemeja dan celana yang rapi sempurna dalam sekejap mata, meskipun terkadang lipatannya begitu tajam hingga bisa digunakan untuk memotong kertas.
+
+"Ini luar biasa!" seru Bambang, sambil mendemonstrasikan kekuatannya dengan membuka dua lusin botol limun di warung Pak Bejo dalam waktu kurang dari lima detik. "Tapi jujur, saya tidak yakin bagaimana ini akan membantu saya mengalahkan lawan di ring gulat. Mungkin saya bisa menawarkan untuk membuka botol minumannya dengan sangat cepat?"
+
+Berita tentang "kekuatan" Bambang menyebar seperti gosip murahan di pasar pagi. Segera, warga Ngawur Jaya lainnya ikut mencoba KV KUM, didorong oleh rasa ingin tahu dan harapan samar untuk mendapatkan kekuatan super mereka sendiri (idealnya yang lebih berguna daripada membuka tutup botol). Efeknya bervariasi dan semakin aneh. Ibu Susi, guru TK, mulai cegukan berwarna pelangi yang indah namun sedikit mengganggu saat pelajaran menggambar. Pak RT Warto tiba-tiba fasih berbicara dalam bahasa Jawa Kuno secara terbalik, hanya saat ia sedang marah karena sampah tetangga. Dan beberapa remaja melaporkan fenomena Jari Kaki Berkedip, di mana jari-jari kaki mereka mulai memancarkan cahaya redup secara acak, terutama setelah makan singkong rebus.
+
+Di tengah euforia aneh ini, ada satu suara skeptis yang bergema dari gerobak gorengan di sudut jalan. Joko Susilo, yang ironisnya dijuluki "Kentang" meskipun spesialisasinya adalah bakwan dan tempe mendoan, memandang tren singkong ungu ini dengan curiga. "Superfood? Yang benar saja," gerutunya sambil membalik tahu isi di wajan berisi minyak yang warnanya mengingatkan pada senja di atas kawasan industri. "Satu-satunya 'super' dari makanan adalah kalau digoreng garing dan dicocol sambal kacang. Kalian semua sudah gila." Dialog antara Joko dan para pembelinya menjadi semacam pertunjukan komedi tersendiri, dengan Joko yang terus-menerus melontarkan komentar sarkastik tentang "ubi ajaib" sementara pelanggannya dengan antusias berbagi cerita tentang cegukan pelangi terbaru atau rekor membuka tutup botol pribadi mereka.
+
+## Ketika Birokrasi Bertemu Umbi Ungu
+
+Kegemparan di Ngawur Jaya akhirnya sampai ke telinga pihak berwenang, atau lebih tepatnya, satu bagian spesifik dari birokrasi yang memiliki nama paling membosankan namun relevan: Badan Pengawas Varietas Umbi Unggulan Nasional (BPVUUN). Lembaga ini, yang sebagian besar pegawainya menghabiskan hari-hari mereka memperdebatkan klasifikasi optimal antara ubi jalar Cilembu dan ubi jalar Gunung Kawi, atau merancang formulir baru untuk pendaftaran varietas talas, merasa terpanggil untuk bertindak.
+
+Mereka mengirim agen lapangan terbaik mereka – atau setidaknya, satu-satunya yang bersedia melakukan perjalanan ke tempat bernama Ngawur Jaya – Ibu Retno Wigati. Ibu Retno adalah perwujudan efisiensi birokrasi: rambut disanggul ketat, kacamata berbingkai tegas bertengger di hidung, dan tas kerjanya berisi lebih banyak formulir rangkap tujuh daripada yang bisa dibayangkan oleh pikiran waras. Kedatangannya di Ngawur Jaya dengan sedan dinas berwarna krem pudar yang tampak sama lelahnya dengan sistem perpajakan nasional, segera menciptakan kontras yang mencolok dengan kekacauan berwarna ungu yang sedang berlangsung.
+
+Pertemuan pertama antara Ibu Retno dan Profesor Lumpiang adalah bentrokan peradaban. Ibu Retno datang bersenjatakan Peraturan Pemerintah No. 34/2017 tentang Standarisasi Umbi-umbian Non-Konvensional dan setumpuk formulir PPU-08B (Permohonan Pengujian Umbi Potensial Unggul – Lampiran B: Analisis Warna dan Tekstur). Profesor Lumpiang menyambutnya dengan penjelasan berapi-api tentang "interferensi gelombang pati koheren" dan menawarkan secangkir teh herbal hasil eksperimennya sendiri (yang rasanya seperti kaus kaki basah dan harapan).
+
+"Profesor," kata Ibu Retno dengan nada datar setelah Profesor selesai menjelaskan teorinya selama dua puluh menit tanpa jeda, "Saya menghargai antusiasme Anda. Namun, sesuai prosedur BPVUUN pasal 12 ayat 3b, sebelum kita membahas 'resonansi kuantum', saya memerlukan Formulir Identifikasi Varietas Awal (IVA), ditandatangani oleh kepala desa dan dua saksi yang tidak memiliki hubungan kekerabatan dengan umbi tersebut."
+
+Profesor Lumpiang tampak bingung. "Tapi... tapi ini revolusi pangan! Kita bicara tentang potensi mengubah..."
+
+"Potensi," potong Ibu Retno, sambil mengetuk-ngetuk formulir dengan ujung pulpennya, "adalah kata yang sangat menarik, Profesor. Tapi di BPVUUN, kami lebih menyukai kata 'terstandarisasi'. Apakah Anda sudah mengisi Formulir Analisis Risiko Konsumsi Umbi Berwarna Non-Standar (ARKUBNS)? Ini membutuhkan tiga salinan, masing-masing dengan materai berbeda."
+
+Profesor Lumpiang hanya bisa menatap tumpukan kertas di depannya, lalu ke singkong ungu di meja laboratoriumnya yang tampak berdenyut samar (atau mungkin itu hanya efek cahaya dari lampu neon yang berkedip). Dunia sains murni yang indah baru saja bertabrakan dengan tembok birokrasi yang tebal dan berwarna krem pudar.
+
+Di tengah perdebatan sengit tentang definisi "tekstur renyah namun kenyal" untuk kolom 7c di formulir IVA, Ibu Retno mengeluarkan sebuah alat dari tasnya: termometer daging digital standar pemerintah, bersertifikat ISO 9001 dan SNI. "Kami perlu mengambil sampel suhu internal umbi mentah dan matang sesuai standar," jelasnya. Ini tampak sangat kontras dengan alat yang selalu dibawa Profesor Lumpiang: sebuah termometer digital aneh dengan layar berwarna biru neon dan probe yang ujungnya berbentuk spiral kecil. Profesor sering terlihat mengukur suhu singkong rebus dengan alatnya itu, mencatat angka-angka ganjil di buku catatannya sambil bergumam tentang "titik de-aktivasi termal spesifik". Tak seorang pun, termasuk Ibu Retno, yang menganggap penting termometer aneh itu saat itu. Itu hanyalah satu lagi keeksentrikan sang profesor.
+
+## Misteri Cahaya Ungu dan Eskalasi Kefanaan
+
+Sementara Ibu Retno dan Profesor Lumpiang terkunci dalam pertarungan epik antara sains absurd dan prosedur kaku, situasi di Ngawur Jaya mulai sedikit... tidak terkendali. Efek samping KV KUM tampaknya semakin intens dan aneh. Cegukan pelangi Ibu Susi kini cukup kuat untuk menggoyangkan daun jendela. Kemampuan bicara terbalik Pak RT Warto meluas ke bahasa Indonesia dan Inggris (meskipun aksen Jawanya tetap kental). Jari kaki para remaja kini berkedip begitu terang hingga mereka bisa membaca buku di bawah selimut tanpa lampu tambahan.
+
+Kecurigaan mulai tumbuh di antara warga. Apakah ini benar-benar *superfood*? Atau semacam kutukan karbohidrat? Rumor mulai menyebar. Beberapa orang menyalahkan pupuk kompos baru Pak Slamet di sebelah ladang Profesor Lumpiang, yang baunya memang mencurigakan. Yang lain menunjuk pada menara pemancar telepon seluler di bukit dekat desa, mengklaim radiasinya bereaksi aneh dengan pati singkong.
+
+Lalu muncullah laporan tentang "cahaya ungu misterius" yang terlihat di malam hari di sekitar ladang singkong Profesor Lumpiang. Panik pun meledak. Apakah itu bukti kekuatan super yang sebenarnya? Sisa-sisa radiasi dari eksperimen Profesor? Atau, seperti yang disarankan oleh Mbah Karto (sesepuh desa yang percaya pada segala hal mulai dari alien hingga konspirasi tukang pos), apakah itu pertanda kedatangan "Makhluk Umbi Antar Dimensi"? Teori ini mendapat daya tarik yang mengejutkan, terutama setelah seseorang mengklaim melihat bentuk samar seperti ubi raksasa melayang di atas ladang (yang kemudian ternyata adalah balon udara promosi toko ban yang kempes dan tersangkut di pohon). Cahaya ungu menjadi fokus ketakutan dan spekulasi liar, mengalihkan perhatian dari sumber masalah yang sebenarnya.
+
+Profesor Lumpiang, tentu saja, menepis semua kekhawatiran ini. "Omong kosong!" serunya. "Cahaya ungu? Mungkin hanya bias atmosferik yang disebabkan oleh ionisasi partikel pati di udara! Sempurna normal jika Anda memahami fisika kuantum umbi tingkat lanjut!" Penjelasannya yang semakin rumit dan penuh jargon ("Kita bicara tentang fluktuasi medan Higgs dalam matriks selulosa!") hanya membuat warga semakin yakin bahwa Profesor itu entah jenius gila atau benar-benar tidak tahu apa yang sedang terjadi.
+
+Bambang Si Ubi, dalam upaya putus asa untuk membuktikan kegunaan kekuatannya, mencoba membantu Neneknya membuka toples acar mentimun yang terkenal bandel. Hasilnya, tutup toples memang terbuka dalam sepersekian detik, tetapi kekuatan puntir yang luar biasa juga membuat engsel pintu lemari es Neneknya copot dan terbang melintasi dapur seperti proyektil. Neneknya tidak terkesan.
+
+Ibu Retno, di sisi lain, menghadapi dilemanya sendiri. Dia secara teknis tidak bisa mengambil sampel KV KUM untuk diuji di laboratorium pusat BPVUUN karena belum ada formulir resmi untuk "Umbi Ungu Dengan Potensi Menyebabkan Cegukan Pelangi dan/atau Kemampuan Membuka Tutup Botol Secara Tidak Wajar". Dia menghabiskan dua hari mencoba mengadaptasi formulir ARKUBNS, tetapi terjebak pada pertanyaan "Apakah varietas ini menunjukkan kecenderungan untuk mengganggu harmoni sosial atau menyebabkan kerusakan properti minor akibat kekuatan super yang tidak terduga?".
+
+Sementara itu, Joko Kentang, si penjual gorengan, mencoba memanfaatkan situasi dengan memasang spanduk baru: "GORENGAN JOKO KENTANG: Dijamin Bebas Efek Samping Ubi Ungu! Rasanya Biasa Saja, Tapi Aman!" Sayangnya, daya tarik kekuatan super (meskipun aneh) ternyata lebih kuat daripada jaminan kenormalan. Gerobaknya tetap sepi.
+
+## Perebusan Massal di Alun-Alun
+
+Situasi mencapai puncaknya pada suatu sore yang panas dan lembap. Pak Bejo, pemilik warung, mulai bersin mengeluarkan konfeti berwarna perak. Seekor kucing lokal yang tidak sengaja memakan remah singkong rebus mulai berjalan mundur. Puncaknya adalah ketika cegukan pelangi Ibu Susi menjadi begitu kuat hingga memecahkan kaca jendela perpustakaan desa. Kesabaran warga habis.
+
+Dipimpin oleh Pak RT Warto (yang berpidato dengan campuran bahasa Indonesia terbalik dan teriakan frustrasi normal), massa yang marah namun tampak agak konyol – bersenjatakan garpu taman, spatula, pengocok telur, dan beberapa membawa poster bertuliskan "Hentikan Kegilaan Ungu!" dan "Kami Mau Cegukan Normal Lagi!" – bergerak menuju laboratorium Profesor Lumpiang.
+
+Joko Kentang, melihat kerumunan, hanya bisa menggelengkan kepala. "Sudah kubilang," gumamnya pada wajan minyaknya. "Tidak ada yang baik datang dari sayuran berwarna aneh."
+
+Di dalam laboratorium, Profesor Lumpiang tampak panik, dikelilingi oleh grafik-grafik rumit dan singkong ungu yang kini tampak bersinar lebih terang. Ibu Retno berdiri kaku di dekat pintu, memegang erat tas kerjanya, terjebak antara massa yang marah di luar dan ilmuwan eksentrik di dalam. Untuk sesaat, dia mempertimbangkan untuk mengeluarkan Formulir Keluhan Warga Massal (FKWM), tapi menyadari itu mungkin tidak akan efektif melawan garpu taman. Ini adalah momen di luar prosedur. Dalam sebuah tindakan impulsif yang mengejutkan dirinya sendiri, dia mengunci pintu laboratorium.
+
+"Profesor!" seru Ibu Retno, suaranya sedikit bergetar tapi tegas. "Anda harus melakukan sesuatu! Ini sudah di luar kendali!"
+
+Tiba-tiba, mata Profesor Lumpiang membelalak. "Saya tahu! Saya tahu cara menghentikannya!" serunya, sambil meraih termometer digital anehnya. "Ini bukan kekuatan super! Ini gangguan! Medan bio-elektrik personal mereka... terganggu oleh senyawa volatil spesifik dalam KV KUM! Tapi bisa dinetralkan!"
+
+"Bagaimana?" tanya Ibu Retno, sambil melirik gugup ke pintu yang mulai digedor.
+
+"Suhu!" pekik Profesor. "Kita perlu merebus semua sisa KV KUM pada suhu yang sangat spesifik! Sekitar 78.3 derajat Celcius, tapi harus diukur dengan *ini*!" Dia mengangkat termometer spiralnya. "Hanya alat ini yang bisa mendeteksi frekuensi getaran pati abnormal yang tepat!"
+
+Saat itulah, di tengah kekacauan, sesuatu yang lain terjadi. Seseorang dari kerumunan berteriak, "Lihat! Cahaya ungu itu lagi! Di ladang!" Semua mata menoleh. Memang, di kejauhan, tampak cahaya ungu berkedip-kedip. Massa terdiam sejenak, ketakutan lama mereka muncul kembali.
+
+Namun, keheningan itu pecah oleh suara Pak Slamet, petani pemilik ladang sebelah, yang baru saja kembali dari kota. "Lho? Itu kan lampu disko bekas hajatan keponakan saya! Saya buang di situ kemarin lusa buat nakut-nakutin babi hutan!" Dia menatap kerumunan dengan bingung. "Kenapa pada lihatin lampu rusak?"
+
+Pengungkapan yang antiklimaks ini – bahwa cahaya ungu misterius itu hanyalah sampah elektronik – entah bagaimana berhasil meredakan ketegangan massa untuk sementara waktu. Mereka saling pandang, sedikit malu. Fokus kembali ke Profesor.
+
+Dengan bantuan Ibu Retno yang (untuk pertama kalinya) mengabaikan prosedur dan membantu mengorganisir, sebuah rencana darurat dibuat. Semua sisa Singkong Varietas 'Kilat Ungu Menggelegar' dikumpulkan dari rumah-rumah warga. Panci raksasa yang biasanya digunakan untuk memasak gulai saat hajatan desa dipinjam dan diletakkan di tengah alun-alun. Air dididihkan di atas api unggun darurat.
+
+Adegan berikutnya adalah salah satu yang paling absurd dalam sejarah Ngawur Jaya. Di bawah langit senja, warga berkumpul mengelilingi panci raksasa berisi singkong ungu yang menggelegak. Profesor Lumpiang, dengan ekspresi konsentrasi penuh, berdiri di atas bangku reyot, mencelupkan termometer spiral anehnya ke dalam air rebusan. "Naikkan apinya sedikit! Tidak, terlalu panas! Turunkan! Tahan di... ya! 78.3 Osilasi Pati Stabil!" teriaknya, memberikan instruksi seperti seorang konduktor orkestra gila.
+
+Ibu Retno berdiri di sampingnya, memegang clipboard kosong, tampak benar-benar kehilangan kata-kata untuk pertama kalinya dalam karirnya. Bambang Si Ubi berdiri di dekatnya, secara refleks mencoba memutar tutup botol soda raksasa yang digunakan sebagai pemberat terpal, namun gagal total. Kekuatannya mulai memudar.
+
+Perlahan, saat uap beraroma singkong (dan sedikit aroma lampu disko bekas dari arah ladang) memenuhi udara, keajaiban (atau ketiadaan keajaiban) mulai terjadi. Cegukan Ibu Susi melambat, warnanya memudar menjadi normal. Jari kaki para remaja berhenti berkedip. Pak RT Warto tiba-tiba berhenti berbicara terbalik dan bertanya dengan jelas, "Ada yang punya air minum?"
+
+Ketika semua singkong telah direbus pada suhu "ajaib" itu, efek samping aneh di seluruh Ngawur Jaya lenyap seolah tak pernah ada. Bambang Si Ubi mencoba membuka botol air mineral, dan harus menggunakan sedikit usaha seperti manusia normal lainnya. Dia tampak sedikit kecewa.
+
+## Normalitas (Versi Ngawur Jaya) Kembali
+
+Profesor Lumpiang, dengan sedikit kelelahan namun puas, memberikan penjelasan terakhirnya. "Jadi, Anda lihat," katanya kepada kerumunan yang kini tenang dan bingung, "KV KUM tidak benar-benar memberikan kekuatan super. Ia mengandung senyawa bio-aktif langka yang, ketika dikonsumsi, berinterferensi dengan medan bio-elektrik halus yang mengelilingi setiap individu. Seperti menyetel radio ke frekuensi yang salah. Hasilnya adalah anomali acak – cegukan berwarna, kemampuan linguistik terbalik, obsesi tutup botol. Perebusan pada 78.3 derajat Osilasi Pati Stabil, suhu yang hanya bisa dideteksi oleh alat kalibrasi frekuensi getaran pati saya, menetralkan senyawa pengganggu tersebut." Dia menepuk termometer anehnya dengan bangga.
+
+Warga hanya mengangguk perlahan. Penjelasan itu terdengar sangat ilmiah dan sama sekali tidak masuk akal, yang entah bagaimana membuatnya bisa diterima di Ngawur Jaya.
+
+Ibu Retno menghadapi tugas yang monumental: menulis laporan resmi tentang insiden ini. Bagaimana menjelaskan "gangguan medan bio-elektrik personal," "osilasi pati stabil," dan "lampu disko penakut babi hutan" dalam bahasa birokrasi yang kaku? Setelah berjam-jam merenung dan beberapa cangkir kopi instan yang kuat, dia memutuskan untuk mengklasifikasikan KV KUM sebagai "Varietas Umbi Dengan Potensi Gangguan Medan Bio-Elektrik Minor yang Dapat Dinormalisasi Secara Termal" dan merekomendasikan pembuatan formulir baru yang spesifik (BPVUUN Form PGBEM-DNST Rev. 0.1) sebelum varietas tersebut dapat dipertimbangkan lebih lanjut. Formulir itu, tentu saja, diperkirakan baru akan selesai dirancang, dicetak, dan didistribusikan sekitar pertengahan dekade berikutnya.
+
+Ngawur Jaya perlahan kembali ke normalitasnya yang biasa. Warga menjadi sedikit lebih waspada terhadap sayuran berwarna terlalu cerah. Profesor Lumpiang, tidak terpengaruh, sudah terlihat di laboratoriumnya, kali ini mencoba merekayasa lobak yang bisa bersiul lagu kebangsaan (hasilnya sejauh ini hanya serangkaian bunyi embusan napas yang menyedihkan).
+
+Bambang Si Ubi kembali ke rutinitas lamanya, sesekali masih mencoba memutar tutup botol dengan sedikit harapan sia-sia di matanya. Joko Kentang akhirnya melihat peningkatan penjualan gorengan standarnya. "Sudah kubilang," katanya kepada setiap pelanggan, "Tidak ada yang mengalahkan bakwan panas dan minyak jelantah yang terpercaya."
+
+Dan Singkong Varietas 'Kilat Ungu Menggelegar', sang *superfood* yang gagal, kini secara resmi dilarang sementara oleh BPVUUN, menunggu nasibnya ditentukan oleh formulir yang belum ada. Mungkin itu yang terbaik. Dunia mungkin belum siap untuk potensi penuh dari umbi ungu, terutama jika potensi itu melibatkan cegukan pelangi dan jari kaki yang berkedip.
+
+---
+**Illustration:** "An absurdly chaotic scene in a town square at dusk. In the center, a giant steaming pot filled with bright purple yams is being heated over a makeshift bonfire. An eccentric professor with wild hair (Prof. Lumpiang) stands precariously on a stool, intensely measuring the pot's contents with a bizarre, spiral-tipped digital thermometer displaying glowing blue numbers. A stern-looking bureaucrat woman (Ibu Retno) stands beside him, holding a clipboard with a blank expression. Around them, bewildered townspeople watch – one man (Bambang) is disappointedly trying and failing to twist the cap off a giant soda bottle. In the background, slightly out of focus, a broken disco ball lies discarded near some bushes, faintly glowing purple. The overall mood is comical confusion and relief. Style: Whimsical, slightly exaggerated cartoonish realism, reminiscent of humorous sci-fi illustrations."

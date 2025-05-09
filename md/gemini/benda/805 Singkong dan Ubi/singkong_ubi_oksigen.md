@@ -1,0 +1,146 @@
+# Hari Ketika Umbi Membuat Dunia Terengah
+
+## Di Desa yang Terlalu Banyak Bernapas
+
+Desa Klutuk, sejujurnya, adalah tempat yang akan Anda lewati begitu saja jika tidak sengaja ban mobil Anda kempes tepat di gapura selamat datangnya yang terbuat dari–bisa ditebak–batang singkong kering yang diukir menyerupai paru-paru perunggu. Nama resminya mungkin tercatat sebagai sesuatu yang lebih membosankan di peta pemerintah, seperti “Mekar Jaya Sentosa VII”, tapi bagi penduduknya dan siapa saja yang pernah cukup sial (atau beruntung, tergantung kadar kafein dalam darah Anda saat itu) untuk berhenti lebih dari lima menit, ia dikenal sebagai Desa Klutuk. Klutuk bukan karena penduduknya sering tersedak, melainkan karena bunyi khas yang terdengar saat singkong kualitas premium mereka dipatahkan: *klutuk!* yang renyah dan penuh janji akan karbohidrat murni.
+
+Kehidupan di Klutuk berputar mengelilingi umbi dengan dedikasi yang nyaris bersifat religius. Kalender mereka ditandai dengan Festival Cabut Singkong Akbar, Lomba Kupas Umbi Tercepat Tingkat RT, dan Malam Renungan Kripik Pedas. Udara di sana biasanya beraroma tanah lembap, pupuk kandang fermentasi sempurna, dan harapan samar akan panen raya. Namun, belakangan ini, sesuatu yang aneh mulai merayap di udara, sesuatu yang lebih dari sekadar aroma tanah dan kompos.
+
+Adalah Pak Rejo Kasava, seorang pria yang bentuk tubuhnya menyerupai singkong berukuran besar yang lupa dipanen, yang pertama kali menyadari keanehan ini. Pak Rejo bukanlah tipe orang yang mudah terpengaruh hal-hal subtil. Filosofinya sederhana: tanam singkong, rawat singkong, panen singkong, jual singkong, makan singkong, tidur, ulangi. Namun, bahkan rutinitas yang terstruktur rapi seperti simfoni traktor ini pun mulai terganggu oleh fenomena baru di kebun belakang rumahnya, tepatnya di petak yang ia sebut "Zona Eksperimen Nekat".
+
+Zona Eksperimen Nekat ini adalah tempat Pak Rejo mencoba segala macam teknik pertanian yang ia baca dari brosur pupuk bekas atau dengar dari obrolan di warung kopi yang seringkali lebih banyak mitos daripada fakta agronomi. Termasuk, yang paling baru, menggunakan sejenis bubuk hijau berpendar samar yang ia temukan dalam drum logam tua berkarat di gudang peninggalan kakek buyutnya. Kakek buyutnya, menurut legenda keluarga yang diragukan kebenarannya, pernah menjadi pemasok logistik paruh waktu untuk pasukan tak dikenal dalam konflik yang juga tak dikenal, dan drum itu konon berisi “vitamin super untuk tanaman meriam”. Pak Rejo, yang logikanya sering mengambil jalan pintas melewati akal sehat, menganggapnya sebagai pupuk organik eksotis. "Pasti bagus buat umbi," gumamnya saat menaburkannya dengan riang gembira, mengabaikan simbol tengkorak dan tulang bersilang yang samar terlihat di bawah lapisan karat.
+
+Beberapa minggu setelah aplikasi "vitamin super" itu, udara di sekitar Zona Eksperimen Nekat mulai terasa... berbeda. Lebih ringan. Lebih… *beroksigen*? Burung-burung yang biasanya hanya berkicau malas kini terdengar seperti sedang mengikuti audisi opera. Kucing Pak Rejo, si Mochi, yang biasanya menghabiskan 23 jam sehari untuk tidur, kini terlihat mondar-mandir gelisah sambil mencoba menangkap molekul udara dengan cakarnya. Dan Pak Rejo sendiri? Ia merasa lebih segar, lebih bertenaga, meskipun sedikit pusing dan cenderung ingin menyanyikan lagu dangdut lawas dengan nada tinggi setiap kali mendekati petak itu.
+
+"Aneh," gumam Pak Rejo pada suatu pagi, sambil menggaruk kepalanya yang hampir sepolos umbi yang baru dikupas. "Udara ini rasanya seperti... seperti habis minum soda tapi lewat hidung."
+
+Ia membungkuk, memeriksa tanaman singkong di Zona Eksperimen Nekat. Daunnya tampak lebih hijau, batangnya lebih kokoh, dan ketika ia mencabut salah satu umbi yang tampak matang sempurna, sesuatu yang luar biasa terjadi. Dari pori-pori kecil di kulit umbi itu, keluarlah gelembung-gelembung udara halus yang berkilauan di bawah sinar matahari pagi. Gelembung-gelembung itu naik perlahan, meletup tanpa suara, meninggalkan aroma segar yang samar-samar mirip bau ozon setelah hujan badai, namun dengan sentuhan pati yang aneh.
+
+Pak Rejo ternganga. Ia mencabut umbi lain. Sama. Gelembung oksigen halus mengalir dari permukaannya. Ia menatap hamparan kecil singkong di depannya, tanaman sederhana yang kini berperilaku seperti mesin aerasi alami paling absurd di dunia. "Wah," katanya lagi, kali ini dengan nada campuran antara takjub dan khawatir kalau-kalau ia kebanyakan menghirup uap dari drum tua itu. "Singkongku... kentut oksigen?"
+
+Saya, sebagai narator yang berdedikasi untuk menyampaikan kisah ini (meskipun pemahaman saya tentang fotosintesis lanjutan mungkin setara dengan pemahaman seekor tapir tentang fisika kuantum), harus mengakui bahwa istilah "kentut oksigen" mungkin kurang ilmiah. Tapi jujur saja, melihat umbi mengeluarkan gelembung udara seperti itu, sulit untuk tidak memikirkan proses biologis yang sedikit... memalukan. Yang jelas, Pak Rejo Kasava baru saja menemukan sesuatu yang akan mengguncang Desa Klutuk, dan mungkin juga, definisi sarapan pagi yang sehat.
+
+## Profesor Umbi dan Birokrat Udara
+
+Berita tentang singkong penghasil oksigen Pak Rejo menyebar lebih cepat daripada gosip tentang siapa yang mencuri resep rahasia sambal Bu Parmi di arisan PKK. Awalnya dianggap sebagai lelucon, kemudian sebagai tanda-tanda akhir zaman (menurut Mbah Sutjipto, sesepuh desa yang selalu melihat pertanda kiamat dalam segala hal, termasuk bentuk awan dan harga cabai), dan akhirnya sebagai keajaiban lokal yang menarik perhatian dari luar batas desa.
+
+Perhatian pertama datang dalam bentuk Profesor Bambang Umbilikus, seorang pria kurus kering dengan kacamata setebal dasar botol limun dan rambut yang tampak seperti baru saja berdebat sengit dengan sisir dan kalah telak. Prof. Bambang adalah Kepala Departemen Fotosintesis Tak Lazim dan Fenomena Umbi-Umbian Ganjil di Universitas Negeri Lokal Terdekat (yang gedungnya ironisnya kekurangan ventilasi). Mendengar kabar angin tentang singkong aerobik, ia segera meluncur ke Desa Klutuk dengan mobil listrik eksperimentalnya yang sering mogok dan mengeluarkan suara seperti sekawanan bebek tersedak.
+
+"Luar biasa! Fenomenal! Secara teoritis tidak mungkin, tapi secara empiris ada di depan mata saya!" seru Prof. Bambang saat pertama kali melihat gelembung-gelembung oksigen keluar dari singkong Pak Rejo. Ia mengeluarkan berbagai alat ukur aneh dari tas kulitnya yang usang: sebuah higrometer yang dimodifikasi untuk mendeteksi "aura pati", sebuah stetoskop yang katanya bisa mendengar "bisikan klorofil", dan sebuah tabung reaksi yang ia gunakan untuk menangkap gelembung udara dengan antusiasme seorang anak kecil menangkap capung.
+
+Pak Rejo, yang berdiri di sampingnya sambil memegang cangkul seolah itu adalah tongkat kerajaan, hanya mengangguk-angguk bingung. "Jadi... bagus apa nggak, Prof?" tanyanya lugu.
+
+"Bagus? Pak Rejo, ini revolusioner! Ini bisa mengubah pemahaman kita tentang respirasi tumbuhan! Ini bisa menjadi solusi polusi udara global! Ini..." Prof. Bambang berhenti sejenak, menghirup dalam-dalam udara di sekitar petak singkong. "...membuat saya sedikit pusing dan ingin berdendang. Ada efek samping neurologis ringan, tampaknya. Menarik!"
+
+Dialog antara Pak Rejo yang membumi dan Prof. Bambang yang melayang di awan teori berlangsung selama berjam-jam. Pak Rejo ingin tahu apakah singkongnya masih aman dimakan ("Kalau direbus, oksigennya hilang nggak, Prof? Nanti perut saya kembung udara?"). Prof. Bambang malah membahas siklus Krebs yang dimodifikasi, potensi bio-reaktor umbi, dan kemungkinan mematenkan "Oxy-Cassava Umbilikus Strain".
+
+Di tengah perdebatan sengit tentang apakah gelembung itu lebih mirip soda atau sampanye (Prof. Bambang bersikeras pada analogi sampanye karena lebih elegan), datanglah perhatian kedua, kali ini dalam bentuk yang jauh lebih... terstruktur. Sebuah sedan hitam mengkilap dengan plat nomor pemerintah berhenti di depan rumah Pak Rejo, dan keluarlah Ibu Laras Oksitania.
+
+Ibu Laras adalah perwujudan birokrasi yang sempurna. Mengenakan setelan blazer abu-abu yang kaku, kacamata berbingkai tegas, dan sanggul rambut yang disasak begitu kencang hingga tampak menyakitkan, ia membawa aura efisiensi dingin dan tumpukan map berwarna krem. Ia memperkenalkan dirinya sebagai perwakilan dari Departemen Regulasi Udara dan Umbi Nasional (DRUUN), sebuah badan yang keberadaannya tidak diketahui siapa pun sampai saat itu, termasuk mungkin oleh Ibu Laras sendiri sebelum ia ditugaskan menangani kasus ini.
+
+"Selamat siang, Bapak Rejo Kasava dan... Profesor Bambang Umbilikus?" sapanya dengan nada datar yang menyiratkan bahwa senyum adalah pemborosan energi otot wajah. "Saya di sini untuk melakukan verifikasi awal dan klasifikasi fenomena anomali produksi gas volatil dari spesies *Manihot esculenta* di properti ini."
+
+Ia mengeluarkan formulir setebal kamus kecil. "Mohon isi Formulir DRUUN-O2-U01A tentang 'Laporan Penemuan Sumber Oksigen Non-Standar Nabati'. Lampirkan denah lokasi penemuan skala 1:50, sertifikat tanah asli dan fotokopi yang dilegalisir tiga rangkap, serta sampel umbi minimal 500 gram dalam wadah steril berlabel."
+
+Prof. Bambang mencoba menjelaskan signifikansi ilmiah penemuan itu, tapi Ibu Laras memotongnya. "Profesor, semua data ilmiah harus dimasukkan dalam Lampiran B Formulir DRUUN-O2-U01A, sub-bagian 7.3. Pastikan menggunakan font Times New Roman ukuran 12, spasi ganda. Kami memiliki standar."
+
+Sementara Prof. Bambang dan Ibu Laras terlibat dalam pertempuran birokrasi versus sains (yang kebanyakan dimenangkan oleh birokrasi karena Ibu Laras memiliki lebih banyak formulir), Pak Rejo hanya bisa menghela napas. Kebun singkongnya yang sederhana kini menjadi pusat perhatian ilmuwan eksentrik dan birokrat kaku. Udara di sekitarnya memang terasa lebih segar, tapi suasana hatinya mulai terasa sumpek. Ia mulai curiga, mungkin "vitamin super" dari kakek buyutnya itu lebih banyak membawa masalah daripada manfaat. Dan saya, sebagai narator Anda yang rendah hati, mulai bertanya-tanya apakah fokus pada klasifikasi dan potensi ilmiah ini hanyalah pengalih perhatian dari sesuatu yang lebih... menggelitik? Atau mungkin hanya karena Ibu Laras sangat menyukai formulirnya. Sulit untuk mengatakannya dengan pasti, bukan?
+
+## Gelembung Popularitas dan Efek Samping Tawa
+
+Profesor Bambang Umbilikus, dengan semangat seorang alkemis yang baru menemukan cara mengubah timah menjadi keju, membawa beberapa sampel singkong ajaib ke laboratoriumnya di universitas. Laboratoriumnya adalah sebuah ruangan yang tampak seperti persilangan antara gudang perkakas, toko buku bekas, dan tempat kejadian perkara ledakan tabung kimia. Tumpukan jurnal ilmiah bersaing memperebutkan ruang dengan pot-pot berisi tanaman kentang yang merambat liar dan diagram siklus karbon yang digambar tangan dengan spidol warna-warni di dinding.
+
+"Asisten Puji! Siapkan Kromatograf Gas Spektrometri Massa! Kita akan menganalisis komposisi eksak dari emanasi tuber ini!" perintah Prof. Bambang kepada asistennya, seorang pemuda bernama Pujianto yang selalu terlihat bingung dan sering salah mengira tabung nitrogen cair sebagai termos kopi.
+
+Pujianto, sambil mencoba mengingat di mana ia meletakkan Kromatograf Gas (terakhir terlihat digunakan sebagai penahan pintu), mengangguk patuh. "Siap, Prof! Mau sekalian dibuatkan teh daun singkong untuk inspirasi?"
+
+"Jangan sekarang, Puji! Ini momen krusial!" bentak Prof. Bambang lembut, sibuk memasang elektroda pada sepotong singkong. "Hasil awal menunjukkan oksigen murni! Hampir 99.9%! Lebih murni dari udara pegunungan Alpen yang difoto untuk kalender!"
+
+Namun, saat penelitian berlanjut, Prof. Bambang menemukan sesuatu yang aneh. Oksigen dari singkong Pak Rejo memang murni, tetapi memiliki... *sesuatu* yang lain. Sesuatu yang tidak terdeteksi oleh mesinnya yang canggih namun agak rewel. Sesuatu yang hanya bisa dirasakan. Setiap kali ia atau Pujianto terlalu lama berada di dekat sampel singkong yang aktif mengeluarkan gelembung, mereka mulai merasakan dorongan tak tertahankan untuk tertawa. Bukan tawa geli biasa, tapi tawa terbahak-bahak yang meledak-ledak tanpa alasan jelas.
+
+Suatu sore, laboratorium dipenuhi gelak tawa histeris. Prof. Bambang tertawa sampai menangis sambil mencoba mengkalibrasi mikroskop elektron. Pujianto terguling-guling di lantai, menunjuk-nunjuk diagram fotosintesis sambil terpingkal-pingkal. Penyebabnya? Sampel singkong terbesar yang sedang dianalisis di bawah sungkup asap (yang ironisnya tidak berfungsi).
+
+"Ini... *uhuk*... menarik!" kata Prof. Bambang di sela tawanya. "Ada... *hahaha*... senyawa volatil tak dikenal... yang tampaknya... *hihihi*... memicu pusat tawa di otak!"
+
+Sementara itu, di Desa Klutuk, Pak Rejo, didorong oleh naluri bisnis sederhana seorang petani yang melihat peluang (dan sedikit putus asa karena tumpukan formulir Ibu Laras yang tak kunjung habis), mulai melakukan eksperimen komersialnya sendiri. Ia memetik daun-daun singkong lebar dari Zona Eksperimen Nekat, menggunakannya untuk membungkus segumpal tanah lembap dari sekitar akar singkong penghasil oksigen, lalu menjualnya sebagai "Paket Udara Segar Alami Klutuk: Hirup dan Rasakan Bedanya!".
+
+Awalnya, orang skeptis. Tapi mereka yang mencoba (terutama mereka yang menderita hidung tersumbat kronis atau sekadar penasaran) melaporkan sensasi kesegaran yang luar biasa, diikuti perasaan riang gembira yang tidak biasa. Warung kopi Pak Mamat di ujung desa menjadi pelanggan pertama; ia meletakkan beberapa "Paket Udara Segar" di dekat meja kasir, dan segera menyadari pelanggannya menjadi lebih ramah, lebih banyak memberi tip, dan seringkali tertawa terbahak-bahak saat membayar.
+
+Popularitas "Singkong Oksigen" atau "Singkong Tawa" (nama tergantung siapa yang Anda tanya) meledak. Orang-orang dari kota sebelah mulai berdatangan, ingin merasakan sendiri fenomena udara ajaib itu. Kebun Pak Rejo menjadi tujuan wisata dadakan. Ia bahkan mulai menjual tur singkat "Menghirup Keajaiban Umbi" seharga sepuluh ribu rupiah per orang, termasuk bonus satu buah singkong rebus (dari petak biasa, tentu saja, ia tidak sebodoh itu).
+
+Namun, kesuksesan ini membawa masalah baru. Petani singkong lainnya di Desa Klutuk mulai merasa iri. Mereka mencoba meniru Pak Rejo, menaburkan segala macam pupuk aneh (termasuk deterjen bubuk dan sisa bumbu rendang) ke tanaman mereka, berharap singkong mereka juga bisa "kentut oksigen". Hasilnya? Kebanyakan hanya menghasilkan singkong yang rasanya aneh atau tanah yang tercemar.
+
+Konflik mulai membara. Ada sabotase kecil-kecilan: beberapa tanaman Pak Rejo ditemukan tercabut secara misterius di malam hari, pagar bambunya dirusak. Pak Rejo, yang biasanya tenang seperti kolam lele, mulai merasa stres. Popularitas ternyata tidak semenyenangkan yang ia bayangkan, terutama ketika popularitas itu membuat Anda ingin tertawa histeris saat sedang marah.
+
+Di tengah kehebohan ini, Ibu Laras Oksitania tetap teguh pada misinya. Ia sibuk merancang "Peta Zona Emisi Oksigen Nabati Berlebih" dan menyusun draf peraturan tentang "Standar Minimum dan Maksimum Paparan Udara Umbi". Ia bahkan sempat mengusulkan pemasangan meteran udara di hidung setiap warga yang tinggal dalam radius 100 meter dari kebun Pak Rejo untuk keperluan pajak pernapasan, sebuah ide yang ditolak mentah-mentah oleh kepala desa dengan argumen bahwa itu akan mengganggu tradisi makan gorengan.
+
+Perhatian semua orang terfokus pada keajaiban oksigen, keuntungan mendadak Pak Rejo, penelitian Prof. Bambang, dan regulasi Ibu Laras. Tapi tak seorang pun, termasuk saya narator Anda yang (mungkin) sedikit teralihkan oleh kelucuan situasi ini, benar-benar memperhatikan drum logam tua berkarat di gudang Pak Rejo. Drum berisi bubuk hijau berpendar yang memulai semua ini. Benda itu hanya duduk di sana, di sudut gelap, perlahan-lahan mengeluarkan uap samar yang tak terlihat, sebuah detail kecil yang terlupakan di tengah hiruk-pikuk tawa dan formulir.
+
+## Operasi Senyap dan Simfoni Tawa Massal
+
+Ketegangan di Desa Klutuk mencapai titik didih yang lebih panas dari minyak untuk menggoreng comro. Perusahaan OksiPrima Megakorpora, raksasa industri oksigen medis dan rekreasi (mereka menjual tabung oksigen beraroma durian untuk pesta), mulai mencium ancaman serius dari singkong Pak Rejo. Jika umbi bisa menghasilkan oksigen gratis berkualitas tinggi (plus bonus efek tawa), siapa yang butuh tabung mahal mereka?
+
+Maka, suatu malam gelap tanpa bulan, ketika satu-satunya suara adalah dengkuran Pak Rejo dan tawa cekikikan samar dari arah laboratorium Prof. Bambang (yang sedang lembur menganalisis sampel), sebuah tim berpakaian serba hitam menyelinap ke kebun Pak Rejo. Mereka bukan maling biasa; mereka bergerak dengan efisiensi militeristik yang canggung, seolah dilatih dari manual berjudul "Teknik Infiltrasi Kebun Sayur untuk Pemula". Misi mereka: mencuri beberapa tanaman induk Singkong Oksigen untuk direkayasa balik.
+
+Namun, mereka tidak memperhitungkan dua hal. Pertama, Mochi, kucing Pak Rejo, yang malam itu sedang dalam mode berburu molekul udara dan menganggap para penyusup sebagai mainan interaktif baru yang menarik. Kedua, efek tak terduga dari menghirup konsentrasi tinggi Oksigen Tawa dalam keadaan stres dan gelap.
+
+Saat salah satu penyusup mencoba mencabut tanaman singkong dengan hati-hati, ia menghirup gelembung oksigen yang baru saja meletup. Seketika, wajahnya yang tegang mengendur, dan ia mulai terkikik. "Hehehe... akarnya... geli..." bisiknya. Komandannya mendesis agar ia diam, tapi ia sendiri tak sengaja menghirup udara ajaib itu dan mulai cekikikan juga. Dalam hitungan menit, seluruh tim operasi senyap itu berguling-guling di antara barisan singkong, tertawa terbahak-bahak tak terkendali, tangisan Mochi yang mengejar mereka hanya menambah geli suasana. Operasi itu gagal total, berakhir dengan para penyusup ditemukan oleh Pak Rejo keesokan paginya, tertidur pulas di kebunnya dengan senyum lebar di wajah mereka dan beberapa daun singkong menempel di rambut.
+
+Di sisi lain desa, Prof. Bambang akhirnya berhasil mengisolasi senyawa misterius penyebab tawa. Ia menamakannya "Laughing Tuber Gas" (LTG) atau "Gas Umbi Cekikik" (GUC), sebuah molekul kompleks yang tampaknya berinteraksi langsung dengan reseptor serotonin dan dopamin dengan cara yang belum pernah tercatat dalam literatur biokimia mana pun. "Penemuan ini bisa memenangkan Nobel... atau setidaknya kontrak komedi spesial di TV," gumamnya, sambil menahan tawa saat Pujianto tak sengaja menumpahkan kultur LTG murni ke celananya dan mulai menari cha-cha tanpa musik.
+
+Namun, kegembiraan penemuan itu segera dibayangi oleh penemuan lain yang lebih mengkhawatirkan. Prof. Bambang, setelah menganalisis sampel tanah dari Zona Eksperimen Nekat Pak Rejo, menemukan jejak isotop radioaktif yang tidak biasa. Isotop yang sama ditemukannya dalam konsentrasi rendah pada bubuk hijau berpendar dari drum tua di gudang Pak Rejo.
+
+"Astaga, Puji!" seru Prof. Bambang, kali ini tanpa sedikit pun nada tawa. "Pupuk 'vitamin super' Pak Rejo... itu bukan pupuk biasa! Itu limbah nuklir tingkat rendah!"
+
+Ternyata, paparan radiasi dari limbah itulah yang menyebabkan mutasi aneh pada singkong, membuatnya melakukan fotosintesis super efisien dan menghasilkan oksigen murni plus LTG. "Vitamin super untuk tanaman meriam" dari kakek buyut Pak Rejo kemungkinan besar adalah produk sampingan dari program senjata rahasia yang gagal atau sekadar pembuangan limbah ilegal yang ceroboh di masa lalu.
+
+Pada saat yang hampir bersamaan, Ibu Laras Oksitania dari DRUUN, yang sedang melakukan inspeksi lapangan rutin (dengan alat pengukur kualitas udara portabel yang tampak seperti penyedot debu futuristik), mendeteksi tingkat radiasi yang sedikit meningkat di sekitar Zona Eksperimen Nekat. Alarm di alatnya berbunyi nyaring, nada yang jauh lebih serius daripada bunyi formulir yang dijatuhkan. Untuk pertama kalinya, ekspresi wajah Ibu Laras berubah dari datar menjadi... khawatir. Alat pengukur radiasi kecil yang selalu tergantung di lehernya sebagai aksesori aneh—sesuatu yang selalu dianggap semua orang sebagai bagian dari estetika birokratnya yang unik—berkedip-kedip merah. Benda itu bukan sekadar hiasan.
+
+Berita tentang potensi bahaya radiasi mulai menyebar, ironisnya, bersamaan dengan puncak popularitas Singkong Tawa. Desa Klutuk sedang mempersiapkan "Festival Hirup Ceria Massal" pertama mereka, di mana atraksi utamanya adalah berdiri beramai-ramai di sekitar kebun Pak Rejo dan menghirup oksigen ajaib itu.
+
+Malam festival tiba. Ratusan orang berkumpul. Udara dipenuhi aroma singkong goreng, kembang api (yang dinyalakan terlalu dekat dengan Zona Eksperimen Nekat), dan tentu saja, gelembung-gelembung Oksigen Tawa. Musik dangdut menghentak. Semua orang tampak riang gembira, bahkan sebelum efek LTG benar-benar terasa.
+
+Lalu, mulailah. Satu orang terkikik. Kemudian dua. Kemudian sepuluh. Dalam hitungan menit, seluruh lapangan desa berubah menjadi lautan manusia yang tertawa terbahak-bahak. Mereka tertawa pada lelucon yang tidak ada, pada bentuk awan, pada warna baju tetangga, pada eksistensi kaus kaki. Simfoni tawa massal membahana, begitu keras hingga mungkin terdengar sampai ke kantor pusat OksiPrima Megakorpora.
+
+Pak Rejo, Prof. Bambang, dan Ibu Laras berdiri di pinggir kerumunan, menyaksikan pemandangan absurd itu dengan perasaan campur aduk. Pak Rejo merasa bangga sekaligus ngeri. Prof. Bambang mencatat gejala klinis dengan semangat ilmiah yang terusik oleh keinginannya sendiri untuk ikut tertawa. Ibu Laras mencengkeram alat pengukur radiasinya yang kini berbunyi makin kencang, wajahnya pucat pasi.
+
+"Ini... ini tidak terkendali," bisik Ibu Laras, suaranya nyaris hilang ditelan gelak tawa.
+
+"Radiasinya..." tambah Prof. Bambang. "Mungkin memperkuat efek LTG! Atau mungkin drum di gudang itu... panasnya festival... mungkin memicu reaksi lebih lanjut!"
+
+Drum tua berkarat di gudang Pak Rejo. Detail kecil yang terlupakan itu kini terasa sangat penting. Bubuk hijau berpendar di dalamnya, sumber keajaiban sekaligus potensi bencana, mungkin sedang melakukan sesuatu yang lebih dari sekadar membuat singkong kentut oksigen. Mungkin ia sedang mempersiapkan *encore* yang jauh lebih dramatis. Dan di tengah simfoni tawa itu, tak seorang pun menyadari uap kehijauan samar yang mulai merembes keluar dari bawah pintu gudang Pak Rejo.
+
+## Getuk Penawar dan Akhir yang Biasa Saja (Tapi Tidak Juga)
+
+Kekacauan tawa massal di Festival Hirup Ceria Massal mencapai puncaknya ketika uap kehijauan dari gudang Pak Rejo mulai menyebar tipis ke arah kerumunan. Tawa beberapa orang mulai berubah menjadi jenis tawa yang sedikit terlalu manik, mata mereka berkaca-kaca bukan karena geli tapi karena sesuatu yang lain. Beberapa orang melaporkan melihat warna-warna baru yang belum pernah ada dalam spektrum pelangi, sementara yang lain bersumpah mendengar singkong-singkong di kebun Pak Rejo menyanyikan lagu mars perjuangan.
+
+Situasi jelas di luar kendali. Ibu Laras, dengan keberanian yang lahir dari kepanikan birokratis murni, mencoba meneriakkan instruksi evakuasi melalui pengeras suara, tetapi suaranya tenggelam oleh gelombang tawa dan musik dangdut. Alat pengukur radiasinya kini menjerit seperti banshee yang kesakitan.
+
+Prof. Bambang, di tengah keinginan untuk mendokumentasikan fenomena halusinasi massal berbasis umbi, menyadari bahwa tindakan drastis diperlukan. "Pak Rejo! Kita harus menetralkan LTG dan radiasinya!" teriaknya di telinga Pak Rejo, yang sedang berusaha keras untuk tidak tertawa melihat Ibu Laras mencoba mengatur barisan orang-orang yang sedang berguling-guling geli.
+
+"Bagaimana caranya, Prof?!" balas Pak Rejo, wajahnya memerah karena menahan tawa dan panik. "Disiram air? Ditiup?"
+
+"Tidak! Tidak!" Prof. Bambang berpikir cepat, otaknya yang biasanya penuh teori kini dipaksa bekerja praktis. "Radiasi... LTG... keduanya berbasis karbon organik yang tidak stabil... kita butuh sesuatu yang bisa menyerapnya... sesuatu yang padat... berpori... dan banyak tersedia di sini!" Matanya melirik ke arah meja jajanan festival yang porak-poranda. "Getuk!"
+
+"Getuk?" Pak Rejo mengernyit. "Profesor yakin? Ini bukan waktunya ngemil!"
+
+"Bukan untuk dimakan! Struktur pati getuk yang padat dan sedikit lengket itu mungkin bisa berfungsi sebagai agen penyerap darurat! Secara teoritis, tentu saja, tapi kita tidak punya banyak pilihan!" jelas Prof. Bambang, meraih sebakul besar getuk lindri warna-warni.
+
+Maka, dimulailah operasi penetralan paling absurd dalam sejarah Desa Klutuk. Pak Rejo, Prof. Bambang, dan Ibu Laras (setelah berhasil meyakinkan beberapa warga yang masih setengah sadar untuk membantu dengan iming-iming formulir bebas pajak seumur hidup) mulai melemparkan getuk ke arah kerumunan dan, yang lebih penting, ke arah gudang Pak Rejo. Getuk singkong, makanan penutup sederhana, kini menjadi senjata terakhir melawan kegilaan oksigen tawa dan radiasi tingkat rendah.
+
+Anehnya, itu berhasil. Atau setidaknya, tampak berhasil. Getuk yang dilemparkan ke gudang seolah menyerap uap kehijauan itu. Orang-orang yang terkena lemparan getuk (yang awalnya mengira itu bagian dari permainan baru yang lucu) perlahan-lahan berhenti tertawa histeris, ekspresi mereka berubah dari geli menjadi bingung, lalu sedikit mual karena mencium aroma getuk basi. Udara perlahan terasa normal kembali, meskipun sedikit beraroma manis dan lengket.
+
+Dalam beberapa jam, festival bubar dengan suasana antiklimaks yang aneh. Warga desa pulang dengan kepala pusing, perut sedikit mual, dan kenangan samar tentang tertawa sampai sakit perut tanpa tahu kenapa. Kebun Pak Rejo tampak berantakan, penuh jejak kaki dan sisa-sisa getuk.
+
+Keesokan harinya, tim khusus dari Badan Pengawas Tenaga Atom Nasional (yang dipanggil oleh Ibu Laras dengan nada mendesak yang membuat operator di ujung telepon mengira ada serangan alien) datang dan mengamankan drum tua berisi limbah radioaktif itu. Mereka bekerja dengan efisien, mengenakan pakaian pelindung lengkap, sangat kontras dengan kekacauan malam sebelumnya. Zona Eksperimen Nekat dinyatakan sebagai area terbatas, meskipun radiasinya ternyata tidak separah yang ditakutkan, lebih pada tingkat "sebaiknya jangan berkemah di sini selama sebulan penuh".
+
+Singkong-singkong di petak itu perlahan kehilangan kemampuan ajaibnya. Gelembung oksigen semakin jarang, dan efek tawanya memudar menjadi sekadar perasaan sedikit lebih riang dari biasanya. Prof. Bambang sedikit kecewa karena kehilangan subjek penelitian utamanya, tapi juga lega karena tidak perlu lagi menahan tawa saat menulis laporan ilmiah. Ia memutuskan untuk fokus meneliti potensi getuk sebagai agen dekontaminasi multifungsi.
+
+Ibu Laras Oksitania menulis laporan setebal 800 halaman tentang insiden tersebut, lengkap dengan diagram alir, analisis risiko, dan rekomendasi kebijakan baru tentang "Pengelolaan Umbi-Umbian dengan Potensi Emisi Gas Non-Konvensional". Laporan itu kemungkinan besar akan berakhir di arsip berdebu di suatu tempat, tetapi Ibu Laras merasa puas telah menjalankan tugasnya sesuai prosedur.
+
+Pak Rejo Kasava? Ia kembali menjadi petani singkong biasa. Ia membersihkan kebunnya, menanam varietas singkong standar yang membosankan namun dapat diandalkan. Ia sedikit merindukan kesegaran udara dan tawa yang dulu memenuhi kebunnya, tetapi ia juga lega karena tidak perlu lagi berurusan dengan ilmuwan eksentrik, birokrat kaku, penyusup cekikikan, atau potensi bencana nuklir skala kecil. Kadang-kadang, saat mencabut singkong biasa, ia bersumpah masih mencium aroma samar ozon dan pati, atau mendengar bisikan tawa di angin. Tapi mungkin itu hanya imajinasinya. Atau mungkin juga tidak. Siapa yang tahu pasti apa yang tertinggal di tanah Desa Klutuk setelah hari-hari ketika umbi membuat dunia terengah?
+
+Kehidupan di Desa Klutuk kembali normal, atau setidaknya, senormal desa yang terobsesi dengan singkong bisa menjadi. Festival Cabut Singkong Akbar tahun berikutnya berjalan lancar, tanpa insiden tawa massal atau lempar getuk. Namun, ada satu perubahan kecil: getuk kini menjadi hidangan wajib di setiap acara desa, bukan hanya sebagai camilan, tapi juga sebagai... yah, semacam jimat keberuntungan, untuk berjaga-jaga. Dan tidak ada yang pernah melihat Mochi si kucing sebahagia ketika ia bermain di dekat bekas Zona Eksperimen Nekat, mengejar sesuatu yang tak terlihat di udara yang kini terasa biasa saja.
+
+---
+**Illustration:** "An absurdly chaotic night festival scene in a rural village square. Hundreds of Indonesian villagers are laughing uncontrollably, some rolling on the ground, others pointing gleefully at mundane objects. In the foreground, a stout farmer (Pak Rejo), an eccentric thin scientist with wild hair and thick glasses (Prof. Bambang), and a stern female bureaucrat in a stiff suit (Ibu Laras) are frantically throwing colorful Indonesian 'getuk' (cassava cake) like grenades towards a small, dilapidated shed from which faint green vapor is seeping. A cat (Mochi) is playfully chasing the vapor. The style should be comical, slightly surreal, reminiscent of quirky illustrations, capturing the height of the laughing gas incident."

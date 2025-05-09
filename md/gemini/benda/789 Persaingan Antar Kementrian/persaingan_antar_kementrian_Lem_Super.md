@@ -1,0 +1,86 @@
+# Drama Rekat Di Gedung Pusat
+
+## Awal Mula Kekacauan Adhesif
+
+Di jantung kompleks pemerintahan yang luas dan membingungkan, diapit oleh Kementerian Urusan Penomoran Ganjil Genap Pelat Kendaraan Dinas dan Direktorat Jenderal Pengawasan Pola Migrasi Semut Rangrang, berdirilah dua pilar birokrasi yang saling bersaing dengan sengit namun sopan: Kementerian Urusan Kertas Terlipat dan Penataan Map Berwarna (KUKTPMB), dan Kementerian Pengembangan Potensi Kejut Listrik Statis dan Fenomena Mengawang Ringan (KPPKLSFMR). Persaingan mereka bukanlah soal anggaran yang membengkak atau pengaruh politik yang menggiurkan, melainkan sesuatu yang jauh lebih fundamental dan, terus terang, lebih aneh. Mereka bersaing dalam hal… keanehan proyek.
+
+KUKTPMB, dipimpin oleh Menteri Basuki Plintir, seorang pria yang hidupnya didedikasikan untuk melenyapkan lipatan liar pada kertas dan memastikan gradasi warna map di arsip mengikuti spektrum cahaya tampak secara presisi nanometer, memandang dunia sebagai kekacauan lipatan yang harus ditaklukkan. Mimpi terbesarnya adalah menemukan cara agar setiap dokumen di negeri ini, dari akta kelahiran hingga bon pembelian kerupuk, terlipat dengan sempurna sesuai standar ISO 9001:Lipatan Rapi, dan tersimpan dalam map yang warnanya secara psikologis menenangkan. Obsesinya pada keteraturan begitu ekstrem hingga ia pernah mengajukan rancangan undang-undang yang mengatur sudut kemiringan maksimal saat seseorang menyandarkan map di dinding (4.7 derajat, jika Anda penasaran).
+
+Di seberang koridor yang dilapisi karpet berwarna beige membosankan, berkuasalah Menteri Ruminah Gemintang dari KPPKLSFMR. Ibu Ruminah adalah antitesis Basuki Plintir. Kantornya dipenuhi kristal amethyst seukuran bola voli, penangkal mimpi buruk dari bulu burung unta, dan diagram medan energi chi yang rumit. Ia percaya bahwa potensi terbesar bangsa terletak pada kemampuan warganya untuk menghasilkan listrik statis saat menggosokkan balon ke rambut dan kemungkinan (meski kecil) untuk melayang beberapa milimeter dari tanah saat meditasi mendalam di hari Selasa Kliwon. Proyek terbarunya melibatkan pembangunan "Generator Kejut Statis Skala Nasional" yang ditenagai oleh 10.000 sukarelawan yang menggosokkan penggaris plastik ke lengan baju wol secara serempak.
+
+Persaingan laten antara dua kementerian aneh ini mencapai titik didih pada suatu Selasa pagi yang mendung, ketika sebuah memo internal, yang ironisnya terlipat sedikit miring dan menggunakan map berwarna magenta yang menurut Basuki Plintir "terlalu provokatif untuk dokumen resmi", bocor dari Divisi Riset Bawah Tanah Kementerian Hal-Hal Tak Terduga (KHTTU). Memo tersebut, yang ditulis dengan gaya bahasa teknis yang membosankan namun mengandung potensi revolusioner, menyebutkan penemuan tak sengaja sebuah substansi perekat super kuat oleh seorang peneliti junior bernama Joko Sendu.
+
+Joko Sendu, seorang pria pemalu yang lebih nyaman berbicara dengan hamster peliharaannya, Piko, daripada dengan sesama manusia, sebenarnya sedang mencoba menciptakan pelumas engsel pintu yang tidak berderit untuk pintu laboratoriumnya yang selalu membangunkannya dari lamunan tentang resep jus buah bit terbaru. Alih-alih pelumas, ia malah menghasilkan cairan bening kental yang, ketika tak sengaja menetes ke sepatu ketsnya dan ujung pipa besi di bawah meja, merekatkan keduanya dengan kekuatan yang tampaknya menentang hukum fisika dan akal sehat. Upaya memisahkannya hanya menghasilkan robeknya sol sepatu dan bengkoknya pipa besi. Joko menamakannya, dalam sebuah lonjakan kreativitas yang langka, "Lem Rekat-Jagat".
+
+Memo tentang Lem Rekat-Jagat, lengkap dengan lampiran laporan awal yang menyebutkan potensinya untuk merekatkan "hampir apa saja, kecuali mungkin hati yang patah dan janji politisi," segera memicu imajinasi (dan ambisi) kedua menteri pesaing.
+
+## Perebutan Formula Rahasia
+
+Basuki Plintir melihat Lem Rekat-Jagat sebagai solusi akhir untuk masalah abadi kertas terlipat. Bayangkan, dokumen-dokumen bisa direkatkan dalam posisi terlipat sempurna! Map-map bisa disegel secara permanen dengan warna yang sesuai! Tidak akan ada lagi sudut kertas yang tertekuk atau map yang terbuka karena gravitasi! Ia segera membentuk Satuan Tugas Khusus Percepatan Implementasi Adhesif Dokumen Nasional (SATGAS PIADONAS), yang rapat pertamanya berlangsung selama delapan jam hanya untuk membahas warna pulpen yang akan digunakan dalam notulensi rapat. Di mejanya, di antara tumpukan kertas yang tertata rapi, berdiri koleksi penjepit kertas antiknya, salah satunya berbentuk tapir langka dari perunggu, hadiah dari kunjungan kerja ke kebun binatang yang tidak relevan beberapa tahun lalu.
+
+Sementara itu, Ruminah Gemintang melihat potensi yang sama sekali berbeda. Lem super? Tentu saja! Ini bisa digunakan untuk merekatkan kristal-kristal penguat energi di titik-titik strategis gedung pemerintahan, menciptakan "jaringan chi positif" yang tak tergoyahkan. Atau mungkin, merekatkan sol sepatu warga agar mereka bisa "mengawang lebih stabil" saat bermeditasi? Proyek ambisiusnya, "Program Rekat Aura Bangsa (PRABANGSA)", langsung dirancang, lengkap dengan proposal anggaran yang menyertakan pembelian dupa cendana kualitas ekspor dalam jumlah besar.
+
+Joko Sendu mendapati dirinya terjebak di tengah badai birokrasi. Teleponnya tak henti berdering. Staf dari KUKTPMB dan KPPKLSFMR silih berganti muncul di laboratorium bawah tanahnya yang remang-remang, membawa formulir permintaan sampel, undangan rapat mendadak, dan keranjang buah berisi apel Washington yang tampak mencurigakan. Mereka semua menginginkan hal yang sama: formula Lem Rekat-Jagat, atau setidaknya sampel yang cukup besar untuk dianalisis, direplikasi, dan diklaim sebagai penemuan kementerian mereka sendiri.
+
+"Pak Joko," ujar seorang staf KUKTPMB yang kaku bernama Sudrajat, sambil menyerahkan setumpuk formulir rangkap tujuh. "Bapak Menteri Basuki Plintir meminta dengan hormat agar Bapak segera menyerahkan minimal 500 mililiter sampel Lem Rekat-Jagat beserta spesifikasi teknis lengkap, termasuk indeks bias dan titik leleh, untuk keperluan uji coba standarisasi lipatan dokumen."
+
+Belum sempat Joko menjawab, muncul seorang staf KPPKLSFMR bernama Melati Wangi, yang mengenakan kalung manik-manik berwarna pelangi dan menyemprotkan wewangian lavender ke udara laboratorium yang pengap. "Mas Joko, jangan dengarkan birokrat kaku itu," katanya dengan suara lembut. "Ibu Menteri Ruminah hanya butuh sedikit saja, mungkin setetes dua tetes, untuk diuji resonansi vibrasinya dengan kristal kuarsa mawar. Ini demi keharmonisan energi bangsa, lho."
+
+Joko, yang saat itu sedang sibuk mencoba memisahkan tutup botol termos berisi jus buah bit kesukaannya (warna ungu pekat, resep rahasia ibunya) yang entah bagaimana merekat permanen setelah tak sengaja tersenggol wadah prototipe lem, hanya bisa tergagap. "Sa-saya... belum... belum stabil formulanya," dalihnya. "Masih perlu banyak penyempurnaan."
+
+Ini adalah kebohongan putih. Formula Lem Rekat-Jagat sebenarnya cukup stabil, hanya saja Joko terlalu takut untuk mengakuinya. Ia membayangkan lemnya disalahgunakan untuk merekatkan pintu toilet umum secara permanen atau melapisi kursi taman agar para pensiunan menempel selamanya. Ia juga sedikit khawatir Piko, hamsternya, mungkin tak sengaja menjilat tumpahan lem di lantai laboratorium. Piko tampak baik-baik saja, meskipun belakangan ini bulunya terasa agak kaku dan ia sering menempel di dinding kincir larinya.
+
+Kedua kementerian, yang tidak puas dengan jawaban Joko, mulai menggunakan taktik yang lebih agresif. KUKTPMB mengirim tim audit internal untuk memeriksa "prosedur keselamatan kerja" di laboratorium Joko, berharap menemukan pelanggaran yang bisa dijadikan alasan untuk mengambil alih penelitian. Mereka menghabiskan tiga hari mengukur jarak antara tabung reaksi dan alat pemadam api ringan, menghasilkan laporan setebal 50 halaman yang menyimpulkan bahwa jaraknya "kurang optimal sebesar 2.3 sentimeter" tetapi tidak menemukan alasan kuat untuk menyita lem.
+
+Sementara itu, KPPKLSFMR mencoba pendekatan yang lebih halus. Mereka mengirim Melati Wangi setiap hari dengan membawa bekal makan siang buatan sendiri untuk Joko (seringkali berupa salad quinoa organik dengan saus tahini beraroma nilam) dan mencoba mengajaknya berbicara tentang "chakra laboratorium" dan "energi positif hamster". Joko hanya menerima makanannya dengan canggung, sambil memastikan Piko tidak mendekati kotak bekal Melati.
+
+Persaingan memanas. Sabotase halus mulai terjadi. Suatu pagi, seluruh stok map berwarna biru langit di KUKTPMB ditemukan telah merekat menjadi satu blok solid yang mustahil dipisahkan. Basuki Plintir mengamuk, menuduh KPPKLSFMR melakukan "vandalisme kromatikal". Keesokan harinya, generator kejut statis mini di lobi KPPKLSFMR tiba-tiba mengeluarkan asap berbau gosong dan hanya bisa menghasilkan percikan lemah yang bahkan tidak cukup untuk membuat rambut berdiri. Ruminah Gemintang menuding KUKTPMB telah "mengganggu aliran energi positif" dengan "niat birokratis yang jahat".
+
+## Rapat Gabungan yang Menentukan (atau Tidak)
+
+Situasi yang semakin tak terkendali memaksa diadakannya Rapat Koordinasi Gabungan Tingkat Tinggi (RAKORGABTITI) untuk membahas masa depan Lem Rekat-Jagat. Rapat ini diadakan di Ruang Serbaguna Abadi Jaya, sebuah ruangan megah dengan karpet tebal, lampu kristal redup, dan meja kayu mahoni raksasa berbentuk oval yang permukaannya begitu mengkilap hingga bisa digunakan untuk bercermin (atau, dalam kasus Basuki Plintir, memeriksa apakah dasinya sudah lurus sempurna).
+
+Basuki Plintir datang dengan membawa setumpuk diagram alir yang menunjukkan bagaimana Lem Rekat-Jagat dapat merevolusi sistem pengarsipan nasional. Ruminah Gemintang membawa seorang "pakar feng shui adhesif" yang membawa kompas lo pan raksasa dan terus bergumam tentang "naga air yang terperangkap dalam molekul polimer". Joko Sendu dipaksa hadir, duduk di ujung meja terjepit di antara dua asisten menteri yang saling melirik curiga. Ia membawa botol termos jus bit kesayangannya, karena rapat diperkirakan akan berlangsung lama dan ia butuh asupan gula (dan keberanian). Piko ditinggal di laboratorium, dengan instruksi tegas untuk tidak menjilat apa pun yang tampak berkilau.
+
+Rapat dimulai dengan Basuki Plintir memaparkan visinya tentang "Indonesia Tertib Dokumen 2045" yang dimungkinkan oleh Lem Rekat-Jagat. Presentasinya berlangsung selama 45 menit, lengkap dengan slide PowerPoint yang menunjukkan contoh map berwarna salmon yang disegel dengan sempurna. Para peserta rapat mulai menguap.
+
+Kemudian giliran Ruminah Gemintang. Ia berbicara tentang "gelombang energi adhesif" dan bagaimana Lem Rekat-Jagat bisa digunakan untuk "memperkuat medan aura nasional" dan "menangkal energi negatif dari luar angkasa". Ia bahkan mendemonstrasikan potensi "mengawang" dengan mencoba melompat-lompat kecil di tempat, yang hanya menghasilkan bunyi debuman pelan di karpet tebal. Pakar feng shui adhesifnya mengukur arah angin dalam ruangan dengan kompasnya dan menyatakan bahwa energi lem paling kuat jika disimpan di sudut tenggara ruangan.
+
+Perdebatan sengit pun terjadi. Argumen berkisar dari kelayakan teknis merekatkan 100 juta KTP secara bersamaan hingga dampak metafisik lem pada siklus reinkarnasi capung. Suara meninggi, dokumen dilempar (untungnya tidak ada yang terlipat), dan tuduhan saling dilontarkan.
+
+"Ini adalah penemuan ilmiah, bukan mainan dukun!" seru Basuki Plintir, menunjuk kristal di meja Ruminah.
+
+"Dan ini bukan sekadar soal map warna-warni, Bapak Menteri!" balas Ruminah Gemintang. "Ini soal jiwa bangsa yang perlu direkatkan!"
+
+Di tengah kekacauan itu, Joko Sendu, yang semakin gugup, tanpa sadar memainkan tutup botol termos jus bitnya. Karena tangannya sedikit gemetar dan tutupnya masih agak lengket dari insiden sebelumnya, botol itu terlepas dari genggamannya, terbang melintasi meja, dan mendarat dengan bunyi 'plop' tepat di tengah tumpukan dokumen proposal anggaran kedua kementerian yang baru saja disatukan oleh seorang staf netral dari Kementerian Hal-Hal Tak Terduga.
+
+Cairan ungu pekat jus buah bit tumpah, merembes ke dalam tumpukan tebal kertas HVS 80 gram. Awalnya tidak ada yang memperhatikan, terlalu sibuk berdebat. Namun beberapa saat kemudian, Sudrajat dari KUKTPMB mencoba mengambil kembali proposal anggarannya. Tangannya menempel.
+
+"Eh?" gumamnya, mencoba menarik tangannya. Kertas-kertas itu menempel erat. Ia menarik lebih keras. Tumpukan dokumen itu kini menempel di tangannya seperti sarung tinju kertas.
+
+Melati Wangi dari KPPKLSFMR tertawa kecil, mengira itu lelucon. Ia mencoba mengambil proposalnya sendiri. Tangannya juga menempel.
+
+Kepanikan mulai menyebar. Ternyata, tumpahan kecil Lem Rekat-Jagat yang sebelumnya mengenai tutup botol termos Joko telah bereaksi dengan komponen asam tertentu dalam jus buah bit pekat itu, menciptakan varian lem super instan yang jauh lebih kuat dan lebih cepat kering dari versi aslinya. Cairan ungu itu bukan lagi sekadar jus, tapi perekat super biokimia.
+
+Dalam hitungan menit, situasi di Ruang Serbaguna Abadi Jaya berubah menjadi komedi slapstick birokratis. Basuki Plintir, dalam upaya menyelamatkan diagram alirnya, malah merekatkan dasinya ke permukaan meja mahoni. Ruminah Gemintang, saat mencoba menggunakan kompas lo pan untuk "menetralisir energi negatif lem", malah membuat kompas itu menempel permanen di rambut palsunya. Beberapa staf mencoba saling membantu, namun hanya berakhir dengan saling menempel satu sama lain dalam pose-pose aneh.
+
+Dokumen anggaran kedua kementerian, yang kini menjadi satu blok solid berwarna ungu dan lengket, tergeletak di tengah meja, tak tersentuh.
+
+## Epilog Lengket
+
+Butuh tim khusus dari Dinas Pemadam Kebakaran dan Penyelamatan (yang biasanya menangani kucing di pohon dan cincin tersangkut) untuk membebaskan para pejabat dan staf dari cengkeraman jus bit super lem. Prosesnya memakan waktu berjam-jam dan melibatkan penggunaan pelarut industri dalam jumlah besar, yang meninggalkan bau kimia menyengat di ruangan itu selama berminggu-minggu.
+
+Meja mahoni raksasa mengalami kerusakan permanen. Dasi Basuki Plintir harus dipotong. Rambut palsu Ruminah Gemintang selamat, meskipun kompas lo pan masih menempel sebagai hiasan kepala yang eksentrik.
+
+Blok dokumen anggaran berwarna ungu itu dinyatakan sebagai "Barang Bukti Kejadian Luar Biasa" dan disimpan di gudang arsip KHTTU, di sebelah artefak aneh lainnya seperti mesin fotokopi yang hanya bisa menyalin gambar kentang dan kursi kantor yang berputar melawan arah jarum jam. Tidak ada yang berani menyentuhnya lagi.
+
+Apa yang terjadi dengan Lem Rekat-Jagat yang asli? Tidak ada yang tahu pasti. Joko Sendu, setelah insiden rapat itu, mengambil cuti panjang untuk "pemulihan trauma jus bit" dan fokus merawat Piko. Ketika ia kembali, semua sampel awal Lem Rekat-Jagat di laboratoriumnya telah hilang secara misterius. Beberapa berteori bahwa petugas kebersihan, yang lelah melihat kekacauan, membuangnya. Yang lain menduga Piko, yang bulunya semakin hari semakin kaku, mungkin telah memakan sisanya. Piko sendiri hanya berkedip polos ketika ditanya.
+
+Ironisnya, satu-satunya benda yang tampaknya berhasil direkatkan secara permanen oleh Lem Rekat-Jagat adalah penjepit kertas antik berbentuk tapir milik Basuki Plintir. Joko, dalam kepanikannya sebelum rapat, tak sengaja menumpahkan setetes kecil lem asli ke atasnya saat mencoba membersihkan mejanya. Penjepit kertas itu kini merekat abadi di sudut mejanya, menjadi monumen bisu bagi ambisi birokrasi yang terlalu lengket.
+
+Kementerian Urusan Kertas Terlipat dan Kementerian Pengembangan Potensi Kejut Listrik Statis kembali ke rutinitas mereka, persaingan mereka sedikit mereda oleh kenangan memalukan akan Rapat Gabungan yang Lengket. Basuki Plintir mulai meneliti potensi penggunaan pati singkong sebagai perekat dokumen ramah lingkungan. Ruminah Gemintang mengalihkan fokusnya pada proyek "Pemanfaatan Energi Kinetik Jentikan Jari Serentak".
+
+Dan di suatu tempat di laboratorium bawah tanah yang remang-remang, Joko Sendu akhirnya berhasil menciptakan pelumas engsel pintu yang sempurna. Tidak ada yang menyadarinya. Ia menuangkan jus buah bitnya dengan sangat hati-hati sekarang, dan kadang-kadang, ia bersumpah melihat Piko mencoba berjalan di dinding. Tapi mungkin itu hanya efek samping dari terlalu banyak rapat birokrasi. Dunia terus berputar, atau setidaknya, berusaha untuk tidak menempel pada tempatnya.
+
+---
+**Illustration:** "A absurdly chaotic government meeting room after a superglue incident. A man in a neat suit (Basuki Plintir) has his tie permanently glued flat onto a shiny mahogany conference table. A woman in eccentric clothing (Ruminah Gemintang) has a large Feng Shui compass stuck comically to her wig. Several junior staff members are awkwardly glued to their chairs or to each other in ridiculous poses. In the center of the table sits a thick block of official documents, fused together and stained purple from spilled beet juice. A small, furry hamster (Piko) with slightly stiff fur is cautiously sniffing the edge of the sticky purple mess. The overall style is bright, bureaucratic modernism mixed with slapstick physical comedy and bewilderment."

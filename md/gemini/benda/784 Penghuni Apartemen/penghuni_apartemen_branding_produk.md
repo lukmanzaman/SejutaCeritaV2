@@ -1,0 +1,144 @@
+# Perang Sabun Cuci Piring Antar Lantai
+
+Melati Residensial Plus Ultra. Sebuah nama yang menjanjikan kemewahan melampaui batas, kenyamanan tiada tara, dan mungkin, hanya mungkin, bonus tambahan yang tidak tertera dalam brosur mengkilapnya. Dari luar, bangunan dua puluh lantai ini tampak seperti apartemen kelas menengah lainnya di pinggiran kota yang berjuang keras mempertahankan citranya di tengah kepungan pusat perbelanjaan baru dan kedai kopi dengan nama-nama yang terdengar seperti penyakit langka. Fasadnya berwarna krem yang dulunya optimis, kini mulai menyerah pada polusi udara dan coretan samar berbentuk geometris yang entah bagaimana selalu lolos dari pengawasan petugas keamanan yang lebih sibuk mengamati pergerakan harga saham donat di aplikasi ponselnya.
+
+Namun, seperti kebanyakan hal yang memiliki kata 'Plus Ultra' dalam namanya – mulai dari merk tisu toilet hingga program luar angkasa negara kecil yang ambisius – kenyataan di dalamnya jauh lebih... kompleks. Melati Residensial Plus Ultra adalah rumah bagi sekumpulan individu yang, jika dikumpulkan dalam satu ruangan tanpa pengawasan ketat, kemungkinan besar akan secara tidak sengaja menciptakan bentuk pemerintahan baru yang berdasarkan pada jadwal pembuangan sampah atau memulai aliran kepercayaan yang memuja dispenser air galon di lobi.
+
+Di unit 7B, tinggallah Wawan Pongkoro. Wawan adalah seorang desainer grafis lepas yang nasibnya berosilasi liar antara mendapatkan proyek besar dari perusahaan minuman soda rasa buah naga dan kehabisan mi instan di akhir bulan. Ironisnya, Wawan terobsesi dengan *branding* dan desain kemasan. Ia bisa menghabiskan berjam-jam di supermarket, bukan untuk berbelanja, tapi untuk mengagumi (atau lebih sering, mengkritik dalam hati) bentuk botol saus sambal, pemilihan jenis huruf pada kemasan keripik kentang, atau skema warna pada kotak sereal sarapan yang menurutnya "secara psikologis menipu konsumen untuk percaya bahwa serat adalah sesuatu yang menyenangkan." Namun, untuk semua pengetahuannya tentang citra produk, branding pribadinya adalah sebuah studi kasus tentang kekacauan: rambutnya seringkali terlihat seperti baru saja beradu argumen sengit dengan sisir dan kalah telak, pakaiannya cenderung pada spektrum warna "luntur karena salah cuci", dan satu-satunya hal konsisten tentang dirinya adalah ketidakkonsistenannya dalam membayar iuran kebersihan bulanan.
+
+Suatu Selasa pagi yang lembap, ketika matahari baru saja berhasil menembus lapisan tipis kabut asap pabrik tahu terdekat, bel pintu unit Wawan berbunyi dengan nada sumbang yang mengingatkannya pada lagu tema serial detektif era 80-an yang gagal total. Di depan pintu, tergeletak sebuah paket kardus berwarna coklat kusam, tanpa alamat pengirim, hanya tulisan tangan cakar ayam yang samar-samar terbaca "Untuk Penghuni Beruntung".
+
+Wawan, yang tingkat keberuntungannya biasanya setara dengan menemukan kaus kaki yang serasi di laci tanpa menyalakan lampu, membawa paket itu masuk dengan curiga. Isinya adalah sebuah botol plastik bening berisi cairan hijau neon yang mencolok, ditutup dengan tutup model *flip-top* berwarna oranye terang yang sepertinya salah ukuran. Labelnya adalah mimpi buruk desain grafis: gambar kartun komet tersenyum lebar dengan mata juling, terbang melintasi galaksi yang dilukis asal-asalan dengan cat air anak TK. Di bawahnya, dengan jenis huruf *Comic Sans* yang dibenci Wawan melebihi kecoak di dapur, tertera nama produk: **KILAU KOMET - Sabun Cuci Piring Daya Ledak!**
+
+"Daya ledak?" gumam Wawan, alisnya terangkat. "Ini sabun cuci piring atau amunisi?" Dia membalik botol itu. Tidak ada daftar bahan, tidak ada logo perusahaan, tidak ada tanggal kedaluwarsa. Hanya ada slogan tambahan di bagian belakang, dicetak miring dengan warna kuning menyilaukan: *"Membersihkan Noda Membandel Hingga ke Akar Masalahnya!"*
+
+Ini adalah branding terburuk yang pernah Wawan lihat sepanjang karirnya yang penuh dengan pengamatan branding buruk. Namun, ada sesuatu yang aneh. Saat ia membuka tutupnya, aroma yang menguar bukanlah aroma lemon sintetis atau pinus palsu yang biasa ditemui pada produk sejenis. Aromanya... unik. Sulit dideskripsikan. Seperti campuran rumput laut kering, ozon setelah badai petir, dan sedikit aroma samar roti panggang yang baru matang. Anehnya, tidak tidak menyenangkan.
+
+## Demonstrasi Menggemparkan di Dapur 7B
+
+Didorong oleh rasa penasaran profesional (dan fakta bahwa sabun cuci piringnya yang biasa sudah habis dan ia terlalu malas turun ke warung), Wawan memutuskan untuk mencoba Kilau Komet. Targetnya adalah tumpukan piring kotor sisa makan malam kemarin – nasi goreng spesial dengan ekstra acar timun yang meninggalkan residu minyak membandel.
+
+Sesuai instruksi tak tertulis dari alam semesta produk pembersih, Wawan menuangkan sedikit cairan hijau neon itu ke spons basah. Cairan itu terasa sedikit lebih kental dari biasanya, hampir seperti gel. Begitu bertemu air, keajaiban (atau mungkin bencana kimia skala kecil) dimulai. Busa yang dihasilkan tidak hanya banyak, tapi juga memiliki kilauan warna-warni seperti gelembung minyak di atas genangan air hujan.
+
+Wawan mulai menggosok piring pertama. Noda minyak dan sisa acar yang biasanya membutuhkan usaha ekstra, lenyap seketika. Bukan hanya bersih, piring itu tampak... *lebih* bersih dari baru. Permukaannya berkilau dengan intensitas yang hampir menyilaukan. Wawan mencoba piring kedua, sebuah piring keramik tua dengan noda teh permanen yang sudah ada sejak ia pindah ke apartemen itu lima tahun lalu. Noda itu, yang telah menahan gempuran berbagai merk sabun dan doa-doa putus asa, hilang tanpa jejak setelah sekali usap.
+
+"Wow," kata Wawan pada dirinya sendiri, lalu pada spons di tangannya. "Kau ini apa sebenarnya?"
+
+Dia melanjutkan mencuci seluruh tumpukan piring dengan kecepatan dan efisiensi yang belum pernah ia capai sebelumnya. Bahkan panci bekas memasak rendang yang gosong di bagian bawahnya, yang biasanya membutuhkan rendaman semalaman dan ritual penggosokan yang melibatkan sumpah serapah, kini bersih mengkilap hanya dalam hitungan detik. Ketika selesai, dapur Wawan tidak hanya bersih, tapi juga dipenuhi aroma Kilau Komet yang aneh namun memikat itu.
+
+Namun, efek Kilau Komet tidak berhenti di situ. Saat membilas tangannya, Wawan merasa kulitnya menjadi luar biasa halus. Ia kemudian menyadari bahwa goresan kecil di jarinya akibat membuka kaleng sarden kemarin juga tampak memudar lebih cepat dari biasanya. Dan yang paling aneh, ia merasa sedikit lebih optimis tentang prospek tagihan listrik bulan depan. Ini jelas bukan sekadar sabun cuci piring biasa.
+
+Sementara itu, di koridor lantai 7, aroma unik Kilau Komet mulai merayap keluar dari bawah pintu unit 7B. Bu Laksmi, penghuni unit 7D, yang memiliki indra penciuman setajam elang dan bakat menyebarkan informasi (akurat maupun tidak) secepat koneksi internet fiber optik (yang sayangnya belum tersedia di Melati Residensial Plus Ultra), mengendus udara dengan curiga. "Bau apa ini?" gumamnya pada pot kaktus kesayangannya yang ia beri nama 'Durio'. "Bukan bau masakan Wawan yang biasanya agak gosong. Ini... baru."
+
+Di ujung lain koridor, Pak Broto, pensiunan auditor internal dari sebuah perusahaan tekstil multinasional yang kini mendedikasikan masa pensiunnya untuk mengaudit segala aspek kehidupan di apartemen, dari tingkat kebersihan gagang pintu lift hingga kepatuhan jadwal penyiraman tanaman di balkon, berhenti sejenak. Ia mengeluarkan buku catatan kecilnya yang legendaris – sebuah buku bersampul kulit imitasi warna coklat tua yang berisi grafik, tabel, dan catatan kaki tentang fluktuasi suhu air panas, frekuensi suara dengungan kulkas tetangga, hingga analisis tren warna keset di depan pintu setiap unit. Dengan pensil mekanik kesayangannya, ia menulis: *Selasa, 10:15. Terdeteksi anomali olfaktori di sekitar unit 7B. Aroma tak terklasifikasi. Deskripsi: Kompleks, sedikit mineral, ada hint citrus samar tapi bukan lemon. Investigasi lanjutan diperlukan. Potensi pelanggaran klausul 4.b. tentang Emisi Aroma Tak Dikenal.*
+
+Tanpa disadari Wawan, Kilau Komet tidak hanya membersihkan piringnya, tapi juga mulai mengaduk-aduk ketenangan (yang relatif) di Melati Residensial Plus Ultra.
+
+## Munculnya Sang Pesaing Korporat
+
+Dunia produk pembersih, seperti halnya politik atau acara reuni sekolah, jarang sekali membiarkan satu pemain mendominasi tanpa tantangan. Beberapa hari setelah kemunculan misterius Kilau Komet, sebuah kekuatan baru yang jauh lebih terorganisir dan, terus terang, jauh lebih membosankan, mulai menunjukkan taringnya.
+
+Di lantai 9, tepat dua lantai di atas kekacauan minimalis Wawan, tinggallah Bambang Jatmiko. Bambang adalah antitesis Wawan dalam segala hal. Ia adalah seorang *Account Executive* senior di sebuah agensi periklanan besar bernama "Citra Gemilang Nusantara Persada", sebuah nama yang sepertinya dipilih oleh komite yang terdiri dari kamus sinonim dan generator nama korporat acak. Bambang selalu berpakaian rapi, bahkan saat hanya membuang sampah – kemeja lengan panjangnya selalu disetrika sempurna, sepatunya mengkilap, dan rambutnya ditata dengan gel dalam jumlah yang cukup untuk menahan angin topan skala kecil. Mottonya dalam hidup adalah "Brand adalah Segalanya, Sisanya Hanyalah Detail Teknis".
+
+Bambang mencium aroma Kilau Komet yang sesekali terbawa angin melalui jendela dapurnya yang menghadap ke arah yang sama dengan unit Wawan. Awalnya ia mengabaikannya sebagai "bau aneh dari unit bawah", tapi ketika ia mendengar beberapa tetangga mulai berbisik-bisik tentang "sabun ajaib hijau" yang bisa membersihkan dosa masa lalu (sebuah rumor yang jelas dipelintir oleh Bu Laksmi), insting marketing Bambang mulai berdering seperti alarm kebakaran.
+
+"Sabun tanpa brand? Tanpa *unique selling proposition* yang jelas? Tanpa *target audience* yang terdefinisi?" Bambang bergumam pada dirinya sendiri sambil menyeruput kopi *single origin* dari cangkir keramik minimalisnya. "Ini adalah kekacauan! Pasar ini membutuhkan struktur! Membutuhkan... branding!"
+
+Kebetulan (atau mungkin takdir korporat), agensi Bambang baru saja memenangkan klien baru: sebuah perusahaan konglomerat kimia raksasa yang ingin meluncurkan produk sabun cuci piring baru yang revolusioner. Revolusionernya bukan pada formulanya – yang menurut bocoran dari tim R&D sebenarnya cukup standar – tapi pada *branding*-nya.
+
+Maka, lahirlah **Bersih Maksimal 9000 - Solusi Higienis Total untuk Dapur Modern Anda™**. Nama yang terdengar kuat, teknis, dan sedikit mengintimidasi. Kemasannya didesain oleh tim terbaik Citra Gemilang Nusantara Persada: botol plastik putih bersih dengan lekukan ergonomis yang "dioptimalkan secara saintifik untuk genggaman tangan rata-rata orang Asia Tenggara", label berwarna biru korporat dan perak metalik, menampilkan grafik abstrak gelombang air dan kilauan bintang. Jenis hurufnya adalah *Helvetica Neue Bold Condensed*, pilihan yang aman dan menegaskan profesionalisme. Aromanya? "Kesegaran Pegunungan Sintetis Pagi Hari", sebuah aroma yang diciptakan di laboratorium setelah menganalisis 5.000 sampel udara pegunungan dan menyimpulkan bahwa konsumen sebenarnya lebih menyukai bau pembersih lantai daripada bau gunung asli.
+
+Bambang, melihat peluang emas untuk mendominasi pasar mikro di Melati Residensial Plus Ultra sekaligus menguji coba strategi marketingnya sebelum peluncuran nasional, memutuskan untuk menjadikan apartemen ini sebagai medan perangnya. Misinya: Mengalahkan Kilau Komet yang misterius dan tanpa merk itu, dan menjadikan Bersih Maksimal 9000 sebagai pilihan utama setiap penghuni.
+
+"Ini bukan sekadar tentang sabun cuci piring," kata Bambang pada pantulan dirinya di cermin kamar mandi yang berkilauan (berkat prototipe Bersih Maksimal 9000). "Ini tentang supremasi brand. Ini tentang menunjukkan pada dunia... eh, maksudku, pada penghuni apartemen ini... kekuatan dari pesan yang terstruktur dan citra yang konsisten!"
+
+Perang Sabun Cuci Piring Antar Lantai baru saja akan dimulai. Dan tak seorang pun, bahkan Pak Broto dengan buku catatannya, bisa memprediksi betapa absurdnya pertempuran ini nantinya.
+
+## Eskalasi Aroma dan Perang Gerilya di Lorong
+
+Kehidupan di Melati Residensial Plus Ultra mulai terpolarisasi. Seperti perdebatan abadi antara bubur diaduk atau tidak diaduk, para penghuni kini terbagi menjadi dua kubu yang tak terdamaikan: Tim Kilau Komet dan Tim Bersih Maksimal 9000.
+
+Tim Kilau Komet, yang awalnya hanya terdiri dari Wawan dan beberapa tetangga yang secara tak sengaja mencicipi keajaiban pembersihannya (biasanya setelah meminjam sedikit dari Wawan dengan alasan kehabisan garam atau menanyakan resep acar timun), tumbuh secara organik. Kekuatan utama mereka adalah hasil nyata. Piring-piring di unit mereka berkilauan seperti harta karun bajak laut. Gelas-gelas menjadi begitu bening hingga beberapa kali terjadi insiden kecil menabrak pintu kaca lemari karena tidak terlihat. Rumor tentang kemampuan Kilau Komet semakin liar: ada yang bilang bisa menghilangkan karat pada sepeda tua, ada yang mengklaim bisa membuat tanaman hias berbunga di luar musim, bahkan ada yang bersumpah melihat noda kopi di kemeja favoritnya lenyap hanya dengan menatap botol Kilau Komet dengan penuh harap. Tentu saja, sebagian besar ini adalah hasil imajinasi yang dibumbui oleh aroma aneh sabun itu dan gosip Bu Laksmi.
+
+Tim Bersih Maksimal 9000, di sisi lain, dimotori oleh kampanye agresif Bambang Jatmiko. Bambang menerapkan strategi marketing multi-platform yang biasanya ia gunakan untuk klien-klien kakapnya, namun diskalakan untuk lingkungan apartemen.
+
+Pertama, ia meluncurkan kampanye poster. Lorong-lorong apartemen tiba-tiba dipenuhi poster mengkilap Bersih Maksimal 9000, menampilkan slogan-slogan seperti "Kebersihan Adalah Investasi Masa Depan Dapur Anda" atau "9 dari 10 Ahli Kebersihan (yang Kami Bayar) Merekomendasikan". Poster-poster ini seringkali ditempel di tempat-tempat strategis: di sebelah tombol lift, di atas kotak surat, bahkan satu kali nekat ditempel di pintu unit Pak Broto (yang langsung dicabut dan dicatat sebagai "Pelanggaran Estetika Koridor Tingkat Berat").
+
+Kemudian, muncul selebaran di bawah pintu. Setiap pagi, penghuni akan menemukan brosur lipat tiga berkualitas tinggi, menjelaskan "Teknologi Micro-Scrubbing Ionik™" (sebuah istilah yang ditemukan tim kreatif Bambang setelah sesi brainstorming yang melibatkan banyak kopi dan sedikit tidur) dan menawarkan diskon perkenalan yang rumit melibatkan pembelian ganda dan kode QR yang mengarah ke survei kepuasan pelanggan yang panjangnya minta ampun.
+
+Puncaknya adalah *jingle*. Bambang berhasil meyakinkan (atau mungkin menyuap dengan voucher belanja) petugas keamanan muda untuk memutar *jingle* Bersih Maksimal 9000 melalui sistem pengeras suara lift. *Jingle* itu, sebuah melodi pop ceria dengan lirik tentang "kilau maksimal" dan "higienis total", diputar berulang-ulang selama dua hari penuh sebelum akhirnya dihentikan secara paksa oleh Pak Broto yang mengancam akan melakukan audit mendalam terhadap penggunaan fasilitas umum untuk kepentingan komersial pribadi.
+
+Sementara Bambang sibuk dengan perang korporatnya, Wawan merasa semakin kesal. Bukan karena ia peduli pada pangsa pasar sabun cuci piring, tapi karena ia merasa branding Kilau Komet yang buruk itu justru memiliki pesona tersendiri. Ia melihat kampanye Bambang sebagai serangan terhadap keindahan dalam ketidaksempurnaan.
+
+"Dia tidak mengerti," gerutu Wawan sambil menatap botol Kilau Komet di wastafelnya. Cahaya dari jendela memantul pada cairan hijau neon itu, membuatnya tampak bersinar dari dalam. "Branding itu bukan hanya tentang logo mengkilap dan slogan kosong. Ini tentang... jiwa! Tentang kejujuran! Tentang komet tersenyum dengan mata juling!"
+
+Dipicu oleh campuran idealisme desain, iritasi pada Bambang, dan mungkin sedikit efek samping menghirup aroma Kilau Komet terlalu banyak, Wawan memutuskan untuk melakukan serangan balik. Bukan dengan membuat desain yang bagus untuk Kilau Komet, tapi justru sebaliknya. Ia akan membuat kampanye *anti-branding*.
+
+Wawan mulai membuat poster tandingan menggunakan kertas buram dan spidol warna-warni. Posternya menampilkan gambar tangan yang lebih buruk dari aslinya: Komet yang kini terlihat agak sedih, dengan tulisan tangan acak-acakan berbunyi: **"KILAU KOMET: Mungkin Aneh, Tapi Beneran Bersih. Gak Pake Bohong Pake Istilah Canggih™."** Atau poster lain dengan gambar spons cuci piring yang tampak kelelahan: **"Capek Denger Jingle? Cobain Yang Ini. Diem-Diem Noda Ilang."**
+
+Poster-poster Wawan ditempel secara acak di sebelah poster Bersih Maksimal 9000, menciptakan kontras visual yang mencolok antara estetika korporat yang dipoles dan kejujuran brutal desain amatir. Anehnya, beberapa penghuni justru lebih tertarik pada poster Wawan. Mereka merasa itu lebih "relatable" dan "jujur".
+
+Bu Laksmi, tentu saja, punya teorinya sendiri. "Sudah kuduga!" serunya pada Durio, kaktusnya. "Yang hijau itu pasti dari luar angkasa, makanya aneh. Yang biru itu alat pemerintah untuk mengendalikan pikiran kita lewat busa sabun! Kita harus waspada!" Teorinya menyebar lebih cepat dari aroma kedua sabun itu digabungkan.
+
+Di tengah kekacauan ini, ada satu detail kecil yang terabaikan oleh hampir semua orang. Pipa air di Melati Residensial Plus Ultra memang sudah tua. Kadang-kadang, terutama di pagi hari atau saat penggunaan air sedang tinggi, air yang keluar dari keran berwarna sedikit kecoklatan, seperti teh encer. Teknisi gedung sudah beberapa kali memeriksanya, mengangkat bahu, dan mengatakan itu "karakteristik bangunan tua" atau "mineral alami" sebelum kembali mengamati harga saham donat. Tak seorang pun menganggapnya penting. Itu hanyalah salah satu keanehan hidup di Melati Residensial Plus Ultra. Keanehan yang sebentar lagi akan menjadi pusat perhatian.
+
+## Rapat Darurat Deterjen dan Busa Pelangi Jupiter
+
+Ketegangan di Melati Residensial Plus Ultra mencapai puncaknya. Perang dingin sabun cuci piring telah merembes ke dalam sendi-sendi kehidupan berkomunitas. Percakapan di lift menjadi canggung, kelompok arisan terpecah berdasarkan preferensi sabun, bahkan pertandingan catur antar bapak-bapak di pos keamanan sempat terhenti karena perdebatan sengit tentang daya larut lemak antara Kilau Komet dan Bersih Maksimal 9000. Jelas, sesuatu harus dilakukan.
+
+Maka, diumumkanlah Rapat Darurat Penghuni dengan agenda tunggal: "Menyelesaikan Krisis Deterjen dan Mengembalikan Keharmonisan Koridor". Rapat diadakan di aula serbaguna apartemen, sebuah ruangan ber-AC sentral yang suhunya selalu terlalu dingin atau terlalu panas, tidak pernah pas, dan dihiasi lukisan pemandangan gunung abstrak yang warnanya sudah agak pudar.
+
+Malam itu, aula penuh sesak. Di satu sisi, duduk para pendukung Bersih Maksimal 9000, dipimpin oleh Bambang Jatmiko yang berdiri tegap di depan layar proyektor, siap dengan presentasi PowerPoint 50 *slide*-nya yang berjudul "Sinergi Higienis: Meraih Masa Depan Dapur Bersama Bersih Maksimal 9000". Ia mengenakan setelan terbaiknya, seolah akan melakukan presentasi di depan dewan direksi, bukan di depan tetangga yang sebagian masih memakai sandal jepit.
+
+Di sisi lain, bergerombol para loyalis Kilau Komet, tampak lebih santai namun penuh keyakinan. Wawan Pongkoro duduk di barisan depan, tidak membawa apa-apa kecuali satu botol Kilau Komet yang setengah penuh dan sebuah piring keramik yang sangat, sangat kotor. Piring itu adalah milik legendaris Pak Broto, yang konon memiliki noda misterius yang tidak bisa hilang selama bertahun-tahun, menjadi semacam artefak penguji bagi setiap produk pembersih baru yang masuk ke apartemen.
+
+Bu Laksmi duduk di tengah, matanya bergerak cepat dari satu kubu ke kubu lain, siap mencatat setiap perkembangan untuk disebarkan nanti (dengan sedikit bumbu tambahan, tentu saja). Pak Broto sendiri duduk paling belakang, buku catatan dan pensil mekaniknya siap, wajahnya datar seperti laporan audit akhir tahun.
+
+Rapat dimulai dengan pidato pembukaan dari ketua RT yang berusaha menenangkan suasana dengan lelucon garing tentang busa sabun yang meluap, yang disambut dengan keheningan canggung. Kemudian, Bambang maju ke depan.
+
+Presentasinya adalah sebuah mahakarya retorika korporat. Ia berbicara tentang *market share*, *brand awareness*, *emotional connection*, dan *value proposition*. Ia menampilkan grafik batang, diagram lingkaran, dan *word cloud* yang penuh dengan kata-kata seperti "inovasi", "kepercayaan", "kilau", dan "maksimal". Para pendukungnya mengangguk-angguk setuju, terpesona oleh jargon dan animasi *slide* yang halus. Namun, sebagian besar penghuni lain mulai terlihat bosan, beberapa bahkan menguap.
+
+Setelah hampir tiga puluh menit monolog Bambang, giliran Wawan. Ia berjalan ke depan dengan langkah santai, meletakkan piring kotor Pak Broto dan botol Kilau Komet di atas meja.
+
+"Saya tidak punya *slide*," kata Wawan. "Saya tidak punya grafik. Saya cuma punya ini." Ia mengangkat piring kotor itu. "Ini piring Pak Broto. Legendaris. Katanya nodanya sudah ada sejak zaman dinosaurus membangun piramida." (Pak Broto mendengus dari belakang, tapi tidak membantah).
+
+Wawan meminta seember air dari petugas kebersihan. Dan di sinilah segalanya mulai menjadi aneh. Air yang dibawa petugas kebersihan kebetulan diambil dari keran di pantry aula, yang pipanya termasuk yang paling sering mengeluarkan air berwarna teh.
+
+Wawan menuangkan sedikit Kilau Komet ke spons, lalu mencelupkannya ke dalam air berwarna teh itu. Begitu sabun hijau neon bertemu dengan air yang kaya akan "mineral alami" (atau apa pun itu), reaksi yang terjadi jauh lebih dahsyat dari biasanya. Busa yang keluar tidak hanya melimpah, tapi juga berputar-putar dengan warna-warna psikedelik – ungu, biru, hijau, emas, merah muda – seperti miniatur galaksi dalam ember. Aroma Kilau Komet memenuhi ruangan, kini lebih kuat, lebih kompleks, seperti campuran hutan hujan tropis, bengkel logam, dan toko roti Prancis sekaligus.
+
+"Lihat?" kata Wawan, sedikit terkejut sendiri dengan efek visualnya. Ia mulai menggosok piring Pak Broto dengan spons berwarna-warni itu. Noda legendaris itu... lenyap seketika. Bukan hanya lenyap, tapi bagian piring yang digosok tampak memancarkan cahaya lembutnya sendiri.
+
+Para penghuni terkesiap. Bahkan Bambang berhenti mengagumi *slide* terakhirnya.
+
+Tapi kemudian, busa di ember mulai meluap. Bukan meluap biasa, tapi mengembang dengan kecepatan yang mengkhawatirkan, memanjat keluar ember, merayap di lantai seperti makhluk hidup berwarna pelangi. Busa itu menyentuh coretan spidol permanen di dinding aula – sisa dari acara ulang tahun anak penghuni lantai 3 minggu lalu – dan coretan itu lenyap seperti ditarik ke dimensi lain.
+
+"Astaga!" pekik Bu Laksmi. "Itu bukan sabun! Itu... portal!"
+
+Kekacauan meletus. Orang-orang mulai panik melihat busa yang terus mengembang, kini mulai membentuk pola-pola geometris yang aneh di lantai. Bambang mencoba mengembalikan perhatian dengan mengklik *slide* berikutnya, tapi tidak ada yang peduli lagi pada "Strategi Penetrasi Pasar Kuartal Keempat". Pak Broto, bukannya panik, malah sibuk mencatat dengan detail fenomena busa tersebut, menggambar sketsa pola-pola aneh yang terbentuk.
+
+Di tengah keributan, pintu di ujung aula terbuka. Seorang pria tua dengan rambut putih acak-acakan, mengenakan jas lab yang ternoda berbagai warna, dan kacamata tebal melorot di hidungnya, melangkah masuk. Itu adalah Dr. Purnama, penghuni misterius lantai paling atas yang jarang terlihat, yang dikabarkan sebagai ilmuwan gila atau pensiunan ahli kimia parfum.
+
+"Oh, tidak," gumam Dr. Purnama, melihat busa warna-warni yang kini hampir mencapai lutut. "Eksperimen #734 bocor lagi rupanya. Saya bilang pada kurir itu untuk *tidak* meninggalkannya di depan pintu sembarangan!"
+
+## Epilog Beraroma Lumut Langka dan Ambisi Baru
+
+Terungkaplah sudah misteri Kilau Komet. Itu bukanlah produk komersial, apalagi senjata alien atau alat cuci otak pemerintah. Itu adalah hasil sampingan yang tidak disengaja dari penelitian Dr. Purnama. Sang doktor, dalam usahanya menciptakan serum pembersih universal yang bisa menghilangkan segala jenis kotoran dari permukaan apa pun tanpa merusaknya, secara tidak sengaja mencampurkan ekstrak lumut bioluminesen langka (yang ternyata tumbuh subur di dalam tangki air utama apartemen yang jarang dibersihkan, menjadi penyebab air berwarna teh) dengan katalis berbasis silikon organik temuannya. Hasilnya adalah sabun cuci piring super efektif dengan efek samping visual yang spektakuler saat bertemu dengan air 'kaya mineral' dari pipa apartemen.
+
+"Saya menyebutnya 'Pembersih Partikulat Proto-Molekuler'," jelas Dr. Purnama di tengah aula yang kini lantainya dilapisi lapisan tipis busa berwarna pelangi yang mulai mereda. "Tapi sepertinya 'Kilau Komet' lebih menarik, ya? Aroma aneh itu? Efek samping dari lumutnya. Seharusnya tidak berbahaya, paling hanya menyebabkan pengguna sementara waktu berbicara dalam pantun atau merasa ingin menata ulang koleksi perangkonya berdasarkan warna."
+
+Penyebab aroma dan keefektifan Kilau Komet, yang selama ini menjadi misteri dan bahan perdebatan, ternyata tersembunyi di tempat yang paling jelas: infrastruktur apartemen itu sendiri. Air yang mereka gunakan setiap hari adalah katalis rahasianya. Bukti itu ada di depan mata, mengalir dari keran, namun terabaikan karena dianggap sebagai ketidaknyamanan biasa.
+
+Perang Sabun Cuci Piring pun berakhir antiklimaks. Bambang Jatmiko, melihat presentasinya diabaikan dan produk unggulannya kalah telak oleh eksperimen sains yang bocor, tampak terpukul selama beberapa menit. Namun, jiwa marketingnya segera bangkit. "Tunggu!" serunya. "Ini... ini adalah *story*! Kisah otentik! Kita bisa membranding ini! 'Kilau Komet: Sabun Ajaib dari Tangki Air Anda Sendiri!' Atau mungkin, 'Pengalaman Membersihkan yang Tak Terduga dari Dr. Purnama'!" Ia sudah mengeluarkan tabletnya, mulai mencatat ide *campaign* baru.
+
+Wawan Pongkoro, di sisi lain, merasa tercerahkan. Bukan tentang pentingnya branding yang baik, tapi tentang potensi kekacauan kreatif. Ia mendekati Dr. Purnama. "Dok," katanya dengan mata berbinar. "Bagaimana kalau kita kembangkan ini? Saya bisa bantu desain kemasannya! Mungkin kita bisa buat 'Pel Lantai Anti Gravitasi Ringan'? Atau 'Pembersih Jendela Penembus Dimensi'? Atau 'Lenyap Noda Membandel Pikiran'?"
+
+Dr. Purnama menatap Wawan sejenak, lalu tersenyum tipis. "Anak muda, ide Anda menarik. Tapi mungkin kita mulai dengan sesuatu yang lebih sederhana dulu. Seperti sabun yang tidak membuat orang berpantun?"
+
+Kehidupan di Melati Residensial Plus Ultra perlahan kembali normal, atau setidaknya, ke tingkat keanehan yang biasa mereka jalani. Kilau Komet ditarik dari peredaran (meskipun beberapa botol masih disimpan secara diam-diam oleh penghuni untuk 'keperluan darurat'), dan Bersih Maksimal 9000 akhirnya diluncurkan secara nasional dengan sukses moderat, meskipun tanpa *jingle* di lift apartemen.
+
+Pak Broto menambahkan bab baru di buku catatannya: "Analisis Komparatif Fenomena Busa Psikedelik dan Potensi Dampaknya pada Struktur Molekuler Keramik Lantai Aula Serbaguna". Bu Laksmi menciptakan teori baru: Dr. Purnama sebenarnya adalah agen rahasia yang menyamar, menggunakan sabun sebagai alat komunikasi dengan markas bawah tanah di bawah apartemen.
+
+Dan narator cerita ini? Yah, harus diakui, mungkin ada beberapa detail yang sedikit dilebih-lebihkan demi efek dramatis. Apakah busanya benar-benar berwarna seperti pelangi setelah badai petir di Jupiter? Apakah Wawan benar-benar hampir menciptakan produk bernama 'Lenyap Noda Membandel Pikiran'? Sulit dikatakan. Ingatan kolektif para penghuni tentang malam itu agak kabur, terdistorsi oleh aroma aneh dan kilauan busa yang memukau. Yang pasti, sejak saat itu, setiap kali air keran berwarna sedikit kecoklatan, para penghuni Melati Residensial Plus Ultra akan saling pandang dengan senyum penuh rahasia, seolah berbagi kenangan akan perang sabun cuci piring yang paling absurd dalam sejarah apartemen.
+
+---
+**Illustration:** "A chaotic apartment community hall meeting. Psychedelic, rainbow-colored soap foam overflows from a bucket, creeping across the floor and dissolving a permanent marker scribble on the wall. In the center, a casually dressed man (Wawan) holds a ridiculously clean plate, looking surprised. A sharply dressed man (Bambang) stares in disbelief at his ignored corporate PowerPoint presentation. An elderly woman (Bu Laksmi) points excitedly at the foam. An old man in the background (Pak Broto) meticulously takes notes in a small book amidst the chaos. An old scientist in a stained lab coat (Dr. Purnama) stands at the doorway looking dismayed. The overall atmosphere is absurdly dramatic yet mundane."

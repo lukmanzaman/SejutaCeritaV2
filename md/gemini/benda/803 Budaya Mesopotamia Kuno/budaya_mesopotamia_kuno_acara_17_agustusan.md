@@ -1,0 +1,70 @@
+# Dekrit Sabun dan Minyak Wijen di Tepian Eufrat KW
+
+## Kedatangan Petugas Sensus yang Malang
+
+Agus Prawirotomo, seorang pria yang nasibnya tampaknya dirancang oleh komite yang sedang mabuk berat, memarkir motor bebeknya yang sama lelahnya dengan semangat hidupnya. Di depannya terbentang gerbang masuk Kelurahan Tigris-Eufrat Asri. Nama itu sendiri sudah merupakan alarm bahaya pertama, sejenis peringatan halus bahwa kewarasan adalah barang impor yang mahal di sini. Agus, petugas sensus rendahan dengan cita-cita setinggi plafon kantor kelurahan tempat dia biasa mengisi formulir, hanya ingin menyelesaikan tugasnya: mendata jumlah jiwa, ternak (jika ada), dan tingkat kepuasan terhadap layanan pengangkutan sampah. Tapi gerbang itu… oh, gerbang itu.
+
+Alih-alih gapura bambu runcing standar perayaan 17 Agustusan, yang berdiri adalah replika Gerbang Ishtar yang terbuat dari triplek bekas, dicat biru menyala dengan motif banteng dan naga yang lebih mirip persilangan antara sapi kurang gizi dan cicak obesitas. Bendera merah putih memang berkibar, tapi diapit oleh dua standar aneh bergambar simbol paku (cuneiform) yang kalau diterjemahkan asal-asalan oleh Agus berbunyi seperti "Diskon 50% Ziggurat Mini" atau "Awas Anjing Galak Beraksara Paku".
+
+"Selamat datang di tanah para legislator sabun batangan dan ahli perminyakan wijen," gumam Agus pada dirinya sendiri, sebuah kebiasaan yang berkembang pesat sejak ia ditugaskan ke wilayah-wilayah paling absurd di peta birokrasi. Ia melangkah masuk, disambut pemandangan yang membuat otaknya melakukan senam lantai tanpa pemanasan. Warga lalu-lalang mengenakan kombinasi pakaian yang membingungkan: atasan batik dipadu rok *kaunakes* wol kasar ala Sumeria, peci hitam bertengger di atas ikat kepala Babilonia, dan sandal jepit Swallow dengan aksen tali emas imitasi. Anak-anak kecil berlarian membawa obor bambu yang ujungnya diganti replika kepala singa terakota. Udara dipenuhi aroma aneh, campuran antara kemenyan, minyak wijen tengik, dan bau khas cat tembok murah yang baru kering. Besok adalah 17 Agustus, dan kelurahan ini jelas merayakannya dengan cara yang… berbeda. Sangat, sangat berbeda.
+
+Kantor Kelurahan Tigris-Eufrat Asri adalah bangunan satu lantai sederhana yang berusaha keras tampil megah dengan tambahan pilar-pilar kardus bercat emas di depannya. Di dalamnya, Agus menemukan sumber utama keanehan lokal: Pak Hammurabi Bejo, Lurah setempat. Pria paruh baya berperut buncit itu duduk di balik meja mahoni imitasi yang penuh ukiran naga Jawa campur Lamassu (banteng bersayap penjaga gerbang Mesopotamia). Ia mengenakan beskap Jawa lengkap dengan blangkon, tapi di lehernya tergantung kalung besar dengan liontin berupa tablet sabun batangan berwarna coklat lumpur yang penuh goresan mirip tulisan paku.
+
+"Ah, tamu dari Pusat Peradaban Luar!" sambut Pak Bejo dengan suara menggelegar yang sepertinya dipinjam dari orator pasar obat. "Ada perlu apa kau menjejakkan sandalmu di tanah yang diberkahi Sungai Tigris dan Eufrat cabang Ciliwung ini?"
+
+Agus, mencoba mempertahankan profesionalisme yang sudah retak, menyodorkan surat tugasnya. "Saya Agus Prawirotomo, Pak Lurah. Dari Badan Pusat Statistik. Hanya ingin melakukan pendataan rutin…"
+
+Pak Bejo mengamati surat itu seolah-olah itu adalah tablet kutukan dari peradaban saingan. "Statistik? Angka-angka fana? Di sini kami berpedoman pada *Codex Hammurabi Asri*, hukum yang terukir abadi!" Ia menunjuk tablet sabun di lehernya dengan bangga. "Lihat ini! Baru saja kuperbarui pasal tentang lomba makan kerupuk. 'Barang siapa curang dengan menggigit kerupuk lebih dari satu kali dalam satu ayunan kepala, maka jempol kakinya akan dipotong dan dijadikan gantungan kunci kantor kelurahan!' Adil, bukan?"
+
+Agus hanya bisa mengangguk pelan, membayangkan gantungan kunci makabrik itu. Ini akan menjadi hari yang panjang. Sangat panjang. Dan mungkin sedikit… traumatis. Kewarasannya, yang sudah tipis seperti kertas tisu murahan, mulai terasa seperti akan robek. Ia merasa seperti pengamat yang terdampar di planet asing, di mana hukum fisika dan logika telah digantikan oleh dekrit sabun dan obsesi Mesopotamia KW.
+
+## Codex Perayaan Kemerdekaan dan Kue Lumpur Keberuntungan
+
+Persiapan perayaan 17 Agustusan di Kelurahan Tigris-Eufrat Asri berjalan dengan semangat yang membingungkan. Di lapangan utama, yang entah kenapa disebut 'Taman Gantung Babilonia Cabang Depok', beberapa pemuda Karang Taruna pimpinan Gilgamesh Sutopo sedang mendirikan tiang panjat pinang. Tapi ini bukan tiang pinang biasa. Batang pohon pinang itu dilapisi lumpur sungai Ciliwung yang dikeringkan (katanya biar otentik seperti Ziggurat Ur), lalu bagian atasnya dipoles dengan lapisan tebal minyak wijen impor dari toko kelontong Tiongkok terdekat yang botolnya diberi label ulang 'Minyak Suci Eufrat'. Hadiah-hadiahnya pun tak kalah aneh: replika harpa Ur dari kaleng biskuit, voucher pijat refleksi 'Kode Hammurabi', dan sebuah kambing kurus yang diberi nama Enkidu.
+
+"Ini bukan sekadar lomba, Bung Agus!" seru Gilgamesh Sutopo, pemuda berotot dengan ikat kepala merah putih dan celana komprang hitam, sambil menepuk dada Agus terlalu keras. "Ini adalah pembuktian jiwa kepahlawanan! Seperti aku, Gilgamesh, mencari keabadian! Hanya saja ini mencari sepeda mini dan dispenser!"
+
+Sementara itu, di sudut lain 'Taman Gantung', terjadi perang dingin halus antara Pak Hammurabi Bejo dan Bu Ishtar Wulandari, Ketua PKK sekaligus rival abadi Pak Lurah dalam hal popularitas dan interpretasi sejarah Mesopotamia. Bu Ishtar, seorang wanita energik dengan sanggul tinggi yang dihiasi bunga plastik dan replika tiara dewi Inanna dari aluminium foil, sedang mengawasi pembuatan 'Kue Lumpur Keberuntungan'. Kue ini, yang secara mencurigakan mirip dodol Garut gagal produksi, dibuat dari tepung ketan, gula merah, dan 'lumpur suci' dari dasar Sungai Tigris (yang sebenarnya adalah endapan got depan rumah Bu Ishtar).
+
+"Ini resep turun-temurun dari zaman Ratu Semiramis!" klaim Bu Ishtar pada Agus, sambil mengaduk adonan coklat kental di wajan besar. "Siapa pun yang memakannya akan mendapat berkah kesuburan… atau setidaknya diskon 10% di warung saya."
+
+Agus memperhatikan diam-diam bagaimana Bu Ishtar melirik sinis ke arah Gilgamesh Sutopo yang sedang mengoleskan lebih banyak minyak wijen ke tiang panjat pinang. Lalu, dengan gerakan cepat dan licik, Bu Ishtar menyuruh salah satu anggota PKK untuk 'secara tidak sengaja' menumpahkan seember minyak jelantah bekas menggoreng bakwan di dekat pangkal tiang. "Oh, maaf! Licin sekali lantai Taman Gantung ini!" serunya dengan nada pura-pura menyesal. Persaingan di kelurahan ini rupanya setajam ujung paku cuneiform.
+
+Di tengah semua persiapan absurd itu, Agus mencoba melanjutkan tugas sensusnya. Namun, setiap wawancara hanya menambah kebingungannya. Seorang bapak tua bernama Nebukadnezar Slamet mengklaim bahwa kelurahan itu adalah lokasi asli Taman Eden, hanya saja Adam dan Hawa diusir bukan karena makan buah terlarang, tapi karena lupa bayar iuran sampah. Seorang ibu muda bernama Inanna Dewi bersikeras bahwa resep sambal terasi keluarganya diturunkan langsung oleh Dewa Marduk saat ia sedang bosan menciptakan alam semesta.
+
+Agus menemukan sebuah detail kecil yang menarik di kantor kelurahan, terselip di antara tumpukan formulir PBB dan proposal lomba gaple. Sebuah tablet tanah liat asli, meskipun retak parah, tergeletak begitu saja. Tulisannya dalam aksara paku tampak rumit. Pak Bejo, saat ditanya, menganggapnya sebagai 'Jimat Kekuasaan Leluhur Hammurabi' yang berisi resep awet muda atau cara memenangkan pemilihan lurah berikutnya. Ia bahkan sudah mencoba menggoreskan terjemahan versinya sendiri di sampingnya dengan spidol permanen: "Makan tiga kali sehari, jangan lupa sikat gigi."
+
+Agus, yang pernah mengambil kursus singkat arkeologi online karena bosan, merasa ada yang tidak beres dengan terjemahan itu. Tapi sebelum ia sempat memeriksa lebih lanjut, tablet itu sudah diambil oleh ajudan Pak Bejo untuk 'diamankan' menjelang puncak perayaan. Sebuah firasat buruk merayapi Agus, firasat bahwa tablet retak itu mungkin lebih penting daripada sekadar jimat atau resep sikat gigi. Itu adalah detail kecil yang terasa seperti sekrup longgar di mesin peradaban aneh ini.
+
+## Puncak Perayaan atau Awal Kegilaan Massal?
+
+Tibalah hari yang ditunggu-tunggu, 17 Agustus di Kelurahan Tigris-Eufrat Asri. Upacara bendera dilaksanakan dengan khidmat yang dipaksakan. Inspektur upacara, Pak Hammurabi Bejo, membacakan teks proklamasi dari lembaran daun lontar imitasi, sesekali menyelinginya dengan kutipan acak dari 'Codex Sabun'-nya. Pengibar bendera adalah Gilgamesh Sutopo dan dua rekannya, mengenakan seragam Paskibraka yang dimodifikasi dengan tambahan jubah pendek dan helm perang Assyria dari karton. Semuanya berjalan relatif normal (untuk standar kelurahan ini), sampai sesi lomba dimulai.
+
+Lomba panjat pinang berubah menjadi komedi slapstick tragis. Minyak wijen 'suci' yang dicampur minyak jelantah bakwan menciptakan permukaan yang mustahil untuk didaki. Gilgamesh Sutopo, sang pahlawan epik lokal, berkali-kali meluncur turun dengan gaya yang kurang heroik, lebih mirip cumi-cumi yang mencoba memanjat tiang listrik. Para penonton bersorak, sebagian menertawakan, sebagian lagi mengutip pasal-pasal imajiner dari Codex Hammurabi tentang 'hukuman bagi pahlawan yang gagal'. Bu Ishtar tersenyum penuh kemenangan dari tenda PKK.
+
+Lomba balap karung tak kalah aneh. Karung goni standar diisi dengan pecahan tembikar dan kerikil 'asli dari tepi Sungai Eufrat' (dibeli dari toko bahan bangunan sebelah). Para peserta melompat-lompat kesakitan, menghasilkan bunyi gemerincing yang menyedihkan. Pemenangnya adalah seorang kakek pikun yang lupa kalau sedang lomba dan terus melompat sampai ke luar area kelurahan.
+
+Lomba makan kerupuk diawasi langsung oleh Pak Hammurabi Bejo dengan tatapan setajam mata elang (atau setidaknya mata burung gereja yang kurang tidur). Ia memegang 'Codex Sabun'-nya, siap menerapkan hukum 'mata ganti mata, gigi ganti gigi, kerupuk ganti kerupuk'. Seorang anak kecil didiskualifikasi karena kerupuknya 'terlalu cepat habis', dianggap sebagai bentuk kecurangan tingkat dewa.
+
+Di tengah kekacauan lomba, perseteruan antara Pak Bejo dan Bu Ishtar mencapai puncaknya. Keduanya sama-sama mengincar Tablet Tanah Liat Retak yang kini dipajang di meja kehormatan sebagai 'Piala Bergilir Kebijaksanaan Mesopotamia'. Pak Bejo ingin menggunakannya untuk mengesahkan aturan baru tentang pajak jenggot, sementara Bu Ishtar percaya tablet itu berisi resep rahasia 'Sup Keabadian Awet Muda' (yang mungkin hanya kaldu ayam biasa).
+
+Terjadilah adegan tarik-menarik yang tidak elegan di depan panggung utama. Pak Bejo menarik satu sisi tablet sambil meneriakkan pasal-pasal hukum acak, Bu Ishtar menarik sisi lain sambil mengklaim hak waris dari Ratu Semiramis. Agus Prawirotomo, yang kebetulan berada di dekat situ mencoba mendata jumlah sendok plastik yang digunakan, hanya bisa menonton dengan ngeri.
+
+*KRAK!*
+
+Tablet tanah liat itu tak kuat menahan tarikan dua ego besar. Benda bersejarah (atau mungkin hanya suvenir gagal) itu pecah menjadi tiga bagian. Hening sejenak. Semua mata tertuju pada pecahan tablet di tanah.
+
+Agus, didorong oleh rasa ingin tahu yang mengalahkan rasa takutnya pada hukum potong jempol kaki, memberanikan diri memungut pecahan terbesar. Di baliknya, di sisi yang selama ini tersembunyi, ada tulisan Latin yang jelas, bukan aksara paku:
+
+**PROYEK PERTUKARAN BUDAYA RI-IRAK 1978. Artefak Replika Kelas C. PERHATIAN: JANGAN DICAMPUR DENGAN FOLKLOR LOKAL ATAU PERAYAAN NASIONAL. EFEK SAMPING KEBINGUNGAN IDENTITAS DAN OBSESI MESOPOTAMIA TIDAK DIJAMIN OLEH PANITIA.**
+
+Seluruh misteri kelurahan aneh ini terpecahkan dalam sekejap. Bukan kutukan kuno, bukan dewa liburan, bukan proyek perumahan gagal. Hanya sebuah proyek pertukaran budaya yang salah sasaran dan instruksi perawatan artefak yang disalahartikan sebagai kitab suci selama beberapa dekade.
+
+Kekacauan mereda? Tidak juga. Pak Bejo segera menyambar pecahan tablet itu. "Aha! Petunjuk baru dari leluhur! 'Jangan dicampur'! Artinya, kita harus lebih murni lagi dalam menerapkan budaya Mesopotamia! Tidak boleh ada lagi batik! Tidak boleh ada lagi peci!"
+
+Bu Ishtar tak mau kalah. "Jelas ini artinya resep Sup Keabadian harus dibuat tanpa campuran bahan lokal! Harus impor langsung dari Baghdad!"
+
+Agus Prawirotomo tidak menunggu kelanjutan debat absurd itu. Ia menyelinap pergi, menaiki motor bebeknya, dan tancap gas meninggalkan Kelurahan Tigris-Eufrat Asri secepat mungkin. Laporan sensusnya akan berisi banyak catatan kaki, tanda tanya, dan kemungkinan rekomendasi untuk mengirim tim psikiater, bukan petugas statistik. Saat ia melaju pergi, ia samar-samar mendengar pengumuman pemenang lomba makan kerupuk: seekor kucing liar belang tiga bernama 'Marduk Jr.' yang berhasil menyantap tiga kerupuk sekaligus saat semua orang sibuk dengan tablet pecah. Logika? Di kelurahan ini, logika sudah lama pamit dan mungkin tersesat di suatu tempat antara Ur dan Depok.
+
+---
+**Illustration:** "A chaotic and absurd scene during an Indonesian Independence Day celebration (17 Agustusan) in a bizarre village obsessed with ancient Mesopotamia. In the center, a greased pole climbing contest ('panjat pinang') is underway; the pole is smeared with shiny sesame oil and mud, contestants wearing hybrid Indonesian batik shirts and Sumerian wool skirts are slipping comically. An eccentric village chief, resembling Hammurabi but wearing a Javanese 'beskap' jacket and holding a bar of soap carved with cuneiform, watches sternly. Nearby, a woman in traditional Indonesian attire with an aluminium foil tiara (like goddess Ishtar) triumphantly holds a bucket labelled 'Used Frying Oil'. In the background, a makeshift Ishtar Gate made of plywood displays wrongly interpreted cuneiform symbols next to Indonesian flags. The overall atmosphere is one of vibrant, nonsensical cultural clash and festive mayhem. Style: Whimsical, slightly surreal, detailed cartoonish."

@@ -1,0 +1,86 @@
+# Serbuk Riang Pengguncang Jiwa
+
+Purnomo Gendis adalah pria yang kehidupannya bisa digambarkan dengan palet warna yang terdiri dari berbagai nuansa abu-abu: abu-abu beton trotoar yang ia injak setiap pagi, abu-abu layar komputernya yang menampilkan barisan angka tak berujung, dan abu-abu eksistensial samar yang menyelimuti jiwanya seperti kabut tipis di hari mendung yang tak kunjung hujan. Sebagai seorang akuntan di firma "Kalkulasi Pasti & Rekonsiliasi Agak Ragu", hari-harinya dihabiskan untuk menyeimbangkan neraca orang lain, sementara neraca kebahagiaannya sendiri jelas-jelas defisit. Satu-satunya percikan warna dalam hidupnya adalah koleksi sendok sup antik peninggalan nenek buyutnya, sebuah hobi yang anehnya menenangkan meskipun ia jarang sekali makan sup.
+
+Suatu Selasa pagi yang terasa lebih abu-abu dari biasanya, saat Purnomo sedang menatap nanar pada tumpukan faktur yang tingginya menyaingi ambisinya yang telah lama layu, sebuah iklan daring menyelinap masuk ke sudut pandang periferalnya. Iklan itu berwarna-warni neon yang menyakitkan mata, menampilkan seorang pria dengan otot bisep sebesar semangka dan senyum selebar tapal kuda. Teksnya berkedip-kedip dengan semangat yang mengganggu: "**LELAH MERASA LEMAS DAN LESU? INGIN OTOT BAJA DAN JIWA SELEMBUT MARSHMALLOW PANGGANG?** Perkenalkan **EuforiaShake™**! Formula revolusioner yang mengoptimalkan potensi otot *dan* menaikkan mood Anda ke stratosfer! Rasakan bedanya dalam satu tegukan! (Hasil dapat bervariasi. Efek samping mungkin termasuk keinginan mendadak untuk memeluk pohon atau berbicara dengan aksen bajak laut. Konsultasikan dengan ahli metafisika Anda jika gejala berlanjut)."
+
+Purnomo biasanya mengabaikan iklan semacam ini dengan efisiensi seorang ninja digital. Tapi hari ini, kata-kata "jiwa selembut marshmallow panggang" bergema di kekosongan hatinya. Ditambah lagi, deskripsi efek sampingnya terdengar... menarik. Setidaknya lebih menarik daripada prospek audit pajak tiga tahun ke belakang untuk perusahaan produsen penjepit kertas. Dengan keraguan yang bergejolak seperti air di ketel yang hampir mendidih, Purnomo mengklik tautan itu.
+
+## Pertemuan dengan Sang Maestro Molekuler
+
+Tautan itu membawanya ke sebuah situs web yang desainnya tampak seperti persilangan antara laboratorium kimia era Victoria dan halaman MySpace yang ditinggalkan. Di sana, terpampang foto seorang pria tua dengan rambut putih acak-acakan yang menantang gravitasi, mengenakan jas lab di atas kemeja batik, dan kacamata setebal dasar botol soda. Namanya: Dr. Probo Wasisto, Ph.D., Em. (Profesor Emeritus bidang Teologi Terapan dan Kimia Rumah Tangga, Universitas Korespondensi Malam Tak Berbintang).
+
+Purnomo, didorong oleh keputusasaan dan rasa ingin tahu yang ganjil, memutuskan untuk memesan paket percobaan EuforiaShake™. Beberapa hari kemudian, sebuah paket tiba di mejanya, dibungkus kertas coklat kusam dengan tulisan tangan "PERHATIAN: Mengandung Partikel Kebahagiaan Potensial. Kocok Dengan Tanggung Jawab." Di dalamnya ada sebuah tabung plastik berisi bubuk berwarna beige yang mencurigakan dan selembar instruksi yang dicetak miring pada kertas bekas kalender tahun 1987.
+
+Instruksinya berbunyi: "Campurkan satu sendok takar (terlampir, semoga) dengan 250ml cairan pilihan Anda (susu almond organik yang diperah saat fajar direkomendasikan, tapi air keran dari pipa timah era kolonial juga bisa, walau dengan risiko munculnya nostalgia tak terduga). Kocok selama tepat 37,8 detik – tidak kurang, tidak lebih – sambil membayangkan anak kucing bermain dengan benang wol pelangi. Konsumsi segera. Untuk hasil optimal, hindari memikirkan tentang pembayaran hipotek atau makna keberadaan selama minimal satu jam setelah konsumsi." Instruksi tersebut juga menyertakan catatan kaki kecil: "*Penting untuk menggunakan wadah pengaduk yang energinya selaras. Shaker standar umumnya cukup, tapi resonansi terbaik dicapai dengan material yang memiliki sejarah pribadi yang kaya.*" Purnomo mengabaikan catatan kaki itu sebagai omong kosong esoteris.
+
+Malam itu, di dapur apartemennya yang sempit, Purnomo menatap bubuk EuforiaShake™ dengan perasaan campur aduk antara harapan dan firasat buruk. Dia mencampurkannya dengan air keran biasa (karena siapa yang punya waktu memerah almond saat fajar?) menggunakan shaker plastik bawaan. Dia mencoba membayangkan anak kucing, tapi yang muncul di benaknya malah grafik piutang tak tertagih berbentuk anak kucing. Dia mengocoknya selama... yah, kira-kira setengah menit, lalu menenggaknya dengan sekali tegukan. Rasanya? Seperti kapur tulis yang dicampur dengan harapan palsu dan sedikit aroma vanili samar.
+
+## Efek Samping yang Menggelitik
+
+Awalnya, tidak terjadi apa-apa. Purnomo tidak merasakan ototnya membesar secara ajaib. Dia juga tidak merasa seperti marshmallow panggang. Kecewa, dia bersiap untuk tidur, menganggap EuforiaShake™ hanyalah penipuan lain di lautan luas internet. Namun, saat menyikat gigi, dia melihat pantulan dirinya di cermin. Ada sesuatu yang berbeda. Sudut bibirnya sedikit terangkat. Lalu, tanpa alasan yang jelas, dia terkikik melihat bentuk sikat giginya yang menurutnya tiba-tiba terlihat sangat lucu, seperti seekor ulat bulu biru yang sedang melakukan push-up.
+
+Keesokan harinya di kantor, efeknya semakin terasa. Purnomo mendapati dirinya tersenyum pada mesin fotokopi yang macet. Dia menertawakan lelucon hambar bosnya dengan tulus (sesuatu yang belum pernah terjadi sebelumnya). Saat makan siang, dia memesan salad, dan ketika pelayan bertanya apakah dia ingin tambahan dressing, Purnomo menjawab, "Oh, tidak perlu, hidup sudah cukup beraroma!" sambil mengedipkan mata. Pelayan itu mundur perlahan.
+
+Yang lebih aneh adalah apa yang terjadi pada tetangganya, Brenda Laksmi. Brenda, seorang pensiunan guru drama yang biasanya menghabiskan hari-harinya merajut dan mengeluhkan harga alpukat, rupanya juga tergoda oleh iklan EuforiaShake™. Purnomo bertemu dengannya di lorong apartemen.
+
+"¡Ay, Purnomo, mi vecino!" seru Brenda dengan nada dramatis, tangannya menutupi mulut seolah baru saja menyaksikan pengkhianatan besar. "Sungguh tragedi! Kucingku, si Meong Mitos, dia... dia bersekongkol dengan tukang pos untuk mencuri resep rahasia kue sus vanila milik nenekku!"
+
+Purnomo mengerjap. "Brenda? Kamu baik-baik saja? Sejak kapan kamu bisa bahasa Spanyol?"
+
+"Bahasa Spanyol?" Brenda tertawa, suara tawanya seperti denting lonceng kecil yang sedikit fals. "Ini bukan bahasa Spanyol, Purnomo. Ini adalah bahasa jiwa yang bergolak! EuforiaShake™ telah membuka mata hatiku! Sekarang aku bisa melihat plot tersembunyi di mana-mana! Bahkan debu di bawah sofa itu... ia punya agenda!" Brenda kemudian mulai menjelaskan teori konspirasi rumit yang melibatkan Federasi Internasional Tukang Ledeng, konstelasi Orion, dan resep saus tomat rahasia, semuanya sambil sesekali menyanyikan bagian refrain dari lagu pop tahun 80-an dengan lirik yang diubah tentang kesetiaan seekor kaktus. Kesaksiannya tentang efek shake itu jelas-jelas tidak bisa diandalkan, lebih mirip naskah telenovela yang ditulis oleh seseorang yang baru saja minum tiga liter kopi dan menonton maraton film surealis.
+
+## Epidemi Kegembiraan dan Birokrasi Emosional
+
+Fenomena aneh ini tidak terbatas pada Purnomo dan Brenda. Dalam beberapa minggu, kota kecil mereka mulai menunjukkan gejala "kebahagiaan berlebih". Tukang roti lokal mulai membentuk croissant menjadi patung-patung kecil filsuf Yunani kuno. Petugas lalu lintas mengatur arus kendaraan dengan gerakan tarian balet yang improvisasi. Rapat perencanaan kota yang biasanya membosankan berubah menjadi sesi brainstorming ide-ide gila, seperti membangun seluncuran air raksasa dari balai kota langsung ke kedai kopi terdekat, atau mengganti semua lampu jalan dengan bola disko.
+
+Berita tentang fenomena ini akhirnya sampai ke telinga "Badan Pengawas Suplemen Emosional Nasional (BAPSEN)", sebuah lembaga pemerintah yang keberadaannya saja sudah cukup absurd. BAPSEN segera mengirimkan agen lapangannya yang paling... efisien: Agen Puspito.
+
+Agen Puspito adalah perwujudan formulir birokrasi dalam bentuk manusia. Dia selalu membawa koper berisi formulir rangkap tujuh untuk setiap kemungkinan situasi emosional, mulai dari "Formulir Laporan Tingkat Keceriaan Tidak Wajar" (Form B-7α(Keb)) hingga "Protokol Penahanan Tawa Berlebihan di Tempat Umum" (Lampiran 3.14-π). Dia juga dilengkapi dengan "Senyummeter Model III", sebuah alat mekanik aneh dengan jarum dan skala yang seharusnya mengukur tingkat kebahagiaan objektif, tetapi lebih sering macet atau hanya mengeluarkan bunyi 'deng' yang menyedihkan.
+
+Agen Puspito memulai penyelidikannya dengan mewawancarai Dr. Probo Wasisto. Pertemuan itu berlangsung di laboratorium Dr. Probo yang berantakan, di mana tabung reaksi berisi cairan berwarna aneh bergelembung di samping tumpukan buku teologi dan komik strip lama.
+
+"Dokter Wasisto," kata Agen Puspito datar, menyesuaikan dasinya yang sudah lurus sempurna. "Kami menerima laporan tentang... anomali emosional yang terkait dengan produk Anda, EuforiaShake™."
+
+Dr. Probo terkekeh, mengaduk cairan hijau neon dalam gelas kimia dengan pensil. "Anomali, katamu? Aku menyebutnya pencerahan molekuler! Anda lihat, Agen, kebahagiaan itu bukan sekadar kondisi pikiran. Itu adalah frekuensi! Resonansi! EuforiaShake™ mengandung ekstrak langka dari *Lichen Jubilans*, lumut yang hanya tumbuh di dinding gua vulkanik bawah tanah di Sulawesi saat bulan purnama biru bertepatan dengan siaran ulang kuis 'Siapa Berani?' tahun 90-an. Lumut ini beresonansi dengan matriks mitokondria seluler, menyelaraskannya kembali ke frekuensi dasar kosmik... yaitu, tawa cekikikan."
+
+Agen Puspito hanya menatap kosong. "Apakah lumut ini... terdaftar di BPOM?"
+
+"BPOM?" Dr. Probo tampak bingung. "Badan Pengawas Obat dan Makanan? Oh, tidak, tidak. Mereka terlalu fokus pada hal-hal duniawi seperti tanggal kedaluwarsa dan kandungan natrium. Ini melampaui itu! Ini tentang jiwa!"
+
+Puspito kemudian mewawancarai Brenda Laksmi. Upaya mengukur senyum Brenda dengan Senyummeter berakhir dengan bencana. Setiap kali Puspito mendekatkan alat itu ke wajah Brenda, Brenda akan tertawa terbahak-bahak atau mulai berimprovisasi adegan dramatis tentang cinta segitiga antara dirinya, Senyummeter, dan pot tanaman hias di sudut ruangan. Jarum Senyummeter berputar tak menentu sebelum akhirnya copot dan terbang melintasi ruangan, nyaris mengenai kepala Agen Puspito.
+
+## Katalisator Tak Terduga
+
+Sementara itu, Purnomo terus mengonsumsi EuforiaShake™ setiap pagi. Efeknya menyenangkan, meskipun sedikit mengganggu rutinitas akuntansinya. Sulit untuk fokus pada angka saat kau merasa ingin menulis haiku tentang keindahan kolom debit dan kredit. Suatu pagi, saat hendak menyiapkan shake-nya, Purnomo menyadari shaker plastiknya hilang. Mungkin tertinggal di kantor, atau mungkin telah mencapai kesadaran diri dan pergi mencari petualangan.
+
+Dengan sedikit kesal, dia mencari alat pengaduk lain. Matanya tertuju pada rak kecil di dapurnya, tempat koleksi sendok sup antiknya berjejer rapi. Ada satu sendok yang selalu menarik perhatiannya – sendok perak kusam dengan ukiran pola geometris aneh di gagangnya dan mangkuk yang sedikit lebih cekung dari biasanya. Peninggalan Nenek Buyut Eufrosina, yang menurut legenda keluarga, adalah seorang alkemis paruh waktu dan juru masak yang sangat eksentrik. Tanpa pikir panjang, Purnomo mengambil sendok itu dan menggunakannya untuk mengaduk bubuk EuforiaShake™ di gelas biasa.
+
+*Sesuatu* terjadi. Saat sendok itu berputar di dalam cairan beige, terdengar bunyi dengung samar, dan minuman itu tampak berkilauan sesaat dengan cahaya keperakan. Purnomo mengangkat bahu, menganggapnya hanya trik cahaya pagi. Dia meminumnya.
+
+Ledakan. Bukan ledakan fisik, tentu saja. Tapi ledakan kebahagiaan murni dan absolut di dalam kepalanya. Dunia di sekelilingnya tiba-tiba berubah menjadi kaleidoskop warna-warna cerah. Laporan keuangan yang tergeletak di meja makannya tampak seperti karya seni abstrak yang menakjubkan. Suara klakson mobil di jalanan terdengar seperti simfoni perkotaan yang megah. Dia merasa seolah-olah bisa memahami bahasa semut dan merasakan empati mendalam terhadap nasib sendal jepitnya yang sebelah kiri. Dia tidak hanya bahagia; dia adalah *manifestasi* dari kebahagiaan itu sendiri. Dia menghabiskan sisa paginya mencoba mengajarkan logaritma kepada tanaman hiasnya (yang tampaknya cukup reseptif) dan mendeklamasikan puisi epik tentang keindahan formulir pajak PPh 21.
+
+Ketika dia akhirnya berhasil menenangkan diri cukup untuk berpikir jernih (konsep yang relatif dalam kondisinya saat ini), Purnomo mulai curiga. Efek ini jauh lebih kuat dari biasanya. Apa yang berbeda? Dia menelusuri kembali langkah-langkahnya. Shaker hilang... menggunakan sendok sup antik...
+
+Dia teringat catatan kaki samar di instruksi Dr. Probo: "*resonansi terbaik dicapai dengan material yang memiliki sejarah pribadi yang kaya.*" Mungkinkah? Mungkinkah sendok sup warisan nenek buyut alkemisnya adalah kuncinya?
+
+## Rahasia Sendok dan Resolusi Absurd
+
+Didorong oleh campuran euforia dan rasa ingin tahu ilmiah yang baru ditemukan, Purnomo melakukan serangkaian percobaan (yang sangat tidak ilmiah).
+1.  Mengaduk air putih dengan sendok antik: Hasilnya nihil. Air tetaplah air.
+2.  Mengaduk protein shake merek *lain* (rasa cokelat generik) dengan sendok antik: Ada sensasi geli samar, seperti digelitik oleh bulu ayam yang sangat sopan, tapi tidak lebih.
+3.  Mengaduk EuforiaShake™ dengan sendok *biasa* (sendok teh dari set alat makan murah): Efeknya kembali normal, seperti yang dia rasakan di awal – senyum-senyum kecil dan apresiasi berlebihan terhadap benda mati.
+4.  Mengaduk EuforiaShake™ dengan sendok sup antik Nenek Eufrosina: BOOM! Dunia kembali menjadi festival warna dan suara, dan dia merasa ingin memeluk erat lemari esnya.
+
+Kesimpulannya tak terhindarkan, betapapun absurdnya: Bukan hanya EuforiaShake™ yang ajaib. Bukan hanya sendok supnya yang aneh. Tetapi *kombinasi* keduanya. Lumut resonansi frekuensi kosmik Dr. Probo membutuhkan katalisator – logam aneh dan sejarah pribadi yang kaya dari sendok Nenek Eufrosina – untuk membuka potensi kebahagiaan sub-orbitalnya.
+
+Sementara itu, Agen Puspito hampir menyerah. Dia tidak bisa membuktikan EuforiaShake™ berbahaya. Tentu, kota itu menjadi sangat aneh. Produktivitas anjlok karena orang-orang terlalu sibuk mengagumi pola retakan di trotoar atau mencoba berkomunikasi dengan burung dara menggunakan bahasa isyarat interpretatif. Tapi tidak ada yang terluka. Faktanya, tingkat stres kolektif menurun drastis. Kejahatan kecil menghilang karena calon pencuri terlalu bahagia untuk melakukan hal buruk. Agen Puspito tidak punya formulir untuk situasi "Terlalu Bahagia Secara Massal Tapi Tidak Berbahaya". Dengan frustrasi, dia menutup kasusnya, mengutip "Keganjilan Emosional Skala Besar yang Tidak Dapat Diklasifikasikan" sebagai penyebabnya.
+
+Purnomo kini memegang kunci kebahagiaan (atau setidaknya, keanehan euforik) kotanya di tangannya – secara harfiah, dalam bentuk sendok sup. Dia bisa saja mengungkapkannya, menghentikan epidemi kegembiraan ini, mengembalikan kota ke rutinitas abu-abunya yang biasa. Tapi saat dia menatap sendok itu, lalu ke luar jendela di mana dia bisa melihat seorang polisi lalu lintas sedang mencoba mengajari merpati berdansa waltz, dia tersenyum. Senyum yang tulus, tenang, dan sedikit licik.
+
+Dia memutuskan untuk menyimpan rahasia itu. Dr. Probo terus menjual EuforiaShake™ versi standar, yang memberikan sedikit keceriaan tanpa menyebabkan kekacauan total. Brenda Laksmi terus hidup dalam telenovela pribadinya, yang kini memiliki alur cerita tentang konspirasi internasional melibatkan hamster peliharaannya. Kota perlahan-lahan kembali ke semacam normalitas, meskipun sedikit lebih berwarna, sedikit lebih aneh. Orang-orang masih sesekali tertawa tanpa alasan, atau menyapa patung di taman dengan sopan.
+
+Dan Purnomo Gendis? Dia menemukan kebahagiaannya bukan dalam ledakan euforia artifisial, tetapi dalam pengetahuan absurd bahwa sendok sup warisan nenek buyutnya adalah artefak paling kuat secara emosional di kota itu. Dia kembali ke pekerjaannya sebagai akuntan, menyeimbangkan neraca dengan efisiensi yang tenang. Tapi sesekali, saat tidak ada yang melihat, dia akan menggunakan sendok antik itu untuk mengaduk teh paginya. Hanya sedikit. Cukup untuk membuatnya melihat keindahan tersembunyi dalam formulir pajak yang paling rumit sekalipun, dan untuk memberinya senyum misterius sepanjang hari. Kebahagiaan, ternyata, bisa ditemukan di tempat yang paling tidak terduga – bahkan di dasar mangkuk sendok sup.
+
+---
+**Illustration:** "An absurdist scene: A frustrated, bureaucratic man in a stiff suit (Agent Puspito) tries to measure the overly dramatic, telenovela-style smile of an eccentric old woman (Brenda) with a bizarre, steampunk-looking mechanical device called a 'Smile-o-meter'. The meter's needle is spinning wildly. In the background, a nondescript accountant (Purnomo) secretly stirs his beige drink in a plain glass using an ornate, antique silver soup spoon, a faint, ethereal glow emanating from the spoon."

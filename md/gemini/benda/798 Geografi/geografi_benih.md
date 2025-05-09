@@ -1,0 +1,110 @@
+# Kompetisi Kontur Kacau Balau
+
+## Prolog: Ambisi Agrikultural dan Aspirasi Administratif
+
+Di alam semesta yang sedikit miring ke kiri dari kenyataan yang kita kenal, terdapat sebuah lembaga dengan nama yang mengundang dengkur halus dan kerutan dahi kebingungan: Badan Koordinasi Kontur dan Kultivasi, atau lebih dikenal dengan akronimnya yang kurang menggugah selera, BK3. Misi utama BK3, setidaknya menurut brosur mengkilap mereka yang dicetak di atas kertas daur ulang berwarna beige pucat, adalah "Menyelaraskan Pertumbuhan Vegetatif dengan Stabilitas Topografis Demi Masa Depan Permukaan Bumi yang Lebih Tertata." Dalam praktiknya, ini berarti mereka menghabiskan sebagian besar waktu mereka merancang formulir, mengadakan rapat tentang formulir tersebut, dan sesekali menyelenggarakan acara yang membuat konsep "tertata" terasa seperti lelucon kosmik.
+
+Acara unggulan mereka adalah Kompetisi Tahunan Penghijauan Topografis Nasional, sebuah perhelatan yang berhasil menggabungkan kemeriahan panen raya tingkat RT dengan keseruan seminar geologi tentang klasifikasi jenis batuan sedimen. Tahun ini, seperti tahun-tahun sebelumnya, kompetisi diadakan di Lapangan Serbaguna "Bumi Datar Itu Mitos, Tapi Formulir Ini Nyata", sebuah area luas yang, ironisnya, benar-benar datar sebelum BK3 mulai menandainya dengan patok-patok berwarna pastel dan pita pembatas yang membingungkan.
+
+Di antara kerumunan peserta yang terdiri dari pensiunan hobiis bonsai, aktivis lingkungan dengan tatapan mata penuh semangat utopis, dan beberapa perwakilan perusahaan pupuk yang mencoba membagikan sampel gratis secara agresif, berdirilah Profesor Agropolitanus Biji. Profesor Biji adalah sosok yang perawakannya mengingatkan orang pada burung hantu yang baru saja tersengat listrik – rambut acak-acakan berwarna keperakan, kacamata tebal bertengger di ujung hidung, dan senyum lebar yang menunjukkan antusiasme tulus sekaligus ketidaksadaran total terhadap norma sosial. Beliau adalah legenda di kalangan botani eksentrik, terkenal karena berhasil menyilangkan kaktus dengan mesin faksimili (hasilnya bisa mengirim pesan berduri) dan mengembangkan varietas tomat yang bisa bernyanyi opera (meskipun repertoarnya terbatas pada aria-aria sedih tentang fotosintesis).
+
+Tahun ini, Profesor Biji membawa senjata pamungkasnya: sebuah benih tunggal, kecil, berwarna cokelat kusam dengan pola-pola samar yang tampak seperti goresan acak atau mungkin peta dunia yang digambar oleh seseorang yang sangat mabuk. "Ini," Profesor Biji berbisik kepada siapa saja yang berada dalam jangkauan pendengaran, matanya berbinar di balik lensa tebal, "adalah *Semina Cartographica Mundi*! Benih Peta Dunia! Hasil persilangan puluhan tahun antara lobak Islandia, lumut kerak Antartika, dan sedikit DNA peta tua dari perpustakaan terlantar!"
+
+Tidak jauh dari Profesor Biji, Bambang Petalogika, Kepala Sub-Bagian Verifikasi Vegetasi dan Validasi Vektor BK3, tampak seperti sedang mengalami krisis eksistensial ringan yang disebabkan oleh kekurangan kafein dan kelebihan formulir. Kemeja safari kremnya sedikit kusut, dahinya berkerut karena konsentrasi (atau mungkin sakit kepala), dan tangannya mencengkeram setumpuk kertas yang cukup tebal untuk menghentikan peluru kaliber kecil. Tugas Bambang hari ini adalah memastikan setiap peserta mengisi Formulir Pendaftaran Peserta (FPP-01), Formulir Deskripsi Spesies Tanaman (FDST-A3), Formulir Pernyataan Bebas Hama (FPBH-Revisi 4), dan yang paling penting, Formulir Penilaian Potensi Perubahan Kontur (FP3K-Alfa). Formulir terakhir ini sangat krusial, menurut memo internal yang baru saja dia terima pagi ini, meskipun tidak ada yang benar-benar yakin apa artinya "potensi perubahan kontur" dalam konteks menanam bunga matahari. Ah, satu lagi detail kecil, ada formulir tambahan yang hampir dia lupakan, terselip di bagian paling bawah: Formulir 17b-Lampiran-KAPPA, tentang "Prosedur Standar Penanganan Anomali Geo-Botanikal Tak Terduga Skala Mikro hingga Menengah". Bambang menganggapnya sebagai formalitas belaka, mungkin relevan jika ada yang menanam jamur raksasa atau semacamnya. Dia menyelipkannya kembali ke tumpukan tanpa membacanya lebih lanjut.
+
+Sementara itu, di tepi lapangan, Kartika Pemetaan sedang berjuang dengan alat teodolit antik warisan kakek buyutnya, seorang kartografer eksentrik yang percaya bahwa Kutub Utara sebenarnya terbuat dari keju gorgonzola. Kartika adalah kartografer muda yang penuh idealisme, baru lulus dari Akademi Pemetaan Presisi (APP) dengan nilai tertinggi dalam mata kuliah "Menggambar Garis Lurus Tanpa Penggaris". Dia ditugaskan oleh majalah "Geo-Trendz" (slogan: "Mengikuti Pergeseran Benua, Satu Edisi Sekali") untuk meliput kompetisi ini dan, yang lebih penting, memetakan "lanskap mikro" yang dihasilkan oleh para peserta. Teodolitnya, yang bernama "Optimus Prime Rib", cenderung macet saat cuaca lembap dan kadang-kadang hanya menampilkan resep sup bawang Prancis alih-alih koordinat. Kartika menghela napas, berharap hari ini Optimus mau bekerja sama. Dia melirik benih aneh Profesor Biji dari jauh. *Semina Cartographica Mundi*, pikirnya. Nama yang agak bombastis untuk sebiji kacang polong keriput.
+
+Profesor Biji sendiri sedang sibuk menyiapkan kavlingnya. Dengan penuh kasih sayang, dia menggali lubang kecil, lalu mengeluarkan botol semprot berwarna ungu neon dari tasnya. "Ah, Pupuk Pertumbuhan Spasial Z-7 kesayanganku," gumamnya riang. "Aku menemukannya di bagian 'Obral Antargalaksi' di katalog online favoritku. Katanya bisa 'memperluas potensi dimensi' tanaman. Kedengarannya bagus untuk peta, bukan?" Dia menyemprotkan cairan ungu berkilauan itu ke dalam lubang sebelum menanam benihnya. Tidak ada yang memperhatikan kilatan aneh saat cairan itu meresap ke tanah, terlalu sibuk dengan hiruk pikuk persiapan dan aroma pupuk kandang yang samar-samar menguar di udara.
+
+## Babak Pertama: Penanaman Harapan dan Penantian Formalitas
+
+Kompetisi secara resmi dibuka oleh Dr. Kontur Kaku, Direktur Jenderal BK3, seorang pria dengan wajah sekaku peta relief dan suara monoton yang bisa membuat batu mengantuk. Pidatonya adalah mahakarya birokrasi verbal, penuh dengan jargon seperti "sinergi ekologis-topografis", "optimalisasi alokasi biomassa", dan "paradigma pertumbuhan berkelanjutan dalam kerangka regulasi spasial". Pidato itu berlangsung selama empat puluh tujuh menit, waktu yang cukup bagi beberapa peserta untuk menyelesaikan rajutan syal kecil dan bagi seekor siput untuk melintasi setengah lebar kavling nomor 12.
+
+Akhirnya, dengan dentang bel sepeda yang dipinjam dari petugas keamanan, kompetisi dimulai. Para peserta mulai menanam benih, umbi, dan stek mereka dengan berbagai tingkat keahlian dan antusiasme. Ada yang menggunakan sekop mini berlapis emas, ada yang menggali dengan sendok teh, dan ada satu peserta yang mencoba menanam bohlam lampu bekas, bersikeras bahwa itu adalah "varietas fotosintetik elektrik" yang revolusioner.
+
+Profesor Biji melakukan ritual penanamannya dengan khidmat. Dia menyanyikan lagu pengantar tidur dalam bahasa Latin botani yang meragukan, menepuk-nepuk tanah di sekitar benihnya seolah-olah itu adalah anak kucing yang baru lahir, dan memberinya setetes air dari pipet laboratorium. Kemudian, dia duduk di kursi lipatnya, mengeluarkan buku catatan tebal, dan mulai mengamati dengan intensitas seorang ilmuwan yang menunggu Big Bang terjadi di dalam pot bunga.
+
+Bambang Petalogika, di sisi lain, sedang berada di puncak permainannya – atau setidaknya, puncak stresnya. Dia berlari dari satu kavling ke kavling lain, memastikan setiap formulir terisi dengan benar, setiap tanda tangan berada di tempat yang seharusnya, dan tidak ada yang mencoba menyelundupkan tanaman invasif atau, lebih buruk lagi, menggunakan pulpen dengan warna tinta yang tidak sesuai standar BK3 (hitam atau biru tua saja, terima kasih). Dia harus menegur seorang nenek karena menulis deskripsi mawarnya dengan tinta ungu berkilauan ("Tidak sesuai Lampiran 3, Sub-bagian Tinta, Bu!") dan hampir pingsan ketika menemukan seorang peserta mencoba menanam pohon pisang di kavling yang jelas-jelas ditandai untuk "Tanaman Rendah Merambat Saja".
+
+Kartika Pemetaan akhirnya berhasil membujuk Optimus Prime Rib untuk berfungsi, meskipun layar bidiknya sedikit berkedip-kedip menampilkan gambar kue tart. Dia mulai melakukan pengukuran awal, mencatat koordinat kavling Profesor Biji dan kontur datar di sekitarnya. Dia memperhatikan pola aneh pada benih Profesor Biji sekali lagi melalui lensa teleskopik teodolitnya. Pola itu... entah kenapa terasa familiar, seperti sesuatu yang pernah dilihatnya di buku teks geografi kuno, tapi dia tidak bisa mengingatnya. Ah, sudahlah, mungkin hanya imajinasinya. Dia kembali fokus pada pekerjaannya, menggambar garis-garis rapi di buku sketsanya.
+
+Jam-jam pertama berlalu dengan lambat. Matahari merangkak naik di langit. Beberapa tanaman mulai menunjukkan tanda-tanda kehidupan – tunas hijau malu-malu muncul dari tanah, daun-daun kecil mulai membuka diri. Tapi di kavling Profesor Biji, tidak terjadi apa-apa. Benih *Semina Cartographica Mundi* tetap terkubur dalam diam, seolah sedang mempertimbangkan secara mendalam apakah layak untuk tumbuh di dunia yang dipenuhi formulir dan pidato membosankan. Profesor Biji tetap optimis, sesekali menyemangati benihnya dengan kata-kata seperti, "Ayo, Nak! Tunjukkan pada mereka potensi geografismu!"
+
+## Babak Kedua: Pertumbuhan yang Meresahkan dan Pergeseran Paradigma
+
+Menjelang sore, ketika sebagian besar penonton mulai mencari tempat teduh dan penjual es limun kehabisan stok, sesuatu yang aneh mulai terjadi di kavling Profesor Biji. Tanah di sekitar tempat benih ditanam mulai bergetar lembut, lalu menggembung ke atas. Bukan tunas hijau yang muncul, melainkan gundukan tanah kecil yang terus membesar, membentuk puncak kerucut yang rapi.
+
+"Aha!" seru Profesor Biji, melompat dari kursinya. "Dia mulai! Dia membentuk pegunungan!"
+
+Kerumunan kecil mulai berkumpul. Gundukan tanah itu memang tumbuh, membentuk miniatur pegunungan yang detailnya mencengangkan, lengkap dengan lereng curam dan lembah-lembah kecil. Tak lama kemudian, lekukan tipis muncul di dasarnya, dan aliran air kecil mulai mengalir, membentuk sungai mini yang berkelok-kelok.
+
+"Luar biasa!" puji seorang penonton. "Ini seperti diorama hidup!"
+
+"Bukan diorama," koreksi Profesor Biji dengan bangga. "Ini adalah ekspresi geografis murni! Lihat, itu jelas puncak Gunung Ciremai dalam skala 1:10.000!"
+
+Bambang Petalogika mendekat dengan cemas, membolak-balik tumpukan formulirnya. "Profesor," katanya ragu-ragu, "ini... ini tidak ada dalam kategori FDST-A3. Apakah ini termasuk 'Pertumbuhan Akar Abnormal' atau 'Modifikasi Lanskap Tak Terklasifikasi'?"
+
+"Ini seni, Bambang! Seni geo-botani!" balas Profesor Biji, mengabaikan kebingungan birokrat itu.
+
+Kartika Pemetaan mengarahkan Optimus Prime Rib ke arah kavling Profesor Biji. Pengukuran awalnya menunjukkan ketinggian puncak miniatur itu sekitar 30 sentimeter. Tapi lima menit kemudian, pengukurannya menunjukkan 40 sentimeter. Sepuluh menit kemudian, 55 sentimeter. Pertumbuhannya eksponensial. Dan bukan hanya itu. Sungai mini itu mulai mengikis tanah di sekitarnya, menciptakan ngarai kecil yang semakin dalam.
+
+"Ada yang tidak beres," gumam Kartika. Dia memeriksa ulang kalibrasi teodolitnya. Tidak ada yang salah. Lanskap itu benar-benar tumbuh.
+
+Kekaguman penonton mulai berubah menjadi kegelisahan ketika miniatur pegunungan itu mencapai ketinggian satu meter dan terus bertambah. Akar-akar aneh, tampak seperti kabel serat optik berwarna perunggu, mulai menjalar keluar dari pangkal gunung, menembus pita pembatas kavling Profesor Biji dan masuk ke kavling sebelahnya, tempat seorang wanita paruh baya sedang mencoba menumbuhkan koleksi bunga violet Afrika-nya. Akar-akar itu mulai mengangkat tanah di bawah pot-pot violet, memiringkannya dengan sudut yang berbahaya.
+
+"Hei! Tanaman Anda menginvasi properti saya!" protes wanita itu.
+
+"Ah, maafkan ketidaknyamanan ini," kata Profesor Biji tanpa sedikit pun rasa bersalah. "Ini hanya perluasan lempeng tektonik minor. Wajar dalam pembentukan kontinen."
+
+Bambang panik. "Profesor! Ini melanggar Peraturan Batas Kavling pasal 7 ayat 3b! Saya harus mengisi Formulir Pelanggaran Batas Vegetatif!" Dia mulai mencari formulir yang tepat di tumpukannya yang semakin acak-acakan.
+
+Pertumbuhan semakin menggila. Gunung miniatur itu kini setinggi orang dewasa, dan puncaknya mulai mengeluarkan asap tipis beraroma belerang dan... roti panggang? Sungai mini telah menjadi parit selebar setengah meter, mengalirkan air (yang entah datang dari mana) dengan deras. Akar-akar serat optik perunggu menyebar ke segala arah, mengangkat tanah, memiringkan kavling lain, dan bahkan mulai melilit tiang bendera BK3.
+
+"Ini bukan pertumbuhan biasa," kata Kartika kepada siapa saja yang mau mendengarkan, suaranya sedikit bergetar. "Pola pertumbuhannya... aneh. Gunung itu muncul di koordinat yang, jika diskalakan, seharusnya adalah Palung Mariana. Dan sungai itu mengalir ke arah barat laut, seolah-olah menuju Greenland!"
+
+Informasi baru ini, seperti tetesan tinta di atas peta basah, mulai mengubah persepsi semua orang. Ini bukan lagi sekadar tanaman aneh atau diorama hidup. Ini adalah fenomena geografis aktif yang kacau balau. Bambang akhirnya menemukan Formulir 17b-Lampiran-KAPPA, tapi membacanya hanya membuatnya semakin bingung. "Prosedur darurat: Amati, Catat, Laporkan ke Atasan Langsung, dan Tunggu Instruksi Lebih Lanjut sambil Memastikan Ketersediaan Kopi dan Biskuit." Ini sama sekali tidak membantu.
+
+## Babak Ketiga: Kekacauan Kartografis dan Kepanikan Birokratis
+
+Situasi memburuk dengan kecepatan yang membuat pergeseran lempeng tektonik normal terlihat seperti gerakan siput mabuk. Gunung *Semina Cartographica Mundi* kini menjulang setinggi tiga meter, dan dari kawah di puncaknya mulai memuntahkan bukan lava, melainkan semacam puding cokelat panas yang menggelegak. Aroma manis yang memuakkan menyelimuti lapangan. Sungai telah menjadi kanal yang cukup lebar untuk dilayari perahu karet kecil, dan airnya kini berkarbonasi ringan dengan rasa jeruk nipis.
+
+Akar-akar perunggu telah menyebar seperti jaringan saraf raksasa di bawah lapangan, menyebabkan tanah bergelombang dan retak. Kavling-kavling peserta lain terangkat, miring, atau bahkan terbelah dua. Sebuah replika miniatur Gurun Sahara muncul di sebelah kavling yang ditanami pakis air, menyebabkan pakis-pakis itu layu seketika dalam panas kering yang tidak masuk akal. Di sisi lain, sebuah fyord Norwegia mini lengkap dengan air terjun es (yang terasa seperti es serut rasa mint) terbentuk di tengah-tengah koleksi kaktus seorang pensiunan.
+
+Kepanikan massal pecah. Peserta berlarian menyelamatkan tanaman (dan diri mereka sendiri). Penonton menjerit. Petugas keamanan mencoba mengatur massa dengan peluit mereka, tetapi suara peluit tenggelam oleh gemuruh pertumbuhan dan bunyi letupan puding cokelat dari gunung buatan Profesor Biji.
+
+Bambang Petalogika berada di ambang kehancuran mental. Formulirnya beterbangan ditiup angin aneh yang berasal dari kutub utara mini yang baru saja terbentuk di dekat toilet portabel. Dia mencoba mengisi Formulir Laporan Insiden Darurat (FLID-Merah), tetapi tangannya gemetar hebat dan dia terus salah menulis tanggal. "Ini... ini di luar prosedur!" ratapnya. "Tidak ada formulir untuk gunung puding dan sungai soda!" Akhirnya, tekanan menjadi terlalu berat. Matanya berputar ke belakang, dan dia pingsan di atas tumpukan formulir yang sekarang sebagian tertutup pasir Sahara mini.
+
+Anehnya, Profesor Biji tampak sama sekali tidak terganggu. Dia malah mengeluarkan alat pengukur pH dan termometer, dengan gembira mencatat suhu puding cokelat dan tingkat keasaman air soda jeruk nipis. "Fascinating!" gumamnya. "Reaksi geo-kimia yang tak terduga! Pupuk Z-7 itu benar-benar ajaib!"
+
+Kartika Pemetaan, meskipun ketakutan, tetap mencoba melakukan pekerjaannya. Optimus Prime Rib sekarang menampilkan pesan "ERROR 404: REALITY NOT FOUND", tetapi dia terus mencatat pengamatan secara manual di buku sketsanya. Dia menyadari sesuatu yang lebih mengerikan: pertumbuhan itu tidak hanya menciptakan fitur geografis acak, tetapi *menulis ulang* peta area tersebut secara real-time. Garis-garis kavling yang tadinya lurus kini berkelok-kelok mengikuti kontur baru. Koordinat patok-patok BK3 terus bergeser. Jika ini terjadi dalam skala yang lebih besar... implikasinya sungguh membingungkan. Batas negara bisa bergeser, kota bisa berpindah lokasi, samudra bisa mengering.
+
+Dia teringat pola aneh pada benih itu. Pola itu... ya Tuhan! Itu bukan goresan acak. Itu adalah superimposisi dari semua peta dunia yang pernah dibuat – peta Ptolomeus, peta Mercator, peta Peters, bahkan peta-peta hipotetis dari benua Atlantis dan Lemuria! Benih itu tidak hanya menumbuhkan peta, ia menumbuhkan *semua peta sekaligus* dalam kekacauan tiga dimensi.
+
+## Babak Keempat: Penyingkapan, Penyelesaian (Semacam), dan Promosi Tak Terduga
+
+Dalam kepanikannya mencari tempat berlindung dari hujan puding cokelat, Kartika tidak sengaja menabrak Profesor Biji, menyebabkan buku catatan tebal sang profesor jatuh dan terbuka di halaman tertentu. Di sana, di antara diagram rumit tentang struktur sel lobak dan rumus kimia yang tampak mencurigakan, terdapat catatan kecil yang ditulis dengan tergesa-gesa:
+
+*"Eksperimen Semina Cartographica Mundi: Hipotesis – Benih dapat diprogram secara genetik untuk mengekspresikan data kartografis dalam bentuk biomassa tiga dimensi. Potensi aplikasi: pembuatan peta relief instan, alat bantu pengajaran geografi interaktif."*
+
+Di bawahnya, ada tambahan:
+
+*"Catatan Tambahan: Pupuk Z-7 (diskon 70%!) ditambahkan untuk mempercepat pertumbuhan. Efek samping menurut label: 'Dapat menyebabkan distorsi spasial minor, realitas subjektif, dan/atau keinginan tak terkendali untuk menari polka'. Abaikan saja, mungkin hanya terjemahan yang buruk."*
+
+"Profesor!" seru Kartika, menunjuk catatan itu. "Anda tahu ini akan terjadi?"
+
+Profesor Biji mengerjap. "Oh, itu? Ya, secara teoritis. Saya ingin membuat peta 3D yang bagus untuk kompetisi. Tapi saya pikir hasilnya akan lebih... terkendali. Mungkin seukuran meja kopi. Saya tidak menyangka pupuk Z-7 akan... yah... *se-spasial* ini. Dan saya sama sekali tidak merasakan dorongan untuk menari polka, jadi labelnya jelas salah."
+
+Tepat pada saat itu, Bambang Petalogika sadar, terbatuk-batuk karena menghirup debu formulir. Melihat kekacauan di sekelilingnya, naluri birokratnya mengambil alih. Dengan energi baru yang lahir dari keputusasaan, dia menemukan formulir yang paling tepat untuk situasi ini: "Formulir Penghentian Darurat Fenomena Geo-Botanikal Tak Terklasifikasi dengan Implikasi Spasial Mayor dan/atau Kontaminasi Puding (FPDFGBTTdISMDa/KP)". Entah bagaimana, mengisi formulir yang sangat spesifik dan absurd ini tampaknya memiliki efek menenangkan pada fenomena tersebut.
+
+Perlahan, pertumbuhan mulai melambat. Gunung puding berhenti meletus, sungai soda berhenti mengalir deras, dan akar-akar perunggu menarik diri kembali ke bawah tanah. Lapangan Serbaguna "Bumi Datar Itu Mitos, Tapi Formulir Ini Nyata" kini menjadi pemandangan yang surealis: tambal sulam lanskap mini yang mustahil, dengan puncak Himalaya mini berdiri angkuh di sebelah rawa Louisiana mini, dan danau air tawar kecil terbentuk di kawah gunung berapi mini yang sudah dingin. Garis-garis batas kavling kini berkelok-kelok seperti spaghetti yang dilempar ke dinding.
+
+Ajaibnya, dewan juri BK3 (yang mengamati dari bunker observasi berlapis timah) memutuskan bahwa Profesor Biji adalah pemenangnya, dengan alasan "Inovasi Lanskap Paling Dinamis dan Tak Terduga". Hadiahnya, persediaan seumur hidup Pupuk Pertumbuhan Spasial Z-7, segera disita oleh tim Hazmat BK3 yang baru dibentuk.
+
+Bambang Petalogika, karena berhasil mengisi FPDFGBTTdISMDa/KP dengan benar (meskipun dalam keadaan setengah sadar), secara tak terduga dipromosikan menjadi Kepala Departemen Penanganan Krisis Kontur dan Kultivasi Anomalistik. Tugas pertamanya adalah merancang formulir baru untuk melaporkan insiden yang melibatkan makanan penutup geologis.
+
+Kartika Pemetaan memetakan lanskap baru yang aneh itu dengan susah payah. Peta "Anomali Lapangan BK3 Pasca-Insiden Semina Cartographica Mundi" karyanya menjadi bestseller instan di kalangan kolektor keanehan geografis, ahli teori konspirasi, dan koki pastry eksperimental. Dia bahkan mendapat tawaran untuk menjadi kartografer resmi untuk ekspedisi mencari air terjun soda jeruk nipis di Greenland (yang secara misterius muncul di peta setelah insiden tersebut).
+
+Dunia mungkin tidak berakhir, tetapi petanya jelas menjadi sedikit lebih rumit dan jauh lebih aneh. Profesor Biji sudah merencanakan proyek berikutnya: menumbuhkan kalender abadi menggunakan jamur bioluminescent dan DNA kalajengking. Bagaimanapun, di alam semesta yang sedikit miring ini, batas antara botani, geografi, dan kekacauan absolut hanyalah setipis formulir BK3 yang terlupakan. Dan tidak ada yang benar-benar yakin apakah perubahan peta di Lapangan Serbaguna itu hanyalah kejadian lokal, atau apakah di suatu tempat di dunia nyata, sebuah gunung baru benar-benar muncul di tengah samudra, menunggu untuk ditemukan oleh satelit yang sangat bingung.
+
+---
+**Illustration:** "A chaotic competition field transformed into a surreal miniature landscape. In the center, a three-meter high mountain erupts with bubbling chocolate pudding. A river of fizzy lime soda flows through a newly formed canyon. Bronze, fiber-optic-like roots spread everywhere, tilting other competitor plots displaying bizarre micro-environments like tiny deserts next to icy fjords. An eccentric professor with owl-like glasses gleefully takes notes amidst the chaos. A stressed bureaucrat lies fainted on a pile of forms nearby. A young cartographer struggles with an antique theodolite displaying 'ERROR 404: REALITY NOT FOUND'. The style is whimsical, absurd, and slightly catastrophic, reminiscent of Douglas Adams' humor."

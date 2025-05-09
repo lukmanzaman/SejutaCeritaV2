@@ -1,0 +1,60 @@
+# Ketika Eufrat Mencicipi Tortilla
+
+## Penemuan yang Membuat Garuk-Garuk Kepala (Bukan Karena Kutu)
+
+Bermula, seperti kebanyakan hal penting dalam sejarah peradaban—dan juga hal-hal yang sama sekali tidak penting tapi entah kenapa dicatat—di tepi sungai. Bukan sembarang sungai, tentu saja, melainkan Eufrat yang Agung, yang airnya coklat lumpur dan arusnya kadang seperti sedang terburu-buru mengejar diskon akhir musim di toko tembikar seberang. Di sanalah Enki-Duh, seorang petani yang namanya terdengar seperti keluhan lelah, sedang merenungi nasib saluran irigasinya yang lebih sering tersumbat daripada berfungsi.
+
+Saat sedang asyik menyalahkan dewa-dewi kecil penjaga lumpur atas ketidakbecusannya sendiri, mata Enki-Duh menangkap sesuatu yang aneh. Di antara rumpun alang-alang yang biasa saja dan beberapa sandal bekas yang hanyut entah dari mana, tumbuh sekelompok tanaman jangkung dengan daun lebar berwarna hijau cerah yang tidak dikenalnya. Yang lebih aneh, tanaman itu menghasilkan buah berbentuk tongkol-tongkol gemuk berisi biji-biji kuning keemasan yang tersusun rapi seperti gigi pedagang permata yang baru saja berhasil menipu pelanggan.
+
+"Demi janggut Nanna yang tidak pernah dicukur!" gumam Enki-Duh, mendekat dengan hati-hati. Ia terbiasa dengan gandum dan jelai, tanaman yang sopan dan tidak neko-neko. Tanaman ini, sebaliknya, tampak terlalu... ceria. Terlalu optimis untuk dunia yang penuh dengan pajak tinggi dan serangan belalang periodik. Di dekat akar tanaman aneh itu, ia juga menemukan beberapa kepingan tablet tanah liat yang pecah, bertuliskan simbol-simbol ganjil yang tak pernah dilihatnya. "Ah, sampah lagi," pikirnya, menendang pelan kepingan itu hingga sebagian tertimbun lumpur lagi. Siapa pula yang iseng membuang catatan cucian atau daftar belanjaan gagal di sini?
+
+Sebagai warga negara yang baik (dan sedikit takut kena kutuk kalau menyembunyikan sesuatu yang mungkin penting bagi para dewa atau, lebih buruk lagi, para pemungut pajak), Enki-Duh mencabut salah satu tongkol aneh itu dan membawanya ke kuil utama di kota Ur-Kadabra.
+
+Di sinilah saya, Lugal-Apakabar, Juru Tulis Kerajaan Senior (gelar yang saya berikan sendiri karena terdengar lebih keren daripada 'Tukang Catat Hal-hal Aneh'), pertama kali mendengar tentang fenomena ini. Saya mencatat laporan Enki-Duh di tablet tanah liat terbaik saya (yang baru saja saya bersihkan dari sisa-sisa catatan hutang piutang pribadi) dengan sedikit rasa skeptis. Tanaman baru? Di Mesopotamia? Yang benar saja. Paling-paling itu jenis rumput liar yang terlalu banyak minum air Eufrat. Saya bahkan tidak repot-repot mencatat soal kepingan tablet pecah yang disebutkannya. Detail sepele semacam itu hanya membuang-buang tanah liat berkualitas.
+
+## Kegemparan Religius dan Kejeniusan yang Dipertanyakan
+
+Berita tentang 'Biji Emas Misterius' sampai ke telinga Pendeta Tinggi Shamash-Shamazam. Shamash-Shamazam adalah tipe orang yang bisa melihat makna ilahi dalam bentuk awan, pola retakan di dinding kuil, atau bahkan cara seekor kambing mengembik. Penemuan tanaman baru ini bagaikan durian runtuh baginya—atau dalam kasus ini, tongkol jagung runtuh.
+
+"Ini adalah pertanda!" serunya di depan para pendeta junior yang mengangguk-angguk patuh (karena takut jatah makan siangnya dipotong). "Para dewa bosan dengan persembahan gandum dan jelai yang itu-itu saja! Mereka menginginkan... ini!" Ia mengangkat tongkol jagung itu tinggi-tinggi. "Saya persembahkan kepada kalian... Jagung! Anugerah dari Dewa Popkorna'an, Penguasa Biji-bijian Renyah dan Pelindung dari Kebosanan Kuliner!"
+
+Tentu saja, tidak ada seorang pun yang pernah mendengar tentang Dewa Popkorna'an sebelumnya, kemungkinan besar karena Shamash-Shamazam baru saja mengarangnya lima menit yang lalu. Tapi siapa yang berani membantah Pendeta Tinggi yang sedang bersemangat? Ritual baru segera dirancang. Persembahan harian kini wajib menyertakan setidaknya tiga biji jagung mentah (karena belum ada yang tahu cara memasaknya). Patung Dewa Popkorna'an (yang anehnya mirip wajah Shamash-Shamazam sendiri, hanya saja dengan hiasan kepala berbentuk tongkol jagung) mulai dibuat.
+
+Raja Sargon-Heboh, penguasa kami yang agung namun mudah sekali terpengaruh oleh tren terbaru (kemarin ia terobsesi dengan model sandal baru dari negeri Elam), segera melihat potensi publisitas dalam hal ini. "Jagung! Ya, jagung!" katanya dalam rapat dewan. "Ini akan menunjukkan kepada rakyat bahwa kita adalah bangsa yang diberkati, bangsa yang inovatif! Kita akan menjadi Kerajaan Jagung Pertama di dunia! Perintahkan semua juru masak istana untuk menciptakan hidangan jagung termewah!"
+
+Saya, Lugal-Apakabar, dengan setia mencatat semua ini sebagai bukti kebijaksanaan Raja dan kepekaan spiritual Pendeta Tinggi. Sungguh sebuah era pencerahan bagi Mesopotamia! Siapa yang butuh gandum jika punya jagung? (Meskipun, sejujurnya, saya mulai merindukan roti jelai hangat buatan istri saya).
+
+## Kekacauan Birokrasi dan Bencana Dapur
+
+Namun, seperti halnya inovasi besar lainnya (misalnya penemuan roda, yang awalnya dikeluhkan karena membuat gerobak jadi terlalu cepat dan sulit diparkir), jagung membawa serta serangkaian masalah baru.
+
+Pertama, muncul Ur-Untung, seorang pedagang dengan senyum selicin minyak wijen dan reputasi seburuk ramalan cuaca yang selalu salah. Ia berhasil (entah bagaimana caranya, mungkin melibatkan sogokan berupa kambing gemuk atau janji palsu tentang kehidupan abadi) mendapatkan sebagian besar benih jagung dari kuil dan mulai menjualnya dengan harga selangit. Pasar gelap benih jagung pun merebak. Orang-orang mulai menanam jagung secara diam-diam di pot-pot tersembunyi atau bahkan di atap rumah, menciptakan pemandangan kota yang agak surealis.
+
+Kedua, terjadi kebingungan massal tentang cara mengolah biji emas ini. Ibu-ibu rumah tangga terlibat dalam 'Perang Resep' sengit di pasar. Ada yang mencoba merebusnya, menghasilkan biji-biji keras yang memantul jika dijatuhkan. Ada yang mencoba membakarnya langsung di atas api, yang seringkali berakhir dengan ledakan kecil tak terduga (awal mula konsep popcorn, meski saat itu lebih dianggap sebagai kutukan kecil dari Dewa Popkorna'an karena salah membakar). Ada pula yang nekat mencoba menggilingnya menjadi tepung, yang menghasilkan serbuk kasar berwarna kuning pucat yang tidak bisa mengembang menjadi roti, malah jadi semacam batu bata mini yang cocok untuk membangun miniatur Ziggurat.
+
+Menanggapi kekacauan ini, Raja Sargon-Heboh, dalam kebijaksanaannya yang tak terbatas (atau kepanikannya yang tak terkendali), membentuk lembaga baru: Departemen Kerajaan Urusan Biji Emas Misterius dan Fenomena Agraris Tak Terduga (disingkat DKUBEMFATU, karena birokrasi Mesopotamia sangat menyukai akronim yang sulit diucapkan). Tentu saja, departemen baru ini lebih banyak menghasilkan formulir baru yang harus diisi rangkap tujuh daripada solusi praktis. Saya sendiri menghabiskan waktu berhari-hari hanya untuk mencatat peraturan baru tentang ukuran minimum tongkol jagung yang boleh dipersembahkan (harus minimal sepanjang jari kelingking raja, yang mana cukup merepotkan karena ukuran jari raja sering berubah tergantung suasana hatinya). Semua keruwetan ini, dalam catatan saya, jelas merupakan kesalahan rakyat jelata yang kurang disiplin dan tidak memahami prosedur birokrasi yang elegan.
+
+Percobaan ilmiah (atau lebih tepatnya, coba-coba nekat) juga dilakukan. Para pembuat bir istana mencoba membuat bir jagung, yang hasilnya lebih mirip air comberan rasa aneh daripada minuman yang menyegarkan. Para pembuat roti menangis putus asa di depan adonan jagung mereka yang keras kepala. Saya mencatat semua kegagalan ini sebagai 'ujian ilahi' untuk menguji ketabahan iman bangsa kita. Jelas bukan karena jagung memang tanaman yang sulit diolah jika tidak tahu caranya.
+
+## Festival Jagung yang Menggemparkan dan Tablet yang Dilupakan
+
+Puncak dari kegilaan jagung ini adalah ketika Raja Sargon-Heboh mengumumkan diadakannya Festival Jagung Agung pertama. Seluruh kota dihiasi dengan tongkol jagung (yang mulai layu dan menarik lalat). Perlombaan diadakan: lomba melempar tongkol jagung terjauh, lomba menumpuk biji jagung tertinggi, bahkan lomba menatap patung Dewa Popkorna'an tanpa berkedip (yang dimenangkan oleh seorang penjaga kuil yang memang punya masalah mata).
+
+Acara puncaknya adalah 'Ritual Pembakaran Jagung Suci' yang dipimpin oleh Shamash-Shamazam. Ia menumpuk puluhan tongkol jagung di alun-alun, menyiramnya dengan minyak (yang mungkin bukan ide terbaik), dan menyalakan api sambil membaca mantra karangannya sendiri dalam bahasa Sumeria yang dicampuradukkan dengan desisan aneh. Hasilnya bisa ditebak: api berkobar tak terkendali, asap hitam membubung tinggi, dan beberapa ledakan popcorn liar mengenai janggut para bangsawan. Kekacauan pun terjadi. Orang-orang berlarian panik, saling injak, dan mencoba menyelamatkan hiasan jagung mereka.
+
+Di tengah keributan itu, Enki-Duh, si petani penemu jagung, yang entah bagaimana terseret ke tengah alun-alun, secara tidak sengaja tersandung dan jatuh menimpa tumpukan tanah bekas galian pondasi patung Popkorna'an. Tangannya meraih sesuatu yang keras untuk menahan diri. Ternyata itu adalah kepingan-kepingan tablet tanah liat yang pernah ia temukan dulu di tepi sungai. Secara refleks, karena tidak ada hal lain yang bisa dilakukan di tengah kepanikan, ia mulai menyusun kepingan-kepingan itu.
+
+Ajaibnya, kepingan itu pas dan membentuk sebuah tablet yang hampir utuh. Tapi tulisannya... aneh. Bukan paku-paku Cuneiform yang biasa. Bentuknya melengkung-lengkung dan ada gambar-gambar kecil yang membingungkan.
+
+Kebetulan (atau mungkin karena ingin melarikan diri dari asap), saya, Lugal-Apakabar, berada di dekat situ. Saya melihat tablet yang dipegang Enki-Duh. Sebagai juru tulis paling senior (menurut saya sendiri), saya merasa wajib untuk menafsirkannya.
+
+"Hmm," gumam saya sambil memicingkan mata. "Simbol-simbol yang sangat kuno dan rumit. Jelas ini pesan dari masa lalu yang sangat jauh." Saya menunjuk beberapa huruf Latin yang tercetak jelas. "Lihat lekukan ini? Ini pasti simbol air mendidih. Dan yang ini, seperti api unggun. Dan ini... 'C-O-R-N'... ah, jelas ini nama dewa kuno yang terlupakan, Dewa Qorn, mungkin leluhur Dewa Popkorna'an!"
+
+Saya melanjutkan dengan penuh percaya diri, "Tablet ini jelas berisi ramalan! 'Rebus atau Bakar' - ini adalah peringatan tentang bencana api dan banjir yang akan datang jika kita tidak mempersembahkan lumpur suci kepada Dewa Qorn!" Saya sama sekali mengabaikan gambar sederhana tongkol jagung dengan panah menunjuk ke panci dan api unggun di sebelahnya. Terlalu vulgar untuk sebuah pesan ilahi.
+
+Enki-Duh hanya menatap saya dengan bingung, lalu mengangkat bahu dan kembali meratapi nasib saluran irigasinya yang mungkin kini tersumbat abu jagung.
+
+Maka, dalam catatan resmi kerajaan yang saya tulis setelah festival yang kacau itu, saya menyimpulkan bahwa asal-usul jagung tetap menjadi misteri ilahi yang tak terpecahkan. Mungkin memang lebih baik tanaman aneh itu dilupakan saja, karena jelas membawa lebih banyak masalah daripada manfaat. Festival itu sendiri saya catat sebagai sukses besar dalam hal 'menguji ketahanan spiritual rakyat', meskipun ada beberapa insiden kecil yang melibatkan api dan kepanikan massal. Fokus baru kerajaan, saya sarankan, seharusnya adalah mengembangkan teknik pembuatan lumpur suci berdasarkan 'penafsiran' saya terhadap tablet kuno tersebut. Sebuah penemuan yang jauh lebih menjanjikan dan, yang terpenting, lebih mudah dicatat dalam Cuneiform.
+
+---
+**Illustration:** "A comical scene in ancient Mesopotamia: King Sargon-Heboh, wearing a slightly crooked royal crown, confusedly trying to bite into a whole boiled corn on the cob like it's a skewer. Next to him, High Priest Shamash-Shamazam fanatically performs a ritual dance in front of a small ziggurat made of burnt, blackened corn cobs, holding a corn cob aloft like a sacred scepter. The background shows chaotic festival remnants and the Euphrates river. The style is absurd cartoonish with historical inaccuracies played for humor."

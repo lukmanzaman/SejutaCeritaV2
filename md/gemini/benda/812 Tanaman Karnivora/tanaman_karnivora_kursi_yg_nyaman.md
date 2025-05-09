@@ -1,0 +1,118 @@
+# Dilema Empuk Sang Penjebak Lalat
+
+Profesor Ardianto Linglung sedang dalam misi mahapenting: menemukan singgasana yang layak untuk tanamannya yang paling berharga, sekaligus paling rewel. Bukan sembarang tanaman, melainkan Si Gembul, sebuah spesimen Nepenthes Comfytrapia yang luar biasa besar dan, menurut Profesor, memiliki selera kenyamanan yang sangat tinggi. Usaha ini telah membawanya ke sudut-sudut teraneh Kota Pustaka Lumut, sebuah metropolis yang dibangun di atas fondasi arsip botani dan obsesi pada klasifikasi segala hal.
+
+## Kegelisahan di Rumah Kaca
+
+Di rumah kacanya yang penuh sesak dengan flora eksotis dan berbisik, Profesor Ardianto memandang Si Gembul dengan campuran antara kekaguman dan keputusasaan. Tanaman kantong semar raksasa itu, dengan kantong-kantongnya yang sebesar labu siam dan berwarna ungu-hijau psychedelic, tampak merajuk. Daun-daunnya sedikit terkulai, bibir kantongnya cemberut (sejauh tanaman karnivora bisa dianggap cemberut), dan ia menolak membuka perangkapnya bahkan untuk lalat biru paling gemuk sekalipun yang berdengung menggoda di dekatnya.
+
+"Ayolah, Gembul," bujuk Profesor Ardianto, suaranya lembut seperti lumut kering. "Kursi rotan ini buatan tangan dari Lembah Bambu Berbisik. Ergonomis! Dirancang oleh maestro perkursian yang juga seorang filsuf paruh waktu!"
+
+Si Gembul merespons dengan getaran halus pada batangnya, yang diinterpretasikan oleh Profesor sebagai dengusan menghina. Ini sudah kursi kelima yang dicobanya minggu ini. Sebelumnya ada bangku mahoni antik (terlalu keras, menurut kerutan di daun Gembul), kursi puff empuk (terlalu lembek, Gembul hampir terguling), dudukan porselen Dinasti Qing imitasi (terlalu dingin dan pretensius, disimpulkan dari layunya satu helai daun secara dramatis), dan bahkan kursi kantor modern dengan penyangga pinggang (Gembul menggoyangkan kantongnya seolah berkata 'birokrasi menjijikkan').
+
+Masalahnya, Si Gembul bukan sekadar tanaman. Berkat diet khusus berupa serangga langka dan dosis reguler "Pupuk Perenungan"—ramuan eksperimental Profesor Ardianto yang diduga meningkatkan kapasitas kognitif flora—Si Gembul telah mengembangkan apa yang Profesor sebut sebagai "kepekaan estetika tingkat lanjut". Tanaman itu tidak hanya butuh tempat untuk berfotosintesis; ia butuh *pengalaman duduk* yang memuaskan jiwa tanamannya.
+
+"Ini semua gara-gara Pupuk Perenungan itu," gumam Profesor pada dirinya sendiri, sambil mengelap kacamata tebalnya dengan ujung jas labnya yang ternoda klorofil. "Seharusnya aku tahu, mencampurkan ekstrak bunga Melankolia Biru dengan debu meteorit akan menimbulkan efek samping aneh."
+
+Efek sampingnya, selain membuat Si Gembul menolak memangsa lalat yang dianggapnya "kurang memiliki kedalaman karakter", adalah obsesi pada kenyamanan fisik yang nyaris manusiawi. Atau, setidaknya, begitulah interpretasi Profesor Ardianto terhadap pola layu dan kesegaran daun Si Gembul yang fluktuatif.
+
+Dengan putus asa, Profesor teringat sebuah legenda urban di kalangan botanis eksentrik Kota Pustaka Lumut: kisah tentang Kursi Sandar Semesta. Sebuah artefak furnitur yang konon tingkat kenyamanannya melampaui pemahaman fana. Menemukannya mungkin mustahil, tapi demi ketenangan pikiran Si Gembul (dan tidurnya sendiri), Profesor Ardianto memutuskan untuk mencarinya.
+
+## Ekspedisi ke Arsip Furnitur Langka
+
+Pusat Arsip Furnitur Langka di Kota Pustaka Lumut bukanlah tempat yang ramah. Terletak di bawah tanah, di bawah Perpustakaan Lumut Utama, tempat itu dijaga oleh Nyonya Seruni Gerutu, seorang wanita paruh baya dengan sanggul seketat peraturan arsip dan tatapan yang bisa membuat daun Mimosa Pudica kuncup permanen.
+
+Profesor Ardianto, mendorong gerobak khusus berisi Si Gembul dalam terarium beroda, melapor ke meja Nyonya Seruni. Udara di sana berbau debu kuno, minyak lemon pembersih furnitur, dan sedikit keputusasaan birokratis.
+
+"Saya mencari... sebuah kursi," Profesor memulai, suaranya sedikit bergetar di bawah tatapan Nyonya Seruni.
+
+"Spesifik!" bentak Nyonya Seruni, tanpa mengalihkan pandangan dari formulir inventaris tiga rangkap yang sedang diisinya dengan pena berujung runcing. "Kami punya 17.432 item berkategori 'kursi', termasuk 312 yang diklasifikasikan sebagai 'berpotensi sadar'. Jangan buang waktu saya dengan ambiguitas."
+
+Profesor Ardianto menelan ludah. "Saya mencari Kursi Sandar Semesta."
+
+Pena Nyonya Seruni berhenti bergerak. Ia mengangkat kepalanya perlahan, matanya menyipit. "Kursi Sandar Semesta? Itu hanya mitos, Tuan...?"
+
+"Profesor Ardianto Linglung. Dan itu bukan mitos bagi mereka yang percaya pada kenyamanan sejati!" Profesor menunjuk ke arah Si Gembul, yang saat itu sedang dengan sengaja mengarahkan salah satu kantongnya ke potret pendiri arsip yang tergantung di dinding, seolah mengejek seleranya. "Tanaman saya membutuhkannya. Dia sangat... sensitif."
+
+Nyonya Seruni mendengus. "Tanaman sensitif? Di arsip saya? Profesor, satu-satunya hal sensitif di sini adalah pernis pada meja Louis XIV di lorong tiga. Dan peraturan saya tentang membawa flora berukuran jumbo ke zona bebas debu!"
+
+Namun, penyebutan nama Profesor Linglung tampaknya membunyikan bel di benak Nyonya Seruni yang penuh katalog. "Linglung... spesialis Flora Pelapis Jok? Yang mempublikasikan makalah kontroversial 'Simetri Bantal dan Kepuasan Fotosintesis'?"
+
+"Itu saya!" sahut Profesor, sedikit bangga.
+
+Nyonya Seruni menghela napas panjang, seolah menanggung beban seluruh sejarah furnitur di pundaknya. "Baiklah. Kursi Sandar Semesta, jika memang ada—dan saya sangat meragukannya—akan berada di Sektor Omega-7, area 'Anomali Ergonomis Tidak Terklasifikasi'. Tapi saya peringatkan Anda, Profesor, area itu tidak dipetakan dengan baik. Beberapa pustakawan magang pernah masuk dan keluar dengan preferensi duduk yang berubah total. Satu orang bahkan bersikeras hanya bisa duduk di atas tumpukan kamus."
+
+Profesor Ardianto tidak gentar. "Saya siap menghadapi risiko apa pun demi kenyamanan Si Gembul!"
+
+Nyonya Seruni memberinya peta kasar yang digambar di belakang formulir permintaan pemoles kayu jati dan sebuah senter kepala bertenaga engkol. "Jangan sentuh apa pun tanpa sarung tangan arsip. Dan jika Anda melihat sofa beludru yang mencoba mengajak Anda berdiskusi filsafat, abaikan saja. Itu jebakan."
+
+## Pencarian di Lorong Berdebu
+
+Sektor Omega-7 lebih mirip gudang mimpi buruk seorang penata interior daripada arsip. Kursi-kursi bertumpuk dalam formasi mustahil. Ada kursi goyang yang berayun sendiri dengan ritme yang meresahkan, bangku-bangku yang tampak menciut saat didekati, dan sebuah ottoman yang mengeluarkan suara dengkuran lembut.
+
+Profesor Ardianto, dengan Si Gembul di belakangnya dalam gerobak terarium, menavigasi lorong-lorong sempit berdebu itu. Senter kepalanya yang bertenaga engkol berkedip-kedip, menciptakan bayangan aneh dari kaki-kaki kursi yang melengkung dan sandaran tangan yang menjulur.
+
+"Bagaimana perasaanmu, Gembul?" Profesor berbisik, sambil memutar engkol senternya. "Ada getaran kenyamanan di sekitar sini?"
+
+Si Gembul hanya diam, kantong-kantongnya tertutup rapat. Namun, Profesor memperhatikan satu detail kecil: sulur terdekat Si Gembul sedikit bergetar saat mereka melewati sebuah sudut gelap. Di sudut itu, tersembunyi di balik tumpukan permadani usang dan lampu berdiri tanpa kap, ada sebuah kursi.
+
+Itu tidak tampak spektakuler pada pandangan pertama. Sebuah kursi berlengan besar, dilapisi kain yang warnanya sulit ditentukan antara cokelat kusam atau hijau lumut pudar. Bentuknya sederhana, hampir membosankan. Tapi ada *sesuatu* tentangnya. Aura ketenangan yang mendalam, seolah kursi itu telah menyerap keheningan ribuan sore yang malas.
+
+Profesor mendekat. Debu tebal menutupi permukaannya, tetapi di bawahnya, kain itu tampak sangat lembut, hampir hidup. Sandarannya memiliki lekukan yang sempurna, seolah dirancang oleh seseorang yang memahami anatomi kelelahan itu sendiri.
+
+"Mungkinkah ini dia?" gumam Profesor. Ia menoleh ke Si Gembul.
+
+Pada saat itu, seekor ngengat arsip berukuran lumayan, mungkin sedikit pusing karena terlalu banyak mengonsumsi serat wol antik, terbang terlalu dekat ke terarium Si Gembul. Biasanya, Si Gembul akan mengabaikan serangga biasa seperti itu. Tapi kali ini, dengan kecepatan yang mengejutkan, salah satu kantongnya terbuka dan *CRUNCH!* Ngengat itu lenyap. Setelah itu, Si Gembul tampak sedikit lebih tegak, dan Profesor bersumpah melihat kilatan puas di permukaan kantongnya yang licin.
+
+"Ah-ha!" seru Profesor. "Kau menyukainya! Ngengat tadi adalah tanda persetujuanmu!" Profesor memang punya teori bahwa Si Gembul hanya memangsa serangga di dekat objek yang dianggapnya menyenangkan secara estetis. Teori ini belum teruji secara ilmiah, tapi Profesor sangat meyakininya.
+
+Saat Profesor hendak menyentuh kursi itu (setelah buru-buru memakai sarung tangan arsipnya), suara langkah kaki tergesa-gesa bergema di lorong. Nyonya Seruni Gerutu muncul, wajahnya memerah karena marah dan debu.
+
+"Berhenti! Jangan sentuh artefak itu!" teriaknya. "Itu adalah Spesimen 7-Omega-Alfa! Kursi Sandar Semesta! Dilarang keras berinteraksi tanpa Formulir Persetujuan Kenyamanan Antar-spesies rangkap lima!"
+
+## Pertarungan Demi Kenyamanan
+
+"Tapi Nyonya," Profesor memohon, "Lihatlah tanaman saya! Dia jelas-jelas menginginkannya! Dia baru saja memakan ngengat sebagai bentuk apresiasi!"
+
+Nyonya Seruni menatap Si Gembul, lalu ke kursi, lalu kembali ke Profesor. "Memakan ngengat bukan merupakan prosedur standar persetujuan dalam regulasi arsip furnitur, Profesor Linglung! Selain itu, kursi itu... dia punya sejarah. Pemilik sebelumnya menjadi begitu nyaman sehingga menolak untuk bangun. Selama tiga dekade. Kami harus memisahkannya secara surgically... maksud saya, secara *restoratif*."
+
+"Itu risiko yang bersedia saya ambil!" tegas Profesor. "Kenyamanan Si Gembul adalah prioritas utama!"
+
+Saat perdebatan memanas, seekor laba-laba debu seukuran koin seribu rupiah berlari melintasi lantai di dekat gerobak Si Gembul. Dengan gerakan cepat dan anggun yang belum pernah ditunjukkan sebelumnya, kantong Si Gembul yang lain terbuka dan *SNAP!* Laba-laba itu menghilang. Setelah itu, Si Gembul mengeluarkan suara gemerisik lembut dari daun-daunnya, yang menurut Profesor terdengar seperti desahan puas.
+
+Nyonya Seruni terdiam, menatap pemandangan itu dengan mulut sedikit terbuka. "Dia... dia memang terlihat lebih bahagia setelah makan laba-laba itu di dekat kursi."
+
+"Tentu saja!" sahut Profesor. "Itu adalah validasi empiris! Kursi ini memancarkan aura kenyamanan yang bahkan bisa dirasakan oleh flora karnivora yang paling pemilih sekalipun!"
+
+Nyonya Seruni tampak bimbang. Di satu sisi, peraturan adalah peraturan. Di sisi lain, dia belum pernah melihat tanaman tampak begitu... *bersyukur* setelah melahap seekor arakhnida. Dan terus terang, dia lelah mendengar keluhan Profesor Linglung.
+
+"Baiklah," katanya akhirnya, dengan nada kalah. "Anda boleh *meminjam* Kursi Sandar Semesta. Tapi! Ada syaratnya. Anda harus menandatangani formulir pembebasan tanggung jawab setebal 30 halaman, mengikuti seminar wajib tiga hari tentang 'Perawatan Kain Sensitif dan Interaksi Non-Verbal dengan Furnitur Berkesadaran Rendah', dan melaporkan tingkat kepuasan tanaman Anda setiap minggu menggunakan Skala Kenyamanan Lumut (SKL)."
+
+Profesor Ardianto setuju tanpa ragu. Seminar tiga hari terdengar seperti liburan kecil dibandingkan dengan rengekan diam Si Gembul.
+
+Dengan susah payah, mereka berhasil memindahkan Kursi Sandar Semesta keluar dari Sektor Omega-7 dan membawanya kembali ke rumah kaca Profesor. Kursi itu ternyata lebih berat dari kelihatannya, seolah dipenuhi oleh kenangan tidur siang yang tak terhitung jumlahnya.
+
+## Singgasana Baru Si Gembul
+
+Kembali di lingkungan yang familiar, Profesor Ardianto dengan hati-hati mengangkat Si Gembul dari terariumnya dan menempatkannya di atas Kursi Sandar Semesta. Terjadi keheningan sesaat.
+
+Kemudian, sesuatu yang ajaib terjadi.
+
+Daun-daun Si Gembul yang tadinya sedikit layu mulai terangkat perlahan. Warna ungu-hijau kantongnya tampak lebih cerah, hampir bersinar. Bibir kantongnya yang tadinya cemberut kini tampak melengkung membentuk sesuatu yang mirip senyuman predator yang puas. Seluruh tanaman itu tampak menghela napas lega, akarnya seperti meresap ke dalam bantalan kursi yang empuk.
+
+Profesor Ardianto menahan napas. "Bagaimana, Gembul? Apakah... apakah ini cukup nyaman?"
+
+Sebagai jawaban, Si Gembul dengan anggun membuka salah satu kantongnya, memamerkan cairan pencernaannya yang berkilauan di bawah sinar matahari rumah kaca, seolah berkata, "Ya. Ini sempurna. Sekarang, bawakan aku lalat yang punya gelar doktor filsafat."
+
+Nyonya Seruni Gerutu, yang ikut mengantar untuk memastikan serah terima berjalan sesuai prosedur (dan diam-diam penasaran), hanya bisa menggelengkan kepalanya. "Saya masih tidak percaya ini. Tanaman duduk di kursi antik." Dia menyerahkan setumpuk formulir kepada Profesor. "Jangan lupa laporan mingguannya. Dan jika kursi itu mulai memberikan nasihat karir yang tidak diminta, segera hubungi departemen pengendalian anomali furnitur."
+
+Hari-hari berikutnya, Si Gembul benar-benar berubah. Ia menjadi lebih tenang, lebih... agung. Duduk di atas Kursi Sandar Semesta, ia tampak seperti raja botani di singgasananya. Ia bahkan mulai lebih selektif dalam memilih mangsanya, hanya menyantap serangga yang terbang dengan pola yang dianggapnya "menarik secara intelektual".
+
+Profesor Ardianto merasa lega, meskipun ada sedikit efek samping yang tidak terduga. Berkat kombinasi Pupuk Perenungan dan aura kursi yang menyerap pemikiran, Si Gembul tampaknya menjadi lebih kontemplatif. Profesor sering mendapatinya menatap ke kejauhan dengan tatapan hampa, seolah merenungkan makna terdalam klorofil atau sifat fana dari keberadaan lalat.
+
+"Mungkin aku juga butuh kursi seperti itu," gumam Profesor pada suatu sore, sambil mengamati Si Gembul yang tampak damai di atas Kursi Sandar Semesta. "Tapi mungkin yang sedikit kurang... filosofis."
+
+Di sudut rumah kaca, sebuah pot kaktus kecil yang juga rutin mendapat Pupuk Perenungan (dosis rendah, sebagai kontrol eksperimen), tampak sedikit bergoyang, seolah sedang mempertimbangkan implikasi dari keinginan Profesor. Dunia furnitur dan flora memang penuh kejutan.
+
+---
+**Illustration:** "A massive, vibrant purple-and-green pitcher plant (Nepenthes Comfytrapia) sits majestically upon a large, plush, slightly faded armchair (the Kursi Sandar Semesta) inside a cluttered greenhouse. The plant looks content, almost regal, with one pitcher trap slightly open as if smiling. Professor Ardianto Linglung, a man in a lab coat and thick glasses, looks on with a relieved expression, holding a tiny watering can filled with glowing blue fertilizer. Sunlight streams through the glass panes, illuminating dust motes dancing around the chair and plant."

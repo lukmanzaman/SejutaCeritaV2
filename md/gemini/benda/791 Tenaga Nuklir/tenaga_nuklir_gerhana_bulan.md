@@ -1,0 +1,76 @@
+# Ketika Kerupuk Menari di Bawah Bulan Merah
+
+Di Desa Sinar Rembulan, kehidupan berjalan dengan ritme yang aneh, diatur oleh pasang surut cahaya bulan dan dengungan lembut tapi mencurigakan dari instalasi di belakang rumah Profesor Agatom Bombastus. Desa ini, terjepit di antara sawah yang menghasilkan padi dengan aroma melati samar dan hutan yang pohon-pohonnya berbisik dalam bahasa Isyarat Pohon Kuno (yang hanya dipahami oleh satu orang tua tuli di desa sebelah), memiliki dua kebanggaan: pantulan sinar bulan purnama terindah se-kabupaten, dan satu-satunya reaktor nuklir mini swadaya di belahan bumi selatan, mungkin juga utara, yang dikenal sebagai 'Glow-in-the-Dark 3000'.
+
+## ## Sang Profesor dan Mainan Barunya
+
+Profesor Agatom Bombastus bukanlah profesor dalam artian akademis formal. Gelar itu ia sematkan sendiri setelah berhasil membuat pemanggang roti yang bisa meluncurkan roti tawar hingga ke atap rumah tetangga. Pencapaian terbesarnya, Reaktor Mini 'Glow-in-the-Dark 3000', adalah sebuah mahakarya improvisasi yang melibatkan tiga drum minyak bekas, jeroan radio transistor era 60-an, kabel jemuran curian (ia bersumpah meminjamnya tanpa batas waktu), dan inti reaktor yang ditenagai oleh apa yang ia sebut sebagai "isotop durian semi-stabil" yang diekstrak melalui proses rumit melibatkan blender dapur dan doa-doa khusus.
+
+Reaktor itu, yang terletak di sebuah gubuk seng bergelombang di halaman belakang rumahnya, lebih sering menghasilkan kedipan lampu disko acak dan suara dengungan yang membuat gigi geraham bergetar ketimbang listrik yang stabil. Namun, Profesor Agatom, pria berperawakan kurus dengan kacamata setebal dasar botol limun dan rambut yang berdiri menantang gravitasi, selalu meyakinkan warga bahwa semuanya "sepenuhnya terkendali secara teoretis". Listrik dari reaktornya memang kadang menyuplai rumahnya, dan sesekali, tanpa sengaja, menyalakan lampu teras tiga rumah di ujung jalan selama seminggu penuh, bahkan di siang hari. Warga desa, yang pada dasarnya baik hati dan sedikit terlalu permisif, menganggap Profesor Agatom sebagai eksentrik lokal yang tidak berbahaya, seperti memiliki kucing yang bisa meramal cuaca atau keran air yang hanya mengeluarkan air soda di hari Selasa.
+
+"Tenaga nuklir durian ini," jelas Profesor Agatom pada suatu sore di warung kopi Pak Bejo, sambil mengaduk kopinya dengan obeng kecil, "adalah masa depan energi terbarukan yang beraroma khas. Jauh lebih efisien daripada, katakanlah, hamster yang berlari di roda." Pak Bejo hanya mengangguk sopan, sibuk mengusir lalat yang tampaknya tertarik pada medan energi aneh di sekitar sang profesor.
+
+## ## Pak Lurah dan Tongkat Kewibawaan
+
+Menjelang peristiwa astronomi langka—gerhana bulan total—atmosfer di Desa Sinar Rembulan menjadi sedikit lebih tegang dari biasanya. Bukan karena takut bulan akan dimakan raksasa, seperti cerita nenek moyang, tetapi lebih karena Pak Lurah Candra Dimuka. Pak Lurah adalah seorang pria gempal dengan kumis melintang yang dirawat lebih baik daripada taman desa. Beliau memiliki obsesi terhadap ketertiban, prosedur, dan, yang paling penting, momen-momen di mana ia bisa tampil berwibawa. Gerhana bulan adalah panggung utamanya.
+
+Menyambut gerhana, Pak Lurah mengeluarkan serangkaian peraturan baru yang ditempel di papan pengumuman balai desa, ditulis dengan tinta emas di atas kertas manila berwarna ungu:
+1.  Selama fase totalitas gerhana, semua ayam wajib menghadap ke Timur Laut untuk menjaga keseimbangan kosmik unggas. Pelanggaran akan dikenai sanksi berupa penyitaan bulu ekor.
+2.  Dilarang keras menunjuk langsung ke bulan yang sedang gerhana dengan jari telunjuk. Gunakan jari kelingking atau siku sebagai alternatif yang sopan secara astronomis.
+3.  Warga dianjurkan memakai pakaian berwarna cerah (selain merah, karena itu warna bulan saat gerhana, dianggap tidak sopan meniru) untuk membantu bulan menemukan kembali cahayanya.
+4.  Profesor Agatom Bombastus dilarang menyalakan reaktornya di atas 5% kapasitas "aroma durian"-nya selama gerhana berlangsung, kecuali jika diperlukan untuk "tujuan seremonial darurat" yang akan ditentukan oleh Pak Lurah.
+
+Poin terakhir ini menyebabkan sedikit ketegangan antara Pak Lurah dan Profesor Agatom. "Pak Lurah," protes Profesor Agatom, "justru energi bayangan bulan itu, *umbral energy* kalau dalam istilah teknis saya, sangat kondusif untuk proses fisi durian! Ini kesempatan emas untuk uji coba!"
+
+"Profesor," balas Pak Lurah dengan nada tegas sambil memegang erat pusaka kebanggaannya, "Tongkat Pengatur Gerhana". Tongkat itu adalah sebatang kayu jati tua yang diukir dengan pola awan dan bintang yang agak asal-asalan, di ujungnya tertancap sebuah bola lampu bekas yang sudah mati. Tidak ada yang tahu pasti fungsi tongkat itu, termasuk Pak Lurah sendiri, tapi ia selalu membawanya saat peristiwa penting, mengacung-acungkannya dengan penuh keyakinan seolah sedang mengatur orbit planet. "Keselamatan warga adalah prioritas. Tongkat ini dan saya akan memastikan gerhana berjalan lancar tanpa gangguan teknologi nuklir durian Anda yang berisik itu." Profesor Agatom hanya bisa mendengus pelan, bergumam tentang ketidaktahuan birokrasi terhadap kemajuan sains.
+
+## ## Kerupuk Rasa Fusi Dingin dan Antisipasi
+
+Di sudut lain desa, Mbok Juminten, seorang wanita paruh baya yang senyumnya selebar tampah kerupuknya, sedang sibuk mempersiapkan dagangan spesialnya. Mbok Juminten adalah maestro kuliner lokal, terkenal dengan ciptaannya yang legendaris: "Kerupuk Rasa Fusi Dingin". Nama ini terdengar canggih, meskipun proses pembuatannya lebih mengandalkan intuisi dan bahan rahasia daripada fisika partikel.
+
+Bahan rahasianya adalah sejenis jamur kecil berwarna keperakan yang hanya tumbuh di tanah lembap di dekat pagar belakang rumah Profesor Agatom. Penduduk desa berbisik bahwa jamur itu tumbuh subur karena "radiasi sehat" dari reaktor durian, memberinya rasa gurih unik dan sedikit sensasi hangat di lidah saat dimakan. Mbok Juminten tidak pernah mengkonfirmasi atau menyangkal rumor ini; ia hanya tersenyum misterius sambil berkata, "Resep leluhur, dicampur sedikit keajaiban Sinar Rembulan."
+
+Menjelang gerhana, permintaan Kerupuk Rasa Fusi Dingin meroket. Orang-orang percaya memakannya sambil menonton gerhana akan membawa keberuntungan, atau setidaknya pengalaman kuliner yang tak terlupakan. Mbok Juminten, dengan bantuan cucunya yang cekatan, menggoreng kerupuk dalam jumlah masif. Aroma gurih khas jamur keperakan bercampur dengan wangi minyak kelapa panas menyelimuti sebagian desa, bersaing dengan aroma samar durian dari arah rumah Profesor Agatom. Tumpukan kerupuk renyah menggunung di tampah-tampah besar, siap untuk pesta pengamatan gerhana di lapangan desa. Satu tampah khusus, berisi kerupuk dengan taburan jamur ekstra, disisihkan Mbok Juminten. "Ini untuk Profesor," katanya pada cucunya. "Siapa tahu dia butuh camilan penenang kalau mainannya ngadat lagi."
+
+## ## Ketika Bulan Memerah dan Reaktor Menggila
+
+Malam gerhana tiba. Langit cerah tak berawan, sempurna untuk pengamatan. Warga Desa Sinar Rembulan berkumpul di lapangan desa, membawa tikar, termos kopi, dan tentu saja, kantong-kantong Kerupuk Rasa Fusi Dingin. Pak Lurah Candra Dimuka berdiri di panggung kecil darurat, mengenakan beskap ungu menyala, Tongkat Pengatur Gerhana terangkat tinggi. Beliau memberikan pidato panjang tentang pentingnya menjaga tradisi, mematuhi peraturan gerhana (terutama aturan arah hadap ayam), dan peran vital tongkatnya dalam menjaga stabilitas kosmik lokal.
+
+Sementara itu, di gubuk reaktornya, Profesor Agatom mengabaikan instruksi Pak Lurah. "Kapasitas 5%? Tidak masuk akal!" gumamnya pada dirinya sendiri. "Justru saat *umbral energy* mencapai puncaknya, reaktor ini butuh dorongan ekstra!" Dengan semangat ilmuwan sejati (atau penjudi yang nekat), ia memutar sebuah kenop bertuliskan "Level Aroma Durian" ke angka 75%. Reaktor 'Glow-in-the-Dark 3000' mulai berdengung lebih keras, lampu-lampu indikatornya (yang terbuat dari lampu hias Natal bekas) berkedip dengan pola yang semakin tidak menentu. Aroma durian samar kini menjadi lebih pekat, menguar hingga ke lapangan.
+
+Saat bayangan Bumi mulai menyentuh permukaan bulan, suasana di lapangan menjadi hening penuh antisipasi. Pak Lurah mengacungkan tongkatnya dengan lebih bertenaga. Ayam-ayam di kandang (yang pemiliknya patuh pada peraturan) tampak gelisah, mencoba memutar leher mereka ke arah Timur Laut yang benar.
+
+Kemudian, totalitas dimulai. Bulan berubah menjadi bola merah darah yang menggantung di langit gelap. Suasana magis menyelimuti desa. Tepat pada saat itu, dari arah rumah Profesor Agatom, terdengar suara *zzzzrrrk-BRMMMM!* yang keras, diikuti oleh hening sesaat. Lalu, gubuk reaktor mulai memancarkan cahaya hijau lembut yang berdenyut. Bukan cahaya yang menakutkan, tapi lebih seperti lampu tidur raksasa yang sedikit kelebihan dosis kafein. Denyut cahaya hijau itu anehnya sinkron dengan cahaya merah redup dari bulan gerhana.
+
+Di lapangan, warga terkesiap. Pak Lurah, sedikit panik namun berusaha menjaga wibawa, mengayunkan tongkatnya lebih cepat seolah sedang mengusir nyamuk raksasa. "Tenang, tenang! Ini... ini bagian dari fenomena alam yang sudah saya antisipasi! Tongkat ini sedang bekerja menstabilkan... eh... frekuensi lunar!"
+
+## ## Simfoni Kerupuk Mengambang
+
+Keanehan tidak berhenti di situ. Perhatian warga segera teralih dari cahaya hijau reaktor ke sesuatu yang lebih tidak terduga. Kantong-kantong Kerupuk Rasa Fusi Dingin yang mereka pegang mulai bergetar lembut. Satu per satu, kerupuk-kerupuk itu mulai melayang keluar dari kantongnya, mengambang perlahan di udara setinggi beberapa meter di atas tanah.
+
+Ratusan kerupuk kini melayang di atas lapangan desa, bergerak naik turun dengan lembut, memantulkan cahaya hijau dari reaktor dan cahaya merah dari bulan. Dan kemudian, hal yang lebih aneh terjadi: kerupuk-kerupuk itu mulai mengeluarkan suara. Bukan suara renyah saat digigit, melainkan nada-nada musik yang samar dan harmonis. Setiap kerupuk menghasilkan satu nada, dan bersama-sama, mereka menciptakan simfoni yang aneh, lembut, dan sangat tidak terduga. Seperti paduan suara gamelan yang dimainkan oleh hantu-hantu penggemar makanan ringan.
+
+Ketakutan awal warga dengan cepat berubah menjadi kebingungan, lalu kekaguman, dan akhirnya, tawa geli. Anak-anak kecil menunjuk dengan gembira ke arah kerupuk terbang. Beberapa orang dewasa mencoba menangkap kerupuk yang melayang rendah, hanya untuk mendapati kerupuk itu dengan gesit menghindar sambil mengeluarkan nada *ting!* yang lucu.
+
+Mbok Juminten berdiri terpaku, mulutnya ternganga, menatap tampah spesialnya yang kini kosong. Kerupuk ekstra jamur untuk Profesor Agatom juga ikut melayang, berputar-putar dengan anggun di antara kerupuk lainnya, mengeluarkan nada bass yang dalam.
+
+Profesor Agatom sendiri berlari tergopoh-gopoh dari rumahnya, rambutnya semakin acak-acakan. Ia berhenti di tepi lapangan, menatap pemandangan sureal di hadapannya: reaktornya yang berpendar hijau, bulan yang merah padam, dan ratusan kerupuk yang menari sambil bernyanyi di udara. Setelah beberapa saat terdiam, wajahnya bersinar dengan pemahaman (atau setidaknya interpretasi yang terdengar ilmiah).
+
+"Eureka!" serunya, cukup keras untuk didengar oleh orang-orang di dekatnya. "Ini... ini adalah fenomena Resonansi Kerupuk Sono-Luminosens! Tentu saja! Interaksi antara partikel durian-fisi tingkat tinggi, *umbral energy* dari gerhana, dan enzim unik dari jamur *Agaricus radiosensitivus* varietas Juminten! Getaran kuantumnya menciptakan levitasi akustik!"
+
+Tidak ada yang mengerti penjelasannya, tapi itu terdengar cukup mengesankan. Pak Lurah, melihat kesempatan untuk mengambil kembali kendali narasi, menurunkan tongkatnya perlahan. "Seperti yang saya katakan," umumnya dengan suara lantang, "semua terkendali berkat intervensi Tongkat Pengatur Gerhana ini. Fenomena... eh... kerupuk terbang ini adalah pertanda baik! Pertanda kemakmuran dan kerenyahan bagi Desa Sinar Rembulan!"
+
+## ## Kembali ke Normal (yang Absurd)
+
+Gerhana bulan perlahan berakhir. Saat cahaya matahari mulai kembali menyinari tepi bulan, cahaya hijau dari reaktor Profesor Agatom meredup, kembali ke dengungan normalnya yang sedikit mengganggu. Kerupuk-kerupuk yang melayang mulai kehilangan daya angkatnya. Satu per satu, dengan lembut seperti daun gugur, mereka melayang turun kembali ke tanah atau ke tangan warga yang menangkapnya. Anehnya, mereka tidak patah dan masih terasa hangat, dengan aroma jamur yang lebih kuat dari sebelumnya. Musik aneh itu pun memudar.
+
+Lapangan desa kini dipenuhi warga yang memunguti kerupuk sambil tertawa dan saling berbagi cerita. Beberapa orang mencoba memakan kerupuk yang baru mendarat itu. Rasanya masih sama enaknya, mungkin sedikit lebih... beresonansi?
+
+Profesor Agatom segera dikerumuni warga yang penasaran. Ia dengan antusias menjelaskan teorinya tentang Resonansi Kerupuk Sono-Luminosens, menggunakan istilah-istilah seperti "medan Higgs rasa gurih" dan "entalpi kerenyahan kuantum". Mbok Juminten hanya tersenyum simpul, popularitas Kerupuk Rasa Fusi Dingin miliknya kini mencapai level mitos. Ia sudah membayangkan label baru: "Kerupuk Rasa Fusi Dingin - Edisi Levitasi Gerhana".
+
+Pak Lurah Candra Dimuka, merasa puas dengan penampilannya, menyimpan kembali Tongkat Pengatur Gerhana dengan khidmat. Dalam laporannya ke kantor kecamatan nanti, ia akan menulis bahwa gerhana berjalan sukses dan aman berkat kepemimpinannya yang bijaksana dan intervensi teknologi tradisional (tongkatnya), dengan sedikit efek samping audiovisual yang menghibur dari kearifan lokal (kerupuk terbang).
+
+Kehidupan di Desa Sinar Rembulan kembali normal, atau senormal mungkin di desa yang punya reaktor nuklir durian dan lurah bertongkat ajaib. Reaktor 'Glow-in-the-Dark 3000' masih berdengung, kadang batuk-batuk mengeluarkan asap beraroma pandan. Profesor Agatom kini sibuk merancang prototipe baru: "Pelontar Pesan Kerupuk Terbang" untuk mengirim surat antar warga dengan cara yang lebih teatrikal. Mbok Juminten menambahkan sedikit serbuk jamur ekstra ke dalam adonannya, berjaga-jaga kalau ada gerhana dadakan. Dan setiap kali bulan purnama bersinar sangat terang, beberapa warga bersumpah masih bisa mendengar nada *ting!* samar dari kerupuk yang mereka simpan sebagai kenang-kenangan malam itu. Desa Sinar Rembulan tetap menjadi tempat di mana ilmu pengetahuan absurd, tradisi aneh, dan makanan ringan bertemu di bawah cahaya bulan.
+
+---
+**Illustration:** "An Indonesian village square at night during a total lunar eclipse (blood moon). In the background, a rickety shed glows with a pulsing green light (the homemade nuclear reactor). In the foreground, dozens of traditional Indonesian crackers (kerupuk) are floating gently in mid-air above amused villagers. The crackers emit faint musical notes depicted as small musical symbols floating around them. A portly village headman in traditional Javanese attire stands on a small stage, proudly holding a wooden staff topped with a dead lightbulb, seemingly conducting the floating crackers."

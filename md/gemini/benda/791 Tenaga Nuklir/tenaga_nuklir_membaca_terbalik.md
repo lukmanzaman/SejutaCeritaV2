@@ -1,0 +1,64 @@
+# Insiden Pelumas Lantai di Sumber Wangi
+
+## Prosedur Operasional Standar Yang Terbalik
+
+Pembangkit Listrik Tenaga Nuklir (PLTN) Sumber Wangi bukanlah tempat yang Anda bayangkan ketika mendengar kata "nuklir". Alih-alih kubah beton masif dan ilmuwan berjas lab putih steril yang sibuk menatap layar penuh angka rumit, PLTN Sumber Wangi lebih mirip perpaduan antara kantor kelurahan yang terlalu bersemangat mendekorasi untuk tujuh belasan dan laboratorium kimia SMA yang ditinggalkan separuh jalan saat eksperimen soda kue dan cuka menjadi sedikit *terlalu* antusias.
+
+Satu-satunya hal yang benar-benar "nuklir" tentang tempat itu, menurut gosip di warung kopi sebelah (yang ironisnya bernama "Kafe Radiasi Pagi"), adalah tingkat stres karyawannya dan kecenderungan aneh semua dokumen resmi, prosedur keselamatan, bahkan label tombol darurat, harus dibaca dari kanan ke kiri, alias terbalik.
+
+Mengapa demikian? Tidak ada yang benar-benar tahu. Legenda urban setempat menyebutkan pendiri asli PLTN, seorang visioner eksentrik bernama Profesor Raden Mas Aryo Kusumo Penjol bin Slamet (yang menghilang secara misterius setelah mencoba merebus telur menggunakan inti reaktor mini buatannya), adalah seorang disleksia parah yang bersikeras bahwa membaca terbalik adalah satu-satunya cara "logis" untuk memahami kompleksitas atom. Yang lain berteori itu adalah tindakan birokrasi yang salah tafsir dari memo tentang "membalikkan tren penurunan efisiensi". Apapun alasannya, aturan itu bertahan, sekokoh noda kopi di kemeja Kepala Keamanan, Pak Bronto Saurusman.
+
+Pak Bronto adalah pria yang posturnya mengesankan seperti namanya, tetapi semangat kerjanya lebih mirip siput yang baru saja makan siang besar. Tugas utamanya tampaknya adalah memastikan persediaan biskuit gabin di ruangannya tidak pernah kurang dan sesekali menggerutu tentang betapa sulitnya membaca laporan insiden ketika huruf-hurufnya tampak menari salsa di depan matanya. "Kenapa tidak bisa normal saja seperti koran?" keluhnya suatu pagi, mencoba memahami memo bertuliskan "!agnaragnep nad ikapur aidajret nagnaj apmoP naisureK" (Kerusakan Pompa jangan terjadi perbaikan dan pengurangan!). Dia akhirnya menyimpulkan itu adalah pengingat untuk tidak memompa semangat karyawan terlalu tinggi sebelum jam makan siang.
+
+Kontras dengannya adalah Laras Aksara, seorang mahasiswi magang jurusan linguistik komparatif intergalaksi (yang sebenarnya tidak ada, tapi entah bagaimana tercetak di formulir pendaftarannya) yang terjebak di PLTN Sumber Wangi karena kesalahan administratif yang melibatkan salah penempatan huruf vokal dan kupon diskon pizza. Laras adalah satu-satunya orang di fasilitas itu yang benar-benar *ahli* membaca terbalik, bahkan bisa melakukannya sambil jungkir balik atau mengunyah permen karet rasa durian (sebuah prestasi yang belum pernah dicoba orang lain). Namun, karena statusnya hanya "anak magang yang mungkin salah jurusan", sarannya sering kali dianggap sebagai gangguan latar belakang, seperti dengungan samar reaktor atau suara Pak Bronto mendengkur setelah makan siang.
+
+## Bersin yang Mengguncang Fondasi (Secara Metaforis)
+
+Hari itu dimulai seperti hari biasa di PLTN Sumber Wangi. Artinya, kekacauan ringan yang nyaris tidak terkendali. Alarm berbunyi sebentar karena ada yang salah mengira tombol "Tes Evakuasi" dengan tombol "Pesan Kopi Instan". Dokumen penting tentang jadwal penggantian filter udara pendingin inti reaktor "Kembang Goyang" tertukar dengan resep gulai kambing dari kantin. Dan Pak Bronto sedang berdebat sengit dengan mesin fotokopi yang bersikeras mencetak semua salinan secara terbalik *dan* terbalik (yaitu, kembali normal, yang tentu saja melanggar aturan).
+
+Di tengah keriuhan standar inilah, sebuah insiden yang benar-benar *tidak* standar terjadi. Bukan ledakan dahsyat atau kebocoran radiasi skala penuh. Bukan. Itu adalah sebuah bersin.
+
+Bersin itu berasal dari Dodo Prastawa, teknisi junior yang alergi terhadap debu, serbuk sari, ambisi, dan partikel subatomik tertentu yang hanya ada pada hari Selasa ketiga setiap bulan ganjil. Saat ia sedang mengkalibrasi ulang Mesin Penyelaras Kompatibilitas Mundur (sebuah alat rumit yang memastikan semua sistem benar-benar berfungsi secara terbalik), setitik debu kosmik purba (atau mungkin remah biskuit gabin Pak Bronto) menggelitik hidungnya. Hasilnya adalah sebuah "HATCHIII!" yang monumental, sebuah ledakan sonik mini yang tidak hanya mengguncang kacamata Dodo tetapi juga menyebabkan getaran mikro pada panel kontrol sekunder yang terletak tepat di sebelah tong sampah daur ulang kertas.
+
+Getaran itu, pada gilirannya, menjatuhkan sebuah botol semprot berisi cairan pembersih serbaguna merek "Sirna Noda Seketika" dari rak di atasnya. Botol itu mendarat dengan sempurna di atas tumpukan formulir permintaan cuti yang belum diproses, memuncratkan isinya ke arah sebuah conduit kabel berwarna ungu kusam yang, menurut diagram (yang tentu saja harus dibaca terbalik), menghubungkan sistem pendingin cadangan dengan mesin pembuat es batu di pantry.
+
+Di ruang kontrol utama, alarm mulai berkedip dengan urgensi yang sedikit lebih nyata dari biasanya. Lampu merah jambu lembut (warna standar untuk "Mungkin Ada Sedikit Masalah, Tapi Jangan Panik Dulu") mulai berpulsasi.
+
+"Apa itu?" tanya Pak Bronto, terganggu dari usahanya membaca manual "Prosedur Darurat Level Gambas" (Gambas = Gawat Tapi Masih Bisa Santai). Tulisannya berbunyi: ".salas malad kutnu isan aynhabmat ,gnanet aynikatap naka ,alamrop nad anretni gnay utas malad aynumusap itnahgrebmek naka aynumusap ulud malad aynahumusap kutnu kutnA"
+
+Setelah lima menit memusatkan seluruh kekuatan otaknya, Pak Bronto mengumumkan interpretasinya, "Jelas ini instruksi untuk mengganti semua air galon di dispenser. Dan mungkin menambahkan nasi untuk makan siang nanti. Ada yang mau pesan sate?"
+
+Laras, yang kebetulan sedang lewat sambil membawa setumpuk kamus Bahasa Klingon Terbalik (untuk proyek pribadinya), melirik layar alarm. Matanya menyipit. "Pak," katanya ragu, "itu... itu bukan lampu galon kosong. Itu lampu indikator fluktuasi suhu tak terjadwal pada kondensator pelumas sekunder B-7. Dan tulisan itu... kalau dibaca benar... 'Untuk pemusnahan akan kembangkan mengganti pasumunya dalam satu yang intern dan formal, akan patikanya tenang, tambahannya nasi untuk dalam...' Tidak, tunggu." Dia memiringkan kepalanya. "Ah! 'Antuk untuK pasuhumayn dalam dulu pasumunya akan kembangkan mengganti pasumunya dalam satu yang intern dan formal, akan patikanya tenang, tambahannya nasi untuk...' Sial, bahasa Indonesianya jadi aneh kalau dibalik. Intinya: 'Untuk mengantisipasi suhu panas dalam dulu, pasukannya (maksudnya tim?) akan dikembangkan. Ganti pasokan pendingin dalam satu (unit?) yang internal dan formal. Tetap tenang. Tambahan nasi untuk...' Bagian nasi itu sepertinya memang sisipan acak. Tapi intinya, ada masalah suhu!"
+
+Pak Bronto menatap Laras seolah dia baru saja mengusulkan mengganti bahan bakar nuklir dengan tape ketan. "Nona Laras, dengan segala hormat," katanya dengan nada merendahkan, "Anda mungkin ahli membalik huruf, tapi saya ahli dalam membaca *situasi*. Dan situasi ini jelas-jelas membutuhkan galon baru dan mungkin sedikit sate."
+
+## Pahlawan Tak Terduga dan Kilap Mundur
+
+Sementara perdebatan semantik tentang makna "pasukan" dan urgensi nasi tambahan berkecamuk di ruang kontrol, di koridor dekat panel kontrol sekunder, pahlawan sejati dari cerita ini sedang beraksi. Bukan, bukan Dodo yang masih sibuk mencari tisu dan meratapi alerginya. Bukan pula tim tanggap darurat yang masih terjebak di lift karena seseorang menekan tombol lantai "Minus Satu" (yang sebenarnya tidak ada).
+
+Pahlawan itu adalah Mas Wawan Sapujagat, petugas kebersihan paling berdedikasi di seantero kompleks PLTN. Mas Wawan adalah sosok pendiam yang berkomunikasi lebih banyak melalui gerakan pelnya yang anggun daripada kata-kata. Mottonya sederhana: "Lantai bersih, pikiran tenang, reaktor stabil." Hari itu, dia sedang dalam misi rutinnya untuk memberantas kekusaman di koridor Sektor Gamma.
+
+Dia melihat genangan cairan dari botol "Sirna Noda Seketika" yang merembes mendekati conduit ungu. Alisnya berkerut sedikit – bukan karena bahaya potensial pada sistem pendingin (dia tidak tahu menahu soal itu), tapi karena cairan itu jelas akan meninggalkan bekas lengket yang merusak estetika lantai keramik berpola awan mega mendung favoritnya.
+
+Tanpa ragu, Mas Wawan meraih senjata andalannya: bukan alat pendeteksi radiasi atau kunci pas raksasa, melainkan sebotol cairan pemoles lantai istimewa bernama "Kilap Mundur Maksimal". Produk ini terkenal bukan hanya karena memberikan kilau cermin yang membutakan, tetapi juga karena memiliki properti kimia aneh yang (secara tidak sengaja) menetralkan hampir semua jenis tumpahan industri ringan hingga menengah, terutama yang melibatkan polimer sintetis non-isotopik seperti yang ada di "Sirna Noda Seketika". Lebih penting lagi, menurut labelnya (yang hanya Mas Wawan baca dengan cermat karena dia menyukai desain botolnya), cairan ini paling efektif jika diaplikasikan dengan gerakan *mundur*.
+
+Dengan keanggunan seorang penari balet yang sedang membersihkan tumpahan oli, Mas Wawan mulai mengepel area sekitar conduit ungu, bergerak mundur dalam pola spiral yang rumit. Dia menyenandungkan lagu dangdut lawas secara terbalik dalam benaknya (sesuatu yang dia latih untuk mengisi waktu). Cairan "Kilap Mundur Maksimal" bekerja dengan ajaib. Genangan itu lenyap, digantikan oleh kilau yang begitu cemerlang hingga conduit ungu itu tampak seperti baru keluar dari pabrik perhiasan. Tanpa disadari Mas Wawan, lapisan tipis residu "Kilap Mundur Maksimal" juga membentuk segel isolasi sementara di sekitar retakan mikro pada selubung conduit yang disebabkan oleh getaran bersin Dodo tadi, mencegah korsleting minor yang akan memicu pemadaman sistem pendingin cadangan.
+
+Di ruang kontrol, lampu merah jambu tiba-tiba berhenti berkedip dan kembali ke warna hijau menenangkan (standar untuk "Semua Baik-Baik Saja, Silakan Lanjutkan Minum Kopi Anda").
+
+Pak Bronto menepuk punggungnya sendiri. "Sudah kubilang," katanya penuh kemenangan pada Laras, "masalahnya hanya galon air. Pasti ada yang sudah menggantinya." Dia lalu meraih telepon interkom. "Halo, kantin? Ya, Saurusman di sini. Sate ayam dua puluh tusuk, lontong lima. Ekstra bawang goreng. Dan pastikan sambalnya dibungkus terpisah, jangan sampai tumpah seperti insiden 'Sirna Noda' tempo hari."
+
+Laras hanya bisa menghela napas, membuka kamus Klingon Terbaliknya, dan bertanya-tanya apakah ada lowongan magang di planet Qo'noS. Setidaknya di sana, membaca terbalik mungkin punya alasan yang lebih masuk akal.
+
+## Laporan Resmi dan Misteri Lantai Mengkilap
+
+Beberapa hari kemudian, Komite Investigasi Insiden Minor Tak Terjelaskan (KIMINTAKJEL) PLTN Sumber Wangi merilis laporan resmi setebal tiga halaman (termasuk sampul dan daftar isi yang ditulis terbalik).
+
+Laporan yang ditulis oleh Pak Bronto Saurusman (setelah susah payah menerjemahkan catatannya sendiri yang ditulis terbalik saat kejadian) menyimpulkan bahwa "fluktuasi suhu minor" disebabkan oleh "anomali sementara pada matriks energi kuantum yang kemungkinan dipicu oleh interferensi burung merpati yang terbang terlalu rendah di atas gedung reaktor". Tidak ada kata-kata tentang bersin, cairan pembersih tumpah, atau conduit ungu.
+
+Namun, ada satu catatan kaki kecil di halaman terakhir, ditambahkan oleh sekretaris komite yang sedikit lebih jeli: "Observasi tambahan: Ditemukan tingkat kilap lantai yang tidak biasa di koridor Sektor Gamma dekat panel kontrol sekunder B-7. Sumber kilap belum teridentifikasi. Direkomendasikan investigasi lebih lanjut oleh divisi kebersihan."
+
+Mas Wawan, saat ditanya tentang kilap itu, hanya tersenyum tipis, mengangkat bahu, dan melanjutkan pekerjaannya, mengepel lantai dengan gerakan mundur yang anggun, meninggalkan jejak lantai bersih berkilauan dan misteri yang mungkin tidak akan pernah terpecahkan di PLTN Sumber Wangi yang aneh tapi (entah bagaimana) tetap beroperasi. Setidaknya sampai insiden berikutnya yang melibatkan stapler yang bisa memprediksi masa depan atau mesin faksimile yang hanya mau mengirim pesan ke masa lalu.
+
+---
+**Illustration:** "An absurdly mundane nuclear power plant control room. A large, slightly incompetent man in a security uniform (Pak Bronto Saurusman) is triumphantly pointing at a water cooler, ignoring flashing pink warning lights on a console behind him. A young female intern (Laras Aksara) facepalms while holding a Klingon-to-Reverse-Indonesian dictionary. In the background, through a doorway, a janitor (Mas Wawan) in typical blue uniform is gracefully mopping the floor backwards with intense concentration near some sparking purple cables, using a bottle labeled 'Kilap Mundur Maksimal'. The overall style should be comical, slightly chaotic, and bureaucratic."

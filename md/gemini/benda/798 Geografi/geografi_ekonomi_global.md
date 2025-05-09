@@ -1,0 +1,110 @@
+# Fenomena Olfaktori Global dan Keresahan Pasar Hewan Pengerat
+
+## Geografi Kuantitatif dan Aroma yang Meresahkan
+
+Purnomo Widyatmoko adalah pria yang hidup dalam dunia angka, garis lintang, bujur sangkar imajiner, dan yang paling utama, bau. Bukan sembarang bau, tentu saja. Sebagai Kepala Divisi Pemetaan Sensori Alternatif di Departemen Klasifikasi Geografis Arbitrer (DKGA) – sebuah lembaga pemerintah yang keberadaannya seringkali hanya diketahui oleh petugas pengantar pizza yang tersesat dan auditor pajak yang putus asa – Purnomo memiliki spesialisasi yang agak... niche. Ia tidak peduli dengan batas negara konvensional atau distribusi populasi. Misinya adalah memetakan dunia berdasarkan parameter yang benar-benar penting: fluktuasi harga musiman permen karet bekas, kepadatan relatif kucing yang tidur di atas keyboard komputer, dan, proyek terbarunya, konsentrasi global kaus kaki beraroma lavender.
+
+Kantor DKGA sendiri merupakan sebuah monumen bagi entropi birokrasi. Dindingnya dilapisi peta-peta yang saling bertentangan – satu peta menunjukkan Eropa sebagai kepulauan keju, yang lain menggambarkan Australia sepenuhnya terbuat dari roti panggang. Kabel-kabel menjuntai seperti liana digital, sesekali mengeluarkan percikan api kecil yang disambut dengan tepuk tangan meriah oleh para staf yang bosan. Data-data krusial seringkali dicatat di balik struk belanjaan atau di permukaan meja dengan spidol permanen. Mesin faks antik di sudut ruangan, yang secara teori seharusnya mengirimkan dokumen penting, lebih sering terlihat mengeluarkan semburan kecil saus tomat atau, pada hari Selasa, mayones.
+
+Rekan kerja terdekat Purnomo, jika kata "dekat" bisa digunakan untuk menggambarkan seseorang yang duduk di seberang tumpukan laporan investigasi tentang pola migrasi sendok garpu yang hilang, adalah Sulis Lestari. Sulis adalah seorang Ekonom Spekulatif Sub-Partikel, sebuah bidang yang ia ciptakan sendiri setelah membaca ringkasan buku tentang fisika kuantum di brosur sereal. Keyakinan utamanya adalah bahwa pergerakan harga jepit rambut, terutama yang berwarna pastel, secara akurat dapat memprediksi peristiwa seismik besar dan keruntuhan pasar saham global. "Ini semua tentang resonansi harmonik mikro-ekonomi, Purnomo," jelasnya suatu pagi, sambil menusukkan grafik batang yang terbuat dari lidi ke sebuah jeruk bali. "Getaran jepit rambut merah muda pucat di pasar Singapura pagi ini? Itu pertanda jelas akan ada diskon besar-besaran untuk produk pembersih toilet di Finlandia minggu depan. Jelas sekali."
+
+Purnomo biasanya hanya mengangguk sopan sambil mencoba menyaring data anomali dari survei bau kaus kaki yang baru saja masuk dari Oymyakon (laporan: "Dingin. Sangat dingin. Kaus kaki membeku menjadi senjata tumpul."). Hari itu, bagaimanapun, rutinitasnya yang aneh diganggu oleh suara serak yang familiar dari interkom di mejanya. Suara itu milik atasan mereka yang penuh teka-teki, Pak Basuki, sosok yang belum pernah dilihat siapa pun secara langsung dan hanya berkomunikasi melalui sistem interkom era Perang Dingin yang membuat suaranya terdengar seperti persilangan antara bebek yang tersedak roti bakar dan transmisi radio dari kapal selam yang tenggelam.
+
+"Widyatmoko," serak interkom itu, diikuti suara statis yang mencurigakan seperti seseorang sedang mengunyah kerupuk tepat di depan mikrofon. "Tugas prioritas tinggi. Alfa-Omega-Tujuh. Petakan... *krrrk*... Zona Konvergensi Kaus Kaki... *kssshh*... Beraroma Lavender. Segera. Laporan dalam format... *kwak*... standar." Sambungan terputus dengan bunyi *plop* yang basah.
+
+Purnomo menghela napas. "Zona Konvergensi Kaus Kaki Beraroma Lavender." Kedengarannya seperti sesuatu yang akan muncul dalam mimpi demam setelah makan malam kari kedaluwarsa. Tapi perintah adalah perintah, terutama jika datang dari interkom yang mungkin atau mungkin tidak memiliki kesadaran sendiri.
+
+## Ekspedisi Data dan Noda Pinus yang Tak Diundang
+
+"Lavender!" seru Sulis, matanya berbinar dengan semangat seorang penjudi yang baru saja melihat tiga angka tujuh berjejer di mesin slot jepit rambutnya. "Purnomo, ini dia! Ini pasti terkait dengan lonjakan tak terduga harga jepit rambut ungu muda di Patagonia! Teoriku benar! Lavender adalah kuncinya!"
+
+Purnomo sedikit ragu. "Sulis, aku tidak yakin bagaimana aroma kaus kaki berhubungan dengan jepit rambutmu..."
+
+"Jangan naif, Purnomo!" potong Sulis, melambaikan penggaris plastik dengan antusias. "Ini semua adalah bagian dari matriks ekonomi-olfaktori yang lebih besar! Getaran frekuensi lavender beresonansi dengan polimer plastik jepit rambut pada tingkat sub-atomik, mempengaruhi sentimen pasar secara tidak sadar! Kita harus mengumpulkan data secepatnya!"
+
+Maka, dimulailah salah satu upaya pengumpulan data paling absurd dalam sejarah DKGA, yang sebenarnya sudah menetapkan standar absurditas yang cukup tinggi. Purnomo dan Sulis:
+
+1.  **Melakukan Survei Telepon Global:** Mereka menghabiskan tiga hari menelepon nomor-nomor acak dari buku telepon internasional (yang secara misterius masih dicetak oleh DKGA setiap tahun). Percakapan biasanya berjalan seperti ini: "Selamat siang, kami dari Departemen Klasifikasi Geografis Arbitrer, boleh kami tahu aroma kaus kaki yang sedang Anda kenakan saat ini?" Respons bervariasi dari kebingungan sopan ("Maaf, aroma apa?") hingga teriakan marah dalam bahasa yang tidak mereka kenali, dan setidaknya satu tawaran untuk bergabung dengan kultus pemuja alpukat.
+2.  **Menganalisis Pola Angin Menggunakan Model Usang:** Mereka mencoba menggunakan program simulasi cuaca peninggalan tahun 1980-an untuk melacak penyebaran partikel mikro-lavender hipotetis. Program tersebut, yang berjalan di komputer sebesar lemari es kecil dan mengeluarkan suara seperti sekawanan lebah marah, lebih sering menghasilkan peta angin yang menunjukkan tornado bergerak mundur atau hujan ikan teri di atas Pegunungan Alpen.
+3.  **Menyisir Laporan Bea Cukai:** Mereka menghabiskan berjam-jam memeriksa manifes kargo, mencari lonjakan impor minyak esensial lavender, lilin beraroma lavender, penyegar udara lavender, dan, dalam satu kasus yang sangat aneh, satu peti kemas berisi bantal berbentuk terong yang diklaim beraroma lavender (laporan inspeksi hanya menyatakan: "Berbau ungu.").
+
+Di tengah kekacauan pengumpulan data, Purnomo sedang mencoba memvisualisasikan titik-titik data awal pada peta dunia raksasa yang terbentang di mejanya. Sambil meraih stabilo ungu (tentu saja), lengannya secara tidak sengaja menyenggol sebotol kecil cairan pembersih lantai beraroma pinus yang entah bagaimana bisa ada di sana. Cairan bening kehijauan itu tumpah, menciptakan noda berbentuk aneh di area yang kira-kira meliputi Eropa Tengah dan sebagian Skandinavia. Dengan gerutuan kesal, Purnomo menyekanya dengan tisu bekas laporan analisis bau napas pagi hari. Noda itu sebagian besar hilang, tetapi meninggalkan bekas samar, hampir tak terlihat, seperti garis pantai sebuah pulau hantu. "Ah, persetan," gumamnya, terlalu sibuk dengan korelasi lavender untuk peduli pada noda kecil itu.
+
+Setelah berminggu-minggu bekerja keras (dan banyak panggilan telepon yang canggung), sebuah pola mulai muncul. Konsentrasi tertinggi laporan kaus kaki beraroma lavender – atau setidaknya, orang yang *mengaku* kaus kakinya beraroma lavender – secara aneh berkorelasi dengan kota-kota yang, menurut indeks kebosanan global DKGA (dihitung berdasarkan frekuensi rata-rata orang menguap di ruang publik per kapita), adalah tempat-tempat paling membosankan di planet ini. Kota-kota seperti Gloomington di Inggris, Monotonia di Swiss, dan Blandsville di Ohio, semuanya menunjukkan tingkat lavenderitas kaus kaki yang sangat tinggi.
+
+"Lihat, Purnomo!" seru Sulis, menunjuk grafik yang lebih mirip coretan anak TK daripada analisis ekonomi. "Kebosanan menyebabkan orang mencari pelarian sensorik! Mereka beralih ke kaus kaki lavender! Dan karena permintaan lavender naik, harga jepit rambut ungu..."
+
+"Ya, ya, jepit rambutmu," potong Purnomo, lebih tertarik pada anomali geografis. "Tapi mengapa *hanya* di tempat-tempat membosankan ini? Dan mengapa ada 'lubang' lavender yang aneh di Eropa Tengah?"
+
+## Hamster Internasional dan Instruksi Haiku
+
+Tepat ketika Purnomo merasa mulai memahami sesuatu, meskipun 'sesuatu' itu mungkin hanya tingkat kebosanan global yang terhubung dengan preferensi pewangi cucian, seorang tokoh baru memasuki arena absurditas ini. Profesor Alistair Finch, seorang pria dengan rambut disisir klimis, kacamata berbingkai tebal, dan aura kesombongan akademis yang bisa dideteksi dari jarak tiga blok, muncul di DKGA. Finch adalah "Ahli Tekno-Geopolitik Kuantum" dari Universitas Swasta St. Swithin untuk Individu Berpenghasilan Sangat Tinggi, dan dia membawa 'bukti' yang 'tak terbantahkan'.
+
+"Tuan-tuan dan Nyonya," Finch memulai presentasinya, memproyeksikan grafik 3D yang berputar-putar dan berkilauan ke dinding yang sudah penuh dengan peta keju. "Pola lavender yang Anda amati bukanlah fenomena sosio-olfaktori yang dangkal. Ini adalah kode! Kode rahasia yang digunakan oleh sindikat kriminal paling berbahaya di abad ke-21: Kartel Penyelundup Hamster Internasional!"
+
+Purnomo dan Sulis bertukar pandang bingung. "Hamster?" tanya Purnomo.
+
+"Tepat sekali!" tegas Finch. "Mereka menggunakan lokasi dengan konsentrasi aroma lavender tinggi sebagai titik penurunan dan penjemputan untuk hamster-hamster selundupan berkualitas tinggi! Aroma lavender menutupi bau alami hamster dari anjing pelacak bea cukai! Data saya, yang dikumpulkan menggunakan algoritma prediktif berbasis blockchain dan analisis sentimen media sosial kuantum, sangat jelas!"
+
+Presentasi Finch penuh dengan jargon yang mengesankan, grafik yang lebih membingungkan daripada instruksi perakitan furnitur Swedia, dan klaim yang semakin liar tentang bagaimana hamster jenis Syrian tertentu digunakan untuk spionase industri. Meskipun terdengar gila, kecanggihan presentasi Finch (dan fakta bahwa dia menyebut 'blockchain' setidaknya dua belas kali) membuat Purnomo dan Sulis merasa sedikit... terintimidasi dan ragu pada penelitian kaus kaki mereka sendiri. Mungkinkah mereka salah? Mungkinkah dunia benar-benar dikendalikan oleh konspirasi hamster beraroma lavender?
+
+Keraguan mereka diperparah oleh instruksi baru dari Pak Basuki melalui interkom. "Widyatmoko," serak suara bebek itu. "Perkembangan baru. Lupakan laporan standar. Saya butuh analisis... *krrrk*... dalam format haiku. Lima-tujuh-lima. Dan diagram pai... *kwak*... tapi gunakan pai apel sungguhan. Bawa ke pintu kantor saya jam tiga. Jangan terlambat." Bunyi *plop* basah lagi.
+
+"Haiku? Pai apel?" Purnomo memijat pelipisnya. "Bagaimana cara menyajikan data konsentrasi lavender dalam lima-tujuh-lima suku kata?"
+
+Sulis, untungnya, melihat ini sebagai tantangan kreatif. "Mudah! Dengar ini: *Lavender wangi / Di kaus kaki yang bosan / Pasar naik turun.* Bagaimana?"
+
+Purnomo hanya bisa mengerang. Untuk menambah kerumitan, mereka memutuskan melakukan 'perjalanan lapangan virtual' menggunakan perangkat lunak simulasi peta DKGA yang terkenal buggy, "Globetrotter 3.14 (Beta Selamanya)". Simulasi ini seharusnya memungkinkan mereka 'mengunjungi' lokasi target secara virtual. Kenyataannya, simulasi ini sering menampilkan penguin berjalan-jalan di pasar Marrakesh, menempatkan Menara Eiffel di tengah Gurun Gobi, atau menyebabkan avatar virtual mereka tiba-tiba memiliki tiga lengan dan kepala nanas.
+
+Saat mereka 'mengunjungi' Blandsville, Ohio secara virtual (yang dalam simulasi tampak seperti replika persis Gloomington, Inggris, tetapi dengan lebih banyak pom bensin), avatar Sulis tiba-tiba mulai berbicara dalam bahasa Swahili dan mencoba menjual asuransi jiwa kepada avatar Purnomo. Purnomo dengan cepat me-reboot sistem sebelum Sulis berhasil menutup kesepakatan. Perjalanan lapangan virtual itu tidak memberikan pencerahan apa pun, kecuali konfirmasi bahwa teknologi DKGA mungkin ditenagai oleh kentang dan harapan palsu.
+
+## Kejatuhan Hamster dan Pencerahan Aroma Pinus
+
+Berita tentang 'penemuan' Profesor Finch menyebar seperti api di padang lavender kering. Media global, yang selalu haus akan cerita aneh, meliput habis-habisan tentang "Kartel Hamster Lavender". Kepanikan kecil melanda pasar saham – yang mengejutkan banyak orang, ternyata ada pasar saham khusus untuk hamster dan produk terkaitnya (roda lari, serbuk kayu, botol minum mini). Harga hamster jenis Syrian, terutama yang diklaim 'bebas lavender', meroket.
+
+"Aku tahu itu!" pekik Sulis, melambaikan grafik harga saham hamster yang menyerupai jalur pendakian Gunung Everest. "Ini semua terhubung! Lonjakan harga hamster memvalidasi teori jepit rambutku! Getaran hamster beresonansi dengan getaran lavender, yang beresonansi dengan jepit rambut! Aku harus berinvestasi!" Dengan keyakinan membara seorang nabi ekonomi, Sulis menggunakan sisa anggaran riset Divisi Pemetaan Sensori Alternatif (yang seharusnya digunakan untuk membeli sampel kaus kaki dan peta baru) untuk membeli saham "HamsterCorp International" sebanyak mungkin.
+
+Purnomo, di sisi lain, semakin gelisah. Teori hamster Finch terasa terlalu... rapi. Terlalu sensasional. Dan mengapa Pak Basuki menginginkan laporan dalam bentuk haiku dan pai apel? Itu tidak masuk akal, bahkan untuk standar DKGA. Sesuatu yang lain sedang terjadi. Matanya tanpa sadar tertuju pada peta besar di mejanya, pada bekas noda samar yang ditinggalkan oleh tumpahan cairan pembersih lantai pinus tempo hari.
+
+Dia menatap noda itu. Bentuknya tidak beraturan, seperti pulau kecil yang terlupakan. Lalu dia melihat data konsentrasi lavender miliknya. Area dengan konsentrasi lavender *tertinggi* berada di tempat-tempat membosankan. Tapi... di mana konsentrasi lavender *terendah*? Dia memplot titik-titik data negatif itu. Eropa Tengah. Skandinavia Selatan. Area-area yang secara aneh... cocok dengan bentuk noda pinus di petanya.
+
+Sebuah ingatan samar muncul di benaknya. Sebuah artikel yang dia baca bertahun-tahun lalu di jurnal obskur "Kimia Pembersih Rumah Tangga dan Aplikasinya dalam Geopolitik". Artikel itu membahas reaksi kimia yang sangat langka dan tidak stabil antara senyawa *alpha-pinene* yang ditemukan dalam pembersih lantai berbasis pinus murah dan *linalyl acetate*, komponen kunci dalam banyak minyak esensial lavender sintetis. Reaksi ini, dalam kondisi atmosfer tertentu (terutama kelembaban tinggi dan tingkat kebosanan rata-rata di atas 7.8 Skala Richter Kebosanan), secara efektif *menetralkan* dan *menghilangkan* aroma lavender.
+
+Pencerahan menghantam Purnomo seperti seember air dingin (beraroma pinus). "Zona Konvergensi Kaus Kaki Beraroma Lavender" bukanlah tempat di mana aroma lavender paling banyak ditemukan. Itu adalah tempat di mana aroma lavender *menghilang*! Laporan dari zona ini rendah bukan karena tidak ada kaus kaki lavender, tetapi karena aroma lavendernya telah dinetralkan oleh... kontaminasi pembersih lantai pinus skala industri! Perusahaan-perusahaan di wilayah itu, mungkin karena peraturan kebersihan yang terlalu ketat atau obsesi kolektif terhadap lantai mengkilap, menggunakan begitu banyak pembersih pinus sehingga secara tidak sengaja menciptakan zona anti-lavender raksasa! Teori hamster Finch adalah omong kosong. Data lavender yang tampak penting itu sebenarnya menunjukkan *ketiadaan* lavender. Petunjuk itu bermakna sebaliknya dari yang terlihat.
+
+## Konferensi Pers, Peretasan Faks, dan Bebek Investor
+
+Penuh semangat karena penemuannya, Purnomo berlari ke interkom Pak Basuki. "Pak Basuki! Saya sudah memecahkannya! Ini bukan hamster, ini pinus! Reaksi kimia! Zona konvergensi sebenarnya adalah zona eliminasi!"
+
+Respons dari interkom adalah serangkaian suara kuak bebek yang panik, diikuti oleh suara statis yang intens, dan diakhiri dengan suara siraman toilet yang jelas. Lalu hening.
+
+Sementara itu, Profesor Finch sedang menikmati momen kejayaannya. Dia mengadakan konferensi pers besar-besaran di aula Universitas St. Swithin yang berlapis emas. "Berkat analisis tekno-geopolitik kuantum saya," katanya kepada kerumunan wartawan yang lapar berita, "kami telah berhasil membongkar operasi Kartel Hamster Lavender!" Di atas panggung, beberapa pria berjas hitam tampak bingung berdiri di samping kandang berisi hamster-hamster yang sama bingungnya. Ternyata 'sindikat' itu hanyalah sekelompok penggemar hamster eksotis yang bertemu seminggu sekali untuk bertukar tips perawatan bulu.
+
+Di kantor DKGA, Sulis memelototi layar komputernya dengan ngeri. Harga saham HamsterCorp International anjlok lebih cepat dari batu bata yang dijatuhkan dari gedung pencakar langit. Kepanikan melanda pasar hamster. "Tidak! Teoriku! Jepit rambutku!" ratapnya. Dalam upaya panik untuk menjual sahamnya, jemarinya yang gemetar malah menekan tombol 'beli', menggandakan kerugiannya dalam hitungan detik.
+
+Purnomo merasa putus asa. Kebenaran ada di tangannya, tetapi dunia sedang terpikat oleh dongeng hamster. Dia harus melakukan sesuatu. Melihat mesin faks kuno DKGA yang berdebu di sudut, sebuah ide gila muncul. Dia ingat bahwa sistem keamanan canggih Universitas St. Swithin, ironisnya, masih memiliki *backdoor* yang terhubung ke protokol faks lama untuk pengiriman transkrip darurat. Dengan pengetahuan ensiklopedisnya tentang mesin faks (salah satu keahlian tak terduga yang didapat dari bekerja di DKGA), Purnomo berhasil meretas sistem presentasi Finch.
+
+Tepat ketika Finch hendak menerima plakat penghargaan dari Walikota (yang juga tampak sedikit bingung), layar raksasa di belakangnya berkedip dan berubah. Alih-alih logo universitas yang megah, layar itu kini menampilkan peta Purnomo yang ternoda cairan pinus, lengkap dengan anotasi tulisan tangan yang menjelaskan reaksi kimia *alpha-pinene* dan *linalyl acetate*. Judul besar muncul: "BUKAN HAMSTER, BODOH! INI PINUS!"
+
+Kekacauan meletus. Wartawan berebut mengajukan pertanyaan tentang kimia pembersih lantai. Pasar saham hamster runtuh sepenuhnya, menyeret serta pasar sekunder wortel mini dan serbuk gergaji. Secara bersamaan dan tak terduga, harga saham perusahaan pembuat pembersih lantai beraroma pinus meroket ke stratosfer. Pasar minyak esensial lavender, setelah sedikit goyah, kembali stabil ketika orang menyadari lavender itu sendiri tidak bersalah.
+
+Di tengah keributan itu, pintu kantor Pak Basuki berderit terbuka untuk pertama kalinya dalam ingatan siapa pun. Sosok yang keluar bukanlah seorang birokrat paruh baya yang lelah seperti yang dibayangkan semua orang. Yang keluar adalah seekor bebek. Bebek biasa, jenis Mallard, mengenakan dasi kupu-kupu kecil dan kacamata baca bertengger di paruhnya.
+
+Bebek itu berdehem (suaranya persis seperti suara interkom, hanya tanpa statis). "Selamat, Widyatmoko," katanya dengan aksen kelas atas yang mengejutkan. "Anda benar. Itu memang pinus."
+
+Purnomo hanya bisa melongo. "Anda... seekor bebek?"
+
+"Tentu saja," kata bebek itu, merapikan dasinya. "Nama saya Cornelius. Dan ya, seluruh proyek lavender ini adalah skema saya. Saya adalah pemegang saham mayoritas di 'Pinesolv Global', produsen pembersih pinus terbesar di Eropa Tengah. Saya perlu tahu di mana aroma lavender *tidak* efektif agar saya dapat menargetkan kampanye pemasaran saya dengan lebih baik. Haiku dan pai apel itu hanya untuk menguji inisiatif Anda. Saya suka karyawan yang bisa berpikir di luar kotak... atau di luar botol pembersih." Cornelius terkekeh sendiri.
+
+## Epilog Debu dan Nasib yang Absurd
+
+Dampaknya sungguh absurd, bahkan untuk standar dunia yang baru saja mengalami kepanikan pasar hamster. Profesor Alistair Finch, meskipun dipermalukan, dengan cepat memutarbalikkan narasi. Dia mengklaim bahwa 'operasi hamster' hanyalah pengalihan perhatian yang brilian untuk mengungkap 'Konspirasi Pinus Besar' yang diotaki oleh Cornelius si bebek. Dia segera mendapat tawaran untuk menulis buku laris berjudul "Pengerat, Pinus, dan Politik: Memoar Tekno-Geopolitik".
+
+Sulis Lestari bangkrut total. Investasi hamsternya menguap begitu saja. Namun, dalam lika-liku nasib yang hanya mungkin terjadi di alam semesta ini, dia menemukan ketenaran baru. Kegagalannya yang spektakuler di pasar hamster, dikombinasikan dengan teorinya tentang jepit rambut, membuatnya menjadi bintang tamu reguler di acara bincang-bincang larut malam sebagai "Peramal Pasar Jepit Rambut", memberikan nasihat keuangan yang meragukan kepada pemirsa yang mengantuk.
+
+Dan Purnomo Widyatmoko? Pahlawan tanpa tanda jasa yang mengungkap kebenaran? Cornelius si bebek, meskipun mengakui kecerdasannya, memutuskan bahwa Purnomo "terlalu kompeten" dan "berpotensi mengganggu stabilitas pasar absurd yang rapuh". Purnomo dipindahkan. Bukan dipecat, tentu saja – birokrasi jarang melakukan hal sesederhana itu. Dia dipindahkan ke Departemen Pengarsipan Debu Loteng Antar-Kantor, sebuah divisi yang tugas utamanya adalah mengumpulkan, mengkatalogkan, dan menyimpan sampel debu dari loteng gedung-gedung pemerintah di seluruh negeri.
+
+Di ruang arsipnya yang baru, dikelilingi oleh toples-toples kecil berisi debu yang diberi label rapi ("Gedung Pajak Wilayah Selatan, Ventilasi Udara Lantai 3, Sampel Musim Semi"), Purnomo menemukan semacam kedamaian yang ironis. Pekerjaan itu monoton, tidak berarti, dan sangat membosankan – persis seperti kota-kota yang dulu dia petakan berdasarkan aroma kaus kaki. Sambil memegang sebutir debu dengan pinset, menelitinya di bawah kaca pembesar, dia bergumam pada dirinya sendiri, "Aku ingin tahu... apakah ada potensi ekonomi global yang belum tergali dalam tungau debu rumah tangga?" Dunia mungkin tidak akan pernah tahu, tetapi Purnomo akan terus bertanya.
+
+---
+**Illustration:** "A chaotic, cluttered government office. In the center, a middle-aged man (Purnomo) stares in disbelief at a small, well-dressed duck (Cornelius) wearing a bowtie and glasses, standing on a desk next to an old-fashioned intercom. On the wall behind them, a giant world map has a strange, pine-tree-shaped stain across Central Europe. Another employee (Sulis) in the background is frantically looking at a plummeting stock chart labeled 'HamsterCorp' while clutching colorful hair clips. The office fax machine is spurting ketchup."

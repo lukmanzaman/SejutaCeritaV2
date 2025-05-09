@@ -1,0 +1,118 @@
+# Rahasia Resep Rasa Kecewa Semesta
+
+Di pinggiran Kota Lembah Lembayung, sebuah tempat yang namanya terdengar jauh lebih puitis daripada kenyataannya (yang lebih mirip kumpulan ruko dengan ambisi berlebihan dan taman kota yang rumputnya selalu kalah dalam pertarungan melawan gulma), berdiri dua entitas yang, secara statistik murni, seharusnya tidak berbagi alamat yang sama, apalagi berada dalam radius lemparan batu (jika Anda punya lengan yang sangat kuat dan tidak peduli mengenai potensi tuntutan hukum). Yang pertama adalah populasi trenggiling Jawa (Manis javanica, bagi Anda yang peduli detail zoologis yang membosankan) yang entah bagaimana menganggap area industri ringan sebagai habitat ideal. Yang kedua adalah PT Aroma Ajaib Sentosa, sebuah pabrik perisa makanan yang reputasinya dibangun di atas penciptaan rasa-rasa yang membuat lidah bertanya-tanya apakah ia baru saja mengalami pencerahan atau sekadar keracunan ringan.
+
+Narator cerita ini, perlu diakui, memiliki ketertarikan yang tidak sehat pada detail-detail trivial. Misalnya, fakta bahwa trenggiling, meskipun pemakan semut dan rayap yang berdedikasi, memiliki preferensi tekstur tanah tertentu untuk menggali lubang tidurnya – sebuah fakta yang sama sekali tidak relevan dengan plot utama, namun terasa penting untuk disebutkan. Sama pentingnya dengan menyebutkan bahwa Dr. Ardyan Gumbira, kepala ilmuwan perisa di Aroma Ajaib Sentosa, memiliki koleksi sendok es krim antik yang diasuransikan dengan nilai yang bisa membeli sebuah pulau kecil di Pasifik Selatan, asalkan pulau itu tidak memiliki infrastruktur dasar atau harapan masa depan yang cerah.
+
+## Alarm Dini Beraroma Buah Tropis
+
+Kisah kita dimulai pada suatu Selasa malam yang lembap, ketika Melati "Melly" Sutrisno, seorang aktivis pelestarian trenggiling paruh waktu yang dedikasinya jauh melampaui akurasinya dalam mengidentifikasi fauna (dia pernah mencoba 'menyelamatkan' patung taman berbentuk landak dari 'perdagangan satwa liar'), sedang melakukan patroli rutinnya. Patroli ini biasanya melibatkan berjalan-jalan di sekitar pabrik Aroma Ajaib Sentosa sambil membawa senter yang baterainya selalu hampir habis dan buku catatan berisi sketsa trenggiling yang lebih mirip kentang bersisik.
+
+Malam itu, Melly melihat pemandangan yang membuatnya berhenti mendadak, nyaris tersandung akar pohon imajiner. Seekor trenggiling dewasa, yang kemudian ia beri nama Piko (tanpa meminta persetujuan Piko, tentu saja), sedang asyik menjilati genangan cairan berwarna ungu muda yang merembes dari pipa pembuangan di belakang pabrik. Ini bukan perilaku trenggiling standar. Trenggiling biasanya lebih tertarik pada gundukan rayap atau, dalam kasus trenggiling Lembah Lembayung yang agak urban, sisa-sisa keripik kentang rasa barbekyu yang dibuang sembarangan.
+
+"Piko! Tidak!" seru Melly, suaranya berbisik kencang, seolah trenggiling bisa memahami urgensi dalam intonasinya atau bahkan namanya sendiri. Piko, tentu saja, mengabaikannya. Ia terus menjilat genangan itu dengan antusiasme yang biasanya diperuntukkan bagi sarang semut rangrang paling lezat. Cairan itu mengeluarkan aroma samar, campuran antara nanas terlalu matang, karet terbakar, dan sedikit nuansa kaus kaki basah – sebuah profil aroma yang hanya bisa berasal dari satu tempat: Aroma Ajaib Sentosa.
+
+Melly, dengan insting aktivisnya yang selalu aktif (dan seringkali salah arah), segera menyimpulkan bahwa Piko sedang diracuni oleh limbah industri berbahaya. Ia mengeluarkan buku catatannya dan mulai menggambar sketsa situasi, menambahkan catatan panik seperti "TRENGGILING KERACUNAN ZAT KIMIA UNGU ANEH! AROMA SEPERTI BENCANA TROPIS! BERTINDAK SEGERA!" dengan tiga garis bawah. Fakta bahwa Piko tampak sangat menikmati 'racun' itu sama sekali tidak menggoyahkan kesimpulannya. Dalam pandangan dunia Melly, kenikmatan seringkali merupakan gejala awal dari malapetaka yang akan datang, seperti perasaan senang saat menemukan tempat parkir kosong di pusat perbelanjaan tepat sebelum menyadari dompetnya tertinggal di rumah.
+
+## Birokrasi Rangkap Tujuh dan Misteri Aldehida Aromatik
+
+Keesokan paginya, dengan semangat membara dan bukti sketsa yang meragukan, Melly menyerbu kantor Dinas Pangan dan Fauna Absurd Lokal (DPFAL). DPFAL menempati sebuah gedung beton brutalist yang tampaknya dirancang untuk menahan serangan nuklir atau, lebih mungkin, untuk membuat pengunjung merasa kecil dan tidak berarti. Di dalamnya, labirin koridor berwarna krem ​​mengarah ke bilik-bilik di mana pegawai negeri sipil tampak sibuk melakukan tugas-tugas yang tujuannya telah lama hilang dalam arsip memo antar-departemen.
+
+Melly akhirnya menemukan meja Bapak Purnomo Wignyosudarsono, seorang pria paruh baya dengan kumis yang dipangkas presisi militer dan tatapan mata yang menyiratkan bahwa ia telah melihat terlalu banyak formulir dalam hidupnya. Di mejanya, tumpukan kertas tersusun rapi berdasarkan kode warna yang hanya dia sendiri yang mengerti.
+
+"Selamat pagi, Bapak!" sapa Melly, meletakkan sketsanya di atas tumpukan formulir berwarna lavender. "Saya ingin melaporkan insiden keracunan satwa liar yang mendesak!"
+
+Pak Purnomo menatap sketsa itu sejenak, lalu menatap Melly, lalu kembali ke sketsa. Dia mengambil penggaris dari lacinya dan mengukur margin gambar. "Margin kiri Anda kurang 0.2 sentimeter dari standar formulir laporan insiden fauna non-domestik, sub-bagian mamalia bersisik," katanya datar. "Dan Anda belum mengisi Formulir 7B-Lampiran 3, Pernyataan Saksi Mata Kejadian Aneh Melibatkan Cairan Berwarna Tidak Lazim."
+
+"Tapi, Pak! Ini darurat! Trenggilingnya menjilati limbah pabrik!" protes Melly.
+
+"Apakah trenggiling tersebut memiliki izin untuk menjilat limbah pabrik?" tanya Pak Purnomo, benar-benar serius. "Menurut Peraturan Daerah No. 1138/DPFAL/IX/2007 tentang Interaksi Fauna Liar dengan Infrastruktur Industri, Pasal 14, Ayat 3b, 'Menjilat, mengendus, atau berinteraksi secara oral dengan efluen industri tanpa formulir persetujuan rangkap tujuh yang ditandatangani oleh Kepala Seksi Pengawasan Limbah Cair adalah pelanggaran ringan hingga sedang, tergantung pada pH cairan dan status konservasi fauna terkait'."
+
+Melly ternganga. "Izin? Mana mungkin trenggiling punya izin?"
+
+Pak Purnomo menghela napas, seolah menjelaskan konsep dasar alam semesta kepada balita. "Justru itu masalahnya, Ibu. Ketiadaan izin inilah yang membuat situasi ini secara teknis ilegal. Namun, untuk memproses laporan Anda, saya butuh Formulir 7B." Dia menunjuk ke rak di belakangnya yang penuh dengan map berwarna identik. "Dan juga, berdasarkan deskripsi Anda tentang 'aroma bencana tropis' dan warna ungu, ini bisa jadi melibatkan potensi kontaminasi oleh derivatif aldehida aromatik siklik. Itu memerlukan Formulir 9C-Tambahan, Penilaian Risiko Senyawa Organik Volatil pada Mamalia Nokturnal."
+
+Melly merasa kepalanya mulai berputar. Aldehida aromatik? Formulir 9C? Dia hanya ingin menyelamatkan Piko. Namun, Pak Purnomo menyebutkan sesuatu tentang aldehida aromatik itu dengan nada yang sedikit berbeda, seolah kata-kata itu memiliki bobot tersembunyi, seperti kunci laci yang berisi rahasia memalukan atau resep kue lapis legendaris keluarga. Narator, yang memiliki kecenderungan untuk melihat pola di mana tidak ada, mencatat momen ini. Mungkin peraturan samar tentang aldehida ini akan muncul lagi nanti. Atau mungkin tidak. Siapa yang tahu? Dunia ini penuh dengan peraturan birokrasi yang tidak pernah berguna.
+
+Setelah satu jam berdebat tentang definisi 'mendesak' versus 'memerlukan prosedur standar' dan akhirnya menyerah untuk mengisi Formulir 7B (dengan margin yang dikoreksi), Melly meninggalkan kantor DPFAL dengan perasaan frustrasi dan segenggam formulir tambahan yang harus diisi. Paling tidak, Pak Purnomo berjanji akan 'mempertimbangkan untuk menjadwalkan tinjauan awal' setelah semua dokumen diterima dan diverifikasi silang dengan database cap jempol trenggiling lokal (yang, tentu saja, tidak ada).
+
+## Di Dalam Pabrik Keajaiban (dan Keanehan) Beraroma
+
+Merasa bahwa jalur birokrasi adalah jalan buntu yang dilapisi kertas karbon, Melly memutuskan untuk mengambil tindakan langsung. Dia menuju ke PT Aroma Ajaib Sentosa, sebuah bangunan yang dari luar tampak biasa saja, kecuali cerobong asapnya yang mengeluarkan kepulan uap berwarna jingga pucat dengan aroma samar roti jahe dan ban bekas.
+
+Di lobi, yang didekorasi dengan poster-poster besar bergambar molekul perisa yang tersenyum (secara anatomis tidak mungkin, tapi entah bagaimana berhasil), Melly dihadang oleh resepsionis robotik bernama Unit Penerima Tamu 7 (UPT-7), yang berbicara dengan suara monoton yang menenangkan sekaligus meresahkan. Setelah melalui prosedur identifikasi yang melibatkan pemindaian retina, sidik jari, dan sampel aroma napas pagi (yang menurut UPT-7 memiliki "jejak kafein dan kekecewaan ringan"), Melly akhirnya diizinkan bertemu Dr. Ardyan Gumbira.
+
+Laboratorium Dr. Gumbira adalah perwujudan kekacauan yang terorganisir. Tabung reaksi bergelembung dengan cairan berwarna neon, *beaker* mengeluarkan uap beraroma aneh (satu berbau seperti "rumput baru dipotong di tengah hujan gerimis", yang lain seperti "kekecewaan menemukan kaus kaki hilang di dalam mesin cuci"), dan di tengah ruangan berdiri sebuah mesin rumit yang diberi label "Ekstraktor Esensi Nostalgia Mk. II".
+
+Dr. Gumbira sendiri, seorang pria kurus dengan rambut acak-acakan dan kacamata yang selalu melorot ke ujung hidungnya, sedang sibuk mengendus strip kertas kecil dengan konsentrasi seorang filsuf yang merenungkan makna kehidupan.
+
+"Dokter Gumbira!" panggil Melly, mencoba terdengar tegas.
+
+Dr. Gumbira tersentak, nyaris menjatuhkan strip kertas itu. "Ah! Pengunjung! Sebentar," katanya, mengendus strip itu sekali lagi. "Hampir... hampir... ya! Ini dia! Perisa 'Sensasi Kesemutan di Kaki Akibat Duduk Terlalu Lama di Toilet'! Sempurna!" Dia menoleh ke Melly dengan senyum lebar. "Ada yang bisa saya bantu? Apakah Anda dari asosiasi kolektor sendok es krim? Saya baru saja mendapatkan sendok perak era Victoria dengan ukiran paus sperma!"
+
+"Bukan, Dokter!" kata Melly, sedikit terkejut. "Saya Melati Sutrisno, dari... uh... kelompok peduli trenggiling lokal. Saya menemukan salah satu trenggiling kami menjilati limbah dari pabrik Anda tadi malam!"
+
+Dr. Gumbira mengerutkan kening. "Limbah? Oh, maksud Anda 'Air Bilasan Proses Sekunder Rasa Tutti Frutti Gagal'? Itu tidak berbahaya. Hanya sedikit... terlalu manis. Eksperimen yang salah arah. Kami mencoba membuat perisa 'Kenangan Indah Masa Kecil yang Ternyata Tidak Seindah Itu', tapi malah berakhir dengan sesuatu yang rasanya seperti permen karet yang sudah dikunyah terlalu lama."
+
+"Tapi warnanya ungu! Dan baunya aneh!" desak Melly. "Trenggiling itu tampak kecanduan!"
+
+"Ungu?" Dr. Gumbira tampak berpikir. "Ah, mungkin ada sedikit kebocoran dari tangki pewarna E133½, Biru Brilian FCF Ekstra Cerah. Sedikit saja. Memberi nuansa kosmik pada limbah. Dan kecanduan? Mungkin trenggiling itu hanya menghargai kompleksitas profil rasa yang tidak disengaja. Hewan bisa memiliki selera yang mengejutkan, Anda tahu. Saya pernah punya hamster yang tergila-gila pada perisa 'Bau Buku Tua di Perpustakaan'."
+
+Melly merasa tidak mendapatkan jawaban yang memuaskan. Dr. Gumbira tampak lebih tertarik pada kemungkinan trenggiling sebagai kritikus rasa daripada sebagai korban potensial. Saat Melly hendak memprotes lagi, sebuah alarm berbunyi nyaring di laboratorium.
+
+"Ah, maaf," kata Dr. Gumbira, memeriksa panel kontrol di dinding. "Itu hanya 'Peringatan Ambang Batas Kelezatan Tak Terduga' dari Ekstraktor Esensi Nostalgia. Sepertinya batch perisa 'Perasaan Lega Setelah Bersin yang Tertahan' berjalan lebih baik dari yang diharapkan. Saya harus segera menanganinya!"
+
+Dengan itu, Dr. Gumbira kembali ke mesinnya, meninggalkan Melly berdiri di tengah laboratorium yang berbau seperti campuran nostalgia, kesemutan kaki, dan sedikit tutti frutti gagal. Jelas bahwa fokus Dr. Gumbira ada di tempat lain, bukan pada trenggiling yang menjilati limbah ungu. Perhatian semua orang, tampaknya, sedang dialihkan dari sesuatu. Tapi apa? Narator, yang suka membuat asumsi, merasa ada sesuatu yang lebih besar sedang terjadi.
+
+## Evolusi Pelangi dan Spionase Dasi Kupu-Kupu
+
+Beberapa hari berlalu. Melly terus memantau Piko dan trenggiling lainnya di sekitar pabrik. Sesuatu yang aneh mulai terjadi. Piko tidak tampak sakit. Sebaliknya, ia tampak lebih energik. Dan sisiknya... sisiknya mulai menunjukkan kilau pelangi samar di bawah cahaya bulan. Bukan hanya Piko, beberapa trenggiling lain yang terlihat berkeliaran di dekat pipa pembuangan juga mulai menunjukkan perubahan warna halus yang sama. Lebih aneh lagi, ketika mereka menggulung diri karena terkejut (misalnya, oleh suara skuter matik yang knalpotnya bocor), mereka mengeluarkan suara *klik-klak* lembut, mirip suara mesin kasir tua yang menghitung receh.
+
+Melly, yang interpretasinya terhadap alam cenderung dramatis, sekarang yakin bahwa trenggiling-trenggiling itu sedang bermutasi menjadi semacam makhluk bio-luminescent-akustik baru. Dia mulai merancang poster untuk kampanye "Selamatkan Trenggiling Pelangi Bersuara Mesin Kasir!".
+
+Sementara itu, di sisi lain kota, Profesor Quentin Quibble dari "Sensasi Sintetis Semesta", rival abadi Dr. Gumbira, mulai curiga. Rumor tentang aktivitas aneh di Aroma Ajaib Sentosa telah sampai ke telinganya. Quibble, seorang pria dengan senyum licin dan koleksi dasi kupu-kupu yang bisa berubah warna sesuai *mood* (hari itu dasinya berwarna ungu gelap, warna iri hati kompetitif), memutuskan untuk melakukan penyelidikan sendiri.
+
+Upaya spionase Profesor Quibble, harus diakui, kurang canggih. Dia mencoba menyuap Pak Purnomo di DPFAL dengan satu set formulir edisi terbatas yang dicetak di atas kertas perkamen dengan tinta emas. "Ini Formulir 17-Alpha, Pak Purnomo," bisik Quibble, "untuk melaporkan 'Penampakan Fenomena Rasa Tak Terjelaskan'. Sangat langka."
+
+Pak Purnomo memeriksa formulir itu dengan kaca pembesar. "Hmm, menarik. Tapi nomor serinya tidak sesuai dengan alokasi kuartal ini. Dan prosedur standar untuk penerimaan hadiah formulir edisi terbatas memerlukan pengajuan proposal melalui Komite Etika Pengadaan Formulir Antar-dimensi. Saya tidak bisa menerimanya."
+
+Gagal dengan birokrasi, Quibble mencoba metode yang lebih langsung: mengintai pabrik Aroma Ajaib Sentosa di malam hari, menyamar dengan memakai topi fedora dan mantel parit yang membuatnya terlihat sangat mencurigakan. Dia berhasil menyelinap masuk melalui jendela ventilasi toilet (setelah pertarungan sengit dengan seekor kucing liar yang menganggap jendela itu miliknya) dan berkeliaran di koridor pabrik yang remang-remang.
+
+Dia tidak menemukan bukti langsung tentang perisa super baru, tetapi dia berhasil menguping percakapan antara Dr. Gumbira dan asistennya tentang "batch 7-Omega" yang menunjukkan "potensi adiktif yang belum pernah terjadi sebelumnya pada subjek tes non-manusia" (mereka sebenarnya sedang membahas tikus laboratorium yang kecanduan perisa 'Kepuasan Menemukan Remote TV yang Hilang'). Quibble juga melihat sebuah catatan formula yang tertempel di lemari es laboratorium, bertuliskan tangan "Eksperimen KR-01: Rasa Kecewa Ringan Saat Hujan Batal Turun". Mengira ini adalah kode untuk formula rahasia yang dicari-carinya, Quibble dengan cepat memotretnya dengan kamera dasi kupu-kupunya (yang warnanya berubah menjadi hijau kemenangan sesaat) sebelum menyelinap keluar, nyaris tertangkap oleh UPT-7 yang sedang melakukan patroli pembersihan debu malam.
+
+## Inspeksi Absurd dan Barang Bukti Berkilau
+
+Berita tentang trenggiling berwarna pelangi akhirnya memaksa Pak Purnomo untuk bertindak (setelah Melly berhasil melengkapi Formulir 9C-Tambahan dengan bantuan kamus istilah kimia dan banyak tebakan). Dengan enggan, Pak Purnomo menjadwalkan inspeksi mendadak ke Aroma Ajaib Sentosa.
+
+Inspeksi itu adalah sebuah mahakarya absurditas birokrasi. Pak Purnomo tiba dengan membawa *clipboard* seukuran papan selancar dan pita pengukur laser. Dia lebih tertarik memeriksa tinggi standar keran wastafel ("Kurang 3 milimeter dari spesifikasi Lampiran K!") dan kejelasan label peringatan pada mesin ("Font pada peringatan 'Jangan Memasukkan Kepala ke Dalam Vat Perisa' ini seharusnya Arial Bold 14pt, bukan 13.5pt!") daripada pada trenggiling yang kebetulan sedang berkeliaran di halaman pabrik.
+
+Dr. Gumbira, dengan santai, menjelaskan fenomena trenggiling pelangi sebagai "contoh luar biasa dari evolusi adaptif yang dipercepat oleh lingkungan kaya nutrisi sensorik." Dia bahkan menyarankan agar DPFAL mendanai penelitian lebih lanjut tentang "potensi terapeutik sisik trenggiling beresonansi warna".
+
+Saat itulah, Piko si trenggiling, mungkin sedikit stres oleh kehadiran birokrat yang mengukur segalanya, menggulung diri dengan cepat. Dalam prosesnya, salah satu sisiknya yang berwarna pelangi terlepas dan jatuh di dekat sepatu Pak Purnomo.
+
+Pak Purnomo berhenti mengukur sudut kemiringan tempat sampah. Dia membungkuk dengan hati-hati dan mengambil sisik itu menggunakan pinset steril yang entah dari mana muncul dari sakunya. Dia mengangkat sisik itu ke cahaya. Warnanya berkilauan dengan spektrum ungu, biru, dan sedikit hijau.
+
+"Aha!" kata Pak Purnomo, matanya berbinar untuk pertama kalinya hari itu. "Barang bukti potensial! Ini bisa diklasifikasikan sebagai B3 – Bahan Berbahaya dan Beracun, atau mungkin BBT – Bahan Berkilau Tapi Takjelas. Saya akan menyita ini untuk analisis lebih lanjut di laboratorium DPFAL." Dia dengan hati-hati memasukkan sisik itu ke dalam kantong bukti plastik bening, memberinya label "Eksibit T-001: Sisik Fauna Non-Domestik Dengan Aberasi Kromatik Tak Teridentifikasi", dan menyimpannya di dalam tas kerjanya yang penuh formulir.
+
+Sisik itu, detail kecil yang tampaknya tidak penting di tengah kekacauan inspeksi, kini berada di tangan birokrasi. Narator, yang kini yakin bahwa sisik ini adalah kunci segalanya (atau setidaknya kunci untuk subplot yang menarik), menahan napas menunggu apa yang akan terjadi selanjutnya. Perhatian semua orang masih tertuju pada trenggiling yang berkilauan dan potensi bahaya limbah, sementara di tempat lain, sebuah formula curian sedang dipersiapkan untuk diluncurkan.
+
+## Kekacauan Pasar Camilan dan Kesimpulan Pewarna
+
+Profesor Quibble, yakin telah mencuri formula paling revolusioner Dr. Gumbira, bekerja cepat. Dia memodifikasi sedikit resep "Rasa Kecewa Ringan Saat Hujan Batal Turun" (menambahkan sedikit MSG dan pewarna kuning suram) dan meluncurkannya sebagai produk andalan baru Sensasi Sintetis Semesta: Keripik Kentang Rasa "Harapan Palsu".
+
+Dampaknya tidak terduga dan dahsyat. Keripik itu laris manis pada awalnya, karena namanya yang unik dan rasa yang... aneh. Rasanya tidak enak, tapi juga tidak benar-benar buruk. Rasanya persis seperti deskripsinya: sedikit asam, sedikit hambar, dengan *aftertaste* samar penyesalan dan pertanyaan "kenapa aku makan ini?". Efek samping psikologisnya yang halus namun nyata: konsumen melaporkan perasaan melankolis ringan, kecenderungan untuk menatap kosong ke luar jendela, dan dorongan tiba-tiba untuk mendengarkan lagu-lagu sedih tahun 90-an. Pasar camilan nasional dilanda gelombang depresi ringan kolektif. Penjualan antidepresan meningkat tipis. Produsen keripik lain bingung.
+
+Sementara itu, di laboratorium DPFAL, Pak Purnomo akhirnya menyelesaikan analisis sisik pelangi Piko. Hasilnya, yang dituangkan dalam laporan setebal 80 halaman (lengkap dengan grafik pai dan diagram alir), sangatlah birokratis. Analisis spektroskopi menunjukkan bahwa warna pelangi itu disebabkan oleh lapisan tipis residu... pewarna makanan E133½ (Biru Brilian FCF Ekstra Cerah) yang bereaksi dengan sekresi alami kelenjar minyak trenggiling dan membentuk struktur kristal nano yang membiaskan cahaya. Tidak ada bukti zat adiktif berbahaya (setidaknya yang terdeteksi oleh peralatan DPFAL yang agak ketinggalan zaman). Suara *klik-klak* mesin kasir? Itu rupanya disebabkan oleh partikel debu statis yang terakumulasi di antara sisik akibat menjilati pipa bermuatan listrik rendah, menghasilkan pelepasan muatan kecil saat trenggiling bergerak.
+
+Pak Purnomo menghela napas lega. Masalahnya bukan zat kimia berbahaya, tapi masalah regulasi pewarna makanan! Ini adalah wilayah yang dia kuasai. Dia segera mengeluarkan Surat Edaran No. 24601/DPFAL/XII/2023 setebal 500 halaman tentang "Pedoman Penggunaan Pewarna Makanan Sintetis Golongan III pada Permukaan Eksternal Fauna Nokturnal Semi-Akuatik dan/atau Bersisik di Zona Industri Ringan", yang secara efektif melarang trenggiling memiliki sisik berwarna biru cerah tanpa izin tertulis.
+
+Dr. Gumbira, yang sebenarnya *secara tidak sengaja* menciptakan kombinasi perisa limbah yang memang sedikit adiktif bagi trenggiling (sesuatu tentang rasio sukralosa dan ekstrak vanila sintetis yang menarik bagi reseptor rasa spesifik mereka), merasa lega karena fokusnya beralih ke pewarna. Dia dengan patuh mengembangkan perisa "penawar" – Perisa Rasa "Daun Kering Biasa Saja dan Sedikit Lembap" – dan menyemprotkannya di sekitar area pabrik. Secara bertahap, trenggiling-trenggiling itu kehilangan minat pada pipa pembuangan dan warna pelangi di sisik mereka memudar (meskipun suara *klik-klak* kadang masih terdengar saat cuaca sangat kering).
+
+Melly, meskipun sedikit kecewa karena trenggilingnya tidak benar-benar bermutasi, melihat peluang. Dia mendirikan "Pusat Rehabilitasi Trenggiling dari Ketergantungan Sensori Buatan Lembah Lembayung" (disingkat PRTKSBLL, nama yang tidak mudah diingat tapi terdengar resmi). Anehnya, pusat rehabilitasi ini didanai oleh penjualan merchandise – kaus, mug, dan gantungan kunci bergambar trenggiling pelangi yang lucu (ironisnya, dicetak menggunakan tinta yang mengandung turunan E133½). Piko menjadi maskotnya yang terkenal, meskipun ia tampaknya lebih tertarik pada semut daripada ketenaran.
+
+Profesor Quibble? Perusahaannya bangkrut. Keripik "Harapan Palsu" ditarik dari peredaran setelah sebuah studi mengaitkannya dengan penurunan produktivitas nasional sebesar 0.001%. Quibble terakhir terlihat mencoba menjual formula perisa "Bau Stasiun Bus Tengah Malam" kepada produsen pengharum ruangan mobil.
+
+Dan begitulah, di Lembah Lembayung, kehidupan kembali normal, atau setidaknya versi normal yang melibatkan trenggiling yang kadang-kadang masih berbunyi *klik*, birokrat yang puas dengan regulasi pewarnanya, ilmuwan makanan yang kembali bereksperimen dengan rasa-rasa aneh (proyek terbarunya: "Kepuasan Mencabut Bulu Hidung yang Sangat Panjang"), dan seorang aktivis yang kini mengelola pusat rehabilitasi yang didanai oleh masalah yang coba diselesaikannya. Narator? Masih terpaku pada fakta bahwa tidak ada yang benar-benar memahami apa yang terjadi, tetapi semua orang tampak cukup puas dengan hasilnya. Kecuali mungkin Profesor Quibble. Dan konsumen keripik kentang yang masih merasa sedikit melankolis tanpa tahu kenapa. Itu, mungkin, adalah rahasia sebenarnya dari resep rasa kecewa semesta.
+
+---
+**Illustration:** "An absurdly bureaucratic office scene inside a brutalist concrete building (DPFAL). A man with a precise mustache (Pak Purnomo) is solemnly analyzing a single iridescent pangolin scale with a giant magnifying glass and complex measuring tools, surrounded by towering stacks of beige folders labeled with cryptic codes. In the background, a slightly panicked woman (Melly) is trying to fill out an impossibly long form (Form 9C-Additional) using a dictionary of chemical terms. The overall mood is sterile, overly procedural, and slightly comical in its seriousness."

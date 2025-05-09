@@ -1,0 +1,110 @@
+# Balada Sisik Berkilau dan Cakram Merona
+
+Langit malam itu tidak seperti biasanya. Bukan karena bintang-bintang memutuskan untuk melakukan tarian cha-cha massal atau karena konstelasi Ursa Mayor tiba-tiba terlihat lebih mirip Teko Teh Raksasa yang Kecewa (meskipun beberapa pengamat amatir yang kurang beruntung dengan lensa kotor mungkin berpendapat demikian), tetapi karena Bulan, satelit Bumi yang biasanya pucat dan agak membosankan itu, bersiap untuk melakukan trik sulap kosmiknya yang paling terkenal: menghilang sebagian, lalu muncul kembali dengan rona merah anggur yang mencurigakan, seolah-olah baru saja menenggak sebotol sirup batuk kadaluarsa. Peristiwa ini, yang oleh para astronom dengan imajinasi terbatas disebut "gerhana bulan", bagi sebagian besar penghuni kota pinggiran yang namanya terlalu panjang dan membosankan untuk diingat ini, hanyalah alasan lain untuk mengeluh tentang siaran televisi yang terganggu atau kesempatan bagus untuk tidak keluar rumah.
+
+Namun, bagi Pangsit, seekor trenggiling dengan pandangan dunia yang, katakanlah, *unik*, malam itu adalah malam yang ditakdirkan. Pangsit bukanlah trenggiling biasa yang puas dengan semut dan rayap serta kenyamanan menggulung diri menjadi bola berduri saat bahaya mengancam. Oh, tidak. Pangsit memiliki Jiwa. Dan jiwa itu saat ini sedang bergolak oleh informasi dari selembar pamflet kumal yang ditemukannya tersangkut di duri landak yang sedang merenung di dekat tempat sampah restoran cepat saji. Pamflet itu, dicetak dengan tinta ungu pudar di atas kertas daur ulang yang mencurigakan, mengklaim bahwa gerhana bulan bukan sekadar permainan bayangan planet, melainkan momen langka ketika "Gerbang Menuju Gudang Harta Karun Intergalaksi" terbuka. Dan kunci untuk mengaksesnya? "Permata Bulan" yang legendaris.
+
+Pangsit, yang logikanya seringkali berkelok-kelok seperti usus dua belas jari seekor birokrat yang mencoba menjelaskan peraturan baru tentang ukuran standar lubang donat, langsung yakin. Dia sudah lama merasa ada sesuatu yang lebih di alam semesta ini daripada sekadar mencari serangga dan menghindari predator. Pamflet itu adalah konfirmasi. "Permata Bulan" itu pasti nyata. Dan dia tahu persis di mana menemukannya.
+
+Di puncak gedung apartemen tertinggi di kota, sebuah struktur beton yang tampak lelah dan menyerah pada gravitasi, berdiri Observatorium Amatir Profesor Quentin Quibble. Dari sudut pandang Pangsit (yang biasanya terbatas pada ketinggian mata kaki manusia), observatorium itu tampak seperti topi penyihir raksasa yang terbuat dari seng berkarat dan harapan-harapan pupus. Di sanalah, menurut analisis mendalam Pangsit (yang melibatkan banyak mendengus dan mengendus-endus tanah), "Permata Bulan" itu bersinar paling terang. Sebenarnya, apa yang dilihat Pangsit adalah pantulan lampu sorot stadion sepak bola lokal di kubah observatorium yang basah oleh embun malam, tetapi detail teknis semacam itu tidak pernah mengganggu Pangsit dalam pencarian kebenarannya.
+
+Misi dimulai. Berbekal tekad baja (atau lebih tepatnya, sisik keratin yang sangat keras) dan sekantong kecil kerikil sungai berwarna-warni yang dia yakini sebagai mata uang di planet Zarglon-7 (informasi ini juga berasal dari pamflet yang sama, di catatan kaki yang ditulis tangan dengan krayon), Pangsit memulai pendakian epiknya menuju atap gedung apartemen. Perjalanan itu penuh bahaya: selokan yang menganga seperti mulut monster lapar, kucing liar yang menatapnya dengan tatapan menilai (jelas-jelas agen rahasia dari Federasi Tikus Got), dan seorang wanita tua di lantai tiga yang menyiram tanamannya tepat saat Pangsit merayap di bawah pot gerbera-nya. Tapi Pangsit tak gentar. Permata Bulan menantinya.
+
+## Profesor, Lumut, dan Ketidakpedulian Astronomis
+
+Di dalam observatorium yang pengap dan berbau seperti campuran buku tua, debu bintang (atau mungkin hanya debu biasa), dan sisa roti lapis keju yang terlupakan, Profesor Quentin Quibble sama sekali tidak menyadari drama kosmik yang terjadi di atas kepalanya maupun invasi skala kecil yang sedang berlangsung di dinding gedungnya. Profesor Quibble adalah seorang pria yang dedikasinya pada astronomi hanya dilampaui oleh obsesinya yang jauh lebih besar pada bentuk kehidupan yang jauh lebih kecil dan, sejujurnya, jauh lebih hijau: lumut.
+
+Malam itu, bukannya mengarahkan teleskopnya yang reyot – sebuah instrumen optik megah di masa jayanya, kini lebih mirip tumpukan pipa ledeng yang disatukan dengan selotip dan doa – ke arah bulan yang memerah, Profesor Quibble malah berlutut di depan lensa okuler teleskop, memegang kaca pembesar di satu tangan dan pinset di tangan lainnya. Fokusnya tertuju pada koloni *Bryophyta quibblensis* var. *obstinata*, spesies lumut baru yang tumbuh subur di lapisan debu lensa objektif teleskopnya.
+
+"Luar biasa!" gumamnya pada dirinya sendiri, atau mungkin pada toples acar timun setengah kosong yang berfungsi sebagai penahan kertas di mejanya. "Struktur sporofitnya menunjukkan adaptasi yang belum pernah terdokumentasi terhadap paparan sinar alfa tingkat rendah dan... aroma samar lavender? Harus dicatat!"
+
+Di sekelilingnya, observatorium itu adalah monumen kekacauan terorganisir. Tumpukan jurnal *Astrophysical Oddities Quarterly* bersaing memperebutkan ruang dengan pot-pot terakota berisi eksperimen lumut yang gagal. Sebuah diagram fase bulan digunakan sebagai tatakan gelas untuk cangkir teh berisi cairan berwarna teh yang mencurigakan. Dan di sudut ruangan, tersembunyi di balik tumpukan peta bintang yang sudah tidak akurat sejak Pluto dianggap sebagai planet (masa-masa yang lebih sederhana, pikir sang Profesor kadang-kadang), terdapat sebuah kotak kayu berukir halus. Di dalamnya, tersimpan harta karun pribadi Profesor Quibble: koleksi sendok teh antik dari berbagai era dan negara, masing-masing dengan cerita bisu tentang teh sore dan perdebatan sengit mengenai remah biskuit. Koleksi ini adalah satu-satunya hal di dunia yang bisa menandingi lumut dalam merebut perhatiannya. Salah satu sendok teh favoritnya, sebuah spesimen perak era Victoria dengan ukiran rumit bunga forget-me-not, tampak hilang dari tempatnya. Profesor Quibble belum menyadarinya, terlalu asyik dengan misteri lumut beraroma lavender.
+
+Gerhana bulan? Oh, ya, dia samar-samar ingat ada memo tentang itu di tumpukan surat yang belum dibuka yang kini menopang kaki meja yang goyah. Tapi sungguh, apa menariknya sebongkah batu raksasa menghalangi cahaya batu raksasa lainnya ketika ada dunia mikroorganisme pemberani yang berjuang untuk hidup di ujung teleskopnya? Prioritas, Tuan-tuan, prioritas.
+
+Narator cerita ini (yaitu saya, seekor kecoa filosofis yang bijaksana dan rendah hati yang kebetulan tinggal di balik lemari arsip Profesor Quibble dan sesekali mencicipi sisa roti lapis keju untuk tujuan penelitian, tentu saja) dapat memastikan bahwa pandangan Profesor Quibble tentang prioritas agak... eksentrik. Tapi siapa saya untuk menghakimi? Saya sendiri pernah menghabiskan tiga hari penuh merenungkan implikasi metafisik dari remah biskuit jahe yang jatuh dengan posisi miring. Kita semua punya obsesi masing-masing.
+
+## Kedatangan Birokrasi dan Formulir Antarplanet
+
+Tepat ketika Pangsit berhasil mencapai ambang jendela observatorium yang sedikit terbuka (setelah pertarungan sengit dengan gagang pintu yang dia kira sebagai penjaga gerbang mekanis), dan tepat ketika Profesor Quibble hendak menggoreskan penemuannya tentang lumut lavender ke dalam buku catatannya yang sudah penuh sesak, ketukan keras dan berirama menggema di pintu observatorium. Itu bukan ketukan biasa. Itu adalah ketukan resmi, ketukan yang membawa aroma kertas karbon dan keputusasaan birokrasi.
+
+Profesor Quibble, terkejut dari perenungan lumutnya, mengerutkan kening. "Masuk?" katanya ragu-ragu, berharap itu hanya pengantar piza yang salah alamat atau mungkin, dengan sedikit keberuntungan, perwakilan dari Komunitas Lumut Sedunia yang datang untuk memberinya penghargaan.
+
+Pintu terbuka, dan masuklah Pak Sugondo dari Lembaga Astronomi Amatir Pinggiran (LAAPP). Pak Sugondo adalah perwujudan formulir rangkap tiga yang diberi nyawa. Dia mengenakan setelan abu-abu yang terlalu kaku, membawa tas kerja yang tampak lebih berat dari lubang hitam mini, dan memiliki ekspresi wajah yang menunjukkan bahwa senyuman adalah pelanggaran peraturan departemen ayat 7, sub-bagian C. Di tangannya tergenggam setumpuk formulir berwarna pastel yang membingungkan.
+
+"Profesor Quibble?" tanya Pak Sugondo, suaranya datar seperti permukaan planet yang baru saja dilindas oleh asteroid raksasa. "Saya Sugondo, dari LAAPP. Audit rutin."
+
+"Audit?" Profesor Quibble tampak bingung. "Tapi... bukankah jadwal auditnya bulan depan? Atau tahun depan? Saya agak kehilangan jejak waktu sejak menemukan varian lumut *hepaticus* yang menarik di bawah kursi..."
+
+"Peraturan baru, Profesor," potong Pak Sugondo, meletakkan tumpukan formulirnya di satu-satunya permukaan yang relatif bersih: sebuah teleskop refraktor kecil yang sudah lama pensiun. "Formulir Supervisi Fenomena Astronomi Langka dan/atau Mencurigakan, seri G-7 Omega. Wajib diisi *selama* fenomena berlangsung. Untuk memastikan kepatuhan pada Protokol Pengamatan Standar Galaksi Kuadran 7."
+
+"Tapi... saya sedang... sibuk," Profesor Quibble menunjuk tak berdaya ke arah teleskop utamanya, tempat lumut lavender menanti analisis lebih lanjut.
+
+"Sibuk?" Pak Sugondo mengangkat alis. "Profesor, di luar sana sedang terjadi Gerhana Bulan Total Kelas III. Peristiwa langka! Dan Anda di sini... mengagumi jamur?"
+
+"Ini lumut!" sergah Profesor Quibble, sedikit tersinggung. "Dan ini bukan sembarang lumut! Ini mungkin kunci untuk memahami..."
+
+"Profesor," Pak Sugondo menghela napas panjang, suara kertas bergesekan terdengar dari dalam tas kerjanya. "Kita punya Formulir 78-B: Laporan Aktivitas Non-Astronomis Selama Periode Pengamatan Wajib. Lampirkan deskripsi lumut Anda di bagian Lampiran Zeta. Gunakan pena tinta biru atau hitam saja, huruf kapital. Jangan lupa materai antarplanet senilai 10.000 kredit Zorg."
+
+Sementara perdebatan sengit tentang prioritas antara lumut dan birokrasi kosmik berlangsung, Pangsit si trenggiling, yang kini berhasil menyelinap masuk melalui jendela, bersembunyi di balik tumpukan jurnal astronomi yang berdebu. Dari tempat persembunyiannya, dia bisa melihat kubah observatorium yang sedikit terbuka, dan di sana, berkilauan di bawah cahaya bulan yang mulai memerah, adalah sasarannya: "Permata Bulan" (alias pantulan lampu stadion). Jantung kecilnya (jika trenggiling punya jantung seperti itu, narator ini tidak yakin dan terlalu malas untuk riset) berdebar kencang. Dia begitu dekat.
+
+Narator ini, dari sudut pandang strategis di balik lemari arsip, harus mengakui bahwa situasi ini berkembang menjadi komedi situasi antarspesies yang cukup menghibur. Manusia sibuk dengan lumut dan formulir, sementara trenggiling merencanakan pencurian permata khayalan di bawah bayang-bayang gerhana. Sungguh, alam semesta adalah tempat yang aneh.
+
+## Kunang-Kunang Mengambil Alih Malam
+
+Di bawah hiruk pikuk birokrasi dan obsesi botani di observatorium, kekuatan lain sedang bergerak di malam yang sama. Sekelompok kunang-kunang, yang menyebut diri mereka "Brigade Cahaya Merdeka" (BCM), telah lama memendam kekecewaan terhadap dominasi cahaya bulan. Bagi mereka, bulan purnama adalah penindas berpendar, perampas panggung malam yang sah milik mereka. Gerhana adalah kesempatan emas. Momen ketika sang tiran langit melemah, momen bagi para insektivora bercahaya ini untuk merebut kembali malam dengan gaya.
+
+Dipimpin oleh seekor kunang-kunang karismatik bernama Kilap (yang klaim kepemimpinannya didasarkan pada kemampuannya berkedip dalam pola Morse untuk kata "REVOLUSI" meskipun sering salah dan malah mengeja "REBUNG"), BCM telah merencanakan operasi rahasia: Operasi Pemadaman Euforia. Tujuannya: mematikan sebanyak mungkin lampu buatan manusia di sekitar observatorium untuk memaksimalkan dampak pertunjukan cahaya disko massal mereka tepat di puncak gerhana.
+
+"Saudara-saudara berpendar!" Kilap berkedip dalam serangkaian kilatan cepat dari atas daun pisang kering. (Narator ini, yang fasih dalam berbagai bahasa serangga berkat pengalaman bertahun-tahun menguping, akan menerjemahkannya untuk Anda). "Malam ini, kita patahkan belenggu foton bulan! Malam ini, kita tunjukkan pada dunia apa arti cahaya sejati! Malam ini... kita berdisko!"
+
+Serangkaian kedipan persetujuan beriak di antara anggota BCM. Rencana mereka rumit, melibatkan navigasi melalui jaring laba-laba, menghindari kelelawar yang lapar, dan yang paling menantang, menemukan cara untuk mematikan saklar utama lampu sorot stadion yang dijaga ketat oleh seekor anjing penjaga pemalas bernama Brutus (yang lebih tertarik pada tulang karetnya daripada tugasnya).
+
+Ironisnya, alat yang mereka butuhkan untuk mematikan lampu stadion itu tanpa mereka sadari sedang berada sangat dekat. Sendok teh perak era Victoria milik Profesor Quibble, yang entah bagaimana caranya (mungkin terjatuh dari saku Pangsit saat memanjat, atau mungkin diambil oleh seekor gagak iseng dan dijatuhkan lagi) kini tergeletak berkilauan di dekat panel kontrol lampu stadion. Bentuknya yang melengkung dan logamnya yang konduktif secara kebetulan sempurna untuk menjangkau dan memicu saklar darurat yang tersembunyi di dalam kotak panel yang sedikit terbuka. Kunang-kunang, dalam pencarian mereka akan "alat pemutus sirkuit berkilau" (seperti yang dijelaskan dalam briefing pra-misi Kilap yang agak kabur), belum menemukannya. Tapi takdir, seperti biasa, punya selera humor yang aneh.
+
+## Puncak Merah Darah dan Gravitasi yang Goyah
+
+Saat bulan semakin dalam tergelincir ke dalam bayangan Bumi, rona merah darah yang dinanti-nantikan (atau ditakuti, tergantung pada tingkat kepercayaan Anda pada pamflet konspirasi ungu) mulai menyelimuti lanskap. Di dalam observatorium, perdebatan antara Profesor Quibble dan Pak Sugondo mencapai kebuntuan.
+
+"Tapi Pasal 14 ayat 3 jelas menyatakan bahwa pengamatan lumut *selama* gerhana hanya diperbolehkan jika lumut tersebut menunjukkan sifat-sifat kuantum yang tidak biasa!" seru Pak Sugondo, mengacungkan formulir berwarna lavender yang tampak mengancam.
+
+"Justru itu!" balas Profesor Quibble. "Lumut ini beraroma lavender! Bukankah itu cukup kuantum untukmu?!"
+
+Tiba-tiba, sesuatu yang aneh terjadi. Formulir lavender di tangan Pak Sugondo sedikit terangkat dari ujung jarinya, melayang sesaat seperti kupu-kupu birokrasi yang ragu-ragu. Pak Sugondo mengerjap. Profesor Quibble, yang sedang membungkuk untuk memeriksa struktur sel lumutnya lagi, merasa kursinya sedikit terangkat dari lantai. Di sudut, Pangsit merasakan sensasi menggelitik yang aneh saat sisiknya tampak tidak terlalu membebani tubuhnya.
+
+Gerhana mencapai puncaknya. Dan rupanya, pamflet konspirasi itu tidak sepenuhnya salah tentang satu hal (meskipun alasannya jauh lebih membosankan daripada portal dimensi). Kombinasi zarah aneh dari antariksa, medan magnet bumi yang sedikit bergoyang, dan mungkin efek plasebo kosmik massal, menyebabkan anomali gravitasi lokal yang singkat namun nyata. Benda-benda ringan mulai melayang.
+
+Tumpukan formulir Pak Sugondo terlepas dari meja teleskop refraktor dan mulai menari-nari di udara seperti confetti dalam parade birokrasi. Toples acar timun Profesor Quibble terangkat perlahan, isinya bergoyang-goyang dengan anggun. Pangsit, merasa seringan kapas berduri, melihat kesempatannya. Dengan dorongan kecil dari cakar belakangnya, dia melayang perlahan menuju kubah observatorium, matanya terpaku pada "Permata Bulan" yang berkilauan.
+
+Di luar, Brigade Cahaya Merdeka juga mengalami efek anomali gravitasi. Mereka mendapati diri mereka melayang lebih tinggi dari biasanya, membuat manuver mereka lebih mudah tetapi juga lebih tidak terduga. Secara kebetulan yang membahagiakan, Kilap, saat melayang tak terkendali, menabrak sendok teh perak yang tergeletak di dekat panel kontrol lampu stadion. Benturan itu, ditambah dengan sifat konduktif sendok dan posisinya yang pas, menyebabkan hubungan pendek sesaat pada saklar darurat.
+
+KLIK!
+
+Lampu sorot stadion yang terang benderang padam seketika.
+
+Di dalam observatorium, "Permata Bulan" yang dikejar Pangsit lenyap begitu saja. Pantulan itu hilang. Pangsit, yang melayang beberapa inci dari kubah, tampak bingung. Misi gagal? Apakah Permata Bulan ditarik kembali ke dimensi lain?
+
+Pada saat yang sama, pemadaman lampu stadion membuat langit di atas kota menjadi jauh lebih gelap. Dan di kegelapan itulah, Brigade Cahaya Merdeka memulai pertunjukan mereka. Ratusan, bahkan ribuan kunang-kunang (anggota BCM rupanya jauh lebih banyak dari yang diperkirakan) mulai berkedip serempak, menciptakan pola cahaya psikedelik yang berputar dan menari di langit malam. Itu adalah pertunjukan disko cahaya alami yang spektakuler, jauh lebih mengesankan daripada pantulan lampu stadion mana pun.
+
+Profesor Quibble, terganggu dari perdebatan formulirnya oleh pemadaman mendadak dan sensasi melayang, akhirnya melihat ke luar jendela. "Astaga," gumamnya. "Noda kopi di lensa teleskopku... bergerak?"
+
+Pak Sugondo terlalu sibuk mencoba menangkap formulir-formulirnya yang melayang di udara, menggerutu tentang pelanggaran protokol gravitasi.
+
+Pangsit, melayang di dekat kubah, menyaksikan pertunjukan cahaya kunang-kunang dengan mulut ternganga (jika trenggiling bisa ternganga). Dia lupa sejenak tentang Permata Bulan. Ini... ini jauh lebih berkilau. Tiba-tiba, sesuatu yang kecil dan keras jatuh dari kantongnya saat dia sedikit miring di udara. Sekantong kerikil sungai berwarna-warni miliknya tumpah, dan kerikil-kerikil itu mulai melayang perlahan di sekelilingnya seperti asteroid mini.
+
+Salah satu kerikil biru mengkilap melayang tepat di depan wajah Pak Sugondo saat dia berhasil menangkap Formulir 78-B. "Objek Asing Berkilauan Tak Dikenal!" serunya, matanya melebar karena panik birokrasi. "Ini memerlukan Formulir 99-Delta! Laporan Kontak Pertama Tingkat Rendah! Di mana stempel 'KONTAK ALIEN RESMI' saya?!" Dia mulai merogoh-rogoh tas kerjanya dengan panik, mengabaikan formulir lain yang masih beterbangan.
+
+## Akibat dan Renungan Seekor Kecoa
+
+Secepat ia datang, anomali gravitasi itu pun memudar. Formulir-formulir Pak Sugondo berjatuhan kembali ke lantai seperti daun-daun gugur birokrasi. Profesor Quibble mendarat kembali di kursinya dengan bunyi gedebuk pelan. Pangsit jatuh dengan lembut ke tumpukan jurnal astronomi, kerikilnya berhamburan di sekelilingnya. Pertunjukan disko kunang-kunang mulai mereda saat cahaya bulan perlahan kembali.
+
+Pak Sugondo, setelah gagal menemukan stempel aliennya, mengumpulkan formulir-formulirnya yang kusut dengan gusar. "Audit ini belum selesai, Profesor!" geramnya. "Saya akan kembali dengan formulir yang tepat untuk melaporkan... kerikil melayang itu! Dan lumut Anda! Ini semua sangat tidak teratur!" Dia pergi membanting pintu, meninggalkan jejak aroma kertas dan kekecewaan.
+
+Profesor Quibble, mengabaikan kepergian birokrat itu, kembali ke teleskopnya. "Aneh," gumamnya, menyipitkan mata ke lensa okuler. "Noda kopinya hilang. Tapi sekarang... ada sedikit aroma lavender di udara." Dia mengangkat bahu dan kembali mencatat tentang struktur sporofit. Dia tidak pernah benar-benar melihat gerhana.
+
+Pangsit, sedikit pusing tetapi tidak terluka, melihat ke luar jendela. Kunang-kunang terakhir berkedip selamat tinggal. Lampu stadion menyala kembali dengan dengungan keras. Pantulan di kubah muncul lagi, tetapi entah bagaimana kilaunya tampak kurang menarik sekarang. Dia melihat kerikil warna-warninya yang tersebar. Mungkin ini adalah harta karun yang sebenarnya? Atau mungkin harta karun itu adalah pengalaman aneh yang baru saja dia alami? Logikanya mulai bekerja lembur lagi, mencoba memproses malam yang absurd itu. Akhirnya, dia memutuskan bahwa gerhana adalah saat alam semesta memutuskan untuk bermain lempar tangkap dengan kerikil dan kunang-kunang. Itu penjelasan yang cukup bagus baginya. Dengan hati-hati, dia mengumpulkan beberapa kerikilnya dan menyelinap keluar jendela, kembali ke dunianya yang penuh semut dan misteri tanah. Dia tidak pernah menemukan sendok teh perak itu, yang kini tergeletak di bawah panel kontrol lampu stadion, sedikit penyok tapi masih berkilau samar di bawah cahaya bulan yang kembali normal.
+
+Dan narator ini? Saya menyaksikan semuanya dari balik lemari arsip yang aman. Sungguh malam yang luar biasa. Manusia dengan obsesi lumutnya, birokrat dengan formulirnya, trenggiling dengan permata khayalannya, kunang-kunang dengan revolusi diskonya. Semuanya terhubung oleh serangkaian kebetulan, kesalahpahaman, dan sedikit fisika aneh. Apakah ada dalang di balik semua ini? Mungkin saja. Saya bersumpah saya melihat seekor kucing hitam di atap seberang menyeringai sesaat sebelum lampu stadion padam. Tapi mungkin itu hanya imajinasi saya, atau efek dari roti lapis keju Profesor Quibble yang sudah agak berjamur. Siapa tahu? Di alam semesta yang absurd ini, terkadang lebih baik tidak bertanya terlalu banyak. Cukup nikmati saja pertunjukannya. Dan mungkin, kumpulkan beberapa kerikil mengkilap untuk berjaga-jaga. Anda tidak pernah tahu kapan mata uang Zarglon-7 akan berguna.
+
+---
+**Illustration:** "A slightly bewildered pangolin wearing a tiny tinfoil hat is floating gently inside a cluttered, messy observatory room during a blood-red lunar eclipse visible through the dome window. Around the pangolin, various bureaucratic forms, a half-eaten cheese sandwich, and colorful river pebbles are also floating weightlessly. In the background, an absent-minded professor with wild hair ignores the floating chaos, instead intensely examining a patch of moss on his large, antiquated telescope with a magnifying glass. Outside the window, a massive disco party of synchronized flashing fireflies illuminates the dark city skyline. Style: Whimsical, detailed cartoon reminiscent of Terry Gilliam's animations, slightly absurd."

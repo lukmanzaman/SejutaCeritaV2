@@ -1,0 +1,60 @@
+# Ketika Lempung Menjadi Terlalu Tertata
+
+## Pengantar Kegelisahan Bata Merah
+
+Ziggurat Zimri adalah seorang pria yang hidup dalam ketakutan konstan terhadap dua hal: asimetri dan merpati. Yang pertama adalah kutukan profesional bagi seorang arsitek kuil di kota Uruk yang ramai—meskipun tidak seramai pasar ikan pada hari diskon sandal kulit kambing—dan yang kedua adalah masalah pribadi yang melibatkan insiden masa kecil dengan seekor merpati yang sangat ambisius dan sepotong roti wijen yang diperebutkan dengan sengit. Pagi ini, kedua ketakutan itu tampak bersekongkol melawannya.
+
+Dia berdiri di depan ciptaan terbarunya, sebuah konstruksi rumit dari tanah liat bakar, buluh Sungai Efrat yang dikepang secara presisi, dan serangkaian tuas perunggu yang berkilauan mencurigakan di bawah sinar matahari Mesopotamia yang tanpa ampun. Benda itu, yang secara resmi dinamai "Penggiling Gandum Hidrolik Otomatis Sistematis" (nama yang dipilih oleh komite yang jelas dibayar per kata), secara tidak resmi dikenal oleh Zimri dalam mimpi buruknya sebagai "Kudurru Kompressor." Fungsinya, setidaknya di atas kertas tanah liat, adalah untuk merevolusi pengolahan biji-bijian, membuatnya begitu efisien sehingga para petani akan punya waktu luang untuk... yah, mungkin merenungkan bentuk awan atau belajar memainkan harpa dengan jari kaki mereka.
+
+Namun, saat upacara peresmian semakin dekat, Zimri merasa perutnya seperti dipenuhi belut listrik yang sedang rapat serikat pekerja. Dia terus-menerus meraba saku jubah linennya, memastikan sebuah lempengan tanah liat kecil—bukan bagian dari desain, melainkan daftar cucian yang salah tempat—tidak jatuh lagi. Lempengan itu, berbentuk seperti ikan pari yang menyerah pada takdir, memiliki kebiasaan buruk untuk melompat keluar pada saat-saat paling tidak tepat. Dia sudah menjatuhkannya tiga kali pagi ini, sekali nyaris mengenai kaki seorang pejabat tinggi yang terkenal mudah tersinggung oleh benda jatuh yang tidak terjadwal. Dan di atas sana, bertengger di puncak Kudurru Kompressor, seekor merpati—mungkin keturunan langsung dari musuh bebuyutannya—menatapnya dengan tatapan yang Zimri yakini penuh dengan ejekan ornitologis. Asimetri bangunan itu sendiri, akibat pemasangan tuas perunggu terakhir yang sedikit miring oleh pekerja magang bernama Lugal-zagizi (yang lebih tertarik pada ramalan cuaca melalui pola retakan di tembikar), hanya menambah kecemasannya.
+
+## Perspektif Sinis Sang Pendeta Komedi
+
+Di sudut alun-alun, bersandar pada tiang yang diukir dengan relief dewa yang tampak bosan, berdiri Enheduanna Esmeralda. Sebagai pendeta wanita kelas menengah dengan pekerjaan sampingan yang tidak terlalu sukses sebagai pelawak tunggal di kedai bir lokal ("Mengapa ayam menyeberangi Ziggurat? Karena jalan pintasnya belum diaspal!"), dia ditugaskan untuk memberkati mesin baru Zimri. Sebuah tugas yang dia anggap setara menariknya dengan menghitung ulang jumlah butir pasir di tepi Sungai Tigris.
+
+"Oh, hebat," gumamnya pada dirinya sendiri, menyesuaikan hiasan kepala kerucutnya yang selalu terasa sedikit terlalu ketat di bagian pelipis. "Satu lagi 'keajaiban' teknologi yang mungkin akan meledak atau, lebih buruk lagi, berfungsi dengan baik dan membuat separuh kota menganggur, lalu mereka semua akan datang ke pertunjukanku dan mengeluh tentang harga bir."
+
+Matanya yang tajam menyapu kerumunan. Dia melihat Zimri, pucat pasi seperti kain kafan yang dicuci dengan pemutih berlebih, meraba-raba sakunya lagi. *Pasti lempengan cuciannya*, pikir Esmeralda. Dia pernah melihatnya di bengkel Zimri, terjepit di antara cetak biru untuk toilet umum berbentuk Sphinx (sebuah ide yang untungnya ditolak). Dia juga melihat sosok licin yang dikenal sebagai Gilgamesh Gary—bukan *sang* Gilgamesh, tentu saja, tapi sepupu jauh yang bisnisnya melibatkan "artefak dengan sedikit sejarah tambahan" dan "jaminan keaslian yang fleksibel"—berusaha terlihat tidak mencolok di dekat pintu masuk jalur suplai air Kompressor. Gary memiliki reputasi menjual komponen yang... yah, mari kita bilang, memiliki "karakter tak terduga."
+
+"Ini akan jadi bencana," simpul Esmeralda dengan kepuasan suram. "Setidaknya aku punya materi baru untuk malam ini." Dia mulai menyusun lelucon di kepalanya: "Jadi, seorang arsitek, seorang pendeta, dan sekeranjang buluh sungai yang meragukan masuk ke sebuah bar..."
+
+## Bisikan Murah dari Tepi Sungai Eufrat
+
+Gilgamesh Gary, sementara itu, sedang berkeringat lebih banyak dari seharusnya di bawah naungan sebuah tenda penjual kurma. Dia memang merasa sedikit gugup. Buluh khusus yang dia jual kepada Zimri untuk inti mekanisme Kompressor? Itu bukan buluh Efrat biasa. Itu adalah varietas langka yang tumbuh di dekat reruntuhan perpustakaan kuno yang terbakar, yang menurut legenda setempat, menyerap "gema keteraturan tekstual." Omong kosong, tentu saja. Tapi buluh itu memang memiliki pola serat yang aneh dan mengeluarkan bunyi *klik* lembut jika kau membisikkan daftar belanjaan padanya. Gary mendapatkannya dengan harga murah dari seorang penggali kubur yang kurang beruntung dan menjualnya ke Zimri dengan markup 700%, menggambarkannya sebagai "buluh akustik penyerap getaran generasi terbaru."
+
+"Semoga saja Zimri tidak terlalu teliti dengan kalibrasi," gumam Gary pada janggutnya yang dianyam tidak rata. "Sedikit penyortiran tak terduga tidak akan menyakiti siapa pun, kan? Mungkin malah berguna. Siapa tahu?" Dia melirik ke arah Kompressor, lalu ke pintu keluar terdekat. Rencana pelariannya sudah siap jika mesin itu mulai meneriakkan puisi epik dalam bahasa Akkadia kuno atau, lebih buruk lagi, menagih utangnya.
+
+## Upacara yang Beraroma Debu dan Ambisi
+
+Akhirnya, saatnya tiba. Setelah serangkaian pidato yang panjang dan membosankan dari pejabat kota (yang isinya bisa diringkas menjadi "Saya hebat, proyek ini hebat, pajak Anda bekerja keras untuk saya"), Enheduanna Esmeralda melangkah maju dengan enggan. Dia menggumamkan doa standar, menambahkan beberapa baris tentang harapan agar mesin itu tidak secara spontan mengembangkan kesadaran dan menuntut hak pilih, yang disambut dengan tawa canggung dari beberapa orang dan tatapan bingung dari sisanya. Leluconnya tentang Ziggurat dan ayam jatuh datar seperti roti pipih yang terlupakan di bawah terik matahari.
+
+Kemudian, semua mata tertuju pada Ziggurat Zimri. Dia mendekati Kudurru Kompressor, tangannya sedikit gemetar saat meraih tuas perunggu utama—yang sedikit miring itu. Dia menarik napas dalam-dalam, mencoba mengabaikan merpati di atas mesin yang sepertinya sedang membersihkan paruhnya dengan cara yang sangat menghakimi. Dia melirik kerumunan, melihat wajah-wajah penuh harap (dan beberapa yang jelas bertaruh apakah mesin itu akan meledak atau tidak). Dengan satu gerakan putus asa, dia menarik tuas itu.
+
+Ada keheningan sesaat. Kemudian, bukan ledakan atau deru gandum yang digiling, melainkan dengungan rendah dan berirama mulai memenuhi alun-alun. Dengungan itu disertai dengan serangkaian bunyi *klik-klak* yang aneh dan lembut, seperti ribuan kepik kecil sedang mengetik surat cinta.
+
+## Dengungan Alfabetis yang Tak Terduga
+
+Kerumunan menahan napas, menunggu sesuatu yang dramatis. Tidak ada yang terjadi pada tumpukan gandum yang telah disiapkan dengan hati-hati di dekat mesin. Sebaliknya, sesuatu yang jauh lebih aneh mulai terjadi di sisi lain alun-alun, di dekat kantor administrasi kuil tempat tumpukan besar lempengan tanah liat berisi catatan pajak, sensus ternak, dan keluhan warga (kebanyakan tentang merpati) ditumpuk sembarangan.
+
+Lempengan-lempengan itu mulai bergetar. Perlahan, seolah-olah didorong oleh tangan tak terlihat, mereka mulai meluncur dari tumpukannya, melayang beberapa inci di atas tanah, dan menyusun diri mereka kembali dalam barisan yang rapi dan tertib. Kepanikan mulai menyebar, tetapi dengan cepat berubah menjadi kebingungan total. Ini bukan kekacauan acak; ini adalah organisasi yang sangat spesifik.
+
+Seorang juru tulis pemberani, setelah mengatasi keterkejutannya, mendekati salah satu tumpukan yang baru terbentuk. Dia mengambil lempengan teratas. Matanya melebar. "Demi janggut Enki!" serunya. "Ini... ini diurutkan berdasarkan nama!"
+
+Yang lain memeriksa. Memang benar. Tapi bukan sekadar diurutkan berdasarkan nama. Setelah pemeriksaan lebih lanjut oleh seorang ahli birokrasi yang sangat detail (dan mungkin sedikit obsesif-kompulsif), ditemukan pola yang membingungkan: lempengan-lempengan itu diurutkan secara alfabetis berdasarkan **konsonan ketiga dari nama nenek dari pihak ibu sang juru tulis yang menulis lempengan tersebut.**
+
+## Misteri Lempengan Ketiga Nenek
+
+Alun-alun menjadi hening, kecuali bunyi *klik-klak* metodis dari Kudurru Kompressor dan sesekali seruan tak percaya dari seorang birokrat yang baru saja menemukan catatan pajaknya terselip rapi di antara sensus domba dan resep obat batuk herbal. Ziggurat Zimri berdiri membeku, wajahnya menggambarkan kengerian murni. Ini jauh lebih buruk dari ledakan. Ini adalah *kesalahan administratif berskala besar*.
+
+Enheduanna Esmeralda, di sisi lain, hampir tidak bisa menahan tawanya. Ini adalah puncak absurditas birokrasi. Dia bisa melihat tajuk utama pertunjukan komedinya berikutnya: "Nenekku, Konsonannya, dan Kompressor Gila."
+
+Sementara itu, Gilgamesh Gary mencoba menyelinap pergi, tetapi terhenti ketika seorang penjaga kuil, yang sedang mencari lempengan izin cuti tahunannya, secara tidak sengaja menemukan lempengan tanah liat berbentuk ikan pari milik Zimri tergeletak di dekat saluran masuk buluh Kompressor. Lempengan itu—daftar cucian Zimri—ternyata juga berisi, di baliknya, catatan samar tentang algoritma penyortiran eksperimental yang pernah dia pikirkan untuk mengelola koleksi resep kuenya. Entah bagaimana, getaran Kompressor, yang diperkuat oleh buluh "akustik" dari Gary, telah membaca dan menerapkan algoritma absurd ini ke semua lempengan di sekitarnya. Atau mungkin buluh itu sendiri yang memiliki afinitas aneh terhadap silsilah nenek-nenek? Penyebab pastinya tetap menjadi misteri yang menyenangkan (bagi Esmeralda) dan mengerikan (bagi Zimri).
+
+## Kegunaan Baru Sebuah Kesalahan Kolosal
+
+Berita tentang mesin penyortir arsip otomatis yang sangat spesifik menyebar seperti api di padang rumput kering. Para birokrat dari seluruh Mesopotamia berduyun-duyun datang untuk menyaksikan keajaiban itu. Meskipun gagal total sebagai penggiling gandum, Kudurru Kompressor menjadi alat yang paling dicari oleh setiap departemen pemerintahan yang tenggelam dalam lautan lempengan tanah liat yang tidak terorganisir. Permintaan untuk mengetahui konsonan ketiga nama nenek para juru tulis meroket, menyebabkan kebingungan silsilah massal dan pasar gelap baru untuk informasi leluhur.
+
+Ziggurat Zimri menjadi pahlawan yang enggan bagi kaum birokrat, meskipun dia masih terbangun di malam hari sambil meneriakkan nama-nama nenek acak. Dia menerima penghargaan "Inovasi Administratif Paling Tidak Disengaja Abad Ini." Enheduanna Esmeralda akhirnya mendapatkan materi komedi yang benar-benar lucu, dan kedai bir tempat dia tampil selalu penuh sesak. Dan Gilgamesh Gary? Dia diam-diam melipatgandakan harga "buluh akustik penyerap getaran dengan kemampuan silsilah laten" miliknya, mengklaimnya sebagai kunci efisiensi birokrasi modern. Merpati di atas Kompressor, tampaknya puas dengan kekacauan yang terorganisir itu, akhirnya terbang pergi, mungkin untuk mencari roti wijen lain untuk dicuri.
+
+---
+**Illustration:** "An ancient Mesopotamian scene: A bizarre, overly complex clay and reed machine (the Kudurru Kompressor) is humming strangely. Instead of grinding grain, nearby stacks of clay cuneiform tablets are floating in the air, magically rearranging themselves into neat, alphabetized rows based on an absurdly specific criteria. A flustered architect (Ziggurat Zimri) looks horrified. A cynical priestess (Enheduanna Esmeralda) is trying hard not to laugh. A shifty merchant (Gilgamesh Gary) is attempting to sneak away in the background. A single pigeon perches atop the machine, looking smug. Style: Whimsical, slightly cartoonish, detailed."

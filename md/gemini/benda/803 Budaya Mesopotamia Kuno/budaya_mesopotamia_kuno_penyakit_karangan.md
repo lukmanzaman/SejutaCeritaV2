@@ -1,0 +1,110 @@
+# Riwayat Gemerlap Tak Terduga di Antara Eufrat dan Tigris Palsu
+
+Di kota metropolis yang ramai namun secara geografis agak membingungkan, Kota Uruk-Uruk Gilgames, kehidupan berjalan seperti biasa—yaitu, tidak biasa sama sekali menurut standar luar, tetapi cukup normal bagi penduduknya. Kota ini, yang konon didirikan oleh seorang raja yang hobi gulat dengan banteng surgawi (atau mungkin hanya sapi tetangga yang sangat besar, detailnya kabur dalam catatan sejarah), terletak di antara dua sungai yang alirannya sering berubah arah tanpa pemberitahuan, menyebabkan kebingungan topografi yang konstan. Namun, di tengah keteraturan yang kacau inilah sebuah fenomena baru mulai merebak, sebuah wabah yang akan mengguncang fondasi janggut para pria terhormat di Uruk-Uruk Gilgames.
+
+## Keseharian Terstruktur Nabu-Ngarit
+
+Nabu-Ngarit adalah seorang juru tulis. Bukan sembarang juru tulis, melainkan *Sang* Juru Tulis Arsip Kerajaan Spesialis Inventarisasi Biji Gandum Kering. Pekerjaannya mungkin terdengar membosankan bagi jiwa-jiwa petualang, tetapi bagi Nabu-Ngarit, itu adalah simfoni keteraturan dalam lautan kemungkinan yang mengerikan. Setiap pagi, ia bangun tepat saat bayangan Ziggurat Agung menyentuh sudut barat daya jendela kamarnya (yang ia ukur dengan presisi menggunakan siku kerajaan yang dipinjam tanpa batas waktu). Ia sarapan tiga buah kurma (tidak lebih, tidak kurang) dan segelas air sungai yang sudah disaring melalui tujuh lapis kain linen—masing-masing diberkati oleh pendeta rendahan yang berbeda untuk keberuntungan ganda.
+
+Kantornya adalah sebuah ruangan kecil di tingkat ketiga perpustakaan kerajaan, penuh dengan rak-rak tablet tanah liat yang dikatalogkan dengan sistem yang hanya ia pahami sepenuhnya. Bahkan kepala perpustakaan sering tersesat jika mencoba mencari catatan panen gandum dari dua musim lalu tanpa bantuan Nabu-Ngarit dan sistem kode warna rumitnya yang melibatkan debu mineral langka. Nabu-Ngarit memiliki janggut. Janggutnya tidak panjang atau megah seperti para bangsawan, tetapi terawat rapi, dipangkas presisi setiap minggu ketiga menggunakan pisau obsidian warisan buyutnya yang konon pernah digunakan untuk memotong tali pusar pendiri kota (klaim yang diragukan banyak orang, tetapi Nabu-Ngarit meyakininya). Baginya, janggut adalah cerminan keteraturan batin.
+
+Di sela-sela mencatat jumlah karung gandum atau persediaan tembikar pecah, Nabu-Ngarit sering mengamati dunia luar dari jendelanya. Ia mencatat dalam hati ketidakteraturan yang meresahkan: pedagang yang berteriak terlalu keras, anak-anak yang berlarian tidak lurus, bahkan awan yang bentuknya tidak simetris. Dunia luar adalah ancaman konstan terhadap keteraturan yang ia junjung tinggi. Namun, ia memiliki ritual kecil untuk menenangkan diri: membersihkan tablet-tablet arsip tua dengan larutan khusus racikannya sendiri. Larutan ini, campuran cuka kurma fermentasi, abu tanaman *qurtum* (tanaman fiktif yang hanya tumbuh di tepi kanal irigasi paling lurus), dan setetes minyak wijen murni, sangat efektif menghilangkan kotoran tanpa merusak tulisan paku. Ia menyimpannya dalam sebuah kendi kecil berlabel "Pembersih Maha Ampuh Nabu-Ngarit - Jangan Diminum Atau Dipakai Keramas".
+
+## Gejala Awal yang Berkilauan
+
+Semuanya dimulai pada hari pasar mingguan. Seorang pedagang permadani dari negeri antah berantah (yang ia sebut "Negeri Pasir Berbisik tapi Tidak Memberi Jawaban Jelas") tiba-tiba mengeluh janggutnya terasa gatal. Beberapa saat kemudian, di bawah sinar matahari Mesopotamia yang terik, janggutnya mulai berkilauan. Bukan kilauan sehat karena minyak perawatan, melainkan kilauan seperti ribuan serpihan logam kecil tertanam di setiap helainya. Warnanya perak cemerlang. Orang-orang tertawa, mengira itu trik dagang baru.
+
+Namun, keesokan harinya, penjaga gerbang kota sebelah timur, seorang pria kekar bernama Lugal-Gedor (Lugal berarti 'raja', Gedor berarti 'menggedor', nama yang sangat deskriptif untuk pekerjaannya), melaporkan fenomena serupa. Janggut hitam lebatnya kini memancarkan kilau emas kehijauan. Ia mencoba mencucinya, mencukurnya sebagian (yang hanya membuat area yang dicukur berkilau seperti kulit ikan), bahkan menggosoknya dengan lumpur sungai. Tidak berhasil. Kilauan itu tetap ada, memantul canggung di ujung tombaknya.
+
+Dalam seminggu, kasus-kasus serupa bermunculan di seluruh Uruk-Uruk Gilgames. Janggut para pria—tua, muda, kaya, miskin—secara spontan mulai berkilauan dalam berbagai warna: biru safir, merah delima, ungu kecubung, bahkan pola belang-belang seperti macan tutul disko. Fenomena ini kemudian dikenal sebagai "Sindrom Janggut Berkilau Spontan" atau, dalam bahasa pasar yang lebih kasar, "Kutukan Kutu Gemerlap".
+
+Kepala Nabu-Ngarit mulai berdenyut saat mendengar berita ini. Kilauan? Spontan? Itu adalah antitesis dari segala yang ia yakini. Keteraturan membutuhkan prediksi, bukan kejutan gemerlap yang tak diundang. Ia berharap wabah aneh ini hanya tren mode sesaat yang akan segera hilang. Harapannya pupus ketika ia bercermin suatu pagi.
+
+## Tragedi Pribadi Sang Juru Tulis
+
+Pagi itu dimulai seperti biasa. Bayangan Ziggurat Agung menyentuh sudut barat daya jendela. Tiga kurma disantap. Air sungai disaring tujuh lapis. Namun, saat ia hendak merapikan janggutnya sebelum berangkat kerja, ia melihatnya. Di ujung beberapa helai rambut janggutnya yang paling rapi, ada titik-titik kecil berkilauan. Warnanya perunggu kusam, tetapi tidak salah lagi: itu adalah kilauan.
+
+Nabu-Ngarit membeku. Kengerian dingin menjalari tulang punggungnya. Ia mendekatkan wajahnya ke cermin perunggu yang dipoles hati-hati. Ya, tidak salah lagi. Beberapa helai rambut janggutnya telah terinfeksi oleh ketidakteraturan yang berkilauan ini. Ia mencoba mencabut helai yang terkontaminasi, tetapi rasa sakitnya membuatnya berhenti. Lebih buruk lagi, saat ia menyentuhnya, kilauan itu seolah menyebar ke helai di sebelahnya.
+
+Panik mulai merayapinya. Bagaimana ia bisa bekerja? Bagaimana ia bisa berkonsentrasi pada katalogisasi biji gandum jika janggutnya sendiri memancarkan cahaya yang mengganggu? Bagaimana ia bisa mempertahankan citranya sebagai benteng keteraturan jika wajahnya dihiasi disko mini? Ia mencoba menutupi janggutnya dengan syal, tetapi rasa gatal dan panas membuatnya tak tertahankan. Selain itu, syal itu sendiri mulai menangkap beberapa partikel gemerlap, membuatnya tampak seperti aksesori penari perut yang gagal.
+
+Hari itu, Nabu-Ngarit tidak pergi bekerja. Ia mengirim pesan melalui merpati pos (yang terbang sedikit miring, menambah kekesalannya) bahwa ia sedang "sedikit tidak sehat secara struktural". Ia menghabiskan hari itu mencoba berbagai cara untuk menghilangkan kilauan: menggosoknya dengan batu apung (hanya membuat janggutnya lebih halus dan berkilau), merendamnya dalam bir asam (hanya membuatnya bau seperti kedai minum yang sudah tutup), bahkan mencoba menutupinya dengan lapisan tipis tanah liat basah (yang kemudian mengering dan retak, menciptakan efek mosaik berkilauan yang lebih mengerikan). Kegagalannya mutlak. Sindrom Janggut Berkilau Spontan telah mengklaim korban terbarunya, dan korban itu adalah dia.
+
+## Tafsir Ilahi dan Ritual Absurd
+
+Sementara Nabu-Ngarit meratapi nasib janggutnya dalam kesendirian yang teratur, berita tentang wabah ini sampai ke telinga Enki-Dulu, pendeta senior di Kuil Agung Ziggurat. Enki-Dulu adalah seorang pria tua dengan janggut putih panjang yang belum terpengaruh oleh sindrom tersebut (kemungkinan karena ia sering tertidur di dekat tempat dupa yang asapnya mungkin memiliki efek perlindungan tak terduga). Ia dikenal karena interpretasinya yang... kreatif terhadap pertanda ilahi.
+
+Setelah bermeditasi selama sepuluh menit (atau mungkin hanya tidur siang singkat, sulit dibedakan), Enki-Dulu muncul di tangga kuil dan mengumumkan penemuannya. "Wahai penduduk Uruk-Uruk Gilgames yang janggutnya kini lebih menarik perhatian!" serunya dengan suara serak. "Ini bukanlah kutukan! Ini adalah anugerah! Berkat dari Nin-Blingbling, dewi minor pelindung segala sesuatu yang berkilau dan menarik perhatian tanpa alasan jelas!"
+
+Kerumunan yang berkumpul di bawah—sebagian besar pria dengan janggut gemerlap yang cemas—bergumam tidak yakin. Nin-Blingbling? Tidak ada yang pernah mendengar tentang dewi itu.
+
+"Tentu saja kalian belum pernah mendengarnya!" lanjut Enki-Dulu, seolah membaca pikiran mereka. "Beliau adalah dewi yang pemalu! Ia hanya menampakkan diri melalui tanda-tanda halus... seperti membuat janggut kalian bersinar seperti harta karun yang baru digosok! Ini adalah panggilan bagi kita semua untuk merangkul kilau dalam hidup! Untuk menghargai permukaan yang gemerlap di atas substansi yang membosankan!"
+
+Untuk menghormati Nin-Blingbling, Enki-Dulu mengumumkan serangkaian ritual baru. Para pria didorong untuk tidak menyembunyikan janggut berkilau mereka, tetapi memamerkannya. Kuil mulai menjual minyak janggut khusus yang dicampur serbuk mika (untuk "meningkatkan" kilauan ilahi). Ritual harian baru diadakan di mana para pria berdiri menghadap matahari terbit, membiarkan janggut mereka menangkap cahaya pertama, sambil menggumamkan mantra yang baru diciptakan yang terdengar mencurigakan seperti daftar belanjaan pendeta.
+
+Ritual yang paling populer adalah "Pemolesan Janggut Komunal" yang diadakan setiap sore di alun-alun kota. Para pria berkumpul dengan kain pemoles kecil (juga dijual oleh kuil dengan harga premium) dan saling membantu memoles janggut satu sama lain hingga mencapai kilau maksimal. Suasana menjadi anehnya meriah, campuran antara kepasrahan, kebingungan, dan kompetisi diam-diam tentang siapa yang memiliki janggut paling menyilaukan. Nabu-Ngarit, yang mengintip dari balik tirai jendelanya, hanya bisa menggelengkan kepala dalam ketidakpercayaan yang teratur.
+
+## Kedatangan Dukun Keliling dan Harapan Palsu
+
+Di tengah hiruk pikuk pemujaan Nin-Blingbling dan kompetisi kilau janggut, seorang sosok baru tiba di Kota Uruk-Uruk Gilgames. Namanya Shamash-Dagang, seorang pedagang keliling dengan senyum lebar, mata licik, dan janggut yang, anehnya, sama sekali tidak berkilau. Ia tiba dengan gerobak yang ditarik oleh dua keledai yang tampak sama skeptisnya dengan muatan yang mereka bawa: guci-guci tanah liat berbagai ukuran, bundel herbal kering yang berbau aneh, dan beberapa artefak perunggu yang tampak mencurigakan baru dibuat.
+
+Shamash-Dagang dengan cepat mendirikan lapak di sudut pasar yang ramai. "Wahai para pria Uruk-Uruk Gilgames yang terhormat namun terlalu berkilau!" teriaknya dengan suara yang bisa menyaingi penjual ikan di dermaga. "Apakah Anda lelah menjadi suar berjalan? Apakah Anda merindukan hari-hari ketika janggut Anda hanya... janggut? Jangan takut! Shamash-Dagang ada di sini dengan solusi!"
+
+Ia mengklaim memiliki obat mujarab untuk Sindrom Janggut Berkilau Spontan. Obatnya? Ramuan rahasia yang ia sebut "Lumpur Eufrat Murni Ekstraksi Fajar". Itu adalah campuran lumpur sungai biasa dengan beberapa daun kering yang tidak jelas dan, jika dilihat dari dekat, beberapa kerikil kecil. Harganya? "Hanya" satu keping perak per olesan kecil.
+
+"Dioleskan tiga kali sehari setelah bulan purnama!" instruksinya. "Hindari melihat langsung ke arah bebek selama pengobatan! Dan yang paling penting, percaya pada kekuatan penyembuhan lumpur!"
+
+Anehnya, banyak warga yang putus asa (dan mungkin sedikit lelah memoles janggut mereka) mulai membeli ramuan Shamash-Dagang. Antrean terbentuk di depan lapaknya. Nabu-Ngarit, yang terpaksa keluar untuk membeli persediaan papirus baru (karena ia mulai mencatat pengamatannya tentang wabah ini), menyaksikan pemandangan itu dengan campuran jijik dan keingintahuan analitis. Ia memperhatikan bahwa Shamash-Dagang sendiri selalu mengenakan syal tebal yang menutupi bagian bawah wajahnya, bahkan di tengah panas terik. Mencurigakan.
+
+Tentu saja, "Lumpur Eufrat Murni Ekstraksi Fajar" tidak bekerja. Pria yang mengoleskannya hanya berakhir dengan janggut berkilauan yang berlumpur. Beberapa melaporkan rasa gatal yang semakin parah. Ketika dikonfrontasi, Shamash-Dagang hanya mengangkat bahu. "Mungkin Anda melihat bebek secara tidak sengaja? Atau mungkin dosisnya kurang? Coba beli dua guci lagi!"
+
+Shamash-Dagang juga menjual jimat pelindung—potongan tembaga berbentuk aneh yang diklaim dapat "menyerap kilauan berlebih". Harganya lebih mahal, tentu saja. Keledainya tampak semakin hari semakin malu dengan majikan mereka.
+
+## Penelitian Sang Juru Tulis di Tengah Kekacauan
+
+Sementara kota terbagi antara pemuja Nin-Blingbling yang fanatik dan pelanggan Shamash-Dagang yang kecewa, Nabu-Ngarit memutuskan untuk mengambil tindakan. Jika dewa-dewi (yang baru diciptakan) dan lumpur meragukan tidak bisa menyelesaikan masalah ini, mungkin logika dan penelitian bisa. Tersembunyi di kantornya, ia mulai menyelidiki asal-usul Sindrom Janggut Berkilau Spontan dengan metodenya sendiri yang teliti.
+
+Ia mulai dengan mengumpulkan sampel. Dengan sangat hati-hati, ia memotong beberapa helai janggutnya yang berkilauan dan meletakkannya di bawah lensa pembesar darurat yang dibuat dari kristal kuarsa yang dipoles. Partikel berkilauan itu tampak seperti serpihan mineral yang sangat kecil, tetapi tidak cocok dengan deskripsi mineral apa pun yang tercatat dalam arsip geologi kerajaan (yang, anehnya, sangat lengkap, mencakup klasifikasi dua belas jenis debu yang berbeda).
+
+Selanjutnya, ia beralih ke arsip sejarah dan medis. Ia membaca tablet-tablet tua tentang wabah masa lalu: demam sungai, batuk unta, penyakit aneh yang membuat orang berbicara mundur. Tidak ada yang menyebutkan janggut berkilauan. Ia menemukan satu referensi samar dalam teks ramalan kuno: "...dan akan datang suatu masa ketika janggut para pria akan bersinar seperti bintang jatuh, menandakan panen kurma yang melimpah atau mungkin hanya saluran irigasi yang tersumbat." Tidak terlalu membantu.
+
+Ia mewawancarai beberapa penderita awal (dari jarak yang aman, tentu saja). Pedagang permadani itu bersumpah ia tidak makan atau minum sesuatu yang aneh, kecuali mungkin air dari sumur yang sedikit berlumut di oasis terakhir. Lugal-Gedor si penjaga gerbang ingat melihat kilatan aneh di langit malam sebelum janggutnya mulai berkilau, tetapi ia juga mengakui sering melihat kilatan aneh setelah minum terlalu banyak bir kurma.
+
+Nabu-Ngarit mulai menyusun teori. Mungkinkah ini disebabkan oleh debu kosmik yang jatuh ke bumi? Atau spora jamur jenis baru yang tumbuh subur di folikel janggut? Atau mungkin... sabotase dari kota tetangga, Lagash-Lagash Hooray, yang selalu iri dengan kualitas gandum Uruk-Uruk Gilgames? Teorinya menjadi semakin rumit dan kurang masuk akal seiring berjalannya waktu. Ia bahkan mulai mencurigai merpati posnya sendiri.
+
+Suatu sore, saat sedang membersihkan tablet catatan panen yang sangat kotor menggunakan larutan pembersih andalannya, ia secara tidak sengaja menumpahkan sedikit larutan itu ke tangannya yang kemudian menyentuh janggutnya. Ia tidak terlalu memikirkannya saat itu, terlalu sibuk membersihkan tumpahan dari lantai kantornya yang berharga.
+
+## Klimaks Gemerlap di Festival Janggut
+
+Sementara Nabu-Ngarit tenggelam dalam penelitiannya, Enki-Dulu memutuskan bahwa cara terbaik untuk merayakan anugerah Nin-Blingbling adalah dengan mengadakan festival besar: "Festival Janggut Berkilau Tahunan Pertama". Acara ini dijadwalkan berlangsung saat bulan purnama berikutnya, puncak dari segala kemeriahan gemerlap. Akan ada kontes janggut paling berkilau, parade pria berjenggot gemerlap, pembacaan puisi untuk Nin-Blingbling, dan pembagian gratis minyak janggut mika (dalam jumlah terbatas).
+
+Nabu-Ngarit merasa ngeri mendengar rencana ini. Sebuah festival yang merayakan ketidakteraturan? Kekacauan yang terorganisir? Ini adalah puncak absurditas. Ia harus menghentikannya. Berbekal tumpukan tablet berisi teori-teorinya yang setengah matang dan beberapa sampel janggut berkilauan dalam kantong kulit kecil, ia memutuskan untuk menghadapi Enki-Dulu dan kerumunan di puncak festival.
+
+Malam festival tiba. Alun-alun kota diterangi oleh obor dan pantulan cahaya dari ratusan janggut berkilauan. Musik dimainkan pada instrumen lyre yang senarnya sedikit tidak selaras. Enki-Dulu berdiri di panggung darurat, siap memberikan pidato pembukaan. Shamash-Dagang terlihat di kerumunan, mencoba menjual "Air Suci Pembilas Kilau" (yang tampak seperti air sungai biasa dalam botol mewah).
+
+Tepat saat Enki-Dulu hendak berbicara, Nabu-Ngarit menerobos kerumunan, memegang tabletnya tinggi-tinggi. "Hentikan kegilaan ini!" teriaknya. "Ini bukan anugerah ilahi! Ini kemungkinan besar adalah fenomena atmosferik yang melibatkan partikel sub-atomik tak dikenal, atau mungkin kontaminasi jamur dari rute perdagangan selatan!"
+
+Kerumunan terdiam, menatap Nabu-Ngarit. Enki-Dulu mengerutkan kening. "Partikel sub-atomik? Omong kosong apa ini, juru tulis? Jelas ini pekerjaan Nin-Blingbling! Lihatlah keindahan ini!" Ia menunjuk ke arah seorang pria dengan janggut berwarna pelangi yang berkilauan sangat terang.
+
+Nabu-Ngarit mencoba menjelaskan teorinya tentang debu kosmik, tetapi penjelasannya yang rumit dan penuh istilah teknis (yang sebagian besar ia ciptakan sendiri) hanya membuat orang semakin bingung. Seseorang di kerumunan berteriak, "Mungkin janggutmu kurang berkilau karena kamu kurang iman pada Nin-Blingbling!"
+
+Saat itulah Nabu-Ngarit menyadari sesuatu. Ia melihat ke bawah, ke janggutnya sendiri. Kilauan perunggu kusam yang dulu ada di sana... telah memudar secara signifikan. Hampir hilang. Hanya tersisa beberapa titik kecil yang nyaris tak terlihat. Kapan ini terjadi? Ia berpikir kembali. Mungkinkah... mungkinkah saat ia tidak sengaja menumpahkan larutan pembersih tabletnya ke janggutnya beberapa hari lalu?
+
+Ia menatap kendi kecil berisi larutan pembersih yang selalu dibawanya dalam tas kerjanya. Cuka kurma, abu *qurtum*, minyak wijen... Mungkinkah campuran sederhana ini adalah penawarnya? Ironi situasi ini—bahwa solusi untuk kekacauan berkilauan ini tersembunyi dalam alat untuk menjaga keteraturan arsipnya—hampir membuatnya tertawa, sesuatu yang sangat jarang terjadi.
+
+Namun, sebelum ia bisa mengumumkan penemuan potensialnya, perhatian kerumunan teralihkan. Salah satu keledai Shamash-Dagang, yang tampaknya sudah muak, tiba-tiba menendang gerobak majikannya, menjatuhkan guci-guci "Lumpur Eufrat Murni". Lumpur itu tumpah, mengenai kaki Shamash-Dagang dan sedikit menyingkap syal yang menutupi wajahnya. Di bawah syal itu, terlihat jelas: janggut pendek Shamash-Dagang sendiri berkilauan dengan warna hijau zamrud yang mencolok. Penipu itu ternyata juga terinfeksi!
+
+Kerumunan marah. Shamash-Dagang, menyadari penyamarannya terbongkar, mencoba melarikan diri tetapi tersandung oleh keledainya sendiri dan jatuh ke dalam tumpukan lumpur berkilau. Festival berubah menjadi kekacauan kecil yang tidak terencana.
+
+## Keteraturan Baru yang Sedikit Berkilau
+
+Dalam kekacauan pasca-festival (yang melibatkan pengejaran singkat Shamash-Dagang dan debat sengit tentang apakah keledai itu harus diberi penghargaan atau dihukum), penemuan Nabu-Ngarit tentang potensi larutan pembersihnya hampir terlupakan. Namun, ia diam-diam mulai menguji teorinya. Ia memberikan sedikit larutannya kepada beberapa tetangga yang dipercaya (dengan instruksi yang sangat rinci tentang cara mengaplikasikannya). Hasilnya beragam. Bagi sebagian orang, kilauan itu berkurang secara signifikan setelah beberapa hari aplikasi. Bagi yang lain, tidak ada efek sama sekali.
+
+Pada akhirnya, Sindrom Janggut Berkilau Spontan menghilang secepat kemunculannya. Dalam beberapa minggu, janggut-janggut di Uruk-Uruk Gilgames kembali ke warna alami mereka yang membosankan. Tidak ada yang tahu pasti mengapa wabah itu berakhir. Apakah karena larutan Nabu-Ngarit? Apakah karena Nin-Blingbling bosan? Apakah karena debu kosmik akhirnya berhenti jatuh? Atau mungkin karena musim berganti dan kelembaban udara berubah? Tidak ada yang tahu, dan sejujurnya, kebanyakan orang terlalu lega untuk bertanya-tanya terlalu keras.
+
+Kehidupan di Uruk-Uruk Gilgames kembali normal—atau senormal mungkin. Enki-Dulu mengklaim bahwa Nin-Blingbling telah menarik kembali anugerahnya karena umatnya kurang bersyukur (dan kurang membeli minyak mika). Shamash-Dagang menghilang dari kota, meninggalkan keledainya yang sekarang dirawat oleh serikat pedagang sebagai maskot tidak resmi.
+
+Nabu-Ngarit kembali ke kantor arsipnya. Janggutnya benar-benar bebas kilau sekarang, meskipun ia kadang-kadang merasa melihat kilatan samar saat cahaya jatuh dengan sudut tertentu. Ia kembali mencatat inventaris biji gandum dengan ketelitian seperti biasa. Namun, sesuatu dalam dirinya sedikit berubah. Ia masih mencintai keteraturan, tetapi ia mulai melihat bahwa sedikit kilauan tak terduga—sedikit ketidakteraturan—mungkin tidak sepenuhnya buruk. Ia bahkan mulai menggunakan debu mineral berwarna perak untuk menandai kategori tablet yang "sangat mendesak", sebuah penyimpangan kecil dari sistem kode warnanya yang kaku. Dunia mungkin tidak akan pernah sepenuhnya teratur, dan mungkin, hanya mungkin, itu tidak apa-apa. Terkadang, bahkan juru tulis yang paling kaku pun bisa belajar untuk sedikit bersinar, meskipun secara metaforis. Ia bahkan menyimpan satu helai janggut berkilau terakhirnya di antara halaman-halaman tablet kosong, sebagai pengingat aneh akan masa gemerlap yang tak terduga.
+
+---
+**Illustration:** "An overhead view of a bustling ancient Mesopotamian town square during a festival. Men with brightly glittering beards in sapphire blue, emerald green, and rainbow patterns are awkwardly trying to polish each other's beards with small cloths. In the center, a slightly panicked scribe (Nabu-Ngarit) holds up a clay tablet with complex diagrams, trying to lecture the indifferent, sparkling crowd. A shifty merchant (Shamash-Dagang) is being chased by a small crowd after his own glittering green beard was revealed, while his two donkeys look on with bored expressions."

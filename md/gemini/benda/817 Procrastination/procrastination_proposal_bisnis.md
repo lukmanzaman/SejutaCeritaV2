@@ -1,0 +1,89 @@
+# Misteri Dokumen yang Tak Kunjung Selesai
+
+Gandrung Prawirokusumo memandang layar komputernya dengan tatapan yang sama seperti seorang arkeolog memandang bongkahan batu besar yang mungkin berisi fosil dinosaurus, atau mungkin hanya batu besar biasa. Bedanya, bongkahan batu di layar Gandrung adalah dokumen kosong berjudul “PROPOSAL BISNIS SUPER PENTING – FINAL_FIX_REVISI3_USETHISONE.docx”. Kata ‘penting’ digarisbawahi tiga kali dan ditebalkan, seolah menekankan ironi situasi. Deadline proposal ini adalah besok pagi pukul sembilan tepat, saat Bu Retno Wigati dari Korporasi Megah Jaya Sentosa Abadi Sejahtera (atau KMJSAS, nama yang butuh tiga tarikan napas untuk diucapkan) akan datang untuk presentasi. Sekarang sudah pukul tiga sore. Gandrung punya… *cukup* waktu. Setidaknya itu yang terus dia katakan pada dirinya sendiri sejak minggu lalu.
+
+Kantor “Solusi Kilat Tapi Nanti”, tempat Gandrung mengabdikan sebagian besar jam produktifnya (yang ironisnya sangat tidak produktif), adalah sebuah ekosistem unik. Terletak di lantai 7½ sebuah gedung perkantoran yang tampak normal dari luar namun memiliki keanehan geometris di dalamnya, kantor ini lebih mirip persilangan antara laboratorium ilmuwan gila yang kekurangan dana dan gudang barang antik yang kuratornya sedang cuti panjang tanpa batas waktu. Meja Gandrung adalah episentrum kekacauan ini. Tumpukan kertas membentuk lanskap pegunungan mini, cangkir kopi dengan berbagai tingkat kekosongan berfungsi sebagai penanda geologis, dan di tengah semua itu, bertengger sebuah stapler berbentuk flamingo berwarna merah jambu neon. Stapler itu hadiah dari ulang tahun kantor tahun lalu, dipilih melalui sistem voting yang rumit melibatkan lempar koin dan adu panco antar departemen.
+
+## Ritual Sakral Sebelum Bencana
+
+Gandrung tahu persis apa yang harus dilakukan dalam situasi genting seperti ini. Bukan, bukan mulai mengetik proposal. Itu terlalu… langsung. Terlalu efisien. Terlalu tidak Gandrung. Yang pertama adalah Ritual Persiapan Agung. Langkah pertama: merapikan meja. Ini bukan berarti membuang sampah atau mengarsipkan dokumen. Ini lebih seperti feng shui darurat, memindahkan tumpukan kertas dari kiri ke kanan, lalu dari kanan ke tengah, menciptakan ilusi ruang kerja yang lebih lapang tanpa benar-benar mengurangi volume kekacauan. Stapler flamingo itu dipindahkan tiga kali, seolah mencari posisi feng shui terbaik untuk inspirasi (atau sekadar agar tidak tertutup longsoran memo).
+
+Langkah kedua: kopi. Bukan kopi instan murahan. Oh, tidak. Ini adalah momen krusial yang membutuhkan presisi. Gandrung memiliki *grinder* manual kecil, biji kopi *single origin* dari dataran tinggi entah mana yang namanya sulit diucapkan, dan sebuah *French press* yang diperlakukannya dengan kelembutan seorang ahli bedah saraf. Proses menyeduh memakan waktu dua puluh menit penuh, melibatkan pengukuran suhu air yang akurat (termometer digital khusus kopi), waktu perendaman yang dihitung dengan *stopwatch* ponsel, dan penekanan *plunger* dengan gerakan lambat dan khidmat. Aroma kopi memenuhi sudut kantornya, sebuah pencapaian tersendiri yang terasa jauh lebih memuaskan daripada mengetik satu paragraf proposal.
+
+Setelah kopi siap, Gandrung duduk kembali. Layar masih menampilkan dokumen kosong yang sama. Sekarang saatnya langkah ketiga: mencari Pena Keberuntungan. Ini adalah pena bolpoin biru merek generik yang sudah bocor sedikit di ujungnya, tapi Gandrung yakin pena inilah kunci kesuksesan proyek-proyeknya sebelumnya (yang, jika diingat-ingat, juga diselesaikan di menit-menit terakhir). Pencarian pena ini melibatkan pembongkaran laci meja, pemeriksaan saku jaket yang tergantung di kursi, bahkan mengintip ke dalam pot tanaman kaktus kecil di sudut meja (siapa tahu?). Pena itu tidak ditemukan. Gandrung menghela napas. Ini pertanda buruk. Mungkin dia harus mencari pena keberuntungan *baru*. Pencarian online untuk "pena bolpoin biru paling beruntung di dunia" membawanya ke forum diskusi tentang konspirasi alien dan resep kue bolu kukus. Satu jam berlalu.
+
+Proposal itu masih menatapnya, kosong dan menghakimi. Gandrung memutuskan untuk melakukan langkah keempat: pemeriksaan email. Mungkin ada informasi penting dari Bu Retno? Atau mungkin klarifikasi *deadline*? Yang ada hanyalah 37 email spam menawarkan pembesaran bagian tubuh yang tidak dia miliki, 12 notifikasi media sosial tentang teman lama yang memamerkan foto liburan (membuat Gandrung merasa semakin tertekan), dan satu email dari HRD tentang "Workshop Manajemen Waktu Efektif" minggu depan. Ironis.
+
+"Baiklah, fokus!" gumam Gandrung pada dirinya sendiri, atau mungkin pada stapler flamingo itu. "Proposal ini penting. Ini tentang… tentang…" Gandrung mengerutkan kening. Dia membuka file *brief* proyek. "Proyek Pengoptimalan Siklus Hibernasi Kucing Domestik untuk Keuntungan Pasar Global." Ah, ya. Proyek yang sangat masuk akal dan jelas dibutuhkan dunia. Gandrung merasa perlu sedikit riset latar belakang. Dia membuka tab baru dan mengetik "video kucing lucu tidur". Tiga puluh menit kemudian, dia menjadi ahli dalam berbagai posisi tidur kucing, dari gaya 'roti tawar' hingga 'pretzel terpelintir'. Ini pasti akan berguna untuk proposal. Pasti.
+
+## Font adalah Segalanya (dan Gangguan Lainnya)
+
+"Gandrung! Gandruuung!" Suara cempreng Surti Gemulai, kolega dari kubikel sebelah yang meyakini bahwa bos mereka adalah bagian dari jaringan kadal antarplanet, memecah konsentrasi Gandrung (yang sebenarnya sudah pecah berkeping-keping sejak tadi). "Kau sudah dengar? Katanya mesin fotokopi di pantry sekarang bisa memprediksi cuaca! Tadi pagi dia bilang 'cerah berawan dengan kemungkinan hujan meteor lokal skala kecil'. Aku bawa payung!"
+
+Gandrung hanya mengangguk sopan, berusaha tidak terlihat tertarik. "Wow, Surti. Inovatif."
+
+"Tentu saja! Pasti teknologi alien. Mereka mencoba berkomunikasi!" Surti mendekat, berbisik, "Jangan pakai warna hijau di proposalmu. Itu warna *mereka*." Lalu dia pergi secepat dia datang, meninggalkan Gandrung dengan kebingungan baru dan paranoia ringan tentang warna hijau.
+
+Proposal itu membutuhkan… struktur. Kerangka. Pondasi. Tapi sebelum itu, yang paling penting adalah *font*. Gandrung menghabiskan satu jam berikutnya hanya untuk memilih *font* yang tepat. Calibri terlalu biasa. Times New Roman terlalu formal. Comic Sans? Jangan bercanda. Arial terasa dingin. Cambria lumayan, tapi apakah dia ingin terlihat 'lumayan'? Mungkin Georgia? Atau Verdana? Dia membuka artikel perbandingan *font* serif dan sans-serif, lalu terjebak membaca sejarah tipografi dari Gutenberg hingga era digital. Stapler flamingo di sudut meja seolah mengejeknya dengan senyum plastiknya yang permanen. Gandrung meraihnya, menjepret beberapa kertas kosong bersamaan dengan keras. *KLAK!* Rasanya sedikit melegakan.
+
+Telepon di mejanya berdering. Nomor tak dikenal. Mungkin Bu Retno? Gandrung mengangkat dengan antusias. "Halo, Solusi Kilat Tapi Nanti, Gandrung di sini!"
+"Selamat siang, Bapak!" suara ceria di seberang sana. "Apakah Bapak tertarik dengan penawaran spesial panci anti lengket teknologi NASA kami?"
+Gandrung menutup telepon dengan sopan (setelah lima menit mendengarkan keunggulan lapisan anti lengket yang katanya bisa menahan serangan laser).
+
+Baiklah, kembali ke proposal. Margin halaman! Ini juga krusial. Apakah 1 inci standar terlalu membosankan? Bagaimana dengan 1.25 inci untuk kesan lapang? Atau 0.75 inci untuk memaksimalkan ruang tulis (yang masih kosong)? Gandrung mencoba semua kombinasi, melihat *preview* cetak berulang kali. Dia bahkan mempertimbangkan margin asimetris untuk efek artistik. Stapler flamingo itu terjatuh dari tumpukan kertas saat dia menggeser monitor. Gandrung merunduk untuk mengambilnya. Di bawah meja, dia menemukan: satu koin Rp500 perak, sebuah klip kertas bengkok berbentuk angsa (mungkin?), dan separuh biskuit yang tampak mencurigakan. Dia mengambil stapler itu, membersihkannya dari debu, dan meletakkannya kembali dengan hati-hati. Benda itu terasa solid di tangannya. Aneh.
+
+Pukul tujuh malam. Perut Gandrung keroncongan. Jelas tidak mungkin bekerja dengan perut kosong. Energi dibutuhkan untuk berpikir kreatif. Dia memutuskan memesan makanan. Memilih antara nasi goreng kambing spesial atau sate ayam bumbu kacang super pedas memakan waktu dua puluh menit. Lalu menunggu pengantaran satu jam. Saat makan, dia merasa perlu sedikit relaksasi agar otaknya segar. Menonton "hanya satu episode" serial detektif favoritnya di platform streaming. Tiga episode kemudian, jam menunjukkan pukul sepuluh malam.
+
+## Kepanikan, Kegelapan, dan Filosofi Kebersihan
+
+Panik mulai merayap seperti kabut dingin. Dokumen masih menampilkan judul dan… mungkin dua kalimat pengantar yang sudah dihapus dan ditulis ulang lima kali. "Kucing," ketik Gandrung. "Adalah makhluk… berbulu." Dia menghapusnya. Terlalu sederhana. "Dalam lanskap bisnis global yang dinamis," ketiknya lagi. "Potensi pasar dari optimalisasi siklus tidur *Felis catus*..." Dia berhenti. Kedengarannya seperti dia mencoba menjual obat tidur untuk kucing.
+
+*KLIK!*
+
+Lampu kantor padam. Gelap total. Hanya cahaya redup dari layar laptop yang menyala berkat baterai. Gandrung mengerang. Pasti pemadaman terjadwal yang dia lupakan. Dia meraba-raba mencari ponselnya untuk senter. Tangannya menyenggol sesuatu yang keras dan plastik. *BRAK!* Stapler flamingo itu jatuh lagi, kali ini dengan suara yang lebih keras. Gandrung akhirnya menemukan ponselnya, menyalakan senter, dan mengarahkannya ke bawah meja. Stapler itu tergeletak dengan bagian bawahnya terbuka. Biasanya, tempat itu berisi barisan logam isi stapler. Tapi kali ini, di antara beberapa sisa isi stapler, ada sesuatu yang kecil dan berkilau memantulkan cahaya senter. Sebuah *microchip* persegi kecil.
+
+"Aneh," gumam Gandrung. "Sejak kapan stapler pakai *chip*?" Dia mengambilnya, mengamatinya. Tidak ada merek, tidak ada tulisan. Hanya benda kecil berkilau. Mungkin bagian dari mekanisme internal yang rusak? Dia mengangkat bahu, memasukkan *chip* itu ke saku kemejanya, dan menutup kembali stapler flamingo itu, meletakkannya kembali di meja. Lampu tiba-tiba menyala kembali. Gandrung mengerjap. Waktu menunjukkan pukul sebelas malam.
+
+Tiba-tiba, pintu kantor terbuka pelan. Bukan Surti. Ini Pak Bejo Pendulum, petugas kebersihan malam. Seorang pria paruh baya kurus dengan kumis melintang dan tatapan mata yang seolah melihat menembus dinding dan langsung ke jiwa Anda yang penuh penundaan. Dia mendorong troli pembersihnya dengan gerakan ritmis seperti pendulum jam kuno.
+
+"Malam, Mas Gandrung," sapanya dengan suara pelan dan datar. "Lembur lagi?"
+"Begitulah, Pak Bejo. Mengejar *deadline*."
+Pak Bejo berhenti, menyandarkan sapunya. "Deadline," dia merenung. "Garis mati. Lucu ya, kita manusia suka sekali membuat garis-garis. Garis start, garis finis, garis batas. Padahal alam semesta ini kan bulat, tidak ada garis lurus sejati." Dia mengambil sebuah lap dari trolinya. "Sama seperti debu, Mas. Kita pikir sudah bersih, besok ada lagi. Sama seperti pekerjaan. Kita pikir sudah selesai, besok ada lagi."
+Gandrung tidak tahu harus merespons apa. Filosofi kebersihan Pak Bejo selalu membuatnya bingung.
+"Kadang," lanjut Pak Bejo, sambil mengelap gagang pintu dengan gerakan memutar yang hipnotis, "Yang kita kejar itu bukan tujuannya, tapi proses menghindarinya. Seperti Mas ini, mungkin proposalnya tidak sepenting proses Mas tidak mengerjakannya." Dia tersenyum tipis, lalu melanjutkan mendorong trolinya, menghilang di koridor remang.
+
+Gandrung termenung. Apakah Pak Bejo benar? Apakah dia secara bawah sadar menikmati siklus panik dan penundaan ini? Itu pemikiran yang meresahkan. Dia mencoba mengetik lagi. "Kucing tidur. Tidur itu bagus. Bisnis suka yang bagus. Jadi, bisnis kucing tidur?" Proposal ini benar-benar bencana.
+
+Dia membuka laci lagi, mencari inspirasi. Di bagian paling belakang, terselip map kusam berjudul "IDE BISNIS REVOLUSIONER (JANGAN DIBUKA KECUALI DARURAT)". Dia membukanya. Di dalamnya ada proposal setebal tiga halaman untuk "Jasa Profesional Penggaruk Punggung Jarak Jauh Menggunakan Drone". Lengkap dengan diagram dan analisis pasar (yang tampak dibuat asal-asalan). Untuk sesaat, Gandrung tergoda untuk mengganti seluruh proposal kucing dengan proposal garuk punggung ini. Ini jauh lebih… *dirinya*.
+
+## Fajar Menyingsing, Klien Datang, Stapler Berbicara (Secara Metaforis)
+
+Pukul lima pagi. Langit di luar jendela mulai memerah saga. Gandrung menyerah. Proposal itu mungkin hanya berisi lima halaman, sebagian besar adalah grafik acak yang dia salin dari internet dan diagram alir yang tidak jelas tujuannya. Dia bahkan tidak yakin apakah isinya koheren. Matanya perih, punggungnya kaku, dan otaknya terasa seperti bubur gandum basi. Dia menyandarkan kepalanya di meja, di sebelah stapler flamingo yang setia menemani malam panjangnya.
+
+*Tok tok tok.*
+
+Gandrung terlonjak. Siapa yang datang sepagi ini? Dia melirik jam. 05:15. Presentasi baru jam sembilan. Dia berjalan gontai ke pintu. Di sana berdiri Bu Retno Wigati. Tapi penampilannya… aneh. Jauh dari citra eksekutif korporat yang dia bayangkan. Bu Retno memakai setelan celana panjang berwarna abu-abu kusam yang tampak sedikit kebesaran, sepatu bot kerja tebal, dan yang paling aneh, kacamata hitam besar meskipun di dalam ruangan masih remang dan di luar fajar baru menyingsing. Ekspresinya datar, nyaris tanpa emosi.
+
+"Selamat pagi, Pak Gandrung," sapanya dengan suara monoton yang sedikit berresonansi. "Saya datang lebih awal. Ada… urusan mendesak."
+Gandrung panik. Proposalnya! "Ah, Bu Retno! Selamat pagi! Silakan masuk, silakan duduk! Mau kopi? Teh? Air mineral dingin? Atau mungkin… sarapan?" Gandrung mencoba mengulur waktu, mengalihkan perhatian dari laptopnya yang menampilkan proposal setengah jadi.
+Bu Retno mengabaikan tawarannya. Dia tidak duduk. Matanya (di balik kacamata hitam) memindai ruangan, berhenti sejenak pada tumpukan kertas, lalu tertuju pada meja Gandrung. Khususnya pada stapler flamingo merah jambu neon itu.
+
+"Proposalnya bisa nanti," kata Bu Retno, berjalan lurus ke arah meja Gandrung. Gandrung mundur selangkah, bingung. Apa yang terjadi?
+Bu Retno berhenti di depan meja. Dia tidak melihat Gandrung sama sekali. Tangannya terulur, bukan ke arah laptop atau tumpukan dokumen proposal yang menyedihkan, tapi langsung ke arah stapler flamingo itu. Dengan gerakan cepat dan presisi yang mengejutkan, dia mengambil stapler itu, membaliknya, dan membukanya.
+"Ah, di sini rupanya," gumamnya, lebih pada dirinya sendiri. Jarinya yang bersarung tangan tipis (baru Gandrung sadari dia memakai sarung tangan) meraih ke dalam kompartemen isi stapler.
+
+Gandrung tiba-tiba teringat. "*Microchip* itu!"
+Bu Retno mengangkat sebuah *microchip* kecil yang berkilau, identik dengan yang ditemukan Gandrung semalam. Dia tidak mengambil *chip* yang di saku Gandrung, tapi *chip* lain yang memang ada di dalam stapler itu. Jadi ada *dua*? Atau *chip* yang dia temukan semalam hanya ilusi kelelahan? Pikiran Gandrung berputar.
+Bu Retno memasukkan *microchip* itu ke dalam sebuah wadah kecil seukuran kotak korek api yang dia keluarkan dari saku setelannya. Dia menutup wadah itu dengan bunyi *klik* yang memuaskan.
+
+"Kerja bagus, Pak Gandrung," kata Bu Retno, nadanya masih datar, tapi mungkin ada sedikit… kelegaan? Dia menoleh pada Gandrung untuk pertama kalinya, kacamata hitamnya memantulkan cahaya lampu neon kantor. "Proposal itu tidak penting. Hanya pengalihan. Kami perlu tempat yang tidak mencolok untuk melakukan pertukaran data."
+"Pertukaran… data?" Gandrung tergagap. "Stapler flamingo?"
+"Target kami menyukai benda-benda mencolok dan ironis. Sangat bisa diprediksi," jelas Bu Retno singkat. Dia kemudian mengeluarkan sebuah amplop coklat tebal dari saku dalamnya dan meletakkannya di atas meja, di sebelah stapler yang kini kosong. "Ini kompensasi atas waktu dan… fasilitas Anda."
+Sebelum Gandrung sempat bertanya lebih lanjut – data apa? Target siapa? Apakah Surti benar tentang alien? – Bu Retno sudah berbalik dan berjalan keluar pintu secepat dia datang. Menghilang begitu saja.
+
+Gandrung berdiri terpaku di tengah kantornya yang berantakan. Proposal kucing domestik terlupakan. Deadline menguap. Dia memandang amplop coklat di mejanya. Membukanya. Di dalamnya bukan uang Rupiah. Bukan Dolar. Tapi tumpukan uang kertas berwarna ungu dengan gambar makhluk aneh bermata tiga dan tulisan dalam aksara yang tidak dikenalinya. Di sudut lain meja, stapler flamingo merah jambu neon itu duduk diam, tampak polos seperti biasanya, menyimpan rahasia yang jauh lebih besar dari sekadar kemampuan menyatukan dua lembar kertas.
+
+Gandrung Prawirokusumo, sang *maestro* penundaan, memandang kekacauan di sekelilingnya, proposal yang gagal, dan mata uang asing yang mungkin tidak bisa dipakai di warteg depan kantor. Dia mengangkat bahu. Setidaknya dia tidak perlu presentasi tentang kucing tidur. Dia berjalan ke sofa butut di sudut ruangan, merebahkan diri. Mungkin ini saat yang tepat untuk tidur siang panjang yang sangat, sangat tertunda. Besok adalah hari lain. Mungkin dia akan mencoba memahami proposal garuk punggung jarak jauh itu. Atau mungkin tidak. Siapa yang tahu? Yang jelas, dia butuh stapler baru. Yang tidak terlalu… terlibat.
+
+---
+**Illustration:** "An exhausted, disheveled office worker (Gandrung) standing bewildered in his incredibly messy office at dawn. On his desk sits a ridiculously bright neon pink flamingo stapler, now empty. A mysterious woman (Bu Retno) in an ill-fitting grey suit, thick work boots, and large sunglasses indoors is quickly walking out the door, clutching a small data chip container. Scattered papers of a half-finished, nonsensical business proposal litter the desk. A thick envelope filled with strange purple alien currency lies next to the flamingo stapler. The overall mood is absurdly anticlimactic and confusing."

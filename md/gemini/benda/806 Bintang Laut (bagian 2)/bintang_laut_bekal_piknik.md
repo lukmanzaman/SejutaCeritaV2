@@ -1,0 +1,76 @@
+# Tragedi Roti Lapis di Pantai Pasir Berbisik
+
+Purnomo Adiwirjawan bukanlah tipe pria yang Anda ajak bicara santai tentang cuaca. Bukan karena dia tidak ramah, oh tidak, Purnomo bisa saja membahas pola awan kumulonimbus dengan antusiasme seorang ahli meteorologi yang baru saja menemukan jenis hujan baru yang terbuat dari sirup maple. Masalahnya adalah, percakapan itu kemungkinan besar akan segera berbelok, secara tak terhindarkan dan dengan kecepatan yang mengkhawatirkan, menuju satu topik: obsesi terbesarnya, hasrat hidupnya, raison d'être-nya yang paling hakiki – penciptaan sandwich bekal piknik berbentuk bintang laut yang sempurna secara anatomis.
+
+Dan hari ini, di Pantai Pasir Berbisik yang ombaknya terdengar lebih seperti keluhan lelah daripada deburan merdu, Purnomo berada di ambang pencapaian mahakaryanya.
+
+## Ritual Pra-Sandwich
+
+Piknik bagi Purnomo bukanlah sekadar melempar selimut dan membuka sekaleng sarden. Itu adalah sebuah opera kuliner, sebuah balet presisi gastronomis. Keranjang pikniknya, terbuat dari anyaman rotan langka yang hanya tumbuh di lereng gunung berapi non-aktif tertentu (setidaknya begitulah klaim brosur penjualnya), terbuka seperti peti harta karun yang berisi bukan emas, melainkan perkakas yang lebih berharga: pisau mentega berukir monogram 'PA', talenan kayu mahoni yang dipoles dengan minyak zaitun extra virgin setiap malam Jumat, dan tentu saja, bahan-bahan sandwich itu sendiri, masing-masing dalam wadah kedap udara berlabel rapi.
+
+Taplak pikniknya, berwarna biru laut dengan motif jangkar-jangkar kecil yang ironisnya tampak lebih cocok untuk kapal tanker daripada piknik santai, terhampar dengan sudut-sudut yang diluruskan menggunakan waterpas mini. Di atasnya, tertata rapi: roti gandum utuh yang dipanggang khusus dengan tingkat kelembapan 37,4% (diukur dengan higrometer digitalnya), selada romaine yang setiap helainya telah diperiksa di bawah kaca pembesar untuk memastikan tidak ada cacat struktural, irisan tomat beefsteak setebal tepat 3 milimeter, keju edam tua yang usianya diverifikasi dengan sertifikat keaslian, dan daging asap kalkun yang diasap menggunakan serpihan kayu apel dari kebun pamannya di Sukabumi (paman yang sama yang bersikeras bahwa alien pernah mendarat di kebun apelnya untuk meminjam pemotong rumput).
+
+Di sudut taplak, agak terpisah dari bahan utama, berdiri sebotol kecil berisi kristal merah muda berkilauan. Ini bukan sembarang bumbu. Ini adalah "Garam Kristal Himalaya Merah Muda Berkilau Spesial Warisan Leluhur Nenek Buyut Ke-17". Purnomo tidak begitu yakin apa fungsi spesifik garam ini selain menambah kesan 'artisan' pada pikniknya. Brosur yang menyertainya (dicetak pada kertas perkamen dengan tinta cumi-cumi) hanya menyebutkan secara samar tentang "meningkatkan harmoni rasa" dan "kemungkinan efek tak terduga pada organisme bersel sederhana". Purnomo biasanya hanya menaburkannya sedikit sekali, lebih untuk pertunjukan daripada rasa. Hari itu, ia menempatkannya di dekat tepi taplak, hampir terlupakan. Detail kecil yang, seperti banyak detail kecil dalam hidup, menunggu saat yang tepat untuk menyebabkan kekacauan berskala sedang.
+
+Narator cerita ini, yang kebetulan memiliki akses terbatas pada pikiran Purnomo (dan akses yang lebih terbatas lagi pada kebenaran objektif), dapat melaporkan bahwa Purnomo saat itu sedang dalam kondisi *zen* kuliner. Tangannya bergerak dengan ketangkasan seorang ahli bedah saraf yang merakit model kapal layar di dalam botol. Dia mengoleskan mayones buatan sendiri (dengan rasio kuning telur dan minyak yang dirahasiakan) ke permukaan roti dengan presisi mikroskopis. Lalu, dengan menggunakan cetakan berbentuk bintang laut yang ia rancang sendiri dan pesan khusus dari pengrajin logam di pelosok Jawa Tengah, ia mulai memotong lapisan-lapisan sandwichnya.
+
+Lima 'lengan' roti mulai terbentuk. Ini bukan sekadar sandwich berbentuk bintang; ini adalah replika *Asterias rubens*, lengkap dengan lekukan inter-radial yang akurat dan tekstur permukaan roti yang sengaja dibuat sedikit kasar untuk meniru *ossicles* dermal. Ini adalah puncak dari bertahun-tahun riset, percobaan, dan banyak sekali sandwich gagal yang berakhir sebagai makanan burung camar yang tampak semakin kritis dari waktu ke waktu.
+
+## Kedatangan Tamu Tak Diundang (atau Mungkin Diundang Secara Psikis?)
+
+Tepat ketika Purnomo hendak menempatkan irisan zaitun hitam terakhir sebagai representasi *madreporite*, sebuah gerakan di sudut matanya memecah konsentrasinya. Sesuatu berwarna oranye kecokelatan, basah, dan jelas-jelas bukan bagian dari rencana pikniknya, sedang merayap perlahan dari garis air menuju taplaknya.
+
+Itu adalah bintang laut. Tapi bukan sembarang bintang laut. Yang ini tampak... lebih besar dari rata-rata. Lebih lembek. Dan, meskipun sulit untuk mengatakannya secara pasti tentang makhluk tanpa ekspresi wajah yang jelas, ia tampak memiliki tujuan. Tujuannya, tampaknya, adalah mahakarya sandwich Purnomo.
+
+"Tidak, tidak, tidak!" bisik Purnomo, lebih pada dirinya sendiri daripada pada makhluk laut itu. Tangannya, yang beberapa saat lalu begitu mantap, kini gemetar. Sendok plastik yang dipegangnya terasa seperti senjata yang menyedihkan melawan invasi echinodermata ini.
+
+Bintang laut itu, yang kita sebut saja Reginald (karena semua bintang laut yang tampak memiliki misi pribadi pantas mendapatkan nama yang sedikit formal), terus maju. Narator harus mengakui di sini bahwa motivasi Reginald sepenuhnya bersifat spekulatif. Apakah ia benar-benar tertarik oleh aroma kompleks sandwich Purnomo? Apakah ia merasakan getaran obsesif Purnomo melalui pasir? Ataukah ia hanya seekor bintang laut biasa yang kebetulan tersesat dan mengira taplak biru itu adalah genangan air yang anehnya kering dan berbau roti? Siapa yang tahu? Yang jelas, Reginald bergerak dengan kecepatan yang, bagi standar bintang laut, bisa dibilang 'ngebut'. Mungkin setara dengan kecepatan kakek-kakek yang mengejar bus terakhir di malam hari.
+
+"Pergi! Hus! Hus!" Purnomo mencoba mengibaskan sendok plastiknya ke arah Reginald. Ini memiliki efek yang sama seperti mencoba mengusir tank dengan bulu ayam. Reginald berhenti sejenak, mungkin untuk mempertimbangkan implikasi filosofis dari sendok plastik dalam skema besar eksistensi intertidal, atau mungkin hanya karena ia perlu 'mengambil napas' (jika bintang laut melakukan hal semacam itu).
+
+Narator, yang cenderung melebih-lebihkan kecerdasan hewan demi efek dramatis, ingin sekali menggambarkan Reginald sebagai seorang gourmand bawah laut yang bosan dengan diet kerang dan detritus. Bayangkan dia, malam sebelumnya, mengeluh pada teman kepiting pertapanya, "Aku muak, Barnaby! (Maaf, maksudku Bernard!) Setiap hari sama saja! Aku mendambakan... tekstur! Aku mendambakan... gandum utuh! Aku mendambakan sesuatu yang tidak terasa seperti lumpur!" Tapi, kemungkinan besar, Reginald hanya berpikir, "Ooh, sesuatu yang tidak bergerak dan mungkin bisa dimakan."
+
+## Intervensi Birokrasi Pantai
+
+Konfrontasi antara Purnomo dan Reginald mungkin akan mencapai klimaks yang aneh (mungkin melibatkan Purnomo mencoba bernegosiasi dengan bintang laut menggunakan bahasa isyarat yang rumit, atau Reginald secara tidak sengaja mengaktifkan fitur 'panggang otomatis' pada salah satu gadget Purnomo), kalau saja tidak ada intervensi dari kekuatan yang lebih mengerikan daripada kelaparan bintang laut: birokrasi.
+
+Dari arah bukit pasir, muncul sesosok pria berseragam khaki yang warnanya tampak bersaing dengan pasir untuk memperebutkan gelar 'paling membosankan'. Di topinya tersemat lencana berkilauan bertuliskan "PPKP - Petugas Penertiban Keindahan Pantai". Dia membawa clipboard, meteran gulung, dan ekspresi wajah seseorang yang baru saja menemukan pelanggaran serius terhadap peraturan yang bahkan tidak dia ketahui ada sampai lima menit yang lalu. Ini adalah Pak Brodjo.
+
+"Selamat siang!" sapa Pak Brodjo dengan nada yang menyiratkan bahwa siang itu sama sekali tidak selamat. Matanya tidak tertuju pada Purnomo atau Reginald, melainkan pada taplak piknik. "Saya lihat Anda sedang berpiknik."
+
+"Ya, Pak," jawab Purnomo, sedikit lega karena perhatiannya teralih dari invasi bintang laut, namun juga merasakan firasat buruk yang baru.
+
+"Taplak Anda," kata Pak Brodjo, mendekat dan berjongkok untuk memeriksa motif jangkar kecil itu. "Apakah Anda sadar bahwa berdasarkan Peraturan Daerah Kabupaten Pesisir Entah Mana Nomor 78/IX/2023 tentang Standarisasi Estetika Piknik Pantai, Pasal 14 Ayat 3b, sub-bagian vii, penggunaan motif nautika pada taplak piknik hanya diperbolehkan pada hari Selasa dan Jumat?"
+
+Purnomo mengerjap. "Tapi... hari ini Rabu, Pak."
+
+"Tepat sekali!" seru Pak Brodjo, seolah Purnomo baru saja memecahkan teka-teki kuno. "Ini pelanggaran! Motif yang diperbolehkan untuk hari Rabu adalah pola geometris non-representasional atau warna solid dalam spektrum pastel." Dia mengeluarkan meteran. "Dan sudut potongan mentimun Anda ini..." Dia mengukur salah satu irisan di atas sandwich Purnomo (yang masih utuh, karena Reginald tampaknya ikut terintimidasi oleh aura birokrasi Pak Brodjo). "Tiga milimeter? Standar minimal adalah 3.5 milimeter untuk tomat beefsteak, Pak. Ini bisa mengganggu keseimbangan visual keseluruhan komposisi bekal."
+
+Percakapan ini, yang semakin lama semakin absurd, menjadi pengalih perhatian yang sempurna. Purnomo, yang biasanya sangat waspada terhadap lingkungan sekitar mahakaryanya, kini sepenuhnya tersedot ke dalam debat tentang implikasi filosofis ketebalan irisan tomat versus regulasi pola taplak. Dia bahkan tidak menyadari bahwa Reginald, mungkin bosan dengan perdebatan manusia yang aneh, mulai bergerak lagi.
+
+## Insiden Garam Merah Muda
+
+Reginald, dalam pergerakannya yang lambat namun pasti (atau mungkin cepat dan licin, narator masih belum yakin tentang kecepatan sebenarnya makhluk ini), tidak menuju ke sandwich. Mungkin dia menyadari bahwa sandwich itu dijaga oleh medan kekuatan birokrasi yang tak terlihat. Sebaliknya, salah satu lengannya (yang kebetulan paling dekat dengan tepi taplak) menyenggol botol kecil berisi "Garam Kristal Himalaya Merah Muda Berkilau Spesial Warisan Leluhur Nenek Buyut Ke-17".
+
+Botol itu terguling. Tutupnya, yang tidak dipasang dengan benar oleh Purnomo dalam *zen* kulinernya, terlepas. Kristal-kristal merah muda berkilauan tumpah ke atas pasir, beberapa mengenai kaki Pak Brodjo, beberapa mengenai cangkang kepiting kecil yang kebetulan lewat, dan cukup banyak yang mendarat di dekat (dan mungkin sedikit mengenai) Reginald sendiri.
+
+Apa yang terjadi selanjutnya sulit dijelaskan secara rasional, bahkan oleh standar narator yang sudah meragukan ini. Pak Brodjo tiba-tiba berhenti bicara tentang regulasi taplak dan mulai bersenandung lagu dangdut lawas sambil mengetuk-ngetukkan meterannya ke pasir seolah itu adalah instrumen perkusi. Kepiting kecil yang terkena garam mulai melakukan gerakan yang mirip tarian cha-cha, atau mungkin hanya kejang otot yang sangat ritmis. Seekor kerang di dekatnya tiba-tiba terbuka sedikit dan mengeluarkan suara mendesis bernada tinggi yang samar-samar terdengar seperti aria opera yang dinyanyikan oleh teko teh.
+
+Dan Reginald? Bintang laut itu berhenti total. Dia tampak... bergetar? Berdenyut? Mengeluarkan aura merah muda samar? Narator tidak yakin. Mungkin garam itu hanya membuatnya merasa sedikit geli. Atau mungkin, seperti yang disiratkan brosur misterius itu, garam tersebut memang memiliki "efek tak terduga pada organisme bersel sederhana". Mungkin Reginald sedang mengalami pencerahan kosmik singkat, memahami misteri alam semesta, atau hanya merasakan sensasi rasa asin yang sangat kuat untuk pertama kalinya.
+
+Purnomo, akhirnya terlepas dari debat birokrasi oleh kekacauan sensorik di sekitarnya, menatap pemandangan itu dengan mulut ternganga. Pak Brodjo bergoyang pelan mengikuti irama internalnya, kepiting menari, kerang 'bernyanyi', dan Reginald tampak membeku dalam kontemplasi (atau kelumpuhan sementara). Mahakarya sandwich bintang lautnya, ironisnya, adalah satu-satunya hal yang tampak normal di tengah kegilaan itu, duduk dengan tenang dan sempurna di atas taplak bermotif jangkar ilegal.
+
+## Akibat dan Kesimpulan yang Meragukan
+
+Kekacauan akibat garam merah muda itu, anehnya, menyelesaikan masalah Purnomo. Pak Brodjo, terlalu sibuk dengan pengalaman musikal barunya (atau mungkin efek neurologis sementara dari garam), benar-benar lupa tentang pelanggaran taplak dan ketebalan tomat. Dia hanya bergumam sesuatu tentang "perlu merevisi formulir laporan insiden anomali pantai" dan berjalan terhuyung-huyung kembali ke posnya, meninggalkan Purnomo sendirian dengan pikniknya yang kini terasa sangat salah tempat.
+
+Purnomo menatap sandwich bintang lautnya. Kesempurnaannya kini terasa hampa. Seluruh proses, seluruh obsesi, tampak konyol di hadapan kepiting menari dan petugas pantai yang bersenandung. Dia kehilangan selera makannya.
+
+Reginald, setelah beberapa saat membeku (atau bermeditasi?), perlahan mulai bergerak lagi. Kali ini, menjauh dari taplak, kembali ke laut. Apakah dia tercerahkan? Kecewa? Atau hanya memutuskan bahwa dunia darat terlalu aneh dan berisik? Narator tidak bisa mengatakannya. Yang jelas, saat Reginald menghilang ditelan ombak yang masih mengeluh, Purnomo melihat sesuatu di pasir tempat bintang laut itu tadi berada. Goresan-goresan kecil, hampir tak terlihat. Jika disipitkan dan dibayangkan dengan sangat keras, goresan itu bisa dibaca sebagai: "R O T I N Y A K U R A N G G A R I N G."
+
+Purnomo menggelengkan kepalanya. Pasti hanya imajinasinya. Atau mungkin efek sisa dari garam aneh itu yang terbawa angin. Dia mulai membereskan pikniknya dengan lesu. Sandwich mahakaryanya dibungkus kembali dengan hati-hati, bukan untuk dimakan, tapi mungkin untuk diawetkan sebagai monumen kegagalan absurd hari itu.
+
+Saat Purnomo berjalan meninggalkan Pantai Pasir Berbisik, dia tidak menyadari bahwa di bawah permukaan air, Reginald mungkin sedang menceritakan pengalamannya pada Bernard si kepiting pertapa, "Kau tahu, Bernard, dunia darat itu terlalu... *crunchy*. Dan asin sekali. Aku lebih suka lumpur." Atau mungkin dia hanya sedang mencerna sebutir pasir yang tidak sengaja tertelan. Narator, sejujurnya, sudah menyerah mencoba memahami logika bintang laut. Kadang-kadang, sebuah sandwich hanyalah sebuah sandwich, dan sebuah bintang laut hanyalah sebuah bintang laut. Kecuali jika ada garam merah muda berkilauan yang terlibat. Maka, segalanya menjadi mungkin.
+
+---
+**Illustration:** "An absurd beach scene: a middle-aged man (Purnomo) in slightly-too-formal picnic attire stares in horror. In front of him on a checkered picnic blanket sits a meticulously crafted starfish-shaped sandwich. A large, orange starfish (Reginald) is nearby, seemingly frozen mid-crawl. Around them, chaos reigns: another man in a khaki park ranger uniform (Pak Brodjo) is swaying slightly, humming with eyes closed, holding a tape measure like a microphone. A small crab nearby is doing a bizarre dance that looks like the cha-cha. A clam shell is slightly open, emitting a faint musical note symbol. A spilled bottle of shimmering pink salt lies on the sand nearby. The overall style should be whimsical, slightly surreal, and comedic, capturing the Douglas Adams-esque humor."

@@ -1,0 +1,84 @@
+# Pertarungan Sengit di Atas Kapuk Randu
+
+Di Kota Melambai, di mana awan seringkali berbentuk seperti perabotan rumah tangga dan angin semilir membawa aroma roti bakar gosong samar-samar, dua kementerian terlibat dalam perseteruan yang lebih empuk namun tak kalah sengit dari perang dunia antar semut rangrang. Ini adalah kisah epik tentang Kementerian Urusan Pegas & Keempukan (Kemenpeka) versus Kementerian Pola Tidur Nasional (Kemenpotina), sebuah konflik yang berpusat pada supremasi—bukan teritorial atau ideologi—tetapi pada benda paling fundamental bagi peradaban: kasur.
+
+## Babak Satu: Insiden Selimut Elektrik Berdengung
+
+Semua dimulai, atau mungkin memuncak, pada suatu Selasa pagi yang lembap, ketika Agen Lapangan Kelas Tiga Setengah, Dinding Lapis Baja, mendapati dirinya bergelantungan di lis jendela lantai tujuh belas Gedung Kemenpotina. Misi Dinding sederhana saja—setidaknya di atas kertas memo berwarna lavender pucat yang diterimanya dari atasannya di Kemenpeka: menukar diam-diam selimut elektrik standar Kemenpotina dengan prototipe terbaru Kemenpeka, "Selimut Peluk Hangat 3000" yang diklaim bisa menyesuaikan suhu berdasarkan kadar kekesalan pengguna.
+
+Masalahnya, selimut elektrik Kemenpotina ternyata memiliki sistem keamanan anti-pencurian yang melibatkan dengungan bernada tinggi yang spesifik, mampu menarik perhatian kawanan burung camar pemakan kerupuk udang dari radius lima kilometer. Dan kini, Dinding dikepung oleh sekitar dua ratus ekor camar yang menatapnya penuh harap, seolah ia adalah sebongkah kerupuk raksasa yang lezat.
+
+"Ini pasti ulah Ibu Laksmi," gumam Dinding, sambil berusaha mengabaikan paruh-paruh yang mulai ingin tahu menjawil tali pengamannya yang terbuat dari serat nanas sintetis. Ibu Laksmi Ngimpiindah, Menteri Pola Tidur Nasional, adalah rival abadi Tuan Bramantyo Kasurwangi, Menteri Urusan Pegas & Keempukan. Persaingan mereka sudah melegenda di kalangan pegawai negeri sipil Kota Melambai, seringkali menjadi bahan taruhan di kantin saat jam makan siang (Taruhan favorit: siapa yang akan lebih dulu berhasil membuat lawannya tertidur pulas dalam rapat kabinet).
+
+Tuan Bramantyo terobsesi dengan 'koefisien pantulan' kasur. Baginya, kehidupan adalah tentang menemukan keseimbangan sempurna antara daya topang dan kelembutan—sebuah filosofi yang ia terapkan tidak hanya pada desain kasur busa memori, tetapi juga pada kebijakan fiskal dan strategi diplomatik antar departemen. Ia percaya bahwa kasur yang baik adalah fondasi masyarakat yang produktif dan bahagia. Ia bahkan pernah mengusulkan Hari Libur Nasional "Lompat Kasur Serentak" untuk meningkatkan moral bangsa, sebuah usulan yang ditolak mentah-mentah oleh Kemenpotina dengan alasan "potensi dislokasi sendi panggul massal".
+
+Sementara itu, Ibu Laksmi adalah penganut fanatik Teori Sinkronisitas Mimpi. Ia yakin bahwa jika seluruh penduduk Kota Melambai bisa diatur untuk memasuki fase REM secara bersamaan, sambil memimpikan hal-hal yang konstruktif seperti diagram alir birokrasi yang efisien atau resep soto ayam yang inovatif, maka kota itu akan mencapai tingkat pencerahan kolektif yang belum pernah terjadi sebelumnya. Obsesinya adalah pada pola—pola tidur, pola sarung bantal, bahkan pola susunan biskuit di piring saat rapat. Kasur, baginya, hanyalah medium untuk mencapai keselarasan alam mimpi.
+
+Dan Dinding Lapis Baja? Ia hanyalah pion dalam permainan catur berkecepatan siput ini. Tugasnya seringkali absurd, mulai dari mengukur tingkat kelembapan bantal guling di rumah dinas pejabat Kemenpotina hingga menyusup ke laboratorium riset Kemenpeka untuk mencuri sampel terbaru "kapuk randu kuantum" (yang kabarnya bisa membuat penggunanya bermimpi dalam format 4K).
+
+Kali ini, dengungan selimut elektrik itu semakin keras, menarik perhatian petugas keamanan Kemenpotina yang sedang patroli dengan sepeda roda tiga bertenaga endorfin. Dinding menghela napas. Ini akan jadi pagi yang panjang. Dan sepertinya, bonus akhir tahunnya yang berbentuk voucher pijat refleksi semakin menjauh.
+
+## Babak Dua: Diplomasi Bantal dan Perang Dingin di Ruang Rapat
+
+Konflik Kemenpeka dan Kemenpotina jarang sekali terbuka. Mereka lebih suka menggunakan taktik halus, sindiran terselubung, dan sabotase skala kecil yang membingungkan. Misalnya, Kemenpeka pernah merilis kasur dengan pegas yang dirancang khusus untuk mengeluarkan suara "kriyet" samar setiap kali pengguna bermimpi tentang Ibu Laksmi. Sebaliknya, Kemenpotina membalas dengan meluncurkan program "Analisis Mimpi Wajib" bagi seluruh pegawai Kemenpeka, dengan formulir sepanjang dua belas halaman yang harus diisi setiap pagi sebelum absen sidik jari.
+
+Rapat koordinasi antar kementerian adalah medan pertempuran utama. Tuan Bramantyo akan membawa bantal sampel dengan tingkat keempukan berbeda-beda, memaksa semua peserta rapat untuk mencobanya dan memberikan skor pada skala 1-10 (skala yang, tentu saja, ia rancang sendiri). "Bagaimana mungkin kita membahas anggaran infrastruktur tidur nasional jika kita sendiri tidak nyaman duduk?" argumennya, sambil menepuk-nepuk bantal berisi bulu angsa Siberia pilihan (yang diperoleh melalui barter diplomatik yang rumit melibatkan pasokan sprei katun Mesir kualitas ekspor).
+
+Ibu Laksmi, di sisi lain, akan bersikeras memulai setiap rapat dengan sesi meditasi terpandu selama lima belas menit, diiringi musik gamelan digital yang frekuensinya diklaim dapat menyelaraskan gelombang otak alfa. Ia juga sering mempresentasikan data statistik rumit tentang korelasi antara pola jahitan piyama dengan tingkat produktivitas kerja, lengkap dengan grafik pai tiga dimensi yang berputar-putar hingga membuat sebagian peserta mual.
+
+Salah satu momen paling menegangkan terjadi saat pembahasan "Standar Nasional Ukuran Guling Ideal". Kemenpeka, yang dipimpin oleh Tuan Bramantyo, mengusulkan standar berdasarkan rasio emas dan tinggi rata-rata penduduk Kota Melambai, menghasilkan prototipe guling sepanjang 1,73 meter dengan diameter 31,4 cm. Kemenpotina, di bawah arahan Ibu Laksmi, menolak keras, menyatakan bahwa ukuran guling harus ditentukan oleh "kebutuhan psikologis bawah sadar akan pelukan maternal pengganti," yang berdasarkan riset mereka (melibatkan hipnosis massal pada sukarelawan mahasiswa jurusan filsafat), menghasilkan ukuran ideal yang jauh lebih pendek dan gemuk, menyerupai seekor anjing laut ukuran sedang.
+
+Perdebatan berlangsung selama tiga minggu, melibatkan presentasi PowerPoint yang menampilkan rumus-rumus fisika kompleks (dari Kemenpeka) dan interpretasi simbolisme mimpi Freudian (dari Kemenpotina). Akhirnya, tidak ada kesepakatan yang tercapai. Kota Melambai hingga kini tidak memiliki standar ukuran guling nasional, menyebabkan kebingungan massal di toko-toko perlengkapan tidur dan pasar gelap sarung guling impor ilegal. Insiden ini dikenal sebagai "Perang Guling Dingin".
+
+Dinding Lapis Baja seringkali ditugaskan sebagai notulen dalam rapat-rapat ini. Tugas yang menyiksa, karena ia harus mencatat setiap argumen absurd dengan wajah datar, sambil menahan keinginan untuk berteriak atau melempar proyektor ke luar jendela. Ia mulai mengembangkan teori pribadi bahwa persaingan ini sebenarnya adalah bentuk olahraga ekstrem bagi para menteri yang bosan.
+
+## Babak Tiga: Kapuk Randu Kuantum dan Konspirasi Sprei Paisley
+
+Ketegangan mencapai titik didih baru ketika Kemenpeka mengumumkan penemuan revolusioner: "Kapuk Randu Kuantum". Menurut rilis pers mereka (dicetak di atas kertas daur ulang beraroma lavender, sebuah sindiran jelas terhadap memo Kemenpeka), kapuk jenis baru ini tidak hanya hipoalergenik dan ramah lingkungan, tetapi juga memiliki kemampuan unik untuk "memanifestasikan objek-objek kecil dari alam mimpi ke dunia nyata."
+
+Contoh yang diberikan dalam rilis pers termasuk seorang subjek uji coba yang bermimpi makan kue lapis legit dan terbangun menemukan sepotong kecil kue lapis di atas bantalnya. Contoh lain menyebutkan subjek yang bermimpi dikejar dinosaurus dan bangun dengan sehelai daun pakis prasejarah di piyamanya. Tuan Bramantyo mengklaim ini adalah lompatan kuantum (pun intended) dalam teknologi tidur.
+
+Ibu Laksmi dan Kemenpotina, tentu saja, bereaksi dengan skeptisisme yang dibalut kepanikan. Jika Kemenpeka bisa mengontrol manifestasi mimpi, itu akan menghancurkan seluruh fondasi teori Sinkronisitas Mimpi Kemenpotina. Ibu Laksmi segera membentuk gugus tugas rahasia, "Operasi Selimut Basah," yang bertujuan untuk membuktikan bahwa Kapuk Randu Kuantum hanyalah tipuan marketing murahan atau, lebih buruk lagi, teknologi berbahaya yang bisa menyebabkan invasi massal objek-objek mimpi tak terkendali (bayangkan ribuan jam weker yang bisa berlari atau awan hujan permen kapas asam).
+
+Dinding Lapis Baja, dalam kapasitasnya sebagai agen ganda tak resmi (ia menerima 'uang lembur' dari kedua kementerian, dibayar dalam bentuk voucher makan siang dan kupon diskon toko sprei), ditugaskan oleh Ibu Laksmi untuk menyusup ke lab Kemenpeka dan mencuri sampel Kapuk Randu Kuantum. Misinya kali ini lebih sulit dari insiden selimut elektrik. Lab Kemenpeka dijaga oleh sistem keamanan canggih yang melibatkan sensor gerak berbasis dengkuran dan robot pembersih vakum yang diprogram untuk menyerang penyusup dengan semburan debu halus.
+
+Setelah melalui serangkaian manuver akrobatik yang melibatkan penghindaran sinar laser yang disamarkan sebagai benang jahit dan penyamaran sebagai manekin pajangan kasur, Dinding berhasil mencapai ruang penyimpanan Kapuk Randu Kuantum. Ia menemukan tumpukan bantal berisi serat kapas putih keperakan yang tampak biasa saja, namun mengeluarkan getaran halus dan aroma seperti ozon setelah hujan bercampur vanili.
+
+Saat itulah ia melihatnya—sebuah detail kecil yang terlewatkan oleh semua orang. Di sudut salah satu karung kapuk, ada label kecil bertuliskan: "Diproduksi oleh Divisi Efek Khusus, bekerja sama dengan Pabrik Tekstil 'Halusinasi Indah'". Dinding mengerutkan kening. Divisi Efek Khusus? Bukankah itu departemen yang sama yang bertanggung jawab atas ilusi optik di Pameran Sains Tahunan Kota Melambai tahun lalu, yang menyebabkan separuh pengunjung percaya bahwa mereka bisa terbang jika mengepakkan tangan cukup keras?
+
+Dan Pabrik Tekstil 'Halusinasi Indah'? Dinding samar-samar ingat pernah membaca artikel investigasi di koran lokal tentang pabrik itu yang dituduh menggunakan pewarna kain psikoaktif ringan dalam produksi sprei bermotif paisley mereka. Motif paisley adalah motif favorit Ibu Laksmi.
+
+Sebuah kecurigaan mengerikan mulai terbentuk di benak Dinding. Mungkinkah Kapuk Randu Kuantum... hanyalah pengalih perhatian? Mungkinkah perang kasur ini menyembunyikan konspirasi yang lebih besar, melibatkan sprei bermotif dan efek plasebo?
+
+Ia mengambil sampel kapuk itu, tetapi juga diam-diam menyobek secuil kain dari sprei bermotif paisley yang menutupi meja laboratorium. Ia punya firasat buruk, firasat yang terasa seperti kasur pegas tua yang salah satu pernya menusuk punggung.
+
+## Babak Empat: Pameran Kasur Nasional yang Menggemparkan
+
+Puncak perseteruan Kemenpeka dan Kemenpotina adalah Pameran Kasur Nasional tahunan, sebuah acara megah yang diadakan di Stadion Istora Melambai (yang atapnya bisa dibuka-tutup tergantung tingkat kelembapan udara). Tahun ini, pameran dijanjikan akan menjadi yang paling spektakuler, dengan kedua kementerian bersaing untuk memamerkan inovasi terbaru mereka.
+
+Kemenpeka membangun paviliun raksasa berbentuk kasur pegas setinggi lima lantai, lengkap dengan trampolin interaktif di "zona pantulan" dan terowongan busa memori di "area kontur tubuh". Bintang utama mereka adalah "Kasur Gravitasi Nol" yang melayang beberapa sentimeter di atas lantai menggunakan teknologi anti-gravitasi yang dipinjam (atau mungkin 'dipinjam secara permanen') dari Kementerian Riset Penerbangan Angkasa Luar (yang tidak pernah benar-benar meluncurkan apa pun ke angkasa luar, tetapi memiliki anggaran yang mengesankan). Tuan Bramantyo sendiri berencana melakukan demonstrasi tidur siang melayang di kasur tersebut.
+
+Kemenpotina, tak mau kalah, mendirikan paviliun berbentuk otak manusia raksasa, dengan zona-zona yang didedikasikan untuk setiap tahap tidur (NREM 1, NREM 2, NREM 3, dan REM). Pengunjung bisa berjalan melalui lobus frontal (zona mimpi jernih), hippocampus (zona memori tidur), dan batang otak (zona dengkuran harmonis). Puncak pameran mereka adalah "Mesin Sinkronisasi Mimpi Kolektif", sebuah perangkat besar yang menyerupai topi pengering rambut salon era 70-an, yang diklaim Ibu Laksmi dapat menyelaraskan mimpi semua orang di dalam stadion untuk memimpikan perdamaian dunia dan diskon pajak properti. Tentu saja, semua tempat tidur di paviliun Kemenpotina dilapisi sprei bermotif paisley dari Pabrik Tekstil 'Halusinasi Indah'.
+
+Dinding Lapis Baja berada di tengah-tengah kekacauan ini, mencoba menjalankan misi terakhirnya: mengungkap kebenaran di balik Kapuk Randu Kuantum dan sprei paisley. Ia telah mengirim sampel kapuk dan kain sprei ke laboratorium independen (milik sepupunya yang bekerja di pabrik tahu), dan hasilnya mengejutkan. Kapuk Randu Kuantum ternyata hanyalah kapuk biasa yang dicampur dengan serbuk fosfor halus dan sedikit ekstrak bunga melati untuk efek 'getaran misterius'. Sedangkan kain sprei paisley... mengandung dosis sangat rendah dari senyawa kimia yang dikenal menyebabkan halusinasi visual ringan dan perasaan euforia sementara, terutama jika terpapar dalam waktu lama di lingkungan yang remang-remang dan penuh sugesti (seperti paviliun berbentuk otak).
+
+Jadi, Tuan Bramantyo menipu publik dengan kapuk ajaib palsu, sementara Ibu Laksmi secara halus 'membius' pengunjung dengan spreinya untuk membuat mereka percaya pada kekuatan Sinkronisasi Mimpi. Ini bukan lagi persaingan antar kementerian; ini adalah perlombaan senjata plasebo!
+
+Dinding harus bertindak cepat. Ia melihat Tuan Bramantyo sedang bersiap untuk demonstrasi tidur siang melayang di Kasur Gravitasi Nol. Di sisi lain stadion, Ibu Laksmi sedang mengarahkan para teknisi untuk menyalakan Mesin Sinkronisasi Mimpi Kolektif.
+
+Menggunakan keahlian menyelinapnya (diasah oleh bertahun-tahun menghindari rapat evaluasi kinerja), Dinding berhasil mencapai panel kontrol Kasur Gravitasi Nol. Dengan sedikit modifikasi (melibatkan penjepit kertas dan permen karet bekas), ia mengubah pengaturan anti-gravitasi dari 'melayang lembut' menjadi 'terpental tak terkendali'.
+
+Kemudian, ia berlari ke paviliun Kemenpotina, tepat saat Ibu Laksmi menekan tombol 'AKTIFKAN SINKRONISASI'. Dinding melemparkan segenggam Kapuk Randu Kuantum (yang masih mengandung serbuk fosfor) ke dalam ventilasi Mesin Sinkronisasi Mimpi.
+
+Hasilnya adalah kekacauan yang spektakuler.
+
+Tuan Bramantyo, yang baru saja memejamkan mata di Kasur Gravitasi Nol, tiba-tiba terpental ke udara seperti bola pingpong raksasa, memantul-mantul di langit-langit stadion sambil meneriakkan slogan-slogan tentang koefisien pantulan.
+
+Sementara itu, Mesin Sinkronisasi Mimpi, yang kini terkontaminasi serbuk fosfor dan senyawa paisley, mulai mengeluarkan asap berwarna pelangi dan suara aneh seperti kombinasi paduan suara paus bungkuk dan mesin faksimili rusak. Semua orang di dalam paviliun Kemenpotina (dan sebagian di luar) mulai mengalami halusinasi kolektif yang aneh. Beberapa melihat bantal beterbangan seperti kupu-kupu, yang lain merasa lantai berubah menjadi puding karamel raksasa, dan sekelompok pegawai negeri senior tiba-tiba mulai menari poco-poco dalam gerakan lambat.
+
+Di tengah kekacauan itu, Dinding Lapis Baja menyelinap keluar, meninggalkan kedua menteri terjebak dalam kekonyolan ciptaan mereka sendiri. Ia berjalan menuju pintu keluar stadion, melepaskan lencana Kemenpeka dan Kemenpotina-nya, dan melemparkannya ke tempat sampah terdekat (yang kebetulan berbentuk seperti guling raksasa).
+
+Mungkin sudah saatnya mencari pekerjaan baru, pikirnya. Mungkin di Kementerian Urusan Roti Tawar Gosong, atau Departemen Penomoran Awan. Apa pun itu, pasti tidak akan melibatkan kasur lagi. Setidaknya, untuk sementara waktu. Kota Melambai, dengan segala keanehannya, terus berputar. Dan entah bagaimana, di tengah persaingan kasur dan mimpi paisley, kehidupan terus berjalan, sedikit lebih empuk, sedikit lebih aneh dari biasanya.
+
+---
+**Illustration:** "A chaotic scene inside a giant brain-shaped pavilion at a national mattress exhibition. Rainbow-colored smoke billows from a large, retro salon hair dryer-like machine ('Dream Synchronizer'). People in the foreground look dazed, some dancing slowly, others pointing at imaginary flying pillows. In the background, visible through an opening, a man in a suit (Minister Bramantyo) bounces uncontrollably high in the air on a hovering mattress inside another pavilion shaped like a giant spring mattress. The overall style is vibrant, slightly surreal, and comedic."

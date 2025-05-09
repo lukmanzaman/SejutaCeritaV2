@@ -1,0 +1,82 @@
+# Dekrit Firaun yang Membuat Terkantuk
+
+## Prolog Istana yang Menguap
+
+Firaun Pepi Pepi Pepi (nama yang dipilih oleh komite penamaan kerajaan yang saat itu sedang sangat lelah, sehingga orisinalitas sedikit terkorbankan demi efisiensi pengulangan) berdiri di balkon emasnya, menatap hamparan pasir yang berkilauan malas di bawah terik matahari pagi. Hari ini adalah hari besar. Hari di mana Dekrit Agung Pengoptimalan Pembungkusan Jenazah akan diumumkan. Sebuah revolusi, pikirnya, dalam industri akhirat.
+
+"Wahai rakyatku!" suaranya menggelegar, dibantu oleh sistem amplifikasi akustik yang melibatkan dua puluh budak memegang cangkang kerang raksasa dengan posisi strategis. "Hari ini..." Firaun berhenti sejenak, merasakan rahangnya ingin melakukan gerakan independen yang aneh. Menguap. "...hari ini adalah fajar baru bagi... uhuk... efisiensi peristirahatan abadi!"
+
+Di bawah balkon, kerumunan pejabat istana berusaha keras terlihat antusias. Wazir Agung Hapuseneb yang Selalu Menguap menyangga dagunya dengan tangan, kelopak matanya tampak berjuang melawan gravitasi yang pagi itu terasa sepuluh kali lebih kuat dari biasanya. Di sebelahnya, Pendeta Tinggi Sekhemkhet yang Sedikit Linglung mencoba fokus pada ujung sandalnya, berharap pola anyamannya cukup menarik untuk menahan serangan kantuk mendadak yang belakangan ini mewabah seperti kutukan belalang malas. Bahkan Gahiji si Unta Kerajaan, yang biasanya terkenal karena tatapan stoiknya yang tak berkedip, terlihat sedikit menyipitkan matanya. Hanya sedikit, tapi cukup untuk menimbulkan bisik-bisik di kalangan penjaga tombak yang juga sedang bersandar lemas pada senjata mereka.
+
+"Dekrit ini," lanjut Firaun, suaranya kini sedikit serak, "akan memastikan bahwa setiap... setiap jiwa yang berpulang... akan dibungkus dengan... *yawn*... standar linen kualitas terbaik... nomor seri tiga-alfa-delta..." Ia kehilangan alur kalimatnya. Pikiran tentang nomor seri dan standar kualitas tiba-tiba terasa sangat, sangat melelahkan.
+
+Wazir Hapuseneb menguap lagi, kali ini cukup lebar hingga Sekhemkhet bisa melihat tambalan gigi emasnya yang berbentuk scarab kecil. "Ampun, Paduka," kata Wazir, suaranya teredam oleh tangannya sendiri. "Mungkin... mungkin kita bisa membahas detail teknisnya setelah sarapan kedua?"
+
+Firaun Pepi Pepi Pepi mengerjap. Sarapan kedua terdengar menarik. Ada kurma madu dan semacam roti gandum yang empuk. Sangat empuk. Seperti bantal. "Ya... ya, ide bagus, Hapuseneb," gumamnya. "Rapat ditunda. Bubar."
+
+Kerumunan bubar dengan kecepatan glasier yang sedang tidak mood. Langkah kaki mereka terseret, bahu mereka merosot. Ada epidemi aneh yang melanda Thebes – bukan penyakit, bukan kutukan dewa (setidaknya tidak ada dewa yang mengakuinya), melainkan gelombang kantuk kolektif yang membuat produktivitas kerajaan merosot drastis. Piramida dibangun dengan kecepatan siput mabuk, panen gandum sering tertunda karena pemanen tertidur di ladang, dan debat filosofis di perpustakaan agung sering berakhir dengan dengkuran massal. Dan tak seorang pun tahu kenapa. Atau, setidaknya, begitulah yang tampak di permukaan. Narator cerita ini sendiri merasa sedikit pusing dan mungkin butuh kopi atau tidur siang singkat. Tunggu, tadi kita bicara apa? Oh ya, Mesir kuno.
+
+## Papirus Pembawa Petaka (dan Kantuk)
+
+Sumber masalah, meskipun belum disadari sepenuhnya oleh para korban kantuknya, sedang beristirahat dengan tenang di atas meja kerja Juru Tulis Kerajaan Menkaure si Teliti (dan Narkoleptik). Menkaure adalah seorang pria yang dedikasinya pada detail hanya bisa disaingi oleh kecenderungannya untuk tertidur di saat-saat paling tidak tepat. Beberapa hari sebelumnya, saat mengkatalogisasi gudang arsip yang sudah lama terlupakan (sebuah tugas yang diberikan kepadanya setelah ia tertidur saat presentasi anggaran militer Firaun), Menkaure menemukan sebuah gulungan papirus yang tampak sangat tua dan penting.
+
+Gulungan itu disegel dengan lilin bergambar kumbang scarab yang sedang membaca buku kecil, sebuah detail yang anehnya tidak tercatat dalam katalog resmi simbol kerajaan mana pun. Dengan semangat seorang arkeolog yang baru saja menemukan roti lapis ekstra di bekalnya, Menkaure membuka segel itu. Papirus itu berjudul, dalam hieroglif yang ditulis dengan sangat rapi namun membosankan: *Catatan Harian Nebkheperure si Sangat Membosankan, Tahun Pajak ke-3 Pemerintahan Amenhotep II*.
+
+Menkaure mulai membaca. "Hari ke-1 Bulan Akhet: Bangun. Menghitung persediaan lentil di gudang selatan. Jumlah: 4.782 butir. Tiga butir terguling di bawah rak. Mencatatnya dalam formulir kehilangan minor 7B/Sub-Lentil. Makan siang: roti jelai. Sore: Mengarsipkan formulir 7B/Sub-Lentil. Memeriksa ulang hitungan lentil. Masih 4.779 yang terlihat. Mungkin tiga butir tadi dimakan tikus arsip. Mengajukan formulir permintaan pengendalian hama 12C..."
+
+Saat itulah Menkaure pertama kali merasakan kelopak matanya seberat obelisk mini. Ia mencoba melanjutkan, "Hari ke-2 Bulan Akhet: Bangun. Menajamkan lima buah kalam buluh. Memeriksa ketajaman pada sepotong papirus bekas. Sangat tajam. Mengisi formulir evaluasi ketajaman kalam F-99..." Zzzzzzz. Menkaure tertidur pulas dengan pipi menempel pada catatan tentang ketajaman kalam.
+
+Ketika ia terbangun beberapa jam kemudian, dengan bekas hieroglif samar di wajahnya, ia tidak menghubungkan tidurnya dengan papirus itu. Ia hanya berpikir, "Wow, detail administrasi pajak ternyata lebih melelahkan dari yang kukira." Karena mengira papirus itu berisi kebijaksanaan tersembunyi tentang organisasi atau mungkin resep rahasia agar lentil tidak mudah terguling, ia membawanya ke istana.
+
+Dan sejak itulah wabah kantuk dimulai. Setiap kali seseorang berada di dekat papirus itu, atau bahkan di ruangan yang sama dengan seseorang yang baru saja memegangnya, rasa kantuk yang tak tertahankan akan menyerang. Papirus itu tidak memancarkan sihir jahat; ia memancarkan aura kebosanan murni yang begitu pekat hingga mampu menidurkan sphinx yang paling waspada sekalipun. Efeknya menyebar seperti serbuk sari bunga teratai yang paling membosankan di dunia.
+
+Wazir Hapuseneb, yang kantornya kebetulan bersebelahan dengan ruang arsip sementara Menkaure, adalah salah satu korban pertama. Kemudian menyebar ke staf dapur yang mengantarkan makan siang Menkaure, lalu ke penjaga yang berjaga di koridor, dan akhirnya mencapai Firaun sendiri saat Menkaure dengan bangga (dan setengah tertidur) mempresentasikan temuannya dalam rapat kabinet singkat sebelum pengumuman Dekrit Pembungkusan Jenazah. Papirus itu sendiri tidak dibacakan lagi secara luas – hanya berada di dekatnya saja sudah cukup. Benda itu adalah senjata pemusnah massal berbasis kejemuan. Dan ia tersembunyi di tempat terbuka, dianggap sebagai artefak sejarah biasa.
+
+## Upaya Melawan Gravitasi Kelopak Mata
+
+Kerajaan mulai limbung. Proyek-proyek terhenti. Upacara keagamaan menjadi ajang adu tahan menguap antara pendeta dan jemaat. Pendeta Tinggi Sekhemkhet mencoba melakukan ritual pengusiran 'roh kantuk' yang melibatkan dupa beraroma tajam, nyanyian bernada tinggi, dan tarian energik. Hasilnya? Dupa membuat mata semua orang berair dan semakin ingin tertutup, nyanyian menjadi nina bobo yang efektif, dan Sekhemkhet sendiri hampir tersandung jubahnya karena kehilangan keseimbangan akibat mengantuk saat melakukan putaran ketiga.
+
+Wazir Hapuseneb, dalam upaya putus asa untuk menjaga dirinya dan stafnya tetap terjaga, memperkenalkan 'Gong Mini Motivasi'. Sebuah gong perunggu kecil yang akan ia pukul dengan keras setiap kali ia merasa kantuk menyerang atau melihat bawahannya mulai terkulai. Efeknya lebih sering membuat orang kaget dan jengkel daripada terjaga. Suara "TENG!" yang tiba-tiba seringkali hanya diikuti oleh gerutuan dan tatapan tajam, sebelum kepala kembali terkulai pelan. Namun, Hapuseneb bersikeras, membawa gong mininya ke mana-mana seperti jimat anti-tidur. Benda itu menjadi ciri khasnya, sebuah simbol perjuangan sia-sia melawan ketidakjelasan fisiologis. (Narator mencatat: mungkin gong ini akan berguna nanti? Entahlah, pikiran ini datang begitu saja, seperti keinginan tiba-tiba untuk makan acar bawang.)
+
+Firaun Pepi Pepi Pepi mencoba memimpin dengan memberi contoh. Ia memerintahkan agar musik genderang dimainkan non-stop di seluruh istana. Ini hanya mengakibatkan semua orang sakit kepala *dan* mengantuk. Ia mencoba diet baru yang terdiri dari cabai Nil dan madu lebah gurun yang difermentasi – hasilnya adalah gangguan pencernaan massal di kalangan pejabat tinggi. Ia bahkan mencoba berdiri di atas satu kaki sambil mendiktekan perintah, berpikir bahwa ketidaknyamanan fisik akan membuatnya tetap waspada. Ia ditemukan beberapa jam kemudian tertidur pulas dalam posisi bangau yang sangat tidak anggun, masih berdiri di atas satu kaki, disangga oleh dua pengawal yang juga tertidur sambil berdiri.
+
+Sementara itu, Menkaure si Juru Tulis terus bekerja di dekat papirus terkutuk itu. Catatannya menjadi semakin aneh. Di sela-sela daftar inventaris dan transkrip dekrit, muncul gambar-gambar piramida memakai topi tidur, scarab mengendarai siput, dan hieroglif yang terlihat seperti sedang menguap. Suatu sore, dalam momen kejernihan singkat di antara dua episode tidur mendadak, Menkaure melihat seorang pelayan membawa nampan buah ara terkulai lemas setelah melewati mejanya. Lalu ia melihat seekor kucing kuil yang biasanya lincah mendadak merebahkan diri dan mendengkur keras tepat di sebelah gulungan papirus Nebkheperure. Sebuah pola mulai terbentuk di benaknya yang berkabut.
+
+"Papirus..." gumam Menkaure pada dirinya sendiri, matanya setengah terpejam. "Setiap kali... dekat... ini... semua... zzzzz..." Ia tertidur lagi sebelum bisa menyelesaikan pemikirannya atau menyusun kalimat yang koheren untuk memperingatkan siapa pun. Kebenaran ada di depan matanya, tetapi kesadarannya terlalu licin untuk digenggam.
+
+## Klimaks di Ruang Pembalseman (yang Hampir Menjadi Ruang Tidur Massal)
+
+Puncak kekacauan terjadi pada hari presentasi resmi prototipe pembungkus jenazah standar baru. Acara ini diadakan di Ruang Pembalseman Agung – pilihan lokasi yang agak muram, tapi Firaun bersikeras bahwa suasana harus sesuai dengan tema. Ruangan itu dipenuhi pejabat, pendeta, dan beberapa mumi peraga (yang ironisnya terlihat lebih hidup daripada sebagian besar hadirin).
+
+Papirus Nebkheperure si Sangat Membosankan, yang dianggap sebagai artefak inspiratif di balik gagasan efisiensi Firaun (sebuah kesalahpahaman total), ditempatkan dengan hormat di atas meja kecil di dekat altar utama. Tanpa sengaja, meja itu terlalu dekat dengan salah satu pembakar dupa besar yang mengeluarkan asap wangi mur dan kemenyan.
+
+Saat Firaun Pepi Pepi Pepi mulai pidatonya ("Saudara-saudara... sebangsa... setanah... air... Nil... hari ini... kita... eh..."), panas dari pembakar dupa mulai menghangatkan papirus itu. Dan sesuatu yang tidak terduga terjadi. Kehangatan itu tampaknya mengaktifkan atau memperkuat aura kebosanan laten dalam serat papirus. Tingkat kemonotonan di udara meningkat secara eksponensial.
+
+Orang-orang tidak hanya mengantuk; mereka mulai pingsan karena bosan. Wazir Hapuseneb yang biasanya hanya menguap, kini kepalanya terkulai ke depan dengan bunyi 'duk' pelan di atas podium kecilnya. Pendeta Tinggi Sekhemkhet terkulai di tengah-tengah pemberkatan linen baru, tangannya membeku di udara. Para penjaga tombak ambruk satu per satu seperti domino yang terbuat dari puding. Bahkan Gahiji si Unta, yang dibawa masuk sebagai simbol ketahanan (atau mungkin karena tidak ada tempat parkir unta yang teduh di luar), akhirnya menyerah. Kelopak matanya yang besar menutup perlahan, dan ia mengeluarkan dengkuran pelan yang bergetar seperti gempa bumi mini.
+
+Firaun Pepi Pepi Pepi sendiri merasakan kesadarannya memudar. Visi tentang pembungkusan jenazah yang efisien berubah menjadi mimpi aneh tentang dirinya berenang di lautan formulir pajak yang terbuat dari kasur. "Tidak... boleh... tidur..." gumamnya, mencoba melawan. "Produktivitas... dinasti..."
+
+Hanya dua makhluk yang tampaknya masih setengah sadar: Menkaure, yang terbangun sebentar karena guncangan saat penjaga di sebelahnya jatuh, dan Wazir Hapuseneb, yang tersentak bangun ketika kepalanya membentur podium. Dalam kabut antara sadar dan tidak, Menkaure menunjuk lemah ke arah papirus yang kini tampak sedikit berasap. "Itu... benda... itu..."
+
+Hapuseneb mengikuti arah telunjuk Menkaure. Matanya yang merah dan berair menyipit. Papirus. Asap. Semua orang tidur. Dalam momen inspirasi yang didorong oleh keputusasaan dan mungkin sisa-sisa efek cabai Nil dari diet Firaun, ia meraih satu-satunya benda yang ada di dekatnya: Gong Mini Motivasi kesayangannya.
+
+Dengan sisa tenaga terakhir, Wazir Hapuseneb mengayunkan gong kecil itu seperti cakram Olimpiade dan melemparkannya ke seberang ruangan. Gong itu terbang melintasi udara yang dipenuhi dengkuran, membentur tepi meja papirus dengan bunyi "KLANG!" yang memekakkan telinga, dan menjatuhkan gulungan pembawa bencana itu langsung ke dalam sebuah guci besar berisi larutan natron yang digunakan untuk proses pengawetan.
+
+Terdengar bunyi desisan pelan saat papirus itu terendam. Dan seketika, seolah-olah saklar raksasa telah dibalik, gelombang kantuk di ruangan itu menghilang.
+
+## Epilog yang Terjaga (dan Sedikit Malu)
+
+Orang-orang mulai terbangun serentak, mengerjap-ngerjap bingung. Ada keheningan canggung saat mereka menyadari posisi tidur mereka yang tidak bermartabat. Firaun Pepi Pepi Pepi mendapati dirinya sedang memeluk sebuah mumi peraga. Pendeta Tinggi Sekhemkhet menemukan separuh janggut palsunya terlepas. Para penjaga bergegas berdiri, mencoba terlihat seolah-olah mereka hanya sedang melakukan peregangan sinkronisasi.
+
+Wazir Hapuseneb menatap guci natron tempat papirus itu larut menjadi bubur hieroglif yang tidak berbahaya. "Saya... saya pikir kita telah menemukan sumber masalahnya, Paduka," katanya, suaranya masih sedikit serak.
+
+Firaun Pepi Pepi Pepi melepaskan pelukannya dari mumi peraga itu dan merapikan hiasan kepalanya. "Papirus itu?" tanyanya, menunjuk ke guci dengan skeptis. "Papirus tentang... apa tadi... lentil?"
+
+"Tampaknya begitu, Paduka," kata Menkaure, yang kini sepenuhnya terjaga dan merasa sangat malu. "Papirus itu... luar biasa membosankan. Secara harfiah."
+
+Setelah penyelidikan singkat (yang dilakukan dengan sangat efisien sekarang karena semua orang sudah bangun), Dekrit Pengoptimalan Pembungkusan Jenazah ditunda tanpa batas waktu. Papirus Nebkheperure si Sangat Membosankan secara resmi dinyatakan sebagai "Ancaman Tingkat Satu terhadap Kewaspadaan Nasional" dan sisa-sisanya (bersama dengan guci natron) disegel dalam sarkofagus kecil dan dikubur di lokasi rahasia di gurun pasir – yang lokasinya segera dilupakan karena petugas pemakaman merasa topik itu terlalu membosankan untuk diingat.
+
+Menkaure dipindahkan ke departemen yang dianggap kurang berisiko: Inventarisasi Sandal Kerajaan. Wazir Hapuseneb diberi penghargaan Medali Emas Pahlawan Anti-Kantuk (berbentuk gong mini), meskipun ia diam-diam menyimpan gong aslinya sebagai kenang-kenangan traumatis. Kehidupan di Thebes kembali normal, meskipun ada paranoia kolektif baru terhadap dokumen administrasi dan rasa hormat yang aneh pada unta yang bisa tetap terjaga lebih lama dari manusia. Dan Gahiji? Ia hanya mengedipkan mata sekali, perlahan, seolah ingin mengatakan, "Sudah kubilang." Atau mungkin ia hanya kelilipan pasir. Dengan unta, sulit untuk memastikannya. Narator sendiri merasa jauh lebih segar sekarang. Mungkin secangkir teh hibiskus akan menyenangkan.
+
+---
+**Illustration:** "An ancient Egyptian throne room scene in a humorous, slightly cartoonish style. Pharaoh Pepi Pepi Pepi is fast asleep on his golden throne, drooling slightly onto his crook and flail. Vizier Hapuseneb is mid-yawn, eyes watering, while accidentally banging a tiny bronze gong he holds. High Priestess Sekhemkhet has nodding off mid-blessing, her elaborate headdress slightly askew. Scribe Menkaure is slumped over a papyrus scroll covered in sleepy doodles (like pyramids with Zzz's coming out). In the background, royal guards are leaning on their spears, asleep standing up. A stoic camel (Gahiji) watches the scene with wide, unimpressed eyes. The overall atmosphere is one of comical, widespread lethargy under the Egyptian sun filtering through high windows."

@@ -1,0 +1,54 @@
+# Firaun dan Dengung Kegelisahan Abadi
+
+## Urusan Lebah yang Lebih Penting dari Piramida
+
+Firaun Phtephtheh III bukanlah firaun biasa. Tentu, ia memiliki semua atribut standar: hiasan kepala megah yang selalu miring sedikit ke kiri karena desain yang kurang ergonomis, sandal emas murni yang membuatnya sulit berlari mengejar kereta perang (atau lebih sering, mengejar pelayan yang membawa nampan kurma), dan tatapan mata yang seolah-olah mampu menembus dinding waktu, meskipun biasanya ia hanya mencoba mengingat di mana ia meletakkan kunci kamar mandinya. Namun, obsesi terbesar Phtephtheh III bukanlah menaklukkan Nubia atau membangun monumen yang menusuk langit. Bukan. Obsesinya adalah madu.
+
+Bukan sembarang madu, tentu saja. Ia terobsesi dengan "Madu Kesempurnaan Surgawi", nektar ilahi yang konon hanya bisa diproduksi oleh koloni lebah pribadinya yang ditempatkan di taman gantung paling eksklusif di istana – taman yang dijaga lebih ketat daripada perbendaharaan kerajaan. Koloni ini, yang dipimpin oleh Ratu Lebah yang agung (yang tidak memiliki nama, karena menamai serangga dianggap tidak efisien secara birokratis, meskipun Phtephtheh diam-diam memanggilnya 'Debby'), adalah sumber kebahagiaan sekaligus kecemasan kronis sang Firaun.
+
+Urusan perlebahan di bawah Phtephtheh III telah berkembang menjadi departemen pemerintahan yang membengkak dan penuh liku-liku. Ada Imam Besar Apikultur dan Nektar Kerajaan, posisi yang saat ini dipegang oleh seorang pria bernama Imhotep-Sedikit-Pusing. Nama belakangnya bukan gelar, melainkan diagnosis medis setelah ia mencoba menjelaskan Formulir Pajak Polen 7B-Omega kepada dewan penasihat Firaun. Ada juga Nefretiri-Yang-Bersin, Kepala Perawat Lebah Kerajaan, seorang wanita yang ironisnya sangat mencintai lebah tetapi alergi parah terhadap serbuk sari, debu papirus, dan udara pagi. Peralatan standarnya termasuk cadar pelindung lebah, sapu tangan berukuran taplak meja, dan sebotol ramuan anti-bersin yang berbau seperti kaus kaki unta basah (sebuah detail kecil yang tampaknya tidak penting, namun alam semesta punya selera humor yang aneh).
+
+## Krisis Nektar dan Kepanikan Kerajaan
+
+Suatu pagi yang cerah, ketika matahari baru saja mulai memanggang tepi gurun seperti roti pipih kosmik, bencana melanda. Bukan serangan bangsa laut. Bukan banjir Nil yang terlambat. Bukan pula wabah belalang (itu jadwalnya minggu depan). Bencana itu datang dalam bentuk sesendok madu.
+
+"Ini... ini bukan!" seru Firaun Phtephtheh III, sendok emasnya bergetar di udara. Matanya membelalak ngeri pada cairan kental berwarna kuning pucat di hadapannya. "Rasanya... biasa saja! Hampir... *komersial*!"
+
+Imhotep-Sedikit-Pusing, yang dipanggil segera, memeriksa madu tersebut dengan instrumen-instrumen aneh yang menyerupai alat bedah gigi versi perunggu. Ia mengendusnya, mencicipi setetes dengan ekspresi seorang kritikus anggur yang baru saja disuguhi cuka, lalu menggelengkan kepalanya dengan muram. "Yang Mulia benar. Tingkat kekentalan sub-optimal. Aroma bunga teratai birunya kurang terasa. Indeks kebahagiaan lebahnya... di bawah standar kerajaan!"
+
+Kepanikan menyebar lebih cepat daripada gosip di harem. Madu Kesempurnaan Surgawi telah kehilangan kesempurnaannya! Ini adalah pertanda buruk. Apakah para dewa murka? Apakah ada konspirasi di Departemen Apikultur? Apakah Debby sang Ratu Lebah sedang mogok kerja menuntut kondisi kerja yang lebih baik dan bunga-bunga impor?
+
+"Investigasi!" titah Firaun, suaranya menggema di aula besar. "Aku ingin tahu siapa atau apa yang berani merusak sarapanku! Bentuk komite! Isi formulir! Jangan ada satu kelopak bunga pun yang tidak terbalik!"
+
+## Penyelidikan Absurd dan Dekrit Aneh
+
+Imhotep-Sedikit-Pusing segera membentuk Komite Investigasi Insiden Nektar (KIIN), yang dalam hitungan jam sudah menghasilkan tumpukan papirus setinggi lutut berisi prosedur penyelidikan, diagram alir tanggung jawab, dan permintaan anggaran untuk membeli pena buluh baru (yang lama tumpul karena terlalu sering menulis kata 'kemungkinan'). Teori-teori bermunculan seperti jamur di musim hujan papirus.
+
+"Mungkin ini sabotase!" ujar salah satu anggota komite, seorang juru tulis bernama Scribblerius-Yang-Selalu-Curiga. "Saya dengar Imam Besar Buaya, Ozymandias-Gigi-Runcing, selalu iri dengan anggaran Departemen Lebah!" (Ini adalah pengalihan fokus klasik; Ozymandias sebenarnya lebih tertarik pada pengembangan pasta gigi buaya rasa ikan lele).
+
+Nefretiri-Yang-Bersin, di sisi lain, mencoba pendekatan yang lebih praktis, meskipun terhambat oleh serangan bersinnya yang dahsyat setiap kali ia mendekati sarang. "Mung-HACHUU! Mungkin... mungkin Ratu hanya perlu... HACHOOO!... suasana baru?" Ia mengusulkan untuk memindahkan sarang ke piramida terdekat ("Akustiknya bagus untuk dengungan," klaimnya) dan mencoba memberi makan lebah dengan pasta kurma yang dicampur serbuk papirus halus, berdasarkan interpretasinya yang agak kabur tentang mimpi yang melibatkan seekor kumbang scarab menari tango. Laporannya tentang perilaku lebah menjadi sangat tidak bisa diandalkan, karena setiap pengamatan sering terputus oleh badai bersin yang membuat catatannya tercoreng dan interpretasinya lebih banyak dipengaruhi oleh kadar antihistamin dalam darahnya daripada fakta.
+
+Sementara itu, Firaun Phtephtheh III, dalam kegelisahannya, mulai mengeluarkan dekrit-dekrit aneh. Musik harpa wajib dimainkan di dekat sarang lebah selama tiga jam setiap hari ("Untuk menenangkan saraf mereka," jelasnya). Semua penjaga istana diperintahkan untuk memakai kostum lebah bergaris hitam-kuning ("Agar mereka merasa diterima"). Dan yang paling merepotkan, semua warga diwajibkan menyerahkan sepersepuluh dari tanaman bunga pribadi mereka untuk 'Dana Kesejahteraan Polen Kerajaan'.
+
+Sebuah detail kecil yang luput dari perhatian semua orang dalam kekacauan itu adalah keluhan samar Firaun beberapa hari sebelumnya kepada tabib istana tentang ramuan anti-sting baru yang harus ia gunakan karena alergi ringannya terhadap sengatan (ia bersikeras itu bukan alergi, hanya "ketidaksukaan dermal yang kuat"). "Baunya aneh," gumamnya saat itu. "Seperti... kaus kaki unta basah." Tabib hanya mengangguk dan meresepkan lebih banyak tidur siang.
+
+## Konfrontasi di Sarang dan Kebenaran yang Lengket
+
+Penyelidikan KIIN, setelah melalui berbagai jalur birokrasi yang berbelit dan wawancara dengan beberapa belalang yang tampak mencurigakan, akhirnya menyimpulkan bahwa Ratu Lebah 'Debby' pasti telah diculik atau digantikan oleh penipu. Mereka menunjuk jari pada seorang peternak lebah independen dari desa tetangga, seorang pria eksentrik bernama Apis-Madu-Liar, yang terkenal karena metode beternaknya yang tidak konvensional (ia mengklaim bisa berbicara dengan lebah melalui serangkaian siulan dan gerakan tangan interpretatif).
+
+Pasukan kerajaan, dipimpin oleh Imhotep-Sedikit-Pusing (yang membawa formulir penangkapan dalam rangkap lima) dan didampingi oleh Nefretiri-Yang-Bersin (yang membawa inhaler berukuran kendi), menyerbu gubuk sederhana Apis. Terjadi konfrontasi yang kacau balau. Apis mencoba menjelaskan filosofi perlebahan damainya, Imhotep bersikeras membacakan daftar tuduhan resmi, dan Nefretiri secara tidak sengaja menyenggol salah satu sarang Apis, memicu kepanikan massal baik dari lebah maupun dari pasukan kerajaan. Di tengah dengungan marah, tumpahan madu, dan seruan "Isi Formulir Pelaporan Sengatan 3C!", kebenaran mulai terungkap, meskipun dengan cara yang paling tidak terduga.
+
+Firaun Phtephtheh III, yang tidak sabar menunggu hasil penyerbuan, memutuskan untuk mengunjungi sarang kerajaannya sendiri. Ia mendekat dengan hati-hati, mengoleskan ramuan anti-sting berbau aneh di tangannya. Saat ia mengulurkan jari untuk menyentuh bingkai sarang dengan lembut, seekor lebah (mungkin Debby, mungkin bukan, siapa yang bisa tahu?) mendarat di jarinya. Karena gugup, Firaun tersentak. Lebah itu, yang mungkin hanya ingin tahu, merasa terancam dan menyengatnya.
+
+"Aduh!" pekik Firaun, lebih karena terkejut daripada sakit. Ia secara refleks menjilat bekas sengatan itu, seperti yang biasa ia lakukan. Dan saat itulah ia merasakannya. Rasa aneh, sedikit pahit, sedikit... seperti kaus kaki unta basah. Rasa yang sama persis dengan yang samar-samar ia deteksi dalam madu 'biasa' pagi itu.
+
+## Epilog: Normalitas Absurd yang Baru
+
+Ternyata, Madu Kesempurnaan Surgawi tidak pernah berubah. Yang berubah adalah persepsi Firaun. Ramuan anti-sting baru yang ia gunakan, yang kebetulan dibuat dari ekstrak tanaman langka yang bereaksi aneh dengan nektar bunga teratai biru dan memiliki bau persis seperti ramuan anti-bersin Nefretiri (karena dibuat oleh apoteker istana yang sama malasnya dan menggunakan bahan dasar yang sama), telah meninggalkan residu mikroskopis di tangannya. Residu inilah yang sedikit mencemari madu setiap kali Firaun mencicipinya, mengubah rasanya dari 'sempurna surgawi' menjadi 'agak aneh seperti kaus kaki unta'.
+
+Krisis berakhir secepat dimulainya. Apis-Madu-Liar dibebaskan dengan permintaan maaf yang ditulis pada papirus berkualitas rendah. Imhotep-Sedikit-Pusing segera menyusun serangkaian regulasi baru tentang 'Kontaminasi Nektar oleh Produk Perawatan Pribadi Kerajaan'. Nefretiri-Yang-Bersin menemukan bahwa maskernya lebih efektif jika dilapisi madu (meskipun itu membuatnya sangat lengket).
+
+Firaun Phtephtheh III kembali menikmati madunya, meskipun sekarang ia bersikeras agar madu itu disajikan oleh pelayan yang memakai sarung tangan khusus yang terbuat dari kulit katak yang diimpor (karena alasan yang hanya ia sendiri yang tahu). Obsesinya pada lebah sedikit mereda, digantikan oleh ketertarikan baru pada pola retakan di langit-langit kamar tidurnya, yang ia yakini sebagai peta menuju Atlantis versi gurun. Kehidupan di istana kembali normal, yang dalam konteks ini, berarti kembali ke tingkat absurditas yang biasa. Dan Debby, atau lebah mana pun itu, terus berdengung di sekitar taman gantung, sama sekali tidak menyadari bahwa kepakan sayapnya yang mungil hampir memicu krisis diplomatik dan revolusi birokrasi.
+
+---
+**Illustration:** "An Egyptian Pharaoh (Phtephtheh III) in full golden regalia but also wearing a modern beekeeper's veil, looking confusedly at a golden spoon dripping honey onto his hand which is covered in a strange-smelling greenish balm. Beside him, a high priest (Imhotep-Sedikit-Pusing) frantically consults an overly complicated papyrus scroll titled 'Royal Ointment & Nectar Interaction Matrix Rev. 7'. In the background, a royal beekeeper (Nefretiri-Yang-Bersin) is mid-sneeze, scattering pollen everywhere near elaborate beehives on gilded stands. Absurdist humor style, detailed Ancient Egyptian setting with bizarre elements, vibrant colors."

@@ -1,0 +1,88 @@
+# Saga Handuk Antar Departemen
+
+Semua ini, tentu saja, berawal dari handuk. Bukan sembarang handuk, perlu dicatat, melainkan handuk mandi standar pegawai negeri sipil golongan III/b ke atas, yang spesifikasinya, selama bertahun-tahun, telah menjadi subjek perdebatan sengit, memo-memo yang ditulis dengan amarah terselubung di balik formalitas bahasa birokrasi, dan setidaknya satu insiden pelemparan map antar kepala seksi yang berakhir dengan permintaan maaf formal dan rotasi ke divisi pengarsipan surat masuk tahun 1978.
+
+Saya, Bejo Untung, Kepala Sub-Bagian Evaluasi Kepuasan Pengguna Alat Tulis Kantor di Kementerian Koordinasi Hal-Hal Yang Tampaknya Tidak Perlu Dikoordinasikan (sering disingkat Kemenko Hatidakdikoor, atau cukup "Kementerian Itu"), mendapati diri saya terjebak di tengah pusaran absurditas ini. Posisi saya yang strategis—secara harfiah, karena kantor saya terletak persis di tengah koridor yang menghubungkan dua kubu yang bertikai—membuat saya menjadi saksi (dan kadang-kadang, korban tak sengaja) dari Perang Handuk Besar ini.
+
+## Dua Raksasa Tekstil Higienis
+
+Di satu sisi, berdiri kokoh (atau setidaknya, gedungnya berdiri kokoh, para pegawainya lebih sering terlihat membungkuk karena kelelahan mengisi formulir) Kementerian Urusan Kebersihan dan Keberesan Tekstil Mandi, atau KUKKTM. Dipimpin oleh Bapak Purnomo Serat, seorang pria paruh baya dengan obsesi yang nyaris patologis terhadap integritas struktural benang katun Mesir dan alergi akut terhadap serat mikro sintetis. Baginya, handuk bukan sekadar alat pengering badan; itu adalah benteng terakhir peradaban melawan kelembaban dan simbol martabat bangsa yang harus dijaga kerapian tenunannya. KUKKTM bertanggung jawab memastikan semua handuk pemerintah bersih, terlipat dengan sudut 90 derajat sempurna, dan bebas dari—Tuhan melarang—bau apek.
+
+Di sisi lain, dengan semangat kompetisi yang membara (dan anggaran penelitian yang mencurigakan besarnya untuk hal ini), adalah Kementerian Regulasi Kelembutan dan Daya Serap Handuk Nasional, KRKDSHN. Dipimpin oleh Ibu Ling Ling Linggis, seorang wanita dengan tatapan setajam jarum pentul dan keyakinan bahwa tingkat kelembutan handuk berbanding lurus dengan Indeks Kebahagiaan Nasional. KRKDSHN menetapkan standar ketat untuk tingkat kelembutan (diukur dalam satuan 'Usapan Halus per Sentimeter Persegi' atau UH/cm²), daya serap (dalam 'Mililiter Air Terserap per Detik' atau MAT/det), dan bahkan—ini yang terbaru—indeks 'Pemicu Rasa Nyaman Pasca-Mandi' (PRNPM).
+
+Konflik antara KUKKTM dan KRKDSHN adalah legenda di kalangan pegawai negeri. Mereka bersaing dalam segala hal, mulai dari desain logo departemen (KUKKTM memilih gambar handuk terlipat rapi, KRKDSHN memilih awan kapas yang tersenyum ambigu) hingga pemilihan warna map dinas (biru langit versus biru laut, sebuah perdebatan yang pernah memicu rapat koordinasi tingkat eselon II selama tiga hari). Namun, episentrum persaingan mereka, medan pertempuran utama, adalah handuk itu sendiri.
+
+## Insiden Percikan Internasional di Pemandian Air Panas
+
+Titik didih terbaru, yang mengubah persaingan dingin menjadi perang terbuka skala penuh (setidaknya dalam konteks birokrasi, yang berarti lebih banyak rapat dan memo dengan huruf kapital), terjadi beberapa bulan lalu di acara "Relaksasi Sinergis Antar Lembaga" yang diadakan di sebuah pemandian air panas di pegunungan. Acara ini dimaksudkan untuk mencairkan ketegangan, namun ironisnya, justru air hangat itulah yang memicu segalanya.
+
+Seorang pejabat KUKKTM tingkat menengah, sebut saja namanya Pak Darno Pengering, terlihat menggunakan handuk pribadi yang, menurut saksi mata dari KRKDSHN, "terlalu mengembang" dan "memiliki daya serap yang mencurigakan tingginya," jelas melanggar Regulasi Kelembutan KRKDSHN Nomor 789-Bis-Paragraf-4-Sub-Ayat-C-Revisi-XXII tentang Batas Maksimal Kelembutan Tekstil Pengering Badan di Fasilitas Umum Milik Negara atau yang Disewa Negara untuk Kegiatan Resmi.
+
+Masalahnya menjadi rumit karena di dekat Pak Darno, sedang berendam pula Duta Besar dari Republik Otonom Kecil nan Kurang Penting, Obla-di Obla-da Utara. Sang Duta Besar, yang negaranya terkenal dengan industri handuk super kasarnya (diyakini baik untuk sirkulasi darah dan mengikis dosa-dosa kecil), rupanya merasa *tersinggung* melihat handuk Pak Darno yang begitu lembut dan menyerap air dengan efisien. Beliau menganggapnya sebagai pameran kemewahan yang tidak pantas dan sindiran halus terhadap produk nasional negaranya.
+
+Memo protes diplomatik pun melayang. KRKDSHN, merasa validasinya terbukti di tingkat internasional, segera mengeluarkan siaran pers yang mengutuk "pelanggaran standar kelembutan yang membahayakan hubungan bilateral." KUKKTM membalas dengan menyatakan bahwa handuk Pak Darno, meskipun pribadi, telah melalui proses pencucian dan pelipatan sesuai standar KUKKTM dan kebersihannya tidak diragukan. Lebih lanjut, mereka menyindir bahwa KRKDSHN seharusnya fokus pada daya serap, bukan kelembutan yang subyektif dan "memanjakan kulit secara tidak perlu."
+
+Sebuah detail kecil yang luput dari perhatian banyak orang dalam laporan investigasi internal KUKKTM adalah penyebutan bahwa Pak Darno sering merendam handuk pribadinya dengan ekstrak *Lumut Sutra Perak*, sejenis lumut langka yang hanya tumbuh di gua-gua terpencil di lereng Gunung Salak bagian barat daya. Pak Darno mengklaim lumut itu memberikan "kekuatan struktural anti-kusut" pada serat handuk. Saat itu, detail ini hanya dianggap sebagai kebiasaan eksentrik Pak Darno semata. Tak seorang pun menduga lumut kecil itu akan menjadi kunci dari segalanya.
+
+## Eskalasi Absurditas: Perang Memo dan Teknologi Pengujian Handuk
+
+Insiden Pemandian Air Panas membuka kotak Pandora berisi kegilaan birokrasi. KRKDSHN, di bawah komando Ibu Ling Ling Linggis yang berapi-api, segera membentuk Tim Gugus Tugas Percepatan Pengukuran Kelembutan Handuk (TGPPKH). Mereka menghabiskan anggaran darurat untuk membeli mesin-mesin canggih dari luar negeri yang mampu mengukur UH/cm² hingga lima angka di belakang koma dan memproyeksikan tingkat PRNPM menggunakan algoritma kompleks yang melibatkan data cuaca, tingkat stres rata-rata pegawai, dan fase bulan. Hasilnya adalah revisi ke-XXIII dari Regulasi 789-Bis, kini setebal buku telepon kota kecil, lengkap dengan diagram alir dan matriks perbandingan antar jenis benang.
+
+KUKKTM, di bawah arahan Pak Purnomo Serat yang bersikeras pada fundamentalisme kebersihan, tidak tinggal diam. Mereka membentuk Unit Reaksi Cepat Analisis Noda dan Bau Handuk (URCANBH) dan mengumumkan standar baru untuk "Kebersihan Holistik Tekstil Mandi" (KHTM). Standar ini tidak hanya mencakup ketiadaan kuman dan bau, tetapi juga "integritas visual serat," "kerapian lipatan pasca-penggunaan," dan "potensi menampung debu kosmik." Mereka mulai merekrut "Analis Tekstur Handuk Bersertifikat" yang dilatih untuk mendeteksi penyimpangan kerapatan tenun hanya dengan sentuhan ujung jari.
+
+Memo-memo beterbangan seperti konfeti di pesta birokrasi yang tak pernah berakhir. Bahasa yang digunakan semakin berbunga-bunga sekaligus menusuk. Sebuah memo dari KRKDSHN mungkin berbunyi: "Menindaklanjuti observasi empiris mengenai deviasi taktil pada spesimen handuk bernomor registrasi H-007-KTM, dengan ini kami merekomendasikan peninjauan ulang terhadap parameter kelembutan minimum guna menjamin *well-being* psikologis pengguna pasca-ablusi."
+
+KUKKTM akan membalas: "Merujuk pada nota dinas Saudara mengenai dugaan 'deviasi taktil', perlu kami tegaskan bahwa fokus utama adalah pada aspek higienitas fundamental dan kerapian struktural sesuai amanat Piagam Kebersihan Nasional, bukan pada sensasi superfisial yang berpotensi mengkompromikan durabilitas jangka panjang aset tekstil negara."
+
+Rapat-rapat menjadi semakin absurd. Saya pernah secara tidak sengaja menghadiri rapat gabungan Komite Ad-Hoc Sinergitas Spesifikasi Handuk. Selama tiga jam, mereka memperdebatkan apakah warna putih handuk standar seharusnya "Putih Tulang Gading Murni" atau "Putih Salju Himalaya Sub-Tropis." Perdebatan baru berhenti ketika waktu makan siang tiba dan semua orang setuju untuk menunda keputusan hingga rapat berikutnya, yang dijadwalkan enam bulan kemudian.
+
+## Mata-mata Handuk dan Dekrit yang Terlupakan
+
+Situasi semakin memanas hingga menyerupai parodi film spionase murahan. Ada desas-desus tentang upaya penyusupan ke laboratorium pengujian handuk masing-masing kementerian. Seorang petugas kebersihan KRKDSHN dilaporkan mencoba menyelundupkan alat pengukur UH/cm² portabel ke dalam gudang KUKKTM dengan menyembunyikannya di dalam tempat sampah. Upaya itu gagal total ketika ia tersandung kabel pel dan alatnya jatuh ke dalam ember berisi larutan disinfektan beraroma pinus.
+
+Di sisi lain, seorang analis KUKKTM diduga mencoba mencuri sampel benang handuk ultra-lembut KRKDSHN dengan berpura-pura menjadi teknisi AC. Misinya terbongkar ketika ia salah masuk ruangan dan malah mencoba 'memperbaiki' mesin fotokopi dengan obeng sambil bergumam tentang "kerapatan serat yang mencurigakan."
+
+Saya sendiri nyaris terseret lebih dalam ketika suatu sore, seorang pria berkacamata tebal dan jas sedikit kebesaran dari KRKDSHN mencegat saya di koridor. "Pak Bejo," bisiknya mendesak, matanya melirik ke kiri dan kanan. "Kami butuh bantuan Anda. Kami dengar Anda punya akses ke data penggunaan stapler di KUKKTM. Ada indikasi mereka menggunakan stapler ukuran non-standar untuk melampirkan label perawatan handuk, sebuah pelanggaran jelas terhadap..."
+
+Saya berhasil melarikan diri dengan alasan harus segera mengevaluasi tingkat kelengketan selotip di departemen saya. Kewarasan saya terasa semakin menipis seperti handuk yang terlalu sering dicuci dengan pemutih.
+
+Sementara itu, di sudut berdebu sebuah gudang arsip yang jarang terjamah di gedung Kementerian Pendayagunaan Aparatur Negara (yang secara teknis seharusnya menengahi konflik ini tapi terlalu sibuk mereformasi dirinya sendiri), tergeletak sebuah dokumen tua bersampul kusam. Judulnya: "Dekrit Menteri Pertama Urusan Dalam Negeri No. 1/MP/1952 tentang Penyeragaman Alat-Alat Kebersihan Dasar di Lingkungan Instansi Pemerintah." Dokumen ini tebal, ditulis dengan mesin tik manual, dan sebagian besar isinya tentang sapu lidi dan ember seng. Tak seorang pun pernah membacanya secara utuh selama beberapa dekade. Dokumen itu lebih sering digunakan sebagai pengganjal pintu atau alas gelas kopi oleh petugas arsip yang bosan. Di salah satu halamannya, tersembunyi di antara daftar spesifikasi sikat WC dan kain pel, terdapat sebuah footnote kecil, nomor 27b.
+
+## Klimaks di Konferensi Tingkat Tinggi Handuk
+
+Perang Handuk mencapai puncaknya ketika KRKDSHN secara resmi menuduh KUKKTM menggunakan *Lumut Sutra Perak* pada handuk-handuk edisi khusus mereka. Lumut ini, klaim KRKDSHN berdasarkan penelitian Tim Gugus Tugas mereka, menghasilkan tingkat kekakuan serat yang melebihi batas toleransi dalam Regulasi 789-Bis Revisi XXIII, meskipun secara bersamaan meningkatkan daya serap ke tingkat yang "tidak wajar".
+
+KUKKTM membalas dengan sengit. Pak Purnomo Serat menggelar konferensi pers darurat, memegang sehelai handuk yang tampak normal sambil menyatakan bahwa *Lumut Sutra Perak* adalah warisan leluhur dalam menjaga kebersihan tekstil dan sama sekali tidak mempengaruhi kelembutan secara negatif jika diaplikasikan dengan "kearifan lokal dan teknik rendam yang benar." Ia menuduh KRKDSHN "fobia terhadap inovasi berbasis alam" dan "terlalu terpaku pada metrik artifisial."
+
+Situasi menjadi begitu tegang hingga Presiden (yang biasanya hanya peduli pada peresmian jalan tol dan popularitas di media sosial) terpaksa turun tangan. Beliau memerintahkan diadakannya "Konferensi Tingkat Tinggi Harmonisasi Standar Handuk Nasional" (KTTHSHN) di Istana Negara.
+
+Acara itu adalah puncak dari segala absurditas. Delegasi KUKKTM datang membawa sampel-sampel handuk yang dirawat dengan *Lumut Sutra Perak*, lengkap dengan ahli botani dan sejarawan tekstil. Delegasi KRKDSHN membawa grafik-grafik raksasa berisi data UH/cm² dan PRNPM, serta beberapa "responden uji kelembutan" yang siap memberikan testimoni di bawah sumpah. Saya, entah bagaimana, ditugaskan menjadi notulen karena dianggap pihak netral (dan mungkin karena tidak ada orang lain yang mau).
+
+Ruang konferensi penuh sesak. Pak Purnomo dan Ibu Ling Ling duduk berhadapan, dipisahkan oleh meja mahoni raksasa dan tatapan dingin. Presentasi dimulai. Ahli botani KUKKTM menjelaskan siklus hidup *Lumut Sutra Perak* dengan detail yang memabukkan. Pakar algoritma KRKDSHN memaparkan korelasi antara kelembutan handuk dan produktivitas kerja pegawai dengan grafik tiga dimensi yang berputar-putar.
+
+Suasana semakin panas. Argumen tentang definisi "kering" dan "lembap" meletus. Perdebatan filosofis tentang apakah kelembutan itu obyektif atau subyektif terjadi. Saya mencatat semuanya dengan perasaan campur aduk antara geli dan putus asa. Saat itulah saya membutuhkan sesuatu untuk menahan tumpukan kertas notulen saya yang semakin tinggi agar tidak beterbangan oleh hembusan AC Istana yang dinginnya menusuk tulang.
+
+Mata saya tertuju pada sebuah buku tebal bersampul kusam yang diletakkan di sudut meja oleh seorang ajudan presiden, mungkin sebagai pemberat kertas cadangan. Judulnya samar-samar terbaca: "Dekrit Menteri Pertama... 1952..." Entah didorong oleh apa—kebosanan, keputusasaan, atau sekadar kebutuhan praktis—saya mengambil buku itu. Beratnya pas. Saat saya membukanya secara acak untuk mencari halaman kosong yang bisa disobek (tentu saja tidak, itu aset negara!), mata saya tertumbuk pada sebuah halaman berisi daftar spesifikasi alat kebersihan. Dan di sana, di bagian bawah, footnote kecil nomor 27b.
+
+Saya membacanya. Lalu membacanya lagi. Sebuah senyum absurd mulai terkembang di wajah saya.
+
+Footnote 27b itu berbunyi: *"Untuk tujuan klasifikasi inventaris dan penyusutan aset, semua jenis kain berdaya serap yang digunakan untuk mengeringkan bagian tubuh manusia setelah kontak dengan air, terlepas dari bahan, ukuran, tingkat kelembutan, atau metode pembersihannya, dikategorikan sebagai 'Alat Pengering Multifungsi Berpori' (APMB) dan tunduk pada regulasi terpisah yang akan diterbitkan kemudian (catatan: hingga saat ini belum diterbitkan)."*
+
+## Gencatan Senjata yang Canggung dan Masa Depan Absurditas
+
+Saya terbatuk pelan, lalu lebih keras. Semua mata tertuju pada saya, notulen rendahan dari Kementerian Itu. "Maaf menyela," kata saya, suara saya sedikit bergetar karena gugup sekaligus geli. "Tapi menurut Dekrit Menteri Pertama tahun 1952, footnote 27b, tampaknya seluruh perdebatan ini... agak keliru."
+
+Saya membacakan footnote itu dengan lantang. Keheningan melanda ruangan. Pak Purnomo Serat dan Ibu Ling Ling Linggis saling pandang, ekspresi mereka campuran antara kebingungan, kemarahan karena merasa dipermainkan oleh sejarah, dan mungkin sedikit kelegaan karena tidak perlu lagi mempertahankan argumen mereka yang semakin tidak masuk akal.
+
+Ahli botani KUKKTM tampak kecewa karena tidak bisa melanjutkan presentasi tentang spora lumut. Pakar algoritma KRKDSHN mulai melipat grafik tiga dimensinya dengan lesu. Bahkan Duta Besar Obla-di Obla-da Utara (yang entah bagaimana diundang lagi sebagai "peninjau independen") hanya bisa menggaruk-garuk kepalanya yang botak.
+
+KTTHSHN berakhir dengan antiklimaks yang spektakuler. Tidak ada pemenang, tidak ada pecundang. Hanya ada kesadaran kolektif yang canggung bahwa mereka telah menghabiskan sumber daya negara yang tidak sedikit untuk memperdebatkan sesuatu yang secara teknis tidak relevan menurut peraturan kuno yang terlupakan.
+
+KUKKTM dan KRKDSHN terpaksa menyepakati gencatan senjata handuk. Mereka mengeluarkan pernyataan bersama yang samar-samar tentang "perlunya kajian ulang nomenklatur aset tekstil higienis nasional." Perang Handuk Besar pun berakhir, bukan dengan ledakan, tapi dengan gumaman birokrasi.
+
+Tentu saja, kedamaian itu tidak berlangsung lama. Minggu berikutnya, saya mendengar desas-desus persaingan baru antara KUKKTM dan KRKDSHN. Kali ini, tentang spesifikasi optimal untuk keset kamar mandi. KUKKTM bersikeras pada daya serap maksimal untuk mencegah lantai licin, sementara KRKDSHN memperjuangkan tingkat "kekasaran ergonomis" untuk pijat refleksi kaki pasca-mandi.
+
+Saya? Saya dipromosikan menjadi Kepala Bagian Koordinasi Penemuan Dokumen Kuno yang Tidak Sengaja. Sebuah jabatan baru yang diciptakan khusus untuk saya. Tugas pertama saya adalah mencari tahu apakah ada dekrit lama yang mengatur tentang stapler. Saya punya firasat buruk tentang ini. Absurditas, tampaknya, adalah satu-satunya hal yang benar-benar konsisten dalam birokrasi ini. Dan handuk? Yah, setidaknya handuk saya di rumah masih berfungsi dengan baik, terlepas dari apa pun kategori resminya.
+
+---
+**Illustration:** "An overly complicated, Rube Goldberg-esque machine in a sterile government lab testing the softness of a single, plain white bath towel. The machine involves lasers, robotic arms gently stroking the towel, water droppers measuring absorption, and a complex series of levers and pulleys connected to a dial labeled 'Post-Bath Comfort Index'. Two stern-faced bureaucrats in slightly ill-fitting suits, one man obsessed with the towel's structural integrity (Purnomo Serat) and one woman fixated on the softness reading (Ling Ling Linggis), glare suspiciously at each other over the machine. In the background, another bewildered bureaucrat (Bejo Untung) is accidentally using an ancient, dusty decree document as a coaster for his coffee mug. Absurd, bureaucratic, slightly retro-futuristic feel. Indonesian setting cues subtly visible."

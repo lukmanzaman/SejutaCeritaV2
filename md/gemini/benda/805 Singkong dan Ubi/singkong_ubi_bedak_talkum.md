@@ -1,0 +1,102 @@
+# Gesekan Bubuk Akar Wangi
+
+Agraripura bukanlah tempat yang akan Anda temukan di brosur pariwisata mana pun, kecuali mungkin brosur yang secara spesifik menargetkan penggemar berat umbi-umbian akar dengan kecenderungan melankolis atau ahli geologi yang tertarik pada jenis tanah liat tertentu yang membuat ban mobil selip dengan cara yang sangat khas. Desa ini hidup – atau lebih tepatnya, bertahan hidup – dari singkong. Bukan singkong biasa yang berakhir sebagai keripik asin generik di supermarket kota, melainkan Singkong Agraripura™, sebuah merek dagang tak resmi yang dibanggakan penduduknya dengan intensitas yang biasanya hanya ditemukan pada pendukung tim sepak bola divisi tiga atau kolektor tutup botol langka.
+
+Di antara para petani singkong yang menganggap pekerjaan mereka lebih sebagai panggilan jiwa ketimbang profesi agraris, tersebutlah nama Ganyong Susanto. Pak Ganyong adalah pria paruh baya dengan garis rambut yang perlahan menyerah pada gravitasi dan kumis yang dirawat lebih teliti daripada plot singkongnya sendiri. Kebanggaannya adalah varietas unggulannya: "Gajah Meringis". Nama ini tidak merujuk pada ukuran singkongnya (meskipun cukup besar), melainkan pada ekspresi aneh yang menurut Pak Ganyong terlihat pada umbi-umbi terbaiknya saat dicabut dari tanah – semacam senyum masam penuh kepasrahan kosmik.
+
+Namun, Pak Ganyong memiliki sebuah kebiasaan yang, bahkan menurut standar Agraripura yang agak longgar, dianggap sedikit eksentrik. Ia memiliki afinitas yang mendalam terhadap bedak talkum. Bukan untuk tujuan higienis pribadi, melainkan untuk perkakas pertaniannya. Setiap pagi sebelum berangkat ke ladang, ia akan dengan khidmat menaburkan bedak bayi aroma lavender ke gagang cangkul, sekop, dan bahkan tuas traktor mininya (yang lebih sering mogok daripada berjalan). "Agar tidak licin," jelasnya kepada siapa saja yang bertanya, meskipun cengkeramannya pada gagang cangkul sudah sekuat kepiting bakau yang mempertahankan wilayahnya. Kebanyakan orang hanya mengangguk sopan, diam-diam bertanya-tanya apakah uap bedak itu sudah mulai mempengaruhi logikanya.
+
+## Misteri Pertumbuhan Tak Wajar dan Aroma Semerbak
+
+Semua bermula pada suatu Selasa pagi yang lembap dan membosankan, jenis pagi di mana satu-satunya peristiwa menarik adalah seekor capung yang memutuskan untuk mendarat di ujung hidung Pak Ganyong selama lima detik penuh. Saat sedang melakukan ritual bedaknya, Pak Ganyong tidak sengaja menyenggol kaleng bedak talkum *berbeda* yang tersembunyi di sudut gudang alatnya. Ini bukan bedak lavender kesayangannya, melainkan sebuah kaleng logam tua berkarat dengan label pudar yang nyaris tak terbaca, menampilkan gambar bunga melati bergaya art deco dan tulisan samar "PoeDer Melati Istimewa: Keharuman Abadi". Bedak ini adalah warisan dari bibinya yang dulu bekerja di sebuah pabrik kosmetik misterius di kota, dan Pak Ganyong menyimpannya lebih karena nilai sentimental (dan karena kalengnya bagus untuk menyimpan baut cadangan) daripada isinya.
+
+Sebagian besar bubuk putih halus beraroma melati yang anehnya masih kuat itu tumpah tepat di atas sepetak kecil tanah di tepi kebun singkong "Gajah Meringis" miliknya. Sambil menggerutu tentang kecerobohannya dan pemborosan baut potensial, Pak Ganyong hanya menendang-nendang tanah dengan ujung sepatunya, berusaha menutupi tumpahan itu, lalu melanjutkan pekerjaannya, melupakan insiden kecil tersebut.
+
+Beberapa minggu kemudian, keanehan dimulai. Singkong di petak yang dekat dengan lokasi tumpahan bedak melati mulai tumbuh dengan kecepatan yang tidak wajar. Bukan hanya lebih besar, tapi bentuknya juga aneh – lebih bulat, lebih mulus, dan anehnya, mengeluarkan aroma melati yang samar namun jelas tercium jika angin bertiup dari arah yang tepat. Puncaknya adalah ketika salah satu umbi, saat dicabut dengan susah payah, tampak *berdenyut* lemah di tangannya selama beberapa detik sebelum menjadi diam. Warnanya pun bukan coklat tanah biasa, tapi lebih pucat, nyaris seperti pualam yang belum dipoles.
+
+Pak Ganyong, meskipun bukan seorang ilmuwan, tahu ini tidak normal. Singkong Gajah Meringis memang istimewa, tapi tidak *seaneh* ini. Dikuasai campuran antara ketakutan dan rasa ingin tahu (dan sedikit ketakutan dituduh menggunakan sihir hitam oleh tetangganya yang mudah curiga, Pak Broto), ia memutuskan untuk merahasiakan fenomena ini. Ia mulai menyiangi petak itu hanya pada malam hari, berharap kegelapan bisa menyembunyikan pertumbuhan abnormal dan denyutan halus yang sesekali masih terlihat.
+
+## Kecurigaan Merayap dan Teori Konspirasi Tepung
+
+Namun, di desa sekecil Agraripura, rahasia memiliki umur simpan yang lebih pendek daripada tahu segar di tengah musim kemarau. Pak Broto, rival abadi Pak Ganyong dalam kontes singkong tahunan desa (yang hadiah utamanya adalah piala berbentuk singkong emas yang sebenarnya terbuat dari kuningan murahan), mulai menyadari ada yang tidak beres. Hasil panen Pak Ganyong tampak lebih melimpah dari biasanya, dan ada desas-desus aneh tentang aroma bunga misterius yang tercium dari arah kebunnya saat malam tiba.
+
+"Dia pasti mencuri resep pupuk rahasiaku!" tuduh Pak Broto di warung kopi Mbah Rejo, tempat sebagian besar informasi (dan misinformasi) di Agraripura berasal. Pupuk rahasia Pak Broto sebenarnya hanyalah campuran kompos biasa, kotoran kambing, dan sejumlah besar harapan yang disiramkan sambil menyanyikan lagu-lagu daerah dengan nada sumbang. Tapi di kepalanya, itu adalah formula ajaib yang setara dengan ramuan alkimia.
+
+Teori Pak Broto hanyalah puncak gunung es. Segera, desa itu dipenuhi bisik-bisik dan spekulasi liar. Ayam milik Bu Parmi bertelur dengan cangkang yang anehnya halus dan beraroma bedak samar (Bu Parmi bersumpah ayamnya tidak pernah mendekati kaleng bedak). Kucing Pak Lurah, si Belang, terlihat mengejar ekornya sendiri sambil sesekali bersin mengeluarkan kepulan debu putih halus. Beberapa warga bahkan mengklaim melihat cahaya aneh berpendar dari kebun Pak Ganyong di malam hari, meskipun itu kemungkinan besar hanyalah lampu senter Pak Ganyong saat ia memeriksa singkong mutannya.
+
+Di tengah kekacauan spekulatif ini, muncullah Profesor Umbi Rekso. Seorang ahli botani yang dulunya disegani di universitas kota, Profesor Rekso memutuskan pensiun dini setelah insiden yang melibatkan tanaman venus pemakan lalat yang secara misterius mengembangkan selera pada dokumen penelitian birokrasi. Ia pindah ke Agraripura, mendirikan laboratorium darurat di sebuah gudang kosong di belakang pasar desa, dan mendedikasikan sisa hidupnya untuk meneliti "potensi sonik dan psikis tersembunyi dari umbi-umbian tropis".
+
+Rumor tentang singkong aneh Pak Ganyong dan fenomena tepung terkait lainnya sampai ke telinga Profesor Rekso melalui jaringan gosip warung kopi yang sangat efisien. Dengan mata berbinar penuh semangat ilmiah (atau mungkin hanya karena kurang tidur), ia memutuskan untuk menyelidiki. "Ini jelas bukan sekadar pertumbuhan aberasi biasa," gumamnya pada dirinya sendiri, sambil membersihkan kacamata tebalnya dengan ujung jas labnya yang bernoda getah nangka. "Saya mencium adanya interferensi partikulat halus pada jalur metabolisme selulosa akar! Mungkin... mungkin resonansi kuantum dengan silikat magnesium hidrat?"
+
+## Saksi Tak Bisa Dipercaya dan Analisis yang Membingungkan
+
+Langkah pertama Profesor Rekso adalah mewawancarai saksi potensial. Target utamanya adalah Ibu Ratna Puderastuti, pemilik toko kelontong "Serba Wangi". Toko Ibu Ratna adalah surga bagi penggemar segala jenis bubuk halus. Rak-raknya dipenuhi bedak bayi dari berbagai merek (cap Kupu-Kupu Malam, Bintang Kejora, Bayi Cemberut), bedak talkum industri cap Badak Ngamuk (biasanya digunakan untuk melicinkan ban dalam), bedak gatal cap Kaki Seribu Garuk, hingga bedak kosmetik dengan nama-nama puitis seperti "Pesona Embun Pagi" dan "Misteri Bulan Purnama".
+
+Sayangnya, Ibu Ratna adalah perwujudan hidup dari konsep "saksi yang tidak bisa diandalkan". Ingatannya seperti saringan bolong, dan antusiasmenya untuk bercerita sering kali mengalahkan akurasinya.
+
+"Oh, Profesor!" seru Ibu Ratna ketika Profesor Rekso memasuki tokonya yang beraroma campuran lavender, melati, dan kamper. "Mau cari bedak apa hari ini? Kemarin Pak Ganyong beli yang cap Kupu-Kupu Malam, katanya buat gagang cangkulnya biar wangi."
+
+"Gagang cangkul?" tanya Profesor Rekso, alisnya terangkat.
+
+"Iya! Eh, sebentar," Ibu Ratna mengetuk-ngetukkan jarinya ke dagu. "Atau itu Pak Broto yang beli bedak Badak Ngamuk buat traktornya ya? Aduh, siapa kemarin yang beli bedak melati yang kalengnya agak penyok itu? Yang sudah lama sekali di pojokan? Katanya sih buat poles kenop pintu biar kinclong... atau buat ngusir cicak? Lupa saya, Profesor. Tapi yang jelas, ada yang beli bedak melati itu belum lama ini. Aneh ya, padahal sudah kadaluwarsa lima tahun lalu."
+
+Profesor Rekso mencatat dengan panik, meskipun sebagian besar catatannya terdiri dari tanda tanya dan diagram alir yang menggambarkan kebingungan Ibu Ratna. Petunjuk tentang bedak melati kaleng penyok itu tampak menarik, tetapi terkubur di bawah longsoran informasi yang saling bertentangan.
+
+Sementara itu, Profesor Rekso juga mencoba mengumpulkan sampel fisik. Ia menyelinap ke kebun Pak Ganyong di malam hari ("untuk observasi nokturnal," alasannya), mengambil sedikit sampel tanah, sepotong kecil singkong Gajah Meringis biasa, dan sepotong kecil dari singkong yang tampak aneh (yang terasa hangat saat disentuh). Ia juga berhasil mengumpulkan beberapa helai bulu dari kucing Pak Lurah yang masih sesekali bersin tepung.
+
+Kembali di laboratorium daruratnya, analisis dimulai. Dengan peralatan yang terdiri dari mikroskop tua, tabung reaksi hasil pinjaman dari laboratorium sekolah menengah setempat, dan alat sentrifugal yang dibuat dari blender bekas dan lakban, Profesor Rekso bekerja tanpa lelah. Hasilnya? Spektogram yang lebih mirip lukisan abstrak, pembacaan pH yang tidak konsisten, dan grafik pertumbuhan sel yang jika ditampilkan terbalik akan membentuk gambar bebek yang sedang memakai topi.
+
+"Menarik!" seru Profesor Rekso, menatap coretan data yang membingungkan. "Ada anomali jelas di sini. Struktur kristal silikat dalam sampel tanah dekat singkong abnormal menunjukkan... pola fraktal yang tidak biasa! Dan residu pada bulu kucing... ini bukan sekadar debu biasa. Ini... ini memiliki tanda tangan spektral yang cocok dengan... bedak talkum! Tapi jenis yang sangat spesifik!"
+
+Ia juga mencoba mendekati Pak Ganyong secara langsung, dengan dalih ingin membeli beberapa singkong Gajah Meringis untuk "studi komparatif". Pak Ganyong menjadi defensif dan gugup.
+
+"Singkong saya biasa saja, Profesor," kata Pak Ganyong, sambil tanpa sadar mengelap keringat di dahinya dengan saputangan yang samar-samar beraroma lavender. "Hanya... mungkin sedikit lebih bersemangat tahun ini. Musim hujannya bagus."
+
+"Bersemangat?" ulang Profesor Rekso. "Apakah 'bersemangat' itu istilah teknis baru dalam agronomi? Apakah ia menunjukkan fotosintesis yang lebih antusias? Atau mungkin... turgor sel yang meluap-luap?"
+
+"Ya, itu... turgornya meluap," sahut Pak Ganyong cepat, jelas tidak tahu apa arti turgor. "Sangat meluap. Sampai kadang... bergetar sedikit."
+
+Percakapan itu tidak menghasilkan banyak kemajuan, selain memperkuat kecurigaan Profesor Rekso bahwa Pak Ganyong menyembunyikan sesuatu yang jauh lebih aneh daripada sekadar turgor yang meluap.
+
+## Singkong Raksasa Bangkit dan Kepanikan Jeruk Purut
+
+Hari-hari berlalu, dan singkong mutan Pak Ganyong terus tumbuh. Kata "tumbuh" sebenarnya tidak cukup mewakili apa yang terjadi. Ia *membengkak*. Ukurannya kini melampaui batas petak kecil tempat bedak melati tumpah, mendorong pagar bambu reyot ke samping seolah-olah itu hanya tusuk gigi. Akarnya yang pucat dan berdenyut mulai terlihat menembus permukaan tanah di beberapa titik, berkelok-kelok seperti ular pualam raksasa. Ukurannya sudah sebesar gubuk kecil, dan siluetnya yang aneh mulai terlihat jelas dari jalan desa. Aroma melatinya kini begitu kuat hingga mengalahkan bau pupuk kandang yang biasanya mendominasi udara Agraripura.
+
+Kerahasiaan Pak Ganyong tak bisa dipertahankan lagi. Penduduk desa, yang awalnya hanya berbisik-bisik, kini mulai panik secara terbuka. Rapat darurat diadakan di balai desa, yang dengan cepat berubah menjadi ajang saling tuduh dan proposal solusi yang semakin absurd. Pak Broto menyalahkan Pak Ganyong karena "bersekutu dengan kekuatan gelap umbi-umbian". Bu Parmi bersikeras ini adalah ulah alien yang menyamar sebagai pedagang bedak keliling. Beberapa pemuda mengusulkan untuk menyerang singkong itu dengan petasan roket sisa tahun baru.
+
+Di tengah kekacauan itu, Profesor Rekso mengalami momen pencerahan – jenis momen yang sering kali datang setelah tidak sengaja menumpahkan minuman panas ke pekerjaan Anda. Saat ia sedang meratapi tumpahan kopi di atas grafik spektral bedak talkum yang rumit, ia melihat sesuatu. Noda kopi itu secara tidak sengaja menyorot pola berulang yang aneh dalam struktur kristal sampel bedak melati tua yang berhasil ia peroleh (setelah membujuk Ibu Ratna dengan sebungkus permen jahe).
+
+"Eureka!" teriaknya, membuat seekor tokek yang sedang berjemur di dinding labnya jatuh karena kaget. "Ini bukan bedak talkum biasa! Labelnya mungkin pudar, tapi komposisinya... ini cocok dengan deskripsi produk eksperimental gagal dari tahun 70-an! Sebuah batch yang menggunakan isotop Magnesium Silikat Hidrat yang tidak stabil – Mg3Si4O10(OH)2-Gamma! Ditarik dari peredaran karena... karena menyebabkan 'reaksi tak terduga pada bahan organik tertentu'!"
+
+Ia segera menghubungkan titik-titik itu: bedak melati langka, varietas singkong Gajah Meringis yang unik, pertumbuhan abnormal, denyutan, aroma. "Hanya kombinasi spesifik ini! Isotop Gamma bereaksi secara katalitik dengan senyawa pati kompleks unik dalam Gajah Meringis, memicu proliferasi sel yang tak terkendali dan... pelepasan feromon bunga artifisial sebagai produk sampingan!"
+
+Tepat ketika Profesor Rekso sedang mengagumi deduksinya yang brilian (meskipun sedikit dibuat-buat), bumi bergetar pelan. Bukan gempa bumi biasa. Getaran itu berirama. Dengan ngeri, ia berlari keluar dan melihat pemandangan yang paling tidak masuk akal: Singkong raksasa Pak Ganyong, kini seukuran rumah kecil, perlahan-lahan mencabut dirinya dari tanah. Akar-akar raksasanya bergerak seperti tentakel pucat, dan dari puncaknya, ia mengeluarkan awan tipis bubuk putih beraroma melati.
+
+Kepanikan massal melanda Agraripura. Orang-orang berlarian tanpa tujuan, berteriak tentang kiamat umbi. Pak Ganyong berdiri terpaku di depan kebunnya, wajahnya sepucat singkong mutannya.
+
+"Harus ada cara untuk menetralisirnya!" teriak Profesor Rekso, sambil berlari menuju kerumunan yang panik, melambai-lambaikan catatannya yang ternoda kopi. "Reaksi katalitik ini... pasti ada inhibitornya!"
+
+Saat itulah Ibu Ratna, yang entah bagaimana berhasil tetap tenang di tengah kekacauan (mungkin karena sudah terbiasa dengan pelanggan panik mencari bedak gatal), tiba-tiba angkat bicara. "Oh, bedak melati itu!" katanya dengan nada biasa, seolah sedang membahas cuaca. "Saya ingat sekarang! Bibi saya dulu bilang, bedak itu gampang sekali luntur kalau kena sesuatu yang asam. Katanya noda di bajunya hilang waktu dia tidak sengaja menumpahkan air perasan jeruk purut!"
+
+Mata Profesor Rekso melebar. "Jeruk purut! Tentu saja! Asam sitrat! Itu bisa mengganggu ikatan molekul isotop Gamma!" Ia berpaling ke kerumunan. "Kita butuh jeruk purut! Sebanyak mungkin! Dan air!"
+
+Dimulailah operasi penyelamatan paling aneh dalam sejarah Agraripura: Misi Jeruk Purut. Seluruh desa dikerahkan. Anak-anak memanjat pohon jeruk purut, ibu-ibu memeras buah dengan tangan, alu, bahkan beberapa mencoba menggunakan mesin giling padi yang dimodifikasi secara darurat (menghasilkan jus jeruk purut bercampur sedikit sekam). Jeruk purut dalam jumlah yang belum pernah terlihat sebelumnya dikumpulkan di alun-alun desa.
+
+Pertanyaan berikutnya adalah bagaimana mengaplikasikannya ke singkong raksasa yang kini sudah sepenuhnya tercabut dari tanah dan mulai bergerak pelan menuju pusat desa, meninggalkan jejak bubuk melati di belakangnya. Solusinya datang dalam bentuk mobil pemadam kebakaran tua peninggalan zaman Belanda yang biasanya hanya digunakan untuk menyiram tanaman saat parade hari kemerdekaan. Setelah perjuangan heroik untuk menyalakannya (melibatkan doa, beberapa pukulan strategis pada mesin, dan pengorbanan sebotol oli samping mahal), mobil itu berhasil diisi dengan campuran air dan jus jeruk purut pekat.
+
+Dipimpin oleh Profesor Rekso yang memberikan instruksi ilmiah dari atap mobil pemadam, dan Pak Ganyong yang mengarahkan selang dengan tangan gemetar (dia tidak sempat membedaki gagang noselnya), operasi penyemprotan dimulai. Air jeruk purut menyembur mengenai permukaan pucat singkong raksasa itu.
+
+## Monumen Tak Terduga dan Keheningan Beraroma
+
+Reaksi singkong raksasa terhadap semburan asam itu tidak seperti yang diharapkan. Ia tidak menyusut, meleleh, atau meledak. Sebaliknya, ia berhenti bergerak. Denyutannya melambat, lalu berhenti sama sekali. Permukaannya yang pucat mulai mengeras, berubah dari tekstur umbi menjadi sesuatu yang lebih mirip plester atau gips. Dalam beberapa menit, di bawah tatapan bingung penduduk Agraripura, singkong Gajah Meringis raksasa itu telah berubah menjadi patung. Sebuah monumen singkong putih kaku setinggi rumah, membeku dalam pose setengah berjalan, dengan aroma melati samar yang kini permanen melekat padanya.
+
+Agraripura selamat dari ancaman umbi mutan, tetapi kini memiliki masalah baru: sebuah patung singkong raksasa yang sangat aneh di tengah desa. Pak Ganyong, bukannya dihukum, malah menjadi semacam selebriti lokal yang canggung. Ia sering diminta berfoto di depan patung singkongnya, meskipun ia selalu terlihat ingin berada di tempat lain. Pak Broto, setelah melihat keajaiban (atau kengerian) itu, memutuskan untuk beralih menanam kangkung.
+
+Profesor Umbi Rekso menulis sebuah makalah ilmiah setebal 200 halaman berjudul "Analisis Interaksi Katalitik antara Isotop Magnesium Silikat Hidrat Gamma dan Pati Kompleks *Manihot esculenta* Varietas Gajah Meringis dalam Kondisi Paparan Partikulat Halus Beraroma Melati", lengkap dengan grafik bebek bertopi dan analisis spektral noda kopi. Makalah itu ditolak oleh setiap jurnal ilmiah yang ia kirimi, dengan komentar seperti "terlalu fiksi", "kurang data replikasi", dan "apakah penulis mabuk saat menulis ini?".
+
+Ibu Ratna Puderastuti kehabisan stok jeruk purut selama berbulan-bulan, tetapi beberapa kaleng bedak melati penyok yang tersisa di gudangnya mendadak menjadi barang koleksi paling dicari di Agraripura, dijual sebagai "Suvenir Otentik Insiden Singkong Raksasa".
+
+Kehidupan di Agraripura perlahan kembali normal, meskipun kini ada patung singkong raksasa di tengahnya sebagai pengingat konstan akan gesekan antara umbi sederhana dan bubuk wangi. Namun, keheningan itu tidak sepenuhnya tenang. Beberapa warga yang berjalan pulang larut malam bersumpah melihat patung singkong itu *sedikit* bergeser saat tidak ada yang melihat. Yang lain mengaku masih mendengar denyutan yang sangat samar dari dalam intinya jika mereka menempelkan telinga cukup dekat. Apakah singkong itu benar-benar mati dan mengeras? Atau hanya tertidur, menunggu kontak berikutnya dengan bedak melati yang mungkin masih tersembunyi di suatu tempat? Dan apa yang akan terjadi jika bedak itu mengenai varietas singkong lain, atau mungkin... talas? Pertanyaan-pertanyaan itu menggantung di udara Agraripura, sehalus dan seaneh aroma melati yang tak kunjung hilang dari monumen barunya.
+
+---
+**Illustration:** "An absurdly giant, pale white cassava tuber, the size of a small house, frozen mid-stride like a statue in the middle of a quaint village square. The cassava statue looks rigid and slightly powdery, emitting a faint, visible jasmine-scented haze. A vintage, sputtering red fire truck is parked nearby, its hose limp, having just sprayed the giant cassava. Eccentric villagers, including a man with a meticulously maintained mustache (Pak Ganyong) looking bewildered and a professor-type character in a stained lab coat (Professor Rekso) holding coffee-stained notes, stand around looking confused and awestruck. In the background, a small grocery store named 'Serba Wangi' with shelves full of talcum powder is visible. The overall style is humorous, slightly surreal, reminiscent of quirky illustrations."

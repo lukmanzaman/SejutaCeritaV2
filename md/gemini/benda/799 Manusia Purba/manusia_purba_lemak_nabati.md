@@ -1,0 +1,96 @@
+# Pergulatan Sengit Memperebutkan Lumatan Hijau
+
+Di sebuah lembah yang cukup nyaman, terjepit di antara Pegunungan Geraham Raksasa dan Sungai Berdesis Misterius, hiduplah Suku Batu Mengkilap. Nama ini tidak mereka pilih sendiri; itu adalah julukan yang diberikan oleh Suku Lumpur Bau dari seberang sungai, kemungkinan besar karena iri dengan kecenderungan Suku Batu Mengkilap untuk secara tidak sengaja menemukan batu-batu berkilauan saat menggali ubi jalar—sebuah aktivitas yang dianggap Suku Lumpur Bau sebagai pemborosan waktu yang dekaden dibandingkan dengan kenikmatan sejati mengunyah lumpur organik bergizi.
+
+Kehidupan Suku Batu Mengkilap, secara teori, seharusnya sederhana dan brutal. Bangun, gerutu sedikit, berburu sesuatu yang besar dan berbulu (idealnya mamut, tapi badak berbulu atau bahkan rusa raksasa pemarah pun boleh), menyeretnya kembali ke gua komunal, memasaknya (atau tidak, tergantung tingkat kemalasan kolektif hari itu), makan, gerutu lagi, lalu tidur. Siklus yang teruji waktu, disempurnakan oleh generasi leluhur yang bijaksana dan, jujur saja, mungkin sedikit membosankan.
+
+Namun, di era kepemimpinan Ugga si Janggut Kusut—seorang pria kekar yang filosofi hidupnya dapat diringkas menjadi "lebih banyak lemak mamut, lebih sedikit berpikir"—sebuah keretakan ideologis yang aneh mulai memecah belah suku. Sumber perpecahan ini bukanlah strategi berburu baru yang revolusioner, penemuan api yang lebih panas, atau bahkan perdebatan teologis tentang apakah petir itu kemarahan Dewa Langit atau hanya percikan statis raksasa. Tidak, sumber kekacauan eksistensial Suku Batu Mengkilap adalah buah hijau lembut dengan biji besar di tengahnya. Alpukat.
+
+## Sang Pelumat Buah Kontroversial
+
+Pionir dari gerakan pro-alpukat yang membingungkan ini adalah seorang individu bernama Gronk si Jari Lincah. Gronk bukanlah pemburu terhebat, juga bukan pembuat alat batu paling presisi. Keahliannya terletak pada kemampuan aneh untuk menemukan hal-hal yang tidak dicari orang lain dan kemudian melakukan sesuatu yang tidak terpikirkan oleh orang lain terhadap hal-hal tersebut. Dialah yang pertama kali menyadari bahwa jamur ungu bercahaya bisa digunakan sebagai lampu malam yang romantis (meskipun efek sampingnya membuat semua orang melihat mamut terbang selama seminggu). Dialah yang mencoba menjinakkan seekor *Smilodon* (kucing bertaring tajam) dengan mengajarinya bermain lempar tulang (eksperimen yang berakhir dengan cepat, menyakitkan, dan memerlukan jahitan darurat menggunakan duri landak dan getah pohon).
+
+Penemuan terbarunya, buah alpukat yang tumbuh melimpah di sisi lembah yang lebih cerah, menjadi obsesi terbesarnya. Sementara anggota suku lainnya mengabaikan buah itu sebagai "makanan burung yang terlalu lembek", Gronk melihat potensi. Setiap pagi, ia akan mengumpulkan segenggam alpukat, membawanya ke sudut gua pribadinya, dan dengan susah payah melumat daging buahnya menggunakan sebuah batu pipih berwarna ungu aneh yang selalu dibawanya ke mana-mana. Batu itu tampak biasa saja, selain warnanya yang tidak biasa dan sedikit berpendar di cahaya redup—sesuatu yang dianggap orang lain sebagai keanehan Gronk semata.
+
+"Lihat ini, Ugga!" seru Gronk suatu pagi, menyodorkan segumpal lumatan hijau di atas selembar daun besar. "Teksturnya lembut, rasanya gurih, dan tidak perlu dikejar-kejar melintasi separuh lembah!"
+
+Ugga, yang sedang asyik menggerogoti tulang paha mamut sisa semalam, mendengus. "Lumatan? Hijau? Gronk, leluhur kita tidak bergulat dengan beruang gua dan menghindari letusan gunung berapi hanya agar keturunan mereka makan bubur bayi berwarna aneh. Di mana kehormatannya? Di mana perjuangannya? Di mana lemaknya yang *berharga*?" Ia menepuk perutnya yang buncit dengan bangga, seolah itu adalah bukti supremasi diet berbasis mamut.
+
+"Ini *ada* lemaknya!" protes Gronk. "Lemak nabati! Jenis lemak yang berbeda! Mungkin lebih baik?"
+
+"Lebih baik?" Ugga tertawa terbahak-bahak, hampir tersedak tulang. "Omong kosong! Satu-satunya lemak yang baik adalah lemak yang berasal dari hewan yang bisa melawan balik. Itu hukum alam! Sekarang pergilah dengan lumatan hijaumu sebelum aku memutuskan untuk menggunakannya sebagai cat dinding."
+
+Gronk mundur dengan gusar, membawa lumatan berharganya. Dia tahu ini akan sulit. Mengubah pola pikir yang sudah tertanam selama ribuan tahun, terutama yang melibatkan kenikmatan primordial mengunyah lemak hewani, adalah perjuangan berat. Tapi dia yakin, lumatan hijau ini adalah masa depan. Atau setidaknya, alternatif yang menarik.
+
+## Gosip Genderang dan Tren Diet Purba
+
+Berita tentang "kegilaan hijau" Gronk menyebar dengan cepat melalui sistem komunikasi utama antar suku: genderang. Masalahnya, sistem genderang ini sangat tidak bisa diandalkan. Operatornya, seorang pria tua bernama Grug si Tuli Nada, cenderung salah menginterpretasikan ritme, menambahkan improvisasi jazz yang tidak perlu, atau kadang-kadang tertidur di tengah transmisi penting.
+
+Akibatnya, informasi yang sampai ke suku tetangga sering kali terdistorsi secara lucu. Suku Pemakan Akar di hilir sungai menerima pesan yang mereka tafsirkan sebagai: "Suku Batu Mengkilap menemukan batu hijau ajaib yang bisa membuatmu terbang jika dilumat." Sementara Suku Pemburu Elang di puncak gunung mendengar: "Gronk dari Suku Batu Mengkilap menyatakan perang terhadap semua mamut, bersenjatakan lumatan hijau mematikan."
+
+Di dalam Suku Batu Mengkilap sendiri, ada Fifi si Rambut Berantakan. Fifi adalah barometer tren suku. Apa pun yang dianggap baru, eksotis, atau sekadar berbeda, Fifi akan mencobanya dengan antusiasme membabi buta, terlepas dari kepraktisan atau keamanannya. Dia adalah orang pertama yang mencoba memakai kulit ular sebagai ikat kepala (hasilnya gatal-gatal parah) dan yang mempopulerkan penggunaan kerang sebagai alat musik tiup (yang hanya menghasilkan suara desisan menyedihkan).
+
+Ketika Fifi mendengar (melalui interpretasi Grug yang sangat kreatif tentang percakapan Gronk dan Ugga) bahwa "batu ungu bercahaya" adalah kunci "pencerahan kuliner", dia menjadi terobsesi. Bukan dengan alpukatnya, tapi dengan *batunya*. Dia mulai menghabiskan hari-harinya menjelajahi dasar sungai dan lereng gunung, mencari batu apa saja yang samar-samar berwarna ungu atau sedikit berkilau. Koleksinya tumbuh menjadi tumpukan batu berwarna lavender, magenta, dan bahkan beberapa batu kecubung mentah yang dia yakini memiliki "energi diet khusus".
+
+"Lihat, Gronk!" katanya suatu hari, menunjukkan sebongkah kuarsa ungu besar. "Aku juga punya batu pencerahan! Sebentar lagi aku akan melumat kebijaksanaan kosmik!" Dia kemudian mencoba melumat sebiji kacang ek keras dengan batu itu, yang berakhir dengan batu kuarsa itu pecah berkeping-keping dan Fifi mengeluh tentang "kacang yang tidak kooperatif secara spiritual".
+
+Gronk hanya bisa menggelengkan kepala. Dia mencoba menjelaskan bahwa batu ungunya hanyalah alat yang nyaman, mungkin sedikit unik, tapi Fifi terlalu sibuk menyusun batu-batu ungunya dalam pola spiral di tanah, berharap membuka portal menuju dimensi tanpa kalori. Kesalahpahaman Fifi, meskipun lucu, secara tidak sengaja mengalihkan perhatian dari potensi sebenarnya dari penemuan Gronk, sekaligus menyoroti betapa mudahnya informasi salah menyebar di zaman batu.
+
+## Eskalasi Lemak dan Birokrasi Batu
+
+Popularitas lumatan hijau Gronk, meskipun ditentang Ugga, mulai tumbuh secara diam-diam. Beberapa anggota suku yang lebih muda, atau mereka yang giginya sudah tidak sekuat dulu untuk menggerogoti tulang mamut, mulai mendatangi sudut gua Gronk untuk mencicipi. Mereka melakukannya secara sembunyi-sembunyi, bertukar pandang gugup seolah-olah sedang terlibat dalam kegiatan terlarang. Pasar gelap alpukat lumat mulai terbentuk.
+
+Ugga, merasakan otoritasnya terancam oleh popularitas "bubur hijau" yang semakin meningkat, memutuskan untuk bertindak tegas. "Cukup sudah omong kosong nabati ini!" raungnya dalam pertemuan suku darurat (yang diadakan di bawah stalaktit terbesar di gua utama, karena itu membuatnya tampak lebih mengintimidasi). "Kita adalah pemburu! Pemakan daging! Kita akan membuktikan supremasi lemak hewani sekali lagi! Besok, kita akan melakukan Perburuan Mamut Agung Terbesar Abad Ini!"
+
+Rencana itu disambut dengan sorak-sorai yang agak kurang antusias dari biasanya. Banyak pemburu yang pikirannya sudah terbagi antara sensasi mengejar raksasa berbulu dan kenikmatan lembut dan gurih dari lumatan alpukat rahasia mereka. Perburuan itu sendiri menjadi bencana komedi. Satu kelompok pemburu tersesat karena berdebat tentang resep rahasia Gronk (apakah dia menambahkan perasan jeruk purba atau tidak?). Kelompok lain secara tidak sengaja mengepung seekor berang-berang raksasa yang sangat kesal, mengira itu adalah bayi mamut. Ugga sendiri terjatuh ke dalam lubang lumpur saat mencoba memberikan pidato motivasi tentang keunggulan lemak babi hutan. Mereka kembali ke gua dengan tangan hampa, bau lumpur, dan ego yang terluka.
+
+Sementara Ugga dan Gronk terkunci dalam perang dingin kuliner mereka, sosok lain melihat peluang dalam kekacauan ini: Zorp si Alis Menyatu. Zorp adalah jenis manusia gua yang berbeda. Dia tidak tertarik pada perburuan atau inovasi kuliner. Zorp menyukai keteraturan, formulir, dan perasaan berkuasa yang datang dari membuat orang lain mengisi formulir tersebut. Dia adalah birokrat pertama di dunia, meskipun saat itu istilah tersebut belum ditemukan (istilah yang paling dekat mungkin "pria menyebalkan yang suka menumpuk batu pipih").
+
+Melihat meningkatnya permintaan alpukat dan potensi konfliknya, Zorp melihat kesempatan emas untuk menerapkan sistem. Dengan persetujuan diam-diam dari Ugga (yang melihat ini sebagai cara untuk menghambat Gronk tanpa terlihat picik), Zorp mendirikan "Departemen Agung Pengelolaan dan Distribusi Flora Berlemak Esensial Non-Hewani" (DAPDFBENH – akronim yang bahkan Zorp sendiri kesulitan mengingatnya).
+
+Kantornya adalah sebuah ceruk kecil di belakang gua utama, dipenuhi tumpukan batu pipih berbagai ukuran yang diukir dengan rumit menggunakan simbol-simbol yang hanya Zorp yang mengerti sepenuhnya. Untuk mendapatkan izin memetik satu buah alpukat saja, seorang anggota suku harus mengisi Formulir Batu Tipe Alpha-7 (permintaan awal), mendapatkan persetujuan dari Zorp (yang memerlukan penyerahan Formulir Batu Tipe Beta-3 yang menyatakan kebutuhan mendesak), dan kemudian menerima Token Batu Alokasi (yang harus ditukar dengan alpukat sebenarnya di "Gudang Penyimpanan Alpukat Terpusat" – sebuah lubang gelap di tanah yang dijaga oleh sepupu Zorp yang pemarah).
+
+"Ini demi ketertiban," Zorp menjelaskan dengan nada datar kepada Fifi, yang mencoba mengajukan izin untuk "alpukat pencerahan spiritual". "Sumber daya harus dikelola. Prosedur harus diikuti. Ukir permohonan Anda di sini, di sebelah gambar tapir."
+
+Fifi, benar-benar bingung, akhirnya menggambar seekor mamut menari di seluruh permukaan formulir batu, secara tidak sengaja menciptakan karya seni prasejarah pertama yang didedikasikan untuk birokrasi yang tidak efisien. Permohonannya, tentu saja, ditolak karena "ketidaksesuaian format visual dengan Pasal 3 Ayat 7b Peraturan Pengambilan Buah".
+
+Apa yang tidak diketahui oleh siapa pun, termasuk Ugga yang memberinya kekuasaan, adalah bahwa Zorp memiliki agenda tersembunyi. Sementara semua orang sibuk dengan formulir batu dan konflik lemak, Zorp diam-diam mengalihkan alpukat dan kacang-kacangan terbaik (Gronk baru-baru ini menemukan pohon kenari liar yang sulit dipecahkan) ke gudang rahasianya. Dia tidak tertarik pada kekayaan atau kekuasaan politik dalam arti tradisional. Zorp memiliki ambisi yang jauh lebih aneh, lebih monumental.
+
+## Batu Ungu dan Ambisi Lengket
+
+Musim kemarau datang tanpa diundang, seperti kerabat jauh yang muncul saat makan malam. Sungai Berdesis Misterius mulai kehilangan desisannya, berubah menjadi bisikan parau. Tanah menjadi kering dan retak. Yang paling mengkhawatirkan, pohon-pohon alpukat di Lembah Alpukat Suci (nama yang diberikan Gronk dalam momen puitis) mulai menunjukkan tanda-tanda layu. Daunnya menguning, buahnya kecil dan keriput.
+
+Keputusasaan mulai merayap ke dalam Suku Batu Mengkilap seperti kabut pagi yang dingin. Lumatan hijau menjadi langka. Bahkan persediaan lemak mamut mulai menipis karena perburuan yang semakin sulit di medan yang kering. Ugga, tentu saja, menyalahkan "kutukan buah hijau" Gronk. Gronk, sebaliknya, menuding jari pada sistem birokrasi Zorp yang kaku, yang menghambat upaya konservasi darurat.
+
+Fifi, setelah sesi meditasi intens dengan koleksi batu ungunya dan salah menafsirkan bunyi perutnya sendiri sebagai pesan dari roh leluhur, menyatakan bahwa bintang-bintang sedang tidak sejajar karena kurangnya konsumsi kacang kenari spiritual. "Kita perlu lebih banyak kacang!" serunya.
+
+Ironisnya, Fifi hampir benar. Persediaan kacang kenari, yang bisa bertahan lebih baik dalam kekeringan, juga lenyap secara misterius. Gudang terpusat Zorp kosong melompong, dengan hanya beberapa debu kacang dan formulir batu yang ditolak berserakan.
+
+Di tengah keputusasaan inilah Gronk memperhatikan sesuatu yang aneh tentang batu ungu pipihnya. Saat dia duduk merenung di dekat pintu masuk gua pada suatu malam bulan purnama, cahaya bulan jatuh pada batu itu. Alih-alih hanya berpendar samar seperti biasa, batu itu bersinar lebih terang, dan garis-garis halus yang sebelumnya tidak terlihat mulai muncul di permukaannya, membentuk pola yang rumit. Itu bukan sekadar alat pelumat. Itu adalah peta.
+
+Dengan jantung berdebar kencang, Gronk membawa batu itu ke satu-satunya sumber air yang tersisa—rembesan kecil di dinding gua belakang. Saat tetesan air mengenai permukaan batu, cahaya ungu semakin intens, dan pola itu menjadi lebih jelas. Itu adalah peta lembah, tetapi dengan detail yang tidak pernah dia lihat sebelumnya: sebuah sungai bawah tanah, mengalir deras di bawah permukaan tanah yang kering, dan sebuah lokasi bertanda khusus jauh di hulu, di wilayah yang belum pernah dijelajahi suku. Mungkinkah itu sumber air? Atau... sesuatu yang lain?
+
+Tepat ketika Gronk hendak membagikan penemuannya yang luar biasa, sebuah keributan pecah di dekat pusat gua. Beberapa pemburu muda yang dikirim Zorp untuk "mengaudit persediaan batu pipih" (tugas birokrasi yang tidak masuk akal lainnya) secara tidak sengaja menemukan gudang rahasia Zorp di balik dinding palsu yang terbuat dari lumut kering dan harapan palsu.
+
+Apa yang mereka temukan bukanlah tumpukan senjata rahasia atau harta karun jarahan. Itu adalah sesuatu yang jauh, jauh lebih aneh. Di tengah ruangan tersembunyi itu berdiri sebuah patung setinggi manusia dewasa, seluruhnya terbuat dari pasta kacang kenari yang dipadatkan dan dilem dengan getah pohon lengket. Patung itu adalah replika Zorp sendiri, lengkap dengan alis menyatu yang ikonik dan ekspresi puas diri yang membeku. Tumpukan alpukat terbaik digunakan sebagai bahan pengkilap untuk memberikan sentuhan akhir yang mengkilap pada mahakarya narsistik tersebut.
+
+Seluruh persediaan kacang dan alpukat suku telah digunakan untuk membangun monumen absurd ini. Zorp, sang birokrat ulung, telah menyalahgunakan kekuasaannya bukan untuk keuntungan pribadi atau kekuasaan politik, tetapi untuk mewujudkan fantasi artistik prasejarahnya yang paling gila.
+
+## Resolusi Lengket dan Keseimbangan Baru
+
+Pengungkapan patung kacang Zorp menyebabkan keheningan yang canggung, diikuti oleh ledakan tawa histeris dari beberapa anggota suku dan kemarahan yang membara dari yang lain. Zorp sendiri tampak tidak terpengaruh, mengagumi karyanya dengan bangga. "Ini adalah simbol efisiensi manajemen sumber daya," katanya dengan tenang. "Sebuah bukti abadi..."
+
+Pidatonya terputus oleh Fifi. Dalam upayanya untuk lebih dekat mengagumi "seni spiritual" (dia sekarang yakin patung itu adalah totem keberuntungan kacang), dia tersandung kakinya sendiri saat mencoba melakukan pose yoga purba yang rumit (Pose Bangau Bingung). Dia jatuh menabrak patung kacang itu.
+
+Dengan suara retakan yang memuakkan diikuti oleh bunyi *gedebuk* lengket yang menggema, Patung Zorp dari Pasta Kenari runtuh berkeping-keping. Pasta kacang dan potongan alpukat beterbangan ke mana-mana, melapisi dinding gua, anggota suku, dan Zorp sendiri dalam lapisan lengket berwarna coklat kehijauan.
+
+Anehnya, bencana lengket ini memiliki efek samping yang tidak terduga. Sebagian besar pasta kacang yang kaya nutrisi itu terlempar keluar gua dan mendarat di tanah kering di sekitar Lembah Alpukat Suci. Hujan pertama yang turun beberapa hari kemudian melarutkan pasta kacang itu ke dalam tanah, bertindak sebagai pupuk darurat yang sangat efektif. Pohon-pohon alpukat, yang tampaknya menyukai diet kacang yang tidak disengaja ini, mulai pulih secara perlahan.
+
+Sementara itu, Gronk, dengan enggan bekerja sama dengan Ugga (yang setuju bahwa menemukan air lebih penting daripada memperdebatkan lemak untuk saat ini), menggunakan peta batu ungu untuk memimpin ekspedisi. Mereka mengikuti jalur sungai bawah tanah dan menemukan mata air tersembunyi yang melimpah, menyelamatkan suku dari kehausan. Batu ungu itu, ternyata, adalah peninggalan dari suku yang lebih tua dan lebih bijaksana yang memahami geologi lembah jauh lebih baik.
+
+Zorp, setelah dibersihkan dari lapisan kacang (sebuah proses yang memakan waktu berhari-hari dan melibatkan banyak kikisan dengan batu kasar), tidak dihukum berat. Bagaimanapun, dia adalah satu-satunya yang tahu cara kerja sistem formulir batu yang sekarang sudah terlanjur mapan. Sebagai kompromi, dia "dipromosikan" menjadi Kepala Departemen Seni dan Monumen Kacang Suku (sebuah posisi tanpa kekuasaan nyata) sementara Gronk diberi gelar baru: Kepala Inovasi Kuliner Nabati dan Penjaga Batu Berpeta (yang terutama melibatkan lebih banyak formulir batu dari Zorp).
+
+Kehidupan di Suku Batu Mengkilap kembali ke keadaan normal yang absurd. Alpukat dan lemak mamut sekarang hidup berdampingan dalam harmoni yang agak tegang. Ugga kadang-kadang terlihat diam-diam mencocol sepotong daging mamut panggang ke dalam lumatan hijau Gronk ketika dia pikir tidak ada yang melihat. Fifi telah beralih ke tren baru: mengunyah tanah liat berwarna cerah ("Detoksifikasi bumi," klaimnya). Dan Zorp sudah mulai merencanakan patung berikutnya – kali ini mungkin terbuat dari biji bunga matahari dan lumpur sungai, dalam skala yang lebih megah. Pergulatan antara tradisi, inovasi, birokrasi, dan obsesi aneh terus berlanjut, satu lumatan hijau dan satu formulir batu pada satu waktu.
+
+---
+**Illustration:** "A chaotic prehistoric cave scene. In the center, a life-sized statue of a grumpy-looking caveman with a unibrow, made entirely of sticky, lumpy peanut paste and avocado chunks, is dramatically collapsing. Another caveman (Zorp), covered head-to-toe in the sticky mess, looks on in horror. Other cavepeople react with a mixture of shock, laughter, and disgust. One cavewoman (Fifi) is tangled at the base of the statue, having apparently knocked it over while attempting a ridiculous yoga pose. In the background, another caveman (Gronk) is excitedly showing a glowing purple flat stone map to a skeptical, heavily bearded caveman chief (Ugga)."

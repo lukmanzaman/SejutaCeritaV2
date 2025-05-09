@@ -1,0 +1,90 @@
+# Balada Umbi Berkilau dan Kerang Pemalu
+
+Di desa Pantai Umbi Berkilau, di mana pasirnya terasa aneh seperti parutan kelapa kering dan ombaknya berbisik resep sambal terasi, hiduplah seorang pemuda bernama Leto Lempok. Leto bukan nelayan biasa; jaringnya lebih sering menangkap lamunan daripada ikan, dan perahunya lebih sering digunakan untuk merenungkan bentuk awan yang mirip kroket kentang daripada mencari nafkah. Ambisi terpendamnya, yang ia rahasiakan bahkan dari camar laut yang paling usil sekalipun, adalah menjadi pematung singkong terhebat se-nusantara, atau setidaknya se-kecamatan.
+
+## Kegelisahan di Bawah Pohon Ketapang Beraroma Getuk
+
+Pantai Umbi Berkilau memiliki satu obsesi kolektif yang mengalahkan kecintaan mereka pada kerupuk udang: Festival Singkong Mutiara tahunan. Acara ini bukan sekadar pesta panen biasa. Ini adalah ajang adu gengsi, pamer keahlian budidaya umbi-umbian paling aneh, dan puncaknya adalah perebutan Singkong Mutiara Khayangan. Konon, singkong legendaris ini, yang hanya tumbuh setahun sekali di kebun terpencil milik Pak Gembus yang eksentrik, memiliki daging selembut puding sutra dan di intinya bersemayam sebutir mutiara sempurna yang kilaunya bisa membuat lampu petromaks merasa minder.
+
+Leto duduk di bawah pohon ketapang yang anehnya beraroma seperti getuk lindri hangat, memandangi laut dengan tatapan kosong. Festival tinggal seminggu lagi, dan ia belum punya strategi. Tahun lalu, ia mencoba membuat patung singkong berbentuk ikan pari yang sedang bermain ukulele, tapi karyanya malah dikira gumpalan adonan gagal oleh dewan juri yang terdiri dari tiga ekor kepiting yuyu paling senior di desa. Tahun ini, ia bertekad merebut Singkong Mutiara Khayangan itu sendiri. Bukan untuk dimakan, tentu saja—gagasan memakan karya seni potensial terasa barbar baginya—tapi untuk dipahat menjadi mahakarya: replika dugong merenung dalam skala 1:20.
+
+Motivasinya bukan hanya ambisi artistik. Ada Nyi Rengginang, sang primadona desa, penari interpretatif paling berbakat yang menggunakan rumput laut sebagai medium ekspresinya. Nyi Rengginang terkenal irit bicara, lebih suka menyampaikan perasaannya lewat gerakan gemulai pinggulnya saat menirukan tarian anemone laut atau curahan hati kerang bambu yang kesepian. Leto yakin, jika ia bisa mempersembahkan Singkong Mutiara Khayangan, Nyi Rengginang akan memberinya tarian spesial: mungkin tarian ubur-ubur jatuh cinta, atau bahkan—jika ia sangat beruntung—tarian ikan buntal yang mencoba bersin.
+
+"Melamun lagi, To?" Suara serak Kapten Karapas memecah lamunan Leto. Kapten Karapas adalah pensiunan pelaut bertangan satu (yang satu lagi konon ditukar dengan resep rahasia membuat abon ikan tongkol super pedas di pelabuhan antah berantah) yang kini menghabiskan masa tuanya mencari harta karun imajiner dan mengomentari arah angin. "Mikirin mutiara di singkong itu, ya? Hah! Itu bukan sekadar mutiara, Nak. Itu kunci! Kunci ke lokasi kapal Portugis yang karam ratusan tahun lalu, penuh peti berisi... kerupuk kemplang kualitas ekspor!"
+
+Leto hanya menghela napas. Teori Kapten Karapas selalu berubah-ubah. Minggu lalu, ia yakin mutiara itu adalah alat komunikasi alien. "Saya hanya berpikir, Kapten," jawab Leto diplomatis. "Bagaimana cara terbaik mengapresiasi keindahan singkong."
+
+Kapten Karapas tertawa terbahak-bahak, membuat burung camar di dekatnya terbang kaget. "Apresiasi terbaik itu kalau sudah jadi keripik, Nak! Renyah, gurih, mantap!"
+
+## Saingan Sengit dan Singkong Berpendar
+
+Persaingan merebut Singkong Mutiara Khayangan tidak main-main. Selain Kapten Karapas dengan teori konspirasi kerupuknya, ada Bu Broto. Wanita tangguh ini adalah ratu tak terbantahkan di dunia persingkongan Pantai Umbi Berkilau. Kebunnya dipenuhi varietas singkong hasil rekayasa genetika pribadinya yang aneh-aneh: singkong rasa durian montong, singkong yang kulitnya bisa dikupas seperti pisang, dan yang paling baru, singkong 'Luminos' yang diklaimnya bisa berpendar lembut dalam gelap setelah disiram air kelapa muda pilihan.
+
+"Singkong Mutiara Pak Gembus itu kuno!" seru Bu Broto suatu sore di warung kopi Pak Kumis, sambil memamerkan sepotong singkong Luminos-nya yang memang memancarkan cahaya kehijauan samar, cukup untuk membaca label komposisi di bungkus biskuit. "Teknologi, Leto, teknologi! Singkong saya ini masa depan. Bisa jadi lampu darurat kalau PLN ngadat. Apa hebatnya mutiara kalau dibandingkan cahaya praktis?"
+
+Leto mencoba membantah bahwa keindahan mutiara itu abstrak dan tidak bisa dibandingkan dengan fungsi lampu darurat, tapi argumennya tenggelam oleh suara Bu Broto yang menjelaskan potensi pasar global untuk singkong berpendar sebagai alternatif lampu tidur ramah lingkungan.
+
+Di tengah persaingan ini, ada Pak Gembus sendiri, sang maestro penanam Singkong Mutiara Khayangan. Pak Gembus tinggal di gubuk kecil di ujung tanjung, ditemani koleksi batu karang berbentuk unik dan seekor kucing belang tiga bernama 'Mayones' yang hobi tidur di dalam keranjang bekas jaring ikan. Pak Gembus jarang turun ke desa, lebih suka berkomunikasi lewat surat yang ditulis di atas daun lontar kering menggunakan tinta cumi-cumi. Rahasia kesuburan singkongnya, menurut gosip yang beredar, adalah air penyiraman khusus: air hujan yang ditampung dalam tempurung kelapa gading lalu disaring perlahan melewati lapisan-lapisan cangkang kerang mutiara purba yang ia temukan di sebuah gua tersembunyi.
+
+"Air kerang itu," bisik Pak Gembus dalam satu-satunya kesempatan Leto berhasil menemuinya setahun lalu, "memberi jiwa pada tanah, dan tanah yang berjiwa akan menumbuhkan umbi yang menyimpan rahasia lautan." Setelah berkata begitu, Pak Gembus kembali sibuk menyusun batu karangnya, membentuk formasi yang menurutnya adalah diagram konstelasi bintang Pari yang sedang makan siang.
+
+Leto tahu, ia tidak mungkin menandingi teknologi Bu Broto atau mendapatkan akses ke air keramat Pak Gembus. Ia harus mencari cara lain. Cara yang lebih... artistik.
+
+## Eksperimen Gagal dan Filosofi Plankton
+
+Terinspirasi oleh cerita Pak Gembus tentang 'jiwa lautan', Leto memutuskan melakukan eksperimennya sendiri. Ia mengumpulkan berbagai jenis kerang di pantai: kerang dara, kerang hijau, kerang simping, bahkan beberapa cangkang keong macan yang ditinggalkan penghuninya. Ia menumbuk cangkang-cangkang itu hingga menjadi bubuk halus, mencampurnya dengan pupuk kompos buatannya sendiri (yang bahan utamanya adalah sisa kulit pisang dan ampas kopi), lalu menaburkannya di sekitar batang beberapa pohon singkong liar yang tumbuh di belakang rumahnya.
+
+Hasilnya? Singkongnya tumbuh dengan antusiasme yang mencurigakan, daunnya menjadi lebih lebar dari tampah, tapi umbinya keras seperti batu dan rasanya getir seperti kenangan mantan. Eksperimen kedua melibatkan perendaman bibit singkong dalam air laut yang telah didiamkan semalaman bersama beberapa tiram segar yang ia beli di pasar ikan (dengan harapan 'esensi mutiara'-nya akan meresap). Hasilnya lebih buruk: bibitnya layu dan mengeluarkan bau amis yang membuat kucing-kucing tetangga berkumpul sambil memasang tampang menghakimi.
+
+Putus asa, Leto kembali ke pantai pada suatu malam yang gelap gulita. Ia duduk di tepi air, memandangi riak-riak kecil yang diterangi cahaya bulan sabit. Tiba-tiba, ia melihat sesuatu yang aneh. Di antara alga dan buih ombak, ada kerlip-kerlip cahaya biru kehijauan yang menari-nari. Plankton berpendar. Ia pernah mendengar cerita nelayan tua tentang ini, plankton jenis *Noctiluca Scintillans* yang hanya muncul pada malam-malam tertentu, konon saat arus bawah laut membawa nutrisi langka dari palung terdalam.
+
+Leto mendekat, terpesona oleh tarian cahaya itu. Iseng, ia menyendok sedikit air bercahaya itu dengan tangannya. Plankton itu berkerlip lebih terang di telapak tangannya. Tanpa pikir panjang, mungkin karena sudah terlalu banyak menghirup udara laut yang asin dan aroma samar getuk dari pohon ketapang, Leto mulai berbicara pada plankton itu.
+
+"Wahai makhluk-makhluk kecil bercahaya," gumam Leto. "Kalian pasti tahu rahasia lautan. Apakah benar kerang bisa memberi jiwa pada singkong? Apakah mutiara benar-benar menyimpan kebijaksanaan, atau hanya kalsium karbonat yang dibentuk dengan indah?"
+
+Anehnya, kerlipan plankton itu seolah merespons. Mereka berkumpul membentuk pola-pola abstrak yang berubah-ubah. Mungkin hanya ilusi optik, atau efek kelelahan dan terlalu banyak makan singkong gagal, tapi Leto merasa seperti sedang menyaksikan semacam tarian kosmik versi mikro. Ia tidak mendapat jawaban jelas tentang singkong dan mutiara, tapi entah kenapa, ia merasa sedikit lebih tenang. Mungkin, pikirnya, keindahan itu tidak harus 'dimiliki' atau 'dimenangkan'. Mungkin cukup dengan mengamatinya, seperti mengamati plankton ini.
+
+Tiba-tiba, sebuah ide gila melintas di benaknya. Bagaimana jika... bagaimana jika ia tidak perlu Singkong Mutiara Khayangan itu? Bagaimana jika ia bisa *menciptakan* keindahannya sendiri?
+
+## Patung Singkong Bercahaya dan Kepiting Sinkronis
+
+Leto bekerja tanpa henti selama tiga hari tiga malam berikutnya. Ia memilih singkong terbaik dari kebunnya sendiri – bukan yang paling besar atau paling sempurna bentuknya, tapi yang memiliki tekstur paling menarik dan urat-urat yang tampak seperti peta sungai kuno. Dengan pisau ukir warisan kakeknya (yang lebih sering dipakai untuk mengupas mangga daripada mengukir), ia mulai membentuk. Bukan dugong merenung, tapi sesuatu yang lebih spontan: bentuk abstrak yang terinspirasi dari tarian plankton berpendar dan lekuk cangkang kerang Nautilus.
+
+Kemudian, datanglah bagian tersulit. Mengingat cahaya plankton *Noctiluca Scintillans*, Leto punya ide. Ia mengumpulkan lendir dari jenis rumput laut tertentu yang tumbuh di bebatuan karang saat surut, yang diketahui oleh nelayan setempat memiliki sifat *bioluminescent* samar jika digosok dengan benar. Ia mencampurkan lendir itu dengan sedikit getah damar bening dan—setelah percobaan yang cukup lama dan beberapa kali hampir membakar alisnya—berhasil menciptakan lapisan tipis transparan yang jika dioleskan ke permukaan singkong ukirnya dan terkena udara malam, akan memancarkan cahaya biru kehijauan lembut, mirip dengan plankton yang dilihatnya.
+
+Untuk sentuhan akhir, ia menempelkan beberapa kepingan cangkang kerang abalone kecil yang mengkilap di beberapa titik strategis pada ukirannya, memantulkan cahaya samar dari lapisan lendir rumput laut itu. Hasilnya bukanlah Singkong Mutiara Khayangan, tapi 'Singkong Samudera Berbisik', mahakarya pribadinya.
+
+Sementara itu, desa semakin riuh menyambut festival. Bu Broto sibuk mempersiapkan presentasi singkong Luminos-nya dengan proyektor mini dan grafik penjualan imajiner. Kapten Karapas terlihat mondar-mandir di pantai dengan detektor logam rakitan sendiri yang lebih sering mendeteksi tutup botol limun daripada harta karun. Nyi Rengginang berlatih tarian barunya di dermaga—kali ini sepertinya interpretasi dramatis tentang kehidupan seekor teripang yang terjebak macet di terumbu karang.
+
+Ada juga atraksi sampingan yang tak kalah absurd: Lomba Renang Sinkronisasi Kepiting Bakau. Para nelayan melatih tim kepiting mereka untuk melakukan formasi rumit di kolam air asin buatan, diiringi musik gamelan versi dangdut koplo. Hadiahnya adalah pasokan umpan cacing laut selama setahun penuh.
+
+## Puncak Festival dan Dugong yang Bingung
+
+Hari festival tiba. Udara dipenuhi aroma singkong rebus, singkong goreng, getuk, tiwul, dan berbagai olahan umbi lainnya yang namanya pun Leto tak hafal. Stan-stan berjejer memamerkan singkong aneka bentuk dan ukuran. Ada singkong ungu seukuran lengan orang dewasa, singkong kuning beraroma pandan, bahkan singkong mini yang diklaim bisa meningkatkan daya ingat (meskipun penjualnya sendiri lupa di mana ia memarkir gerobaknya).
+
+Presentasi Bu Broto dengan singkong Luminos-nya cukup mengesankan, terutama saat ia mematikan lampu panggung dan singkongnya benar-benar bersinar cukup terang untuk melihat ekspresi kagum (atau mungkin bingung) di wajah penonton. Kapten Karapas mencoba 'membuktikan' teorinya dengan memindai Singkong Mutiara Khayangan (yang dipajang di panggung utama dalam kotak kaca berpendingin) dengan detektor logamnya, yang tentu saja hanya berbunyi 'bip' monoton tanpa arti.
+
+Akhirnya, tiba giliran Pak Gembus naik ke panggung. Ia membawa Singkong Mutiara Khayangan itu dengan hati-hati. Singkong itu memang tampak istimewa: kulitnya halus kecoklatan, bentuknya proporsional sempurna. Pak Gembus, dengan suara pelan dan sedikit bergetar, menjelaskan filosofi air kerangnya, tentang keseimbangan alam dan bagaimana mutiara di dalam singkong itu adalah simbol harmoni antara daratan dan lautan.
+
+Kemudian, tiba saatnya pengumuman pemenang kategori "Inovasi Persingkongan". Leto, dengan gugup, membawa 'Singkong Samudera Berbisik'-nya ke depan. Saat ia meletakkannya di meja juri, dan lapisan lendir rumput laut itu mulai bereaksi dengan udara senja, memancarkan cahaya biru kehijauan lembut yang dipantulkan oleh kepingan abalone, terdengar gumaman kekaguman dari penonton.
+
+Namun, sebelum juri (yang masih terdiri dari tiga kepiting yuyu senior yang sama, kini memakai topi kertas kecil) sempat memberikan penilaian, terjadi kekacauan. Seekor dugong besar—benar-benar besar, sebesar minibus—tiba-tiba muncul dari laut, tertarik oleh keramaian atau mungkin aroma getuk yang terbawa angin. Dugong itu tampak bingung, matanya yang lembut berkedip-kedip melihat lampu warna-warni dan kerumunan manusia. Ia bergerak perlahan ke arah panggung, mungkin mengira Singkong Mutiara Khayangan yang berkilau itu adalah sejenis lamun raksasa yang lezat.
+
+Orang-orang panik. Kapten Karapas mencoba menghalau dugong itu dengan dayung patah sambil meneriakkan perintah dalam bahasa pelaut yang tidak dimengerti siapa pun, termasuk dirinya sendiri. Bu Broto dengan sigap menyalakan semua singkong Luminos-nya, berharap cahayanya akan menakuti mamalia laut itu, tapi dugong itu malah terlihat semakin tertarik.
+
+Di tengah kekacauan itu, Nyi Rengginang melangkah maju. Dengan tenang, ia mulai menari. Bukan tarian ubur-ubur atau teripang, tapi tarian baru yang lembut dan mengalir, meniru gerakan ombak tenang dan liukan rumput laut. Ia bergerak mendekati dugong itu, tariannya seolah berkomunikasi, menenangkan. Ajaibnya, dugong itu berhenti bergerak maju. Ia tampak terpukau oleh gerakan Nyi Rengginang. Perlahan, sangat perlahan, ia berbalik dan kembali ke laut, menghilang di bawah permukaan air dengan satu kibasan ekor yang anggun.
+
+## Makna Sebenarnya dan Tarian Rumput Laut
+
+Kekacauan mereda. Festival dilanjutkan, meskipun dengan suasana yang sedikit berbeda, lebih tenang dan penuh rasa heran. Juri kepiting, setelah berunding cukup lama (yang terlihat seperti mereka hanya saling mencapit tanpa tujuan), akhirnya mengumumkan pemenangnya. Bukan Singkong Mutiara Khayangan, bukan pula Singkong Luminos Bu Broto. Pemenang kategori Inovasi Persingkongan adalah 'Singkong Samudera Berbisik' karya Leto Lempok. Alasannya, menurut terjemahan Pak Kumis dari gerakan capit para juri, adalah karena karya Leto "memiliki kedalaman jiwa yang mengingatkan pada rasa ingin tahu seekor kerang saat pertama kali melihat bulan purnama." Interpretasi yang sangat puitis untuk seekor kepiting.
+
+Pak Gembus tersenyum bijak. Ia mendekati Leto. "Singkong Mutiara Khayangan itu," katanya pelan sambil menunjuk umbi legendaris di kotak kaca, "hanyalah singkong biasa yang tumbuh di tanah yang disiram dengan baik. Mutiara di dalamnya? Itu hanya kerikil bulat halus yang kebetulan tersangkut di akar saat aku menanamnya dulu. Aku biarkan saja karena tampak cantik. Keajaibannya bukan pada bendanya, Nak, tapi pada cerita dan harapan yang kita lekatkan padanya."
+
+Leto tertegun. Jadi, legenda itu... hanya kerikil? Ia hampir tertawa. Kapten Karapas tampak kecewa berat (impian kerupuk kemplangnya pupus), sementara Bu Broto bergumam tentang perlunya menambahkan fitur anti-dugong pada singkong Luminos generasi berikutnya.
+
+Malam itu, saat bintang-bintang mulai bertaburan di langit Pantai Umbi Berkilau, Leto berdiri di tepi pantai, memegang piala kemenangannya (yang berbentuk cangkul emas mini). Nyi Rengginang mendekatinya. Tanpa berkata apa-apa, ia mengambil segenggam rumput laut basah dari air dan mulai menari. Gerakannya lembut, mengalir, penuh ekspresi. Itu bukan tarian ubur-ubur jatuh cinta atau ikan buntal bersin. Itu adalah tarian yang menceritakan tentang nelayan muda yang memahat singkong, tentang plankton yang berbisik di malam hari, tentang keindahan yang ditemukan di tempat tak terduga. Itu adalah tarian untuk Leto.
+
+Leto tersenyum. Ia mungkin tidak mendapatkan Singkong Mutiara Khayangan yang asli, tapi ia mendapatkan sesuatu yang jauh lebih berharga: pengakuan atas seninya, pemahaman baru tentang makna keindahan, dan sebuah tarian rumput laut yang sangat personal. Ia memandang ukiran singkongnya yang masih berpendar lembut di tangannya, lalu ke arah laut yang tenang. Mungkin, menjadi pematung singkong di desa nelayan yang terobsesi pada umbi dan kerang tidak seburuk itu. Malah, mungkin cukup absurd dan indah.
+
+---
+**Illustration:** "A dimly lit beach scene at dusk in Pantai Umbi Berkilau. In the foreground, Leto Lempok, a young Indonesian man, proudly holds his award-winning cassava sculpture, 'Singkong Samudera Berbisik'. The abstractly carved cassava glows with a soft, bioluminescent blue-green light, studded with tiny iridescent abalone shell fragments. Nearby, Nyi Rengginang, an enigmatic woman, performs an interpretive dance using strands of wet seaweed, her movements fluid and expressive. In the background, the chaotic remnants of the 'Festival Singkong Mutiara' are visible: stalls with bizarrely shaped cassavas, confused-looking crabs wearing tiny paper hats, and the faint outline of a giant, bewildered dugong retreating into the ocean. The overall mood is whimsical, strange, and gently humorous."

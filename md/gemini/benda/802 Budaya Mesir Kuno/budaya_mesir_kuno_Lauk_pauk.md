@@ -1,0 +1,60 @@
+# Dekrit Perut Kerajaan Yang Paling Utama
+
+## Di Mana Semuanya Dimulai (Seperti Biasa, Dengan Kematian dan Kelaparan)
+
+Firaun Tutankh-Lauk, penguasa Mesir Hulu, Hilir, dan beberapa petak gurun yang sangat tidak menarik di antaranya, telah mangkat. Ini bukanlah peristiwa yang luar biasa di Mesir Kuno; firaun memang punya kecenderungan untuk mangkat, seringkali dengan cara yang melibatkan kalajengking yang salah tempat atau konspirasi sepupu yang ambisius. Namun, kematian Tutankh-Lauk agak berbeda. Dia tidak mangkat karena politik atau sengatan. Dia mangkat karena, konon menurut catatan papirus yang agak berminyak, tersedak tulang ikan lele Nil saat mencoba membuktikan bahwa ia bisa menelan ikan utuh dalam satu tegukan demi memenangkan taruhan dengan Duta Besar Nubia.
+
+Kematian ini, meskipun tragis dan agak memalukan, memicu klausul paling aneh dalam hukum waris kerajaan: Dekrit Perut Kerajaan. Dekrit ini, yang ditulis oleh Firaun Amenhotep IV yang terkenal eksentrik (sebelum ia mengganti namanya menjadi Akhenaten dan memutuskan matahari adalah satu-satunya dewa yang layak disembah, sebuah keputusan yang membuatnya sangat tidak populer di kalangan pendeta dewa-dewi lain yang tiba-tiba menganggur), menyatakan bahwa penerus firaun tidak hanya ditentukan oleh garis keturunan atau kekuatan militer, tetapi juga oleh kemampuan kerajaan untuk menyediakan persembahan lauk pauk terakhir yang *benar-benar* spektakuler untuk sang firaun yang mangkat. Lauk ini akan diabadikan resepnya di dinding makam, sebuah kehormatan yang dianggap lebih tinggi daripada memiliki piramida pribadi (yang, sejujurnya, mulai dianggap agak norak pada Dinasti ke-19).
+
+Maka, diumumkanlah Kompetisi Lauk Pauk Abadi. Kabar ini menyebar lebih cepat daripada banjir tahunan Sungai Nil, dibawa oleh pembawa pesan yang napasnya terengah-engah bukan karena lari, tapi karena mencoba menjelaskan aturan kompetisi yang ditulis dalam hieroglif birokratis yang begitu rumit hingga membuat Sphinx pun pusing.
+
+## Para Kontestan dan Juri yang Diragukan Kompetensinya
+
+Panggung utama kompetisi adalah dapur sementara yang didirikan di dekat lokasi pembangunan makam Tutankh-Lauk. Udara dipenuhi aroma bawang panggang, jintan yang digerus, dan kepanikan murni. Dua kontestan utama segera menjadi sorotan.
+
+Pertama, Ptolemy Pangsit, Kepala Koki Kerajaan saat ini. Seorang pria gempal dengan kumis melintang yang tampaknya memiliki kesadarannya sendiri, Ptolemy dikenal karena hidangan klasiknya yang rumit dan presentasinya yang mewah. Dia merasa kemenangan sudah di tangan. "Ini hanya formalitas," gumamnya kepada asistennya yang gemetaran, sambil memoles sendok emas bertatahkan zamrud warisan keluarganya – sendok yang sama yang konon pernah digunakan untuk menyuapi bayi Osiris (klaim yang sangat diragukan, bahkan oleh Ptolemy sendiri di saat-saat paling jujurnya). Sendok itu memiliki ukiran kecil aneh di gagangnya, pola spiral yang tampak seperti kesalahan pemahat mabuk.
+
+Pesaing utamanya adalah Nefertiti Nugget, seorang koki wanita misterius dari Oasis Siwa yang terpencil. Dia tiba dengan karavan yang ditarik oleh tiga unta pemurung dan membawa keranjang-keranjang berisi bahan-bahan yang membuat para koki istana lainnya saling berbisik ngeri. Ada pot tanah liat berisi "Air Mata Buaya Gurun Asli" (yang dia klaim menambah rasa asin yang unik dan sedikit melankolis), sekantong debu keperakan yang dia sebut "Esensi Meteorit Orion" (untuk "rasa *umami* kosmik"), dan yang paling aneh, sekandang kumbang scarab hidup yang berdengung resah. "Protein masa depan," katanya ceria kepada siapa saja yang cukup berani bertanya, sambil mengabaikan tatapan jijik mereka.
+
+Komite juri tidak kalah eksentriknya. Dipimpin oleh Ramses Rendang, seorang birokrat tingkat tinggi dari Kementerian Catatan dan Keluhan. Ramses lebih tertarik pada kelengkapan formulir pendaftaran kontestan daripada rasa makanan itu sendiri. Dia membawa setumpuk papirus dan pena buluh, siap mencatat setiap pelanggaran prosedur sekecil apa pun. Di sampingnya duduk Sekhmet Samosa, Pendeta Tinggi Kuil Singa Betina, seorang wanita dengan tatapan membara yang konon bisa membuat susu kerbau asam hanya dengan pandangannya. Reputasinya sebagai pencicip makanan legendaris, meskipun ada rumor bahwa dia kehilangan indra perasanya setelah insiden dengan cabai Habanero dari Punt bertahun-tahun lalu. Juri ketiga, Horus Hor-Fun, seorang juru tulis muda yang gugup, ditugaskan untuk mencatat kesan-kesan para juri utama, sebuah tugas yang membuatnya berkeringat lebih banyak daripada Ptolemy di dekat ovennya.
+
+## Kekacauan di Dapur Para Dewa (atau Setidaknya, Para Koki)
+
+Kompetisi dimulai dengan dentuman gong perunggu yang nyaring, yang secara tidak sengaja membangunkan beberapa mumi di nekropolis terdekat. Ptolemy Pangsit langsung beraksi, menginstruksikan para asistennya dengan campuran arogansi dan kepanikan yang nyaris histeris. Dia sedang menyiapkan hidangan andalannya: "Merpati Nil Panggang Isi Kurma dan Kacang Pistachio dengan Saus Anggur Merah Firaun." Presentasinya sempurna, aromanya klasik dan menggoda.
+
+Sementara itu, Nefertiti Nugget bekerja dengan tenang dan metodis. Dia menggiling kumbang scarab dengan lesung batu besar, menambahkan sejumput debu meteorit, beberapa tetes air mata buaya, dan bumbu-bumbu lain yang tidak dikenali siapa pun. Asap hijau tipis mengepul dari pancinya, membawa aroma yang... aneh. Tidak buruk, tapi jelas bukan sesuatu yang pernah tercium di dapur kerajaan sebelumnya. Horus Hor-Fun, sang juru tulis, mencatat dengan gemetar, "Kontestan Nefertiti tampaknya sedang mencoba memanggil entitas dari dimensi lain melalui medium kuliner. Atau mungkin hanya membuat gulai."
+
+Saat itulah insiden pertama terjadi. Seekor kucing kuil yang sangat dihormati (dan sangat gemuk), yang dikenal sebagai Bastet Baso, menyelinap ke area Ptolemy dan dengan gesit mencuri hati merpati terbaik yang sudah disiapkan. Ptolemy menjerit frustrasi, sebuah suara yang melengking tinggi dan membuat Ramses Rendang langsung mencatat: "Pelanggaran Tingkat Kebisingan Paragraf 7, Sub-bagian C."
+
+Ptolemy, kini dalam mode panik penuh, mencoba memperbaiki sausnya. Dia meraih sendok emasnya, mengaduk dengan liar. Tanpa dia sadari, salah satu zamrud kecil di gagang sendok itu terlepas dan jatuh – bukan ke dalam sausnya, tapi melayang sejenak di udara sebelum mendarat dengan bunyi 'plink' kecil di atas meja Nefertiti Nugget, tepat di sebelah tumpukan debu meteoritnya. Nefertiti, yang sedang fokus menggiling lebih banyak kumbang, tidak memperhatikan.
+
+Horus Hor-Fun, yang kebetulan sedang melihat ke arah Nefertiti pada saat itu, melihat zamrud itu. Namun, dalam kondisi gugup dan pencahayaan dapur yang remang-remang, dia salah mengira. Dia mencatat: "Kontestan Nefertiti menambahkan 'batu bercahaya' misterius ke dalam ramuannya. Mungkin berasal dari meteorit yang sama? Atau gigi dewa Anubis? Perlu verifikasi lebih lanjut dengan Departemen Batu dan Mineral." Kesaksiannya, tentu saja, sama sekali tidak bisa diandalkan.
+
+## Penjurian yang Menentukan (dan Sangat Membingungkan)
+
+Waktu penjurian tiba. Hidangan-hidangan disajikan di depan para juri dengan segala kemegahan (atau keanehan). Hidangan Ptolemy, meskipun kehilangan satu hati merpati, masih tampak mengesankan. Ramses Rendang memeriksa presentasinya, mengukur jarak antar elemen dengan penggaris kecil, dan mengangguk puas. "Formulir presentasi: lengkap," gumamnya. Sekhmet Samosa mencicipi sepotong kecil. Ekspresinya tidak berubah. "Tekstur merpati dapat diterima," katanya datar. "Sausnya... agak terlalu *aman*. Kurang gigitan. Seperti birokrasi yang terlalu efisien." Ptolemy menelan ludah.
+
+Kemudian giliran hidangan Nefertiti: "Gulai Kumbang Gurun Berkilau dengan Taburan Debu Bintang." Warnanya hijau kecoklatan yang meragukan, dengan kilauan-kilauan kecil di permukaannya. Aromanya kuat dan menusuk hidung. Ramses Rendang ragu-ragu. "Apakah kumbang ini terdaftar dalam Inventaris Bahan Makanan Kerajaan Edisi ke-4?" tanyanya curiga. Nefertiti hanya tersenyum misterius.
+
+Sekhmet Samosa, tanpa ragu, menyendok gulai itu. Dia mengunyah perlahan, matanya menyipit. Keheningan menyelimuti area penjurian. Tiba-tiba, matanya melebar. "Ini..." bisiknya, suaranya serak karena emosi (atau mungkin tersedak). "Ini... LUAR BIASA!"
+
+Ramses Rendang terkejut. Horus Hor-Fun hampir menjatuhkan papirusnya. Ptolemy Pangsit memucat.
+
+"Rasa *umami* kosmik yang dijanjikan!" seru Sekhmet. "Keasinan melankolis yang sempurna! Dan tekstur renyah dari... yah, dari apa pun ini! Tapi ada satu hal..." Dia mengambil sesuatu yang berkilauan dari mulutnya. "Apa ini? Sedikit terlalu keras untuk menjadi bumbu."
+
+Ramses Rendang mengambil benda kecil itu. Dia memeriksanya di bawah cahaya lentera. Itu adalah zamrud kecil. Dia melihat ke arah Nefertiti, lalu ke arah Ptolemy yang kini berkeringat deras. Dia teringat sesuatu. Dia meminta untuk melihat sendok emas Ptolemy. Dengan tangan gemetar, Ptolemy menyerahkannya. Ramses membandingkan zamrud di tangannya dengan tempat kosong di gagang sendok. Cocok sempurna. Dia bahkan mengenali pola ukiran aneh di serpihan zamrud itu, cocok dengan ukiran di gagang sendok.
+
+"Aha!" seru Ramses, bukan karena rasa, tapi karena menemukan pelanggaran prosedur. "Kontaminasi antar-hidangan! Pelanggaran Peraturan Sanitasi Pasal 12, Ayat 5! Dan penggunaan perhiasan sebagai bumbu, jelas tidak tercantum dalam resep!"
+
+## Epilog yang Sama Sekali Tidak Memuaskan
+
+Kekacauan pun terjadi. Nefertiti bersikeras bahwa zamrud itu adalah bagian dari "kejutan geologis" dalam hidangannya. Ptolemy mencoba menyalahkan kucing kuil. Sekhmet Samosa menuntut hidangan penutup karena penjurian lauk utama jelas gagal total. Horus Hor-Fun pingsan karena terlalu banyak mencatat inkonsistensi.
+
+Pada akhirnya, Ramses Rendang, setelah kehabisan tinta dan kesabaran, memutuskan bahwa kedua kontestan didiskualifikasi. Ptolemy karena kecerobohan yang membahayakan (dan karena sausnya memang agak membosankan). Nefertiti karena menggunakan bahan ilegal (zamrud kerajaan) dan gagal mengisi Formulir Deklarasi Kumbang (Formulir K-27B).
+
+Karena tidak ada pemenang, dan makam Tutankh-Lauk harus segera disegel sebelum arwahnya mulai mengeluh tentang layanan kamar yang buruk di alam baka, sebuah keputusan darurat dibuat. Resep yang akan diukir di dinding makam Firaun Tutankh-Lauk, sang pencinta kuliner, bukanlah mahakarya Ptolemy atau inovasi aneh Nefertiti. Melainkan resep paling dasar dan membosankan yang bisa mereka temukan: "Roti Kering Dua Kali Panggang dan Air Nil yang Sudah Disaring."
+
+Konon, hingga hari ini, para arkeolog bingung mengapa makam firaun yang terkenal rakus ini hanya dihiasi resep makanan penjara. Beberapa teori melibatkan kultus rahasia penyembah kesederhanaan, sementara yang lain menduga itu adalah lelucon rumit dari para pemahat. Kebenarannya, tentu saja, jauh lebih absurd dan melibatkan seekor kucing pencuri, sendok bertuah yang ceroboh, kumbang berkilau, dan birokrasi makanan yang paling kaku dalam sejarah peradaban manusia. Dan mungkin, hanya mungkin, arwah Tutankh-Lauk di alam baka akhirnya menemukan kedamaian dalam kesederhanaan roti kering, setelah trauma tersedak ikan lele. Atau mungkin dia hanya sangat, sangat lapar.
+
+---
+**Illustration:** "An absurd scene in ancient Egypt: Three judges sit at a stone table. One judge, a stern bureaucrat (Ramses Rendang), meticulously examines a small green emerald with a magnifying glass. Another judge, a fierce-looking priestess (Sekhmet Samosa), has wide, amazed eyes and points excitedly at a bowl of unappetizing greenish-brown stew with tiny sparkles. The third judge (Horus Hor-Fun) has fainted face-first onto his papyrus scroll. In front of them is the offending stew (Nefertiti Nugget's 'Gulai Kumbang Gurun Berkilau'). In the background, a flustered, chubby chef (Ptolemy Pangsit) sweats profusely, holding a golden spoon missing a gem, while a fat temple cat (Bastet Baso) nonchalantly grooms itself nearby. Style: Humorous cartoon, slightly surreal, reminiscent of Terry Pratchett book covers."

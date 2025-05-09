@@ -1,0 +1,128 @@
+# Perang Tinta Lavender Antar Birokrasi
+
+## Prolog: Kehidupan di Palung Arsip
+
+Namaku Juminten Pusponegoro. Dan ya, nama itu adalah kombinasi yang sama absurdnya dengan pekerjaanku. Aku adalah Staf Pelaksana Urusan Kearsipan Golongan II/c di Kementerian Koordinasi Hal-Hal Yang Seharusnya Tidak Perlu Dikoordinasikan, atau lebih sering disebut Kemenko H2YSTPDK oleh mereka yang cukup sial untuk berurusan dengannya, atau cukup malas untuk mengucapkan nama panjangnya yang membengkak seperti birokrasi itu sendiri. Kantor kami, sebuah labirin beton abu-abu yang sepertinya dirancang oleh seseorang yang sangat membenci cahaya matahari dan kebahagiaan, adalah tempat di mana dokumen-dokumen lahir hanya untuk dikubur dalam lemari besi berkarat, menunggu pelapukan atau revisi peraturan yang lebih tidak masuk akal.
+
+Tugasku, secara teori, adalah memastikan bahwa setiap lembar kertas yang pernah melewati pintu gedung ini – mulai dari memo tentang penggunaan staples yang benar hingga risalah rapat tentang standar ketebalan irisan mentimun untuk sandwich rapat pimpinan – diklasifikasikan, diberi nomor, dan disimpan dengan rapi. Dalam praktiknya, aku lebih banyak menghabiskan waktu untuk mencoba memahami mengapa robot fotokopi kami, sebuah artefak purba bernama "Banshee 3000", bersikeras mengeluarkan suara lengkingan seperti paus sperma yang sedang patah hati setiap kali diminta menyalin lebih dari tiga lembar. Aku curiga ia menyimpan dendam pribadi terhadap konsep efisiensi.
+
+Kehidupan di palung arsip ini biasanya berjalan dengan ritme yang monoton, hanya diselingi oleh bunyi *klik* sporadis dari stapler, desahan kolektif saat jam makan siang tertunda karena rapat dadakan tentang "Optimalisasi Penggunaan Kertas Toilet Lintas Direktorat", dan tentu saja, simfoni ratapan dari Banshee 3000. Tapi hari ini, ada getaran berbeda di udara. Bukan getaran dari gempa bumi atau mesin bor konstruksi di sebelah (meskipun itu juga sering terjadi), melainkan getaran ambisi birokratis yang pekat dan sedikit berbau kapur barus.
+
+Pusat dari medan gaya aneh ini adalah ruangan Kepala Biro Tata Laksana Stempel Strategis, Bapak Raden Mas Aryo Penangsang Sastrodimulyo III. Sosoknya menjulang—bukan secara fisik, karena tingginya rata-rata saja—tetapi dalam aura kepentingan diri yang ia pancarkan. Kumisnya, yang dirawat dengan presisi seorang ahli bonsai, akan bergetar hebat setiap kali ia berbicara tentang subjek favoritnya: stempel. Dan bukan sembarang stempel. Oh, tidak. Pak Aryo terobsesi dengan artefak suci birokrasi, mahkota permata dari segala cap dan tera: Stempel Persetujuan Definitif Tingkat Absolut, atau SPDETA.
+
+SPDETA bukanlah stempel biasa. Legenda kantor mengatakan ia terbuat dari emas murni hasil leburan piala lomba makan kerupuk antar departemen tahun 1978, dengan gagang bertatahkan batu akik bacan doko palsu kualitas super. Lebih penting lagi, satu cap dari SPDETA pada dokumen apa pun konon memberinya status hukum yang setara dengan dekrit ilahi, mampu menembus lapisan birokrasi paling tebal sekalipun. Tentu saja, belum ada yang pernah benar-benar melihatnya digunakan, tapi itu tidak menghentikan Pak Aryo untuk menjadikannya tujuan hidupnya. Ia percaya, dengan keyakinan seorang fanatik, bahwa memiliki SPDETA adalah kunci menuju puncak kekuasaan birokrasi—apapun artinya itu. Aku pribadi curiga ia hanya ingin menggunakannya untuk menyetujui klaim reimburse biaya parkirnya yang selalu ditolak.
+
+"Juminten!" Suara Pak Aryo menggema dari ruangannya, memecah keheningan relatif di departemen kami (kecuali suara Banshee 3000 yang sedang mencoba meniru suara lumba-lumba tersedak). "Bawakan aku Formulir Permohonan Akuisisi Aset Strategis Kategori Alfa-Plus, rangkap tujuh, segera!"
+
+Aku mendesah. Formulir itu sendiri adalah sebuah mahakarya birokrasi yang berlebihan, setebal novel detektif murahan dan membutuhkan sidik jari dari setidaknya tiga saksi yang tidak memiliki hubungan darah atau utang piutang. Dan tentu saja, harus diisi dengan tinta biru dongker standar ISO 9001:2015. "Baik, Pak," sahutku, mulai menggali tumpukan kertas di mejaku yang tingginya sudah menyaingi Gunung Semeru skala HO.
+
+Saat aku sedang berjibaku dengan formulir laknat itu, Pak Bejo, petugas kebersihan senior kami yang bijaksana—atau setidaknya, lebih bijaksana daripada kebanyakan pejabat di sini—menyapu lantai di dekat mejaku. Beliau berhenti sejenak, menyandarkan sapunya, dan berbisik dengan nada konspiratif.
+
+"Neng Juminten, itu tinta stempel baru Pak Aryo baunya aneh, ya?"
+
+Aku mengendus udara. Memang ada aroma samar yang tidak biasa. "Aneh gimana, Pak?"
+
+"Kayak... kayak tanah habis hujan campur bunga lavender," kata Pak Bejo, mengerutkan kening. "Biasanya kan cuma bau bahan kimia murah."
+
+Aku mengangkat bahu. "Mungkin Pak Aryo lagi coba merek baru yang ramah lingkungan, Pak. Biar dapat poin citra positif." Aku terlalu sibuk mencari kolom isian 'Nomor Induk Kependudukan Nenek Buyut dari Pihak Ibu' di formulir untuk terlalu memikirkannya. Bau aneh? Di kantor ini, bau aneh adalah bagian dari dekorasi. Aku kembali fokus pada formulir, sama sekali tidak menyadari bahwa keluhan sederhana Pak Bejo tentang aroma tinta itu adalah awal dari sebuah opera sabun birokrasi yang akan membuat intrik kerajaan paling rumit pun terlihat seperti permainan congklak anak TK.
+
+## Awan Gelap Menggantung di Atas Koordinasi
+
+Kabar itu datang bukan melalui memo resmi atau rapat koordinasi—cara-cara itu terlalu efisien dan jelas untuk standar Kemenko H2YSTPDK. Kabar itu merayap melalui gosip di pantry, bisikan di dekat dispenser air galon, dan pesan berantai WhatsApp yang penuh emoji tidak relevan. Kementerian Meteorologi, Klimatologi, dan Fenomena Langit Lainnya (Kemen MKFL), departemen yang tugas utamanya adalah memberitahu kita apakah besok perlu bawa payung atau tidak (dan seringkali salah), ternyata juga mengincar SPDETA.
+
+Otak di balik manuver ini adalah Kepala Sub-Direktorat Verifikasi Bentuk Awan, Ibu Dra. Hj. Esmeralda Kartini van der Wijck, M.Si. Namanya saja sudah terdengar seperti kombinasi gelar bangsawan Eropa, pahlawan nasional, dan tesis pascasarjana. Bu Esmeralda adalah antitesis dari Pak Aryo. Jika Pak Aryo adalah letusan gunung berapi emosi birokratis, Bu Esmeralda adalah gletser yang bergerak lambat namun mematikan. Dingin, penuh perhitungan, dengan tatapan mata yang bisa membekukan kopi panas dari jarak sepuluh meter. Kacamata bacanya sering melorot ke ujung hidung saat ia sedang merencanakan sesuatu, yang menurut pengamatanku, adalah hampir setiap saat.
+
+Mengapa Kemen MKFL, sebuah kementerian yang urusannya dengan langit, menginginkan stempel emas darat yang gemerlap? Teoriku saat itu sederhana: gengsi. Mungkin Bu Esmeralda ingin menyetempel laporan prakiraan cuacanya dengan SPDETA agar terlihat lebih absolut, meskipun isinya tetap saja bersifat probabilistik. "Cerah Berawan dengan Kemungkinan Hujan Lokal dan Cap Emas Absolut," begitu mungkin bunyinya. Atau mungkin ia hanya bosan memverifikasi bentuk awan kumulonimbus dan ingin sedikit drama antar-kementerian. Siapa yang tahu? Logika seringkali menjadi korban pertama dalam perang birokrasi.
+
+Yang jelas, persaingan dimulai. Bukan dengan deklarasi perang terbuka, tapi dengan serangkaian manuver licik tingkat rendah yang khas. Mesin fotokopi Kemenko H2YSTPDK (Banshee 3000 yang malang) tiba-tiba mengalami serangkaian "gangguan teknis misterius" yang membuatnya hanya bisa mencetak gambar awan sirus. Memo-memo penting dari kantor Pak Aryo secara ajaib salah alamat dan berakhir di Divisi Analisis Pola Migrasi Burung Walet Kemen MKFL. Balasannya tak kalah halus: laporan data curah hujan bulanan Kemen MKFL dikirim ke Kemenko H2YSTPDK dalam format file *spreadsheet* yang hanya bisa dibuka oleh komputer buatan tahun 1998 yang sudah lama pensiun.
+
+Pak Aryo, tentu saja, tidak tinggal diam. Beliau meluncurkan apa yang disebutnya "Operasi Cap Jempol Emas". Ini bukanlah operasi militer, melainkan serangkaian prosedur birokratis yang dirancang untuk membuat Kemen MKFL tenggelam dalam lautan kertas. Beliau menciptakan formulir baru: "Formulir Pernyataan Minat Akuisisi Stempel Strategis Antar-Lembaga (FPMA SSA-L)", yang harus diisi rangkap sembilan, dilampiri dengan surat rekomendasi dari minimal dua pejabat eselon II yang berbeda departemen, dan tentu saja, distempel dengan stempel kepala biro masing-masing (yang ironisnya, bukan SPDETA).
+
+Sementara itu, Agus Beling, kurir antar-kementerian kami yang nasibnya sepertinya ditulis oleh penulis komedi tragedi, menjadi pion yang malang dalam permainan ini. Suatu hari, paket berisi "Revisi Kelima Belas Pedoman Ukuran Huruf Standar untuk Kop Surat Resmi" yang harus dikirim ke Kemen MKFL, kembali dengan catatan "Penerima tidak dapat ditemui karena sedang mengamati formasi awan lentikularis langka di Puncak." Hari berikutnya, saat mengantar sampel kertas HVS A4 80 gram ke Kemenko H2YSTPDK, Agus terjebak hujan badai lokal yang anehnya hanya terjadi tepat di atas motornya selama lima belas menit, merusak seluruh sampel. Agus mulai curiga ada konspirasi cuaca yang menargetkannya secara pribadi. Aku hanya bisa menepuk pundaknya dan memberinya tisu.
+
+Aku, sebagai narator yang (mungkin) tidak sepenuhnya objektif, mencoba mencatat semua kekonyolan ini dalam buku catatan rahasiaku (yang sampulnya bergambar kucing naik sepeda roda satu). Aku yakin seyakin-yakinnya bahwa ini semua adalah tentang perebutan SPDETA yang berkilauan itu. Bu Esmeralda, dengan dinginnya, pasti menginginkan simbol kekuasaan itu untuk agendanya sendiri yang entah apa. Mungkin ia ingin menjadi Ratu Awan atau semacamnya. Fokusku terpaku pada stempel emas itu, sama seperti Pak Aryo. Kami berdua, dalam tingkat yang berbeda, terpesona oleh kilau palsunya.
+
+Di tengah semua ini, aroma aneh dari tinta stempel Pak Aryo mulai meresap ke sudut-sudut kantor. Pak Bejo masih sesekali menggerutu tentang bau petrichor dan lavender itu. Aku bahkan mulai merasa sedikit pusing jika terlalu lama berada di dekat meja Pak Aryo. Dan beberapa dokumen yang baru-baru ini distempel olehnya tampak sedikit... aneh. Huruf-hurufnya seperti sedikit bergoyang jika dilihat dari sudut tertentu, seolah-olah mereka sedang menari salsa dalam skala mikro. Ah, mungkin hanya mataku yang lelah karena terlalu banyak membaca formulir, pikirku. Atau mungkin efek samping dari menghirup udara kantor yang sama selama bertahun-tahun. Tidak mungkin tinta itu penting, kan? Itu hanya tinta. Fokusnya adalah stempel emas. Selalu stempel emas.
+
+## Operasi Cap Jempol Emas Bertemu Proyek Nimbus Stratus
+
+Pak Aryo, didorong oleh kafein dan ambisi yang membara (serta mungkin sedikit efek samping dari menghirup tinta lavendernya sendiri), meningkatkan intensitas "Operasi Cap Jempol Emas". Beliau tidak hanya mengirimkan berton-ton formulir tak berguna ke Kemen MKFL, tetapi juga mulai mengadakan "Rapat Koordinasi Persiapan Pra-Pengajuan Akuisisi SPDETA" setiap hari Selasa dan Kamis pukul 15:03 (waktu yang dipilih secara acak untuk menambah kesan penting). Rapat ini dihadiri oleh staf-staf terpilih (baca: yang tidak bisa menghindar) dan agendanya selalu sama: membahas cara terbaik mengisi Formulir FPMA SSA-L yang ia ciptakan sendiri. Diskusi seringkali berkisar pada hal-hal krusial seperti apakah tanda tangan harus menggunakan bolpoin hitam atau biru laut, dan apakah lampiran foto diri harus berwarna atau hitam putih.
+
+Suatu kali, Pak Aryo bahkan mencoba menerapkan strategi "Serangan Fajar Birokratis". Ia memerintahkan Agus Beling untuk mengantarkan setumpuk dokumen "Sangat Segera" ke meja Bu Esmeralda tepat pukul 07:01 pagi, berharap menangkapnya sebelum ia sempat minum kopi paginya. Rencana itu gagal total. Agus kembali dua jam kemudian, basah kuyup dan menggigil, melaporkan bahwa tepat di depan lobi Kemen MKFL terjadi "fenomena embun beku mendadak" meskipun suhu udara 30 derajat Celcius. Dokumen-dokumen itu kini menjadi satu bongkahan es kertas yang artistik.
+
+Bu Esmeralda, di sisi lain, membalas dengan "Proyek Nimbus Stratus". Tidak ada formulir, tidak ada rapat. Metodenya lebih halus, lebih... meteorologis. Jadwal rapat penting di Kemenko H2YSTPDK seringkali bertepatan dengan pengumuman "Peringatan Dini Cuaca Ekstrem Lokal" dari Kemen MKFL, lengkap dengan rekomendasi untuk "membatasi aktivitas di luar ruangan dan di dekat jendela". Tentu saja, cuaca ekstrem itu tidak pernah benar-benar datang, tetapi pengumuman itu cukup untuk membuat separuh pegawai izin pulang lebih awal karena "khawatir terjebak badai".
+
+Internet di kantor kami juga mulai bertingkah aneh. Kecepatan koneksi melambat drastis setiap kali ada *update* data satelit cuaca dari Kemen MKFL. Tim IT kami yang terdiri dari dua orang magang kebingungan, menyalahkan kabel serat optik yang digigit tikus atau mungkin gangguan medan magnetik dari aurora borealis (meskipun kami berada di khatulistiwa). Aku curiga ini adalah bagian dari Proyek Nimbus Stratus, semacam perang siber berbasis awan.
+
+Aku masih terpaku pada narasi perebutan SPDETA. Semua tindakan Bu Esmeralda, betapapun anehnya, kutafsirkan sebagai cara untuk melemahkan Kemenko H2YSTPDK demi merebut stempel emas itu. Manipulasi cuaca? Jelas untuk menghambat kurir yang membawa formulir Pak Aryo. Gangguan internet? Untuk mencegah Pak Aryo mengunduh "Manual Penggunaan SPDETA Edisi Terbaru" (yang mungkin tidak ada). Logikaku mungkin sedikit melompat-lompat, tapi dalam suasana absurd ini, rasanya masuk akal.
+
+Sementara itu, efek aneh dari tinta lavender Pak Aryo semakin terlihat, meskipun hanya oleh mereka yang cukup jeli atau cukup bosan untuk memperhatikan. Aku melihat Pak Aryo sendiri suatu hari menatap sebuah dokumen yang baru ia stempel dengan kening berkerut. Ketika aku bertanya ada apa, ia hanya bergumam tentang "ilusi optik" dan "perlu periksa mata". Aku juga memperhatikan bahwa kertas-kertas yang terkena tinta itu terasa sedikit berbeda, lebih... licin? Dan anehnya, tumpahan kopi yang tidak sengaja mengenai salah satu memo bertinta itu mengalir begitu saja tanpa meninggalkan bekas. Aku mencatatnya dalam buku rahasiaku, di bawah judul "Fenomena Hidrofobik Kertas Beraroma Lavender", tapi masih menganggapnya sebagai keanehan minor yang tidak relevan dengan drama utama perebutan SPDETA. Betapa naifnya aku.
+
+Pak Bejo, di sisi lain, semakin yakin ada yang tidak beres dengan tinta itu. "Neng," katanya suatu sore sambil menyapu serpihan penghapus di bawah mejaku, "Kemarin saya nggak sengaja nyenggol botol tinta itu, tumpah sedikit di lap pel. Pas saya cuci, airnya mental semua, Neng. Lapnya jadi nggak bisa nyerap air lagi. Aneh bin ajaib."
+
+"Mungkin lapnya sudah jenuh, Pak," kataku, mencoba terdengar logis, meskipun aku sendiri mulai ragu. "Atau mungkin itu... lap anti air?"
+
+Pak Bejo hanya menggelengkan kepala. "Bukan, Neng. Ini beda. Ini kayak... dilapisin sesuatu." Beliau menatap ke arah ruangan Pak Aryo dengan curiga. "Sesuatu yang bau tanah habis hujan dan lavender."
+
+Aku mulai merasa ada potongan puzzle yang hilang, tetapi pikiranku masih terlalu terfokus pada kilauan emas SPDETA untuk melihat gambaran besarnya. Perang dingin antar kementerian terus berlanjut, semakin absurd setiap harinya, dan aku, sang narator yang tidak bisa diandalkan ini, terus melaporkannya dengan keyakinan yang salah arah.
+
+## Rekonsiliasi Rasa Kopi dan Kebenaran Beraroma Lavender
+
+Ketegangan antara Kemenko H2YSTPDK dan Kemen MKFL akhirnya mencapai titik di mana bahkan birokrasi paling sabar pun merasa perlu melakukan sesuatu—atau setidaknya, berpura-pura melakukan sesuatu. Diputuskanlah untuk mengadakan "Pertemuan Rekonsiliasi Tingkat Kepala Biro dan Sub-Direktorat" di tempat netral: Kantin Departemen Pengembangan Jajanan Pasar (Dep Bang Japas), sebuah institusi yang terkenal karena risol mayonesnya yang legendaris dan suasananya yang selalu ramai oleh pegawai yang mencari pelarian dari pekerjaan mereka.
+
+Hari H tiba. Suasana di kantin lebih tegang dari biasanya. Para pegawai Dep Bang Japas yang biasanya ceria tampak sedikit gugup, seolah merasakan medan gaya permusuhan yang tak terlihat. Pak Aryo datang dengan rombongan kecil stafnya (termasuk aku, yang ditugaskan membawa map berisi salinan Formulir FPMA SSA-L, untuk jaga-jaga), mengenakan batik lengan panjang terbaiknya, kumisnya disisir rapi dan tampak siap tempur. Bu Esmeralda tiba tepat waktu, didampingi oleh dua ajudan yang wajahnya sama bekunya dengan data suhu Antartika, membawa sebuah tas kerja kulit yang tampak mencurigakan.
+
+Mereka duduk di meja terpisah, dipisahkan oleh hamparan linoleum kantin yang lengket. Negosiasi dimulai bukan dengan jabat tangan, tapi dengan pertukaran sindiran halus yang dibungkus dalam jargon birokrasi.
+
+"Selamat siang, Ibu Esmeralda," Pak Aryo memulai, suaranya dibuat seramah mungkin, yang malah terdengar seperti geraman tertahan. "Semoga perjalanan Ibu kemari tidak terhambat oleh... *turbulensi* tak terduga?"
+
+Bu Esmeralda tersenyum tipis, senyum yang tidak mencapai matanya. "Terima kasih, Bapak Aryo. Cuaca hari ini cukup kondusif, meskipun data satelit kami sempat mendeteksi adanya anomali konsentrasi partikel... *ambisi* yang tidak biasa di area ini." Kacamata bacanya melorot sedikit.
+
+Dialog berlanjut seperti pertandingan tenis meja verbal, bolak-balik antara peraturan obskur, referensi silang ke surat edaran yang sudah tidak berlaku, dan tuduhan terselubung tentang kompetensi masing-masing. Aku mencatat dengan tekun, masih yakin bahwa ujung dari semua ini adalah penentuan siapa yang berhak memegang SPDETA.
+
+Di tengah perdebatan sengit tentang interpretasi pasal 3 ayat 2b Peraturan Menteri tentang Klasifikasi Stempel Berdasarkan Tingkat Keabsolutan (sebuah peraturan yang mungkin hanya ada di kepala Pak Aryo), datanglah momen kekacauan yang tak terhindarkan. Agus Beling, yang entah bagaimana ditugaskan mengantarkan pesanan kopi untuk kedua delegasi, tersandung kabel charger laptop salah satu ajudan Bu Esmeralda.
+
+Dalam gerakan lambat yang dramatis, nampan di tangannya miring. Dua cangkir kopi panas terbang di udara, melukis busur parabola berwarna cokelat, sebelum mendarat dengan presisi yang mematikan. Satu cangkir mengenai tumpukan Formulir FPMA SSA-L yang kubawa, mengubahnya menjadi bubur kertas instan. Cangkir kedua? Mendarat tepat di atas tas kerja kulit Bu Esmeralda.
+
+Namun, anehnya, kopi itu tidak merembes. Cairan panas itu membentuk butiran-butiran kecil di permukaan tas, seperti air di daun talas, sebelum akhirnya mengalir turun tanpa meninggalkan noda sedikit pun.
+
+Terjadi keheningan sesaat. Semua mata tertuju pada tas kerja Bu Esmeralda yang secara ajaib tetap kering. Kemudian, kekacauan pecah.
+
+Pak Aryo, melihat formulirnya hancur dan perhatian teralih, melihat kesempatan. "SPDETA!" teriaknya, entah mengapa mengira stempel itu ada di dalam tas Bu Esmeralda. Ia melompat ke depan, mencoba merebut tas itu.
+
+Bu Esmeralda, dengan refleks seorang pemain anggar, menarik tasnya. Ajudannya bergerak maju. Staf Pak Aryo ikut maju. Terjadilah perebutan tas kerja yang paling tidak elegan dalam sejarah perselisihan antar-kementerian. Orang-orang saling dorong, ada yang terpeleset kuah soto, ada yang kakinya terinjak. Itu adalah pemandangan birokrasi dalam bentuknya yang paling primal dan memalukan.
+
+Di tengah keributan, tas kerja Bu Esmeralda terbuka. Isinya tumpah ke lantai. Tapi bukan SPDETA yang keluar. Yang keluar adalah beberapa map berisi grafik awan, sebuah termos kecil berisi teh melati, dan... sebuah botol kaca kecil berisi cairan berwarna ungu lavender yang berbau seperti tanah habis hujan. Botol yang sama persis dengan yang ada di meja Pak Aryo.
+
+Semua orang berhenti. Pak Aryo menatap botol tinta itu, lalu ke Bu Esmeralda, lalu kembali ke botol tinta, kebingungan melintas di wajahnya.
+
+Bu Esmeralda merapikan blazernya dengan tenang. Ia menatap lurus ke arah Pak Aryo, kacamata bacanya kini terpasang sempurna. "Bapak Aryo," katanya dengan suara dingin memotong keheningan. "Saya tidak tertarik dengan mainan berkilauan Anda." Ia menunjuk SPDETA yang sebenarnya sejak tadi tergeletak di bawah meja, terjatuh saat Agus tersandung. "Yang saya inginkan... adalah *ini*." Ia menunjuk botol tinta lavender yang tumpah.
+
+Terungkaplah kebenaran yang selama ini tersembunyi di depan mata, tertutup oleh obsesi pada stempel emas. Ternyata, Bu Esmeralda tidak pernah peduli dengan SPDETA. Ia mengincar tinta misterius itu. Tinta yang dikeluhkan Pak Bejo. Tinta yang membuat huruf menari dan kertas menolak air.
+
+"Tinta ini," lanjut Bu Esmeralda, "adalah formula warisan keluarga van der Wijck dari cabang Hindia Belanda. Dibuat dari ekstrak anggrek bulan langka dan mineral vulkanik tertentu. Fungsinya? Membuat materi apa pun yang dilapisi menjadi sepenuhnya tahan terhadap air, kelembaban, jamur, dan bahkan sebagian besar asam. Sempurna untuk mengawetkan arsip data pengamatan awan kami yang sangat rentan rusak."
+
+Pak Aryo tampak seperti baru saja disambar petir (ironisnya, tanpa bantuan Kemen MKFL). "T-tapi... bagaimana Anda tahu saya memilikinya?"
+
+"Observasi, Pak Aryo. Bau khasnya tercium sampai ke gedung seberang saat angin bertiup ke arah yang benar. Dan laporan dari kurir kami tentang dokumen Bapak yang anehnya selalu selamat dari hujan badai lokal yang *tidak disengaja*." Bu Esmeralda melirik Agus Beling yang malang. "Saya melacak sumbernya dan menemukan Bapak mendapatkannya dari lelang barang sitaan kantor pos tua cabang Batavia. Sebuah kebetulan yang menguntungkan... bagi saya."
+
+Seluruh narasi yang kubangun di kepalaku runtuh seketika. Fokus pada stempel emas, drama perebutan kekuasaan simbolis—semuanya salah arah. Ini bukan tentang SPDETA. Ini tentang tinta lavender anti air. Pak Bejo benar. Bau aneh itu, kertas hidrofobik itu—semua adalah petunjuk yang kuabaikan. Aku, sang narator, ternyata sama tidak bisa diandalkannya dengan prakiraan cuaca jangka panjang.
+
+## Epilog: Bau Petrichor dan Ketenangan Birokrasi
+
+Pak Aryo berdiri membeku, kumisnya terkulai lemas, memandangi SPDETA yang tergeletak menyedihkan di lantai kantin yang lengket, lalu ke botol tinta yang menjadi pusat perhatian baru. Wajahnya memerah, bukan karena marah, tapi karena malu yang mendalam. Obsesinya pada kilau emas telah membutakannya pada harta karun cair yang sesungguhnya ada di mejanya sendiri selama ini.
+
+Bu Esmeralda, setelah mencapai tujuannya, menawarkan gencatan senjata. Kesepakatan pun tercapai di antara aroma risol dan tumpahan kopi. Kemen MKFL akan mendapatkan pasokan rutin Tinta Warisan van der Wijck (dengan syarat tidak digunakan untuk memanipulasi cuaca lokal secara sengaja lagi), sebagai gantinya Kemenko H2YSTPDK mendapatkan hak eksklusif dan absolut untuk mengeluarkan dan menyetempel "Sertifikat Awan Paling Fotogenik Minggu Ini", sebuah penghargaan baru yang diciptakan di tempat untuk menyelamatkan muka Pak Aryo.
+
+SPDETA? Stempel emas itu diambil oleh seorang petugas kebersihan Dep Bang Japas yang mengiranya hiasan meja yang jatuh, dan kemudian menggunakannya sebagai pemberat kertas untuk daftar menu kantin. Tidak ada yang menyadarinya, atau mungkin tidak ada yang peduli lagi.
+
+Pak Bejo, atas "kejeliannya dalam mendeteksi anomali properti fisik pada alat tulis kantor" (begitu bunyi memo penghargaannya), dianugerahi voucher makan bakso gratis di kantin selama seminggu. Beliau menerimanya dengan senyum bijaksana.
+
+Agus Beling mendapatkan cuti sakit selama tiga hari untuk memulihkan diri dari trauma psikologis akibat hampir membekukan dan menenggelamkan dokumen secara bersamaan. Ia bersumpah akan mencari rute pengiriman baru yang menghindari kedua kementerian itu, mungkin melalui jalur selokan bawah tanah jika perlu.
+
+Dan aku? Aku kembali ke palung arsipku, ke tumpukan kertas dan simfoni ratapan Banshee 3000. Aku merasa sedikit bodoh karena begitu salah memahami seluruh drama, tapi juga sedikit lega karena perang dingin lavender ini akhirnya berakhir. Sebelum meninggalkan kantin, diam-diam aku mengambil sedikit tumpahan tinta lavender dengan ujung jariku dan mengoleskannya pada buku catatan rahasiaku. Sekarang, setidaknya, catatan tentang absurditas birokrasi ini akan tahan tumpahan kopi.
+
+Kehidupan di Kemenko H2YSTPDK kembali normal—atau setidaknya, senormal mungkin di tempat di mana koordinasi hal-hal yang tidak perlu dikoordinasikan adalah tujuan utamanya. Pak Aryo masih terobsesi dengan stempel, tapi kini lebih fokus pada desain "Sertifikat Awan Fotogenik". Bu Esmeralda kembali ke dunianya memverifikasi bentuk awan, kini dengan arsip yang dijamin tahan badai. Dan aku? Aku masih di sini, di antara formulir dan aroma samar petrichor dan lavender yang sesekali terbawa angin dari ruangan Pak Aryo, merenungkan betapa seringnya kita terobsesi pada simbol berkilauan, sementara harta karun yang sebenarnya tersembunyi dalam sebotol tinta berbau aneh.
+
+---
+**Illustration:** "An absurdly chaotic scene in a drab office canteen. In the center, a pompous bureaucrat with a magnificent mustache (Pak Aryo) looks utterly shocked and deflated, staring at a small spilled bottle of lavender-colored ink on the floor. Opposite him, a stern woman in a sharp suit (Bu Esmeralda) calmly points at the spilled ink, ignoring a gleaming golden rubber stamp (SPDETA) lying forgotten under a table nearby. Around them, other office workers are frozen mid-action in comical poses of confusion and minor brawling amongst spilled food and scattered official-looking documents. One hapless courier (Agus Beling) looks drenched and miserable in the background. The overall style is whimsical, slightly exaggerated, capturing bureaucratic absurdity in the vein of satirical cartoons."

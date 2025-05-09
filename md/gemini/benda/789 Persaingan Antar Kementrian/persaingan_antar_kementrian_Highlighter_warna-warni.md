@@ -1,0 +1,94 @@
+# Peperangan Warna di Koridor Kekuasaan
+
+Di jantung Republik Simalakrama, sebuah negara yang fungsi utamanya tampaknya adalah menghasilkan dokumen dalam jumlah yang melampaui kemampuan pohon manapun untuk beregenerasi, berdirilah kompleks perkantoran megah bernama Graha Birokrasi Sentosa. Di dalamnya, udara terasa kental dengan aroma kertas HVS baru, debu arsip berusia dekade, dan ambisi yang disamarkan dengan buruk. Di sinilah, di koridor-koridor yang diterangi lampu neon berdengung sayu, persaingan paling sengit dan, sejujurnya, paling tidak penting dalam sejarah administrasi modern sedang berkecamuk. Ini adalah Perang Highlighter.
+
+## Babak Pertama: Memo Magenta dan Kegelisahan Alat Tulis
+
+Semuanya dimulai, seperti kebanyakan malapetaka birokrasi, dengan sebuah memo. Bukan sembarang memo, melainkan memo berwarna magenta—warna yang secara eksplisit dilarang oleh Lampiran C Ayat 7 Sub-bagian 4 dari Pedoman Komunikasi Internal Antar-Unit Eselon II (Revisi 17b)—yang datang dari Kantor Kepresidenan. Isinya singkat, membingungkan, dan ditakdirkan untuk memicu perlombaan senjata alat tulis yang absurd: "Dokumen laporan akhir-akhir ini terasa... kurang menonjol. Harap tingkatkan *penekanan visual* pada poin-poin krusial. Segera."
+
+Memo magenta ini mendarat hampir bersamaan di meja dua individu yang, dalam ekosistem birokrasi Simalakrama, adalah predator puncak di rantai makanan alat tulis: Bapak Murtado Ganjil, Kepala Sub-Bagian Pengadaan Kebutuhan Sekunder III di Kementrian Pengadaan Barang Sekunder dan Tersier (KEMPEBATERS), dan Ibu Drastika Membara, Direktur Jenderal Estetika Visual dan Harmonisasi Formulir di Kementrian Penataan Estetika Dokumen Resmi (KEMPENDOR).
+
+Pak Murtado Ganjil adalah pria yang hidupnya diatur oleh presisi milimeter. Meja kerjanya adalah monumen keteraturan; posisi stapler, dispenser selotip, dan wadah penjepit kertas diukur setiap pagi menggunakan penggaris lipat kesayangannya. Baginya, memo magenta itu adalah sebuah anomali yang mengganggu. "Kurang menonjol? Penekanan visual?" gumamnya sambil mengernyit, kacamatanya melorot sedikit di hidungnya yang mancung skeptis. "Bukankah fungsi dokumen adalah menyampaikan informasi, bukan menjadi kanvas ekspresionisme abstrak?" Di laci mejanya, tersimpan koleksi highlighter standar—kuning, hijau, oranye, merah muda—semuanya memenuhi Standar Nasional Simalakrama (SNS) 8008/ATK/HL-01 tentang Tingkat Kecerahan dan Ketahanan Pudar Tinta Penanda. Namun, di sudut laci, tersembunyi seperti aib keluarga, ada sebuah highlighter berwarna ungu pekat, hadiah ulang tahun dari keponakannya yang kuliah di jurusan Seni Grafir Surealis. Pak Murtado jarang menyentuhnya; warnanya terlalu... flamboyan.
+
+Di gedung seberang, di kantor KEMPENDOR yang interiornya didominasi warna krem dan beige (sesuai Peraturan Menteri No. 12/PENDOR/2019 tentang Nuansa Warna Ruang Kerja yang Mendorong Produktivitas Pasif), Ibu Drastika Membara membaca memo magenta itu dengan senyum tipis penuh kemenangan. Bagi Bu Drastika, yang selalu mengenakan bros berbentuk diagram alir proses pengajuan cuti dan syal sutra bermotif formulir SPT Tahunan, ini adalah kesempatan emas. "Akhirnya!" desisnya pada asisten pribadinya, seorang pemuda gugup bernama Lintang Pucatpasi. "Akhirnya Kantor Kepresidenan menyadari pentingnya *bahasa warna* dalam administrasi negara! Ini saatnya KEMPENDOR menunjukkan supremasi estetika kita!"
+
+Maka, dimulailah persaingan antara KEMPEBATERS, benteng pragmatisme alat tulis yang kaku, dan KEMPENDOR, kuil estetika birokrasi yang ambisius. Arena pertempuran: pengadaan highlighter baru untuk seluruh aparatur sipil negara Republik Simalakrama. Hadiahnya: Dana Prestise Inovasi Alat Tulis Nasional (DPIATN), sebuah anggaran yang jumlahnya cukup untuk membeli pulau kecil atau, yang lebih penting bagi mereka, cukup untuk memastikan kementrian pemenang bisa mendikte warna apa yang akan menodai—atau mencerahkan—dokumen-dokumen resmi selama lima tahun ke depan.
+
+## Manuver Awal: Rapat Maraton dan Perang Presentasi
+
+Langkah pertama adalah, tentu saja, membentuk panitia antar-kementrian. Dan langkah kedua adalah mengadakan rapat panitia pertama. Rapat ini diadakan di Ruang Rapat Cendana Lantai 7 Gedung Sekretariat Negara, sebuah ruangan yang terkenal karena pendingin udaranya yang terlalu dingin dan kursi-kursinya yang dirancang ergonomis untuk menyebabkan sakit punggung setelah 15 menit.
+
+Pak Murtado datang membawa presentasi PowerPoint setebal 87 slide berjudul "Analisis Komparatif Efisiensi Biaya per Sentimeter Sorotan antara Highlighter Berbasis Air dan Berbasis Alkohol Sesuai SNS 8008/ATK/HL-01". Slide-slidenya penuh dengan grafik batang, diagram lingkaran, dan tabel-tabel angka yang rumit, semuanya dalam font Times New Roman ukuran 10.
+
+Bu Drastika, sebaliknya, tiba dengan tim kecil dari Divisi Psikologi Warna Terapan KEMPENDOR. Presentasinya, yang berjudul "Revolusi Pelangi: Membangun Martabat Bangsa Melalui Spektrum Kecerahan Optimal", menggunakan font kustom bernama "BiroSans Elegan", animasi transisi yang halus, dan palet warna yang dipilih secara cermat untuk membangkitkan "rasa urgensi yang terkontrol namun tetap optimis". Ia memperkenalkan konsep "Highlighter Adaptif Emosional" yang warnanya konon bisa menyesuaikan diri dengan tingkat kepentingan paragraf yang disorot (meskipun teknologinya masih dalam tahap "konseptualisasi mendalam").
+
+Rapat berlangsung selama enam jam. Argumen berkisar dari daya tahan ujung pahat highlighter (argumen KEMPEBATERS) hingga dampak nuansa kuning lemon versus kuning stabilo pada moral pegawai golongan IIIA (argumen KEMPENDOR). Bapak Januarius Kelabu, Sekretaris Jenderal dari Kementrian Urusan Kejanggalan Administratif Minor (KUKAM), yang ditunjuk sebagai mediator netral, lebih banyak menghabiskan waktu mengamati pola awan dari jendela dan sesekali menyesap tehnya yang sudah dingin dari cangkir bertuliskan "Saya Selamat dari Rapat Anggaran Tahun Lalu".
+
+Di sela-sela rapat, perang dingin terjadi. Salinan proposal KEMPEBATERS secara misterius hilang dari meja Pak Murtado, hanya untuk ditemukan beberapa jam kemudian di tempat sampah daur ulang dengan beberapa halaman penting tersorot warna magenta menyilaukan yang jelas bukan standar SNS. Sebaliknya, proyektor KEMPENDOR tiba-tiba hanya bisa menampilkan warna hitam putih saat Bu Drastika hendak mempresentasikan simulasi 3D efek "Highlighter Berkilau Mutiara" pada formulir klaim perjalanan dinas.
+
+Pak Murtado, yang merasa terpojok oleh retorika visual Bu Drastika, mulai putus asa. Ia tahu highlighter standarnya membosankan. Ia butuh sesuatu yang… *menonjol*. Malam itu, sambil merenung di mejanya yang rapi, matanya tertuju pada highlighter ungu pemberian keponakannya. Ia mengambilnya. Warnanya memang aneh, lebih gelap dari ungu standar manapun, hampir seperti tinta cumi-cumi yang berpendar. Iseng, ia menyorot sebuah memo internal lama yang tergeletak di sudut mejanya – memo tentang penyesuaian jadwal piket petugas keamanan gedung. Tidak terjadi apa-apa. Hanya garis ungu pekat di atas kertas. Dengan helaan napas, ia meletakkannya kembali. Detail kecil yang terlupakan.
+
+## Eskalasi: Sabotase Tinta dan Legenda Sang Pelangi Abadi
+
+Persaingan memanas. KEMPEBATERS mengumumkan pengembangan prototipe "Highlighter Multifungsi": satu ujung untuk menyorot, ujung lain berisi penghapus tinta khusus, dan di tengahnya ada kompartemen rahasia untuk menyimpan penjepit kertas cadangan. KEMPENDOR membalas dengan meluncurkan kampanye "Warna adalah Kekuatan", lengkap dengan poster-poster yang menampilkan pegawai negeri tersenyum lebar sambil menyorot dokumen dengan highlighter berwarna emas dan perak metalik.
+
+Sabotase menjadi lebih berani. Suatu pagi, seluruh stok highlighter kuning KEMPEBATERS ditemukan tintanya telah diganti dengan cairan lemon pekat, meninggalkan bau asam yang menyengat di seluruh lantai lima. Sebagai balasan, sampel "Highlighter Berkilau Mutiara" KEMPENDOR yang dikirim ke Kantor Kepresidenan ternyata tintanya hilang dalam waktu tiga menit setelah diaplikasikan, menyebabkan kebingungan besar saat Presiden mencoba menunjukkan poin penting dalam pidato kenegaraan.
+
+Di tengah kekacauan ini, muncullah sebuah legenda urban di kalangan pegawai Graha Birokrasi Sentosa: "Sang Pelangi Abadi". Konon, ini adalah highlighter mistis, peninggalan dari era pra-digitalisasi, yang tintanya tidak pernah habis dan warnanya bisa berubah-ubah sesuai dengan kebenaran yang terkandung dalam teks yang disorot. Teks yang benar akan bersinar dalam spektrum warna pelangi yang harmonis, sementara kebohongan atau ketidakakuratan akan ditandai dengan warna hitam pekat yang menakutkan. Tentu saja, tidak ada yang pernah melihatnya, tetapi keberadaannya menjadi obsesi baru bagi KEMPEBATERS dan KEMPENDOR. Mendapatkan Sang Pelangi Abadi akan menjadi kemenangan mutlak.
+
+Pak Murtado, yang biasanya skeptis terhadap hal-hal di luar ranah SNS dan formulir standar, mulai terpengaruh. Ia menghabiskan jam makan siangnya meneliti arsip-arsip tua di gudang bawah tanah KEMPEBATERS, mencari petunjuk tentang highlighter legendaris itu. Bu Drastika, di sisi lain, menugaskan Divisi Riset Paranormal Alat Tulis (sebuah divisi yang keberadaannya dirahasiakan) untuk melakukan "pemindaian energi kromatik" di seluruh gedung.
+
+Sementara itu, Pak Januarius Kelabu dari KUKAM terus mengamati dengan senyum tipis. Di mejanya, di antara tumpukan dokumen yang tampak membosankan dan belum diproses, tergeletak sebuah memo internal—memo yang sama yang pernah disorot iseng oleh Pak Murtado dengan highlighter ungu. Memo itu berisi detail teknis yang sangat membosankan tentang revisi prosedur pengarsipan formulir F-17b. Tidak ada yang pernah memperhatikannya, tergeletak begitu saja, tersorot garis ungu pekat yang aneh. Tersembunyi di depan mata.
+
+## Kode Etik dan Pengungkapan Tak Sengaja
+
+Untuk mencoba meredakan ketegangan (atau mungkin hanya untuk menambah lapisan birokrasi baru), KUKAM menerbitkan "Kode Etik Penggunaan Highlighter di Lingkungan Instansi Pemerintah Republik Simalakrama". Dokumen setebal 348 halaman ini mengatur segalanya, mulai dari sudut kemiringan optimal saat menyorot (45 derajat), jumlah maksimum warna yang boleh digunakan dalam satu dokumen (tiga, kecuali untuk diagram alir kompleks), hingga larangan keras menggunakan highlighter untuk menggambar kumis pada foto pejabat di surat kabar internal.
+
+Pak Murtado membacanya dengan cermat, mencari celah atau aturan yang bisa ia manfaatkan. Bu Drastika menganggapnya sebagai karya seni birokrasi, terutama bab tentang "Harmonisasi Spektral Antar Paragraf".
+
+Suatu sore yang gerah, saat mencoba menandai bagian penting dalam Kode Etik tersebut untuk presentasi berikutnya, Pak Murtado kehabisan highlighter kuning standarnya. Dengan enggan, ia meraih satu-satunya alat penanda lain yang tersisa di mejanya: highlighter ungu pemberian keponakannya. Ia mulai menyorot Pasal 112 Ayat 3(b) tentang "Penggunaan Warna Non-Primer untuk Penekanan Sekunder dalam Dokumen Berklasifikasi Rahasia Dagang Tingkat Rendah".
+
+Saat ujung highlighter ungu itu menyentuh kertas Kode Etik yang dicetak dengan kualitas standar pemerintah, sesuatu yang aneh terjadi. Tinta ungu itu tidak hanya menyorot teks; ia tampak bereaksi dengan kertas atau tinta cetaknya. Huruf-huruf di bawah sorotan ungu itu mulai sedikit kabur, dan di sekelilingnya muncul pendar samar berwarna kehijauan yang nyaris tak terlihat. Pak Murtado mengucek matanya. Mungkin hanya efek cahaya lampu neon. Ia mengangkat highlighter itu dan mencoba lagi di bagian lain. Hasilnya sama. Pendar hijau aneh.
+
+"Aneh," gumamnya. Ia teringat memo lama tentang jadwal piket keamanan yang pernah ia sorot. Ia mencarinya di tumpukan kertas di sudut meja. Ditemukannya. Ia menyandingkannya dengan Kode Etik yang baru disorot. Tidak ada pendar hijau di memo lama. Hanya garis ungu pekat.
+
+"Mungkin jenis kertasnya?" pikir Pak Murtado. Memo lama itu dicetak di kertas HVS 70 gram standar. Kode Etik dicetak di kertas daur ulang 80 gram jenis baru yang baru-baru ini diadakan oleh—ironisnya—KEMPEBATERS sebagai bagian dari program efisiensi anggaran.
+
+Didorong oleh rasa penasaran yang tidak biasa, Pak Murtado mulai mencoba highlighter ungu itu pada berbagai jenis dokumen di mejanya. Pada laporan bulanan (kertas HVS 80 gram), hasilnya normal. Pada salinan surat keputusan lama (kertas buram), normal. Tapi kemudian, ia mencobanya pada salinan proposal anggaran rahasia KEMPENDOR yang secara misterius 'tertinggal' di ruang rapat tempo hari. Proposal itu dicetak di kertas glossy berkualitas tinggi.
+
+Saat highlighter ungu menyentuh kertas glossy itu, pendar hijau muncul lagi, tapi kali ini lebih terang. Dan di bawah sorotan ungu, beberapa angka anggaran yang tadinya tampak normal kini terlihat sedikit berbeda, seolah ada lapisan angka lain di bawahnya yang samar-samar terlihat.
+
+Jantung Pak Murtado mulai berdebar. Ia mengambil kaca pembesar dari lacinya (selalu siap sedia untuk memeriksa kualitas cetak formulir). Di bawah kaca pembesar, ia bisa melihatnya dengan jelas: angka-angka asli dalam proposal anggaran KEMPENDOR telah ditimpa dengan angka lain menggunakan teknik cetak yang sangat canggih, tetapi tinta dari highlighter ungu itu, entah bagaimana, bereaksi dengan lapisan tinta penimpa, membuatnya transparan dan memperlihatkan angka asli di bawahnya. Angka asli yang... jauh lebih besar dari angka yang diajukan secara resmi.
+
+## Klimaks di Ruang Rapat dan Akhir yang Mengejutkan
+
+Presentasi final untuk menentukan pemenang DPIATN diadakan seminggu kemudian. Suasana di Ruang Rapat Cendana lebih tegang dari biasanya. Pak Murtado duduk tegak, menggenggam highlighter ungu di sakunya. Bu Drastika tampak percaya diri, bros diagram alirnya berkilauan di bawah lampu. Pak Januarius Kelabu duduk di ujung meja, menyeruput tehnya dengan tenang, senyum tipis masih bermain di bibirnya. Di mejanya, di antara tumpukan map, masih tergeletak memo internal tentang jadwal piket keamanan, dengan garis ungu pekat yang mencolok namun diabaikan semua orang.
+
+KEMPENDOR melakukan presentasi lebih dulu. Bu Drastika memukau hadirin dengan visi "Simalakrama Berwarna", menampilkan simulasi kantor masa depan di mana warna highlighter terintegrasi dengan sistem manajemen kinerja pegawai. Ia bahkan mengklaim telah menemukan lokasi Sang Pelangi Abadi, berdasarkan "analisis geomantik dokumen kuno", meskipun detailnya masih dirahasiakan.
+
+Kemudian giliran KEMPEBATERS. Pak Murtado maju ke depan. Ia tidak membawa presentasi PowerPoint. Ia hanya membawa salinan proposal anggaran KEMPENDOR dan highlighter ungu miliknya.
+
+"Yang terhormat Bapak/Ibu sekalian," mulainya, suaranya sedikit bergetar. "Kita telah berdebat tentang efisiensi, estetika, dan bahkan legenda. Tapi mungkin kita melupakan fungsi paling dasar dari sebuah penanda: untuk menunjukkan apa yang penting, apa yang benar."
+
+Ia meletakkan proposal KEMPENDOR di atas proyektor. "Ini adalah proposal anggaran yang diajukan rekan kita dari KEMPENDOR." Angka-angka terlihat jelas.
+
+Kemudian, dengan tangan gemetar, ia mengambil highlighter ungu dan menyorot bagian anggaran utama. Seketika, di layar besar, hadirin melihat pendar hijau muncul dan angka-angka asli yang jauh lebih besar terungkap di bawah angka resmi. Ruangan menjadi sunyi senyap.
+
+Bu Drastika melompat berdiri. "Ini... ini manipulasi! Sabotase! Alat tulis murahan itu pasti mengandung bahan kimia ilegal!"
+
+"Ini bukan bahan kimia ilegal," kata Pak Murtado tenang. "Ini hanya highlighter ungu biasa. Hadiah dari keponakan saya. Rupanya, tintanya bereaksi secara spesifik dengan jenis tinta *tertentu* yang digunakan untuk... mengoreksi dokumen secara tidak resmi. Seperti yang digunakan pada proposal ini. Dan mungkin juga pada kertas Kode Etik yang baru-baru ini dicetak?" Matanya melirik ke arah perwakilan KEMPEBATERS lain yang tiba-tiba tampak sangat pucat.
+
+Kekacauan meledak. Tuduhan beterbangan. Ternyata, bukan hanya KEMPENDOR yang melakukan 'koreksi' anggaran. Praktik serupa juga terjadi di KEMPEBATERS untuk menutupi pemborosan pada pengadaan kertas daur ulang berkualitas rendah yang kebetulan bereaksi aneh dengan highlighter ungu.
+
+Di tengah keributan, Pak Januarius Kelabu berdiri. Ia mengangkat tangannya, meminta ketenangan. "Saudara-saudara," katanya lembut, senyumnya kini tampak penuh arti. "Sepertinya kita terlalu fokus pada *warna* highlighter, sampai lupa memeriksa *apa* yang kita sorot."
+
+Ia mengambil memo dari mejanya—memo jadwal piket keamanan yang disorot ungu oleh Pak Murtado tempo hari. "Memo tak penting ini," lanjutnya, "ditulis menggunakan pena standar. Disorot dengan highlighter ungu ini. Tidak ada reaksi aneh." Ia berhenti sejenak. "Namun, memo ini tidak sengaja tergeletak di atas draf awal keputusan DPIATN selama akhir pekan kemarin. Dan lihatlah..."
+
+Ia mengangkat memo itu. Di bagian belakang kertas memo, di tempat tinta ungu menembus tipis, kini tercetak samar-samar—seperti watermark—sebagian teks dari draf keputusan di bawahnya. Teks itu berbunyi: "...dengan mempertimbangkan efisiensi jangka panjang dan potensi sinergi antar-lembaga, maka Dana Prestise Inovasi Alat Tulis Nasional dialokasikan sepenuhnya kepada Kementrian Urusan Pemeliharaan Keset Kaki Lobi Utama (KUPKLKU) untuk pengembangan 'Keset Penyerap Debu Arsip Berteknologi Nano'..."
+
+Ruangan kembali hening, kali ini diliputi kebingungan total. KUPKLKU? Keset? Semua persaingan, sabotase, rapat maraton, legenda Sang Pelangi Abadi... sia-sia. Dana itu sudah dialokasikan untuk sesuatu yang bahkan lebih absurd.
+
+Tidak ada yang tahu pasti bagaimana keputusan itu bisa bocor ke memo piket keamanan, atau siapa sebenarnya yang membuat keputusan akhir itu. Apakah Pak Januarius dalangnya? Apakah highlighter ungu itu benar-benar hanya kebetulan? Dan apakah Sang Pelangi Abadi itu nyata? Pertanyaan-pertanyaan itu menggantung di udara pengap Ruang Rapat Cendana, tak terjawab, sementara di luar, kehidupan birokrasi Republik Simalakrama terus berjalan, siap untuk persaingan absurd berikutnya. Pak Murtado hanya bisa menyimpan kembali highlighter ungunya, bertanya-tanya apakah keponakannya tahu potensi kekacauan yang terkandung dalam hadiah ulang tahunnya.
+
+---
+**Illustration:** "An absurdly chaotic bureaucratic meeting room. In the center, a middle-aged man in a slightly-too-tight suit (Pak Murtado) holds a peculiar purple highlighter defensively, pointing it towards a dramatically posing, fashionably bureaucratic woman (Ibu Drastika) holding a giant, glittering gold highlighter like a weapon. Papers fly everywhere. In the background, a calm, grey-suited man (Pak Januarius) sips tea with a subtle, knowing smirk, next to a stack of documents where one memo glows faintly purple. The overall style is reminiscent of satirical cartoons, slightly exaggerated features, Douglas Adams-esque absurd humor."

@@ -1,0 +1,76 @@
+# Proyek Rengginang Mengguncang Aspal
+
+Di Kelurahan Semilir Angin Basi, sebuah daerah yang namanya saja sudah mengundang kernyitan dahi dan sedikit rasa waswas akan kesegaran udara, masalah infrastruktur bukanlah hal baru. Namun, masalah Jalan Protokol Kenangan Manis Pahit kali ini benar-benar melampaui keluhan biasa tentang lubang atau genangan. Jalanan ini, entah bagaimana, telah mengembangkan kepribadiannya sendiri. Beberapa bagiannya mengeluh dalam bahasa Sunda halus di tengah malam, sementara segmen lain memiliki kecenderungan aneh untuk berteleportasi beberapa meter ke kiri atau kanan tanpa pemberitahuan, menyebabkan kebingungan massal bagi pengendara dan pejalan kaki yang kurang waspada. Perbaikan mendesak dibutuhkan, dan harapan warga tertuju pada anggota dewan perwakilan rakyat daerah mereka yang baru terpilih, seorang pria dengan nama yang sama menginspirasinya seperti halnya program kerjanya: Pak Bronto Saurus.
+
+## ## Sang Visioner dan Anggaran Bebek Karet
+
+Pak Bronto Saurus bukanlah politisi biasa. Kampanyenya dibangun di atas fondasi janji-janji samar tentang kemakmuran dan slogan yang membingungkan: "Jalan Mulus, Perut Kenyang... Bebek Karet!" Tidak ada yang tahu pasti apa hubungan antara infrastruktur jalan, ketahanan pangan, dan mainan mandi tiup, tetapi karisma Pak Bronto yang unik—kombinasi antara tatapan mata menerawang, kegemaran berkomunikasi melalui tarian interpretatif saat rapat penting, dan kemampuannya mengeluarkan dekrit resmi yang ditulis di atas daun pisang segar—berhasil memikat hati para pemilih di Semilir Angin Basi.
+
+Ketika isu Jalan Protokol Kenangan Manis Pahit mencapai telinga Pak Bronto, beliau tidak melihatnya sebagai masalah, melainkan sebagai kanvas. Setelah melalui serangkaian meditasi mendalam (yang melibatkan duduk bersila di atas tumpukan ban bekas sambil mendengarkan rekaman suara dengkuran paus sperma) dan lobi intensif (yang sebagian besar terdiri dari mengirimkan miniatur bebek karet ke semua anggota dewan lainnya), Pak Bronto berhasil mengamankan anggaran perbaikan jalan yang jumlahnya cukup fantastis untuk membuat bendahara kelurahan pingsan selama tiga hari berturut-turut.
+
+Namun, Pak Bronto punya visi. "Aspal itu kuno!" serunya dalam sebuah konferensi pers dadakan yang diadakan di tengah pasar ikan, sambil menyeimbangkan seekor lele di kepalanya. "Kita butuh sesuatu yang lebih... bertekstur! Sesuatu yang merefleksikan jiwa kuliner bangsa! Sesuatu yang... renyah!" Dan dengan itu, diumumkanlah bahwa Jalan Protokol Kenangan Manis Pahit tidak akan ditambal dengan aspal atau beton, melainkan akan dilapisi ulang seluruhnya dengan *rengginang* padat. Ya, kerupuk beras tradisional itu. Alasannya? "Harmoni akustik dan tekstural," jelas Pak Bronto melalui serangkaian gerakan tangan yang rumit, yang kemudian diterjemahkan oleh ajudannya yang tampak lelah sebagai, "Supaya kalau dilewati bunyinya 'kriuk', dan rasanya lebih menyatu dengan alam."
+
+## ## Dinas Pekerjaan Umum yang Bingung dan Kontraktor Kocar-Kacir
+
+Berita ini diterima dengan campuran antara ketidakpercayaan dan kepasrahan oleh Bu Susi Susanti Similikiti, Kepala Dinas Pekerjaan Umum Lokal yang Aneh. Bu Susi adalah seorang wanita yang sangat berdedikasi pada pekerjaannya, meskipun definisinya tentang "pekerjaan umum" seringkali melenceng dari norma. Proyek-proyek sebelumnya termasuk menyinkronkan pola kicauan jangkrik di seluruh kelurahan (proyek yang gagal karena jangkrik menolak bekerja sama) dan memastikan semua tiang lampu di wilayahnya miring pada sudut 12,7 derajat yang sama persis untuk "efek estetika melankolis".
+
+Ide jalan *rengginang* membuat Bu Susi pusing tujuh keliling, bukan hanya karena potensi masalah struktural ("Bagaimana jika hujan? Bagaimana jika ada yang lapar?") tetapi juga karena ini mengganggu jadwalnya untuk proyek terbarunya: mengajarkan tupai-tupai lokal cara bermain angklung. Namun, sebagai birokrat yang patuh, dan setelah menerima memo resmi dari Pak Bronto yang ditulis di atas kulit durian (lengkap dengan aroma khasnya), Bu Susi tidak punya pilihan selain melanjutkan proyek absurd ini.
+
+Proses lelang untuk memilih kontraktor pelaksana proyek ini sama anehnya dengan proyek itu sendiri. Para calon kontraktor tidak diminta menyerahkan proposal teknis atau bukti pengalaman, melainkan harus bersaing dalam lomba tari interpretatif bertema "lubang jalan dan kerinduan akan perbaikan" serta kontes membuat kue tradisional terenak. Pemenangnya adalah Mang Ujang Odading, pemilik "Konstruksi Kocar-Kacir Mang Ujang". Mang Ujang, seorang pria bertubuh gempal dengan kumis melintang dan tawa yang bisa memecahkan kaca jendela, menyambut ide jalan *rengginang* dengan antusiasme yang mengkhawatirkan.
+
+"Wah, ide cemerlang, Pak Dewan!" seru Mang Ujang saat pertemuan pertama mereka, matanya berbinar. "Saya sudah lama berpikir aspal itu terlalu membosankan. Dengan *rengginang*, kita bisa eksplorasi rasa! Bagaimana kalau bagian dekat pasar kita pakai *rengginang* rasa terasi udang? Terus di tikungan yang pemandangannya bagus, pakai rasa kelapa manis? Ini revolusioner!" Pak Bronto mengangguk setuju, tampak sangat puas dengan pemikiran visioner Mang Ujang. Bu Susi hanya bisa memijat pelipisnya.
+
+## ## Konstruksi Renyah Dimulai
+
+Pekerjaan konstruksi di Jalan Protokol Kenangan Manis Pahit pun dimulai, dan segera menjadi tontonan paling populer di Kelurahan Semilir Angin Basi, mengalahkan popularitas sinetron sore dan pertandingan catur antar-RT. Tim Konstruksi Kocar-Kacir Mang Ujang bekerja dengan metode yang hanya bisa digambarkan sebagai... unik.
+
+Alih-alih alat berat konvensional, Mang Ujang mempekerjakan sekelompok luwak terlatih yang bertugas meratakan lapisan dasar jalan (yang entah bagaimana terbuat dari campuran tanah liat dan ampas kopi). Untuk pemadatan, ia menggunakan tim berang-berang penari tap profesional yang mengenakan helm proyek mini. Langkah ini, menurut Mang Ujang, "memberikan getaran positif pada pondasi jalan."
+
+Proses pembuatan *rengginang* raksasa yang akan digunakan sebagai lapisan jalan dilakukan di sebuah pabrik darurat yang didirikan di lapangan bola kelurahan. Resepnya dirahasiakan, tetapi rumor beredar bahwa salah satu bahan pengikat utamanya adalah yogurt kedaluwarsa dalam jumlah besar yang disumbangkan oleh sebuah pabrik susu lokal yang ingin membersihkan gudangnya. Ini kadang-kadang menyebabkan reaksi kimia aneh, menghasilkan *rengginang* yang memancarkan cahaya hijau samar di malam hari atau mengeluarkan aroma vanila yang mencurigakan saat basah.
+
+Pengangkutan lempengan *rengginang* raksasa (masing-masing seukuran meja pingpong) ke lokasi proyek menjadi tantangan logistik tersendiri. Mang Ujang menyelesaikannya dengan menyewa sekawanan kerbau bule albino langka yang, menurutnya, memiliki "daya angkut spiritual yang lebih tinggi."
+
+Sementara itu, bagian-bagian jalan yang sentient mulai menyuarakan pendapat mereka. Satu segmen yang terkenal cerewet mengeluh bahwa remah-remah *rengginang* membuatnya gatal. Segmen lain, yang cenderung puitis, mulai menggubah syair tentang kerenyahan fana dan kekosongan kalori. Bu Susi mencoba menenangkan mereka dengan membacakan peraturan daerah tentang ketertiban umum, tetapi usahanya sia-sia.
+
+Pak Bronto Saurus mengawasi seluruh proses dari ketinggian, seringkali melayang di atas lokasi proyek dengan balon udara berwarna pelangi miliknya. Beliau memberikan instruksi menggunakan bendera semaphore dan serangkaian teriakan yodel yang kompleks, yang hanya bisa dipahami oleh Mang Ujang (dan, anehnya, oleh sekawanan burung merpati pos yang sering hinggap di lokasi).
+
+## ## Sabotase Semut dan Intervensi Bebek
+
+Tentu saja, tidak semua pihak senang dengan proyek ambisius ini. Sebuah faksi politik saingan, yang dipimpin oleh seorang mantan penjual obat kuat bernama Pak Bagong Kuncoro, melihat ini sebagai kesempatan untuk menjatuhkan Pak Bronto. Setelah gagal dalam upaya lobi konvensional (karena Pak Bronto terlalu sibuk berlatih gerakan balet dengan bebek karet raksasanya), mereka beralih ke taktik yang lebih licik.
+
+Menggunakan dana gelap yang diduga berasal dari penjualan ilegal jimat penangkal masuk angin, kelompok Pak Bagong merekrut seorang ahli genetika gila yang bekerja di laboratorium bawah tanah di bawah pasar loak. Misi mereka: menciptakan spesies semut raksasa yang secara genetik terprogram untuk memiliki nafsu makan tak terkendali terhadap *rengginang*. Rencananya adalah melepaskan semut-semut ini tepat sebelum peresmian jalan, menyebabkan kekacauan total dan mempermalukan Pak Bronto.
+
+Rumor tentang "semut super pemakan kerupuk" mulai menyebar di kalangan warga Semilir Angin Basi, menambah lapisan absurditas pada situasi yang sudah kacau. Beberapa warga mulai menimbun semprotan serangga, sementara yang lain mencoba bernegosiasi dengan semut-semut biasa di rumah mereka, menawarkan camilan alternatif agar mereka tidak bergabung dengan pasukan semut raksasa.
+
+Ancaman ini sampai ke telinga Bu Susi melalui jaringan informan rahasianya (yang sebagian besar terdiri dari kucing-kucing liar yang sering diberi makan ikan asin). Panik, Bu Susi melaporkannya kepada Pak Bronto. Namun, reaksi Pak Bronto sungguh di luar dugaan.
+
+"Semut raksasa pemakan *rengginang*?" ulang Pak Bronto, matanya berbinar bukan karena khawatir, tapi karena inspirasi. "Brilian! Ini bisa menjadi bagian dari pertunjukan peresmian! Sebuah metafora tentang tantangan yang kita hadapi dan bagaimana kita mengatasinya dengan... bebek!"
+
+Rencana Pak Bronto untuk mengatasi ancaman semut melibatkan penggunaan armada bebek karet raksasa yang selama ini hanya menjadi bagian dari slogannya. Rupanya, bebek-bebek ini bukan sekadar hiasan. Masing-masing dilengkapi dengan mekanisme penyemprot air bertenaga tinggi (diisi dengan air perasan jeruk nipis, yang menurut penelitian internal Pak Bronto sangat tidak disukai oleh semut) dan pengeras suara yang memutar lagu anak-anak dengan volume memekakkan telinga.
+
+## ## Peresmian Jalan Kriuk Spektakuler
+
+Hari peresmian Jalan Protokol Kenangan Manis Pahit (atau Jalan Kriuk, sebagaimana sekarang dikenal oleh warga) akhirnya tiba. Suasananya meriah, aneh, dan sedikit menegangkan. Warga berkumpul di sepanjang jalan *rengginang* yang baru, beberapa membawa payung untuk melindungi diri dari kemungkinan hujan remah, yang lain membawa wadah kosong, berjaga-jaga kalau boleh mencicipi jalanan.
+
+Acara dimulai dengan pidato dari Pak Bronto Saurus, yang disampaikan sepenuhnya melalui tarian interpretatif yang menggambarkan perjuangan dari "aspal yang membosankan" menuju "kerenyahan pencerahan." Ajudannya berusaha keras menerjemahkan, tetapi menyerah di tengah jalan dan hanya berkata, "Intinya, beliau sangat bangga."
+
+Kemudian, sebagai puncak acara, Pak Bronto menampilkan duet balet yang telah lama ditunggu-tunggu dengan bebek karet raksasa favoritnya (yang bernama Kwekky). Gerakan mereka, meskipun secara teknis tidak sempurna, memiliki keanggunan sureal yang membuat penonton terdiam—entah karena kagum atau bingung.
+
+Tepat saat tepuk tangan mereda, rencana sabotase Pak Bagong dilancarkan. Dari gorong-gorong di ujung jalan, muncullah barisan semut raksasa, masing-masing seukuran anjing kecil, mata majemuk mereka berkilat lapar menatap hamparan *rengginang* yang menggoda. Warga menjerit panik.
+
+Tetapi Pak Bronto sudah siap. Dengan lambaian tangannya yang dramatis, armada bebek karet raksasa bermotor meluncur maju, menyemprotkan air jeruk nipis dan memutar lagu "Potong Bebek Angsa" dengan volume maksimal. Semut-semut raksasa, yang ternyata sangat sensitif terhadap asam sitrat dan musik anak-anak yang ceria, menjadi bingung dan mundur dengan kacau. Beberapa bahkan mencoba menari mengikuti irama lagu sebelum akhirnya melarikan diri kembali ke gorong-gorong.
+
+Di tengah kekacauan itu, Bu Susi Susanti Similikiti mencoba mengembalikan ketertiban dengan mencoba memimpin "orkestra" suara keluhan dari bagian-bagian jalan yang sentient, menggunakan tongkat dirigen yang terbuat dari bambu hias. Hasilnya adalah simfoni disonan dari gerutuan, desahan, dan kadang-kadang tawa cekikikan dari segmen jalan yang tampaknya geli dengan situasi tersebut.
+
+Mang Ujang Odading tidak mau ketinggalan. Ia mendemonstrasikan "properti akustik superior" jalan *rengginang* dengan mengendarai sebuah mesin gilas uap tua yang telah dimodifikasi untuk memainkan musik gamelan saat berjalan. Suara "kriuk-kriuk" jalanan berpadu dengan dentingan gamelan dan semprotan air jeruk nipis menciptakan suasana yang benar-benar unik dalam sejarah peresmian infrastruktur.
+
+## ## Warisan Renyah Semilir Angin Basi
+
+Pada akhirnya, Jalan Protokol Kenangan Manis Pahit versi *rengginang* secara resmi dibuka untuk umum. Pak Bronto Saurus mendeklarasikannya sebagai "kesuksesan gemilang" dan "langkah maju yang renyah bagi peradaban." Dalam pidato penutupnya (kali ini disampaikan secara verbal, meskipun masih sambil menyeimbangkan Kwekky di bahunya), beliau mengumumkan proyek berikutnya: membangun jembatan penyeberangan dari anyaman mi instan.
+
+Kehidupan di Kelurahan Semilir Angin Basi kembali normal, atau setidaknya senormal mungkin di tempat seperti itu. Jalan *rengginang* memang menjadi daya tarik wisata lokal, meskipun penggunaannya sehari-hari terbukti merepotkan. Pengendara harus ekstra hati-hati agar tidak memecahkan permukaan jalan, terutama setelah hujan ketika *rengginang* menjadi lembek. Masalah baru muncul ketika burung-burung camar dari pantai terdekat menemukan sumber makanan baru yang tak terbatas. Dinas Pekerjaan Umum pimpinan Bu Susi kini sibuk merancang sistem pengusir burung camar berbasis hologram hantu pocong.
+
+Mang Ujang Odading mendapatkan beberapa kontrak baru di kelurahan tetangga, menawarkan jasa pelapisan jalan dengan bahan-bahan tak lazim lainnya, seperti dodol garut atau keripik singkong. Warga Semilir Angin Basi, seperti biasa, menerima nasib mereka dengan campuran humor kering dan sedikit sakit kepala. Mereka belajar berjalan dengan sangat ringan di atas Jalan Kriuk, dan selalu membawa camilan cadangan, untuk berjaga-jaga kalau jalanan mulai mengeluh kelaparan lagi. Pak Bronto Saurus terus menjabat, sesekali terlihat melayang di atas kelurahan dengan balon udaranya, mencari inspirasi untuk proyek absurd berikutnya, sementara Kwekky si bebek karet mengapung tenang di sisinya, menjadi simbol bisu dari politik lokal yang aneh tapi entah bagaimana, terus berjalan.
+
+---
+**Illustration:** "An Indonesian street scene: a wide road paved entirely with giant, round, golden-brown rengginang rice crackers. A politician, Pak Bronto Saurus, wearing an oversized suit and a peculiar hat made of banana leaves, stands proudly beside a giant inflatable yellow rubber duck (Kwekky). In the background, construction workers led by Mang Ujang (portly, with a large moustache) use garden rakes to smooth the cracker surface, while several small badgers in tiny construction helmets perform a tap dance routine nearby. Townspeople watch from the sidewalks with expressions of mild amusement and bewilderment under a slightly hazy sky."

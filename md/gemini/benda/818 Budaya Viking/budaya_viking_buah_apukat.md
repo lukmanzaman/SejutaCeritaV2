@@ -1,0 +1,108 @@
+# Saga Buah Hijau Lembek dari Selatan
+
+Gurglesfjord, sebuah nama yang lebih cocok untuk merek minuman bersoda yang gagal daripada pemukiman Viking yang gagah berani, adalah anomali geografis dan kultural. Terjepit di antara tebing curam yang tampaknya menderita vertigo permanen dan laut yang sering kali terlalu malas untuk membuat ombak, desa ini dihuni oleh suku Viking yang, terus terang saja, agak melenceng dari pakem. Sementara sepupu-sepupu mereka di seberang lautan sibuk menjarah biara dan memperdebatkan metode terbaik untuk mengasah kapak agar bisa membelah helm sekaligus ego pemiliknya, penduduk Gurglesfjord lebih sering ditemukan terlibat dalam perdebatan sengit mengenai apakah awan kumulonimbus memiliki kesadaran kolektif atau siapa yang berhasil menumpuk kerikil pantai paling artistik tanpa menggunakan lem ikan paus (sebuah praktik yang dianggap curang dan tidak sportif oleh Komite Penumpukan Kerikil Lokal).
+
+Di tengah komunitas yang cenderung introspektif ini hiduplah Ragnar Si Peragu. Ragnar adalah seorang Viking berperawakan… cukup. Tidak terlalu tinggi, tidak terlalu pendek, dengan janggut yang tumbuh tidak merata seperti percobaan berkebun yang salah arah. Sumber keraguan utamanya berkisar pada hal-hal monumental seperti: apakah ujung kapaknya benar-benar cukup tajam untuk menebang pohon kecil (dia tidak pernah mencoba pada sesuatu yang lebih besar, seperti musuh), apakah warna biru langit hari ini *benar-benar* biru atau hanya persepsi kolektif yang dipaksakan oleh konvensi linguistik, dan, yang paling sering menghantuinya di malam hari, apakah celana kulit rusa yang dipinjamnya dari sepupu jauhnya (yang bersumpah itu ukuran pas) membuatnya terlihat seperti sosis yang terlalu matang. Ragnar juga memiliki hobi yang tidak biasa, bahkan untuk standar Gurglesfjord: ia mengoleksi lumut. Bukan sembarang lumut, tetapi spesimen langka dengan warna-warna ganjil – ungu lembayung, oranye menyala, dan favoritnya, hijau neon yang berdenyut samar saat bulan purnama. Dia yakin lumut-lumut ini membisikkan rahasia alam semesta, meskipun sebagian besar 'rahasia' itu terdengar seperti resep sup ikan yang membosankan atau keluhan tentang kelembaban.
+
+Kehidupan di Gurglesfjord berjalan dalam ritme yang dapat diprediksi – pasang surut laut yang malas, debat filosofis yang tak berujung, dan upaya sesekali untuk memperbaiki atap bocor dengan rumput laut kering (hasilnya bervariasi). Sampai suatu hari, ketenangan yang membosankan ini diguncang oleh kedatangan Bjorn Si Pedagang Ide. Bjorn adalah sosok yang… antusias. Terlalu antusias, mungkin. Dia memiliki bakat luar biasa untuk menemukan 'konsep revolusioner' yang biasanya berakhir dengan ledakan kecil, bau aneh, atau setidaknya, banyak permintaan maaf. Kali ini, dia kembali dari 'ekspedisi penemuan' (yang menurut saksi mata yang tidak mau disebutkan namanya hanyalah tersesat selama tiga hari di hutan di belakang desa sambil mengejar tupai yang dia yakini sebagai utusan Odin) dengan membawa harta karun yang paling aneh: sekantong buah hijau berbentuk seperti… yah, tidak ada yang benar-benar tahu seperti apa bentuknya. Lembek saat ditekan, dengan kulit kasar berbintik.
+
+"Wahai penduduk Gurglesfjord yang mulia!" seru Bjorn dari atas tong ikan herring kosong yang dijadikannya panggung darurat, suaranya bergema dengan keyakinan yang hanya bisa dimiliki oleh orang yang tidak tahu apa yang sedang dibicarakannya. "Lihatlah! Aku membawa keajaiban dari tanah selatan yang jauh! Telur Odin yang Menetas Kebijaksanaan! Permata Freya yang Menghilangkan Keriput! Atau, setidaknya, sesuatu yang sangat menarik untuk dilempar!"
+
+Penduduk desa berkumpul, menatap buah-buah hijau itu dengan campuran antara rasa ingin tahu dan kecurigaan yang sehat. Mereka telah melihat cukup banyak 'ide' Bjorn untuk tahu bahwa antusiasmenya seringkali berbanding terbalik dengan kepraktisan penemuannya.
+
+"Itu terlihat seperti batu yang menyerah pada kehidupan," gumam seorang nelayan tua, menyipitkan matanya.
+
+"Mungkin itu perisai baru?" usul seorang wanita yang terkenal karena optimismenya yang tak tergoyahkan. "Perisai yang… menyerap benturan?"
+
+"Lebih mirip helm darurat untuk tupai," timpal Ragnar dalam hati, meskipun dia terlalu ragu untuk mengatakannya keras-keras. Dia malah sibuk memperhatikan bintik-bintik gelap pada kulit buah itu, bertanya-tanya apakah polanya memiliki makna kosmologis tersembunyi.
+
+## Percobaan dan Kesalahan yang Lengket
+
+Sigrid Si Praktis, kepala suku Gurglesfjord yang rambutnya mulai memutih bukan karena usia tapi karena frustrasi murni terhadap warganya, menghela napas panjang. Dia adalah jangkar realitas di lautan absurditas Gurglesfjord. Meskipun secara pribadi dia curiga buah hijau itu hanyalah sejenis sayuran manja yang akan membusuk jika dilihat dengan tatapan sinis, dia juga lelah dengan perdebatan tak berujung tentang awan. Mungkin sedikit kekacauan baru bisa mengalihkan perhatian mereka.
+
+"Baiklah, Bjorn," kata Sigrid, suaranya datar seperti roti pipih yang sudah tiga hari. "Apa yang *seharusnya* kita lakukan dengan… 'Telur Odin' ini?"
+
+Mata Bjorn berbinar. "Ah! Pertanyaan bagus, Kepala Suku! Kemungkinannya tak terbatas! Kita bisa menggunakannya sebagai amunisi ketapel revolusioner! Bayangkan ketakutan di mata musuh kita saat dihujani… benda lembek ini!"
+
+Ide itu, seperti kebanyakan ide Bjorn, terdengar lebih baik dalam teori. Percobaan pertama dilakukan keesokan harinya. Ketapel terbesar desa, yang biasanya digunakan untuk melontarkan pesan peringatan (biasanya berisi keluhan tentang tetangga yang berisik) ke desa sebelah, disiapkan. Sebuah alpukat – karena itulah nama buah itu, meskipun belum ada yang tahu – ditempatkan dengan hati-hati di mangkuk lontar. Dengan tarikan napas kolektif, tali ketapel dilepaskan.
+
+Hasilnya kurang spektakuler dan lebih… lengket. Alpukat itu melesat beberapa meter, lalu pecah di udara dengan suara 'plop' yang menyedihkan, menghujani area peluncuran dengan serpihan hijau pucat. Tidak ada musuh yang gemetar ketakutan, hanya seekor burung camar yang tampak sangat terhina karena bulunya terkena percikan sesuatu yang bukan ikan. Beberapa Viking mencoba membersihkan kekacauan itu, tetapi hanya berhasil menyebarkannya lebih jauh, menciptakan mural abstrak modern di dinding rumah terdekat.
+
+Narator cerita ini, yang kebetulan adalah seorang Skald (penyair Viking) tua dengan ingatan yang agak selektif dan kecenderungan untuk melebih-lebihkan demi efek dramatis (dan mungkin karena terlalu banyak minum mead madu fermentasi jamur), mulai menggumamkan 'fakta-fakta' tentang buah misterius itu. "Konon," bisiknya kepada siapa saja yang mau mendengarkan (kebanyakan hanya tiang totem yang tampak bosan), "buah ini adalah air mata raksasa Ymir yang menangisi pajak properti yang tinggi. Dan biji di dalamnya? Ah, itu adalah jantung beku dari Jotunn mini yang dikutuk oleh Loki karena mengkritik pilihan topinya." Fakta-fakta ini, tentu saja, sama sekali tidak benar, tetapi terdengar cukup mengesankan untuk membuat beberapa penduduk desa mengangguk-angguk setuju.
+
+Percobaan kedua melibatkan upaya 'menetaskan' Telur Odin. Alpukat terbesar dipilih dan ditempatkan dengan khidmat di bawah Gudrun, ayam betina paling produktif dan pemarah di Gurglesfjord. Gudrun, yang sedang mengharapkan telur biasa, menatap benda hijau aneh itu dengan tatapan jijik unggas. Setelah beberapa saat hening yang menegangkan, dia memutuskan bahwa benda itu adalah penghinaan terhadap naluri keibuannya dan mulai mematuknya dengan ganas. Lagi-lagi, kekacauan hijau terjadi, kali ini ditambah dengan bulu ayam yang beterbangan dan omelan marah dari Gudrun.
+
+Sementara Bjorn mencoba menjelaskan bahwa ini adalah bagian dari 'proses penetasan mistis', Ragnar Si Peragu mulai merasa sedikit penasaran, terlepas dari keraguannya yang biasa. Dia mengambil salah satu alpukat yang masih utuh, memutarnya di tangannya. Lumut hijaunya di saku seperti berdenyut sedikit lebih cepat. Apakah ini pertanda? Atau hanya efek samping dari sup ikan semalam? Dia melihat kapaknya, lalu ke alpukat. Ide buruk, pikirnya. Tapi kemudian dia melihat pisau kecil yang biasa dia gunakan untuk mengukir rune pada potongan kayu. Mungkin…?
+
+Upaya pertama untuk memotongnya dengan kapak, dilakukan oleh seorang pandai besi yang terlalu bersemangat, berakhir dengan kapak tertancap di meja kayu dan semburan bubur alpukat ke langit-langit. Upaya merebusnya oleh juru masak desa hanya menghasilkan panci berisi air hijau keruh yang berbau seperti rumput basah yang sedih. Finn Si Penggumam, dukun desa yang komunikasinya terbatas pada dengungan, gumaman, dan sesekali cegukan keras, dipanggil untuk berkonsultasi. Setelah menatap alpukat selama sepuluh menit penuh sambil mengeluarkan suara "hmmmmmmmm" yang dalam, dia akhirnya menggumamkan sesuatu tentang "energi bumi", "lemak baik yang membingungkan", dan "takdir roti panggang". Tidak ada yang mengerti apa maksudnya, tetapi mereka menganggapnya sangat mendalam.
+
+Di tengah kebingungan ini, Ragnar, saat mencoba menyembunyikan alpukatnya dari Bjorn yang masih mengoceh tentang 'potensi kosmik', secara tidak sengaja menjatuhkannya. Buah itu membentur batu dengan sudut yang tepat dan terbelah menjadi dua bagian yang hampir sama, memperlihatkan biji bulat besar di tengahnya, persis seperti yang digambarkan oleh Skald narator (meskipun mungkin tanpa kutukan Loki).
+
+Ragnar menatap kedua belahan itu. Daging buahnya berwarna hijau pucat, lembut saat disentuh. Didorong oleh rasa ingin tahu yang langka (dan mungkin sedikit kelaparan), dia mencungkil sedikit daging buah itu dengan jarinya dan memasukkannya ke mulut. Rasanya… aneh. Tidak manis, tidak asin, sedikit seperti mentega tapi dari tanaman. Tidak buruk. Tapi juga tidak spektakuler. Yang terpenting, dia tidak langsung mati atau berubah menjadi kodok. Ini adalah kemajuan.
+
+## Festival Alpukat yang Tidak Agung
+
+Penemuan Ragnar – bahwa buah itu bisa dimakan dan tidak langsung menyebabkan malapetaka – menyebar seperti gosip terbaru tentang siapa yang mencuri kaus kaki wol siapa. Namun, alih-alih memberikan kejelasan, hal itu justru memicu gelombang perdebatan baru. Apakah ini makanan para dewa yang menyamar? Jebakan halus dari Loki untuk membuat mereka semua kelebihan berat badan? Atau hanya… buah?
+
+Sigrid Si Praktis, yang sekarang memiliki kerutan baru di dahinya yang didedikasikan khusus untuk alpukat, melihat satu-satunya jalan keluar dari kekacauan ini. "Kita akan mengadakan festival!" umumkannya dengan nada yang tidak menyisakan ruang untuk diskusi. "Festival Alpukat Agung! Kita akan menentukan nasib buah ini sekali dan untuk selamanya! Akan ada lomba, akan ada musik (semoga tidak terlalu sumbang), dan yang terpenting, akan ada keputusan!" Sejujurnya, dia hanya ingin alasan untuk minum mead dan melupakan sejenak tanggung jawabnya sebagai pemimpin suku yang anggotanya lebih tertarik pada bentuk awan daripada strategi pertahanan.
+
+Festival dimulai pada hari berikutnya dengan antusiasme yang dipaksakan. Lomba pertama adalah "Lempar Biji Alpukat Terjauh". Hasilnya beragam. Beberapa biji meluncur dengan anggun, mendarat beberapa meter jauhnya. Yang lain memantul dari perisai terdekat atau mengenai kepala penonton yang tidak menaruh curiga. Biji yang dilempar Ragnar, tentu saja, mendarat tepat di kakinya sendiri setelah terpeleset dari tangannya yang berkeringat karena keraguan.
+
+Lomba kedua, "Ukiran Biji Alpukat Paling Kreatif", menghasilkan serangkaian objek coklat bulat yang tampak samar-samar seperti wajah-wajah meringis, perahu kecil yang tidak akan pernah mengapung, dan beberapa upaya ambisius untuk mengukir seluruh adegan dari Ragnarok (yang berakhir seperti gumpalan tak berbentuk).
+
+Puncak acara adalah kontes "Hidangan Alpukat Terbaik". Di sinilah kreativitas kuliner Gurglesfjord (atau kekurangannya) benar-benar bersinar. Seorang nelayan dengan bangga menyajikan "Selai Alpukat Herring", kombinasi yang membuat bahkan burung camar paling lapar pun terbang menjauh. Seorang wanita muda mempersembahkan alpukat utuh, disajikan di atas daun kubis layu dengan lilin kecil menyala di atasnya, menyebutnya "Cahaya Harapan Hijau". Seorang pembuat bir mencoba membuat "Mead Alpukat", yang menghasilkan cairan keruh kehijauan dengan rasa yang digambarkan oleh satu-satunya orang yang berani mencicipinya sebagai "seperti kaus kaki basah yang difermentasi dalam air rawa".
+
+Di tengah bencana gastronomi ini, Ragnar, yang malam sebelumnya diam-diam bereksperimen di gubuknya (dipandu oleh bisikan samar dari lumut hijaunya dan ingatan kabur tentang gumaman Finn tentang "roti panggang"), maju dengan ragu-ragu. Dia membawa piring kayu berisi roti pipih Viking yang agak gosong, di atasnya diolesi campuran hijau cerah yang dia buat dengan menumbuk alpukat, menambahkan sedikit garam laut, perasan jus beri liar asam, dan beberapa bawang liar cincang yang dia temukan di dekat koleksi lumutnya. Itu adalah prototipe *guacamole* yang paling kasar dan paling Viking.
+
+Kerumunan mencemooh. "Apa itu? Bubur rawa?" seru seseorang. "Dia mencoba meracuni kita dengan kebosanan!" teriak yang lain. Bjorn mencoba menyela, mengklaim bahwa Ragnar telah mencuri 'konsep kuliner'-nya, tetapi diabaikan.
+
+Sigrid, yang perutnya mulai keroncongan dan pilihannya terbatas antara selai herring, lilin harapan, atau mead kaus kaki, menghela napas lagi (dia banyak menghela napas akhir-akhir ini). Dia mengambil sepotong roti pipih dengan olesan hijau itu dan menggigitnya dengan enggan. Matanya melebar sedikit. Tidak buruk. Sama sekali tidak buruk. Bahkan… cukup enak, dengan cara yang bersahaja dan sedikit membingungkan.
+
+## Serangan Birokrat dan Resonansi Biji
+
+Saat Sigrid hendak mengumumkan Ragnar sebagai pemenang (lebih karena tidak ada pilihan lain yang layak daripada pengakuan kuliner sejati), langit tiba-tiba menjadi gelap. Bukan karena awan kumulonimbus yang sedang berdebat (mereka tampaknya sedang istirahat makan siang), tetapi karena munculnya… sesuatu yang sangat aneh. Sebuah objek melayang turun dari langit, berbentuk seperti drakkar Viking klasik, tetapi terbuat dari logam kusam berwarna krem dan mengeluarkan suara dengungan birokratis yang samar.
+
+Pintu samping terbuka, bukan dengan derit kayu yang gagah, tetapi dengan desisan hidrolik yang tidak memuaskan. Keluarlah sekelompok sosok yang mengenakan pakaian aneh – semacam tunik abu-abu yang tidak pas badan, sandal kantor, dan yang paling membingungkan, helm bertanduk seperti Viking, tetapi terbuat dari *papier-mâché* yang jelas-jelas dibuat dengan terburu-buru. Mereka tidak membawa kapak atau pedang, melainkan map tebal yang dijepit erat di ketiak mereka.
+
+"Salam, entitas primitif!" seru pemimpin kelompok itu, seorang pria berperut buncit dengan kumis tipis yang tampak kesal. "Kami dari Departemen Keselarasan Kuliner Lintas Realitas, Divisi Pengawasan Buah Pra-Rilis! Kami mendeteksi penggunaan ilegal prototipe AX-7, yang Anda sebut… 'alpukat'!"
+
+Penduduk Gurglesfjord menatap kosong. Departemen? Realitas? Prototipe? Kata-kata itu tidak ada dalam kosakata mereka yang sebagian besar berisi istilah untuk berbagai jenis ikan dan cara mengeluh tentang cuaca.
+
+"Anda telah melanggar Regulasi Antar-Garis Waktu 7.34b, paragraf 12, sub-bagian C!" lanjut birokrat itu, melambaikan sebuah formulir dengan mengancam. "Buah alpukat ini dijadwalkan untuk diperkenalkan ke garis waktu Anda pada Milenium Ketiga, Era Roti Panggang! Penggunaan Anda saat ini menyebabkan gangguan temporal yang signifikan dan sakit kepala administratif yang parah! Serahkan semua unit AX-7 yang tersisa dan isi formulir permintaan maaf ini dalam rangkap tujuh!"
+
+Keputusasaan melanda Gurglesfjord. Bagaimana mereka bisa melawan… birokrat? Mereka tidak punya senjata untuk melawan formulir rangkap tujuh. Bjorn mencoba menawarkan 'ide' pertahanan baru, tetapi disuruh diam oleh Sigrid.
+
+Di tengah kepanikan, Ragnar teringat sesuatu. Gumaman Finn Si Penggumam tentang "lemak baik yang membingungkan" dan "energi bumi". Dan bisikan aneh dari Skald narator tentang biji alpukat sebagai "jantung Jotunn mini". Omong kosong, tentu saja. Tapi… bagaimana jika tidak? Bagaimana jika biji itu, entah bagaimana, memiliki… sesuatu? Dia melihat tumpukan biji alpukat yang dibuang dari lomba ukiran.
+
+"Biji!" seru Ragnar, sebuah ide (yang mengejutkan, cukup koheren) terbentuk di benaknya. "Kita butuh bijinya!"
+
+Tanpa waktu untuk keraguan, Ragnar mulai mengumpulkan biji-biji itu. Beberapa penduduk desa, yang lebih bingung daripada takut, membantunya. Mengingat pola aneh yang dia lihat pada lumut hijaunya dan diagram tak jelas yang tergambar di benaknya dari gumaman Finn, Ragnar mulai menyusun biji-biji itu di tanah dalam formasi spiral yang rumit.
+
+"Apa yang kau lakukan, bodoh?" bentak pemimpin birokrat, yang mulai tidak sabar. "Isi formulirnya atau kami akan mengeluarkan Surat Teguran Keras!"
+
+Ragnar mengabaikannya. Dia mengambil kapaknya – kapak yang sama yang dia ragukan ketajamannya. Mungkin tidak bagus untuk menebang pohon, tapi mungkin cukup untuk… ini. Dia mengangkat kapak itu tinggi-tinggi dan, dengan teriakan yang lebih mirip pekikan kaget daripada seruan perang, membanting sisi tumpulnya ke biji alpukat tengah dalam spiral itu.
+
+Terjadi sesuatu yang sangat tidak terduga. Biji-biji itu tidak pecah. Sebaliknya, mereka mulai berdenyut dengan cahaya hijau pucat dan mengeluarkan suara dengungan bernada tinggi yang aneh. Bukan suara musik, lebih seperti suara modem dial-up kosmik yang sedang mengalami hari yang buruk.
+
+Efeknya pada para birokrat instan dan dramatis. Gelombang suara aneh itu tampaknya mengganggu frekuensi eksistensi birokrasi mereka. Helm *papier-mâché* mereka mulai menggelembung dan meleleh seperti keju di atas api unggun. Map-map tebal mereka terbakar secara spontan, mengeluarkan asap berbau kertas terbakar dan tinta murah. Para birokrat itu mencengkeram kepala mereka, mengerang kesakitan.
+
+"Frekuensi… tidak sesuai!" jerit pemimpin mereka. "Formulir… tidak terenkripsi! Mundur! Mundur ke dimensi yang lebih teratur secara administratif!"
+
+Dengan desisan hidrolik yang sama tidak memuaskannya, kapal krem itu naik kembali ke langit dan menghilang, meninggalkan Gurglesfjord dalam keheningan yang tercengang, bau asap formulir, dan genangan kecil *papier-mâché* cair.
+
+## Konsekuensi Hijau dan Keraguan yang Abadi
+
+Gurglesfjord selamat. Bukan oleh kekuatan kapak atau strategi perang yang brilian, tetapi oleh resonansi sonik tak terduga dari biji buah hijau lembek dari selatan. Penduduk desa menatap tumpukan biji yang sekarang diam dan sedikit berasap itu dengan rasa hormat yang baru ditemukan, bercampur dengan kebingungan total.
+
+Bjorn Si Pedagang Ide segera mencoba mengklaim kemenangan. "Lihat! Aku bilang kan 'Telur Odin' ini punya kekuatan! Ini semua bagian dari rencana besarku untuk… eh… pertahanan sonik berbasis biji!" Dia diabaikan oleh semua orang, yang terlalu sibuk mencoba memahami apa yang baru saja terjadi.
+
+Ragnar Si Peragu, tanpa disadari, telah menjadi pahlawan. Dia dipuji, ditepuk pundaknya (yang membuatnya semakin khawatir tentang bagaimana celana kulitnya terlihat dari belakang), dan ditawari porsi terbesar dari sisa *guacamole* kasarnya. Dia menerimanya dengan enggan, masih tidak yakin apakah dia menyukainya atau tidak.
+
+Saat keramaian mulai bubar, masih bergumam tentang birokrat interdimensional dan biji bernyanyi, Ragnar melihat secarik kertas aneh tergeletak di dekat tempat biji terakhir beresonansi. Kertas itu tidak seperti perkamen Viking biasa. Tipis, halus, dengan tulisan rapi dalam bahasa yang tidak dia kenal, di samping diagram yang tampak seperti jeroan serangga mekanik. Di bagian bawah, beberapa kata bisa dia kenali dari teriakan birokrat tadi: "REVISI PROTOTIPE AX-7 AVOKADO - CATATAN: POTENSI RESONANSI SONIK TAK STABIL PADA KONTAK DENGAN KAPAK TUMPUL - JANGAN SAMPAI JATUH KE DIMENSI PRIMITIF BERFREKUENSI RENDAH."
+
+Ragnar menatap kertas itu. Lalu ke sisa *guacamole* di piringnya. Lalu ke kapaknya yang tergeletak di tanah. Lalu kembali ke kertas. Keraguan lamanya kembali membanjiri. Apa sebenarnya buah ini? Apakah birokrat itu akan kembali dengan formulir yang lebih banyak? Apakah dia benar-benar harus mulai menambahkan bawang liar ke dalam semua makanannya sekarang? Dan yang terpenting, apakah dia harus mencari celana baru?
+
+Sementara Ragnar merenungkan misteri kosmik dan masalah pakaiannya, Skald narator (yang berhasil mendapatkan sedikit *guacamole*) tersenyum penuh rahasia. Alam semesta, pikirnya, jelas merupakan tempat yang jauh lebih aneh, lebih hijau, dan lebih lembek daripada yang diajarkan saga-saga lama. Dan mungkin, hanya mungkin, keraguan adalah awal dari semua kebijaksanaan. Atau setidaknya, alasan yang bagus untuk mencoba resep baru. Siapa tahu, mungkin alpukat dan ikan herring tidak seburuk kedengarannya? Mungkin juga tidak. Beberapa misteri lebih baik dibiarkan.
+
+---
+**Illustration:** "A confused but determined Viking named Ragnar the Doubter, wearing slightly ill-fitting leather pants, awkwardly striking a spiral arrangement of large, glowing avocado seeds on the ground with the blunt side of his axe. The seeds emit pulsing green sound waves. In the background, bizarre bureaucrats in melting papier-mâché horned helmets and grey tunics flee in panic, clutching their heads and dropping smoking folders, while other Vikings watch in stunned, comical disbelief. The setting is a slightly ramshackle Viking village fjord, atmosphere is chaotic yet humorous. Style: Whimsical, absurd, slightly cartoonish."

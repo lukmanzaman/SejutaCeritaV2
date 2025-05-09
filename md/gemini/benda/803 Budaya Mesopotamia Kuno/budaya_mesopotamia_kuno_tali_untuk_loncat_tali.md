@@ -1,0 +1,69 @@
+# Kegemparan Lompatan Besar di Urkuduk
+
+## Di Mana Tali Berada Saat Dibutuhkan
+
+Urkuduk, sebuah kota yang namanya terdengar seperti seseorang tersedak biskuit kering, adalah permata—atau setidaknya, bongkahan batu bata lumpur yang cukup mengkilap—di lanskap Mesopotamia. Penduduknya terkenal karena tiga hal: kemampuan mereka menumbuhkan kurma yang rasanya samar-samar seperti kekecewaan, membangun zigurat yang sedikit miring ke kiri (para arsitek bersikeras itu adalah fitur desain yang disengaja untuk "menangkap angin pagi yang puitis"), dan, yang paling penting, obsesi kolektif mereka terhadap Festival Lompatan Surgawi tahunan.
+
+Festival ini, menurut lempengan tanah liat nomor 34B/pasal 7/sub-ayat K dari arsip kuil (yang penjilidannya, terus terang saja, lebih menarik daripada isinya), didedikasikan untuk Lompat-Ishkur, dewa pelindung kelenturan lutut dan penghindaran tali yang anggun. Ini adalah peristiwa besar. Seluruh kota akan berhenti berfungsi—yang, jujur saja, tidak terlalu berbeda dari hari-hari biasa—untuk menyaksikan para pelompat terbaik bersaing memperebutkan kehormatan (dan sekeranjang kurma kualitas premium).
+
+Pemimpin perayaan ini adalah Raja Lugalzaggisi Sepatu-Berbunyi, seorang pria yang langkah kakinya mengeluarkan bunyi 'klak-klok' yang khas berkat sandal bertatahkan kerikil sungai kesayangannya. Dia penggemar berat loncat tali, meskipun partisipasinya terbatas pada memberikan komentar ahli dari balkon kerajaannya, biasanya sambil mengunyah kurma dengan semangat yang mengkhawatirkan. Di sampingnya, atau lebih tepatnya, di bawah balkon sambil terus-menerus merapikan janggutnya yang tampak seperti sarang burung gereja yang ditinggalkan, adalah Pendeta Agung Enmebaragesi Janggut-Kusut. Tugasnya adalah memastikan ritual berjalan lancar dan Lompat-Ishkur tidak tersinggung, yang konon bisa menyebabkan wabah keselo pergelangan kaki massal.
+
+Saya, sebagai narator yang rendah hati dan (biasanya) dapat diandalkan, harus mengakui bahwa seluruh konsep dewa yang didedikasikan untuk loncat tali tampak agak... berlebihan. Tapi siapa saya untuk mempertanyakan tradisi ribuan tahun yang melibatkan banyak lompatan dan nyanyian yang nadanya sumbang? Bagaimanapun, suasana di Urkuduk sangat meriah. Sampai, tentu saja, tidak lagi meriah.
+
+"Hilang?" Suara Raja Lugalzaggisi memecah keheningan pagi seperti batu bata jatuh ke dalam sepanci yogurt. "Apa maksudmu hilang?"
+
+Enmebaragesi berdiri di hadapannya, janggutnya tampak lebih kusut dari biasanya. "Tepat seperti yang saya katakan, Paduka. Tali Seribu Lompatan Surgawi... lenyap. Lenyap seperti harapan terakhir seorang pembuat tembikar yang karyanya baru saja diinjak unta."
+
+Tali Seribu Lompatan Surgawi bukanlah sembarang tali. Legenda mengatakan (atau setidaknya, brosur festival yang ditulis dengan buruk mengatakannya) bahwa tali itu dipintal dari janggut Lompat-Ishkur sendiri setelah ia memenangkan taruhan melawan dewa angin tentang siapa yang bisa melompati Sungai Efrat paling banyak dalam satu jam. Tali itu berkilauan dengan cahaya redup yang aneh dan konon memberikan kelincahan luar biasa bagi siapa saja yang memegangnya. Kehilangannya bukan hanya masalah logistik; itu adalah bencana spiritual. Krisis nasional. Alasan bagus untuk panik dan saling menyalahkan.
+
+"Ini pasti ulah orang Subartu!" teriak seorang penasihat raja yang gemuk, selalu cepat menyalahkan tetangga mereka yang terkenal karena topi runcing mereka yang konyol.
+"Atau mungkin roh jahat dari rawa?" usul yang lain, sambil menggigil.
+"Atau," kata Enmebaragesi dengan muram, "Lompat-Ishkur sendiri yang mengambilnya kembali. Mungkin persembahan kurma tahun lalu kurang manis."
+
+Raja Lugalzaggisi Sepatu-Berbunyi menghentakkan sandalnya. "Omong kosong! Cari tali itu! Balikkan setiap batu bata lumpur, geledah setiap gudang gandum, periksa janggut setiap orang tua! Saya ingin tali itu kembali sebelum matahari mencapai puncak zigurat!" Perintah itu, seperti kebanyakan perintah kerajaan, terdengar mengesankan tetapi sangat tidak praktis.
+
+## Ekspedisi Pencarian Tali yang Tidak Terlalu Epik
+
+Maka dimulailah pencarian terbesar dalam sejarah Urkuduk sejak terakhir kali seseorang salah menaruh resep bir kerajaan. Tim pencari dibentuk dengan tergesa-gesa, sebuah kumpulan individu yang tampaknya dipilih berdasarkan kemampuan mereka untuk terlihat sibuk tanpa benar-benar mencapai apa pun. Ada Kapten Gargamish dari Pengawal Istana, seorang pria yang ototnya lebih besar dari otaknya dan yang strateginya melibatkan meneriaki benda-benda mati. Ada Nabunassar si Peramal Biji Semangka, yang mengklaim bisa menemukan apa saja dengan melemparkan biji semangka ke atas kain bergambar aneh (hasilnya sejauh ini hanya berupa lantai yang lengket). Dan ada Gilgamesh Tali-Melilit, yang dianggap ahli tali terhebat di negeri itu, meskipun ia lebih sering ditemukan sedang merenungkan sifat serat rami daripada benar-benar mengikat sesuatu.
+
+"Menurut biji-biji ini," gumam Nabunassar, menatap pola acak di kainnya, "tali itu berada di tempat yang... lembab. Dan gelap. Dan mungkin sedikit berbau seperti ikan basi."
+"Saluran irigasi!" seru Kapten Gargamish, dan segera memerintahkan separuh pasukannya untuk menceburkan diri ke dalam kanal berlumpur yang mengalir di bawah kota. Hasilnya adalah banyak prajurit basah kuyup dan beberapa keluhan keras dari serikat pekerja pembersih kanal.
+
+Sementara itu, Gilgamesh Tali-Melilit duduk di bawah pohon kurma, memegang seutas tali biasa. "Kau tahu," katanya kepada siapa saja yang mau mendengarkan (yang ternyata hanya seekor kadal yang berjemur), "tali itu hanyalah kumpulan serat yang dipilin. Sebuah metafora untuk kehidupan itu sendiri. Kita semua terpilin bersama dalam takdir, namun setiap serat mempertahankan individualitasnya. Apakah tali itu benar-benar 'hilang', atau hanya sedang mengalami fase transisi dalam keberadaannya?" Kadal itu tampak tidak terkesan.
+
+Pencarian berlanjut ke pasar. Mereka menanyai pedagang karpet ("Tali? Ya, saya punya banyak tali bagus, harga teman! Mau yang dari wol domba atau bulu yak gurun?"), penjual rempah-rempah ("Aroma tali yang hilang? Hmm, sulit dikatakan. Mungkin sedikit beraroma kapulaga dengan sedikit aroma keputusasaan?"), dan bahkan seorang penjual jimat yang menawarkan "pelacak tali anti-hilang" yang terbuat dari tulang ayam dan optimisme yang tidak berdasar. Tentu saja, perhatian dialihkan dari pencarian sebenarnya ke kemungkinan adanya konspirasi besar. Mungkinkah ada sindikat pencuri tali internasional? Atau mata-mata dari kota tetangga yang iri dengan supremasi loncat tali Urkuduk? Narator ini mulai curiga bahwa orang-orang ini lebih menikmati drama pencarian daripada benar-benar ingin menemukan tali itu.
+
+Di kuil, Enmebaragesi mencoba pendekatan yang lebih spiritual. Dia melakukan Ritual Lompatan Memohon, yang melibatkan menyeimbangkan tujuh batu bata bertuliskan doa di kepalanya sambil melompat-lompat dengan satu kaki dan melantunkan nama-nama leluhur Lompat-Ishkur. Ritual itu berakhir tiba-tiba ketika batu bata keenam jatuh dan mengenai kaki seorang pendeta junior, memicu serangkaian kutukan yang sangat tidak suci. Namun, Enmebaragesi mengklaim telah menerima pesan ilahi: "Yang melilit tidak selalu mengikat," bisiknya dengan penuh kemenangan. "Cari di tempat debu menari!"
+
+Interpretasi pesan ini beragam. Kapten Gargamish berpikir itu berarti gudang penyimpanan gandum (karena banyak debu). Nabunassar yakin itu merujuk pada badai pasir yang akan datang. Gilgamesh Tali-Melilit hanya mengangkat bahu dan mulai memilin seutas benang lagi, bergumam tentang "tarian partikel kosmik".
+
+## Penemuan yang Mengejutkan (dan Sedikit Memalukan)
+
+Sementara para ahli dan pejabat berlarian seperti ayam tanpa kepala (atau lebih tepatnya, seperti orang Mesopotamia yang kebingungan mencari tali), kehidupan terus berjalan bagi rakyat jelata. Termasuk Zuzu Si Pengantar Lempeng, seorang pemuda kurus dengan kecanggungan bawaan yang tugasnya membawa lempengan tanah liat berisi pesan, pesanan, dan keluhan dari satu sudut kota ke sudut lainnya. Zuzu adalah tipe orang yang bisa tersandung kakinya sendiri di lantai yang rata sempurna.
+
+Sore itu, Zuzu ditugaskan mengantarkan daftar cucian kerajaan (ditulis dengan susah payah di atas lempengan seberat batu nisan kecil) ke ruang penyimpanan pribadi Raja. Ruangan itu jarang dikunjungi, penuh dengan artefak yang terlupakan, debu tebal, dan apa yang tampak seperti koleksi miniatur zigurat yang dibuat dengan sangat buruk dari tanah liat. Raja Lugalzaggisi, rupanya, memiliki hobi rahasia membuat model arsitektur. Dan, harus dikatakan, bakatnya dalam memahat sama mengesankannya dengan kemampuan seekor keledai dalam bermain harpa.
+
+Dan di sanalah, di sudut ruangan yang remang-remang, tergeletak sebuah objek yang aneh. Tersangkut dengan canggung di salah satu menara miniatur zigurat tanah liat yang masih agak basah dan lengket, adalah seutas tali yang berkilauan redup, tertutup lapisan debu halus. Tali Seribu Lompatan Surgawi.
+
+Zuzu mengerjap. Dia menusuk miniatur itu dengan jarinya. Lengket. Dia menarik tali itu perlahan. Tali itu terlepas dengan bunyi 'plop' yang memuaskan dari tanah liat. Ternyata, Raja, dalam kekagumannya pada tali keramat malam sebelumnya (atau mungkin saat mencoba mengukur kelenturannya untuk miniatur ziguratterbarunya?), secara tidak sengaja meninggalkannya di sana. Tanah liat yang basah dan lengket dari tepi sungai Efrat—yang sering saya sebutkan sebagai obsesi aneh sang Raja, meskipun tidak ada yang memperhatikan—telah menjebak tali itu, dan debu halus di ruangan penyimpanan telah 'menari' di sekelilingnya. "Yang melilit tidak selalu mengikat," gumam Zuzu, teringat desas-desus tentang pesan ilahi. "Dan tempat debu menari..."
+
+Penemuan itu disambut dengan kelegaan besar, diikuti dengan upaya kolektif untuk menulis ulang narasi. Raja Lugalzaggisi, dengan sedikit rona merah di pipinya, mengklaim bahwa ia sengaja menempatkan tali itu di sana sebagai 'ujian iman' bagi rakyatnya. Enmebaragesi Janggut-Kusut buru-buru menyatakan bahwa tanah liat pada tali itu adalah 'lapisan pelindung surgawi' dan 'berkah tersembunyi' dari Lompat-Ishkur. Kapten Gargamish mengklaim intuisinya yang tajam telah membawanya ke arah yang benar (meskipun dia ditemukan sedang tidur di tumpukan jerami saat Zuzu menemukan tali itu). Gilgamesh Tali-Melilit hanya tersenyum penuh teka-teki dan berkata, "Bukankah sudah kubilang? Tali itu hanya sedang bertransisi." Narator ini? Saya hanya bisa menggelengkan kepala.
+
+## Lompatan Menuju Ketidakjelasan
+
+Festival Lompatan Surgawi akhirnya dimulai, sedikit terlambat dan dengan tali yang masih samar-samar berbau lumpur sungai. Para kontestan—prajurit gagah, pendeta lincah, bahkan beberapa pedagang kaya yang berpikir kelincahan bisa dibeli—bersiap untuk menunjukkan kehebatan mereka.
+
+Mereka melompat. Mereka tersandung. Mereka terjerat. Tali Seribu Lompatan Surgawi, mungkin sedikit kesal karena petualangan tak terduganya, tampak lebih sulit dikendalikan dari biasanya. Satu per satu, para favorit berguguran.
+
+Dan kemudian tibalah giliran Zuzu. Entah bagaimana, dalam kekacauan pencarian, namanya secara tidak sengaja masuk ke dalam daftar peserta (kemungkinan besar karena seseorang salah membaca lempengan). Didorong oleh kerumunan yang lebih geli daripada mendukung, Zuzu melangkah maju, kakinya gemetar. Dia mengambil ujung tali... dan mulai melompat.
+
+Lompatannya sama sekali tidak anggun. Kakinya terangkat terlalu tinggi, lengannya mengayun liar, ekspresinya adalah campuran antara teror dan konsentrasi ekstrem. Dia tampak seperti bangau yang mencoba menari di atas bara panas. Tapi entah bagaimana, secara ajaib, dia tidak pernah menyentuh tali itu. Dia terus melompat, semakin cepat, semakin canggung, namun tetap berhasil. Kerumunan terdiam, lalu mulai bersorak, lebih karena absurditas pemandangan itu daripada keindahan gerakannya.
+
+Zuzu Si Pengantar Lempeng, pemuda yang biasanya hanya dikenal karena kemampuannya menumpahkan minuman dan menjatuhkan lempengan, memenangkan Festival Lompatan Surgawi. Ternyata, dia diam-diam berlatih setiap malam di halaman belakang rumahnya menggunakan tali jemuran tua, meniru gerakan para juara dari festival-festival sebelumnya.
+
+Raja Lugalzaggisi, setelah pulih dari keterkejutannya, dengan cepat menyatakan Zuzu sebagai 'Pahlawan Urkuduk yang Tak Terduga' dan memberinya hadiah keranjang kurma premium (yang segera dijatuhkan Zuzu). Enmebaragesi mengumumkan bahwa kemenangan Zuzu adalah bukti campur tangan Lompat-Ishkur, yang jelas lebih menyukai kerendahan hati daripada kesombongan.
+
+Dan begitulah Festival Lompatan Surgawi tahun itu berakhir, bukan dengan kemegahan yang direncanakan, tetapi dengan rasa kebingungan yang menyenangkan. Apakah ini semua kebetulan belaka? Campur tangan ilahi? Atau hanya bukti lain bahwa alam semesta memiliki selera humor yang sangat, sangat aneh? Saya, narator Anda, cenderung memilih opsi ketiga. Urkuduk, dengan segala keanehannya, terus berputar—atau mungkin, terus melompat—dalam ritme absurdnya sendiri.
+
+---
+**Illustration:** "An awkward, lanky Mesopotamian young man (Zuzu) wearing simple tunic, miraculously winning a sacred jump rope competition. He's jumping clumsily but successfully over a glowing rope (Tali Seribu Lompatan Surgawi) held by two serious-looking priests in ornate robes. In the background, a slightly lopsided ziggurat stands under a Mesopotamian sky. King Lugalzaggisi Sepatu-Berbunyi watches from a balcony with a stunned expression, mid-chew on a date. The crowd looks bewildered yet amused. Style: Humorous, slightly surreal cartoon reminiscent of Terry Pratchett book covers, with exaggerated Mesopotamian details."

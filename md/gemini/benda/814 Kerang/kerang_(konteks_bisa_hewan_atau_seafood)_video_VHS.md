@@ -1,0 +1,116 @@
+# Ketika Kerang Menonton Televisi Analog
+
+## Penemuan yang Meragukan di Lorong Waktu
+
+Argus Piffle adalah seorang pria yang hidupnya didedikasikan untuk seni yang hampir punah: mengoleksi kaset Video Home System, atau yang lebih dikenal sebagai VHS. Di era streaming definisi ultra-tinggi dan algoritma rekomendasi yang maha tahu, Argus adalah benteng pertahanan terakhir melawan kemajuan digital yang tak terhindarkan. Apartemennya, sebuah ruang sempit di lantai tujuh sebuah bangunan yang arsitekturnya tampak terinspirasi oleh tumpukan kotak sepatu yang tidak stabil, lebih mirip mausoleum untuk pita magnetik daripada tempat tinggal manusia. Rak-rak reyot berjejer di setiap dinding, membungkuk di bawah beban ribuan kaset VHS, sebagian besar berisi dokumenter alam yang obskur, film instruksional yang membingungkan, dan acara permainan televisi yang sudah lama dilupakan bahkan oleh pesertanya sendiri. Satu-satunya ruang yang tidak dijejali kaset adalah area kecil yang didedikasikan untuk akuariumnya, rumah bagi koleksi kerang hias yang ia anggap sebagai "penonton setia" dan "kritikus seni" paling jujur yang pernah ia kenal. Kerang-kerang itu, tentu saja, tidak pernah memberikan ulasan verbal, tetapi Argus yakin ia bisa membaca apresiasi (atau kebosanan) mereka dari cara gelembung udara yang mereka lepaskan sesekali.
+
+Pada suatu Sabtu pagi yang lembap dan berbau samar seperti debu dan keputusasaan ringan, Argus menjelajahi labirin Pasar Loak Senggol Bacok, sebuah institusi lokal yang namanya lebih mengintimidasi daripada barang dagangannya. Di sanalah, di antara tumpukan kaki palsu manekin, koleksi perangko bergambar sayuran akar yang tidak populer, dan setumpuk majalah rajut era 70-an, matanya menangkap sesuatu yang membuat jantung kolektornya berdetak lebih cepat: sebuah kaset VHS tanpa label, tersembunyi di bawah tumpukan kaset karaoke dangdut koplo. Ketiadaan label adalah sebuah kanvas kosong bagi imajinasi Argus. Bisa jadi itu rekaman pendaratan di bulan yang belum pernah dirilis? Dokumenter langka tentang kebiasaan kawin platipus Tasmania? Atau mungkin, episode hilang dari serial detektif favorit masa kecilnya, "Inspektur Kumis Melintang"? Kemungkinannya tak terbatas, dan bagi Argus, ketidaktahuan adalah afrodisiak paling kuat.
+
+Setelah tawar-menawar sengit dengan penjualnya—seorang pria dengan kumis yang tampaknya memiliki kehidupan sendiri dan kecenderungan untuk menyelingi setiap kalimat dengan suara "ngik"—Argus berhasil mendapatkan kaset misterius itu dengan harga yang setara dengan tiga bungkus keripik kentang rasa aneh. Dalam perjalanan pulangnya, melewati lorong pasar yang lebih basah dan berlendir, perhatiannya tertuju pada sebuah kios ikan yang dikelola oleh seorang wanita bernama Nyonya Clamidia. Nyonya Clamidia memiliki reputasi menjual hasil laut yang… tidak biasa. Hari itu, di antara tumpukan udang yang tampak murung dan ikan yang menatap kosong ke langit-langit terpal, ada satu spesimen yang menonjol: seekor kerang. Bukan kerang biasa, namun. Cangkangnya berwarna ungu lembayung dengan bintik-bintik hijau neon yang berdenyut samar, dan bentuknya agak asimetris, seolah-olah pemahatnya sedang mengalami hari yang buruk atau mungkin sedikit mabuk saat bekerja.
+
+"Ah, Tuan Piffle," sapa Nyonya Clamidia, suaranya serak seperti kerikil yang digiling. "Mencari tambahan untuk galeri seni Anda?" Dia menunjuk ke arah kerang aneh itu. "Yang ini spesial. Namanya *Chromatica Bivalvia Anomalops*. Sangat apresiatif terhadap seni visual, terutama yang… berulang-ulang."
+
+Argus, yang selalu mencari anggota baru untuk audiens akuatiknya, merasa tertarik. "Berulang-ulang?"
+
+"Oh, ya," Nyonya Clamidia mengangguk misterius. "Sangat menyukai pola. Dan… frekuensi tertentu. Harga spesial untuk Anda, hanya karena saya suka semangat Anda dalam melestarikan masa lalu."
+
+Tanpa pikir panjang, lebih didorong oleh keanehan kerang itu daripada penjelasan Nyonya Clamidia yang samar, Argus membelinya. Kerang itu, yang kemudian ia beri nama Cecil, dimasukkan ke dalam kantong plastik berisi air laut keruh bersama beberapa nasihat perawatan yang membingungkan dari Nyonya Clamidia tentang pentingnya "menjaga jarak aman dari medan magnet kuat dan musik polka." Sebuah detail yang aneh, pikir Argus, tapi ia terlalu bersemangat untuk segera memutar kaset barunya untuk terlalu memikirkannya. Ia tidak menyadari bahwa kerang ungu berbintik hijau itu akan menjadi kunci menuju absurditas yang bahkan melampaui koleksi VHS-nya.
+
+## Pemutaran Perdana yang Mengguncang Cangkang
+
+Setibanya di apartemennya yang penuh sesak, Argus segera melakukan ritual pra-pemutaran. Debu-debu di atas pemutar VHS antik merek "Panaphonics" (sebuah merek yang bangkrut setelah mencoba meluncurkan VCR yang bisa memanggang roti) dibersihkan dengan khidmat menggunakan kuas khusus. Kabel-kabel yang menyerupai spaghetti logam diperiksa ulang. Dan yang terpenting, Cecil si kerang baru diperkenalkan ke habitat barunya di akuarium, ditempatkan di posisi utama, tepat di depan layar televisi tabung 14 inci yang warnanya cenderung bias ke hijau.
+
+Dengan napas tertahan, Argus memasukkan kaset tanpa label itu ke dalam slot VCR. Terdengar bunyi mekanis yang memuaskan, diikuti oleh desisan statis yang familiar di layar. Lalu, gambar muncul. Bukan pendaratan di bulan. Bukan platipus. Bukan pula Inspektur Kumis Melintang.
+
+Yang muncul adalah seekor berang-berang laut mengenakan topi *tam o' shanter* Skotlandia, berdiri di dapur yang remang-remang, memegang pengocok telur dengan gaya mengancam. "Selamat datang kembali di 'Masak Cepat atau Mati Lambat'," kata berang-berang itu dengan aksen Skotlandia yang kental dan tak terduga. "Hari ini, kita akan membahas teknik membuka paksa kerang keras kepala dengan metode interogasi klasik."
+
+Argus mengerjap. Ini jelas bukan dokumenter alam. Adegan beralih ke close-up seekor kepiting yang duduk di kursi di bawah sorotan lampu tunggal, tampak gelisah.
+
+"Baiklah, Tuan Krabinsky," kata berang-berang dari luar layar, suaranya berubah menjadi nada detektif film noir. "Di mana kau sembunyikan resep saus mentega bawang putih itu? Jangan buat ini lebih sulit dari yang seharusnya."
+
+Kepiting itu hanya menggerakkan capitnya dengan gugup. Musik latar berupa jazz saksofon yang melankolis dan sedikit fals mulai terdengar.
+
+Argus benar-benar bingung. Ini adalah kombinasi paling aneh yang pernah ia saksikan: tutorial memasak yang dipadukan dengan interogasi hewan laut bergaya noir, dibawakan oleh berang-berang Skotlandia. Kualitas gambarnya buruk, warnanya luntur, dan sesekali muncul garis-garis horizontal yang mengganggu. Tapi ada sesuatu yang lebih aneh terjadi.
+
+Cecil, si kerang ungu berbintik hijau, mulai bergerak. Bukan gerakan acak seperti kerang lain yang sesekali membuka atau menutup cangkangnya. Cecil bergerak mengikuti irama musik jazz saksofon yang aneh itu. Cangkangnya berdenyut-denyut pelan, dan ia mengeluarkan serangkaian gelembung udara kecil yang membentuk pola-pola geometris singkat sebelum pecah di permukaan air.
+
+Argus mencondongkan tubuhnya lebih dekat ke akuarium, mengabaikan dialog absurd antara berang-berang dan kepiting ("Aku tidak akan bicara! Kalian tidak punya bukti! Aku hanya jalan-jalan sore di dekat rak bumbu!"). Perilaku Cecil terlalu sinkron untuk dianggap kebetulan. Ketika musik jazz berhenti sejenak dan berang-berang itu mulai mendemonstrasikan cara menggunakan palu kecil pada cangkang tiram (yang ia sebut sebagai "metode persuasi lembut"), Cecil berhenti bergerak dan gelembungnya kembali normal. Namun, begitu saksofon mulai meraung lagi, gerakan berirama dan gelembung berpola itu kembali muncul.
+
+Pemutaran perdana itu berakhir dengan cliffhanger yang membingungkan: kepiting itu tiba-tiba mengaku mengetahui lokasi resep rahasia "sup krim alga legendaris", tepat sebelum layar menjadi hitam dan kembali ke desisan statis. Argus duduk tertegun di sofanya yang usang. Kaset itu sendiri sudah cukup aneh, tetapi reaksi Cecil membuatnya merasa seperti baru saja menyaksikan pintu menuju dimensi lain terbuka sedikit, sebuah dimensi di mana hewan laut memiliki drama noir mereka sendiri dan kerang adalah penari jazz. Malam itu, Argus tidak bisa tidur, pikirannya dipenuhi oleh berang-berang Skotlandia, kepiting yang terintimidasi, dan gelembung-gelembung misterius dari dasar akuariumnya.
+
+## Gelembung-Gelembung Kecurigaan
+
+Hari-hari berikutnya, Argus Piffle menjadi semakin terobsesi. Kaset VHS misterius itu diputar berulang kali, setiap kali dengan Argus duduk terpaku di depan akuarium, bukan layar TV, memegang buku catatan dan pensil, mencoba menguraikan "bahasa gelembung" Cecil. Ia mulai mengembangkan sistem notasi yang rumit, mencatat ukuran gelembung, frekuensi kemunculannya, dan pola geometris yang (menurutnya) terbentuk.
+
+"Lihat ini," gumamnya pada dirinya sendiri suatu sore, menunjuk ke serangkaian gelembung kecil yang cepat. "Ini jelas kode Morse. Titik-titik-titik-garis... S.O.S? Apakah Cecil meminta bantuan? Atau mungkin... Saus... Opor... Spesial?" Teorinya menjadi semakin liar. Mungkin Cecil adalah agen rahasia dari kerajaan bawah laut, mencoba menyampaikan pesan penting melalui satu-satunya media yang tersedia baginya: kaset VHS berang-berang Skotlandia dan gelembung udara.
+
+Narasi Argus tentang peristiwa ini, yang ia catat dengan cermat di buku hariannya (sebuah buku bersampul kulit imitasi murahan dengan judul "Proyeksi Piksel dan Proklamasi Pasir"), menjadi semakin tidak bisa diandalkan. Dia mulai melihat makna tersembunyi di mana-mana. Noda kopi di mejanya dianggap sebagai peta harta karun bawah air. Suara dengungan kulkasnya ditafsirkan sebagai transmisi sonar dari kapal selam kerang. Dia bahkan mulai curiga bahwa kerang-kerang lainnya di akuarium sengaja mengabaikan Cecil, mungkin karena cemburu atau bagian dari konspirasi yang lebih besar.
+
+Untuk menguji teorinya, Argus mencoba memutar kaset VHS lain. Dokumenter tentang migrasi belut – Cecil tetap diam. Film instruksional merakit rak buku – tidak ada reaksi. Bahkan kaset favorit Argus, rekaman kompetisi makan pai tingkat regional tahun 1988, gagal memancing respons dari Cecil. Hanya kaset berang-berang Skotlandia itulah yang memicu tarian gelembung misteriusnya.
+
+Dia memeriksa kaset itu lagi dengan lebih teliti. Tidak ada label, hanya goresan-goresan samar di plastik hitamnya. Tapi tunggu dulu… di sudut kanan bawah, hampir terhapus, ada sisa stiker kecil berbentuk… aneh. Seperti logo sebuah perusahaan atau simbol kultus? Bentuknya mirip spiral galaksi yang digambar oleh anak kecil yang sedang bosan. Argus pernah melihatnya di suatu tempat, tapi tidak bisa mengingat di mana. Detail ini terasa penting, namun pikirannya terlalu penuh dengan teori konspirasi gelembung untuk fokus. Dia juga mengingat kembali kata-kata Nyonya Clamidia tentang "frekuensi tertentu". Mungkinkah suara saksofon fals di kaset itu beresonansi dengan struktur biologis unik Cecil? Atau mungkinkah Nyonya Clamidia tahu lebih banyak daripada yang ia katakan? Pertanyaan-pertanyaan ini berputar-putar di kepala Argus seperti pita VHS yang kusut.
+
+## Investigasi Amatir yang Melelahkan
+
+Berbekal secangkir kopi basi dan tekad seorang pria yang tidak punya hal lebih baik untuk dilakukan, Argus memulai investigasinya. Langkah pertama: kembali ke Pasar Loak Senggol Bacok. Namun, kios tempat ia membeli kaset itu kini ditempati oleh seorang wanita yang menjual kaus kaki rajutan dengan gambar wajah politisi terkenal. Penjual berkumis "ngik" itu telah lenyap seperti janji kampanye. Wanita penjual kaus kaki itu hanya mengangkat bahu ketika ditanya tentang pria berkumis atau kaset VHS aneh. "Oh, si Ngik? Dia bilang dapat panggilan mendadak. Katanya mau jadi konsultan suara latar untuk film dokumenter tentang marmut," katanya sambil merajut alis salah satu perdana menteri di kaus kaki. Informasi yang sama sekali tidak membantu.
+
+Langkah kedua: mencari Nyonya Clamidia. Argus kembali ke lorong basah pasar ikan, tetapi kios Nyonya Clamidia kosong. Terpalnya digulung, meja kayunya bersih, hanya menyisakan bau samar amonia dan misteri. Tetangga kiosnya, seorang penjual cumi-cumi yang tampak perpetually terkejut, hanya menggeleng. "Nyonya Clamidia? Pergi liburan katanya. Ke tempat yang sangat, sangat dalam. Bilangnya mau riset pasar untuk 'produk baru yang bercahaya dalam gelap'." Lagi-lagi, jawaban yang lebih menimbulkan pertanyaan daripada memberikan pencerahan.
+
+Frustrasi, Argus mencoba pendekatan yang lebih formal. Dia menelepon 'Dinas Pengawasan Fauna Akuatik Berbicara dan/atau Berperilaku Aneh (DPFABBA)'. Setelah menavigasi sistem menu suara otomatis yang tampaknya dirancang oleh filsuf eksistensialis yang pesimis ("Tekan 1 jika Anda yakin hewan peliharaan Anda sedang merencanakan kudeta. Tekan 2 jika Anda hanya merasa kesepian dan ingin berbicara dengan suara mesin yang menenangkan."), dia akhirnya terhubung dengan seorang petugas bernama Briptu Jangkrik.
+
+"Jadi, Anda bilang kerang Anda… menari mengikuti irama jazz dari kaset VHS yang menampilkan berang-berang Skotlandia menginterogasi kepiting?" tanya Briptu Jangkrik, suaranya datar dan penuh keraguan.
+
+"Dan mengeluarkan gelembung berpola!" tambah Argus penuh semangat. "Saya yakin ini kode!"
+
+Ada jeda panjang di ujung telepon, hanya terdengar suara kunyahan samar. "Baik, Pak Piffle. Kami akan mencatat laporan Anda. Apakah Anda sudah mengisi Formulir 7B-Omega, 'Laporan Perilaku Invertebrata Non-Standar di Lingkungan Domestik'?"
+
+"Formulir 7B-Omega?"
+
+"Ya, dan jangan lupa lampirkan Formulir 12-Gamma-Prime, 'Afidavit Saksi Mata untuk Fenomena Akuatik Absurd', yang ditandatangani oleh notaris dan tiga saksi non-kerabat yang tidak memiliki riwayat halusinasi terkait hewan laut."
+
+Argus menutup telepon dengan perasaan kalah. Birokrasi, tampaknya, adalah tembok paling tebal yang bahkan tidak bisa ditembus oleh gelembung misterius sekalipun. Investigasinya menemui jalan buntu, meninggalkannya sendirian dengan kaset anehnya, kerang menarinya, dan tumpukan formulir imajiner yang membuatnya pusing.
+
+## Teori Konspirasi Kerang Global
+
+Ditolak oleh pasar loak, ditinggalkan oleh penjual misterius, dan dihadang oleh birokrasi, pikiran Argus Piffle mulai berkelana ke wilayah yang lebih… spekulatif. Terkurung di apartemennya, ditemani desisan statis VHS dan gelembung ritmis Cecil, ia mulai merajut teori-teori konspirasi yang semakin rumit dan, sejujurnya, semakin tidak masuk akal.
+
+Mungkin, pikirnya sambil menatap tajam ke arah Cecil yang sedang berdenyut mengikuti solo saksofon yang parau, kaset itu bukanlah sekadar tutorial masak atau proyek seni gagal. Mungkin itu adalah saluran komunikasi rahasia. Berang-berang Skotlandia itu adalah agen penghubung, dan kepiting itu adalah pembawa pesan yang tertangkap. Dan Cecil? Cecil adalah penerima, dekoder, satu-satunya harapan bagi peradaban kerang bawah laut untuk menyampaikan pesan urgen mereka ke permukaan.
+
+"Tapi pesan apa?" gumam Argus pada akuarium. "Peringatan tentang perubahan iklim? Invasi alien dari spesies ubur-ubur intergalaksi? Atau mungkin… resep saus mentega bawang putih itu benar-benar sepenting itu?"
+
+Dia mulai melihat pola di mana-mana. Jumlah gelembung yang dikeluarkan Cecil selama adegan interogasi (137) – angka prima! Jelas signifikan. Durasi kaset (42 menit) – jawaban atas pertanyaan pamungkas tentang kehidupan, alam semesta, dan segalanya? Kebetulan? Argus Piffle tidak percaya pada kebetulan, terutama jika melibatkan hewan laut dan format video usang.
+
+Teorinya berkembang. Mungkin Nyonya Clamidia bukanlah penjual ikan biasa, tapi seorang penjaga, seorang perantara antara dunia manusia dan dunia moluska, yang sengaja menempatkan Cecil bersamanya. Mungkin hilangnya Nyonya Clamidia dan penjual VHS berkumis "Ngik" bukanlah kebetulan, tapi mereka telah "dibungkam" oleh kekuatan yang tidak ingin pesan dari kerang itu sampai ke permukaan. Kekuatan apa? Industri makanan laut global? Pemerintah bayangan yang dijalankan oleh gurita cerdas? Atau mungkin lobi produsen saus tiram kemasan yang merasa terancam oleh resep rahasia Tuan Krabinsky?
+
+Perspektif narasi Argus menjadi semakin terdistorsi. Dia mulai berbicara pada Cecil seolah-olah kerang itu bisa menjawab, mengajukan pertanyaan-pertanyaan mendalam tentang filsafat kerang dan politik bawah laut. "Apakah eksistensi hanyalah serangkaian pembukaan dan penutupan cangkang, Cecil? Apakah tiram benar-benar sebodoh yang mereka terlihat?" Cecil, tentu saja, hanya menjawab dengan lebih banyak gelembung, yang kini ditafsirkan Argus sebagai jawaban filosofis yang mendalam atau instruksi samar untuk misi berikutnya.
+
+Kegilaannya mencapai puncak ketika ia mencoba membangun perangkat komunikasi berbasis gelembung menggunakan sedotan bekas, selang akuarium, dan mikrofon karaoke tua, berharap bisa mengirimkan pesan balasan ke peradaban kerang. Upaya itu hanya menghasilkan suara gemericik aneh dan tatapan kosong dari kerang-kerang lainnya, yang tampaknya mulai mempertanyakan kewarasan teman serumah baru mereka. Argus Piffle, sang kolektor VHS, kini telah menjadi nabi tunggal bagi agama baru yang berpusat pada kerang menari dan kaset video misterius.
+
+## Pencerahan yang Tidak Terlalu Mencerahkan
+
+Di tengah pusaran teori konspirasi dan eksperimen komunikasi gelembung yang gagal, suatu sore, ketika Argus sedang memutar ulang kaset berang-berang untuk kesekian kalinya, sesuatu yang berbeda terjadi. Pemutar VHS Panaphonics-nya, yang sudah menunjukkan tanda-tanda kelelahan mekanis, tiba-tiba mengeluarkan suara tersedak yang mengerikan dan memuntahkan sebagian kecil pita kaset.
+
+Dengan panik, Argus mencoba menyelamatkan pita berharga itu. Saat ia dengan hati-hati mencoba memasukkan kembali pita yang kusut ke dalam kaset, matanya tanpa sengaja tertuju pada stiker kecil berbentuk spiral galaksi yang hampir terhapus di sudut kaset. Kali ini, ingatan samar itu menguat. Dia pernah melihat logo itu sebelumnya. Di mana?
+
+Dia mengobrak-abrik tumpukan majalah tua di sudut apartemennya – bukan majalah rajut, tapi tumpukan majalah "Videophile Absurdis Bulanan" dari akhir tahun 90-an. Dan di sanalah, di halaman iklan belakang edisi Musim Semi 1997: logo spiral galaksi yang sama persis. Itu adalah logo "Spiral Soundscapes", sebuah studio produksi independen kecil yang terkenal karena menciptakan "video meditasi avant-garde dan pengalaman audio-visual non-linear untuk pasar niche".
+
+Iklan itu mempromosikan rilis terbaru mereka saat itu: "Zen and the Art of Shellfish Maintenance: A Mollusk Meditation". Deskripsinya menyebutkan penggunaan "frekuensi binaural bawah sadar yang dirancang untuk merangsang respons relaksasi pada invertebrata tertentu" dan "visualisasi naratif yang mengeksplorasi dualitas predator-mangsa dalam konteks kuliner". Tidak ada penyebutan berang-berang Skotlandia atau kepiting noir, tapi deskripsi itu cukup dekat untuk memicu keraguan di benak Argus.
+
+Dengan tangan sedikit gemetar, Argus mencari informasi tentang "Spiral Soundscapes" di komputernya yang lamban. Studio itu sudah lama bangkrut, tentu saja. Tetapi ia menemukan sebuah forum online usang tempat mantan karyawannya bernostalgia. Di salah satu utas diskusi berjudul "Proyek Paling Aneh yang Pernah Kami Kerjakan", seseorang menyebutkan sebuah proyek yang dibatalkan berjudul "Krustasea Confidential", sebuah parodi film noir yang dibintangi hewan laut, dimaksudkan sebagai bonus tersembunyi di kaset meditasi kerang. Proyek itu dianggap "terlalu aneh bahkan untuk standar kami" dan kaset masternya diduga hilang atau dibuang.
+
+Dan bagaimana dengan Cecil? Argus menatap kerang ungunya, yang kini tampak sedikit kurang misterius dan lebih seperti… kerang biasa. Dia teringat kata-kata Nyonya Clamidia tentang "frekuensi tertentu". Mungkinkah Cecil, dengan biologinya yang aneh (*Chromatica Bivalvia Anomalops*), secara kebetulan sangat sensitif terhadap frekuensi binaural bawah sadar yang digunakan dalam kaset meditasi gagal itu? Gerakan dan gelembungnya bukanlah kode rahasia, melainkan respons fisiologis involunter terhadap stimulus audio yang aneh, seperti kaki yang tersentak ketika lutut diketuk?
+
+Kebenaran itu jauh lebih biasa—dan dalam beberapa hal, lebih absurd—daripada teori konspirasi kerang global mana pun. Tidak ada pesan rahasia, tidak ada agen bawah laut, tidak ada konspirasi saus tiram. Hanya sebuah proyek seni mahasiswa film yang terlalu ambisius (atau mungkin hanya mabuk), sebuah kerang dengan sensitivitas pendengaran yang tidak biasa, dan seorang kolektor VHS dengan terlalu banyak waktu luang dan imajinasi yang terlalu aktif. Petunjuknya ada di sana sepanjang waktu – logo samar, kata-kata Nyonya Clamidia – tersembunyi di depan mata, tertutup oleh kabut keanehan yang diciptakan Argus sendiri.
+
+## Epilog di Dasar Akuarium
+
+Pencerahan itu tidak membawa kelegaan instan bagi Argus Piffle. Selama beberapa hari, ia merasa sedikit… kosong. Tidak ada lagi konspirasi untuk dipecahkan, tidak ada kode gelembung untuk diuraikan. Hanya ada keheningan canggung di apartemennya, hanya diselingi oleh suara dengungan kulkas yang kini terdengar seperti dengungan kulkas biasa, bukan transmisi sonar.
+
+Namun, Argus bukanlah tipe orang yang mudah menyerah pada kenyataan biasa. Absurditas adalah bahan bakarnya. Dia memandang kaset VHS itu, kini dengan pemahaman baru. Itu mungkin bukan pesan dari peradaban kerang, tapi tetap saja merupakan artefak yang luar biasa aneh, sebuah monumen kegagalan kreatif yang spektakuler. Dan Cecil? Cecil mungkin bukan agen rahasia, tapi dia tetap kerang yang bisa menari mengikuti irama jazz saksofon fals. Itu saja sudah cukup istimewa.
+
+Argus memutuskan untuk merangkul keanehan itu. Dia tidak membuang kaset itu. Sebaliknya, ia memberinya label baru yang ditulis tangan dengan spidol permanen: "Meditasi Moluska / Noir Krustasea (Edisi Sangat Terbatas - Mungkin Satu-Satunya)". Dia bahkan mulai mengadakan "pemutaran klub film eksklusif" untuk kerang-kerangnya setiap Sabtu malam, dengan Cecil sebagai bintang utamanya. Kerang-kerang lain tampaknya tidak terlalu peduli, tetapi Argus yakin mereka secara diam-diam menghargai selingan budaya tersebut.
+
+Kadang-kadang, ketika dia sedang sendirian di malam hari, Argus akan menempelkan telinganya ke kaca akuarium saat kaset itu diputar, masih setengah berharap mendengar bisikan rahasia di antara gelembung-gelembung Cecil. Dia tidak pernah mendengarnya, tentu saja. Tapi dia tetap mendengarkan. Karena di dunia Argus Piffle, bahkan kebenaran yang paling biasa pun selalu memiliki potensi untuk menjadi sesuatu yang jauh lebih aneh, jika Anda melihatnya dari sudut yang tepat dan mungkin sedikit memiringkan kepala Anda. Dan Cecil, si kerang ungu berbintik hijau, terus menari di dasar akuarium, sebuah misteri kecil yang berdenyut di tengah lautan pita magnetik usang.
+
+---
+**Illustration:** "An eccentric middle-aged man, Argus Piffle, with wild hair and thick glasses, is pressing his ear against a fish tank in a cluttered apartment filled with VHS tapes. Inside the tank, a strange purple and green-spotted seashell, Cecil, is releasing patterned bubbles. In the background, a small, old tube TV is playing a bizarre image: a sea otter wearing a tiny Scottish tam o' shanter hat, seemingly interrogating a nervous crab under a spotlight. The overall mood is absurd, dimly lit, and slightly paranoid."

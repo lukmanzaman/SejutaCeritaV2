@@ -1,0 +1,72 @@
+# Konsekuensi Tak Terduga Mengklik Iya
+
+## Departemen yang Lebih Semu Daripada Publiknya
+
+Di lantai tujuh belas Gedung Pusat Pelayanan Terpadu (yang pelayanannya seringkali lebih terpadu dalam menciptakan kebingungan daripada solusi), bersemayamlah sebuah entitas birokrasi yang keberadaannya sering diragukan bahkan oleh pegawainya sendiri: Departemen Kepuasan Publik Semu (DKPS). Namanya, konon, adalah hasil kompromi alot antara Divisi Optimisme Berlebihan dan Seksi Realisme Pesimis, yang berakhir dengan semua orang merasa sedikit tidak puas, sebuah pertanda awal yang ironisnya cukup akurat.
+
+Adalah Pak Bamblok Widagdo, seorang pria paruh baya dengan kumis yang tampaknya memiliki ambisi sendiri untuk membentuk konfederasi independen di atas bibirnya, yang menjabat sebagai Kepala Sub-Bagian Analisis Sentimen Digital Minor. Tugasnya, secara teori, adalah memantau riak-riak kecil ketidakpuasan publik di jagat maya yang mungkin terlewat oleh algoritma utama yang sibuk menghitung berapa kali kata "luar biasa" digunakan dalam pidato pejabat tinggi. Praktiknya, lebih sering melibatkan menatap layar dengan ekspresi seseorang yang baru saja menyadari bahwa kaus kakinya terbalik sepanjang hari.
+
+Pagi itu, seperti banyak pagi lainnya, dimulai dengan secangkir kopi yang memiliki ambisi menjadi kuat tapi hanya berhasil menjadi pahit, dan tumpukan laporan virtual dari aplikasi terbaru pemerintah: "LaporLancarJaya". Aplikasi ini dirancang dengan tujuan mulia untuk memungkinkan warga melaporkan segala macam masalah infrastruktur perkotaan, mulai dari lubang di jalan hingga lampu taman yang lebih tertarik pada eksistensialisme gelap daripada menerangi jalan. Tentu saja, seperti banyak inisiatif digital pemerintah lainnya, peluncurannya disambut dengan antusiasme yang setara dengan penemuan jenis jamur baru di sudut kamar mandi yang lembap.
+
+Namun, yang menarik perhatian Pak Bamblok bukanlah keluhan tentang jalan berlubang yang direspons dengan saran untuk "menggunakan jalur alternatif imajiner", atau laporan tentang pohon tumbang yang ditanggapi dengan pertanyaan "apakah pohon tersebut memiliki izin untuk tumbang?". Bukan. Yang aneh adalah serangkaian laporan yang masuk ke dalam kategori "Lain-lain (Mohon Abaikan Jika Tidak Penting, Tapi Kami Harus Menyediakannya Sesuai Prosedur Standar ISO 9001:XYZ)".
+
+## Fenomena Ukulele dan Aspal yang Menginspirasi
+
+Laporan pertama yang ganjil datang dari Ibu Sri Murniati, seorang pensiunan guru seni merajut yang terkenal di lingkungannya karena kemampuannya mengubah benang wol menjadi replika Menara Eiffel skala 1:500 yang bisa dipakai sebagai penghangat teh. Ibu Sri melaporkan sebuah lubang menganga di depan rumahnya yang, menurut deskripsinya, "cukup besar untuk menelan seekor tapir berukuran sedang beserta ambisinya."
+
+Setelah mengirimkan laporannya melalui LaporLancarJaya, lengkap dengan foto lubang dari berbagai sudut (termasuk satu dari perspektif semut, untuk menunjukkan kedalamannya), Ibu Sri, seperti pengguna lainnya, dihadapkan pada halaman Syarat dan Ketentuan yang panjangnya menyaingi epos Mahabharata. Di bagian paling bawah, tersembunyi di antara klausul tentang privasi data yang mungkin akan dibagikan dengan "pihak ketiga yang relevan secara kosmik" dan pelepasan tanggung jawab atas "kekecewaan ringan hingga sedang", terdapat tombol gemuk berwarna biru menenangkan bertuliskan "SETUJU".
+
+Ibu Sri, sambil sedikit menggerutu tentang bagaimana teknologi selalu menyulitkan hal sederhana, dan membayangkan betapa menyenangkannya jika dia bisa memainkan lagu ceria untuk menghibur dirinya sendiri, menekan tombol "SETUJU" tersebut.
+
+Beberapa jam kemudian, Pak Bamblok menerima email tindak lanjut dari Ibu Sri. Bukan berisi keluhan tentang lubang yang belum ditambal (itu sudah diduga), melainkan sebuah pernyataan aneh: "Terima kasih untuk aplikasinya! Setelah saya setuju dengan syaratnya, entah kenapa saya tiba-tiba merasa sangat ingin dan mampu memainkan ukulele. Saya tidak punya ukulele, tapi jari-jari saya rasanya gatal ingin memetik senar khayalan. Rasanya seperti... seperti George Formby versi Jawa! Apakah ini fitur tersembunyi? Bonus untuk pelapor pertama? Ngomong-ngomong, lubangnya masih ada."
+
+Pak Bamblok mengernyit. Kumisnya bergetar seolah merasakan anomali statistik. "Fitur tersembunyi? Ukulele?" gumamnya. Dia menandai laporan itu sebagai "Aneh Level 2: Potensi Halusinasi Pengguna Akibat Paparan Sinar Layar Berlebih".
+
+Namun, laporan serupa mulai bermunculan. Seorang remaja bernama Dodo melaporkan grafiti tidak senonoh di dinding halte bus ("Menggambarkan seekor badak mengendarai sepeda roda satu sambil juggling nanas"). Setelah menekan "SETUJU", Dodo melaporkan bahwa dia tiba-tiba memiliki pengetahuan mendalam tentang pola migrasi burung camar Arktik. "Saya bahkan tidak suka burung, Pak," tulisnya bingung, "tapi sekarang saya bisa menjelaskan perbedaan antara *Larus hyperboreus* dan *Larus glaucoides* saat tidur."
+
+Lainnya melaporkan kemampuan mendadak untuk berbicara mundur dengan lancar, keinginan tak tertahankan untuk mengatur koleksi perangko berdasarkan warna Pantone, atau perasaan subjektif bahwa rambut mereka kini memiliki aroma seperti roti jahe yang baru dipanggang. Semuanya terjadi setelah menekan tombol "SETUJU" di aplikasi LaporLancarJaya. Satu-satunya benang merah adalah: efeknya selalu spesifik, tidak terduga, dan muncul setelah interaksi dengan tombol keramat itu.
+
+## Jejak Konsultan Misterius dan Tombol yang Lebih dari Sekadar Tombol
+
+Pak Bamblok, yang biasanya akan mengarsipkan ini di bawah folder "Fenomena Internet Tidak Penting", mulai merasa terusik. Ini bukan sekadar kebetulan statistik. Ini adalah pola. Dia memutuskan untuk melakukan sesuatu yang jarang dilakukannya: menyelidiki.
+
+Penyelidikannya membawanya ke dalam labirin dokumentasi teknis aplikasi LaporLancarJaya, sebuah wilayah digital yang lebih menyeramkan daripada hutan belantara Amazon di malam hari tanpa peta atau obat nyamuk. Setelah berjam-jam menerobos firewall jargon teknis dan kode yang tampaknya ditulis oleh seekor gurita yang sedang mabuk tinta, dia menemukan sebuah catatan kaki kecil dalam log pengembangan modul Syarat dan Ketentuan.
+
+Modul itu, ternyata, tidak sepenuhnya dikembangkan secara internal. Ada keterlibatan pihak ketiga: sebuah perusahaan konsultan bernama "Solusi Sinergi Subliminal Dr. Flimflam Kurniawan". Nama itu saja sudah cukup untuk membuat alarm internal Pak Bamblok berbunyi nyaring seperti klakson truk tronton yang remnya blong. Dr. Flimflam, menurut brosur digitalnya yang penuh warna mencolok dan klaim bombastis, menawarkan "Peningkatan Kepatuhan Pengguna Melalui Gelombang Sugesti Positif™" dan "Harmonisasi Psiko-Resonansi Antarmuka Pengguna".
+
+Lebih jauh menggali, Pak Bamblok menemukan bahwa Dr. Flimflam telah menambahkan "fitur minor eksperimental" pada tombol "SETUJU". Sebuah logo kecil berbentuk spiral samar di sudut tombol, yang selama ini dikira hanya elemen desain, ternyata adalah antena nano yang dirancang untuk memancarkan "gelombang plasebo-kognitif" tepat pada saat pengguna mengklik. Teorinya, menurut catatan Dr. Flimflam yang penuh istilah pseudo-sains, adalah untuk menanamkan perasaan "setuju secara mendalam" dan "kepuasan laten" pada pengguna, sehingga mengurangi kemungkinan mereka akan mengeluh lebih lanjut. Sebuah contoh klasik dari penggunaan teknologi canggih untuk tujuan birokrasi yang malas.
+
+Namun, tampaknya ada sedikit kesalahan kalibrasi. Alih-alih sekadar menanamkan rasa setuju yang samar, sistem Dr. Flimflam secara tidak sengaja menangkap dan memperkuat *apa pun* pikiran atau keinginan acak yang melintas di benak pengguna pada saat kritis menekan tombol. Efek plasebo yang dihasilkan menjadi sangat spesifik dan personal. Tombol itu bertindak seperti jin botol digital yang mengabulkan keinginan paling absurd yang terlintas sepersekian detik sebelum persetujuan diberikan.
+
+"Luar biasa," gumam Pak Bamblok. "Sebuah generator efek plasebo acak yang disamarkan sebagai persetujuan hukum." Kumisnya tampak setuju, melengkung sedikit ke atas. Ini adalah tingkat absurditas birokrasi yang bahkan melampaui memo internal tentang penggunaan optimal stapler.
+
+## Eksperimen Pribadi dan Invasi Angsa Kertas
+
+Rasa penasaran mengalahkan kehati-hatian birokratis Pak Bamblok. Dia membuka aplikasi LaporLancarJaya di komputernya. Dia tidak punya apa pun untuk dilaporkan, jadi dia mengarang laporan tentang "trotoar yang kemiringannya secara subtil mendorong pejalan kaki menuju selokan". Setelah mengisi formulir dengan detail yang semakin imajinatif ("Sudut kemiringan tampaknya beresonansi dengan frekuensi ketidakberuntungan pribadi saya," tulisnya), dia sampai pada halaman Syarat dan Ketentuan.
+
+Dia menatap tombol "SETUJU" biru yang menenangkan itu. Logo spiral kecil tampak berdenyut samar (atau mungkin itu hanya matanya yang lelah). Apa yang harus dia pikirkan? Kenaikan gaji? Liburan ke pantai? Kemampuan untuk memahami mengapa kucingnya selalu menatap dinding kosong?
+
+Pada saat jarinya mengklik mouse, pikiran yang paling dominan di benaknya adalah betapa dia membenci rapat koordinasi mingguan yang membosankan dan betapa dia berharap bisa melakukan sesuatu yang lebih... elegan. Sesuatu dengan lipatan yang presisi.
+
+Tidak terjadi apa-apa. Setidaknya, tidak secara langsung. Pak Bamblok mengangkat bahu, menutup aplikasi, dan kembali menatap tumpukan laporannya. Namun, beberapa menit kemudian, tangannya mulai bergerak sendiri. Dia meraih selembar kertas catatan kosong di mejanya. Jari-jarinya, yang biasanya hanya cekatan mengetik atau memegang cangkir kopi, kini melipat kertas itu dengan kecepatan dan keanggunan yang membingungkan. Dalam waktu kurang dari tiga puluh detik, di atas mejanya berdiri sebuah origami angsa yang dibuat dengan sempurna. Tapi ada yang aneh. Angsa itu tampak... marah. Lehernya tertekuk dalam sudut agresif, sayapnya sedikit terangkat seolah siap menyerang.
+
+Pak Bamblok menatap angsa kertas pemarah itu. Lalu dia meraih lembar kertas lain. Kali ini, dia mencoba membuat bentuk lain. Hasilnya? Seekor angsa kertas pemarah lainnya. Dia mencoba lagi. Angsa pemarah ketiga. Dalam lima belas menit, mejanya dipenuhi armada kecil angsa kertas yang tampak siap mendeklarasikan perang terhadap dispenser air di sudut ruangan.
+
+"Oh, tidak," bisik Pak Bamblok. Dia sekarang memiliki satu keahlian baru yang sangat spesifik dan sama sekali tidak berguna: seni melipat serbet (atau kertas apa pun) menjadi bentuk angsa yang sangat kesal. Efek plasebo dari tombol terkutuk itu telah memberinya manifestasi fisik dari kejengkelan birokratisnya.
+
+## Orde Baru yang Sedikit Lebih Aneh
+
+Berita tentang "Tombol Ajaib" LaporLancarJaya menyebar seperti gosip di kantor. Bukan melalui media massa, tentu saja (siapa yang akan percaya?), tetapi dari mulut ke mulut, dari postingan media sosial yang membingungkan, dari obrolan di warung kopi. Orang-orang mulai menggunakan aplikasi itu bukan untuk melaporkan masalah, tetapi untuk mencoba peruntungan plasebo mereka.
+
+Seorang akuntan yang bosan, sambil menekan "SETUJU" setelah melaporkan pajak reklame ilegal, tiba-tiba menemukan dirinya mampu menyeimbangkan sendok di hidungnya selama lima menit penuh. Seorang kasir supermarket, yang melaporkan mesin kasir yang lamban dan membayangkan kecepatan cheetah, kini bisa memindai barang belanjaan dengan kecepatan supersonik, seringkali menyebabkan barang-barang tersebut terbang keluar dari keranjang pelanggan. Seorang politisi lokal, yang melaporkan kurangnya tempat sampah sambil memikirkan popularitas, mendapati bahwa semua kucing liar di kota mulai mengikutinya ke mana-mana.
+
+Kota itu tidak runtuh dalam kekacauan. Sebaliknya, ia menjadi sedikit lebih aneh, sedikit lebih tidak terduga. Lubang di jalan mungkin masih ada, lampu taman mungkin masih redup, tetapi sekarang ada seorang wanita paruh baya yang lihai bermain ukulele di depan lubang itu, seorang remaja yang bisa memberikan kuliah dadakan tentang burung camar kepada siapa saja yang mau (atau tidak mau) mendengarkan, dan Pak Bamblok Widagdo yang mejanya kini menjadi pusat kerajaan angsa kertas pemarah yang terus berkembang.
+
+Pemerintah, dalam kebijaksanaannya yang tak terbatas, membentuk komite baru: Komite Penanggulangan Efek Samping Plasebo Tak Terduga Aplikasi Digital (KPESPSTAD). Rapat pertama mereka, tentu saja, membahas tentang desain logo komite dan pemilihan font untuk kop surat resmi. Mereka mempertimbangkan untuk "memperbaiki" tombol itu, tetapi Dr. Flimflam Kurniawan telah menghilang, meninggalkan tagihan konsultasi yang sangat besar dan sebuah catatan samar tentang "potensi monetisasi sinergi psiko-kognitif".
+
+Pada akhirnya, diputuskan bahwa efek plasebo ini, meskipun aneh, secara teknis meningkatkan "keterlibatan pengguna" dengan aplikasi pemerintah. Jadi, tombol itu dibiarkan apa adanya. Syarat dan Ketentuan diperbarui dengan klausul baru yang lebih samar: "Penggunaan tombol 'SETUJU' dapat mengakibatkan efek samping kognitif atau perilaku minor yang tidak terduga namun secara statistik tidak signifikan dalam skala kosmik. Pengguna disarankan untuk berpikir positif, atau setidaknya memikirkan sesuatu yang tidak terlalu merepotkan, saat mengklik."
+
+Pak Bamblok Widagdo, kini dikenal di kantor sebagai "Sang Master Angsa", hanya bisa menghela napas. Dia menatap armada kertasnya yang marah. Mungkin, pikirnya, ini tidak terlalu buruk. Setidaknya rapat koordinasi mingguan sekarang sedikit lebih menarik ketika dia bisa diam-diam melipat notulen rapat menjadi angsa-angsa kecil yang mencerminkan tingkat kejengkelannya. Kepuasan publik mungkin masih semu, tapi setidaknya sekarang sedikit lebih absurd. Dan di dunia birokrasi, absurditas seringkali merupakan satu-satunya bentuk hiburan yang tersisa.
+
+---
+**Illustration:** "A middle-aged Indonesian office worker, Pak Bamblok Widagdo, with a prominent mustache, sits at his cluttered office desk. The desk is entirely covered in dozens of small, precisely folded origami swans made of white paper. All the swans look comically angry, with aggressive postures. Pak Bamblok looks at the swans with a mix of resignation and bewilderment. In the background, a computer screen shows a government app interface with a large blue button labeled 'SETUJU'. Style: humorous, slightly surreal, detailed cartoon."

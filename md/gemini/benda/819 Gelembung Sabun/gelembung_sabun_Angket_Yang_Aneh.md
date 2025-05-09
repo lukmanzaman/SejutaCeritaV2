@@ -1,0 +1,90 @@
+# Dilema Deterjen Dan Dokumen Determinasi
+
+Di kota Glisburgo, sebuah tempat yang keyakinan kolektifnya pada permukaan mengkilap hanya bisa disaingi oleh ketidaktertarikan kolektifnya pada cuaca di atas kepala, hiduplah seorang pria bernama Klem Fandango. Klem, secara profesi, adalah Pengamat Pola Awan, sebuah pekerjaan yang di Glisburgo setara dengan menjadi penjual jaket bulu di khatulistiwa. Namun, Klem bertahan, menghabiskan hari-harinya menatap ke atas dengan intensitas yang biasanya disediakan orang Glisburgo untuk noda membandel di keran kamar mandi. Suatu pagi yang lembabnya terasa bisa diperas langsung ke dalam cangkir teh, Klem menemukan sebuah amplop manila kaku terselip di bawah pintunya, sebuah peristiwa yang cukup langka untuk membuatnya hampir melupakan formasi kumulonimbus yang sangat menjanjikan di ufuk barat.
+
+Amplop itu, yang terasa sedikit lengket dan beraroma samar ozon dan kapur barus, berasal dari entitas yang agung dan agak mengkhawatirkan: Institut Statistik Kebahagiaan dan Kelembaban Relatif Glisburgo, atau ISK3RG. Di dalamnya terdapat sebuah angket, dicetak di atas kertas yang begitu tebal hingga bisa digunakan sebagai pengganjal pintu darurat. Judulnya saja sudah membuat alis Klem bertaut: "Survei Komprehensif Korelasi Antara Aktivitas Pembentukan Busa Sferis Euforia Pribadi dan Perubahan Spektral Atmosfer Harian." Singkatnya, angket tentang gelembung sabun dan perasaan seseorang tentang warna langit.
+
+## ## Pertanyaan Pertama dan Kebingungan Berbusa
+
+Klem, yang memiliki kecenderungan alami untuk mendekati absurditas dengan keseriusan seorang ahli bedah saraf yang sedang menghadapi kasus rumit, memutuskan untuk mengisi angket tersebut. Pertanyaan pertama cukup mudah: "Pada skala 1 (Sangat Tidak Puas) hingga 7 (Ekstatis Seperti Lumba-lumba yang Baru Menemukan Diskon Selai Kacang), seberapa puaskah Anda dengan warna langit pagi ini?" Klem melirik ke luar jendela. Langit berwarna abu-abu keputihan yang monoton, warna yang mengingatkannya pada kaus kaki lama yang terlupakan di dasar laci. Dia ragu-ragu antara 2 dan 3, akhirnya memilih 2.5 dengan catatan kaki kecil: "Membutuhkan lebih banyak drama, mungkin sedikit magenta."
+
+Namun, pertanyaan-pertanyaan berikutnya mulai memasuki wilayah yang aneh. "Seberapa sering dalam seminggu Anda secara sadar menghasilkan entitas sabun berbentuk bola?" diikuti dengan, "Apakah Anda lebih menyukai gelembung yang pecah dengan suara 'plop' yang memuaskan atau 'pffft' yang mengecewakan?" dan yang paling membingungkan, "Pernahkah Anda mencurigai gelembung sabun Anda memiliki opini tentang pilihan tirai Anda?"
+
+Klem menyadari bahwa dia kurang data. Pengalaman meniup gelembung sabun terakhirnya adalah sekitar dua dekade lalu di pesta ulang tahun sepupu jauhnya, yang berakhir dengan insiden melibatkan kue tar, seekor anjing pudel yang terlalu antusias, dan tuduhan spionase industri yang tidak berdasar. Jelas, dia membutuhkan penelitian lapangan.
+
+Membongkar lemari penyimpanan di bawah wastafel dapurnya, sebuah area yang belum pernah dijelajahi sejak era pemerintahan Walikota Gumpalan III yang terkenal karena kebijakannya tentang standardisasi ukuran lubang kancing, Klem menemukan sebuah botol berdebu. Botol itu terbuat dari kaca hijau keruh, dengan label yang sebagian besar sudah pudar, hanya menyisakan kata-kata "...bulan Pelangi ... Nenek Elara ... Jaminan Kepuasan Spektral." Itu adalah sabun peninggalan nenek buyutnya, Elara Fandango, seorang wanita yang dikabarkan bisa merajut sweter dari kabut pagi dan berdebat dengan gagang pintu tentang filsafat.
+
+Dengan sedikit keraguan, Klem menuangkan cairan kental berwarna opal itu ke dalam mangkuk kecil, menambahkan sedikit air keran Glisburgo yang terkenal karena kandungan mineralnya yang hampir bisa dikunyah, dan mengaduknya dengan sedotan bekas limun jahe. Dia mencelupkan ujung sedotan, menarik napas dalam-dalam (sesuatu yang biasanya dia lakukan hanya saat mengamati awan lenticular yang sangat langka), dan meniup.
+
+Hasilnya tidak seperti gelembung sabun biasa. Alih-alih bola transparan yang rapuh, yang muncul adalah gelembung berwarna-warni seperti tumpahan minyak di genangan air hujan, berkilauan dengan semua warna pelangi sekaligus. Tapi bukan itu yang paling aneh. Yang paling aneh adalah gelembung itu tidak pecah. Gelembung itu melayang dengan anggun di udara dapurnya, memantul lembut dari langit-langit, lalu melayang ke ruang tamu, memancarkan cahaya prismatik yang lembut. Klem meniup lagi. Dan lagi. Segera, apartemennya yang sederhana dipenuhi lusinan bola pelangi yang mengambang diam, menolak hukum fisika dan kesabaran dengan ketenangan yang menjengkelkan.
+
+## ## Invasi Iridensi dan Interogasi Intensif
+
+Kehidupan dengan gelembung yang tak bisa pecah ternyata jauh lebih rumit dari yang dibayangkan Klem. Awalnya, ini hanya gangguan kecil. Gelembung-gelembung itu cenderung berkumpul di sudut-sudut ruangan, seperti sekelompok turis pemalu yang tidak yakin harus berfoto di mana. Namun, segera Klem menyadari efek samping yang lebih aneh.
+
+Akustik apartemennya menjadi kacau balau. Suara Klem sendiri tampak memantul dari gelembung dengan cara yang tidak terduga. Saat dia mencoba menelepon ISK3RG untuk menanyakan ambiguitas pertanyaan nomor 17 ("Jika gelembung sabun adalah metafora kehidupan, apakah pecahnya merupakan tragedi atau pembebasan komedi?"), suaranya terdengar datang dari dalam lemari es. Petugas di ujung telepon, yang suaranya terdengar seperti kaleng kerupuk yang digulingkan menuruni tangga, hanya menjawab, "Semua data relevan. Teruslah mengisi formulir, Tuan Fandango. Kelembaban bergantung padanya." Lalu sambungan terputus dengan suara 'pffft' yang jelas-jelas mengecewakan.
+
+Kemudian datanglah gangguan visual. Cahaya yang dibiaskan oleh gelembung-gelembung pelangi mulai menciptakan pola-pola aneh di dinding dan langit-langit. Pola-pola itu tampak samar-samar... familier. Suatu sore, sambil menatap gugusan gelembung yang melayang di atas sofa, Klem menyadari pola cahaya yang diproyeksikannya ke dinding tampak seperti jawaban pilihan ganda untuk pertanyaan nomor 23: "Warna apa yang paling mungkin membuat gelembung merasa cemburu: (a) Biru Kobalt, (b) Kuning Kenari, (c) Beige Birokratis, (d) Semua jawaban salah karena gelembung tidak memiliki kapasitas emosional yang kompleks... atau jangan-jangan punya?" Pola di dinding dengan jelas menunjuk ke (c) Beige Birokratis. Klem merinding.
+
+Angket itu sendiri tampaknya ikut bermain. Halaman-halaman yang tadinya kosong mulai terisi dengan pertanyaan-pertanyaan baru setiap pagi, seolah-olah ditulis oleh tinta tak terlihat yang diaktifkan oleh keberadaan gelembung pelangi. Pertanyaannya semakin pribadi dan tidak masuk akal: "Seberapa sering Anda mempertimbangkan kemungkinan bahwa gagang pintu Anda diam-diam menilai pilihan fesyen Anda?" dan "Jika Anda harus memilih antara menyelamatkan seekor kucing dari pohon atau menyelesaikan teka-teki silang yang sangat sulit tentang jenis-jenis lumut, manakah yang akan Anda dokumentasikan terlebih dahulu untuk keperluan statistik?"
+
+Klem mencoba segalanya untuk memecahkan gelembung-gelembung itu. Dia menusuknya dengan jarum rajut neneknya (jarum itu hanya meluncur tanpa efek). Dia meneriakinya dengan kutipan dari buku panduan pengamatan awan yang paling membosankan (gelembung-gelembung itu hanya bergetar sedikit, seolah geli). Dia bahkan mencoba menatap salah satu gelembung dengan tatapan paling tajam yang bisa dia kerahkan, teknik yang biasanya berhasil membuat awan cirrus yang paling keras kepala pun bubar. Gelembung itu hanya memantulkan tatapannya kembali, seolah berkata, "Apakah hanya itu yang kau punya?"
+
+## ## Signora Pompilia dan Protes Permukaan
+
+Masalah Klem tidak luput dari perhatian tetangga sebelahnya, Signora Pompilia. Signora Pompilia adalah seorang wanita yang keyakinannya pada kebersihan absolut hanya dilampaui oleh kecurigaannya yang tak terbatas terhadap Klem Fandango, yang hobinya menatap langit jelas merupakan penyamaran untuk sesuatu yang jauh lebih jahat (mungkin memelihara jamur ilegal atau berlatih yodeling di luar jam yang ditentukan).
+
+Signora Pompilia pertama kali menyadari ada sesuatu yang tidak beres ketika seberkas cahaya pelangi yang menyilaukan memantul dari salah satu gelembung Klem, melewati celah di bawah pintu, dan mengenai patung porselen kesayangannya yang berbentuk flamingo sedang bermain saksofon. Patung itu, menurut Signora Pompilia, tidak pernah sama lagi setelahnya; ia tampak memiliki aura melankolis yang samar dan kecenderungan untuk bersenandung pelan lagu-lagu blues larut malam.
+
+Suatu pagi, kesabarannya habis. Dia menggedor pintu Klem dengan kekuatan yang mengejutkan untuk wanita seusianya. "Fandango!" serunya, suaranya setajam pecahan kaca. "Saya tahu Anda di sana! Apa yang Anda lakukan dengan... benda-benda bulat berkilauan itu? Apakah itu melanggar peraturan apartemen pasal 7, sub-bagian Gamma, tentang 'Emisi Partikel Mengkilap yang Tidak Sah'?"
+
+Klem, yang sedang mencoba menjawab pertanyaan angket "Bagaimana Anda mengklasifikasikan sensasi ketika kaus kaki Anda sedikit melorot di dalam sepatu?" (dia terjebak antara "Gangguan Minor Tapi Konstan" dan "Pengingat Fana akan Ketidaksempurnaan Universal"), membuka pintu sedikit. Matanya bertemu dengan tatapan tajam Signora Pompilia, yang diperkuat oleh kilauan dari selusin gelembung pelangi yang melayang di belakang Klem seperti pengawal yang sangat pasif.
+
+"Signora Pompilia," Klem memulai, mencoba terdengar normal meskipun suaranya tampak datang dari pot tanaman di lorong. "Ini... ini untuk penelitian. Statistik. Sangat penting untuk... kelembaban."
+
+"Kelembaban?" Signora Pompilia mendengus, tidak percaya. "Satu-satunya kelembaban yang saya pedulikan adalah yang membuat lantai saya berkilau! Saya menggunakan 'Kilau Abadi', merek terbaik! Gelembungnya pecah dengan 'plop' yang memuaskan, seperti yang seharusnya! Tidak seperti... bola disko hantu Anda itu!" Dia menunjuk dengan jari gemetar ke arah gelembung terdekat, yang merespons dengan memantulkan citra jarinya menjadi seribu jari kecil yang gemetar.
+
+Signora Pompilia mundur selangkah, matanya melebar. "Ini tidak wajar, Fandango! Saya akan melaporkan Anda ke Otoritas Pengawasan Buih dan Busa Kota! Mereka akan menangani penyimpangan sferis Anda!" Dengan ancaman itu, dia berbalik dan berbaris pergi, meninggalkan Klem dalam keheningan yang hanya dipecahkan oleh dengungan lembut gelembung-gelembung yang tak bisa dipecahkan. Klem menghela napas. Otoritas Pengawasan Buih dan Busa terkenal karena birokrasinya yang lambat dan formulirnya yang dicetak dengan tinta yang hanya terlihat di bawah cahaya bulan purnama ketiga setiap tahun kabisat. Dia mungkin punya waktu.
+
+## ## Tangen Tentang Tekstur dan Teori Awan
+
+Saat Klem kembali ke angketnya, sebuah pikiran aneh melintas di benaknya, sebuah *tangent* yang tampaknya tidak relevan tetapi terasa penting. Glisburgo, pikirnya, terobsesi dengan permukaan. Lantai yang dipoles, keran yang berkilau, bahkan gagang pintu yang harus memantulkan citra diri dengan kejernihan yang menyakitkan. Namun, mereka sama sekali tidak peduli pada tekstur langit di atas mereka, pada drama awan yang terus berubah.
+
+Bukankah gelembung sabun, dalam bentuknya yang paling dasar, adalah tentang permukaan? Selaput tipis air dan sabun yang menciptakan bentuk sempurna, membatasi antara 'di dalam' dan 'di luar'. Gelembung Nenek Elara, bagaimanapun, berbeda. Mereka bukan hanya permukaan; mereka adalah volume, kehadiran yang menolak untuk menghilang. Mereka seperti awan mini yang terperangkap di dalam ruangan, menolak untuk mengikuti aturan fana tentang kerapuhan.
+
+Mungkinkah obsesi Glisburgo terhadap permukaan yang fana telah menciptakan semacam kekosongan... kekosongan yang sekarang diisi oleh gelembung-gelembung anomali ini? Mungkinkah ISK3RG, dengan pertanyaan-pertanyaan anehnya, mencoba mengukur dampak metafisik dari gelembung yang menolak pecah ini pada psikologi kolektif kota yang terobsesi pada kilap sementara?
+
+Klem menggelengkan kepalanya. Itu terlalu banyak berpikir sebelum sarapan kedua. Dia kembali ke angket. Pertanyaan terakhir baru saja muncul di halaman paling bawah, ditulis dengan huruf-huruf yang tampak bergetar sedikit:
+
+"Untuk validasi akhir dan penentuan Indeks Kepuasan Spektral Pribadi Anda (IKSPP): Tangkaplah entitas sferis pelangi yang paling dekat dengan koordinat geometris pusat ruangan Anda saat ini. Gunakan permukaan reflektifnya untuk memproyeksikan jawaban 'Ya' atau 'Tidak' pada lingkaran yang disediakan di bawah ini sebagai respons terhadap pernyataan: 'Saya sekarang memahami hubungan antara busa, frekuensi cahaya, dan keinginan bawah sadar untuk memiliki langit-langit yang lebih menarik secara visual.'"
+
+Di bawah pertanyaan itu ada lingkaran kosong seukuran koin besar. Klem menelan ludah. Dia melihat ke tengah ruang tamunya. Di sana, melayang dengan tenang tepat di atas karpet bermotif geometris yang membingungkan, adalah gelembung pelangi terbesar dan paling berkilauan dari semuanya.
+
+## ## Klimaks Kinetik dan Kesimpulan Konfusius
+
+Apa yang terjadi selanjutnya adalah balet absurditas. Klem, bersenjatakan saringan teh tua (dia pikir mungkin bisa menyendoknya) dan tekad putus asa seorang pria yang hanya ingin menyelesaikan survei agar bisa kembali mengamati awan dengan tenang, memulai pengejaran gelembung utama.
+
+Gelembung itu, bagaimanapun, tampaknya telah mengembangkan kesadaran situasional yang mengejutkan. Setiap kali Klem mendekat dengan saringan terangkat, gelembung itu akan melayang naik atau melesat ke samping dengan kelincahan yang tidak sesuai dengan penampilannya yang tenang. Klem tersandung kursi, menabrak rak buku (mengirimkan volume berjudul "Seratus Satu Cara Mengabaikan Tetangga Anda" berjatuhan), dan pada satu titik hampir berakhir dengan kepala terperangkap di dalam kap lampu.
+
+Gelembung-gelembung lain tampak menonton, melayang-layang di pinggir ruangan seperti penonton di arena gladiator yang sangat aneh. Cahaya yang mereka pantulkan menciptakan efek strobo pelangi yang membuat Klem semakin pusing. Suara benturan dan seruan frustrasi Klem memantul ke mana-mana, menciptakan paduan suara Klem-Klem yang mengeluh dari berbagai sudut ruangan.
+
+Akhirnya, dengan sebuah lompatan putus asa yang akan membuat bangga seekor katak pohon yang terlalu banyak minum kopi, Klem berhasil menyudutkan gelembung itu ke dinding di antara potret Nenek Elara (yang tampak menyeringai setuju) dan kalender dinding yang menampilkan gambar-gambar inspiratif tentang berbagai jenis spons cuci piring.
+
+Dengan hati-hati, seolah menjinakkan bom waktu yang sangat cantik, Klem memegang angket di satu tangan. Dia mendekatkan lingkaran kosong pada formulir ke permukaan gelembung. Dia perlu memproyeksikan 'Ya'. Bagaimana caranya? Dia mencoba memikirkan 'Ya' sekuat tenaga. Tidak terjadi apa-apa. Dia mencoba menganggukkan kepalanya. Gelembung itu hanya memantulkan kepalanya yang mengangguk.
+
+Kemudian dia teringat pertanyaan itu: "...gunakan permukaan reflektifnya untuk memproyeksikan jawaban..." Proyeksi! Cahaya! Dia melihat lampu meja di dekatnya. Dengan gerakan cepat, dia menyalakan lampu itu dan mengarahkannya ke gelembung. Kemudian, menggunakan tangannya untuk membentuk bayangan, dia mencoba membuat bentuk huruf 'Y'. Bayangan itu menari-nari di permukaan gelembung yang berkilauan. Setelah beberapa kali mencoba, sebuah bentuk 'Y' yang agak goyah tapi dapat dikenali terpantul dari gelembung dan mendarat tepat di tengah lingkaran pada formulir.
+
+Sesaat keheningan total memenuhi ruangan.
+
+Kemudian, angket di tangan Klem mulai berasap. Asap itu tidak berbau terbakar, melainkan beraroma kuat lavender dan sedikit petunjuk tentang dokumen perpustakaan yang sudah lama tidak dibuka. Dalam beberapa detik, angket itu lenyap begitu saja, meninggalkan Klem memegang udara kosong.
+
+Bersamaan dengan hilangnya angket, sesuatu yang lain terjadi. Semua gelembung pelangi di ruangan itu – kecuali yang baru saja dia gunakan – tiba-tiba pecah serentak. Tidak ada suara 'plop' atau 'pffft'. Hanya kilatan cahaya putih yang menyilaukan dan aroma samar hutan pinus setelah hujan. Lalu, mereka lenyap.
+
+Klem berdiri di tengah apartemennya yang sekarang sunyi dan bebas gelembung (kecuali satu), terengah-engah, dikelilingi oleh kekacauan kecil akibat pengejarannya. Dia menatap gelembung terakhir yang tersisa, yang masih melayang dengan tenang di dekat dinding. Gelembung itu tampak sedikit lebih besar sekarang, lebih jernih, pelanginya lebih lembut.
+
+Saat dia menatapnya, dia melihat pantulan di permukaannya. Itu adalah pantulan dirinya sendiri. Tapi ada yang aneh. Pantulan Klem tampak sedang tersenyum sedikit... dan di tangannya, pantulan itu memegang sebuah amplop manila kaku. Amplop dari ISK3RG. Pantulan itu tampak baru saja akan membuka amplop tersebut, siap untuk memulai semuanya dari awal.
+
+Atau mungkin tidak? Mungkin itu hanya pantulan biasa di permukaan bola yang melengkung? Mungkin dia hanya lelah dan terlalu banyak menghirup aroma sabun tua dan lavender? Klem tidak yakin. Dia terus menatap gelembung terakhir itu, satu-satunya sisa dari petualangan statistiknya, tidak tahu apakah siklus aneh kelembaban, kebahagiaan, dan busa abadi telah berakhir, atau apakah bel pembukaan untuk babak berikutnya baru saja berbunyi tanpa suara. Langit di luar jendela tetap berwarna abu-abu keputihan yang monoton. Setidaknya untuk saat ini.
+
+---
+**Illustration:** "A slightly disheveled man (Klem Fandango) in a cluttered apartment filled with dozens of large, unpoppable, rainbow-colored soap bubbles floating everywhere. He is comically leaping, holding an old tea strainer, trying to catch one specific, larger rainbow bubble hovering near a wall portrait of an old lady. The bubbles refract light strangely, casting weird patterns on the walls. The overall mood is chaotic, absurd, and colorful."

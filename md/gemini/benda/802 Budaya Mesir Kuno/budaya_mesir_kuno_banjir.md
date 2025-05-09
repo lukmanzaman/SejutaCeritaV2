@@ -1,0 +1,86 @@
+# Air Sungai Rasa Teh Melati
+
+## Pagi Hari Biasa dengan Aroma Papirus Lembap
+
+Khafrek-Tak-Terduga memulai harinya seperti biasa: dengan kepanikan ringan yang hanya bisa ditenangkan oleh prospek menyempurnakan resep roti pipih terbarunya. Resep itu melibatkan penambahan sedikit serbuk sari bunga teratai biru yang langka dan, yang paling penting, pemanggangan selama tepat tujuh belas menit di atas api kotoran unta pilihan. Sebagai seorang Ahli Irigasi Junior Tingkat Tiga (Sub-Divisi Pengawasan Lumpur dan Sedimen Tidak Berbahaya), Khafrek merasa bahwa tanggung jawab kosmiknya lebih terletak pada pencapaian tekstur roti yang sempurna daripada memastikan air Nil mengalir ke tempat yang semestinya. Toh, air Nil sudah melakukan itu selama ribuan tahun tanpa banyak campur tangannya. Paling-paling, ia hanya perlu mengisi beberapa formulir papirus jika terjadi penyumbatan kecil atau jika seekor kuda nil memutuskan untuk menggunakan saluran irigasi sebagai bak mandi pribadi.
+
+Pagi itu, udara terasa lebih lembap dari biasanya. Bukan lembap segar seperti embun pagi di daun papirus, tapi lembap yang agak lengket dan beraroma samar seperti… teh melati yang sudah dibiarkan semalaman di bawah sinar bulan purnama. Khafrek mengernyit, mencoba mengabaikan sensasi aneh itu dan fokus pada proporsi tepung gandum dan jelainya. Di seberang kota, di kuil kecil yang didedikasikan untuk Heqet, dewi kodok (yang popularitasnya agak menurun sejak tren memuja kucing mengambil alih), Meritamen-Yang-Sinistral sedang melakukan ritual paginya: memoles koleksi sendal bekasnya yang mengesankan. Setiap sendal, menurutnya, menyimpan jejak langkah pemilik sebelumnya, semacam perpustakaan sejarah pribadi yang bisa ia 'baca' dengan intuisi spiritualnya yang… yah, sinistral. Hari ini, sendal-sendal itu tampak sedikit lembap, dan kodok-kodok suci di kolam kuil berkuak dengan nada yang tidak biasa, lebih mirip keluhan daripada pujian.
+
+Sementara itu, di tepi sungai, Ahmoses-Si-Pemilik-Perahu-Bocor sedang menambal lubang terbaru di lambung perahu tambangnya dengan campuran lumpur, jerami, dan optimisme yang rapuh. Bisnis penyeberangan sedang lesu. Orang-orang lebih suka berjalan kaki memutar atau, bagi yang mampu, menyewa tandu yang ditarik oleh budak-budak yang tampak bosan. Ahmoses menggerutu tentang persaingan tidak sehat dan pajak tambatan perahu yang baru saja dinaikkan (lagi). Ia meludah ke air Nil yang tampak tenang, tidak menyadari bahwa ketenangan itu akan segera berubah menjadi sesuatu yang jauh lebih… ungu.
+
+## Kejutan Ungu di Tepi Sungai Kehidupan
+
+Keanehan dimulai sekitar waktu makan siang, tepat ketika Khafrek hampir berhasil menyeimbangkan jumlah ragi dalam adonan rotinya. Teriakan-teriakan terdengar dari arah sungai. Bukan teriakan panik biasa saat ada buaya terlihat berjemur terlalu dekat dengan tempat cuci, tapi teriakan kebingungan murni. Penasaran (dan sedikit kesal karena konsentrasinya terganggu), Khafrek meletakkan mangkuk adonannya dan bergegas ke tepi sungai.
+
+Pemandangannya sungguh… tak terduga. Air Nil, sumber kehidupan Mesir yang agung dan biasanya berwarna cokelat lumpur yang meyakinkan, kini berwarna ungu lavender yang cerah. Bukan hanya ungu, tapi juga mengeluarkan gelembung-gelembung kecil yang pecah dengan desisan lembut dan melepaskan aroma teh melati basi yang kini begitu kuat hingga menusuk hidung. Mengambang di permukaan air ungu itu adalah benda-benda yang lebih aneh lagi: sebuah patung granit kecil Firaun Ramses II yang mengenakan topi pesta kerucut berwarna-warni, beberapa gulungan papirus yang terikat pita sutra merah muda (yang kemudian diketahui berisi resep detail untuk membuat kue bolu vanila), dan lusinan bebek karet berwarna kuning cerah yang berputar-putar pelan di arus.
+
+"Demi janggut Osiris yang dicukur rapi!" seru Khafrek, matanya terbelalak. Ini jelas tidak ada dalam manual prosedur standar penanganan banjir. Manual itu hanya membahas tentang ketinggian air, kecepatan arus, dan formulir mana yang harus diisi jika ada ternak yang hanyut. Tidak ada satu pun hieroglif yang menyebutkan tentang air ungu beraroma teh atau Firaun yang berpesta.
+
+Di kuilnya, Meritamen merasakan getaran aneh melalui lantai batu. Kodok-kodoknya kini melompat-lompat histeris di dalam kolam, airnya juga sudah mulai berubah warna menjadi keunguan pucat. Meritamen berlari ke jendela dan terkesiap melihat pemandangan Nil. "Ah!" pekiknya, matanya bersinar dengan semangat interpretasi ilahi. "Ini dia! Pertanda kosmik yang sangat spesifik! Jelas sekali… ini… ini adalah… sesuatu!" Ia segera meraih pena buluh dan papirus, siap mencatat wahyu apa pun yang mungkin akan muncul dari kekacauan ungu ini.
+
+Ahmoses, di sisi lain, hanya bisa menatap nanar perahunya yang kini terombang-ambing di atas cairan ungu aneh itu. Beberapa bebek karet kuning tersangkut di tambalan lumpurnya. "Hebat," gumamnya sinis. "Sekarang aku harus bersaing dengan bebek karet untuk penumpang? Dan apa-apaan ini? Apakah para dewa memutuskan untuk mencelup sungai dengan pewarna tekstil?" Air ungu mulai merembes melalui lubang-lubang di perahunya, memberinya aroma teh melati yang tidak diinginkan.
+
+## Misteri Benda Mengambang dan Birokrasi Lengket
+
+Kepanikan, seperti air ungu itu sendiri, mulai merembes ke seluruh kota. Namun, ini adalah kepanikan model Mesir Kuno: teratur, birokratis, dan sedikit membingungkan. Orang-orang tidak berlarian tanpa tujuan; mereka mengantre di depan kantor administrasi lokal, masing-masing memegang keluhan tertulis (di atas pecahan tembikar atau potongan papirus bekas) tentang gangguan pasokan air bersih, potensi kerusakan tanaman, dan pertanyaan mendesak tentang apakah bebek karet itu bisa dimakan.
+
+Khafrek, sebagai perwakilan resmi (walaupun junior) dari Departemen Irigasi, merasa terpanggil untuk bertindak. Ia mengambil gulungan papirus Formulir Pelaporan Fenomena Sungai Tak Lazim (FRSTU) 7B-Revisi 3, yang baru saja diperbarui minggu lalu dengan tambahan kolom untuk "Aktivitas Kuda Nil yang Mencurigakan". Dengan hati-hati, ia mulai mengisi formulir itu menggunakan tinta jelaga standar. Masalah muncul ketika ia sampai pada bagian "Deskripsi Warna Air". Kata untuk "ungu" dalam bahasa Mesir Kuno ternyata sangat ambigu dan lebih sering digunakan untuk menggambarkan memar atau jenis anggur tertentu. Dan tidak ada kolom untuk "Aroma Teh Melati Basi" atau "Keberadaan Patung Firaun dengan Aksesori Pesta".
+
+"Permisi," Khafrek bertanya pada juru tulis senior yang duduk di meja sebelah, sibuk mengukir daftar inventaris gudang gandum dengan konsentrasi tinggi. "Bagaimana saya mendeskripsikan air yang, yah, ungu?"
+
+Juru tulis itu mendongak, mengunyah sepotong kurma kering. "Ungu? Seperti jubah bangsawan atau seperti terong yang terlalu matang?"
+
+"Lebih seperti… lavender cerah?" coba Khafrek.
+
+"Ah, lavender," gumam juru tulis itu. "Kita tidak punya kode untuk itu. Coba tulis saja 'Warna Tidak Terdefinisi Dengan Baik Tapi Agak Menyenangkan Mata Jika Anda Suka Bunga'." Ia kembali mengukir.
+
+Khafrek menghela napas dan mencoba menjelaskan tentang patung Firaun bertopi. Juru tulis itu hanya mengangkat bahu. "Mungkin Firaun sedang mencoba gaya baru. Tulis saja di bagian 'Catatan Lain-lain Yang Mungkin Tidak Akan Pernah Dibaca Siapapun'."
+
+Sementara Khafrek bergulat dengan birokrasi, Meritamen sibuk dengan 'penyelidikan' spiritualnya. Dari sudut pandangnya, banjir ungu ini adalah pesan langsung dari Heqet (atau mungkin dewa lain yang sedang iseng). Ia mengumpulkan beberapa bebek karet, mengaturnya dalam pola spiral di lantai kuil, dan mencoba membaca maknanya dalam kuakan kodok-kodoknya yang semakin panik. "Bebek… kuning… berputar," gumamnya. "Jelas ini melambangkan siklus kehidupan yang… menyenangkan? Atau mungkin peringatan tentang bahaya unggas air sintetis? Kodok-kodok, apa pendapat kalian?" Kodok-kodok hanya berkuak lebih keras, mungkin meminta dievakuasi.
+
+Ahmoses, selalu pragmatis, melihat peluang di tengah kekacauan. Ia berhasil menambal perahunya cukup baik untuk tetap mengapung (meskipun air ungu masih merembes masuk) dan mulai menawarkan "Tur Eksklusif Banjir Ungu Misterius". Ia bahkan berhasil menangkap beberapa bebek karet dan patung Firaun mini bertopi (yang ternyata ada beberapa) dan menawarkannya sebagai suvenir otentik "Periode Ungu Nil". Anehnya, ada saja turis (kebanyakan pedagang asing yang bosan) yang tertarik.
+
+## Ramalan Kodok dan Sendal yang Hanyut
+
+Perspektif Meritamen menjadi semakin aneh seiring berjalannya hari. Ia yakin bahwa sendal-sendal bekas dalam koleksinya mulai bereaksi terhadap banjir ungu. Salah satu sendal kulit buaya tua, yang diyakininya pernah dipakai oleh seorang penasihat Firaun yang pemarah, terasa 'gatal'. Sendal lain, yang terbuat dari anyaman papirus sederhana, terasa 'sedih'.
+
+"Ini semua terhubung!" serunya pada seekor kodok yang kebetulan melompat ke dekat kakinya. "Air ungu, bebek kuning, Firaun berpesta, sendal gatal… ini adalah teka-teki kosmik! Mungkin Heqet sedang mencoba memberitahu kita resep rahasia kebahagiaan abadi yang melibatkan teh melati dan alas kaki bekas?" Kodok itu hanya menatapnya dengan mata melotot sebelum melompat menjauh.
+
+Meritamen kemudian mengeluarkan ramalan resmi pertamanya mengenai banjir ungu: "Air kehidupan telah diberi rasa baru! Mereka yang berani mencicipinya (tidak secara harfiah, tentu saja, itu mungkin beracun) akan menemukan… sesuatu yang tidak terduga! Mungkin keberuntungan, mungkin ruam kulit. Para kodok belum memutuskan. Juga, waspadalah terhadap unggas air palsu." Ramalan itu, ditulis dengan gaya hieroglif yang berbunga-bunga di atas papirus ungu (Meritamen dengan cepat beradaptasi), ditempel di pintu kuil dan langsung menimbulkan kebingungan lebih lanjut di antara penduduk.
+
+Sementara itu, Khafrek masih terjebak di kantor administrasi. Juru tulis senior kini memintanya mengisi Formulir Tambahan FRSTU 7B-Revisi 3-Lampiran Kappa, yang khusus menangani "Objek Mengambang Buatan Manusia Dengan Niat yang Tidak Jelas". Formulir itu membutuhkan tujuh salinan dan harus ditandatangani oleh tiga pejabat berbeda, yang dua di antaranya sedang cuti sakit (diduga karena terlalu banyak menghirup aroma teh melati) dan satu lagi sedang mengikuti lokakarya pembuatan tembikar tingkat lanjut.
+
+Ahmoses, di sisi lain, bisnisnya mulai berkembang. Tur banjir ungunya menjadi populer secara ironis. Orang-orang berfoto (atau lebih tepatnya, meminta seniman lokal melukis sketsa cepat) di sebelah patung Firaun bertopi yang mengambang. Ia bahkan mulai menjual botol-botol kecil berisi air Nil ungu sebagai "Eliksir Keberuntungan Lavender" (dengan catatan kecil: "Tidak untuk diminum. Serius.").
+
+## Jejak Resep Kue Spons Menuju Kebingungan
+
+Salah satu gulungan papirus resep kue bolu yang ditemukan Khafrek di tepi sungai tampak sangat menarik perhatiannya. Bukan karena ia tertarik membuat kue bolu (roti pipih adalah satu-satunya cinta kulinernya), tetapi karena kualitas papirusnya sangat halus dan tintanya tampak aneh, hampir terlalu sempurna. Mungkinkah ini petunjuk? Mungkin resep ini adalah kode rahasia?
+
+Khafrek, setelah akhirnya menyerah pada Formulir Lampiran Kappa, memutuskan untuk menyelidiki sendiri. Ia mengikuti arah datangnya gulungan papirus itu, berjalan ke hulu sungai, sesekali bertanya kepada orang-orang apakah mereka melihat sesuatu yang aneh selain, yah, segalanya. Kebanyakan orang hanya mengangkat bahu atau mencoba menjualnya bebek karet.
+
+Setelah berjalan beberapa mil, melewati ladang-ladang yang kini tergenang air ungu beraroma aneh, Khafrek menemukan sumber dari setidaknya *salah satu* keanehan: reruntuhan sebuah gudang besar yang baru saja runtuh di tepi sungai. Di dalamnya, berserakan di antara puing-puing, terdapat ratusan gulungan papirus identik dengan resep kue bolu, peti-peti berisi bebek karet, dan sebuah mesin aneh yang tampak seperti alat tenun raksasa tapi terbuat dari logam mengkilap yang tidak dikenal Khafrek. Ada juga sisa-sisa tong-tong besar yang berlabel hieroglif aneh yang diterjemahkan secara kasar menjadi "Pewarna Tekstil Super Ungu Firaun (Edisi Pesta)". Tidak ada tanda-tanda Firaun bertopi, namun.
+
+"Jadi," gumam Khafrek pada dirinya sendiri. "Resep kue dan bebek karet ini hanyalah… kargo yang salah tempat? Mungkin bagian dari impor dagang yang aneh?" Ini terasa seperti sebuah jawaban, tetapi tidak menjelaskan *mengapa* air sungai menjadi ungu atau beraroma teh melati. Itu adalah umpan palsu yang sempurna, sebuah penjelasan parsial yang mengalihkan perhatian dari misteri utama. Resep kue itu tidak penting. Bebek karet itu tidak penting.
+
+## Jawaban yang Tidak Pernah Diharapkan (Atau Datang)
+
+Saat Khafrek merenungkan reruntuhan gudang, banjir ungu mulai surut secepat ia datang. Warna air perlahan kembali normal, meskipun aroma teh melati samar-samar masih tertinggal di udara selama beberapa hari. Patung Firaun bertopi terakhir terlihat mengambang menuju laut lepas, topi pestanya sedikit miring.
+
+Tidak pernah ada penjelasan resmi tentang apa yang menyebabkan air Nil berubah ungu dan beraroma teh. Formulir Khafrek hilang dalam sistem birokrasi, mungkin digunakan sebagai alas cangkir teh oleh pejabat tingkat tinggi. Ramalan Meritamen dianggap sebagai salah satu dari banyak keanehannya, meskipun ia bersikeras bahwa 'sesuatu yang tidak terduga' memang terjadi (yaitu, tidak ada yang benar-benar tahu apa yang terjadi).
+
+Namun, dari sudut pandang Ahmoses, jawabannya cukup jelas. Beberapa hari setelah banjir surut, ia mendengar desas-desus dari seorang pedagang rempah-rempah yang baru kembali dari perjalanan jauh ke hulu Nil. Rupanya, seorang alkemis eksentrik yang bekerja untuk seorang bangsawan kaya raya sedang mencoba menciptakan ramuan awet muda menggunakan bunga teratai biru langka dan daun teh dari negeri timur yang jauh. Eksperimennya melibatkan pemanasan dalam skala besar di dekat sungai dan, seperti yang sering terjadi pada alkemis eksentrik, terjadi ledakan spektakuler yang tidak hanya mewarnai sungai menjadi ungu tetapi juga melepaskan aroma teh yang kuat ke udara. Bangsawan itu dengan cepat menutupi insiden tersebut, menyebarkan cerita tentang 'fenomena alam' dan mungkin secara diam-diam melemparkan beberapa properti pesta (seperti patung Firaun bertopi) ke sungai untuk menambah kebingungan.
+
+Ahmoses tidak pernah membagikan informasi ini kepada siapa pun. Mengapa merusak misteri yang begitu menguntungkan? Ia menyimpan kebenaran itu untuk dirinya sendiri, sebuah rahasia kecil yang membuatnya tersenyum setiap kali melihat botol Eliksir Keberuntungan Lavender terakhir di raknya.
+
+## Hari Esok yang Sedikit Lebih Ungu
+
+Kehidupan di tepi Nil kembali normal, atau setidaknya senormal mungkin di tempat di mana sungai bisa tiba-tiba berubah warna dan beraroma seperti minuman sore. Khafrek akhirnya berhasil memanggang roti pipihnya; serbuk sari teratai birunya agak lembap karena insiden banjir, memberikan roti itu sedikit semburat ungu dan aroma teh yang samar, yang secara mengejutkan cukup lezat. Ia memutuskan untuk merahasiakan 'penyesuaian' resep ini.
+
+Meritamen mendeklarasikan bahwa banjir ungu adalah ujian ilahi yang berhasil dilewati kota itu (berkat bimbingan spiritualnya, tentu saja). Ia menambahkan beberapa bebek karet ke koleksi sendalnya, mengklaim bahwa benda itu kini memiliki 'signifikansi historis'. Kodok-kodoknya akhirnya tenang, meskipun beberapa masih tampak sedikit trauma.
+
+Ahmoses terus menjalankan bisnis perahunya, meskipun sekarang ia selalu menyimpan beberapa botol pewarna ungu dan ekstrak teh melati di bawah dek – hanya untuk berjaga-jaga jika 'fenomena alam' serupa terjadi lagi dan ia perlu menciptakan kembali suvenir populer.
+
+Kota itu tidak pernah sama persis. Warna ungu menjadi sedikit trendi untuk sementara waktu. Orang-orang kadang-kadang mengendus udara, bertanya-tanya apakah mereka mencium aroma teh melati. Dan di suatu tempat di hulu sungai, seorang alkemis mungkin sedang merencanakan eksperimen berikutnya, mungkin melibatkan lemon dan air soda. Tapi itu cerita untuk hari lain. Yang penting, air Nil kembali berwarna cokelat lumpur yang meyakinkan, dan formulir-formulir terus menumpuk di kantor administrasi, menunggu untuk diisi, hilang, atau digunakan sebagai alas cangkir.
+
+---
+**Illustration:** "A comical ancient Egyptian scene: the Nile River is a bright, bubbly lavender purple. Floating awkwardly are yellow rubber ducks and a small stone Pharaoh statue wearing a colorful party hat. On the riverbank, a bewildered Egyptian man (Khafrek) in simple robes is trying to fill out a ridiculously long papyrus scroll (Form FRSTU 7B-Revision 3-Attachment Kappa) using a reed pen, looking confused. Nearby, another Egyptian man (Ahmoses) in a patched-up leaky wooden boat is cheerfully trying to scoop up a rubber duck with a net, seemingly offering 'Mysterious Purple Flood Tours'. In the background, a small temple with frog motifs (Meritamen's temple) has panicked frogs leaping out of a pond now tinged purple. The overall style is absurd, slightly cartoonish, capturing the bureaucratic silliness amidst the bizarre flood."

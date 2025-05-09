@@ -1,0 +1,90 @@
+# Denting Aneh di Ladang Jagung Manis
+
+Harmony Gulch bukanlah tempat yang akan Anda temukan di peta wisata biasa. Atau peta geologi. Atau bahkan, terus terang saja, di sebagian besar peta yang dibuat setelah Perang Saudara Amerika, yang mana, menurut Walikota Buford T. Fluffernutter, adalah konflik yang dipicu oleh sengketa resep pai apel terbaik antara Utara dan Selatan. Saya sendiri, sebagai narator yang berdedikasi pada kebenaran absolut (atau setidaknya versi kebenaran yang paling menghibur), cenderung meragukan klaim Walikota, terutama karena beliau pernah mencoba meyakinkan Dewan Kota bahwa bulan sebenarnya terbuat dari keju cheddar yang sudah agak basi. Namun, Harmony Gulch memang ada, terselip di antara ladang jagung yang luasnya bisa membuat GPS paling canggih pun merasa minder dan mempertanyakan tujuan hidupnya.
+
+Kota ini hidup dan bernapas untuk dua hal: Kontes Makan Pai Apel Tahunan yang legendaris (di mana rekor saat ini dipegang oleh seekor sapi bernama Mildred, sebuah fakta yang selalu coba dihapus Walikota dari catatan resmi) dan "Kontes Piano Tingkat Negara Bagian Paling Bergengsi (dan Satu-Satunya) di Harmony Gulch". Tahun ini, kontes piano tersebut terasa lebih mendesak dari biasanya. Mengapa? Tentu saja karena ancaman Belalang Mutan Albino Musikal yang mengerikan.
+
+Setidaknya, begitulah yang saya, narator Anda yang rendah hati dan sangat terinformasi, pahami. Belalang-belalang ini, konon katanya, tidak hanya melahap tanaman jagung dengan kecepatan yang membuat mesin pemanen terlihat seperti kura-kura mabuk, tetapi mereka melakukannya sambil bersenandung sumbang lagu-lagu mars patriotik era Perang Revolusi. Ini, tentu saja, sangat mengganggu patriotisme warga Harmony Gulch, meskipun sebagian besar dari mereka tidak bisa membedakan antara "Yankee Doodle" dan suara mesin cuci yang rusak.
+
+Di tengah potensi bencana agrikultural dan musikal ini, berdirilah pahlawan kita yang tidak mungkin: Jebediah "Jeb" Piffle. Jeb adalah seorang pemuda kurus dengan rambut yang sepertinya selalu kalah dalam perdebatan dengan sisir. Cita-citanya setinggi langit Kansas: menjadi pianis konser terkenal. Masalahnya, satu-satunya instrumen yang dimilikinya adalah warisan dari buyutnya yang eksentrik (yang dikabarkan pernah mencoba mengajari kalkun bermain catur), sebuah piano tegak tua yang reyot bernama "Cornelius".
+
+Cornelius bukanlah piano biasa. Tuts-tutsnya berwarna gading kekuningan seperti gigi seorang perokok berat, dan beberapa di antaranya akan mengeluarkan suara 'plonk' yang menyedihkan, sementara yang lain, tanpa alasan jelas, akan menghasilkan dengungan rendah yang mirip suara lemari es yang sedang merenungkan makna pendinginan. Yang paling aneh, saat dimainkan dengan semangat tertentu (terutama di kunci C minor), Cornelius sering kali mengeluarkan aroma samar popcorn mentega yang baru dibuat. Ini adalah fenomena yang oleh para ilmuwan lokal (yaitu Pak Henderson, pemilik toko perangkat keras yang juga menjual topi dari aluminium foil) dianggap sebagai "anomali olfaktori musikal".
+
+## Harapan di Ujung Jari dan Pupuk Super
+
+Hadiah utama kontes piano tahun ini bukanlah piala emas berkilauan atau beasiswa ke sekolah musik prestisius. Tidak, Harmony Gulch memiliki prioritas yang lebih... membumi. Pemenangnya akan menerima pasokan pupuk jagung super "Grow-Like-Heck 3000" selama setahun penuh. Brosur pupuk ini, yang selalu tergeletak di atas Cornelius seolah-olah bagian dari desain aslinya, menampilkan gambar jagung berukuran raksasa yang tampak siap menaklukkan dunia kecil, dengan daftar bahan aktif yang mencurigakan seperti "Ekstrak Ambisi Cair", "Debu Bulan Sintetis (Kelas Pertanian)", dan "Sedikit Keajaiban (Paten Tertunda)".
+
+Bagi Jeb, pupuk ini bukan sekadar nutrisi tanaman. Ini adalah harapan. Setidaknya, itulah yang terus saya katakan pada diri sendiri saat mencoba merangkai narasi ini. Peternakan jagung keluarga Piffle, yang telah menghidupi mereka selama generasi (atau setidaknya sejak Kakek Piffle memenangkannya dalam taruhan armadillo tahun '78), kini terancam oleh belalang-belalang musikal sialan itu. Pupuk super, menurut logika Jeb yang agak melompat-lompat, akan membuat jagung mereka tumbuh begitu cepat dan kuat sehingga para belalang akan kehilangan nafsu makan, atau mungkin terintimidasi oleh ukuran tongkolnya yang mengancam. Logika ini, harus saya akui, terdengar sedikit tipis, seperti penjelasan mengapa kaus kaki selalu hilang satu di mesin cuci.
+
+Jeb berlatih siang dan malam di atas Cornelius. Ruang tamu keluarga Piffle dipenuhi dengan campuran dentingan piano yang tidak harmonis, suara 'plonk' yang menyayat hati, dan tentu saja, aroma popcorn mentega yang semakin kuat. Kadang-kadang, saat Jeb memainkan akord tertentu, jagung di ladang tetangga tampak bergoyang sedikit lebih antusias dari biasanya, seolah-olah mereka sedang bertepuk tangan dengan daun mereka. Saya pribadi berpikir ini mungkin hanya angin, tapi siapa saya untuk merusak ilusi artistik seorang pemuda?
+
+Pesaing utama Jeb adalah Agnes Periwinkle. Agnes adalah seorang wanita paruh baya dengan postur serigid penggaris besi dan tatapan mata yang bisa membekukan secangkir kopi panas dari jarak sepuluh langkah. Dia memainkan piano dengan presisi teknis yang mengerikan, setiap nada jatuh tepat di tempatnya, tanpa jiwa, tanpa emosi, seolah-olah dia sedang mengisi formulir pajak dengan jari-jarinya. Agnes memandang rendah Cornelius dan Jeb dengan penghinaan yang nyaris tak terselubung. Dia juga selalu membawa sekaleng semprotan anti-serangga beraroma pai apel, yang sesekali dia semprotkan ke udara dengan tatapan penuh arti ke arah Jeb, seolah menuduh Cornelius sebagai sarang hama.
+
+"Piano Anda itu," kata Agnes suatu sore, saat mereka berpapasan di depan Balai Kota (sebuah bangunan yang tampak seperti hasil perkawinan yang tidak bahagia antara gudang dan kapel pernikahan Las Vegas), "Kedengarannya seperti kucing yang terjepit pintu mobil."
+
+Jeb, yang sedang membawa setumpuk partitur musik (sebagian besar adalah aransemen ulang lagu tema serial TV detektif lama), hanya tersenyum canggung. "Oh, itu hanya... karakternya, Bu Periwinkle. Cornelius punya banyak... kepribadian."
+
+"Kepribadian yang butuh pengusir hama," desis Agnes, sebelum berderap pergi dengan langkah kakinya yang berirama seperti metronom yang rusak.
+
+Saya, sebagai narator, merasa perlu menambahkan bahwa Agnes mungkin hanya iri. Pianonya sendiri, sebuah grand piano hitam mengkilap yang tampak terlalu mahal untuk Harmony Gulch, terdengar sangat sempurna hingga membosankan. Tidak ada aroma popcorn misterius, tidak ada 'plonk' yang menawan. Hanya kesempurnaan steril.
+
+## Walikota, Sepatu Mengkilap, dan Teori Konspirasi Jagung
+
+Sementara itu, Walikota Buford T. Fluffernutter sibuk mempersiapkan kontes dengan caranya sendiri. Ini sebagian besar melibatkan penggosokan sepatunya hingga tingkat kilau yang membutakan dan menyusun pidato pembukaan yang semakin hari semakin tidak koheren.
+
+"Warga Harmony Gulch yang terhormat!" serunya dalam rapat persiapan terakhir, berdiri di atas peti sabun bekas (karena podium resmi sedang dipinjam oleh klub merajut untuk pameran kaos kaki raksasa mereka). "Tahun ini, kontes piano kita memiliki makna yang lebih dalam! Ini bukan hanya tentang musik! Ini bukan hanya tentang pai apel!" (Seseorang di belakang berbisik, "Ini memang bukan tentang pai apel, Pak Walikota," tapi diabaikan). "Ini tentang... serat! Ya, serat! Seperti dalam jagung! Jagung membuat kita kuat! Jagung adalah tulang punggung bangsa! Dan piano... piano adalah... saus barbekyu jiwa!"
+
+Terjadi keheningan yang canggung. Sheriff Brody, yang duduk di sudut sambil dengan sedih mempelajari sepasang kaus kakinya yang tidak cocok, mendongak sejenak, tampak bingung, lalu kembali ke perenungan tekstilnya. Saya harus mengatakan, kemampuan Walikota untuk menghubungkan hal-hal yang sama sekali tidak berhubungan sungguh mengagumkan, dalam artian yang agak mengkhawatirkan.
+
+Teori Walikota yang paling aneh, yang dia bagikan hanya kepada orang-orang kepercayaannya (yang berarti siapa saja yang tidak sengaja berdiri cukup dekat selama lebih dari tiga puluh detik), adalah bahwa nada-nada tertentu yang dimainkan di piano dapat secara langsung mempengaruhi pola pertumbuhan jagung. "Kunci C mayor," bisiknya pada Jeb suatu hari, matanya bersinar dengan semangat konspirasi, "Mendorong pertumbuhan batang yang kuat! Sementara G minor... ah, itu untuk kemanisan biji! Tapi hati-hati dengan F kres diminished ketujuh! Itu bisa menyebabkan mutasi daun yang tidak diinginkan!"
+
+Jeb hanya mengangguk sopan, meskipun saya cukup yakin dia lebih khawatir tentang bagaimana memainkan Chopin Etude Op. 10 No. 4 tanpa membuat Cornelius mengeluarkan suara seperti bebek tersedak. Saya, tentu saja, mencatat teori Walikota ini dengan saksama. Bukan karena saya percaya, tetapi karena kedengarannya seperti jenis omong kosong menarik yang membuat sebuah cerita menjadi... yah, lebih omong kosong, tapi dengan cara yang menghibur.
+
+Di sela-sela latihan Jeb dan persiapan Walikota, ada subplot kecil yang berkembang, meskipun saya ragu ada orang lain selain saya yang menyadarinya. Sheriff Brody menjadi semakin obsesif dengan misteri kaus kaki kirinya yang hilang. Dia mulai menginterogasi warga secara acak.
+
+"Nyonya Periwinkle," katanya pada Agnes suatu pagi, "Apakah Anda melihat kaus kaki bergaris biru dan hijau, sedikit berlubang di bagian jempol, di sekitar piano Anda kemarin?"
+
+Agnes menatapnya seolah dia baru saja bertanya apakah dia melihat unicorn menari polka di atapnya. "Sheriff, saya sedang berkonsentrasi pada kemenangan. Saya tidak punya waktu untuk urusan kaus kaki Anda yang menyedihkan."
+
+Sheriff Brody menghela napas panjang dan sedih, lalu berjalan gontai, meninggalkan Agnes yang menyemprotkan semprotan pai apelnya ke udara dengan kesal. Misteri kaus kaki yang hilang ini, saya curiga, mungkin lebih penting daripada yang terlihat. Atau mungkin juga tidak. Sulit untuk mengatakannya di Harmony Gulch. Segalanya tampak penting dan tidak penting pada saat yang bersamaan.
+
+## Malam Kontes dan Dentingan yang Tak Terduga
+
+Malam kontes akhirnya tiba. Balai Kota dipenuhi oleh warga Harmony Gulch, semuanya mengenakan pakaian terbaik mereka (yang sebagian besar melibatkan denim dan setidaknya satu item dengan motif jagung). Udara dipenuhi antisipasi, bau samar pupuk kandang dari ladang terdekat, dan tentu saja, aroma pai apel dari stan konsesi di belakang. Cornelius, yang telah susah payah didorong ke atas panggung oleh Jeb dan beberapa sukarelawan yang tampak menyesal, berdiri di bawah sorotan lampu, tampak gugup dan sedikit berbau popcorn.
+
+Walikota Fluffernutter memberikan pidato pembukaannya, yang merupakan campuran membingungkan antara sejarah piano, manfaat serat, teori konspirasi tentang belalang yang bekerja sama dengan tupai, dan pujian berlebihan untuk kilau sepatunya sendiri. Saat pidato itu akhirnya berakhir (setelah apa yang terasa seperti tiga zaman geologis), penonton bertepuk tangan sopan, lebih karena lega daripada antusiasme.
+
+Beberapa kontestan pertama tampil. Ada seorang anak laki-laki yang memainkan "Twinkle Twinkle Little Star" dengan satu jari. Ada seorang wanita tua yang tertidur di tengah-tengah sonata Mozart. Lalu tibalah giliran Agnes Periwinkle. Dia berjalan ke pianonya dengan keanggunan sebuah tank, duduk tegak, dan meluncurkan serangan sonik yang presisi dan tanpa cela. Nadanya sempurna, temponya tepat, dinamikanya terkontrol. Itu adalah penampilan yang secara teknis brilian dan secara emosional sekosong kaleng bekas. Penonton terkesan, tapi tidak tergerak. Mereka bertepuk tangan dengan sopan, seperti yang diharapkan.
+
+Kemudian, giliran Jeb. Dia berjalan ke arah Cornelius, tampak lebih pucat dari biasanya. Dia duduk, menarik napas dalam-dalam, dan meletakkan jari-jarinya di atas tuts yang menguning. Keheningan menyelimuti ruangan, hanya dipecah oleh suara mendengkur lembut dari barisan belakang (kemungkinan besar Sheriff Brody yang menyerah pada misteri kaus kakinya untuk sementara waktu).
+
+Jeb mulai memainkan sebuah karya yang kompleks dan penuh gairah – sebuah rapsodi Hongaria oleh Liszt, jika ingatan saya yang kadang-kadang seperti saringan teh ini benar. Awalnya, Cornelius terdengar seperti biasanya: sedikit sumbang, beberapa nada 'plonk', dengungan lemari es sesekali. Tapi kemudian, sesuatu yang aneh terjadi. Saat Jeb mencapai bagian yang paling cepat dan paling intens, piano itu mulai... bersinar. Bukan bersinar terang seperti lampu disko, tapi lebih seperti cahaya lembut dan hangat yang berdenyut dari dalam kayu gelapnya.
+
+Dan suaranya berubah. Nada 'plonk' menjadi dentingan kristal yang jernih. Dengungan lemari es berubah menjadi resonansi bass yang dalam dan kaya. Dan aroma popcorn mentega menjadi begitu kuat hingga beberapa penonton di barisan depan mulai mencari-cari penjual makanan ringan.
+
+Musik Jeb menjadi lebih kuat, lebih percaya diri. Dia tidak lagi hanya memainkan nada; dia sepertinya sedang berkomunikasi dengan Cornelius, dan piano itu merespons dengan cara yang tidak pernah terjadi sebelumnya. Nada-nada mengalir deras, kompleks, dan anehnya... familiar? Ada melodi tersembunyi di dalamnya, sesuatu yang mengingatkan pada... tunggu dulu... lagu tema serial TV detektif lama? Ya, diselingi dengan motif dari rapsodi Liszt, ada penggalan melodi dari "Detektif Banjo", sebuah acara yang populer sebentar di tahun 70-an tentang seorang detektif swasta yang memecahkan kejahatan sambil bermain banjo. Ini benar-benar aneh.
+
+Penonton terpesona. Agnes Periwinkle menatap dengan mulut ternganga, semprotan pai apelnya terlepas dari genggamannya. Walikota Fluffernutter berhenti mengagumi sepatunya dan menatap piano dengan ekspresi campuran antara kebingungan dan pencerahan palsu.
+
+Saat Jeb memainkan akord terakhir yang megah, cahaya dari Cornelius mencapai puncaknya, menyinari seluruh panggung. Dan kemudian, alih-alih tepuk tangan meriah yang diharapkan, terjadi sesuatu yang jauh lebih tidak terduga.
+
+## Klimaks Jagung dan Kaus Kaki yang Kembali
+
+Dari langit-langit Balai Kota, bukan hujan confetti atau balon yang turun, melainkan jagung. Bukan jagung biasa, tapi biji jagung popcorn yang belum meletus, menghujani panggung dan penonton dalam badai keemasan yang aneh. Serentak dengan itu, terdengar suara 'POP!' kolektif yang keras dari luar.
+
+Semua orang berlari ke jendela. Di bawah sinar bulan purnama, ladang jagung di sekitar Harmony Gulch tampak... berbeda. Setiap tongkol jagung telah meletus menjadi popcorn raksasa, mengubah lanskap menjadi lautan putih bermentega yang surealis. Belalang-belalang mutan albino musikal, yang sebelumnya berpesta pora, kini terlihat kebingungan, mencoba memakan popcorn yang ukurannya lebih besar dari mereka, dan beberapa bahkan terlihat mencoba menyanyikan mars dengan mulut penuh.
+
+Di tengah kekacauan itu, Sheriff Brody tiba-tiba berteriak, "Astaga! Kaus kakiku!" Dia menunjuk ke arah Cornelius. Di bawah pedal piano, tergeletak sebuah kaus kaki bergaris biru dan hijau, sedikit berlubang di bagian jempol. Entah bagaimana, dentingan terakhir piano itu telah 'memanggil' kembali kaus kakinya yang hilang. Ini adalah misteri yang mungkin tidak akan pernah terpecahkan, dan terus terang, saya tidak yakin saya ingin tahu jawabannya.
+
+Jeb menatap pianonya, lalu ke hujan popcorn di dalam ruangan, lalu ke ladang popcorn di luar. Dia tidak memenangkan kontes. Faktanya, para juri (termasuk Walikota, yang sekarang mencoba menangkap popcorn dengan mulutnya) tampak terlalu bingung untuk memberikan penilaian. Agnes Periwinkle pingsan di kursinya, dikelilingi oleh aroma pai apel dan popcorn.
+
+Jadi, apa yang sebenarnya terjadi? Apakah Cornelius adalah alat pemanggil hujan jagung (atau lebih tepatnya, popcorn)? Apakah musik Jeb, yang diselingi lagu tema detektif, secara tidak sengaja mengaktifkan kekuatan aneh pupuk "Grow-Like-Heck 3000" yang brosurnya selalu ada di atas piano? Apakah ini semua ada hubungannya dengan belalang musikal, atau apakah mereka hanya kebetulan yang tidak menguntungkan?
+
+Saya, sebagai narator Anda, harus mengakui, saya tidak sepenuhnya yakin. Cerita ini tampaknya memiliki lebih banyak ujung longgar daripada sweater yang dirajut oleh kucing yang gelisah. Jeb tidak mendapatkan pupuknya, tapi masalah belalangnya tampaknya telah teratasi dengan cara yang paling tidak terduga (dan bermentega). Sheriff Brody mendapatkan kembali kaus kakinya. Harmony Gulch sekarang memiliki atraksi wisata baru yang aneh: Ladang Popcorn Raksasa.
+
+Mungkin Cornelius bukanlah piano biasa. Mungkin itu adalah artefak kuno, atau teknologi alien yang menyamar, atau hanya piano yang sangat, sangat eksentrik yang bereaksi aneh terhadap pupuk jagung super dan lagu tema TV lama. Brosur pupuk itu, yang sekarang terkubur di bawah timbunan popcorn di atas panggung, mungkin memegang kunci sebenarnya, tetapi kemungkinan besar tidak ada yang akan repot-repot mencarinya.
+
+Yang jelas, malam itu di Harmony Gulch, dentingan aneh dari sebuah piano tua telah mengubah segalanya, atau mungkin tidak sama sekali. Sulit untuk mengatakannya. Satu hal yang pasti: lain kali Jebediah Piffle duduk untuk bermain piano, semua orang mungkin akan menyiapkan mangkuk besar. Dan mungkin payung.
+
+---
+**Illustration:** "An old, slightly battered upright piano named Cornelius glowing softly on a stage inside a rustic town hall. Golden, unpopped popcorn kernels are raining down from the ceiling onto the piano and a bewildered young man (Jeb Piffle) sitting at it. Outside the window, visible under a full moon, vast fields of corn have exploded into giant popcorn puffs, looking like a surreal white landscape. A few confused-looking, large, white grasshoppers are perched on the giant popcorn. In the foreground, a portly Mayor in a suit is trying to catch the falling popcorn in his mouth, while a weary Sheriff triumphantly holds up a single striped sock he found under the piano pedal. The overall atmosphere is chaotic, absurd, and slightly buttery."

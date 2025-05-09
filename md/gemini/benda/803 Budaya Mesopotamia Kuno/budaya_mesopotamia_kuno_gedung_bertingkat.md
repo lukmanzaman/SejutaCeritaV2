@@ -1,0 +1,66 @@
+# Menara Tanah Liat Di Hari Selasa Kliwon
+
+## Sebuah Introduksi yang Tidak Perlu Namun Tetap Ditulis
+
+Di jantung kota metropolitan yang hiruk pikuk, terjepit di antara kedai kopi artisan yang menjual minuman seharga ginjal dan toko reparasi ponsel yang entah bagaimana selalu buka 24 jam, berdiri sebuah anomali arsitektur yang membingungkan: Menara Eufrat. Gedung pencakar langit setinggi empat puluh tujuh lantai ini bukan sekadar bangunan biasa. Fasadnya dilapisi ubin biru berkilauan yang meniru Gerbang Ishtar, lobi utamanya dihiasi relief para dewa bersayap yang sedang rapat anggaran, dan liftnya, oh, liftnya memainkan versi instrumental musik pop Sumeria yang anehnya menenangkan sekaligus membuat ingin segera sampai tujuan.
+
+Menara ini adalah gagasan ambisius dari Ur-Ban Development Corp., sebuah perusahaan yang motonya, "Membangun Masa Depan, Menggali Masa Lalu, Menagih Keduanya," cukup merangkum etos kerja mereka. CEO-nya, seorang pria bernama Ziusudra Mablethorpe III (nama belakangnya didapat dari pernikahan singkat yang menghasilkan lebih banyak kerumitan pajak daripada kebahagiaan), percaya bahwa kunci kesuksesan real estat adalah perpaduan unik antara efisiensi modern dan estetika kuno yang membingungkan. Hasilnya adalah sebuah bangunan yang liftnya membutuhkan kata sandi dalam aksara paku untuk mencapai lantai eksekutif dan sistem AC-nya sesekali mengeluarkan aroma samar bitumen dan harapan yang pupus.
+
+## Pertemuan Darurat Mengenai Ketiadaan Sendok Teh
+
+Di lantai 34, di ruang rapat yang dindingnya dihiasi replika Kode Hammurabi yang secara halus menyiratkan hukuman berat bagi mereka yang mengambil stapler tanpa izin, sebuah pertemuan darurat sedang berlangsung. Isu yang dibahas bukanlah jatuhnya pasar properti, bukan pula ancaman meteorit yang diprediksi oleh aplikasi cuaca yang meragukan, melainkan ketiadaan sendok teh yang kronis di dapur pantry departemen Akuntansi & Ramalan Keuangan.
+
+"Ini sudah keterlaluan!" seru Ninurta Bumble, kepala departemen yang rambutnya ditata menyerupai helm prajurit Asiria. "Bagaimana kita diharapkan menghitung proyeksi keuntungan kuartal depan jika kita tidak bisa mengaduk gula ke dalam teh pagi kita? Moral karyawan jatuh lebih cepat dari harga saham perusahaan tembikar yang mencoba menjual guci sebagai solusi penyimpanan data!"
+
+Di seberangnya, duduklah Shulgi Flink, Manajer Fasilitas yang tampak lelah. Matanya memiliki lingkaran hitam yang menandakan kurang tidur atau terlalu banyak membaca keluhan tentang mesin fotokopi yang hanya mau mencetak resep sup miju-miju Babilonia. "Ninurta, kami sudah memesan lebih banyak sendok teh. Dua lusin. Mereka seharusnya tiba kemarin, tapi kurirnya, menurut sistem pelacakan yang ditulis di atas loh tanah liat digital, 'terhambat oleh gerombolan kambing liar yang menuntut upeti di persimpangan Jalan Marduk dan Gang Enkidu'."
+
+"Alasan!" bentak Ninurta. "Selalu ada alasan! Minggu lalu dispenser air hanya mengeluarkan air garam karena 'kesalahan kalibrasi ritualistic'. Bulan sebelumnya, sistem alarm kebakaran berbunyi setiap kali seseorang menyebut kata 'ziggurat' terlalu keras!"
+
+"Itu fitur keamanan, Ninurta," sahut Shulgi sabar. "Untuk mencegah diskusi arsitektur yang tidak sah. Ada memo tentang itu."
+
+"Memo itu ditulis dalam bahasa Akkadia dialek Nippur Pertengahan!" protes Ninurta. "Dan dilampirkan pada seekor merpati pos yang tampaknya memutuskan untuk berkarir di bidang balap!"
+
+Di sudut ruangan, seorang pegawai magang bernama Ereshkigal "Kiki" Potts, yang tugas utamanya adalah memastikan tanaman pakis di lobi disiram dengan air yang telah diberkati oleh pendeta paruh waktu, mencatat jalannya rapat di atas tablet digital yang ironisnya berbentuk seperti loh tanah liat. Dia diam-diam bertanya-tanya apakah masalah sendok teh ini ada hubungannya dengan koleksi sendok teh perak berkilauan yang baru-baru ini muncul di mejanya, hadiah dari pengagum misterius yang hanya meninggalkan catatan bertuliskan "Untuk pengadukan yang lebih efisien" dalam tulisan paku yang agak miring. Detail kecil ini, tentu saja, tidak terpikir olehnya untuk disebutkan. Itu hanya sendok, bukan?
+
+## Misteri Lantai Tiga Belas (Yang Secara Resmi Tidak Ada)
+
+Seperti banyak gedung modern yang dibangun oleh orang-orang yang sedikit percaya takhayul tentang angka, Menara Eufrat tidak memiliki lantai tiga belas. Secara resmi. Tombol di lift melompat langsung dari 12 ke 14. Namun, desas-desus beredar di antara para pekerja bahwa ada sesuatu *di antara* lantai 12 dan 14. Sesuatu yang tidak tercantum dalam denah bangunan asli, sesuatu yang hanya bisa diakses melalui pintu darurat yang terkunci di tangga servis belakang, di sebelah tempat penyimpanan persediaan sabun cuci tangan beraroma cedar Libanon.
+
+Lugal Guff, seorang programmer dari departemen IT (Inovasi & Terjemahan paku) yang memiliki kecenderungan untuk menyelidiki hal-hal yang bukan urusannya, menjadi terobsesi dengan lantai misterius ini. Dia yakin lantai itu adalah tempat server rahasia perusahaan berada, atau mungkin tempat Ziusudra Mablethorpe III menyimpan koleksi pribadinya berupa topi berbentuk ziggurat.
+
+Suatu malam, setelah berhasil mengalihkan perhatian penjaga keamanan dengan memutar rekaman suara domba mengembik melalui sistem interkom, Lugal menyelinap ke tangga servis. Pintu berlabel "Akses Pemeliharaan - Zona Terlarang Kecuali Anda Adalah Dewa Angin atau Memiliki Izin Tertulis (Rangkap Tiga, Dimeteraikan dengan Lilin Lebah Asli)" tampak mengundang. Menggunakan kombinasi keterampilan meretas yang dipelajarinya dari forum online bawah tanah dan jepit rambut yang dipinjam (tanpa izin) dari meja Kiki, Lugal berhasil membuka kunci.
+
+Di baliknya bukanlah ruang server atau koleksi topi. Itu adalah sebuah koridor sempit yang remang-remang, dindingnya dilapisi relief aneh yang menggambarkan makhluk-makhluk separuh manusia, separuh mesin fotokopi yang tampaknya sedang terlibat dalam tarian ritualistik yang rumit. Udara terasa pengap, berbau ozon dan sesuatu yang samar-samar seperti kertas papirus tua.
+
+Di ujung koridor ada satu pintu lagi, tanpa pegangan, hanya sebuah lekukan kecil di tengahnya. Lugal menekannya. Pintu itu mendesis terbuka, memperlihatkan sebuah ruangan kecil. Di tengah ruangan, di atas tumpuan batu obsidian, tergeletak sebuah benda: sendok teh perak. Bukan sembarang sendok teh, tapi sendok teh yang tampak persis seperti yang hilang dari dapur pantry lantai 34. Di sebelahnya ada catatan kecil, ditulis rapi dalam aksara Latin: "Mohon kembalikan setelah digunakan. Hormat kami, Manajemen Antar-Lantai."
+
+Lugal berdiri terpaku. Jadi, lantai tiga belas yang hilang itu... hanyalah tempat penyimpanan sendok teh cadangan? Dia mulai tertawa, tawa yang bergema aneh di koridor sempit itu. Absurditas situasi ini sungguh luar biasa. Saat dia berbalik untuk pergi, dia tidak sengaja menyenggol tumpuan obsidian itu. Sendok teh itu bergetar, lalu jatuh ke lantai dengan dentingan pelan.
+
+Tiba-tiba, lampu di koridor berkedip-kedip liar. Relief di dinding tampak bergerak. Suara mendesis terdengar dari balik pintu yang baru saja dia buka. Lugal merasa firasat buruk. Dia teringat pada bagian kecil dari Kode Hammurabi yang sering diabaikan, yang tergantung di dekat dispenser air lantai 12: "Barangsiapa menjatuhkan perkakas makan dewa antar-lantai, nasibnya akan disegel oleh Birokrasi Tak Terhindarkan." Dia tidak pernah menganggapnya serius. Sampai sekarang.
+
+## Perspektif yang Berbeda dan Kebenaran yang Fleksibel
+
+Keesokan paginya, Menara Eufrat gempar. Bukan karena sendok teh yang masih hilang (Lugal terlalu panik untuk mengembalikannya), tetapi karena semua mesin kopi di gedung itu tiba-tiba hanya menyeduh minuman pahit berwarna lumpur yang rasanya seperti penyesalan cair.
+
+Ninurta Bumble yakin ini adalah sabotase dari departemen Pemasaran & Mantera Pelaris, yang iri dengan anggaran Akuntansi. "Mereka selalu menginginkan mesin pembuat kopi canggih kita!" tuduhnya dalam rapat darurat kedua (yang kali ini membahas krisis kafein).
+
+Shulgi Flink, tampak lebih lelah dari kemarin, menyalahkan fluktuasi daya listrik akibat badai geomagnetik yang disebabkan oleh dewa matahari Shamash yang sedang kesal. Dia menunjukkan grafik rumit pada tabletnya yang menunjukkan korelasi antara aktivitas bintik matahari dan kualitas kopi di gedung perkantoran Mesopotamia modern. Tak seorang pun yang mengerti, tetapi grafiknya terlihat meyakinkan.
+
+Sementara itu, Kiki Potts, si pegawai magang, memiliki teorinya sendiri. Dia ingat melihat Lugal Guff menyelinap keluar dari tangga darurat tadi malam, tampak pucat dan menggumamkan sesuatu tentang "sendok teh terkutuk" dan "birokrasi antar-lantai." Dia juga memperhatikan bahwa jepit rambutnya hilang. Namun, ketika ditanya oleh Shulgi apakah dia melihat sesuatu yang aneh, Kiki hanya menggeleng. Dia tidak ingin menyusahkan Lugal, yang kadang-kadang memberinya sisa kue dari pesta ulang tahun departemen IT. Lagipula, mungkin saja Lugal hanya mencari toilet yang lebih bersih. Atau mungkin dia adalah pengagum misterius yang memberinya sendok-sendok itu? Pikiran itu membuatnya tersipu sedikit.
+
+Versi kejadian Lugal Guff, jika ada yang bertanya, akan sangat berbeda. Dalam benaknya, dia adalah pahlawan yang mengungkap konspirasi besar, nyaris lolos dari murka entitas antar-lantai yang marah karena gangguan kecil terhadap perkakas suci mereka. Mesin kopi yang rusak? Itu jelas pembalasan ilahi, tanda bahwa dia telah mengusik kekuatan yang tidak seharusnya diketahui manusia fana (atau setidaknya, programmer tingkat menengah). Dia menghabiskan paginya menulis skrip Python untuk mencoba menenangkan sistem HVAC gedung, berharap itu akan menenangkan para dewa pipa dan saluran udara.
+
+Kebenaran, seperti biasa, jauh lebih membosankan dan sekaligus lebih absurd. Jatuhnya sendok teh itu secara tidak sengaja memicu sensor getaran ultra-sensitif yang merupakan bagian dari sistem manajemen bangunan yang terlalu rumit dan dirancang oleh seorang insinyur yang sangat paranoid tentang pencurian peralatan makan. Sensor ini, yang terhubung ke jaringan utama gedung, mengirimkan sinyal darurat tingkat rendah yang secara keliru ditafsirkan oleh sistem kontrol mesin kopi sebagai perintah untuk masuk ke "mode pembersihan darurat," yang melibatkan pembilasan internal dengan air keran bersuhu ruangan, menghasilkan minuman yang mengerikan itu. Sendok teh itu sendiri tidak penting; jatuhnya yang memicu rangkaian peristiwa konyol itu. Memo tentang sensor ini tertimbun di bawah tumpukan laporan ritual pengorbanan kambing (simbolis, tentu saja) untuk persetujuan anggaran tahunan.
+
+## Resolusi yang Tidak Memuaskan Namun Tidak Terhindarkan
+
+Akhirnya, Shulgi Flink, setelah mengesampingkan teori badai geomagnetik dan dengan enggan mengabaikan grafik bintik mataharinya, memutuskan untuk melakukan hal yang paling tidak terpikirkan: membaca manual sistem manajemen gedung. Setelah berjam-jam menerjemahkan diagram alir yang ditulis dalam kombinasi bahasa C++ dan hieroglif Het yang meragukan, dia menemukan referensi samar tentang "Protokol Kalibrasi Ulang Pasca-Getaran Minor Alat Makan." Dengan beberapa klik canggung pada antarmuka sistem yang tampak seperti dirancang oleh seorang pendeta Babilonia yang mabuk anggur kurma, dia berhasil mereset mesin kopi.
+
+Aroma kopi yang layak akhirnya kembali memenuhi udara Menara Eufrat. Ninurta Bumble menghentikan rencananya untuk menyatakan perang antar-departemen. Lugal Guff menghela napas lega, yakin skrip Python-nya telah berhasil menenangkan entitas gaib (padahal skrip itu hanya menyebabkan lampu mejanya berkedip sebentar). Kiki Potts diam-diam mengembalikan jepit rambut Lugal ke tempatnya, bersama dengan catatan kecil bertuliskan "Lain kali pinjam saja :)" dalam tulisan tangannya yang rapi.
+
+Dan sendok teh? Sendok teh dari lantai tiga belas itu tetap hilang, kemungkinan besar terselip di saku jas Lugal yang panik. Sendok teh di dapur pantry lantai 34 secara misterius muncul kembali keesokan harinya, bersama dengan dua lusin sendok teh baru yang dipesan Shulgi, yang akhirnya berhasil melewati gerombolan kambing pemalak (rupanya mereka bisa disuap dengan biskuit jahe).
+
+Tidak ada yang pernah benar-benar mengetahui apa yang terjadi di lantai tiga belas, atau mengapa mesin kopi mengamuk. Cerita-cerita berbeda terus beredar, masing-masing dengan versinya sendiri tentang kutukan, sabotase, atau campur tangan ilahi. Menara Eufrat terus berdiri, sebuah monumen absurditas birokrasi, arsitektur yang membingungkan, dan fakta bahwa terkadang, masalah terbesar di dunia modern dapat ditelusuri kembali ke sebuah sendok teh yang jatuh dan manual yang ditulis dengan buruk. Dan di suatu tempat, di antara lantai 12 dan 14, sebuah tumpuan obsidian kosong menunggu kembalinya perkakas makannya, diawasi oleh relief makhluk separuh manusia, separuh mesin fotokopi.
+
+---
+**Illustration:** "A dimly lit, narrow corridor inside a modern skyscraper. The walls are covered in bizarre bas-relief carvings depicting half-human, half-photocopier creatures in ritualistic poses. In the center, a terrified office worker in modern clothes (Lugal Guff) has just accidentally knocked a single, ornate silver teaspoon off a black obsidian pedestal. Strange lights flicker overhead. The style should be surreal, slightly dark humor, reminiscent of bureaucratic absurdity meets ancient mystery."
