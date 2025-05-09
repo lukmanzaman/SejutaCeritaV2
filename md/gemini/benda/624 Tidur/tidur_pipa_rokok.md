@@ -1,0 +1,52 @@
+# Kegelisahan Nokturnal Tuan Bumblefoot
+
+Profesor Alistair Bumblefoot, seorang pria yang dedikasinya pada studi "Fenomenologi Kesia-siaan Kontemplatif" hanya dilampaui oleh dedikasinya pada secangkir teh Earl Grey yang diseduh dengan presisi nanometrik, sedang menghadapi krisis yang melampaui batas-batas akademisnya. Dia tidak bisa tidur. Ini bukan sekadar insomnia biasa yang membuat orang menghitung domba atau merenungkan keputusan hidup yang buruk; ini adalah insomnia tingkat kosmik, jenis yang membuat seseorang curiga bahwa alam semesta secara pribadi berkomplot melawannya dengan menggunakan senjata bising halus dan ketidaknyamanan eksistensial (meskipun dia menolak menggunakan kata itu).
+
+Pusat kecurigaannya, atau setidaknya salah satu pusat dari banyak kecurigaan yang berputar-putar di kepalanya seperti lalat di sekitar kue basi, adalah pipa rokok kesayangannya. Pipa itu bukan pusaka keluarga yang megah atau artefak langka dari suku pedalaman yang terlupakan. Tidak, pipa itu bernama "Winston", sebuah nama yang diberikan bukan sebagai penghormatan kepada negarawan Inggris yang terkenal itu, tetapi karena Alistair menemukannya tergolek menyedihkan di samping tempat sampah di luar supermarket lokal, tepat di sebelah bungkus keripik kentang merek "Winston's Wonder Crisps" rasa acar bawang bombay yang ambisius namun gagal.
+
+Winston terbuat dari kayu briar yang tampak biasa saja, tetapi ada sesuatu yang *tidak beres* tentangnya. Mungkin lekukannya yang sedikit terlalu asimetris, atau mangkuknya yang cenderung menghasilkan abu yang secara konsisten berbentuk seperti miniatur topi bowler. Atau mungkin, hanya mungkin, ini ada hubungannya dengan tembakau aneh yang hanya bisa dibeli Alistair dari seorang pria misterius bernama Cedric yang beroperasi dari belakang toko reparasi mesin cuci dan hanya menerima pembayaran dalam bentuk perangko langka bergambar burung dodo yang sedang bersin.
+
+## Ritual Sebelum Terlelap yang Rumitnya Menyaingi Peluncuran Roket
+
+Setiap malam, Profesor Bumblefoot melakukan ritual pra-tidur yang akan membuat seorang biarawan Shaolin paling disiplin pun merasa lelah. Dimulai dengan menyeduh teh chamomile liar (yang diklaim dipetik hanya pada malam bulan purnama kedua setelah titik balik musim semi oleh seorang pertapa tunanetra), diikuti dengan mendengarkan rekaman suara paus bungkuk yang sedang berdebat tentang filsafat Kantian (Alistair bersumpah dia bisa mendengar argumen pro dan kontra). Kemudian, barulah Winston dikeluarkan.
+
+Dia akan mengisi Winston dengan hati-hati menggunakan tembakau Cedric, yang mengeluarkan aroma samar seperti kaus kaki basah dan harapan yang pupus. Menyalakannya adalah urusan tersendiri, membutuhkan korek api khusus yang terbuat dari kayu pohon sequoia yang telah disambar petir tiga kali (setidaknya itulah yang dikatakan labelnya). Asap pertama yang mengepul adalah momen krusial. Jika asapnya membentuk cincin sempurna, malam itu mungkin ada harapan. Jika asapnya menggumpal seperti awan mendung yang kesal, itu pertanda buruk. Malam ini, asapnya membentuk sesuatu yang mirip... penari balet yang mencoba melakukan jungkir balik sambil membawa landak laut. Ini tidak ada dalam buku panduannya.
+
+"Winston, kau bajingan kecil yang penuh teka-teki," gumam Alistair pada pipa itu, seolah mengharapkan jawaban. Pipa itu, tentu saja, tetap diam, kecuali suara mendesis lembut yang bisa disalahartikan sebagai persetujuan sinis atau sekadar pembakaran tembakau yang tidak efisien.
+
+Dia merebahkan diri di tempat tidurnya, sebuah konstruksi mengerikan yang terdiri dari kasur pegas yang tampaknya memiliki dendam pribadi terhadap tulang punggungnya, ditumpuk di atas tumpukan buku-buku tebal tentang topik-topik seperti "Sejarah Singkat Kancing Baju di Eropa Abad Pertengahan" dan "Panduan Lengkap Mengidentifikasi Jamur Lumut Berdasarkan Pola Debatnya". Dia mencoba teknik pernapasan 4-7-8, tetapi pikirannya malah menghitung rasio flamingo terhadap angsa di kolam taman kota, sebuah pemikiran yang dipicu oleh tetangganya yang eksentrik.
+
+## Tetangga, Flamingo, dan Konspirasi Pendingin Udara
+
+Tetangga sebelah Alistair, Barnaby Flutterwing, adalah seorang pria yang percaya bahwa flamingo adalah utusan dari peradaban bawah tanah yang berkomunikasi melalui gerakan leher mereka yang anggun. Oleh karena itu, halaman belakang rumah Barnaby adalah rumah bagi tiga ekor flamingo plastik bernama Pinky, Perky, dan Penelope, yang secara berkala akan diajak bicara oleh Barnaby dengan nada serius tentang harga saham terbaru atau ramalan cuaca. Alistair curiga suara "kwek" samar yang kadang terdengar di malam hari bukanlah flamingo asli, melainkan Barnaby yang mencoba menyempurnakan penyamarannya.
+
+"Mungkin flamingo-flamingo itu memancarkan frekuensi subsonik yang mengganggu pola tidurku," pikir Alistair, sambil menatap langit-langit kamarnya yang retak menyerupai peta Sungai Nil jika Sungai Nil memutuskan untuk mengambil jalan pintas melalui dapur. "Atau mungkin ini konspirasi produsen pendingin udara. Mereka sengaja membuat suara dengungan yang berada tepat di ambang batas pendengaran untuk membuat kita membeli model terbaru yang 'lebih senyap', padahal sebenarnya sama saja berisiknya, hanya nadanya berbeda!"
+
+Dia bangkit dan mondar-mandir di kamarnya, Winston tergenggam erat di tangannya seperti tongkat komando seorang jenderal yang kalah perang. Dia berhenti di depan jendela, mengintip ke halaman Barnaby. Di bawah sinar bulan yang pucat, ketiga flamingo plastik itu tampak sangat mencurigakan, seolah sedang merencanakan kudeta taman atau setidaknya mencuri selang air.
+
+Tiba-tiba, Winston di tangannya terasa hangat, lebih hangat dari biasanya. Asap tipis mulai mengepul lagi dari mangkuknya, meskipun Alistair tidak sedang mengisapnya. Asap itu tidak lagi berbentuk penari balet atau topi bowler. Kali ini, bentuknya aneh, seperti... diagram sirkuit yang sangat rumit, atau mungkin peta sistem kereta bawah tanah kota yang belum pernah dia lihat sebelumnya. Pola itu berkedip-kedip sesaat sebelum menghilang, meninggalkan aroma samar ozon dan sedikit kebingungan. Ini jelas merupakan peningkatan dari aroma kaus kaki basah.
+
+## Penyelidikan Pipa dan Wahyu Bohlam
+
+"Baiklah, Winston," kata Alistair dengan tekad baru. "Mari kita lihat apa rahasiamu sebenarnya." Dia membawa pipa itu ke meja kerjanya, di bawah cahaya lampu meja yang terang benderang. Dia mengeluarkan kaca pembesar, pinset, dan berbagai alat aneh lainnya yang biasanya dia gunakan untuk membedah makna tersembunyi dalam puisi Vogon (sebuah hobi sampingan yang dia rahasiakan).
+
+Dia mulai memeriksa Winston dengan cermat. Kayunya tampak normal. Lubangnya tampak... seperti lubang pipa biasa. Tapi kemudian, dia melihat sesuatu yang sangat kecil terukir di bagian bawah mangkuk, hampir tak terlihat. Itu bukan simbol rahasia atau tulisan kuno. Itu adalah logo kecil: "Diproduksi oleh 'Solusi Praktis Glarn' - Divisi Peralatan Merokok Darurat". Di bawahnya, dengan huruf yang lebih kecil lagi, tertulis: "Peringatan: Dapat menghasilkan peta bintang minor lokal jika terlalu panas. Jangan gunakan sebagai pemanas teh saku kecuali benar-benar darurat."
+
+Alistair tertegun. Jadi, asap aneh itu hanyalah fitur keamanan yang tidak terdokumentasi? Pemanas teh saku darurat? Selama ini dia mengira pipa itu adalah portal ke dimensi lain atau setidaknya sumber insomnianya? Rasanya antiklimaks, seperti menemukan bahwa monster di bawah tempat tidur sebenarnya hanyalah sepasang sandal tua.
+
+Namun, ini tidak menjelaskan kenapa dia tidak bisa tidur. Dia meletakkan Winston kembali dengan perasaan campur aduk antara kecewa dan lega. Saat itulah dia menyadari sesuatu yang lain. Kedipan. Bukan dari pipa, bukan dari flamingo plastik. Kedipan itu berasal dari lorong, dari lampu kamar mandinya.
+
+Dia berjalan ke lorong dan memperhatikan. Lampu bohlam tua di kamar mandinya berkedip-kedip dengan ritme yang tidak teratur namun gigih. Tit-tit-tit... dah-dah... tit... Seperti... kode Morse? Dia berkonsentrasi. Dengan pengetahuan sisa-sisa dari masa pramuka yang sebagian besar dihabiskannya untuk mencoba mengikat simpul yang secara spontan bisa membuka kaleng kacang, dia mencoba menerjemahkannya.
+
+Setelah beberapa menit yang menegangkan, dia berhasil menguraikannya: ".-- .- ... .... / - .... . / -.. .. ... .... . ... / -.-- --- ..- / ... .-.. --- -...". Terjemahannya: "CUCI PIRINGNYA KAU PEMALAS".
+
+Alistair berdiri membeku. Ternyata, bohlam kamar mandinya, yang mungkin dipasang oleh penyewa sebelumnya yang merupakan penggemar radio amatir yang pasif-agresif, telah mengirimkan pesan bawah sadar yang mengganggunya setiap malam. Bukan konspirasi kosmik, bukan pipa misterius, bukan flamingo pengirim pesan. Hanya sebuah bohlam yang cerewet.
+
+## Epilog dalam Keheningan (dan Sedikit Asap Teh)
+
+Malam berikutnya, setelah mengganti bohlam kamar mandi dengan model standar yang membosankan dan non-komunikatif, Profesor Alistair Bumblefoot tidur seperti bayi—atau lebih tepatnya, seperti seorang akademisi paruh baya yang akhirnya berhasil membungkam kritik internalnya yang paling keras (yaitu, sebuah bohlam).
+
+Dia masih menggunakan Winston, tentu saja. Sekarang dia tahu itu bukan artefak mistis, dia merasa lebih nyaman dengannya. Kadang-kadang, ketika tehnya terlalu cepat dingin, dia akan meniup mangkuk pipa itu sedikit lebih keras dari biasanya, hanya untuk melihat apakah benar-benar bisa menghangatkan tehnya. Hasilnya beragam, tetapi setidaknya asapnya tidak lagi mencoba memberinya petunjuk arah ke galaksi terdekat atau mengkritik kebiasaan rumah tangganya. Dan itu, menurut Alistair, adalah sebuah kemajuan. Barnaby Flutterwing, di sebelah, masih terlihat berdiskusi serius dengan flamingo-flamingonya, tetapi sekarang Alistair hanya tersenyum maklum. Beberapa misteri memang lebih baik dibiarkan tak terpecahkan, terutama jika melibatkan unggas plastik dan kemungkinan konspirasi bawah tanah. Setidaknya tidurnya sudah nyenyak.
+
+---
+**Illustration:** "An eccentric, sleep-deprived middle-aged professor (Alistair Bumblefoot) in pajamas, standing bewildered in his messy study. He holds a magnifying glass over a strange smoking pipe (Winston) which emits smoke shaped like a complex circuit diagram. In the background, visible through a window, are three plastic pink flamingos standing ominously in a neighbor's yard under the moonlight. The overall style is whimsical, slightly absurd, and reminiscent of quirky British humor."

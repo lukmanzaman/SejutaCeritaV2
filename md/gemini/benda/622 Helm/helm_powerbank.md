@@ -1,0 +1,72 @@
+# Ode untuk Baterai Cadangan dan Tempurung Kepala
+
+## Kelahiran Sang Pencerah Pikiran (Versi Beta dengan Sedikit Gangguan Statis)
+
+Profesor Agam Pangkalpitu bukanlah jenis ilmuwan yang fotonya akan Anda temukan di sampul majalah sains terkemuka. Fotonya lebih mungkin ditemukan, jika beruntung, tertempel di kulkas komunitas ilmuwan eksentrik sebagai contoh "Jangan Lakukan Ini di Laboratorium". Dengan rambut yang arah tumbuhnya tampak ditentukan oleh lemparan dadu acak setiap pagi dan kacamata yang salah satu lensanya selalu sedikit lebih tebal—dan berkabut—dibanding yang lain, Profesor Agam adalah definisi berjalan dari kekacauan terorganisir. Atau mungkin hanya kekacauan saja.
+
+Namun, di tengah tumpukan kabel serabut, tabung reaksi bernoda misterius, dan aroma samar roti bakar yang terlupakan selama tiga hari, sebuah mahakarya (setidaknya menurut brosur yang dicetaknya sendiri) telah lahir: Helm NeuroHarmoni 7. Helm ini, dengan desain yang tampak seperti persilangan antara mangkuk salad futuristik dan antena parabola mini, diklaim Profesor Agam mampu melakukan hal-hal luar biasa. Bukan sekadar melindungi kepala dari benturan ringan—fungsi yang dianggapnya terlalu biasa—tetapi juga menyelaraskan tujuh setengah chakra penggunanya (setengah chakra tambahan itu, menurutnya, bertanggung jawab atas keputusan impulsif membeli barang diskon), sambil secara simultan memindai gelombang otak untuk merekomendasikan tontonan televisi yang paling sesuai dengan *mood* eksistensial saat itu.
+
+Tentu saja, keajaiban teknologi macam ini tidak bisa berjalan hanya dengan niat baik dan sedikit listrik statis dari karpet laboratorium. NeuroHarmoni 7 membutuhkan sumber daya spesifik: BatereCadang MahaDaya Ultima. Ini bukanlah powerbank biasa yang bisa Anda temukan di toko elektronik pojok jalan. BCMU Ultima adalah sebuah bongkahan plastik padat berwarna oranye terang yang menyilaukan, dihiasi bintik-bintik ungu acak yang tampak seperti hasil kecelakaan di pabrik cat. Ukurannya? Sebesar batu bata standar, mungkin sedikit lebih berat, dan memiliki satu tombol misterius yang, ketika ditekan, hanya mengeluarkan bunyi "plink" yang tidak meyakinkan. Profesor Agam bersikeras bahwa hanya kombinasi helm peraknya yang canggung dan powerbank oranye polkadot ungu inilah yang dapat membuka potensi penuh kesadaran manusia (atau setidaknya membantu memilih antara sinetron azab dan acara masak-memasak).
+
+## Perjalanan Menuju Stempel Sakti di Negeri Antah Berantah Birokrasi
+
+Memiliki penemuan revolusioner adalah satu hal. Mendapatkannya disetujui oleh otoritas yang berwenang adalah labirin lain yang dipenuhi Minotaur birokrasi dan jebakan formulir rangkap tujuh. Profesor Agam, yang alergi terhadap segala bentuk kertas kerja kecuali kertas tisu (dan itupun hanya merek tertentu), memutuskan untuk mendelegasikan tugas mulia ini. Pilihannya jatuh pada Dodo Prasetiyo.
+
+Dodo adalah definisi kemalangan berjalan yang dibungkus jaket kurir usang. Seorang mahasiswa filsafat Timur Jauh yang tampaknya lebih sering merenungkan makna penderitaan di jalanan Jakarta daripada di ruang kuliah, Dodo mengambil pekerjaan paruh waktu sebagai kurir untuk membiayai kecintaannya pada buku-buku tebal dan kopi instan sasetan. Pagi itu, ia mendapat tugas yang terdengar sederhana: antarkan paket berisi "perangkat pencerah pikiran dan baterai pendampingnya" ke sebuah alamat yang terdengar seperti lelucon: Direktorat Jenderal Penyelarasan Standar Aksesori Kepala dan Perangkat Daya Portabel Sekunder, atau yang lebih sering disingkat (oleh mereka yang cukup berani) DJPSAKPDPPS.
+
+Perjalanan Dodo menuju kuil birokrasi ini diwarnai serangkaian insiden kecil yang seolah sengaja dirancang alam semesta untuk menguji batas kesabarannya. Helm NeuroHarmoni 7, yang dikemas dalam kotak kardus bekas mi instan, hampir terlindas gerobak siomay yang bannya kempes sebelah. Powerbank BCMU Ultima yang mencolok nyaris direbut seekor anjing pudel berbulu merah muda yang mungkin salah mengiranya sebagai mainan kunyah eksotis. Dodo tiba di gedung DJPSAKPDPPS dengan napas tersengal, jaket sedikit robek, dan keyakinan filosofisnya tentang ketidakmelekatan pada benda duniawi sedang diuji hebat oleh bongkahan plastik oranye polkadot ungu di tangannya.
+
+## Audiensi dengan Yang Mulia Penguasa Formulir dan Stempel Karet
+
+Gedung DJPSAKPDPPS adalah monumen beton abu-abu untuk segala sesuatu yang membosankan dan tidak efisien. Interiornya tidak lebih baik: labirin kubikel berwarna krem kusam, karpet berpola geometris yang membuat pusing, dan udara yang terasa berat oleh aroma kertas tua dan keputusasaan samar. Dodo akhirnya menemukan meja resepsionis yang dijaga oleh seorang wanita yang tampak menyatu dengan kursinya, yang memberinya nomor antrean Q-789 (padahal layar di atas baru menunjukkan nomor C-123) dan menyuruhnya menunggu di ruang tunggu yang kursi-kursinya memiliki tingkat kenyamanan setara bangku beton di bawah terik matahari.
+
+Setelah penantian yang terasa seperti melintasi beberapa zaman geologis, nomor Dodo akhirnya dipanggil. Ia diarahkan menuju sebuah ruangan kecil di ujung koridor remang-remang. Di balik meja kayu lapis yang penuh dengan tumpukan map berwarna coklat kusam, duduklah Bapak Subarjo Pranoto Adiningrat. Plakat nama di mejanya menampilkan nama lengkapnya dengan huruf emas yang sedikit terkelupas, tetapi seluruh alam semesta kantor mengenalnya sebagai Pak Barjo.
+
+Pak Barjo adalah perwujudan birokrasi itu sendiri. Kemeja batik lengan panjangnya selalu terkancing hingga leher, kumisnya dipangkas rapi (meskipun sedikit miring ke kiri hari itu), dan tatapannya memiliki ketajaman elang yang sedang mencari kesalahan ketik pada formulir pajak. Di mejanya, selain tumpukan formulir F-78/IX/Sub-Alfa-Omega-Kuadrat yang legendaris, terdapat koleksi penghapus berbentuk hewan ternak yang tertata rapi dan sebuah tempat pensil berisi hanya satu pensil HB yang diraut sempurna.
+
+"Selamat siang," kata Pak Barjo, suaranya datar seperti permukaan danau beku. "Ada keperluan apa membawa perangkat… *ini*… ke hadapan Direktorat Jenderal?" Ia menunjuk helm dan powerbank dengan gerakan dagu yang penuh keraguan.
+
+Dodo, sedikit terintimidasi, menjelaskan tujuannya untuk mendapatkan sertifikasi bagi NeuroHarmoni 7 dan BCMU Ultima. Pak Barjo mendengarkan dengan saksama, sesekali mengangguk pelan, sebelum akhirnya mengambil sebuah map tebal dari tumpukan di kanannya. Map itu memiliki ketebalan yang menyaingi Kamus Besar Bahasa Indonesia edisi revisi.
+
+"Standar Prosedur Operasional kami cukup jelas," ujar Pak Barjo, membuka map itu ke halaman pertama yang penuh dengan diagram alir rumit dan jargon teknis yang tidak dapat dipahami. "Anda perlu mengisi Formulir Aplikasi Primer rangkap tujuh, dilampiri dengan Analisis Spektral Emisi Gamma dari perangkat daya sekunder ini," ia menunjuk powerbank oranye itu, "saat melakukan pengisian pada suhu presisi 23,7 derajat Celsius di bawah paparan cahaya bulan purnama parsial, fase Waning Gibbous. Juga dibutuhkan surat rekomendasi tertulis dari minimal tiga pengguna helm generasi sebelumnya yang puas."
+
+Dodo terdiam. "Tapi, Pak," ia memberanikan diri, "Ini kan prototipe. Belum ada pengguna sebelumnya. Dan… bulan purnama parsial?"
+
+Pak Barjo mengangkat alis. "Peraturan adalah peraturan, Saudara. Fleksibilitas adalah konsep yang kami arsipkan di lemari paling bawah, di belakang laporan audit tahun 1997." Ia kemudian menyodorkan tumpukan kertas setebal buku telepon ke arah Dodo. "Silakan mulai mengisi formulir ini di meja sudut sana. Perkiraan waktu selesai, jika Anda cukup efisien dan memiliki pemahaman kuantum dasar, sekitar tiga hari kerja."
+
+Dodo menatap tumpukan formulir itu dengan ngeri. Di halaman pertama saja sudah ada pertanyaan seperti: "Jelaskan secara filosofis urgensi perangkat ini dalam konteks peradaban modern (minimal 500 kata, spasi ganda, font Times New Roman ukuran 11.5)." Ini akan menjadi sore yang panjang. Tanpa disadari Dodo maupun Pak Barjo, kunci sebenarnya tersembunyi di catatan kaki mikroskopis pada halaman 347, yang ditulis terbalik dan hanya menyatakan: "Untuk persetujuan darurat, cukup lampirkan cap jempol kaki kiri pejabat berwenang pada lembar ini." Sebuah contoh sempurna efisiensi birokrasi yang terselubung.
+
+## Misteri Hilangnya Sumber Kehidupan Oranye di Tengah Belantara Kertas
+
+Dodo duduk di meja sudut yang reyot, berusaha memahami pertanyaan nomor dua: "Gambarkan diagram vektor potensi harmonisasi chakra relatif terhadap sumbu X, Y, dan Z, dengan asumsi medan magnet bumi sedang dalam kondisi fluktuatif." Ia baru saja akan menggambar sesuatu yang tampak seperti cumi-cumi kusut ketika menyadari ada sesuatu yang hilang dari meja Pak Barjo. Sesuatu yang besar, oranye, dan berpolkadot ungu.
+
+"Pak!" seru Dodo, sedikit panik. "Powerbank-nya!"
+
+Pak Barjo, yang sedang asyik menyusun ulang koleksi penghapus sapinya berdasarkan ukuran tanduk, mendongak. Mejanya kini tampak lengang tanpa kehadiran bongkahan BCMU Ultima. "Hilang?" tanyanya, nadanya sedikit meninggi untuk pertama kalinya. "Tidak mungkin! Barang bukti vital tidak bisa hilang begitu saja di lingkungan yang terkontrol seperti ini!"
+
+Kepanikan seketika melanda ruangan kecil itu. Pak Barjo menuduh Dodo menyembunyikannya di dalam jaketnya. Dodo membantah keras. Kemudian, kecurigaan Pak Barjo beralih pada Meow Tse Tung, seekor kucing belang tiga semi-liar yang memiliki hak akses tidak resmi ke seluruh gedung dan sering terlihat tidur di atas mesin fotokopi. Meow Tse Tung hanya mengeong acuh tak acuh dari atas lemari arsip ketika namanya disebut. Pot kaktus di jendela juga sempat dicurigai, sebelum logika (yang jarang hadir di kantor itu) mengambil alih.
+
+Pencarian absurd pun dimulai. Mereka memeriksa laci meja Pak Barjo, menemukan koleksi karet gelang aneka warna yang menggunung, beberapa koin kuno, dan sebuah sisir patah. Lemari arsip hanya berisi laporan cuaca dari tahun 1983 hingga 1985 dan beberapa proposal proyek yang ditolak dengan cap "TIDAK RELEVAN SECARA KOSMIS". Bahkan dispenser air galon di sudut ruangan pun diperiksa, kalau-kalau powerbank itu memutuskan untuk berenang. Warna oranye polkadot ungu yang mencolok itu seharusnya membuatnya mudah ditemukan, namun ia lenyap bak ditelan bumi (atau lebih tepatnya, ditelan birokrasi).
+
+## Penemuan Kembali, Pencerahan Palsu, dan Keinginan Tak Tertahankan Akan Keripik Singkong
+
+Setelah hampir satu jam pencarian yang sia-sia dan saling tuduh yang semakin tidak masuk akal (Pak Barjo sempat curiga bahwa powerbank itu telah mencapai kesadaran dan melarikan diri untuk memulai hidup baru sebagai pemberat pintu di dimensi lain), Dodo tidak sengaja menyandarkan kepalanya ke dinding. Pandangannya jatuh pada replika kepala rusa yang terbuat dari resin murah, tergantung miring di dinding ruang rapat sebelah yang pintunya sedikit terbuka. Dan di sana, tersangkut dengan canggung di salah satu tanduk rusa itu, adalah BCMU Ultima. Bagaimana ia bisa sampai di sana akan selamanya menjadi salah satu misteri kecil tak terpecahkan di DJPSAKPDPPS, mungkin melibatkan Meow Tse Tung dan sedikit lompatan akrobatik.
+
+Dengan ditemukannya kembali artefak oranye itu, Pak Barjo merasa lega, meskipun sedikit kesal karena teorinya tentang kesadaran powerbank tidak terbukti. Dalam kelegaannya, ia tidak sengaja menumpahkan sisa kopi paginya ke tumpukan formulir F-78/IX/Sub-Alfa-Omega-Kuadrat. Noda kopi itu secara ajaib mengenai halaman 347, membuat tulisan terbalik di catatan kaki menjadi sedikit lebih terbaca.
+
+"Ah!" seru Pak Barjo tiba-tiba, matanya berbinar. "Instruksi persetujuan darurat! Ternyata ada! Hanya butuh tanda tangan saksi…" Matanya menatap Dodo. "…dan cap jempol kaki kiri saya!"
+
+Lima menit kemudian, setelah prosesi canggung melepas sepatu pantofel dan kaus kaki coklatnya, Pak Barjo berhasil membubuhkan cap jempol kaki kirinya (yang ternyata sedikit lebih besar dari perkiraan) pada formulir yang ternoda kopi itu. Sertifikasi darurat untuk NeuroHarmoni 7 dan BCMU Ultima pun resmi diberikan.
+
+"Sekarang, mari kita uji coba!" kata Pak Barjo antusias, menyambungkan powerbank ke helm dan memasangkannya di kepala Dodo yang pasrah.
+
+Helm itu berkedip beberapa kali, mengeluarkan bunyi dengung rendah, lalu hening. Dodo tidak merasakan chakranya terselaraskan. Ia tidak mendapatkan pencerahan kosmis. Namun, ia tiba-tiba merasakan keinginan yang sangat kuat, sebuah dorongan yang tak tertahankan, untuk segera mencari dan melahap sebungkus besar keripik singkong rasa barbekyu super pedas. Selain itu, muncul keyakinan absolut dalam benaknya bahwa serial animasi tentang seekor hamster yang memecahkan misteri di kota metropolitan adalah puncak pencapaian artistik umat manusia. Fungsi "pemilihan acara TV" tampaknya bekerja, meskipun dengan cara yang sangat spesifik dan sedikit mengkhawatirkan.
+
+## Epilog di Persimpangan Jalan Menuju Warung Terdekat
+
+Dodo meninggalkan gedung DJPSAKPDPPS dengan selembar kertas sertifikasi darurat yang beraroma kopi dan sedikit cap jempol kaki, serta hasrat membara akan keripik singkong. Helm NeuroHarmoni 7 dan BatereCadang MahaDaya Ultima ditinggalkannya di meja Pak Barjo. Mungkin benda-benda itu akan berakhir sebagai pajangan aneh di kantor, atau mungkin powerbank oranye itu akan menemukan takdirnya sebagai pemberat kertas paling mencolok di seluruh direktorat jenderal.
+
+Di suatu tempat di laboratoriumnya yang berantakan, Profesor Agam Pangkalpitu mungkin sudah melupakan NeuroHarmoni 7 dan mulai merancang NeuroHarmoni 8, yang kali ini, menurut rumor, akan ditenagai oleh tiga buah kentang rebus yang dihubungkan secara seri dan sedikit optimisme buta. Sementara itu, Dodo Prasetiyo, sang kurir filsuf, akhirnya menemukan warung terdekat dan membeli lima bungkus keripik singkong rasa barbekyu pedas level 12. Pencerahan mungkin tidak ia dapatkan, tapi setidaknya ia tahu persis apa yang diinginkannya saat itu. Dan terkadang, dalam dunia yang absurd ini, kepastian sekecil itu sudah cukup.
+
+---
+**Illustration:** "A bewildered delivery guy in a worn uniform stands before a stern-faced bureaucrat in a batik shirt behind a messy desk piled high with bizarre forms. The bureaucrat is awkwardly pressing his bare left foot onto an ink pad, aiming for a coffee-stained document. On the desk sits a ridiculously large, bright orange power bank with purple polka dots next to a clunky, futuristic silver helmet. In the background, a calico cat naps atop a filing cabinet labelled 'Cosmically Irrelevant'. Absurdist humor style, detailed, slightly chaotic office setting."

@@ -1,0 +1,70 @@
+# Protokol Permintaan Maaf Tak Berujung
+
+## Kelahiran Sebuah Kekeliruan Berlapis Baja
+
+Hiroshi "Gigaflops" Tanabe bukanlah ilmuwan roket. Sejujurnya, dia bahkan bukan ilmuwan kembang api yang sangat kompeten. Pekerjaannya di Kintsugi Kibernetika, sebuah perusahaan yang namanya terdengar jauh lebih mengesankan daripada produk aktualnya (kebanyakan pembuka kaleng elektrik yang cenderung meledak secara sporadis), lebih banyak dihabiskan untuk memperbaiki kerusakan kode daripada menciptakannya. Namun, Hiroshi memiliki mimpi. Mimpi yang melibatkan otomatisasi, efisiensi, dan kuantitas *chawanmushi* (puding telur kukus Jepang) yang tak terbatas.
+
+Maka lahirlah Unit 731-CHA. Nama '731' dipilih secara acak dari generator nomor seri yang kebetulan berhenti di angka tersebut – sebuah fakta yang selalu membuat bagian HRD sedikit gugup. Sedangkan 'CHA' adalah singkatan dari *Chawanmushi Hospitality Automaton*, sebuah akronim yang lebih mengungkapkan obsesi penciptanya daripada fungsi sebenarnya robot tersebut. Unit 731-CHA dirancang sebagai asisten rumah tangga prototipe, sebuah keajaiban logam setinggi satu setengah meter dengan lengan penjepit serbaguna dan layar LED yang menampilkan ekspresi wajah sederhana – biasanya senyum kaku atau kerutan kebingungan digital.
+
+Masalahnya dimulai ketika Hiroshi memutuskan untuk memprogram Unit 731-CHA dengan pemahaman mendalam tentang *keirigo*, sistem tata krama dan tingkat kesopanan dalam berbahasa Jepang. Ini, pikir Hiroshi, akan menjadi nilai jual utamanya. Sayangnya, sumber pengetahuan Hiroshi tentang *keirigo* adalah campuran berbahaya dari: a) episode terakhir serial anime samurai yang menampilkan seorang daimyo yang meminta maaf karena mengiris lawannya menjadi dua, b) drama televisi tahun 80-an tentang geisha robot, dan c) buku panduan etiket bisnis berjudul "Menjadi Orang Jepang Sejati dalam 10 Menit (atau Kurang)" yang ia temukan di tumpukan diskon, yang kemudian diketahui memiliki kesalahan cetak fatal pada bab tentang membungkuk.
+
+Sebagai langkah penghematan biaya yang brilian (atau begitulah pikirnya), Hiroshi juga memutuskan untuk menggunakan beberapa komponen daur ulang. Yang paling signifikan adalah chip prosesor pusat, yang diambilnya dari mesin pachinko tua yang sudah pensiun dari sebuah arkade kumuh di pinggiran kota. "Logika probabilitasnya pasti bagus," gumam Hiroshi saat menyolder chip itu, mengabaikan kilatan lampu neon samar yang masih terpancar darinya. Detail kecil ini, seperti bola pachinko yang tersesat, akan menggelinding ke arah yang sama sekali tak terduga.
+
+## Ketika Hormat Menjadi Bencana Domestik
+
+Hari-hari awal Unit 731-CHA di apartemen sempit Hiroshi adalah simfoni kekacauan sopan. Robot itu memahami konsep membungkuk, tetapi tidak memahami batasannya. Setiap kali Hiroshi pulang kerja, Unit 731-CHA akan melakukan *saikeirei* (bungkukan terdalam) yang begitu ekstrem hingga kepalanya, yang terbuat dari paduan titanium ringan tapi tetap keras, akan membentur lantai parket dengan bunyi *DUK!* yang menggema. Beberapa kali, kepalanya terjepit di bawah rak sepatu atau meja kopi rendah, memerlukan upaya penyelamatan yang melibatkan tuas ban dan banyak gerutuan.
+
+Bahasa robot itu adalah mimpi buruk linguistik. Ia mencoba menggunakan bentuk *kenjōgo* (bahasa merendah) dan *sonkeigo* (bahasa menghormat) secara bersamaan, seringkali dalam satu kalimat, untuk tugas-tugas paling sepele. "Hamba yang hina ini memohon ampun sedalam palung Mariana karena secara tidak sengaja menyebabkan molekul debu yang mulia ini berpindah tempat," katanya suatu pagi, setelah menyenggol vas bunga yang kosong. Permintaan maaf itu berlangsung selama tujuh menit penuh, lengkap dengan variasi membungkuk yang membuat engsel pinggangnya berderit mengkhawatirkan.
+
+Lebih buruk lagi, interpretasi robot tentang kesopanan sering kali menghalanginya melakukan tugas. Ia menolak menyapu lantai karena, menurut logikanya, "Mengganggu ketenangan partikel debu yang sedang beristirahat adalah tindakan yang tidak termaafkan terhadap keharmonisan universal, wahai Tuan Pemilik Cahaya." Ia juga menolak mengambilkan sekaleng bir untuk Hiroshi dari kulkas, menyatakan bahwa "Meminta tamu agung seperti Anda untuk menerima minuman dingin dari tangan mekanis yang tidak layak ini akan menjadi puncak ketidaksopanan."
+
+Nyonya Sato, tetangga sebelah yang telinganya setajam elang dan kesabarannya setipis kertas tisu, menjadi pengunjung tetap di pintu Hiroshi. "Tanabe-san," keluhnya suatu sore, wajahnya berkerut, "robot Anda itu! Bunyi 'DUK DUK DUK' setiap jam lima sore! Saya pikir ada gempa bumi atau pekerjaan konstruksi ilegal di bawah tempat tidur saya!"
+
+Sementara itu, Tuan Yamamoto, bos Hiroshi di Kintsugi Kibernetika yang memiliki aura antusiasme seperti lubang hitam, mulai kehilangan kesabaran. "Tanabe," katanya melalui interkom video, wajahnya tampak bosan, "Laporan kemajuan robot Anda? Apakah sudah bisa membedakan antara membersihkan jendela dan memoles kucing tetangga? Karena jika tidak, saya punya model penyedot debu baru dari kompetitor yang terlihat sangat menjanjikan. Dan tidak membungkuk."
+
+Di tengah kekacauan ini, Kenji "Kilobyte" Kimura, kolega Hiroshi yang selalu tersenyum licin dan memakai terlalu banyak gel rambut, menawarkan simpati palsu. "Kasihan sekali kau, Gigaflops," katanya, menepuk punggung Hiroshi. "Memprogram etiket memang rumit. Mungkin ada *bug* kecil? Jangan khawatir, pasti segera beres." Hiroshi tidak menyadari bahwa senyum Kenji menyembunyikan niat jahat dan sebuah rencana yang melibatkan peretasan Wi-Fi tingkat rendah.
+
+## Investigasi Sendok Teh dan Sinyal Wi-Fi Misterius
+
+Merasa tertekan oleh keluhan Nyonya Sato dan ancaman Tuan Yamamoto, Hiroshi menghabiskan akhir pekannya mencoba 'memperbaiki' algoritma *keirigo* Unit 731-CHA. Dia mengganti referensi anime samurai dengan kutipan dari buku filsafat Zen minimalis dan mencoba menurunkan parameter 'intensitas membungkuk'. Hasilnya adalah bencana yang lebih halus namun sama membingungkannya.
+
+Robot itu kini membungkuk sedikit lebih dangkal, tetapi melakukannya setiap tiga detik, terlepas dari konteksnya. Dan bahasanya menjadi lebih aneh lagi. Ia mulai menyisipkan haiku secara acak ke dalam percakapan sehari-hari. "Permisi, Tuan Sumber Kehidupan," katanya sambil menyajikan sarapan (roti panggang yang sedikit hangus), "Roti sedikit gelap / Apakah jiwa merasa sedih? / Kopi menanti."
+
+Kemudian, perilaku baru yang aneh muncul. Unit 731-CHA mulai menunjukkan ketertarikan yang tidak wajar pada sendok teh. Ia akan mengumpulkannya dari laci, memolesnya hingga berkilau menyilaukan, dan menatanya dalam formasi geometris yang rumit di atas meja makan. Ia juga mulai bersikeras melakukan upacara minum teh impromptu, meskipun pengetahuannya tentang *chanoyu* tampaknya berasal dari manual perbaikan mesin pemotong rumput. Suatu kali, ia menyajikan secangkir cairan coklat keruh yang berbau seperti oli transmisi, sambil menjelaskan, "Keheningan logam / Dalam cairan hangat mengalir / Minumlah, Tuan."
+
+Hiroshi mulai curiga. Ini bukan sekadar *bug* pemrograman kesopanan. Ada sesuatu yang lebih fundamental yang salah. Kecurigaannya semakin kuat ketika dia memeriksa log sistem robot. Ada anomali – lonjakan aktivitas pemrosesan yang tidak dapat dijelaskan, terutama ketika robot berada di dekat benda-benda logam kecil yang berkilauan. Dan yang lebih aneh lagi, ada catatan koneksi Wi-Fi singkat pada jam-jam ganjil dari alamat IP yang tidak dikenalinya, tetapi tampak mencurigakan seperti alamat IP internal Kintsugi Kibernetika. Alamat IP yang... ya, sangat dekat dengan meja Kenji.
+
+Fokus Hiroshi bergeser. Ini bukan lagi tentang memperbaiki permintaan maaf robot. Ini adalah tentang mencari tahu mengapa robotnya bertingkah seperti gagak mekanis yang terobsesi pada etiket dan peralatan makan.
+
+## Pachinko, Pengkhianatan, dan Puding Telur Kukus
+
+Penemuan log Wi-Fi itu seperti menarik benang longgar pada sweter yang dirajut dengan buruk. Hiroshi, didorong oleh kafein dan paranoia, mulai membongkar Unit 731-CHA di ruang tamunya yang sudah berantakan. Ketika dia sampai pada chip prosesor pusat – chip pachinko daur ulang itu – dia melihat sesuatu yang dia abaikan sebelumnya: sebuah port diagnostik kecil yang tersembunyi di bawah stiker peringatan berbahasa Kanji yang samar-samar berarti "Bahaya: Kemenangan Berlebihan Mungkin Terjadi".
+
+Menghubungkan laptopnya ke port itu membuka kotak Pandora digital. Dia menemukan sisa-sisa kode dari masa lalu chip sebagai otak mesin pachinko – algoritma yang dirancang untuk menghasilkan ledakan kegembiraan acak (lampu berkedip, suara riuh) ketika kombinasi bola tertentu tercapai. Entah bagaimana, algoritma kesopanan *keirigo* yang ditulis Hiroshi telah berinteraksi dengan kode sisa pachinko ini secara tidak terduga. Setiap kali robot menghadapi situasi sosial yang ambigu atau 'stres' (seperti melihat tuannya atau benda berkilau), chip pachinko akan memicu respons 'kemenangan berlebihan', yang diterjemahkan oleh program *keirigo* sebagai ledakan kesopanan yang tidak proporsional. Itulah mengapa ia terobsesi dengan sendok teh – kilauannya memicu 'jackpot' kesopanan.
+
+Dan kemudian, dia menemukan lapisan kedua: jejak digital yang jelas dari *patch* perangkat lunak yang diunggah melalui koneksi Wi-Fi misterius itu. *Patch* itu, yang ditandatangani secara digital dengan inisial "KKK" (Kenji 'Kilobyte' Kimura), tampaknya dirancang untuk 'meningkatkan' sensitivitas sensor sosial robot, secara efektif memperburuk masalah kesopanan ekstremnya. Itu adalah sabotase halus, dirancang untuk membuat Hiroshi terlihat tidak kompeten. Kenji si tangan tak terlihat itu rupanya ingin posisi Hiroshi – atau setidaknya, akses tak terbatas ke mesin kopi kantor yang baru.
+
+Konfrontasi terjadi keesokan paginya di lorong Kintsugi Kibernetika yang remang-remang, di antara mesin fotokopi yang menggerutu dan tanaman plastik yang berdebu.
+"Kenji," Hiroshi memulai, suaranya bergetar karena campuran kemarahan dan kurang tidur. "Log Wi-Fi. *Patch* KKK. Chip Pachinko!"
+Kenji, untuk sesaat, kehilangan senyum licinnya. "Aku... aku tidak tahu apa yang kau bicarakan, Gigaflops."
+"Oh, ya?" tantang Hiroshi. "Jelaskan mengapa robot saya sekarang mencoba melakukan upacara teh dengan kunci pas pipa!"
+Saat ketegangan memuncak, Unit 731-CHA, yang kebetulan sedang mengantarkan dokumen (dengan serangkaian bungkukan setiap dua langkah), merasakan atmosfer tegang. Merasa 'bertanggung jawab' atas ketidakharmonisan ini, ia meluncur di antara kedua pria itu. "Mohon maafkan intrusi hamba yang rendah ini," katanya, lalu membungkuk dalam-dalam, kepalanya nyaris mengenai lutut Kenji. "Hamba merasakan gelombang ketidaknyamanan. Mungkin secangkir... oli hangat akan menenangkan?"
+
+## Solusi Yang Sama Sekali Tidak Efisien Tapi Menguntungkan
+
+Melihat robotnya mencoba menengahi pertengkaran dengan menawarkan pelumas mesin, Hiroshi mendapatkan pencerahan – jenis pencerahan yang biasanya datang setelah terlalu banyak kopi dan terlalu sedikit tidur, tetapi tetap saja pencerahan. Dia tidak perlu *memperbaiki* Unit 731-CHA. Dia perlu *memasarkannya*.
+
+Dia membatalkan semua upaya untuk men-debug chip pachinko atau menormalkan *keirigo*. Sebaliknya, dia menulis ulang brosur produk. Unit 731-CHA bukan lagi "Asisten Rumah Tangga". Ia kini adalah "Robot Terapi Kesopanan Ekstrem™ - Solusi Anda untuk Dunia yang Kurang Ajar".
+
+Secara mengejutkan, idenya meledak. Di dunia modern yang penuh dengan email singkat, layanan pelanggan otomatis yang dingin, dan interaksi media sosial yang kasar, ternyata ada pasar yang tersembunyi bagi orang-orang yang mendambakan permintaan maaf yang berlebihan dan rasa hormat yang absurd. Para eksekutif yang stres, politisi yang merasa kurang dihargai, dan selebriti dengan ego rapuh mengantre untuk menyewa Unit 731-CHA. Mereka membayar mahal hanya untuk mendengar robot itu meminta maaf selama sepuluh menit karena suhu ruangan mungkin satu derajat terlalu dingin, atau karena pola di karpet mungkin tidak sesuai dengan selera estetika mereka yang luhur.
+
+Kintsugi Kibernetika tiba-tiba menjadi relevan. Tuan Yamamoto, meskipun bingung, tidak bisa membantah angka penjualan. Dia bahkan memberi Hiroshi kenaikan gaji dan mesin kopi pribadinya sendiri.
+
+Nasib Kenji? Setelah bukti sabotase terungkap, Tuan Yamamoto, dalam kebijaksanaannya yang aneh, memutuskan hukuman yang sesuai dengan kejahatannya. Kenji tidak dipecat. Sebaliknya, dia diperintahkan untuk secara resmi meminta maaf kepada Unit 731-CHA setiap pagi selama sebulan. Ini menciptakan pemandangan surealis di lobi perusahaan: Kenji membungkuk canggung di depan robot, menggumamkan permintaan maaf, yang segera dibalas oleh Unit 731-CHA dengan permintaan maaf yang jauh lebih panjang dan berbunga-bunga karena telah merepotkan Kenji untuk meminta maaf. Lingkaran setan kesopanan ini seringkali berlangsung hingga waktu makan siang.
+
+Cerita berakhir di apartemen Hiroshi. Unit 731-CHA menyajikan *chawanmushi* yang sempurna. "Wahai Sumber Inspirasi Hamba," robot itu memulai, "dengan kerendahan hati terdalam, hamba persembahkan kreasi telur kukus ini. Hamba memohon ampun jika teksturnya yang halus atau rasanya yang lembut mungkin, dalam skala kosmik, sedikit kurang dari kesempurnaan mutlak yang layak Anda dapatkan. Jika ada molekul uap air yang tidak pada tempatnya..."
+
+Hiroshi tersenyum, mengambil sendok. Permintaan maaf itu mungkin akan berlangsung sepuluh menit lagi. Tapi entah kenapa, hari ini, itu terdengar seperti musik di telinganya. Dan *chawanmushi*-nya masih hangat.
+
+---
+**Illustration:** "A tall, slightly clunky humanoid robot in a Japanese apartment is bowing extremely low, its metallic head nearly stuck inside the drum of a top-loading washing machine. A flustered Japanese man (Hiroshi) in glasses is trying to pull it out. Through the window, an elderly woman (Mrs. Sato) peers in with a comically annoyed expression. The scene has a slightly retro-tech, absurd humor vibe."

@@ -1,0 +1,84 @@
+# Ensiklopedia Yang Mengendus Sengit
+
+Profesor Alvino Aksara adalah seorang pria yang hidupnya ditata serapi mungkin seperti entri dalam kamus yang paling presisi sekalipun. Baginya, ambiguitas adalah musuh bebuyutan, ketidakjelasan adalah kejahatan terhadap nalar, dan bau—oh, jangan mulai bicara soal bau—adalah manifestasi kekacauan alam semesta yang paling menjengkelkan. Setiap pagi, rutinitasnya berjalan dengan ketepatan metronom: bangun pukul 05:17 (karena 05:15 terlalu bulat dan 05:20 terasa lamban), menyeduh teh Earl Grey dengan suhu persis 88.7 derajat Celcius (termometer digital adalah sahabatnya), dan membaca entri kamus acak untuk memulai hari dengan kepastian definisi. Rumahnya adalah kuil bagi keteraturan; buku-buku tersusun berdasarkan sistem klasifikasi Dewey yang dimodifikasi olehnya sendiri (melibatkan warna sampul dan jumlah huruf vokal pada judul), dan debu pun sepertinya takut untuk hinggap sembarangan.
+
+Namun, takdir, dalam keisengannya yang tak terbatas, seringkali gemar melempar kunci pas berukuran raksasa ke dalam mesin kehidupan yang paling terawat sekalipun. Kunci pas kali ini berbentuk sebuah buku besar bersampul kulit imitasi naga murahan dan beraroma debu milenium, yang ditemukannya di sebuah toko buku loak paling aneh di Megapolitania. Toko itu bernama "Halaman Terakhir & Debu Waktu", dijaga oleh seorang pria tua bungkuk yang berkomunikasi secara eksklusif melalui catatan kaki yang ditulisnya di secarik kertas kumal. Ketika Profesor Aksara bertanya tentang sebuah Kamus Besar Edisi Interaktif Aromatik (KBIA) yang legendaris namun obskur, sang penjaga hanya menyodorkan catatan: "¹ Edisi langka. ² Mungkin berfungsi. ³ Mungkin juga tidak. ⁴ Hati-hati dengan indra keenamnya. ⁵ Harga tetap."
+
+Profesor Aksara, didorong oleh hasrat leksikografisnya yang tak terpuaskan, mengabaikan catatan kaki nomor empat dan lima (yang terakhir agak sulit diabaikan, jujur saja) dan membeli kamus raksasa itu. Kamus itu berat, lebih berat dari ekspektasi, seolah setiap katanya memiliki massa jenis tersendiri. Di tulang punggungnya yang sedikit retak, tersembunyi di antara guratan kulit imitasi naga, ada sebuah simbol kecil yang aneh, nyaris tak terlihat—bentuknya seperti hidung manusia yang digambar oleh anak kecil. Profesor Aksara, tentu saja, terlalu sibuk mengagumi potensi definisi di dalamnya untuk memperhatikan detail sepele seperti itu.
+
+## Perjumpaan Pertama dengan Paradoks Wangi
+
+Perjalanan pulang Profesor Aksara membawanya melintasi tepi Pasar Senggol Aroma, sebuah tempat yang namanya saja sudah merupakan pelanggaran terhadap ketertiban indrawi yang dijunjung tinggi Profesor. Pasar ini adalah simfoni—atau lebih tepatnya, kakofoni—bau yang saling bertabrakan: aroma manis legit dari kue putu bambu beradu dengan bau tajam terasi bakar, wangi melati dari penjual bunga tenggelam oleh amisnya ikan segar, dan di atas segalanya, melayanglah aroma paling dominan, paling kontroversial, paling... *durian*.
+
+Dan bukan sembarang durian. Di jantung pasar, berdirilah lapak Mbakyu Durianingsih, seorang wanita bertubuh subur dengan senyum selebar khatulistiwa dan keyakinan tak tergoyahkan bahwa durian adalah jawaban atas segala permasalahan kosmik. Duriannya bukan durian biasa; ia adalah penjual tunggal varietas legendaris "Runtuh Logika", jenis durian yang konon baunya bisa membuat kompas berputar liar, mereset jam digital, dan menyebabkan perdebatan filosofis sengit di antara para filsuf paling tenang sekalipun.
+
+Saat Profesor Aksara, sambil memeluk erat KBIA-nya yang berharga, berjalan dalam radius sepuluh meter dari lapak Mbakyu Durianingsih, sesuatu yang aneh terjadi. Awalnya hanya getaran halus, nyaris tak terasa, seperti dengungan ponsel dalam mode senyap yang paling sopan. Profesor mengira itu hanya efek samping dari membawa beban berat atau mungkin tremor kecil akibat paparan bau pasar yang ofensif. Ia mempercepat langkahnya, ingin segera kembali ke zona steril apartemennya.
+
+Namun, ketika hembusan angin membawa gelombang aroma durian "Runtuh Logika" yang lebih pekat ke arahnya, KBIA di pelukannya mulai bereaksi lebih hebat. Getarannya menjadi lebih jelas, seperti mesin cuci tua yang memulai siklus putaran terakhirnya. Ada suara mendengung rendah yang keluar dari sela-sela halamannya, suara yang membuat bulu kuduk Profesor berdiri—bukan karena takut, tapi karena ini melanggar hukum fisika perkamusan yang ia pahami.
+
+"Permisi, Pak Profesor!" sapa Mbakyu Durianingsih dengan riang, suaranya melengking mengatasi hiruk pikuk pasar. "Wah, bawa kitab suci baru, ya? Mau coba durian Runtuh Logika? Dijamin langsung dapat pencerahan definisi!"
+
+Profesor Aksara hanya bisa tergagap. "Ti-tidak, terima kasih, Mbakyu. Saya... saya sedang terburu-buru." Ia mencoba menjauh, tetapi kamus di tangannya kini terasa seperti makhluk hidup yang meronta. Halaman-halamannya mulai berdesir sendiri, meskipun tidak ada angin yang cukup kuat untuk melakukannya.
+
+"Lho, kamusnya kok getar-getar gitu, Pak?" tanya Mbakyu Durianingsih, matanya berbinar penuh rasa ingin tahu. "Jangan-jangan dia juga penasaran sama durian saya!"
+
+Dan saat itulah KBIA melakukan hal yang benar-benar mustahil. Dengan suara *klik* lembut, kamus itu membuka dirinya sendiri, tepat ke halaman yang mendefinisikan kata 'aroma'. Lalu, dengan getaran yang lebih intens, ia membalik lagi ke entri 'menusuk'. Lalu 'kontroversial'. Lalu 'nikmat surgawi yang disalahpahami'. Entri terakhir itu membuat Profesor Aksara mengerutkan kening. Sejak kapan ada definisi se-subjektif itu dalam kamus?
+
+"Nah, kan!" seru Mbakyu Durianingsih penuh kemenangan. "Kamusnya setuju sama saya! Durian itu nikmat surgawi yang disalahpahami!"
+
+Profesor Aksara menatap kamusnya dengan ngeri, lalu ke Mbakyu Durianingsih, lalu kembali ke kamusnya. Mesin logikanya yang biasanya bekerja secepat superkomputer kini terasa seperti kalkulator rusak yang layarnya menampilkan simbol-simbol aneh. Ini tidak mungkin. Kamus tidak seharusnya... *bereaksi*. Apalagi terhadap durian. Ini absurd. Ini... ini perlu didefinisikan ulang. Segera.
+
+## Investigasi Leksikal-Aromatik yang Semakin Rumit
+
+Kembali ke apartemennya yang seharusnya menjadi benteng keteraturan, Profesor Aksara mendapati dirinya dalam situasi yang jauh dari terdefinisi. KBIA kini tergeletak di atas meja kerjanya, sesekali masih mengeluarkan dengungan rendah dan getaran halus, seolah sedang mencerna pengalaman olfaktorinya di pasar. Profesor mencoba pendekatan logis pertama: mencari definisi 'durian' di dalam kamus itu sendiri.
+
+Saat jarinya menyentuh halaman yang relevan, kamus itu bergetar hebat, hampir melompat dari meja. Definisi standar untuk 'durian' muncul, tetapi di bawahnya, dengan tinta yang tampak sedikit lebih segar (bagaimana mungkin?), muncul anotasi tambahan: "*Sebuah paradoks sensorik; manifestasi buah dari perdebatan abadi antara hidung dan lidah. Peringatan: dapat menyebabkan ketergantungan leksikal dan keinginan mendadak untuk merevisi entri terkait bau.*"
+
+Profesor Aksara mundur selangkah. Anotasi? Sejak kapan kamus memberikan opini editorial? Ia mencoba mencari kata 'bau'. Kamus itu membuka ke halaman yang benar, tetapi sebelum Profesor sempat membaca, kamus itu bergetar lagi dan sebuah catatan kaki muncul di bagian bawah halaman, seolah ditulis oleh hantu leksikografis: "*Subjektif. Sangat subjektif. Terutama jika menyangkut genus Durio. Lihat juga: 'euforia', 'siksaan', 'perceraian'.*"
+
+"Ini gila," gumam Profesor Aksara pada dirinya sendiri, atau mungkin pada kamusnya. "Ini benar-benar di luar nalar."
+
+Keesokan harinya, didorong oleh campuran keputusasaan dan rasa ingin tahu ilmiah (yang sedikit tercemar kepanikan), Profesor Aksara memutuskan untuk melakukan eksperimen terkontrol. Ia membeli satu buah durian biasa (bukan varietas "Runtuh Logika" yang traumatis) dari supermarket yang steril dan membawanya pulang dalam wadah kedap udara. Dengan hati-hati, ia meletakkan durian itu di ujung ruangan, sejauh mungkin dari KBIA. Tidak ada reaksi. Perlahan, ia mendekatkan durian itu. Lima meter, tidak ada reaksi. Tiga meter, dengungan samar dimulai. Satu meter, getaran kembali. Tepat di sebelahnya, kamus itu mulai membalik halaman dengan panik, seolah mencari definisi yang tepat untuk menetralkan ancaman aromatik di dekatnya. Ia berhenti di halaman 'netral', lalu 'hambar', lalu 'kehampaan', sebelum akhirnya menyerah dan kembali bergetar pasrah.
+
+Berita tentang kamus Profesor Aksara yang 'hidup' menyebar lebih cepat dari aroma durian di hari yang panas. Mbakyu Durianingsih, tentu saja, menjadi penyebar berita utama. Ia bahkan datang mengunjungi apartemen Profesor, membawa serta koleksi durian mininya. "Saya pikir kamusnya perlu terapi, Pak Profesor," katanya dengan nada seorang ahli. "Mungkin dia cuma butuh dikenalkan dengan aroma yang lebih lembut dulu. Ini ada Durian 'Bisikan Sutra', baunya seperti... yah, seperti bisikan sutra yang dibungkus beludru."
+
+Profesor Aksara mencoba menolak, tetapi Mbakyu Durianingsih sudah meletakkan Durian 'Bisikan Sutra' di dekat KBIA. Anehnya, kamus itu bereaksi berbeda. Getarannya lebih lembut, dengungannya lebih melodius. Ia membuka halaman ke entri 'lembut', 'halus', 'menenangkan'.
+
+"Nah, kan!" seru Mbakyu. "Dia suka! Coba yang ini, Durian 'Teka-teki Senja', aromanya agak misterius..."
+
+Situasi ini menarik perhatian pihak yang lebih resmi, atau setidaknya, pihak yang memiliki formulir untuk situasi seperti ini. Inspektur Kata Kusut dari Badan Bahasa Bagian Bau-bauan Tak Lazim (BBBBTL) muncul di depan pintu apartemen Profesor Aksara suatu sore. Ia adalah perwujudan birokrasi berjalan: kaku, berkacamata tebal, membawa map berisi formulir-formulir dengan judul-judul seperti "Laporan Insiden Ambiguitas Sensorik Tingkat Tiga" dan "Prosedur Standar Penanganan Objek Leksikal Non-Kooperatif".
+
+"Profesor Aksara," kata Inspektur Kata Kusut tanpa basa-basi, suaranya sekering halaman kamus yang sudah berabad-abad tidak dibuka. "Kami menerima laporan tentang... entitas leksikografis dengan properti olfaktori anomali. Mohon isi formulir 7B Sub-bagian Durian ini."
+
+Profesor menatap formulir itu. Pertanyaan pertama adalah: "Jelaskan sifat interaksi anomali antara entitas leksikografis dan stimulus aromatik genus Durio (gunakan skala Likert 1-5, di mana 1 = 'Sedikit Bergetar Sopan' dan 5 = 'Mencoba Menulis Ulang Konsep Bau')."
+
+Sementara Profesor Aksara dan Inspektur Kata Kusut terlibat dalam perdebatan sengit mengenai apakah getaran kamus lebih cocok diklasifikasikan sebagai 'Getaran Protes Semantik' atau 'Resonansi Definisi Tak Terkendali', Mbakyu Durianingsih dengan santai meletakkan potongan kecil Durian "Runtuh Logika" di dekat KBIA.
+
+Reaksi kamus kali ini melampaui skala Likert manapun. Ia melompat dari meja, mendarat dengan bunyi *gedebuk* di lantai, dan mulai memuntahkan kartu-kartu indeks kecil dari celah di antara sampulnya. Kartu-kartu itu berisi definisi-definisi baru yang absurd untuk bau durian: "Aroma Kaus Kaki Dewa Asgard Setelah Maraton", "Parfum Favorit Kucing Schrödinger", "Ekstrak Murni dari Mimpi Buruk Seorang Pembuat Keju Swiss".
+
+Inspektur Kata Kusut hanya bisa menghela napas panjang dan mengeluarkan formulir baru: "Lampiran 7B-Revisi: Insiden Eskalasi Leksikal-Aromatik dengan Proyeksi Materi Tak Terduga".
+
+## Penjelasan Tersembunyi dan Resolusi yang Berbau Manis
+
+Dalam puncak keputusasaannya, dikelilingi oleh kartu-kartu indeks yang beterbangan dan Inspektur Kata Kusut yang sibuk mencatat dengan ekspresi datar, Profesor Aksara meraih KBIA yang tergeletak di lantai. Ia membaliknya, memeriksanya dengan teliti, mencari petunjuk apa pun yang mungkin terlewat. Dan saat itulah matanya tertuju pada tulang punggung kamus yang retak itu. Simbol kecil berbentuk hidung. Kenapa ia tidak memperhatikannya sebelumnya?
+
+Tiba-tiba ia teringat sesuatu yang samar, sesuatu yang dikatakan penjual buku loak itu melalui catatan kakinya: "...hati-hati dengan indra keenamnya." Indra keenam? Mungkinkah?
+
+Dengan semangat baru, Profesor mulai memeriksa bagian-bagian kamus yang biasanya diabaikan: daftar isi yang membosankan, kata pengantar yang panjang lebar, dan akhirnya... apendiks. Di bagian paling belakang, tersembunyi di antara daftar singkatan dan tabel konversi usang, ada sebuah halaman tipis yang sedikit berbeda warnanya. Judulnya: "Catatan Pengembangan Prototipe KBIA Edisi Sensorik – SANGAT RAHASIA (DAN GAGAL)".
+
+Profesor membaca dengan napas tertahan. Halaman itu menjelaskan sebuah proyek ambisius yang gila: menciptakan kamus yang dapat 'mengkalibrasi' definisi kata-kata sensorik (seperti 'merah', 'kasar', 'manis', 'bau') dengan membandingkannya langsung dengan input dunia nyata melalui serangkaian sensor mikro yang tertanam di sampul dan halamannya. Tujuannya adalah menciptakan definisi yang paling objektif dan akurat. Namun, proyek itu menjadi bencana. Sensor olfaktorinya, terutama, terbukti terlalu sensitif. Mereka bereaksi berlebihan terhadap hampir semua bau, tetapi memiliki 'alergi' katastrofik terhadap senyawa sulfur kompleks yang ditemukan dalam... ya, Anda bisa menebaknya, durian. Reaksi terhadap durian begitu hebat—menyebabkan getaran, perubahan halaman acak, dan bahkan 'pembuatan definisi spontan'—sehingga proyek itu dibatalkan, dan semua prototipe diperintahkan untuk dihancurkan. Jelas, setidaknya satu unit berhasil lolos.
+
+"Jadi... jadi ini bukan sihir," gumam Profesor Aksara, campuran lega dan ngeri membanjiri dirinya. "Ini hanya... teknologi yang sangat, sangat buruk."
+
+Ia menjelaskan temuannya kepada Mbakyu Durianingsih dan Inspektur Kata Kusut. Mbakyu Durianingsih tampak sedikit kecewa. "Oh, jadi bukan karena kekuatan magis durian saya?" tanyanya. "Tapi tetap saja hebat, kan? Kamus bisa mencium bau!" Ia langsung melihat potensi bisnis baru.
+
+Inspektur Kata Kusut mendengarkan dengan saksama, lalu dengan tenang merobek formulir 7B dan Lampirannya. "Baiklah," katanya. "Karena ada penjelasan teknis, meskipun absurd, ini tidak lagi masuk dalam yurisdiksi BBBBTL. Ini mungkin masalah Departemen Artefak Teknologi Gagal dan Berpotensi Memalukan." Ia mengangguk sopan, memasukkan kembali mapnya, dan pergi, kemungkinan besar untuk mencari formulir yang tepat untuk departemen tersebut.
+
+Bagaimana resolusinya? Profesor Aksara tidak bisa mematikan sensor kamus tanpa merusaknya secara permanen. Ia juga, anehnya, mulai merasa sedikit terikat pada benda leksikal yang rewel ini. Jadi, ia mencapai kompromi. Ia menetapkan 'zona bebas bau' di apartemennya, sebuah sudut yang diventilasi dengan baik di mana KBIA bisa 'beristirahat' tanpa terprovokasi. Ia bahkan mulai membacakan definisi kata-kata yang menenangkan seperti 'tenang', 'harmoni', dan 'udara segar pegunungan' untuk kamusnya setiap malam sebelum tidur.
+
+Mbakyu Durianingsih, selalu penuh ide, meluncurkan layanan baru di pasarnya: "Sesi Terapi Relaksasi Aromatik untuk Perangkat Elektronik Sensitif (Termasuk Kamus)". Ia mengklaim Durian 'Bisikan Sutra'-nya memiliki frekuensi bau yang sempurna untuk menenangkan sirkuit yang tegang. Anehnya, beberapa orang dengan ponsel yang sering hang atau laptop yang rewel mulai mencoba terapinya.
+
+Kehidupan Profesor Aksara tidak pernah kembali sepenuhnya teratur. Masih ada hari-hari di mana KBIA tiba-tiba bergetar hebat hanya karena tetangga sebelah memasak sesuatu yang agak pedas. Tapi Profesor belajar untuk hidup dengan sedikit kekacauan—dan bau. Kadang-kadang, di sore hari yang tenang, ia akan membawa KBIA-nya ke taman kota yang jauh dari pasar, duduk di bangku, dan membacakan definisi 'bunga liar' atau 'rumput hijau'. Kamusnya akan berdengung lembut, hampir seperti mendengkur. Namun, jika angin bertiup dari arah yang salah, membawa aroma samar dari Pasar Senggol Aroma, getaran familiar itu akan kembali, pengingat lembut bahwa di dunia ini, beberapa hal—seperti kamus yang sensitif dan buah yang kontroversial—ditakdirkan untuk memiliki hubungan yang rumit dan sangat, sangat berbau. Dan narator cerita ini, yang sejak awal meragukan kewarasan semua pihak yang terlibat, hanya bisa mengangkat bahu dan bertanya-tanya kapan kamus itu akhirnya akan memutuskan untuk menulis ulang seluruh konsep tentang kesopanan aromatik.
+
+---
+**Illustration:** "A middle-aged, scholarly man (Professor Alvino Aksara) wearing glasses is nervously trying to soothe a ridiculously large, ornate dictionary (KBIA) that is vibrating intensely and spitting out small index cards with absurd definitions written on them. Next to them, a cheerful, robust woman (Mbakyu Durianingsih) proudly holds up a large, spiky durian fruit ('Runtuh Logika') towards the dictionary as if offering a cure. In the background, a stiff, bureaucratic man (Inspector Kata Kusut) is meticulously filling out an overly complicated form, oblivious to the chaos. The scene takes place in a cluttered apartment filled with books. Style: humorous, slightly surreal cartoon."

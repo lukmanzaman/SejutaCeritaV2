@@ -1,0 +1,128 @@
+# Mandikola di Antara Gelembung Konspirasi
+
+## Fenomena Lengket yang Menggemparkan
+
+Kelurahan Gelembung Jaya, sebuah nama yang sejujurnya lebih terdengar seperti merek permen karet daripada sebuah unit administrasi pemerintahan tingkat rendah, sedang dilanda sebuah fenomena. Bukan fenomena alam seperti hujan katak atau gerhana matahari cincin kawin, melainkan fenomena yang jauh lebih… lengket. Namanya Mandikola.
+
+Mandikola, bagi yang belum terinisiasi ke dalam kultus kebersihan terbaru ini, adalah praktik sederhana namun revolusioner: mandi menggunakan minuman bersoda. Bukan sembarang soda, tentu saja. Haruslah FizzBizz Ultra Pop, varian "Ledakan Semesta Rasa Beri Biru", yang menurut iklan memiliki tingkat efervesensi optimal untuk mengangkat kotoran sekaligus memberikan sensasi "kesegaran kosmik" pada kulit. Iklan tersebut, harus diakui, tidak menyebutkan efek samping berupa lapisan tipis lengket yang menarik perhatian setiap serangga pejalan kaki dalam radius lima meter.
+
+Adalah Blasius "Bling-Bling" Wibowo, seorang pria yang namanya terdengar seperti hasil tabrakan antara santo dan toko perhiasan diskon, yang mempopulerkan tren ini. Blasius, seorang *influencer* lokal dengan jumlah pengikut yang secara misterius selalu bertambah tepat 100 setiap Selasa ketiga bulan ganjil, mengunggah video dirinya berendam dalam bak mandi penuh FizzBizz Ultra Pop berwarna biru elektrik. "Rasakan pori-pori Anda bernyanyi!" serunya dalam video itu, sementara gelembung-gelembung menari-nari di sekitar hidungnya yang agak terlalu mancung untuk ukuran standar kelurahan. "Ini bukan sekadar mandi, ini adalah baptisan menuju kesegaran hakiki!"
+
+Dan warga Kelurahan Gelembung Jaya, entah karena terhipnotis oleh kilau gigi Blasius atau sekadar bosan dengan rutinitas mandi air biasa yang membosankan, menyambutnya dengan antusiasme yang biasanya hanya diperuntukkan bagi diskon minyak goreng atau pertandingan final turnamen gaple antar-RT. Dalam sekejap, aroma manis buatan dan desisan samar mulai menguar dari kamar mandi-kamar mandi di seluruh penjuru kelurahan. Penjualan FizzBizz Ultra Pop meroket, mengalahkan penjualan air mineral galon dan obat sakit kepala sekaligus.
+
+Namun, tidak semua orang bersorak gembira menyambut era baru kebersihan berkarbonasi ini. Salah satunya adalah Pak Sabar. Ironisnya, nama "Sabar" adalah sesuatu yang semakin menipis dari dirinya seiring meningkatnya popularitas Mandikola. Pak Sabar adalah petugas kebersihan kelurahan, seorang pria paruh baya dengan kumis melintang yang tampaknya menyerap kesedihan dunia seperti spons dan dedikasi pada pekerjaannya yang nyaris bersifat mistis. Baginya, Mandikola bukanlah baptisan kesegaran, melainkan kutukan lengket yang mengubah trotoar menjadi perangkap lalat raksasa dan selokan menjadi sungai beraroma permen.
+
+"Dulu," keluh Pak Sabar pada sapu lidinya suatu pagi, saat sedang berjuang melepaskan sandal jepit seorang warga dari trotoar depan kantor kelurahan yang kini memiliki daya rekat setara lem super, "masalah terbesar saya adalah daun kering dan bungkus gorengan. Sekarang? Sekarang saya harus berurusan dengan aglomerasi gula terkaramelisasi yang mengeras seperti beton prasejarah dan menarik koloni semut sebesar anak kucing. Kemarin saya lihat ada semut mencoba membawa kabur kunci motor Pak RT. Kunci motor! Dunia sudah terbalik, Sapu."
+
+Sapu lidinya, tentu saja, tidak menjawab, hanya bergoyang sedikit tertiup angin pagi yang anehnya beraroma beri biru samar.
+
+Efek Mandikola tidak berhenti pada masalah kebersihan eksternal. Beberapa warga melaporkan fenomena aneh. Gigi mereka menjadi sangat putih berkilau, begitu berkilau hingga bisa digunakan sebagai cermin darurat atau, dalam satu kasus yang terdokumentasi oleh catatan kaki tak resmi kelurahan, sebagai suar untuk memandu pesawat kecil yang tersesat. Kulit mereka memang menjadi halus, sangat halus, tetapi juga memancarkan daya tarik aneh bagi serangga bersayap dan, yang lebih mengkhawatirkan, bagi para penjual asuransi yang entah bagaimana bisa mendeteksi aroma keputusasaan finansial di balik kelembutan artifisial itu. Dan tentu saja, ada masalah saluran pembuangan yang mulai menunjukkan gejala protes. Suara gemericik air di pipa-pipa digantikan oleh suara serak tersendat, seolah-olah pipa itu sendiri menderita radang tenggorokan akibat terlalu banyak menelan cairan manis dan berkarbonasi.
+
+## Gelembung-Gelembung Kecurigaan Mulai Pecah
+
+Seperti halnya gelembung soda yang mencapai permukaan dan pecah, demikian pula gelembung ketenangan (yang artifisial) di Kelurahan Gelembung Jaya. Pemicunya sederhana: FizzBizz Ultra Pop varian "Ledakan Semesta Rasa Beri Biru" mulai langka.
+
+Awalnya hanya desas-desus. Ibu Laksmi, pemilik Warung Serba Ada "Sumber Rejeki Walau Sedikit", yang biasanya memiliki tumpukan botol FizzBizz biru elektrik setinggi lemari es, mulai menggelengkan kepala dengan tatapan kosong pada pelanggan yang ke-sekian kalinya menanyakan stok. "Habis, Mas. Kosong melompong. Distributornya bilang ada 'gangguan rantai pasok efervesen'. Entah apa pula itu artinya," katanya, sambil mengelap konter yang anehnya terasa sedikit lengket meski sudah dibersihkan tiga kali.
+
+Kelangkaan ini memicu reaksi berantai yang bisa diprediksi dalam komunitas mana pun yang tiba-tiba kehilangan sumber kebahagiaan artifisialnya. Pertama datang kepanikan. Warga mulai menyerbu warung-warung dan minimarket di kelurahan tetangga, memborong sisa-sisa FizzBizz Ultra Pop seperti segerombolan belalang digital yang menyerbu diskon *flash sale*. Harga di pasar gelap meroket. Sebotol FizzBizz biru kini dihargai setara dengan tiga kilogram telur ayam atau, menurut rumor yang beredar di grup WhatsApp ibu-ibu PKK, satu sesi konsultasi dengan Blasius "Bling-Bling" Wibowo tentang cara mendapatkan kilau gigi serupa.
+
+Kemudian datanglah tahap saling menyalahkan dan teori konspirasi, yang menyebar lebih cepat daripada jamur di musim hujan atau gosip di kantor kelurahan. Siapa dalang di balik kelangkaan soda suci ini?
+
+Teori pertama menyalahkan produsen FizzBizz itu sendiri. "Ini trik marketing!" seru seorang bapak berkumis tebal di pos ronda, sambil menggebrak meja karambol. "Mereka sengaja bikin langka biar harganya naik! Kapitalis gelembung!"
+
+Teori kedua menuding pemerintah. "Pasti ada pajak soda rahasia yang baru!" bisik seorang ibu di pasar, matanya melirik ke kiri dan kanan seolah agen intelijen pajak sedang menyamar sebagai penjual kangkung. "Mereka mau kita kembali mandi pakai air sumur yang membosankan itu!"
+
+Namun, teori yang paling populer dan paling penuh warna melibatkan sosok misterius yang dikenal sebagai "Si Penghilang Desis". Tidak ada yang pernah melihatnya, tetapi deskripsinya beredar luas: sosok berjubah gelap (atau mungkin hanya jaket hujan kebesaran), bergerak di malam hari, bersenjatakan alat aneh yang bisa menyedot karbonasi dari botol soda tanpa membukanya. Motifnya? Diduga ia adalah pemimpin gerakan bawah tanah anti-gelembung yang fanatik, yang percaya bahwa karbonasi adalah biang keladi kemalasan berpikir dan kerusakan moral masyarakat modern. Beberapa bahkan berspekulasi bahwa Si Penghilang Desis adalah mantan karyawan FizzBizz yang dipecat karena mencoba menambahkan rasa brokoli ke dalam formula soda.
+
+Pak Waras, Lurah Kelurahan Gelembung Jaya, seorang pria yang namanya merupakan contoh ironi paling kejam dari takdir (karena kebijakannya seringkali jauh dari kata 'waras'), mencoba menenangkan warganya. "Harap tenang, Bapak-bapak, Ibu-ibu! Pemerintah Kelurahan sedang menginvestigasi masalah ini!" serunya melalui pengeras suara mobil dinasnya yang knalpotnya mengeluarkan asap beraroma vanila samar (hasil modifikasi iseng ajudannya). Namun, upaya Pak Lurah hanya seperti mencoba memadamkan api unggun dengan pistol air. Kecurigaan sudah terlanjur menggelembung.
+
+Sementara itu, Pak Sabar, dalam dunianya yang lengket dan beraroma beri biru, melihat kelangkaan soda ini dengan perspektif yang berbeda. Baginya, ini adalah secercah harapan. Mungkin, hanya mungkin, jika soda itu hilang, kelurahan akan kembali normal. Trotoar akan kembali menjadi tempat berjalan yang aman, bukan arena seluncur es gula. Semut-semut akan kembali ke habitat aslinya, bukan mencoba mendirikan koloni di gagang pintu rumah warga. Dan yang terpenting, saluran pembuangan mungkin akan bisa bernapas lega kembali. Oh, betapa ia merindukan suara gemericik air yang normal dan membosankan.
+
+## Investigasi di Perut Bumi (yang Lengket)
+
+Harapan Pak Sabar untuk kembali ke normalitas yang tidak lengket ternyata berumur pendek. Kelangkaan FizzBizz Ultra Pop memang sedikit mengurangi frekuensi Mandikola, tetapi efek residu lengket dan, yang lebih parah, penyumbatan saluran pembuangan, justru mencapai tingkat kritis. Saluran-saluran di bawah Kelurahan Gelembung Jaya kini bukan hanya tersumbat, tetapi juga mengeluarkan suara-suara aneh di malam hari – suara serak, berdeguk, dan sesekali terdengar seperti seseorang mencoba minum satu galon air melalui sedotan kopi.
+
+Pak Lurah Waras, didorong oleh tekanan publik dan bau manis menyengat yang mulai merembes ke ruang kerjanya, akhirnya mengambil tindakan. Tindakan itu, seperti biasa, melibatkan pendelegasian tugas ke tingkat paling bawah hierarki kelurahan. "Pak Sabar," titah Pak Lurah dalam sebuah pertemuan darurat yang diadakan di bawah pohon mangga depan kantor (karena aula kelurahan sedang digunakan untuk lomba menghias botol FizzBizz bekas), "Anda adalah garda terdepan kebersihan kita. Saya menugaskan Anda untuk melakukan inspeksi mendalam ke sistem drainase kita. Cari tahu apa penyebab penyumbatan total ini. Mungkin… mungkin ini ada hubungannya dengan Si Penghilang Desis itu?"
+
+Pak Sabar menelan ludah, yang terasa agak manis. Investigasi mendalam ke sistem drainase Kelurahan Gelembung Jaya adalah tugas yang bahkan tidak akan dia harapkan menimpa musuh bebuyutannya (jika dia punya). Saluran itu gelap, lembab, dan kini, beraroma seperti pabrik permen yang meledak. Tapi perintah adalah perintah, terutama jika datang dari atasan yang namanya Waras tapi keputusannya seringkali… yah, Anda tahu.
+
+Berbekal peralatan seadanya – senter yang baterainya sering redup di saat genting, sepatu bot karet setinggi lutut yang dipinjam dari koperasi kelurahan, sebuah pengait besi panjang yang biasanya digunakan untuk mengambil sampah dari got, dan pelindung kepala darurat berupa tutup panci aluminium yang diikatkan ke dahi dengan tali rafia – Pak Sabar memulai ekspedisinya ke perut bumi Kelurahan Gelembung Jaya.
+
+Begitu penutup lubang got utama di dekat Warung Ibu Laksmi dibuka, aroma manis yang memabukkan langsung menyeruak, begitu pekat hingga Pak Sabar merasa giginya ikut ngilu. Dengan enggan, ia menuruni tangga besi yang licin oleh lapisan tipis sesuatu yang mirip jeli beri biru.
+
+Di bawah sana, pemandangannya surealis. Dinding beton saluran dilapisi endapan kristal gula berwarna biru pucat yang berkilauan redup diterpa cahaya senternya. Air limbah yang mengalir lambat tampak kental dan berbusa samar, mengeluarkan desisan lembut yang konstan. Baunya bukan lagi sekadar manis, tapi manis yang sudah melewati batas kewajaran, manis yang membuat hidung berkerut dan perut mual.
+
+Pak Sabar berjalan hati-hati menyusuri terowongan, cahaya senternya menari-nari di dinding lengket. Ia melewati percabangan-percabangan pipa yang lebih kecil, masing-masing mengeluarkan suara degukan yang berbeda-beda, menciptakan simfoni perut kembung bawah tanah yang mengerikan. Ia melihat gumpalan-gumpalan aneh mengapung di aliran air – sisa-sisa label botol, gumpalan rambut yang menyatu dengan gula, dan sesekali, sebuah tutup botol FizzBizz yang mengapung seperti perahu kecil di lautan sirup.
+
+Semakin dalam ia masuk, semakin aneh suara yang didengarnya. Suara sedotan raksasa itu semakin jelas. *Slurrrp… gluk… slurrrp…* Disertai suara gesekan aneh, seperti kuku besar yang menggaruk beton. Pak Sabar mulai merasa bulu kuduknya berdiri, bukan hanya karena lembab, tapi karena firasat buruk yang dingin dan lengket.
+
+Kemudian, senternya menyorot sesuatu yang membuatnya berhenti total. Di dinding saluran, ada bekas cakaran. Besar. Jauh lebih besar dari cakaran kucing atau tikus got terbesar sekalipun. Polanya aneh, melengkung dan dalam. Dan di lantai saluran, di antara endapan gula, ada jejak-jejak aneh, seperti sisik besar yang terseret.
+
+"Si Penghilang Desis tidak mungkin punya kuku sebesar ini," gumam Pak Sabar pada dirinya sendiri, suaranya menggema aneh di terowongan. "Kecuali dia… seekor beruang yang sangat peduli pada kesehatan gigi masyarakat?" Firasatnya mengatakan ini bukan ulah manusia, berjubah atau tidak. Sesuatu yang lain, sesuatu yang sangat aneh, sedang terjadi di bawah jalanan Kelurahan Gelembung Jaya yang lengket.
+
+## Sidang Darurat Kelurahan dan Eskalasi Absurditas
+
+Sementara Pak Sabar berjibaku dengan misteri lengket di bawah tanah, di permukaan, situasi semakin memanas seperti wajan penggorengan yang lupa dimatikan. Pak Lurah Waras, merasa investigasi Pak Sabar berjalan terlalu lambat (atau mungkin karena ia mulai bosan dengan bau vanila dari knalpot mobil dinasnya), memutuskan untuk menggelar Sidang Darurat Kelurahan Terbuka. Tujuannya, seperti yang tertera di undangan yang dicetak di balik brosur FizzBizz Ultra Pop bekas, adalah "Mencari Solusi Komprehensif dan Sinergis untuk Krisis Efervesensi yang Melanda Kita Semua."
+
+Sidang diadakan di lapangan voli kelurahan, satu-satunya area terbuka yang cukup luas dan relatif tidak terlalu lengket. Warga berbondong-bondong datang, membawa tikar, kursi lipat, dan opini mereka yang sama-sama kuat. Udara dipenuhi dengungan antisipasi dan, tentu saja, aroma samar beri biru yang kini menjadi parfum permanen kelurahan.
+
+Sidang dibuka oleh Pak Lurah dengan pidato panjang lebar yang penuh dengan jargon birokrasi kosong seperti "optimalisasi potensi gelembung", "sinergitas elemen kesegaran", dan "membangun ekosistem mandi yang berkelanjutan". Intinya, ia tidak tahu apa yang harus dilakukan tetapi ingin terlihat sibuk.
+
+Kemudian, lantai dibuka untuk umum. Dan kekacauan pun dimulai.
+
+Kelompok pro-Mandikola, yang dipimpin secara tidak resmi oleh seorang ibu rumah tangga bernama Ibu Jubaedah yang kulitnya kini berkilau seperti porselen di bawah sinar matahari, menuntut agar pemerintah segera mengatasi kelangkaan FizzBizz. "Ini hak asasi kami untuk mandi dengan sensasi kosmik!" serunya, mengacungkan botol FizzBizz kosong. "Kulit saya tidak pernah sehalus ini! Memang benar semut-semut jadi sering mampir ke ruang tamu, tapi itu harga kecil untuk kelembutan surgawi!"
+
+Kelompok kontra-Mandikola, yang terdiri dari warga yang lebih konservatif dan para pemilik toko kelontong yang kesal karena lantainya selalu lengket, balas berteriak. "Mandikola itu pemborosan! Merusak lingkungan! Membuat sandal jepit menempel di lantai!" teriak Pak Bejo, pemilik bengkel tambal ban. "Kembalikan mandi air biasa! Air itu murah, meriah, dan tidak menarik kecoa!"
+
+Di tengah perdebatan sengit itu, muncullah Blasius "Bling-Bling" Wibowo, sang *influencer* Mandikola. Ia datang terlambat, dengan gaya dramatis, mengenakan jubah mandi satin berwarna biru elektrik yang serasi dengan warna FizzBizz. Giginya berkilau membutakan saat ia merebut mikrofon dari Pak Lurah.
+
+"Saudara-saudara sebangsa dan se-kelurahan!" suaranya menggelegar, diperkuat oleh sistem suara sewaan yang kualitasnya meragukan. "Jangan dengarkan para penyebar ketakutan! Mandikola adalah evolusi! Penelitian pseudo-ilmiah yang saya lakukan sendiri di kamar mandi saya membuktikan bahwa molekul karbonasi dalam FizzBizz Ultra Pop dapat menstimulasi chakra kebersihan dan meningkatkan aura positif hingga 73,4 persen! Kelangkaan ini? Jelas sabotase!"
+
+"Sabotase oleh siapa?" teriak seseorang dari kerumunan.
+
+Mata Blasius menyipit dramatis. "Oleh dia! Si Penebar Ketakutan! Si Anti-Gelembung! Si Penghilang Desis!"
+
+Nama itu seperti bensin yang disiramkan ke api. Kerumunan bergemuruh. Teori-teori liar beterbangan. Ada yang bilang Si Penghilang Desis adalah agen rahasia dari produsen sabun batangan. Ada yang bilang dia adalah hantu penunggu selokan yang tidak suka airnya jadi manis. Ada yang bilang dia adalah Pak Sabar sendiri, yang menyamar untuk menghentikan tren yang merepotkannya.
+
+Pak Sabar, tentu saja, tidak ada di sana untuk membela diri. Ia masih berada di bawah tanah, semakin dekat dengan sumber suara *slurrrp* yang misterius, tidak menyadari bahwa ia telah menjadi salah satu tersangka utama dalam drama absurd di permukaan. Fokus massa kini terarah pada sosok hantu Si Penghilang Desis, sebuah pengalihan sempurna dari masalah sebenarnya yang sedang mengintai di kedalaman saluran pembuangan yang beraroma permen. Pak Lurah Waras, melihat kesempatan untuk mengalihkan kemarahan warga dari dirinya, dengan sigap membentuk "Satgas Pemburu Si Penghilang Desis", yang anggotanya terdiri dari para pemuda karang taruna yang lebih antusias daripada kompeten. Eskalasi absurditas di Kelurahan Gelembung Jaya telah mencapai puncaknya.
+
+## Penemuan di Dasar Saluran yang Berkarbonasi
+
+Jauh dari hiruk-pikuk perburuan hantu Si Penghilang Desis di permukaan, Pak Sabar terus merangsek lebih dalam ke labirin lengket di bawah Kelurahan Gelembung Jaya. Suara *slurrrp* dan gesekan kini begitu dekat, begitu keras, hingga tutup panci di kepalanya bergetar pelan. Aroma manisnya begitu menyengat, ia bersumpah bisa merasakan giginya mulai larut.
+
+Ia sampai di sebuah ruang pertemuan saluran yang lebih besar, tempat beberapa pipa raksasa bermuara. Dan di sanalah ia melihatnya.
+
+Di tengah ruangan, sebagian tubuhnya terendam dalam aliran limbah biru kental, adalah sumber dari semua suara aneh dan kelangkaan soda. Itu bukan Si Penghilang Desis. Itu bukan beruang penggemar kebersihan gigi. Itu adalah… seekor trenggiling.
+
+Tapi ini bukan trenggiling biasa yang mungkin Anda temui di buku pelajaran biologi atau dokumenter alam liar. Trenggiling ini berukuran raksasa, sebesar mobil sedan kecil. Sisiknya yang biasanya berwarna coklat kusam kini memiliki semburat biru kehijauan yang aneh, dan beberapa di antaranya tampak berkilauan seperti dilapisi kristal gula. Dan yang paling aneh, mulutnya yang panjang dan moncongnya yang biasanya digunakan untuk menyedot semut, kini menempel erat pada salah satu pipa saluran pembuangan terbesar, mengeluarkan suara *slurrrp* yang memekakkan telinga. Dari ujung pipa itu, menetes cairan biru FizzBizz Ultra Pop.
+
+Pak Sabar terpaku, senternya gemetar di tangannya. Otaknya berputar mencoba memproses pemandangan absurd di depannya. Seekor trenggiling mutan raksasa, kecanduan soda, bersembunyi di saluran pembuangan, dan rupanya dialah penyebab kelangkaan FizzBizz serta penyumbatan saluran? Logika menyerah, melambaikan bendera putih, dan pergi berlibur ke tempat yang lebih rasional.
+
+Trenggiling raksasa itu tampaknya tidak menyadari kehadiran Pak Sabar, terlalu asyik dengan 'minuman'nya. Sesekali ia mengeluarkan suara seperti sendawa basah yang bergema di seluruh ruangan. Pak Sabar memperhatikan sekeliling. Ruangan itu penuh dengan botol-botol FizzBizz kosong yang sudah penyok dan tumpukan endapan gula yang menggunung. Rupanya, trenggiling ini tidak hanya menyedot sisa Mandikola dari saluran, tapi entah bagaimana juga berhasil 'mencuri' pasokan langsung dari sumbernya – mungkin dari pipa-pipa yang terhubung ke toko-toko di atas, atau bahkan langsung dari jalur distribusi bawah tanah pabrik FizzBizz yang kebetulan melewati area tersebut (sebuah kebetulan arsitektur perkotaan yang hanya mungkin terjadi di tempat seperti Kelurahan Gelembung Jaya).
+
+Bagaimana trenggiling ini bisa jadi sebesar ini dan kecanduan soda? Pak Sabar samar-samar teringat rumor tentang limbah pabrik FizzBizz yang kadang-kadang 'bocor' ke sungai kecil di pinggir kelurahan. Mungkin ini adalah hasil mutasi yang tidak disengaja, sebuah produk sampingan dari penciptaan "Ledakan Semesta Rasa Beri Biru"? Penjelasan itu sama absurdnya dengan situasinya, tapi setidaknya itu *sesuatu*.
+
+Konfrontasi tampaknya tak terhindarkan, meskipun Pak Sabar tidak tahu bagaimana cara mengkonfrontasi seekor trenggiling soda raksasa. Haruskah ia menawarkan permen mint sebagai penawar? Atau mencoba bernegosiasi dengan bahasa isyarat?
+
+Sebelum Pak Sabar sempat memutuskan tindakan (atau kemungkinan besar, kabur sambil berteriak), trenggiling itu selesai minum. Ia melepaskan moncongnya dari pipa dengan suara *plop* yang basah, lalu menoleh. Matanya yang kecil, biasanya tampak damai pada trenggiling normal, kini memancarkan kilau biru demam gula yang sedikit menyeramkan. Ia melihat Pak Sabar. Pak Sabar melihatnya. Tutup panci di kepala Pak Sabar terasa seperti pertahanan yang sangat tidak memadai.
+
+Trenggiling itu membuka mulutnya, bukan untuk menyerang, tetapi untuk mengeluarkan sendawa paling keras dan paling beraroma beri biru yang pernah didengar Pak Sabar. Gelombang udara manis menerpanya, hampir membuatnya pingsan. Kemudian, dengan gerakan lamban yang mengejutkan untuk ukurannya, trenggiling itu berbalik dan mulai merangkak menuju terowongan yang lebih gelap di sisi lain ruangan, meninggalkan Pak Sabar sendirian dalam keheningan yang tiba-tiba, hanya ditemani suara tetesan soda terakhir dari pipa dan bau manis yang abadi. Misteri kelangkaan soda dan penyumbatan saluran telah terpecahkan, dengan cara yang paling tidak terduga dan paling lengket.
+
+## Resolusi yang Tidak Terlalu Menyegarkan
+
+Berita tentang penemuan trenggiling soda raksasa oleh Pak Sabar menyebar di permukaan seperti tumpahan FizzBizz di lantai keramik – cepat, lengket, dan agak sulit dipercaya. Satgas Pemburu Si Penghilang Desis dibubarkan dengan sedikit rasa malu (dan banyak pertanyaan tentang penggunaan dana operasional untuk membeli keripik singkong). Fokus kelurahan kini beralih pada masalah baru: bagaimana cara mengeluarkan monster manis dari perut bumi mereka?
+
+Proses "evakuasi" trenggiling itu sendiri menjadi legenda kelurahan, sebuah cerita yang diceritakan dengan berbagai versi yang semakin absurd setiap kali diulang. Tidak ada yang benar-benar tahu detailnya. Satu versi menyebutkan tim ahli biologi kelautan (yang entah kenapa dipanggil untuk masalah darat) mencoba memancingnya keluar dengan umpan berupa kue tar raksasa rasa beri biru. Versi lain mengklaim Blasius "Bling-Bling" Wibowo berhasil menghipnotisnya dengan kilau giginya dan membujuknya pindah ke sistem saluran pembuangan kelurahan sebelah. Versi yang paling mungkin (dan paling membosankan) adalah bahwa tim dari dinas pekerjaan umum, setelah beberapa hari perencanaan yang penuh kebingungan dan perdebatan tentang ukuran jaring yang tepat, entah bagaimana berhasil menggiringnya keluar dan merelokasinya ke "suatu tempat yang jauh dan tidak ada akses mudah ke minuman bersoda" – sebuah deskripsi yang sangat ambigu dan tidak meyakinkan.
+
+Yang jelas, trenggiling itu pergi. Suara *slurrrp* dari bawah tanah berhenti. Saluran pembuangan, setelah dibersihkan secara besar-besaran (sebuah operasi yang memerlukan berton-ton soda kue dan doa), mulai berfungsi kembali dengan normal, mengeluarkan suara gemericik air yang merdu dan membosankan – musik terindah di telinga Pak Sabar.
+
+Pasokan FizzBizz Ultra Pop perlahan kembali normal. Namun, kelangkaan sebelumnya telah meninggalkan bekas. Harganya terlanjur naik, dan pasar gelap soda, meskipun tidak seramai dulu, masih beroperasi di sudut-sudut kelurahan yang gelap dan lengket. Mandikola tidak lagi menjadi tren massal, tetapi menjadi semacam ritual mewah bagi segelintir orang yang mampu (atau cukup nekat).
+
+Namun, Kelurahan Gelembung Jaya tidak pernah benar-benar sama. Setelah merasakan sensasi mandi non-air, beberapa warga mulai bereksperimen. Muncul tren-tren baru yang lebih kecil dan lebih aneh: Mandi Jus Kedondong (dipercaya mengencangkan kulit, walau sedikit gatal), Mandi Kuah Soto (konon memberikan aroma gurih yang tahan lama), dan bahkan, dalam satu kasus ekstrem yang melibatkan seorang pensiunan guru fisika, Mandi Teh Tarik Dingin (alasannya terlalu rumit untuk dijelaskan di sini, melibatkan tegangan permukaan dan teori chaos).
+
+Pak Sabar kembali ke rutinitasnya. Trotoar tidak lagi selengket dulu, tapi ia masih sesekali menemukan jejak-jejak aneh – kilauan biru samar di sudut jalan, atau bau manis yang tak bisa dijelaskan tertiup angin malam. Ia mencoba menceritakan kisah trenggiling soda itu beberapa kali, tetapi orang-orang hanya tersenyum maklum, menepuk pundaknya, dan menyarankannya untuk mengambil cuti. Kisahnya terlalu absurd, bahkan untuk Kelurahan Gelembung Jaya.
+
+Akhir cerita ini, seperti rasa FizzBizz Ultra Pop setelah beberapa jam dibiarkan terbuka, terasa sedikit datar dan ambigu. Kemana perginya trenggiling soda itu? Apakah ia akan kembali? Apakah limbah pabrik akan menciptakan makhluk aneh lainnya? Dan yang terpenting, apakah warga Kelurahan Gelembung Jaya akan pernah belajar untuk mandi dengan air biasa saja? Jawabannya, mungkin, tertiup angin yang masih membawa aroma samar beri biru, melayang di antara gelembung-gelembung kehidupan yang absurd.
+
+---
+**Illustration:** "A giant, slightly blue-tinted pangolin, as large as a small car, is awkwardly situated in a large, grimy concrete sewer tunnel. Its long snout is comically stuck into a large pipe opening on the wall, from which a trickle of electric-blue soda drips. Empty, dented blue soda bottles litter the sugary, sticky floor of the tunnel. A weary-looking sanitation worker (Pak Sabar), wearing rubber boots and a makeshift helmet made from a saucepan tied with string, stands frozen a short distance away, shining a weak flashlight beam onto the bizarre scene, his face a mask of disbelief and mild horror. The tunnel walls glisten with a crystalline blue sugar residue."

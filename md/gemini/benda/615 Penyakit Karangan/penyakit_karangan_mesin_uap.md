@@ -1,0 +1,80 @@
+# Ketika Uap Memasuki Pembuluh Darah
+
+Sindrom aneh ini bermula bukan dengan batuk atau demam, melainkan dengan hasrat tak tertahankan untuk memoles benda-benda logam hingga berkilau membutakan dan kecenderungan mendesis pelan saat merasa puas. Di Kepulauan Uap Mengepul, sebuah gugusan pulau imajiner yang ekonominya secara misterius bergantung pada produksi sambal terasi berkualitas ekspor dan reparasi mesin uap antik, penyakit baru ini menyebar lebih cepat daripada gosip tentang topi baru Pak Lurah yang bisa memprediksi cuaca (prediksinya seringkali salah, tapi topinya tetap populer). Penyakit ini dinamai "Demam Ketel," sebuah kondisi medis fiktif yang membuat penderitanya terobsesi dengan segala hal berbau uap dan mekanika presisi rendah.
+
+## Gejala Pertama dan Secangkir Kopi Basi
+
+Kasus pertama yang tercatat secara resmi (dalam buku catatan berbintik oli milik Dokter Pambudi, satu-satunya praktisi medis merangkap montir paruh waktu di Pulau Asap Barat) adalah Tuan Solehudin, seorang pensiunan guru kaligrafi yang selama hidupnya dikenal membenci kebisingan dan minyak pelumas. Suatu Selasa pagi, Tuan Solehudin ditemukan oleh istrinya sedang mencoba memasang peluit lokomotif mini di ceret air panas mereka. Ketika ditanya, ia hanya menjawab dengan suara serak berirama, "Tekanan... perlu dijaga. Efisiensi... adalah kunci," sambil tangannya tanpa sadar menggosok-gosok gagang pintu lemari es hingga catnya mengelupas.
+
+Gejala lain segera menyusul pada korban-korban berikutnya: keinginan kuat untuk minum air rendaman arang batok kelapa, kemampuan meniru suara berbagai jenis katup pelepas tekanan dengan akurasi mengkhawatirkan, dan penglihatan yang kabur kecuali jika melihat objek melalui kacamata las yang dipinjam dari bengkel sebelah. Yang paling aneh adalah perubahan pola tidur; penderita Demam Ketel hanya bisa terlelap jika diiringi suara dengkuran mesin uap atau rekaman suara piston yang bergerak naik turun (tersedia dalam format kaset dan piringan hitam di toko musik lokal, "Melodi Korosi").
+
+Dokter Pambudi, seorang pria tambun dengan kumis melintang yang selalu berbau campuran minyak tanah dan balsam, awalnya mengira ini hanyalah kasus keracunan kopi basi massal. Teorinya didasarkan pada fakta bahwa satu-satunya kedai kopi di pulau itu, "Kopi Klotok," baru-baru ini bereksperimen dengan metode penyeduhan menggunakan mesin espresso modifikasi yang ditenagai oleh generator uap mini hasil rakitan sendiri. Generator tersebut sering mengeluarkan bunyi-bunyi ganjil dan asap berwarna ungu pekat, yang oleh pemilik kedai, Mas Bejo, diklaim sebagai "indikator cita rasa optimal." Namun, setelah menganalisis sampel kopi (dan secara tidak sengaja membuat stetoskopnya bergetar hebat selama tiga jam), Dokter Pambudi menyimpulkan bahwa masalahnya lebih kompleks daripada sekadar kafein berkualitas meragukan.
+
+Ia mulai mencatat korelasi antara tingkat keparahan gejala dengan kedekatan tempat tinggal pasien dengan jalur pipa uap utama yang mengular di bawah tanah pulau, sebuah sistem warisan dari era industri awal yang kini lebih banyak berfungsi sebagai tempat jemuran darurat dan sarang biawak metropolitan. Sesuatu yang berhubungan dengan uap jelas menjadi pemicunya, tapi apa?
+
+## Mesin Uap Raksasa di Bawah Alun-Alun
+
+Di jantung Pulau Asap Barat, tepat di bawah alun-alun tempat warga biasa mengadakan lomba makan kerupuk pakai sumpit dan senam poco-poco gaya bebas, tersembunyi sebuah rahasia besar: Mesin Uap Megalitikum "Si Jago Knalpot". Mesin ini bukan sekadar peninggalan sejarah; menurut legenda urban yang paling dipercaya (dan sering diceritakan dengan tambahan bumbu dramatis oleh penjual cilok setempat), Si Jago Knalpot adalah sumber energi utama pulau, sekaligus pengatur ritme kehidupan tak kasat mata. Dibangun oleh seorang insinyur eksentrik bernama Profesor Edibran Wongsokartono pada abad entah keberapa, mesin ini konon ditenagai oleh campuran batu bara kualitas super, semangat gotong royong warga saat kerja bakti, dan sedikit air mata kebahagiaan bayi yang baru lahir (komponen terakhir ini masih diperdebatkan keabsahannya).
+
+Profesor Edibran sendiri menghilang secara misterius setelah uji coba terakhir mesin tersebut, meninggalkan catatan samar yang hanya berisi diagram roda gigi yang rumit, resep sambal petai rahasia, dan sebuah kalimat "Jangan pernah memoles tuas nomor tujuh dengan lap basah." Selama bertahun-tahun, mesin itu bekerja tanpa henti di bawah tanah, dengkurannya menjadi semacam white noise latar bagi kehidupan pulau. Hanya segelintir tetua adat dan teknisi senior Perusahaan Uap Daerah (PUD) yang tahu cara mengakses dan merawatnya, sebuah tugas yang lebih mirip ritual daripada pekerjaan teknis.
+
+Namun, belakangan ini, Si Jago Knalpot mulai menunjukkan tanda-tanda penuaan atau mungkin... kebosanan. Dengkuran ritmisnya sesekali diselingi batuk kering mekanis dan suara mendesis yang tidak biasa, mirip suara kucing marah terperangkap dalam kaleng biskuit. Teknisi PUD, dipimpin oleh Pak Broto yang terkenal mampu mendiagnosis masalah mesin hanya dengan menempelkan telinganya ke pipa terdekat, dibuat pusing tujuh keliling. Mereka sudah mencoba mengganti oli, mengencangkan baut, bahkan membacakan puisi-puisi Chairil Anwor di depan ruang bakar utama, tapi mesin itu tetap rewel.
+
+Tanpa sepengetahuan mereka, getaran aneh dan frekuensi uap yang tidak stabil dari Si Jago Knalpot inilah yang merambat melalui jaringan pipa tua, meresonansi dengan struktur molekuler tertentu dalam tubuh warga (terutama mereka yang secara genetik rentan terhadap irama monoton dan memiliki kadar besi sedikit lebih tinggi dalam darah), dan memicu Demam Ketel. Penyakit ini, pada dasarnya, adalah respons biologis yang salah kaprah terhadap simfoni mekanik yang sumbang. Tubuh penderita secara naluriah mencoba "menyinkronkan" diri dengan mesin yang rusak, menghasilkan obsesi dan perilaku aneh bertema uap.
+
+## Dokter Pambudi dan Teori Resonansi Sambal
+
+Dokter Pambudi, setelah malam panjang ditemani tiga teko kopi (kali ini dari merek lain yang lebih dapat diandalkan) dan tumpukan buku manual mesin diesel tua (ia merasa ini cukup relevan), akhirnya sampai pada sebuah hipotesis yang cukup gila bahkan untuk standar Kepulauan Uap Mengepul. Ia menyebutnya "Teori Resonansi Sambal Harmonik Terinduksi Uap."
+
+Intinya, ia berteori bahwa uap dari Si Jago Knalpot tidak hanya membawa energi panas, tetapi juga semacam "informasi frekuensi" yang kacau. Frekuensi kacau ini berinteraksi secara aneh dengan senyawa capsaicin dalam sambal terasi, makanan pokok mayoritas warga pulau. Kombinasi getaran uap tak stabil dan molekul pedas inilah yang, menurut Dokter Pambudi, mengganggu keseimbangan neurotransmiter di otak, khususnya bagian yang mengatur apresiasi terhadap seni kaligrafi dan ketidaksukaan pada suara berisik.
+
+"Jadi," jelas Dokter Pambudi kepada Pak Broto dan beberapa warga yang cukup berani mendekati kliniknya yang kini dipenuhi roda gigi bekas dan kaleng oli kosong, "Ini bukan sekadar penyakit. Ini adalah... semacam kesalahpahaman fisika kuantum tingkat lanjut yang melibatkan selera pedas. Solusinya bukan obat, tapi... penyetelan ulang frekuensi."
+
+Pak Broto mengernyit. "Penyetelan ulang frekuensi? Maksud Dokter, kita perlu menyetel ulang Si Jago Knalpot?"
+
+"Tepat!" seru Dokter Pambudi, matanya berbinar seperti bohlam 15 watt yang baru diganti. "Tapi kita tidak bisa sembarangan menyetelnya. Kita perlu tahu frekuensi yang 'benar'. Frekuensi asli yang dirancang Profesor Edibran."
+
+Masalahnya, tidak ada yang tahu frekuensi asli itu. Catatan Profesor Edibran lebih banyak membahas tingkat kepedasan sambal yang ideal daripada spesifikasi teknis mesin raksasanya. Pencarian frekuensi yang hilang ini pun dimulai, melibatkan penyelidikan arsip desa yang lembap, wawancara dengan keturunan jauh Profesor Edibran (yang ternyata lebih tertarik membahas resep sambal daripada fisika uap), dan upaya sia-sia menerjemahkan coretan-coretan di dinding ruang kontrol Si Jago Knalpot yang lebih mirip karya seni abstrak daripada petunjuk teknis.
+
+Sementara itu, Demam Ketel terus menyebar. Alun-alun kini dipenuhi warga yang berbaris rapi meniru gerakan piston, sesekali berhenti untuk memoles tiang bendera atau bangku taman dengan lengan baju mereka. Ekonomi pulau mulai goyah karena para perajin sambal terlalu sibuk mendengarkan suara desisan pipa bocor untuk mengulek cabai.
+
+## Penemuan Tak Terduga di Gudang Barang Bekas
+
+Harapan datang dari tempat yang tak terduga: gudang barang bekas milik Pak Kliwon, seorang kolektor barang antik eksentrik yang mengklaim memiliki hubungan batin dengan semua benda berkarat. Di antara tumpukan radio transistor mati, kaki palsu kayu sebelah kanan, dan koleksi tutup botol limun langka, tersembunyi sebuah benda kecil yang tampak tidak penting: sebuah kotak musik mekanis berbentuk lokomotif uap mini. Kotak musik ini sudah lama rusak, engkolnya macet dan musiknya bisu.
+
+Adalah Susi, asisten Dokter Pambudi yang juga seorang penggemar berat teka-teki silang dan reparasi jam tangan, yang menemukannya saat mencari suku cadang untuk stetoskop Dokter Pambudi yang kembali berulah. Susi, dengan kesabaran seorang santo dan ketelitian seorang ahli bom, berhasil membongkar kotak musik itu. Di dalamnya, di antara pegas dan roda gigi mungil, ia menemukan sebuah silinder logam kecil dengan ukiran not balok yang sangat halus.
+
+Dokter Pambudi segera dipanggil. Setelah membersihkan silinder itu dengan hati-hati menggunakan kapas dan sedikit minyak kayu putih (satu-satunya pelarut non-industri yang tersedia), mereka berhasil membaca rangkaian nada tersebut. Itu bukan melodi biasa. Polanya aneh, melompat-lompat, namun memiliki semacam keteraturan matematis yang ganjil.
+
+"Ini dia!" pekik Dokter Pambudi. "Ini bukan lagu untuk kotak musik biasa. Ini... ini adalah representasi sonik dari frekuensi operasi Si Jago Knalpot! Profesor Edibran yang cerdik menyembunyikannya dalam bentuk melodi!"
+
+Teorinya adalah, jika melodi ini dimainkan dengan benar dan diperkuat, getarannya bisa "mengingatkan" Si Jago Knalpot akan ritme aslinya, menyetel ulang mesin raksasa itu dan secara otomatis menyembuhkan warga dari Demam Ketel melalui efek resonansi balik. Ini adalah ide yang sangat tidak masuk akal, namun di Kepulauan Uap Mengepul, ketidakmasukakalan seringkali merupakan jalur tercepat menuju solusi.
+
+## Konser Penyetelan Ulang Frekuensi
+
+Menyelenggarakan "Konser Penyetelan Ulang Frekuensi" tentu saja bukan perkara mudah. Pertama, mereka membutuhkan instrumen yang mampu memainkan melodi aneh dari silinder kotak musik dengan volume dan presisi yang cukup untuk mencapai Si Jago Knalpot di bawah tanah. Setelah berbagai percobaan gagal (termasuk mencoba menggunakan klakson kapal feri dan gamelan desa), solusi datang dari Pak Broto. Ia mengusulkan untuk memodifikasi salah satu katup pelepas tekanan utama Si Jago Knalpot itu sendiri, mengubahnya menjadi semacam organ uap raksasa yang bisa dikontrol nadanya.
+
+Proses modifikasi berlangsung menegangkan, diiringi bunyi dentingan logam, umpatan tertahan para teknisi PUD, dan sesekali suara "Chuff... chuff... bagus..." dari Tuan Solehudin yang kini menjadi konsultan tidak resmi proyek tersebut. Sementara itu, Dokter Pambudi dan Susi bekerja keras menerjemahkan not balok dari silinder menjadi instruksi tekanan uap yang bisa dipahami oleh sistem kontrol katup modifikasi.
+
+Hari H konser tiba. Alun-alun dipenuhi warga, sebagian besar masih dalam pengaruh Demam Ketel, bergoyang pelan mengikuti irama internal mereka sendiri. Di tengah alun-alun, sebuah konsol kontrol darurat didirikan, terhubung ke katup organ uap di bawah tanah melalui serangkaian kabel dan pipa tembaga yang dipoles mengkilap. Dokter Pambudi berdiri di depan konsol, memegang sebuah kunci Inggris besar sebagai tongkat konduktor. Susi duduk di sampingnya, siap menyesuaikan tekanan mikro. Pak Broto dan timnya bersiaga di ruang mesin, siap menangani kemungkinan ledakan atau kebocoran tak terduga.
+
+Dengan anggukan khidmat dari Dokter Pambudi, konser dimulai. Nada pertama, sebuah siulan uap panjang dan rendah, menggema dari bawah tanah, membuat beberapa penderita Demam Ketel tersentak kaget. Perlahan, Dokter Pambudi mulai memainkan melodi aneh dari Profesor Edibran. Suara organ uap itu tidak merdu dalam arti konvensional; nadanya melengking, kadang serak, kadang menggelegar, persis seperti suara mesin uap yang sedang bercerita.
+
+Awalnya tidak terjadi apa-apa. Warga masih bergoyang tak tentu arah. Namun, ketika melodi mencapai bagian tengah yang kompleks, sesuatu mulai berubah. Si Jago Knalpot di bawah tanah seolah merespons. Dengkuran kasarnya mulai melunak, ritmenya menjadi lebih teratur, menyamai tempo melodi yang dimainkan Dokter Pambudi. Getaran halus merambat melalui tanah alun-alun.
+
+Kemudian, satu per satu, warga yang menderita Demam Ketel mulai berhenti bergoyang. Ekspresi bingung muncul di wajah mereka, seolah baru saja terbangun dari mimpi panjang tentang roda gigi dan cerobong asap. Tuan Solehudin tiba-tiba menatap ceret di tangannya (ia membawanya ke mana-mana) dengan pandangan jijik. "Kenapa ada peluit di sini?" gumamnya. Keinginan untuk memoles logam memudar, digantikan oleh hasrat normal seperti ingin minum es teh manis atau mengeluh tentang harga cabai.
+
+Melodi terus dimainkan hingga nada terakhir, sebuah siulan uap tinggi yang jernih dan panjang, yang kemudian perlahan menghilang, meninggalkan keheningan yang hampir terlupakan di alun-alun. Si Jago Knalpot kini mendengkur dengan ritme yang tenang dan stabil, seperti raksasa mekanik yang puas setelah tidur siang yang nyenyak. Demam Ketel telah sembuh.
+
+## Epilog: Kehidupan Normal (Versi Uap Mengepul)
+
+Kehidupan di Kepulauan Uap Mengepul perlahan kembali normal, atau setidaknya senormal mungkin untuk tempat yang mengandalkan mesin uap purba dan sambal terasi. Dokter Pambudi kembali ke praktik medisnya, meskipun sekarang ia juga menerima pasien mesin ringan (sepeda, mesin jahit, tapi tidak menerima keluhan tentang mesin cuci otomatis – ia menganggapnya terlalu canggih dan kurang berjiwa). Kotak musik lokomotif mini itu kini dipajang di kliniknya sebagai pengingat akan wabah teraneh dalam sejarah pulau.
+
+Si Jago Knalpot terus beroperasi dengan lancar, kini dengan jadwal perawatan rutin yang mencakup pemutaran rekaman melodi Profesor Edibran seminggu sekali untuk menjaga "mood"-nya tetap baik. Para mantan penderita Demam Ketel tidak lagi mendesis atau memoles gagang pintu, meskipun beberapa melaporkan mimpi aneh sesekali tentang terbang di atas awan uap sambil mengendarai piston raksasa. Kedai Kopi Klotok milik Mas Bejo akhirnya mengganti generator uapnya dengan model listrik standar, meskipun kopinya terasa sedikit kurang "berkarakter" menurut pelanggan setia.
+
+Tuan Solehudin kembali mengajar kaligrafi, namun kini dengan sentuhan baru: ia sering menggunakan tinta berwarna oli mesin untuk karya-karyanya dan sesekali menggambar roda gigi kecil di sudut kanvasnya. Ia mengklaim itu sebagai "pengembangan gaya artistik pasca-resonansi."
+
+Dan begitulah, misteri Demam Ketel terpecahkan, bukan dengan antibiotik atau vaksin, melainkan dengan konser uap, teori fisika sambal, dan penemuan tak terduga di gudang barang bekas. Di Kepulauan Uap Mengepul, logika memang seringkali berjalan di jalur yang berbeli-belok dan kadang-kadang mengeluarkan sedikit asap, persis seperti mesin uap tua yang dicintai warganya.
+
+---
+**Illustration:** "A whimsical scene in an Indonesian town square: Doctor Pambudi, a portly man with a large mustache, conducts a giant, steaming pipe organ emerging from the ground using a large wrench as a baton. Around him, villagers previously obsessed with steam engines are slowly snapping out of their trance, looking confusedly at shiny objects they were polishing. In the background, a giant, friendly-looking steam engine smiles subtly from beneath the square, puffs of clean white steam forming musical notes."

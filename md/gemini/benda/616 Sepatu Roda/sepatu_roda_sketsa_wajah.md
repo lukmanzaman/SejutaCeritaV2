@@ -1,0 +1,130 @@
+# Goresan Roda di Aspal Jiwa
+
+Pak Sugeng, seorang pensiunan akuntan yang hidupnya selama ini sekaku neraca saldo, menemukan sepasang sepatu roda antik di loteng rumahnya. Bukan sepatu roda biasa, ternyata. Benda peninggalan kakek buyutnya yang eksentrik ini, yang ia namai "Roda Rupa", memiliki kemampuan ajaib: menggambar sketsa wajah hiper-realistis di permukaan apapun yang dilaluinya. Masalahnya, sketsa itu tak hanya akurat secara fisik, tapi juga menangkap pikiran terdalam atau nasib konyol subjeknya, menciptakan kekacauan sosial di Kelurahan Kembang Kertas yang sudah cukup aneh.
+
+## Bab 1: Penemuan di Loteng Berdebu dan Ambisi yang Terlambat
+
+Pak Sugeng memutuskan pensiun dini bukan karena lelah menghitung untung rugi perusahaan tekstil tempatnya bekerja selama empat dekade. Ia pensiun karena tiba-tiba merasa angka-angka mulai balas menatapnya dengan tatapan menghakimi. Angka 7, khususnya, tampak selalu menyeringai sinis dari laporan keuangan. Maka, di usia 58 tahun, dengan pesangon yang cukup untuk membeli persediaan teh tubruk kualitas sedang selama satu windu, ia mengabdikan diri pada ketidakjelasan.
+
+Rutinitas barunya melibatkan banyak duduk termenung di teras, mengamati pergerakan awan yang menurutnya kurang efisien, dan sesekali menyiram tanaman bonsai yang bentuknya ia paksa menyerupai diagram alir proses audit. Suatu Selasa Kliwon yang gerah, saat sedang mencari sumber suara 'kriuk' misterius di langit-langit (yang ternyata hanya cicak keseleo), ia memberanikan diri naik ke loteng. Loteng rumah warisan itu adalah zona terlarang imajiner yang ia ciptakan sendiri, dipenuhi debu setebal buku besar akuntansi dan sarang laba-laba yang arsitekturnya menentang hukum fisika dasar.
+
+Di antara tumpukan majalah mode usang tahun 70-an (yang menampilkan pria berkumis tebal dengan celana cutbray warna mustard) dan sebuah gramofon yang enggan mengakui keberadaan musik digital, Pak Sugeng menemukan sebuah peti kayu berukir naga bersin. Di dalamnya, terbungkus kain beludru warna ungu pudar yang baunya seperti nostalgia dan kapur barus, tergeletak sepasang sepatu roda. Bukan sepatu roda plastik ceria zaman sekarang, melainkan sepatu roda *quad* model kuno, dengan rangka besi kokoh yang mulai berkarat di beberapa bagian dan roda kayu yang tampak keras kepala. Yang aneh, di bagian tumit masing-masing sepatu, terukir motif wajah tersenyum samar.
+
+"Wah, peninggalan Kakek Buyut Gandrung," gumam Pak Sugeng. Kakek Buyut Gandrung adalah figur legendaris dalam keluarga, dikenal sebagai penemu resep sambal terasi yang bisa membuat orang menangis sambil tertawa dan seorang filsuf paruh waktu yang percaya bahwa alam semesta berputar pada poros sebatang serai. Konon, kakek buyutnya juga gemar meluncur di jalanan kampung pada dini hari, entah untuk apa.
+
+Sebuah percikan aneh—yang bukan berasal dari korsleting listrik imajiner di otaknya—muncul di benak Pak Sugeng. Sebuah ambisi yang terlambat, atau mungkin hanya kebosanan stadium lanjut. "Bagaimana kalau aku belajar main sepatu roda?" pikirnya. "Setidaknya lebih dinamis daripada menunggu awan membentuk formasi neraca lajur." Ia membersihkan sepatu roda itu dengan lap yang sebelumnya digunakan untuk mengelap figura foto pernikahannya, mengabaikan debu yang beterbangan membentuk pola-pola geometris tak beraturan di udara. Sepatu itu ia namai "Roda Rupa", karena ukiran wajah di tumitnya mengingatkannya pada topeng-topeng pertunjukan rakyat yang ekspresinya ambigu.
+
+## Bab 2: Luncuran Pertama dan Potret Tak Terduga Pak Kumis
+
+Mempelajari sepatu roda di usia yang tak lagi muda, bagi seorang mantan akuntan yang keseimbangan tubuhnya lebih cocok untuk duduk di kursi ergonomis, adalah sebuah tantangan. Pak Sugeng memulainya di ruang tamu, berpegangan pada bufet jati warisan mertua sambil mencoba berdiri tegak. Hasilnya lebih mirip tarian eksperimental yang gagal daripada olahraga. Setelah beberapa kali nyaris mencium lantai keramik motif bunga aster dan membuat guci Dinasti Ming palsu pemberian tetangga bergoyang mengkhawatirkan, ia memutuskan untuk berlatih di luar, di jalanan kompleks yang sepi pada jam-jam tertentu.
+
+Ia memilih waktu subuh, saat satu-satunya saksi mata adalah embun pagi dan beberapa kucing liar yang sedang rapat koordinasi pembagian wilayah kekuasaan. Dengan helm sepeda anaknya (yang sudah kuliah semester akhir di jurusan Tata Boga Lintas Dimensi) dan pelindung lutut bekas main *skateboard* keponakannya, Pak Sugeng tampak seperti ksatria abad pertengahan yang tersesat di era modern dan salah kostum.
+
+Luncuran pertamanya adalah sebuah epope singkat tentang gravitasi dan martabat yang hilang. Ia berhasil meluncur sekitar tiga meter sebelum akhirnya melakukan pendaratan tak terencana di atas tumpukan daun kering yang dikumpulkan petugas kebersihan semalam. Namun, saat ia bangkit sambil mengaduh dan membersihkan daun dari telinganya, ia melihat sesuatu yang aneh di aspal tempat ia tadi berusaha menjaga keseimbangan.
+
+Di permukaan aspal yang kasar itu, tercetak sebuah sketsa wajah. Bukan goresan kapur atau cat, melainkan seolah-olah aspal itu sendiri berubah warna membentuk garis-garis halus. Wajah itu adalah wajah Pak Kumis, penjual bubur ayam langganannya yang terkenal dengan kumisnya yang lebih lebat dari hutan Amazon mini. Sketsanya luar biasa detail, menangkap kerutan di sudut mata Pak Kumis dan sehelai uban yang menyembul gagah berani dari kumisnya. Tapi ada yang lebih aneh. Di bawah sketsa itu, tergambar gelembung pikiran kecil berisi gambar... seekor ayam jago memakai mahkota.
+
+"Aneh," gumam Pak Sugeng, mengira itu hanya imajinasinya atau efek samping dari benturan kepalanya dengan aspal (meski ia memakai helm). Ia mencoba meluncur lagi, kali ini lebih hati-hati, menyusuri jalanan depan rumah Pak RT yang terkenal galak tapi diam-diam suka menonton telenovela Meksiko. Lagi-lagi, setelah beberapa meter meluncur dengan gaya bebek mabuk, ia berhenti. Dan di belakangnya, di aspal, muncul sketsa wajah Pak RT, lengkap dengan ekspresi tegang menahan tangis saat menonton adegan perpisahan Esmeralda dan Jose Armando di layar TV khayalan.
+
+Pak Sugeng mulai curiga. Ia mencoba meluncur lurus (atau selurus mungkin) melewati depan pos ronda yang kosong. Tidak ada sketsa. Ia mencoba berbelok sedikit. Muncul sketsa tiang listrik dengan ekspresi bosan. Ia mencoba meluncur mundur (yang berakhir dengan ia duduk keras di aspal). Muncul sketsa bokongnya sendiri, untungnya tidak terlalu detail.
+
+"Jangan-jangan..." Pak Sugeng menatap Roda Rupa di kakinya. Ukiran wajah di tumit sepatu itu seolah menyeringai lebih lebar. Ia teringat cerita samar tentang Kakek Buyut Gandrung yang kadang 'melukis dengan kakinya'. Selama ini ia kira itu hanya metafora puitis untuk tarian aneh kakeknya. Ternyata, mungkin lebih harfiah dari itu. Roda Rupa bukan sekadar sepatu roda antik. Roda Rupa adalah alat sketsa berjalan. Dan sepertinya, alat ini punya selera humor yang agak aneh dan kemampuan membaca pikiran atau memprediksi hal-hal remeh.
+
+## Bab 3: Roda Rupa dan Rahasia Kelurahan Kembang Kertas
+
+Kelurahan Kembang Kertas, tempat Pak Sugeng menghabiskan masa pensiunnya, bukanlah kelurahan biasa. Selain nama yang terdengar seperti kerajinan tangan anak SD, kelurahan ini punya beberapa keunikan. Pertama, populasi kurcaci taman (garden gnome) yang tidak proporsional. Hampir setiap rumah memiliki setidaknya satu, dan bentuknya seringkali tidak standar: ada kurcaci memegang ponsel jadul, kurcaci melakukan pose yoga, bahkan kurcaci yang memakai kostum superhero lokal yang kurang terkenal, "Kapten Singkong". Beberapa warga bersumpah melihat kurcaci-kurcaci itu berpindah posisi di malam hari, tapi biasanya dianggap sebagai efek samping kebanyakan minum kopi tubruk lokal yang kadar kafeinnya setara bahan bakar roket.
+
+Kedua, adanya kompetisi layang-layang tahunan yang sangat sengit, di mana strategi sabotase halus seperti mengolesi benang gelasan dengan balsam otot atau menerbangkan layangan berbentuk kepala mantan pacar lawan adalah hal yang lumrah. Ketiga, kelurahan ini memiliki jaringan merpati pos tidak resmi yang dikelola oleh seorang pensiunan pegawai kantor pos bernama Pak Basuki Merpati, yang mengklaim merpatinya bisa mengantar surat berisi keluhan filosofis tentang makna kehidupan.
+
+Pak Sugeng, dengan penemuan barunya, merasa semakin menjadi bagian dari keanehan kelurahan ini. Ia mulai bereksperimen dengan Roda Rupa secara diam-diam. Ia meluncur melewati pot bunga bugenvil kesayangan istrinya. Hasilnya: sketsa bunga bugenvil yang tampak sedang mengeluh kepanasan dan diam-diam mendambakan pupuk kandang impor dari Swiss. Ia meluncur di dekat kucing belang tiga yang sedang tidur di atas pagar. Hasilnya: sketsa kucing itu sedang bermimpi dikejar tikus raksasa yang membawa kontrak asuransi jiwa.
+
+Kemampuan Roda Rupa ternyata tidak terbatas pada makhluk hidup. Sepatu roda itu bisa mensketsa benda mati seolah-olah mereka punya perasaan dan pikiran kompleks. Sketsa tiang listrik yang bosan, sketsa pagar bambu yang iri pada pagar besi tempa di seberang jalan, sketsa batu kerikil yang merenungkan kefanaan eksistensinya (sebelum dilindas sepeda).
+
+Pak Sugeng, dengan jiwa akuntannya, mulai mencoba mengkategorikan jenis-jenis sketsa yang dihasilkan. Ada 'Sketsa Realita Dasar' (hanya gambar fisik), 'Sketsa Pikiran Terkini' (seperti Pak Kumis dan ayam bermahkota), 'Sketsa Emosi Terpendam' (Pak RT dan telenovela), dan yang paling mengganggu, 'Sketsa Prediksi Konyol Jangka Pendek'. Kategori terakhir ini muncul saat ia tak sengaja meluncur di dekat tempat sampah umum. Muncul sketsa tempat sampah itu dengan panah menunjuk ke arah langit, diikuti gambar seekor burung camar yang menjatuhkan dompet tepat ke dalamnya. Pak Sugeng menunggu beberapa menit, dan benar saja, seekor burung camar (yang entah datang dari mana di tengah kota) terbang melintas dan menjatuhkan sesuatu yang berkilau. Bukan dompet, melainkan bungkus permen hologram bekas. Cukup dekat, pikir Pak Sugeng. Roda Rupa punya potensi, tapi akurasinya perlu ditingkatkan. Mungkin perlu dikalibrasi ulang?
+
+Ia mulai terobsesi. Setiap pagi buta, ia berlatih, bukan lagi untuk keseimbangan, tapi untuk mengontrol hasil sketsa. Ia mencoba berbagai kecepatan, sudut kemiringan, bahkan jenis permukaan. Aspal menghasilkan garis tebal dan dramatis. Paving block menghasilkan efek mozaik yang menarik. Tanah lembek menghasilkan sketsa impresionis yang agak kabur. Ia bahkan mencoba meluncur di atas selembar koran bekas, menghasilkan sketsa wajah redaktur koran itu yang sedang pusing memikirkan judul berita utama.
+
+Namun, mengontrol Roda Rupa ternyata lebih sulit daripada menyeimbangkan anggaran defisit. Sepatu itu punya 'kemauan' sendiri. Kadang, ia ingin menggambar hal-hal sepele. Di lain waktu, ia bersikeras menangkap momen-momen pribadi yang seharusnya tidak terungkap. Pak Sugeng merasa seperti sedang menunggangi kuda liar berbakat seni yang temperamental.
+
+## Bab 4: Insiden Festival Jajanan Pasar dan Wajah Bu Retno
+
+Setiap tahun, Kelurahan Kembang Kertas mengadakan Festival Jajanan Pasar dan Atraksi Aneh. Acara ini adalah puncak kalender sosial kelurahan, menampilkan lomba makan kerupuk sambil berdiri satu kaki, kontes mirip selebriti lokal (biasanya dimenangkan oleh orang yang sama setiap tahun karena kebetulan mirip dengan penyanyi dangdut era 90-an yang sudah jarang tampil), dan tentu saja, puluhan lapak jajanan dari getuk lindri psikedelik hingga cilok isi keju mozarella asap.
+
+Pak Sugeng, didorong oleh rasa percaya diri semu setelah berhasil mensketsa potret seekor kecoa yang tampak sedang merencanakan liburan ke Bali (lengkap dengan kacamata hitam mini), memutuskan untuk 'memamerkan' kemampuan barunya—atau lebih tepatnya, kemampuan Roda Rupa. Ia tidak berniat memberitahu siapa pun tentang keajaiban sepatu itu; ia hanya ingin merasakan sensasi meluncur di tengah keramaian, mungkin sambil tak sengaja menghasilkan beberapa sketsa 'artistik' di area paving block alun-alun kecil kelurahan.
+
+Ini adalah keputusan yang akan ia sesali lebih dalam daripada saat ia salah menginput pajak PPN senilai ratusan juta rupiah (untungnya ketahuan sebelum dilaporkan).
+
+Festival berlangsung meriah. Aroma sate ayam bercampur dengan bau gula aren dari lapak es cendol dan parfum melati Ibu-ibu PKK. Pak Sugeng, dengan Roda Rupa terpasang mantap, helm terpasang agak miring, dan senyum kaku, mencoba meluncur pelan di pinggir kerumunan. Awalnya berjalan lancar. Ia berhasil melewati lapak penjual kembang gula tanpa insiden, hanya meninggalkan sketsa samar permen kapas berbentuk awan kumulonimbus di paving block.
+
+Namun, saat ia mencoba bermanuver menghindari sekelompok anak kecil yang bermain kejar-kejaran sambil membawa balon gas berbentuk ikan lele, keseimbangannya goyah. Ia meluncur tak terkendali ke arah panggung utama, tempat Bu Retno, ketua RW sekaligus kepala Satgas Keamanan dan Ketertiban Festival (dan pemilik suara paling melengking se-kelurahan), sedang memberikan pidato sambutan tentang pentingnya membuang sampah tusuk sate pada tempatnya.
+
+Pak Sugeng mencoba mengerem dengan teknik yang ia lihat di video tutorial daring (yang melibatkan gerakan kaki rumit menyerupai tarian kecak versi gagal), tapi malah membuatnya berputar. Dalam putaran panik itulah, roda-roda Roda Rupa menari liar di atas lantai panggung kayu yang baru dipel.
+
+Ketika Pak Sugeng akhirnya berhenti (dengan menabrak tiang sound system dan menyebabkan suara 'ngiiiiing' memekakkan telinga), semua mata tertuju padanya. Tapi bukan hanya padanya. Mereka juga menatap lantai panggung di belakangnya. Di sana, tergambar dengan jelas dan detail yang memalukan, sketsa wajah Bu Retno. Bukan wajah Bu Retno yang sedang berpidato dengan wibawa (atau setidaknya berusaha tampil wibawa), melainkan wajah Bu Retno dengan gelembung pikiran besar di atas kepalanya. Di dalam gelembung itu, tergambar Bu Retno sedang asyik bermain game *online* di ponselnya, lengkap dengan avatar prajurit wanita berarmor minim dan nama akun "RatuGebuk69".
+
+Keheningan melanda alun-alun. Bahkan suara penjual es potong mendadak lenyap. Bu Retno, yang pidatonya terinterupsi, menoleh ke belakang. Wajahnya memerah padam, kontras dengan sketsa di lantai yang menangkap ekspresi konsentrasi saat bermain game. Pak Sugeng ingin sekali bumi terbelah dan menelannya utuh, atau setidaknya Roda Rupa bisa meluncurkannya ke dimensi lain.
+
+## Bab 5: Kecurigaan Mas Joko Pensil Terbang dan Misteri Merpati Pos Filosofis
+
+Insiden di festival menjadi buah bibir terpanas di Kelurahan Kembang Kertas, mengalahkan gosip tentang Pak RT yang diduga memakai wig dan misteri hilangnya sendal jepit kiri jamaah salat Jumat. Pak Sugeng menjadi figur publik dadakan, separuh dianggap seniman jalanan eksentrik, separuh lagi dianggap orang iseng yang kurang kerjaan dan mungkin perlu dirukiah. Bu Retno, sementara itu, mengeluarkan dekrit tidak resmi: Pak Sugeng dilarang mendekati area publik dengan 'alat transportasi anehnya' itu. Reputasi RatuGebuk69 harus dijaga.
+
+Kekacauan ini menarik perhatian Mas Joko Pensil Terbang. Mas Joko adalah seniman sketsa wajah semi-profesional kelurahan, yang biasanya mangkal di dekat taman bermain dengan modal pensil 2B, kertas gambar A4, dan senyum optimistis. Disebut 'Pensil Terbang' bukan karena pensilnya bisa terbang (meskipun ia pernah mencoba melatih seekor burung gereja untuk memegang pensil, tapi gagal total), melainkan karena kecepatan tangannya dalam membuat sketsa—meski hasilnya seringkali lebih mirip karikatur daripada potret realistis.
+
+Mas Joko merasa terusik. Selama ini, ia adalah maestro sketsa wajah tak tertandingi di Kembang Kertas. Kemunculan 'karya seni aspal' Pak Sugeng yang detailnya mengalahkan kamera DSLR terbaru membuatnya penasaran sekaligus iri. Bagaimana bisa seorang pensiunan akuntan tiba-tiba menghasilkan karya selevel itu, di atas aspal pula?
+
+"Pasti ada triknya," gumam Mas Joko sambil mengamati sketsa Bu Retno yang fotonya sudah viral di grup WhatsApp kelurahan. "Mungkin dia pakai proyektor tersembunyi? Atau cat termal? Atau... jangan-jangan dia dibantu jin?"
+
+Kecurigaan Mas Joko membawanya pada investigasi amatir. Ia mulai membuntuti Pak Sugeng (dari jarak aman, karena ia agak takut dengan tatapan kosong Pak Sugeng saat merenungkan angka). Ia melihat Pak Sugeng berlatih subuh hari, meninggalkan jejak-jejak sketsa aneh: sketsa tiang bendera yang sedang galau memilih antara merah atau putih, sketsa pot bunga yang merasa *insecure* dengan ukuran daunnya, sketsa sepeda ontel yang bermimpi menjadi motor gede.
+
+Sementara itu, Pak Sugeng sendiri sedang dilanda dilema. Ia sadar Roda Rupa terlalu 'jujur' dan berpotensi menimbulkan bencana sosial lebih lanjut. Ia mencoba berbagai cara untuk 'menjinakkan' sepatu itu. Ia mencoba mengajaknya bicara (sepatu itu tidak merespons, tapi ukiran wajah di tumitnya tampak sedikit lebih geli). Ia mencoba meminyakinya dengan minyak jelantah (hanya membuatnya bau dan sedikit lebih licin). Ia bahkan mencoba membacakan laporan audit tahunan yang paling membosankan (sepatu itu tampaknya malah tertidur, karena sketsa yang dihasilkan menjadi sangat kabur dan tidak fokus).
+
+Di tengah keputusasaannya, ia mulai memperhatikan fenomena aneh lainnya: merpati-merpati pos milik Pak Basuki Merpati tampak lebih sering hinggap di atap rumahnya. Bukan hanya hinggap, kadang mereka menjatuhkan gulungan kertas kecil yang diikat di kakinya. Isinya bukan pesan biasa, melainkan pertanyaan-pertanyaan filosofis singkat: "Jika roda berputar, apakah waktu juga menggelinding?", "Apakah aspal punya perasaan?", "Bisakah sebuah sketsa menangkap aroma penyesalan?".
+
+Pak Sugeng awalnya mengabaikan pesan-pesan aneh itu, menganggapnya sebagai bagian dari keeksentrikan Pak Basuki. Namun, suatu hari, seekor merpati menjatuhkan gulungan kertas tepat di atas Roda Rupa yang sedang ia lap. Isinya: "Kontrol bukan tentang menekan, tapi memahami aliran. Seperti tinta yang meresap, biarkan roda menemukan ritmenya. Salam, Merpati Bijak #7."
+
+Pak Sugeng tercenung. Apakah merpati-merpati ini tahu sesuatu? Ataukah ia hanya terlalu banyak menghirup bau kapur barus dari loteng?
+
+## Bab 6: Intervensi Kurcaci Taman Berbentuk Aneh
+
+Situasi di Kelurahan Kembang Kertas semakin absurd. Sketsa-sketsa Pak Sugeng, meskipun kini ia berusaha membuatnya di tempat tersembunyi, kadang tetap ditemukan warga dan memicu spekulasi liar. Ada yang percaya itu adalah pesan dari leluhur, ada yang menganggapnya sebagai kode rahasia alien, ada pula yang yakin itu adalah kampanye pemasaran terselubung untuk produk pembersih aspal terbaru.
+
+Mas Joko Pensil Terbang semakin frustrasi karena investigasinya buntu. Ia bahkan mencoba membuat sketsa di aspal menggunakan arang, tapi hasilnya lebih mirip gambar anak TK yang baru belajar memegang krayon. Bu Retno masih menyimpan dendam kesumat, dan setiap kali berpapasan dengan Pak Sugeng, ia akan mengeluarkan suara 'hmmph' yang getarannya bisa dirasakan sampai radius lima meter.
+
+Pak Sugeng sendiri merasa terjebak. Ia tidak bisa berhenti menggunakan Roda Rupa—ada semacam daya tarik adiktif dalam menciptakan seni instan di bawah kakinya—tapi ia juga tidak bisa mengontrolnya sepenuhnya. Pesan-pesan dari merpati filosofis semakin membingungkan ("Roda adalah kuas, jiwa adalah kanvas, aspal adalah saksi bisu yang sering diinjak-injak").
+
+Klimaks terjadi pada suatu malam Jumat Kliwon, saat Pak Sugeng sedang berlatih di taman kelurahan yang sepi, mencoba mensketsa patung pahlawan lokal yang kurang dikenal (yang menurut legenda, pernah mengalahkan penjajah hanya dengan tatapan tajam dan seikat daun singkong). Tiba-tiba, ia merasa ada yang mengawasinya. Bukan Mas Joko yang bersembunyi di balik semak-semak (ia sudah pulang karena kehabisan baterai senter), melainkan sesuatu yang lain.
+
+Dari balik deretan tanaman hias dan pot-pot terakota, muncul... para kurcaci taman. Bukan hanya satu atau dua, tapi puluhan. Kurcaci pemegang ponsel, kurcaci beryoga, kurcaci berkostum Kapten Singkong, semua bergerak perlahan, mata porselen mereka menatap Pak Sugeng dengan intensitas yang aneh. Mereka tidak bicara, hanya membentuk formasi setengah lingkaran di sekeliling Pak Sugeng.
+
+Pak Sugeng membeku. Jadi rumor itu benar? Kurcaci-kurcaci ini hidup? Atau ia sudah benar-benar kehilangan kewarasannya?
+
+Salah satu kurcaci, yang bentuknya paling aneh—memakai kacamata baca dan memegang buku tebal bertuliskan "Manual Pengendalian Artefak Beroda"—maju selangkah. Ia tidak bicara, tapi menunjuk ke arah Roda Rupa, lalu menunjuk ke arah patung pahlawan, lalu membuat gerakan meluncur yang anggun (untuk ukuran kurcaci keramik).
+
+Pak Sugeng, entah karena panik atau mendapat ilham mendadak, mengerti. Mungkin. Ia menarik napas dalam, mencoba mengingat pesan merpati tentang 'memahami aliran'. Ia tidak mencoba mengarahkan Roda Rupa dengan paksa. Ia hanya membiarkan kakinya bergerak, mengikuti intuisi, merasakan getaran roda di atas paving block, fokus pada esensi patung pahlawan itu—keheningan, kekokohan, dan mungkin sedikit rasa pegal karena berdiri terus-menerus selama puluhan tahun.
+
+Hasilnya mengejutkan. Di paving block, tercipta sketsa patung pahlawan yang tidak hanya akurat, tapi juga memancarkan aura ketenangan. Tidak ada gelembung pikiran aneh, tidak ada prediksi konyol. Hanya potret yang solid dan bermartabat. Para kurcaci taman mengangguk serempak (yang menimbulkan bunyi 'krak-kruk' keramik pelan), lalu perlahan mundur kembali ke posisi semula di antara tanaman hias, menjadi patung-patung diam sekali lagi.
+
+## Bab 7: Diplomasi Roda Empat dan Resolusi Beraroma Arang
+
+Penemuan Pak Sugeng di taman malam itu menjadi titik balik. Ia menyadari bahwa Roda Rupa tidak perlu dikendalikan dengan paksa, melainkan diajak 'berkolaborasi'. Kuncinya adalah fokus pada subjek dengan niat murni, tanpa keinginan untuk mengorek rahasia atau mencari sensasi. Semakin ia tenang dan menghargai apa yang ia sketsa, semakin 'sopan' pula hasil karya Roda Rupa.
+
+Ia mulai berlatih dengan pendekatan baru ini. Ia mensketsa pohon beringin tua di alun-alun, fokus pada keteduhannya. Hasilnya: potret pohon yang agung tanpa ada catatan pinggir tentang keluhan akar atau gosip antar burung. Ia mensketsa gerobak bakso Pak Kumis (yang sekarang agak menjaga jarak darinya), fokus pada kehangatan dan aroma kaldu. Hasilnya: sketsa gerobak yang mengundang selera, tanpa ada gambar ayam jago bermahkota.
+
+Perlahan tapi pasti, citra Pak Sugeng di kelurahan mulai berubah. Sketsa-sketsa barunya yang muncul sesekali di sudut-sudut jalan yang tak terduga—sketsa kucing mengejar kupu-kupu, sketsa anak kecil tertawa, sketsa bunga sepatu yang mekar—dianggap sebagai seni jalanan yang positif dan misterius. Orang-orang mulai menyebutnya "Pelukis Roda Misterius".
+
+Mas Joko Pensil Terbang akhirnya menyerah pada investigasinya. Ia memutuskan bahwa Pak Sugeng mungkin memang punya bakat terpendam (atau benar-benar dibantu jin, tapi jin yang punya selera seni bagus). Ia malah sesekali meminta tips komposisi gambar pada Pak Sugeng, yang dijawab dengan penjelasan rumit tentang 'debit kredit visual' dan 'amortisasi garis'.
+
+Bagaimana dengan Bu Retno? Pak Sugeng tahu ia harus melakukan sesuatu. Dengan keberanian yang dipupuk oleh dukungan diam-diam dari para kurcaci taman dan merpati filosofis, ia memutuskan untuk melakukan 'diplomasi roda empat'.
+
+Pada suatu sore, ia meluncur dengan hati-hati ke depan rumah Bu Retno. Bu Retno yang sedang menyiram tanaman kaktus mini (yang menurut sketsa Roda Rupa sebelumnya, diam-diam bercita-cita menjadi pohon kelapa) langsung memasang tampang galak. Sebelum Bu Retno sempat mengeluarkan 'hmmph' andalannya, Pak Sugeng melakukan satu luncuran melingkar yang anggun di jalan depan rumahnya.
+
+Di aspal, tercipta sketsa wajah Bu Retno. Kali ini, bukan Bu Retno yang sedang main game. Melainkan Bu Retno yang tersenyum tulus, dengan latar belakang bunga-bunga matahari yang cerah, dan gelembung pikiran kecil berisi gambar piala bertuliskan "Ketua RW Teladan Se-Galaksi Bimasakti". Sketsa itu memancarkan aura kehangatan dan apresiasi.
+
+Bu Retno tertegun. Ia menatap sketsa itu, lalu menatap Pak Sugeng, lalu kembali ke sketsa. Perlahan, kekakuan di wajahnya melunak. Sebuah senyum tipis, sangat tipis, muncul di bibirnya. "Lain kali," katanya, suaranya tidak lagi melengking, "kalau mau gambar, izin dulu. Dan pastikan sudut pengambilannya bagus."
+
+Sejak saat itu, Pak Sugeng dan Roda Rupa menjadi legenda urban yang diterima di Kelurahan Kembang Kertas. Ia tidak pernah mengungkapkan rahasia sepatunya, membiarkan misteri itu tetap ada. Ia terus meluncur di pagi buta, meninggalkan jejak-jejak seni fana di aspal, kadang potret warga, kadang potret benda mati yang diberi jiwa, kadang hanya pola abstrak yang indah. Sketsanya kini lebih bijaksana, kadang lucu, kadang menyentuh, tapi tidak pernah lagi memalukan.
+
+Ia belajar bahwa seni, seperti akuntansi, memerlukan keseimbangan. Dan kadang, alat yang paling aneh bisa menghasilkan keindahan yang paling tak terduga, terutama jika dibantu oleh kurcaci taman yang mengerti manual instruksi dan merpati pos yang gemar berfilsafat. Roda Rupa terus berputar, menggoreskan cerita di aspal jiwa Kelurahan Kembang Kertas, satu luncuran pada satu waktu, meninggalkan aroma samar arang dan nostalgia di udara pagi.
+
+---
+**Illustration:** "A slightly bewildered elderly Indonesian man (Pak Sugeng) wearing antique roller skates and a slightly-too-small bicycle helmet, looking down in surprise at the asphalt street beneath him. The roller skates have left a trail behind him, and on the asphalt is a perfectly rendered charcoal-like sketch of a grumpy-looking woman's face (Bu Retno) with a cartoon thought bubble above it showing her playing an online warrior game on a smartphone. In the background, several quirky garden gnomes (one holding a tiny old cellphone, another doing a yoga pose) are subtly watching the scene with blank ceramic stares from a nearby garden."

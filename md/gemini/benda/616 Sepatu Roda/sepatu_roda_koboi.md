@@ -1,0 +1,108 @@
+# Balada Gesekan Aspal dan Dendam Kaktus
+
+## Kota Dimana Aspal Adalah Mitos
+
+Debu Berputar bukanlah jenis kota yang Anda temukan di peta-peta resmi. Mungkin pernah ada di edisi percobaan peta yang dicetak oleh kartografer yang sedang mengalami hari yang sangat, sangat buruk dan kemungkinan besar salah mengartikan noda kopi sebagai kontur geografis yang signifikan. Kota ini terletak di sebuah lekukan geografis yang tampaknya sengaja dirancang oleh alam semesta untuk menguji batas kesabaran material bangunan dan alas kaki. Pasir, kerikil halus, kerikil kasar, bongkahan batu seukuran kepalan tangan bayi troll, dan sesekali tulang belulang hewan yang kurang beruntung (atau kurang cerdas) mendominasi lanskap perkotaan.
+
+Di tengah kegersangan berdebu ini, terbentang sebuah anomali yang menjadi pusat peradaban—atau setidaknya, pusat aktivitas yang melibatkan pergerakan maju mundur dengan kecepatan bervariasi—yaitu: Sebidang Aspal Keramat. Panjangnya tak lebih dari seratus meter, lebarnya cukup untuk dua orang berdansa tango dengan canggung, dan permukaannya retak-retak seperti senyum seorang penjual minyak ular setelah dagangannya terbukti hanya air selokan berwarna. Aspal ini, menurut legenda setempat yang sangat tidak bisa diandalkan, adalah sisa dari proyek jalan raya antar-negara bagian yang ditinggalkan setelah insinyur utamanya menyadari bahwa ia salah membaca kompas selama enam bulan penuh dan sebenarnya sedang membangun jalan menuju tambang garam yang sudah bangkrut tiga abad lalu.
+
+Namun, bagi warga Debu Berputar, Sebidang Aspal Keramat ini adalah segalanya. Itu adalah Colosseum mereka, arena pacuan kuda mereka, lantai dansa mereka, dan yang paling penting, satu-satunya tempat di radius lima ratus kilometer di mana obsesi kolektif kota ini bisa dipraktikkan dengan tingkat cedera yang (relatif) dapat diterima: bersepatu roda.
+
+Ya, Anda tidak salah baca. Di tengah Wild West yang liar dan berdebu, di mana kuda seharusnya menjadi raja transportasi dan sepatu bot kulit adalah norma fesyen, Debu Berputar adalah surga—atau mungkin lebih tepatnya, purgatorium—bagi para penggila sepatu roda. Koboi-koboi di sini lebih sering terlihat mengencangkan tali sepatu roda daripada pelana kuda. Saloon lokal, "Gurun Goyang," memiliki rak khusus di dekat pintu masuk, bukan untuk topi koboi, tapi untuk menyimpan sepatu roda berbagai model dan tingkat keausan.
+
+## Kedatangan Kilat Licin dan Kegelisahan Roda Karat
+
+Kehidupan di Debu Berputar berjalan dalam ritme gesekan roda dan debu yang beterbangan, hingga suatu hari, segalanya berubah dengan kedatangan kereta kuda (yang ironisnya ditarik oleh dua ekor keledai yang tampak sangat bosan) yang membawa seorang pendatang baru. Namanya Sonny LaRue, tapi ia lebih suka dipanggil "Kilat Licin." Sonny adalah antitesis dari segala sesuatu yang mewakili Debu Berputar. Pakaian koboinya terbuat dari bahan sintetis mengkilap yang warnanya akan membuat bunglon mengalami krisis identitas. Topinya dihiasi lampu LED kecil yang berkedip-kedip mengikuti pola yang tampaknya acak. Dan sepatu rodanya... oh, sepatu rodanya adalah mahakarya teknologi berlebihan. Terbuat dari serat karbon palsu, dilengkapi roda gel transparan yang menyala dalam gelap, sistem pengereman hidrolik mini (yang selalu tampak sedikit bocor), dan bahkan pemutar musik internal yang hanya memainkan satu lagu: versi instrumental disko dari lagu tema film koboi generik.
+
+Kedatangan Sonny "Kilat Licin" LaRue mengguncang tatanan sosial sepatu roda Debu Berputar sampai ke fondasi kerikilnya. Selama bertahun-tahun, ikon tak terbantahkan di Sebidang Aspal Keramat adalah Clarence "Roda Karat" McGee. Clarence adalah koboi tua dengan kumis melintang selebar sayap burung kondor kecil dan tatapan mata yang menyimpan kebijaksanaan gurun pasir serta sedikit kebingungan kronis. Sepatu rodanya adalah pusaka keluarga, sebuah artefak mengerikan yang rodanya terbuat dari kaleng biskuit bekas yang dipipihkan, dipasang pada sol sepatu bot tua dengan baut dan mur berkarat. Sepatu roda ini berdecit, bergoyang, dan seringkali salah satu rodanya memutuskan untuk mengambil jalan sendiri di tengah manuver penting. Tapi bagi Clarence, itu adalah simbol tradisi, kehormatan, dan kemungkinan besar, tetanus.
+
+"Anak muda jaman sekarang," gerutu Clarence kepada Bartender Saloon Gurun Goyang, seorang pria bernama Jedediah yang memiliki kemampuan unik untuk membersihkan gelas yang sama selama delapan jam tanpa henti, "Mereka pikir lampu kelap-kelip dan rem bocor itu gaya. Padahal, seni sejati bersepatu roda itu ada pada keseimbangan antara kemauan keras dan doa agar rodanya tidak copot."
+
+Sonny, di sisi lain, memandang Clarence dengan campuran antara kasihan dan geli. "Paman," katanya pada Clarence suatu sore di depan Saloon, sambil melakukan putaran mulus yang diakhiri dengan pose dramatis (yang hampir membuatnya tersandung tali sepatunya sendiri), "Sepatu rodamu itu seharusnya ada di museum. Atau mungkin di tempat sampah daur ulang logam. Era baru telah tiba! Era kecepatan, gaya, dan pelumas sintetis beraroma pinus!"
+
+Gesekan antara Roda Karat dan Kilat Licin terasa lebih nyata daripada gesekan roda Clarence di atas pasir. Dan ketegangan ini memuncak karena satu alasan: Festival Roda Tahunan Debu Berputar semakin dekat. Acara puncak festival ini adalah perebutan gelar "Juara Gesek Tertinggi," sebuah penghargaan yang selama lima tahun berturut-turut dipegang oleh Clarence, lebih karena tidak ada pesaing serius daripada keahlian luar biasa (meskipun ia cukup ahli dalam seni tidak jatuh terlalu sering). Tahun ini, dengan kehadiran Sonny, segalanya menjadi berbeda.
+
+## Regulasi Roda yang Lebih Rumit dari Mesin Jam Kakek
+
+Mengawasi potensi kekacauan ini adalah Sheriff Mildred "Mata Elang" Perguson. Mildred adalah anomali lain di Debu Berputar. Dia satu-satunya orang di kota yang secara konsisten menolak memakai sepatu roda, lebih memilih sepasang sepatu bot koboi kulit ular yang kokoh dan tampak sangat tidak pada tempatnya. Dia adalah perwujudan pragmatisme di tengah lautan absurditas beroda. Tugas utamanya, selain sesekali melerai perkelahian di saloon atau mengingatkan orang untuk tidak mencoba melumasi roda dengan saus barbekyu (lagi), adalah menegakkan "Regulasi Roda Kota Debu Berputar."
+
+Buku peraturan ini adalah sebuah tom besar berjilid kulit kaktus kering yang tebalnya bisa menyaingi kamus bahasa Klingon-Indonesia edisi lengkap. Isinya adalah kumpulan aturan yang tampaknya ditulis oleh komite yang terdiri dari birokrat gila, filsuf yang sedang mabuk, dan seekor bajing tanah hiperaktif. Beberapa pasal yang terkenal antara lain:
+
+*   Pasal 17, Ayat 3b: "Dilarang keras melakukan manuver 'Putaran Angin Puyuh Gurun' searah jarum jam saat matahari terbenam pada hari Selasa ketiga setiap bulan ganjil, kecuali jika pengguna sepatu roda mengenakan minimal satu aksesori berwarna ungu lavender dan dapat menyanyikan lagu kebangsaan Debu Berputar (yang liriknya berubah setiap minggu tergantung mood Walikota) secara mundur."
+*   Pasal 42, Lampiran VII: "Penggunaan pelumas roda yang berasal dari lemak hewan pengerat gurun hanya diizinkan dengan izin tertulis dari Departemen Pelumasan dan Sanitasi Hewan Pengerat (yang kantornya berlokasi di gua terpencil lima mil di utara kota dan hanya buka saat gerhana bulan pasir)."
+*   Pasal 111, Catatan Kaki 9: "Berhenti mendadak di Sebidang Aspal Keramat untuk mengagumi formasi awan yang menyerupai wajah Paman Walikota Eustace Pumble dilarang antara pukul 10:00 hingga 10:15 pagi pada hari kerja, karena dapat menyebabkan kemacetan roda dan/atau krisis identitas awan."
+
+Sheriff Mildred membawa buku peraturan ini ke mana-mana, seringkali menggunakannya sebagai penahan pintu kantornya atau sesekali sebagai alat pertahanan diri improvisasi. "Kadang," keluhnya pada Jedediah si Bartender, "Saya merasa menegakkan hukum di kota ini lebih mirip mencoba menggembalakan sekawanan kucing liar yang memakai sepatu roda di atas lantai berminyak."
+
+Sementara itu, Walikota Eustace Pumble, seorang pria gempal dengan kecenderungan memakai dasi kupu-kupu yang terlalu ketat, tampak bersemangat menyambut festival. "Pariwisata! Ekonomi! Kegembiraan!" serunya dalam rapat dewan kota (yang dihadiri oleh Sheriff Mildred, Jedediah, dan seekor tumbleweed yang kebetulan menggelinding masuk). Namun, ada sesuatu yang aneh pada Walikota. Setiap kali sepatu roda Sonny yang berdecit halus melintas di dekatnya, wajah Walikota akan berubah pucat dan ia mulai bersin-bersin tak terkendali. Ia mengklaim itu alergi debu biasa, tapi Sheriff Mildred punya firasat lain.
+
+## Misteri Hilangnya Pelumas: Sabotase atau Pencernaan Kumbang?
+
+Seminggu sebelum Festival Roda Tahunan, bencana melanda Debu Berputar. Bukan serangan bandit (mereka menghindari Debu Berputar karena takut sepatu roda mereka dicuri), bukan kekeringan (itu kondisi normal), tapi sesuatu yang jauh lebih mengerikan bagi penduduk setempat: semua persediaan pelumas sepatu roda di kota menghilang dalam semalam.
+
+Toko kelontong "Serba Ada dan Kadang Kadaluarsa" milik Pak Haggerty melaporkan bahwa rak tempat ia menyimpan kaleng-kaleng pelumas berbagai merek (mulai dari "Super Licin Cap Kaktus" hingga "Gesekan Minimal, Risiko Maksimal") kosong melompong. Gudang penyimpanan Saloon Gurun Goyang, yang menyimpan cadangan darurat untuk para pelanggan tetap, juga bersih. Bahkan kaleng pelumas pribadi milik Clarence, yang disimpannya di bawah tempat tidur bersama koleksi kancing baju antiknya, lenyap tak berbekas. Sonny "Kilat Licin" LaRue meraung-raung karena botol pelumas sintetis beraroma pinusnya yang berharga juga hilang dari sadel keledainya (tempat ia menyimpannya karena alasan yang hanya diketahui olehnya dan mungkin keledai itu).
+
+Kepanikan melanda Debu Berputar. Sepatu roda tanpa pelumas ibarat koboi tanpa topi, atau lebih buruk lagi, koboi tanpa akses ke Saloon. Decitan roda yang kering dan seret terdengar di seluruh kota, menciptakan simfoni mengerikan yang membuat gigi ngilu dan anjing-anjing liar melolong putus asa.
+
+Kecurigaan segera mengarah ke dua tersangka utama: Clarence dan Sonny. Pendukung Clarence yakin Sonny mencuri pelumas untuk melumpuhkan sang juara bertahan. Sebaliknya, kubu Sonny menuduh Clarence melakukan sabotase karena takut kalah dari teknologi baru. Argumen sengit meletus di depan Saloon, kali ini tanpa iringan gesekan roda yang mulus, hanya suara seret dan umpatan.
+
+"Kau pasti yang melakukannya, Bocah Licin!" tuduh Clarence, menunjuk Sonny dengan jari gemetar. "Kau tahu roda kalengku ini butuh pelumasan konstan seperti ikan gurun butuh… yah, air!"
+
+"Justru kau, Pak Tua Karatan!" balas Sonny, menyilangkan tangan di depan dada mengkilapnya. "Kau iri dengan performa superior roda berbantalan keramikku! Kau ingin semua orang merasakan penderitaan meluncur dengan roda seret sepertimu!"
+
+Sheriff Mildred menghela napas panjang, memijat pelipisnya. Investigasi resmi dimulai.
+
+## Investigasi Sheriff Mildred yang Berputar-putar
+
+Investigasi Sheriff Mildred adalah contoh klasik bagaimana penegakan hukum di Debu Berputar seringkali berjalan menyamping, mundur, dan sesekali berputar di tempat. Saksi pertama adalah Pak Haggerty, pemilik toko kelontong.
+
+"Saya tidak melihat apa-apa, Sheriff," kata Pak Haggerty sambil mengelap konter dengan lap yang sama kotornya dengan lantai. "Tapi semalam saya dengar suara aneh. Seperti ribuan kaki kecil mengetuk-ngetuk kaleng. Saya kira itu hanya tikus gurun lagi yang mencoba membuka kaleng acar bit."
+
+Saksi kedua, Jedediah si Bartender, lebih tidak membantu. "Semalam? Sama seperti malam-malam lainnya, Sheriff. Saya membersihkan gelas ini." Ia mengangkat gelas yang sama yang tampaknya telah ia bersihkan sejak zaman prasejarah. "Apakah Anda tahu bahwa jika Anda melihat cukup lama ke dalam busa bir, kadang-kadang Anda bisa melihat refleksi dari keinginan terdalam Anda? Semalam saya melihat resep sup kacang yang sempurna."
+
+Sheriff Mildred kemudian memutuskan untuk memeriksa tempat kejadian perkara di gudang Saloon. Tidak ada tanda-tanda pembobolan paksa. Hanya ada jejak-jejak kecil yang aneh di lantai berdebu, seperti pola yang ditinggalkan oleh… serangga? Dan bau aneh, samar-samar seperti pinus yang difermentasi.
+
+Dia kemudian mewawancarai kuda-kuda kota, yang sedang melakukan aksi mogok duduk di dekat Sebidang Aspal Keramat, membawa spanduk bertuliskan "Keadilan Berpelana!" dan "Sepatu Roda Mencuri Pekerjaan Kami!". Pemimpin mereka, seekor kuda jantan tua bernama Horace, hanya mendengus ketika ditanya tentang pelumas. "Pelumas? Kami tidak butuh pelumas bau itu. Kami punya rumput kering dan harga diri."
+
+Frustrasi, Sheriff Mildred kembali ke kantornya, hampir tersandung buku Regulasi Roda yang tebal. Ia membuka halaman acak. Pasal 88, Ayat 12c: "Spesies Kumbang Penggerek Logam Gurun (Scarabaeus Lubricatus Vorax) diketahui memiliki ketertarikan yang tidak wajar terhadap senyawa hidrokarbon rantai panjang yang ditemukan dalam pelumas roda berkualitas tinggi. Disarankan untuk menyimpan pelumas dalam wadah kedap kumbang yang terbuat dari kulit armadillo yang telah diawetkan."
+
+Mildred mengerutkan kening. Kumbang Penggerek Logam Gurun? Ia menganggapnya sebagai salah satu lelucon absurd penulis peraturan itu. Tapi bau pinus yang difermentasi di gudang Saloon... dan jejak-jejak kecil itu...
+
+Fokus investigasi, dan fokus cerita yang diyakini semua orang (termasuk Clarence dan Sonny), tetap pada persaingan mereka. Mereka saling melempar tuduhan, hampir terlibat baku hantam (yang akan sangat canggung dengan sepatu roda di atas pasir), dan membuat suasana kota semakin tegang. Persaingan mereka menjadi umpan merah sempurna yang mengalihkan perhatian dari kemungkinan lain yang lebih aneh.
+
+## Kaktus Bernyanyi dan Dilema Pelumasan Darurat
+
+Dengan festival yang tinggal hitungan hari dan tidak ada tanda-tanda pelumas akan kembali, keputusasaan mulai merayap. Beberapa warga mencoba alternatif: minyak zaitun (terlalu encer), lemak bacon (menarik perhatian coyote), bahkan saus barbekyu (melanggar Pasal 42 Lampiran VII dan membuat roda lengket).
+
+Kemudian, seseorang teringat legenda lama tentang Kaktus Bernyanyi. Terletak di ngarai terpencil di pinggir kota, kaktus raksasa ini dinamai demikian bukan karena ia bisa menyanyikan lagu opera (meskipun di Debu Berputar, siapa tahu?), tetapi karena angin yang bertiup melalui duri-durinya menghasilkan suara siulan yang menakutkan. Legenda mengatakan bahwa getah kaktus ini, jika diekstraksi dengan benar (dan jika Anda selamat dari durinya yang setajam silet dan racunnya yang menyebabkan halusinasi ringan tentang menari bersama kalajengking), adalah pelumas alami terbaik di dunia. Super licin, tahan lama, tapi dengan efek samping kecil: sangat korosif jika terkena kulit dan cenderung menarik spesies lalat gurun raksasa.
+
+Di bawah tekanan untuk menyelamatkan Festival Roda, sebuah ekspedisi nekat direncanakan. Clarence, dengan pengetahuannya tentang tanaman gurun (sebagian besar salah), dan Sonny, dengan antusiasme naifnya terhadap petualangan (dan keinginan putus asa untuk melumasi roda LED-nya), setuju untuk memimpin tim kecil ke Ngarai Kaktus Bernyanyi. Sheriff Mildred ikut serta, bukan karena percaya pada legenda itu, tetapi karena merasa wajib mengawasi sekelompok orang dewasa yang berencana memerah susu kaktus berbahaya demi sepatu roda.
+
+Perjalanan itu sendiri adalah sebuah komedi kesalahan. Clarence bersikeras mengikuti "jejak leluhur" yang ternyata adalah jalur migrasi kadal. Sonny mencoba menggunakan GPS di sepatu rodanya, yang hanya menunjukkan arah ke pabrik keju terdekat di negara bagian sebelah. Mereka nyaris memicu longsoran kerikil kecil, diganggu oleh burung nazar yang tampak sangat tertarik pada topi LED Sonny, dan berdebat tanpa henti tentang teknik terbaik untuk mendekati kaktus (Clarence menyarankan menyanyikan lagu nina bobo, Sonny mengusulkan diplomasi frontal).
+
+Akhirnya, mereka menemukan Kaktus Bernyanyi itu. Bentuknya mengerikan, menjulang tinggi seperti menara hijau berduri dengan aura permusuhan yang kental. Suara siulan angin yang melewatinya memang terdengar seperti nyanyian sedih dari makhluk yang sangat kesal karena diganggu. Dengan menggunakan tiang panjang yang ujungnya dipasangi kaleng kosong (kontribusi Clarence) dan banyak keberanian cair dari botol minuman keras yang diselundupkan Sonny, mereka berhasil mengumpulkan sedikit getah berwarna hijau neon yang berbau seperti ozon dan penyesalan.
+
+## Festival di Ujung Tanduk (dan Roda Kering)
+
+Mereka kembali ke Debu Berputar tepat pada malam sebelum festival, membawa harta karun berbahaya mereka. Getah kaktus itu terbukti memang super licin. Terlalu licin. Beberapa tetes yang tumpah di Sebidang Aspal Keramat membuatnya lebih licin daripada arena seluncur es yang baru dipoles. Beberapa warga yang mencoba menggunakannya pada sepatu roda mereka langsung meluncur tak terkendali, menabrak dinding Saloon, atau berakhir di tumpukan jerami di ujung jalan.
+
+Festival Roda Tahunan dimulai dengan suasana campuran antara antisipasi gugup dan ketakutan langsung. Sebagian besar peserta memilih untuk tidak menggunakan getah kaktus dan berkompetisi dengan roda kering yang berdecit memilukan. Perlombaan pertama, "Slalom Antar Kaktus Mini Pot," lebih mirip parade orang jatuh daripada adu kecepatan. Acara "Sinkronisasi Roda Berpasangan" dibatalkan setelah pasangan pertama berakhir dengan simpul manusia yang rumit.
+
+Puncak acara, perebutan gelar "Juara Gesek Tertinggi" antara Clarence dan Sonny, ditunggu-tunggu dengan napas tertahan. Clarence, menolak menggunakan getah berbahaya itu, mengandalkan pengalamannya dan berharap roda kalengnya tidak akan mengkhianatinya. Sonny, di sisi lain, dengan percaya diri mengoleskan getah kaktus ke rodanya, mengabaikan peringatan Sheriff Mildred dan bau ozon yang semakin kuat.
+
+## Gesekan Terakhir yang Tak Pernah Terjadi (Mungkin)
+
+Saat peluit start dibunyikan (oleh Walikota Pumble, yang berdiri jauh di belakang kerumunan sambil memegang sapu tangan ke hidungnya), Clarence meluncur maju dengan hati-hati, rodanya berdecit protes. Sonny, sebaliknya, melesat seperti kilat... terlalu cepat. Ia kehilangan kendali hampir seketika, berputar-putar tak menentu di atas aspal super licin, lampu LED-nya menciptakan pola cahaya panik di tengah debu. Ia meluncur lurus ke arah tribun penonton darurat.
+
+Tepat sebelum terjadi bencana, sesuatu yang aneh terjadi. Sekawanan besar kumbang hitam mengkilap, jauh lebih besar dari kumbang biasa, muncul dari bawah tanah di sekitar Sebidang Aspal Keramat. Mereka tertarik oleh bau getah kaktus yang menyengat di roda Sonny. Ribuan kumbang mengerubungi sepatu roda Sonny, menutupi roda-rodanya sepenuhnya. Anehnya, bukannya membuat Sonny jatuh, massa kumbang itu bertindak seperti sistem pengereman biologis darurat, memperlambat lajunya tepat sebelum ia menabrak Walikota Pumble.
+
+Sonny berhenti mendadak, tertutup kumbang dari mata kaki ke bawah, tampak sangat bingung. Clarence, yang meluncur dengan kecepatan siput beroda, melewatinya dan melintasi garis finis tanpa hambatan, meskipun dengan ekspresi wajah yang menunjukkan ia lebih suka berada di tempat lain, mungkin di tambang garam yang ditinggalkan itu.
+
+Clarence dinyatakan sebagai pemenang, lagi. Tapi tidak ada perayaan meriah. Semua orang terlalu sibuk menatap kumbang-kumbang yang sekarang mulai berpesta pora melahap sisa-sisa getah kaktus di aspal dan roda Sonny. Sheriff Mildred mendekati kerumunan kumbang itu, menyinari mereka dengan lentera. "Scarabaeus Lubricatus Vorax," gumamnya. "Jadi, itu bukan lelucon di buku peraturan."
+
+Apakah kumbang-kumbang ini yang 'mencuri' semua pelumas sebelumnya, tertarik oleh senyawa kimia dalam produk-produk itu? Ataukah Walikota Pumble, yang alerginya tampak reda sekarang setelah pelumas modern dan getah kaktus berbau kuat itu 'dinonaktifkan' oleh kumbang, punya andil dalam hilangnya pelumas awal? Tidak ada yang tahu pasti. Walikota hanya tersenyum tipis, dasi kupu-kupunya tampak sedikit lebih longgar. Sonny sibuk mencoba melepaskan kumbang dari sepatu rodanya (yang sekarang mungkin butuh lebih dari sekadar pelumas untuk diperbaiki). Clarence hanya mengangkat bahu, melepaskan sepatu roda kalengnya, dan berjalan menuju Saloon dengan langkah seorang pria yang baru saja memenangkan perlombaan yang tidak ingin ia ikuti sejak awal.
+
+Festival berakhir bukan dengan dentuman, tapi dengan suara ribuan kumbang mengunyah dan decitan samar roda-roda yang sangat membutuhkan pelumas. Debu Berputar kembali ke ritme normalnya yang absurd, misteri pelumas yang hilang tidak pernah benar-benar terpecahkan, hanya digantikan oleh masalah baru: bagaimana cara menyingkirkan ribuan kumbang pemakan pelumas sebelum mereka memutuskan bahwa engsel pintu Saloon terlihat cukup lezat. Kehidupan, seperti sepatu roda di atas kerikil, terus bergulir dengan cara yang tak terduga dan seringkali menyakitkan.
+
+---
+**Illustration:** "A comical Wild West scene: Clarence 'Roda Karat' McGee, an old cowboy on rusty biscuit-tin skates, looking bewildered as he crosses a makeshift finish line on a cracked strip of asphalt. Behind him, Sonny 'Kilat Licin' LaRue is stopped dead in his tracks, his fancy LED skates completely covered by a swarm of large, shiny black beetles (Scarabaeus Lubricatus Vorax). Sheriff Mildred Perguson shines a lantern on the beetles with a look of dawning realization, holding a thick rulebook. Mayor Eustace Pumble smiles faintly in the background, no longer sneezing. The mood is absurd victory mixed with entomological horror."

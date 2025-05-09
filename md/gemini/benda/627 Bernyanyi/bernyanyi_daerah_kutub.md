@@ -1,0 +1,114 @@
+# Sonata Salju Abadi Milik Barty
+
+## Babak Pembuka di Hamparan Putih Tanpa Akhir
+
+Stasiun Penelitian Arktik "Kekosongan Nyaring" bukanlah tempat yang Anda pilih untuk liburan, kecuali jika definisi liburan Anda melibatkan suhu yang bisa membekukan air mata sebelum sempat menyentuh pipi, keheningan yang begitu menusuk hingga telinga Anda mulai menciptakan simfoni imajiner hanya untuk mengisi kekosongan, dan satu-satunya hiburan reguler adalah menghitung berapa banyak jenis warna putih yang bisa Anda bedakan sebelum mulai berhalusinasi tentang beruang kutub penari balet. Bagi Bartholomew "Barty" Pinguinopolis, mantan penyanyi tenor kedua (yang bersikeras dia *hampir* menjadi bariton utama) di Gedung Opera Metropolitan Distrik Ketujuh Ibukota Administratif Terpadu Sektor Gamma-9 (sebuah nama yang lebih panjang dari rata-rata aria Verdi), Kekosongan Nyaring adalah purgatorium beku, sebuah kesalahan birokrasi kosmik yang membawanya ke sini alih-alih ke resor tepi pantai tropis yang seharusnya menjadi tujuannya.
+
+Kesalahan itu, seperti kebanyakan bencana birokrasi skala besar, melibatkan serangkaian kebetulan yang sangat tidak mungkin: formulir aplikasi cuti yang dicetak di atas kertas berwarna *teal* pucat alih-alih *aquamarine* lembut (perbedaan vital, tampaknya, dalam sistem pengarsipan antar-departemen), seekor walrus kurir bernama Walter yang sedang mengalami krisis paruh baya dan memutuskan untuk mengambil rute 'pemandangan indah' melalui lingkaran Arktik, dan fakta bahwa nama 'Pinguinopolis' secara otomatis memicu algoritma penempatan prioritas ke zona dingin oleh sistem komputer pusat yang dirancang oleh komite yang anggotanya lebih tertarik pada kualitas biskuit di ruang rapat daripada fungsionalitas perangkat lunak. Maka, Barty, dengan koper penuh kostum panggung berbahan beludru dan partitur *Nessun Dorma*, mendapati dirinya terdampar di stasiun penelitian paling terpencil di planet ini, dikelilingi oleh es, salju, dan tiga makhluk hidup lainnya yang tingkat kewarasannya masih dalam perdebatan sengit (setidaknya dalam pikiran Barty).
+
+Narator cerita ini, yang kebetulan memiliki akses ke catatan harian Barty yang ditulis dengan tinta cumi-cumi beku (sumber daya lokal yang mengejutkan), merasa perlu menambahkan bahwa Barty mungkin sedikit melebih-lebihkan aspek 'terjebak'-nya. Secara teknis, ada jadwal penerbangan pasokan setiap enam bulan sekali. Namun, bagi seorang pria yang menganggap menunggu interval opera selama dua puluh menit sebagai siksaan keji, enam bulan terasa seperti keabadian geologis.
+
+## Trio Eksentrik di Ujung Dunia
+
+Penghuni tetap Kekosongan Nyaring lainnya adalah kelompok yang, terus terang, membuat Barty merasa seperti orang paling normal di ruangan itu – sebuah prestasi mengingat kecenderungannya untuk menyanyikan skala kromatik saat mengaduk sup instan.
+
+Pertama, ada Dr. Aurora Borealis, yang nama aslinya adalah Agnes Prumpel, sebuah fakta yang dia coba kubur dalam-dalam di bawah lapisan penelitian ilmiah dan sweter wol tebal. Agnes adalah kepala stasiun, seorang fisikawan akustik brilian yang terobsesi dengan konsep 'keheningan absolut'. Dia percaya bahwa di dalam keheningan kutub yang paling murni, tersembunyi frekuensi sub-sonik yang merupakan kunci untuk memahami… yah, dia belum yakin sepenuhnya, tapi dia yakin itu sesuatu yang sangat penting, mungkin melibatkan pola migrasi plankton atau rahasia alam semesta. Peralatannya memenuhi sebagian besar stasiun: mikrofon parabola raksasa yang tampak seperti telinga logam alien, osiloskop yang berkedip dengan pola misterius, dan 'Pengukur Keheningan Total' (PKT) yang merupakan kebanggaannya, sebuah perangkat rumit yang dia klaim dapat mendeteksi suara decitan tikus dari jarak lima puluh kilometer (meskipun tidak ada tikus di Arktik, sebuah detail kecil yang tampaknya luput dari perhatiannya). Agnes memiliki alergi aneh dan sangat spesifik terhadap nada C kres mayor, yang menurutnya "mengganggu harmoni fundamental kosmos" dan membuatnya bersin tak terkendali.
+
+Kedua, ada Gregorius "Greg" Termos, teknisi stasiun. Greg adalah pria dengan sedikit kata, sangat sedikit sehingga percakapan dengannya lebih mirip bermain tebak kata daripada pertukaran informasi. Komunikasi utamanya terdiri dari anggukan singkat, gerutuan yang tidak dapat dipahami, dan kalimat satu atau dua kata seperti "Pipa beku," "Kopi habis," atau "Sekrup hilang." Namun, Greg adalah dewa mesin di Kekosongan Nyaring. Dia adalah satu-satunya yang bisa membuat generator tetap berjalan, pemanas berfungsi (yang merupakan masalah konstan), dan, yang paling penting bagi moral stasiun (setidaknya sebelum Barty datang), menjaga pemutar kaset antik era 70-an tetap berfungsi. Pemutar kaset ini hanya memiliki satu kaset: kompilasi *hits* disko terbaik yang entah bagaimana selamat dari beberapa dekade dan kondisi ekstrem. Greg tampaknya tidak keberatan mendengarkan "Stayin' Alive" untuk ke-10.000 kalinya sambil memperbaiki reaktor nuklir mini stasiun (oke, mungkin bukan reaktor nuklir, narator cenderung melebih-lebihkan untuk efek dramatis, itu hanya generator diesel yang sangat rewel).
+
+Ketiga, dan bisa dibilang yang paling waras di antara mereka, adalah Puffin McFlurry. Puffin adalah seekor puffin Atlantik lokal yang memutuskan bahwa bergaul dengan manusia aneh di stasiun penelitian lebih menarik daripada terbang ke selatan bersama kawanannya. Dia tidak berbicara bahasa manusia (sejauh yang kita tahu), tetapi kecerdasannya tidak dapat disangkal. Dia berkomunikasi melalui serangkaian bunyi 'pffftt' yang sangat ekspresif, kibasan kepala yang tajam, dan tatapan mata manik-maniknya yang sepertinya menyimpan kearifan kuno atau hanya keinginan untuk ikan berikutnya. Ciri khas Puffin adalah obsesinya terhadap benda-benda kecil berkilau. Sendok, tutup botol, sekrup lepas, bahkan kancing manset cadangan Barty yang terbuat dari *rhinestone* (imitasi murahan, tapi berkilau) – semua akan lenyap secara misterius jika dibiarkan tanpa pengawasan, kemungkinan besar berakhir di 'sarang' Puffin di suatu tempat di ventilasi udara stasiun. Detail ini, pada saat itu, tampak seperti kejenakaan hewan yang tidak berbahaya, seperti kebiasaan kucing mendorong barang dari meja. Tidak ada yang menyangka itu akan menjadi penting. Sungguh, siapa yang akan menduga seekor burung dengan selera perhiasan murahan akan memegang kunci nasib stasiun? (Petunjuk: narator tahu, tapi pura-pura tidak tahu).
+
+## Opera di Negeri Es dan Keheningan
+
+Bagi Barty, keheningan Kekosongan Nyaring bukanlah kanvas murni untuk penemuan ilmiah, melainkan siksaan. Jiwa operanya meronta-ronta untuk dilepaskan. Dia terbiasa dengan gema gedung opera, tepuk tangan meriah, dan gelegar orkestra. Di sini, satu-satunya suara adalah deru angin, desisan samar peralatan Agnes, gerutuan Greg, dan 'pffftt' Puffin. Itu tidak cukup.
+
+"Aku harus bernyanyi!" Barty mengumumkan suatu pagi saat sarapan (yang terdiri dari bubur gandum instan dengan rasa kardus dan kopi yang kekuatannya bisa melarutkan sendok, berkat Greg).
+
+Agnes, yang sedang menatap grafik berombak di tabletnya dengan intensitas seorang ahli bedah saraf, mendongak, alisnya berkerut. "Bernyanyi? Bartholomew, apakah Anda lupa? Kita berada di zona keheningan sonik kritis tingkat Omega! Setiap desibel yang tidak perlu dapat mencemari data saya selama berbulan-bulan!"
+
+"Tapi, Doktor," Barty memohon, meletakkan sendoknya dengan dramatis (hampir mengenai Puffin yang sedang mengincar tutup botol selai kacang yang berkilau), "Seni membutuhkan ekspresi! Jiwaku layu dalam kehampaan akustik ini! Bayangkan, *Pagliacci* terperangkap dalam ruang anechoic raksasa!"
+
+"Saya lebih suka tidak membayangkannya," kata Agnes datar. "Terakhir kali Anda mencoba menyenandungkan *La Donna è Mobile* saat menyikat gigi, PKT saya mengalami lonjakan anomali yang saya kira adalah komunikasi paus biru dari cekungan laut dalam. Butuh tiga hari untuk mengkalibrasi ulang dan menyadari itu hanyalah vibrato Anda yang berlebihan."
+
+Greg, yang sedang mengencangkan baut pada pembuat kopi dengan kunci inggris berukuran tidak proporsional, hanya bergumam, "Kopi. Bocor."
+
+"Justru!" seru Barty, mengabaikan Greg. "Vibrato saya memiliki kekuatan! Kekuatan untuk menggerakkan jiwa! Mungkin bahkan... paus biru!"
+
+"Itu tidak mungkin secara ilmiah," potong Agnes. "Dan tolong jangan berteriak. Anda hampir mencapai 70 desibel. Saya sedang mencoba mengisolasi bisikan medan magnet bumi."
+
+Barty menghela napas panjang dan penuh penderitaan, kepulan uap keluar dari mulutnya di udara dingin stasiun. Dia tahu dia tidak akan menang melawan obsesi ilmiah Agnes. Tapi seorang seniman harus berkreasi. Dia harus menemukan cara.
+
+## Upaya-Upaya Akustik yang Meragukan
+
+Maka dimulailah serangkaian upaya Barty yang semakin aneh dan putus asa untuk memuaskan hasrat operanya tanpa memicu amarah Agnes atau mengganggu 'keheningan kosmik'-nya.
+
+Upaya pertamanya adalah menyanyi di bawah air. Dia menemukan pakaian selam tua di gudang (peninggalan ekspedisi sebelumnya yang bertujuan mempelajari kehidupan lumut di bawah es), mengenakannya dengan susah payah (itu dua ukuran terlalu kecil dan berbau seperti ikan basi), dan melubangi lapisan es di teluk terdekat. Dengan kepala terendam di air sedingin es, dia mencoba menyanyikan aria pembuka dari *Turandot*. Hasilnya adalah serangkaian suara gemericik teredam yang lebih mirip suara bak mandi tersumbat daripada nyanyian opera, dan dia hampir mengalami hipotermia. PKT Agnes hanya mencatat lonjakan kecil yang dia kaitkan dengan "aktivitas krill yang tidak biasa."
+
+Upaya keduanya melibatkan perekrutan fauna lokal. Dia memperhatikan sekawanan penguin Adélie yang sering berkumpul di dekat stasiun. "Mereka tampak anggun," pikir Barty. "Hampir seperti paduan suara kecil dalam tuksedo!" Dia menghabiskan seminggu mencoba mengajari mereka bagian refrain dari *Va, Pensiero*. Dia menggunakan ikan beku sebagai tongkat konduktor dan imbalan. Para penguin lebih tertarik pada ikan daripada instruksi vokalnya. Upaya itu berakhir ketika pemimpin kelompok penguin, seekor betina galak yang dijuluki Barty 'Brunnhilde', mencuri ikan beku dari tangannya dan memimpin seluruh kelompok dalam eksodus massal ke arah laut, meninggalkan Barty sendirian di atas es, bersenandung sedih pada angin. Agnes mencatat "vokalisasi penguin yang tidak teratur" dan menambahkan catatan kaki tentang "potensi pengaruh stres lingkungan pada perilaku burung."
+
+Upaya ketiganya adalah yang paling ambisius: membangun 'Ruang Konser Isolasi Akustik' darurat di gua es terdekat menggunakan selimut termal bekas dan banyak selotip. Dia bahkan mencoba memasang sistem pencahayaan suasana hati menggunakan lampu senter dan filter gelatin berwarna yang dia temukan di kotak peralatan fotografi lama. Greg membantunya (tanpa diminta, tapi Barty terlalu putus asa untuk bertanya), hanya berkomentar "Dingin. Licin." saat mereka merekatkan selimut ke dinding es. Konser perdananya di 'Gua Gema Beku' dihadiri oleh Puffin McFlurry (yang mungkin hanya tertarik pada kilauan selotip) dan hampir berakhir bencana ketika vibrato Barty yang sangat kuat saat mencapai nada tinggi di *Di Quella Pira* menyebabkan beberapa stalaktit es berjatuhan, nyaris menimpa Puffin. Barty memutuskan gua itu "secara akustik tidak stabil." Agnes, untungnya, terlalu sibuk melacak "gema sub-sonik aneh dari inti bumi" (yang kemungkinan besar adalah suara perutnya sendiri yang keroncongan) untuk memperhatikan.
+
+Sementara itu, narator tidak bisa tidak mengamati ironi situasi ini. Seorang pria mencoba membawa kebisingan paling megah ke salah satu tempat paling sunyi di Bumi, sementara seorang wanita mencoba menyaring kebisingan terakhir dari tempat yang sama untuk menemukan keheningan yang sempurna. Dan di tengah-tengahnya, ada seorang teknisi yang hanya ingin kopinya panas dan seekor burung yang mengumpulkan harta karun berkilau. Ini adalah resep untuk jenis komedi bencana yang hanya bisa terjadi di ujung dunia.
+
+## Anomali Akustik dan Obsesi yang Meningkat
+
+Kegagalan Barty tidak sepenuhnya tanpa akibat, meskipun tidak seperti yang dia bayangkan. Setiap upayanya, meskipun teredam atau terisolasi, tampaknya mengirimkan riak aneh melalui lanskap beku. Gunung es besar di cakrawala, yang oleh penduduk stasiun dijuluki 'Gunung Es Monolit', mulai mengeluarkan suara dengungan bernada rendah sesekali, yang hanya bisa didengar oleh peralatan super sensitif Agnes. Aurora borealis di atas kepala tampak lebih hidup dari biasanya, berputar dan berdenyut dengan warna-warna cerah yang tampaknya, bagi mata Barty yang artistik, hampir mengikuti irama ario yang dinyanyikannya secara diam-diam di kepalanya.
+
+Agnes, tentu saja, memiliki teorinya sendiri. "Data ini luar biasa!" serunya suatu malam, menunjuk pada grafik yang menyerupai coretan anak hiperaktif. "Lihat frekuensi ini! Pola resonansi ini! Ini bukan suara acak alam. Ini terstruktur! Teratur! Ini... komunikasi!"
+
+Barty, yang sedang mencoba menghangatkan jari-jarinya di dekat ventilasi pemanas (yang mengeluarkan udara hangat suam-suam kuku, seperti biasa), mengangkat alis. "Komunikasi? Dari siapa?"
+
+"Dari… *mereka*!" bisik Agnes dramatis, matanya melebar. "Peradaban bawah es! Makhluk yang telah berevolusi dalam keheningan total, berkomunikasi melalui getaran sub-sonik yang halus! Nyanyian Anda yang ceroboh pasti telah mengganggu mereka, membangunkan mereka! Dan sekarang… mereka merespons!"
+
+Barty menatapnya. "Anda serius? Anda pikir dengungan gunung es itu adalah alien bawah tanah yang marah karena saya menyanyikan Verdi?" Ini terdengar lebih absurd daripada plot opera mana pun yang pernah dia pelajari.
+
+"Bukan marah, Bartholomew, tapi… tertarik!" kata Agnes. "Lihat bagaimana pola itu bergeser setelah upaya 'konser gua es' Anda? Ada kompleksitas baru! Mereka sedang mempelajari kita! Mungkin mereka bahkan mengapresiasi… yah, bukan nyanyian Anda secara langsung, tentu saja, itu terlalu kasar. Tapi mungkin… niat artistiknya?"
+
+Narator ingin sekali menyela dan menunjukkan bahwa 'kompleksitas baru' itu mungkin hanya suara Greg yang menjatuhkan kunci inggrisnya di ruang generator, tetapi memutuskan untuk membiarkan Agnes menikmati fantasinya. Itu jauh lebih menghibur.
+
+Sementara Agnes semakin terobsesi dengan 'Peradaban Sunyi Bawah Es'-nya, Puffin McFlurry juga tampak semakin sibuk. Tumpukan barang curiannya di sudut tersembunyi sistem ventilasi (lokasi yang hanya diketahui oleh Puffin dan, diam-diam, oleh Greg yang pernah melihatnya saat memperbaiki saluran udara) tumbuh semakin besar. Sekrup, baut, koin tua dari saku jaket Barty, bingkai kacamata cadangan Agnes yang patah, bahkan beberapa chip sirkuit kecil yang berkilau dari peralatan yang dibuang Greg – semuanya ditambahkan ke koleksi yang semakin aneh itu. Itu tampak seperti sarang burung gagak yang sangat berantakan, tetapi dengan nuansa teknologi rendah yang jelas. Tidak ada yang benar-benar memperhatikannya. Itu hanya Puffin yang menjadi Puffin. Seekor burung kleptomaniak di tengah antah berantah. Apa yang mungkin salah?
+
+## Badai, Opera, dan Pengering Rambut Raksasa
+
+Ketegangan di stasiun mencapai puncaknya bersamaan dengan datangnya badai salju terburuk musim ini. Angin melolong seperti serigala spektral di luar dinding stasiun yang bergetar. Salju menumpuk begitu cepat sehingga jendela-jendela tampak seperti lukisan abstrak berwarna putih monoton. Dan, tentu saja, pemanas mulai menunjukkan tanda-tanda kegagalan lagi. Udara di dalam stasiun menjadi semakin dingin, dan kopi Greg mulai membeku di cangkirnya jika dia tidak meminumnya cukup cepat.
+
+"Pemanas. Sekrup. Hilang," Greg mengumumkan dengan nada datar yang biasa, menunjuk ke panel kontrol unit pemanas utama yang terbuka.
+
+"Sekrup hilang?" Agnes menggerutu, terbungkus tiga lapis sweter dan selimut termal. "Di tengah badai seperti ini? Gregorius, Anda harus memperbaikinya! Data saya menunjukkan aktivitas sub-sonik mencapai puncaknya! *Mereka* mencoba melakukan kontak besar-besaran!"
+
+Barty, menggigil bukan hanya karena dingin tetapi juga karena frustrasi yang terpendam, melihat peluangnya. Badai melolong di luar. Agnes terganggu oleh alien bawah es imajinernya. Pemanas rusak. Ini adalah latar yang sempurna untuk puncak opera. Ini adalah momen *Götterdämmerung*-nya di Arktik.
+
+"Saya tahu cara memperbaikinya!" seru Barty, berdiri dengan sikap dramatis yang membuat lapisan es tipis berderak di lantai. "Bukan pemanasnya! Tapi jiwa stasiun ini! Yang dibutuhkan tempat ini adalah musik! Ekspresi! Seni!"
+
+Sebelum Agnes bisa memprotes, Barty menyambar mantel ekspedisi tertebal yang bisa dia temukan (milik seorang ahli glasiologi bertubuh besar yang telah pergi enam bulan lalu) dan berlari keluar pintu, menerjang badai salju.
+
+"Bartholomew! Kembali! Anda akan membekukan pita suara Anda!" teriak Agnes. Tapi kemudian matanya tertuju pada PKT-nya. Jarumnya bergetar hebat. "Ya Tuhan… frekuensinya… ini dia! Kontak!" Dia meraih prototipe terbarunya: 'Senjata Pembatal Kebisingan' (SPK), perangkat yang tampak mencurigakan seperti pengering rambut salon kecantikan raksasa yang dimodifikasi dengan piringan parabola dan banyak kabel. "Saya harus menetralisir kebisingan permukaannya agar saya bisa mendengar sinyal murni mereka!"
+
+Agnes, terbungkus seperti mumi Arktik, mengikuti Barty keluar, menyeret SPK-nya. Greg, setelah melihat panel pemanas yang terbuka dan kemudian ke arah pintu yang tertutup salju, hanya mengangkat bahu, mengambil termosnya (yang sekarang berisi kopi dingin), dan mengikuti mereka juga, mungkin karena tidak ada hal lain yang lebih baik untuk dilakukan.
+
+Di luar, pemandangannya adalah kekacauan putih yang memekakkan telinga. Angin merobek pakaian. Salju membutakan. Tapi di tengah pusaran itu, berdiri Barty Pinguinopolis, lengannya terentang lebar, wajahnya menghadap badai, paru-parunya terisi udara sedingin es. Dan dia mulai bernyanyi.
+
+Bukan sembarang aria. Dia memilih nada tinggi paling menantang yang dia tahu, G minor di atas C tinggi dari opera yang begitu obscur sehingga mungkin hanya dia dan komponisnya yang sudah lama meninggal yang mengetahuinya. Suaranya, yang luar biasa kuat, menembus deru angin, sebuah not tunggal yang mustahil, menentang elemen, menentang keheningan, menentang logika itu sendiri.
+
+Agnes, berjuang melawan angin, mengangkat SPK-nya. "Diam, kau perusak data!" teriaknya, suaranya nyaris tak terdengar di tengah badai. Dia menyalakan perangkat itu. SPK mengeluarkan suara mendengung bernada rendah yang aneh.
+
+Dan saat itulah hal yang paling aneh terjadi.
+
+Di atas mereka, bertengger di ventilasi udara luar stasiun, Puffin McFlurry mengamati pemandangan itu dari atas tumpukan harta karunnya yang berkilau. Nada G minor Barty yang mustahil, yang seharusnya tidak mungkin secara fisik, tampaknya mengenai frekuensi resonansi yang sempurna. Tumpukan barang curian Puffin – sekrup, baut, koin, bingkai kacamata, chip sirkuit – mulai bergetar hebat. Mereka bersinar dengan cahaya biru kehijauan yang lembut, hampir seperti aurora mini.
+
+Gelombang energi aneh terpancar dari tumpukan itu. Gelombang itu menghantam SPK Agnes, menyebabkannya mengeluarkan percikan api dan kemudian mati total dengan suara 'phut' yang menyedihkan. Gelombang itu juga, entah bagaimana, merambat melalui dinding stasiun dan mengenai panel kontrol pemanas yang terbuka. Terdengar bunyi 'klik' yang memuaskan. Greg, yang kebetulan berdiri di dekat ventilasi pemanas di dalam, merasakan embusan udara hangat yang tiba-tiba mengenai wajahnya. Dia memeriksa termometer. Suhunya naik. Dia mengangguk puas. "Pemanas. Oke."
+
+## Gema di Keheningan dan Kopi yang Akhirnya Panas
+
+Badai mereda secepat datangnya, meninggalkan lanskap putih berkilauan di bawah langit yang cerah. Barty, kelelahan tapi penuh kemenangan, berdiri terengah-engah di salju. Dia telah bernyanyi. Dia telah tampil. Penontonnya memang aneh – seorang ilmuwan yang memegang pengering rambut rusak, seorang teknisi pendiam, dan seekor burung kleptomaniak – tapi itu adalah penonton.
+
+Agnes menatap SPK-nya yang berasap dengan tidak percaya, lalu ke arah grafik di tabletnya yang sekarang benar-benar datar. "Hilang… Sinyalnya hilang…" gumamnya. Tapi kemudian matanya berbinar dengan pemahaman baru yang salah arah. "Tentu saja! Mereka mundur! Nada tinggi Anda, Bartholomew, itu pasti semacam salam formal dalam bahasa mereka! Dan ketika saya mencoba membungkamnya dengan SPK, mereka menganggapnya sebagai tindakan agresi! Tapi lihat! Mereka menonaktifkan senjata saya tanpa kekerasan! Mereka damai! Mereka canggih!" Dia sekarang benar-benar yakin. "Kita harus belajar berkomunikasi dengan benar! Mungkin… mungkin kita bisa mulai dengan opera? Ya! Saya akan menyiarkan *La Traviata* melalui pengeras suara bawah es!"
+
+Barty hanya tersenyum lelah. Dia tidak peduli lagi tentang alien bawah es. Dia telah mencapai klimaks artistiknya di tempat paling tidak mungkin di dunia. Kutub tidak terasa begitu buruk lagi. Bahkan mungkin sedikit… inspiratif. Selama dia bisa menyanyikan aria sesekali ke arah Gunung Es Monolit.
+
+Greg berjalan kembali ke dalam, menuangkan secangkir kopi segar dari mesin yang sekarang berfungsi sempurna. Dia menyesapnya. Uap mengepul. Dia menoleh ke Barty dan Agnes yang masih berdiri di luar, tampak bingung dan gembira secara bersamaan. "Kopi," katanya singkat. "Panas."
+
+Narator, sambil menutup catatan harian Barty yang ditulis dengan tinta cumi-cumi, hanya bisa terkekeh. Kebenaran tentang Puffin, tumpukan barang curiannya yang secara kebetulan menjadi resonator harmonik dan sumber sekrup yang hilang, mungkin tidak akan pernah terungkap. Agnes akan menghabiskan sisa waktunya mencoba mengajarkan Verdi kepada makhluk sub-sonik imajiner. Barty akan terus menemukan pelampiasan artistiknya di tengah keheningan yang menusuk. Dan Greg? Greg akan selalu memastikan kopinya panas. Di Kekosongan Nyaring, absurditas adalah kenormalan baru, dan secangkir kopi panas adalah satu-satunya kebenaran yang dapat diandalkan. Mungkin Puffin McFlurry tahu lebih banyak dari yang terlihat, atau mungkin dia hanya seekor burung yang sangat beruntung dengan selera yang mahal. Siapa yang tahu? Di Arktik, beberapa misteri lebih baik dibiarkan membeku.
+
+---
+**Illustration:** "An absurd scene in a raging arctic blizzard: A dramatic opera singer (Barty Pinguinopolis) in a huge, ill-fitting parka sings with arms outstretched towards a monolithic iceberg. An eccentric female scientist (Dr. Agnes Prumpel/Borealis) aims a giant, broken hairdryer-like weapon (SPK) at him, sparks flying from it. Nearby, a stoic technician (Greg Termos) sips coffee from a thermos, unfazed. Perched above on a snowy vent, a puffin (Puffin McFlurry) sits atop a glowing pile of shiny junk (screws, coins, circuit boards), the pile emitting a faint blue-green light. Style: quirky, slightly cartoonish, capturing the chaotic energy and cold."

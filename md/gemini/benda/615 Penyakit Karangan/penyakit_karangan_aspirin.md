@@ -1,0 +1,140 @@
+# Konde Kebingungan Nasional
+
+## Babak Belur Logika di Megapolitan Zeta
+
+Semua bermula pada hari Selasa yang sama sekali tidak istimewa. Langit Megapolitan Zeta berwarna abu-abu knalpot bus kota, seperti biasanya. Angin bertiup malas, membawa aroma campuran antara durian matang dari pasar induk dan ambisi karir yang kandas dari gedung perkantoran pemerintah. Di tengah suasana medioker yang menenangkan inilah, kasus pertama muncul. Seorang tukang parkir di Jalan Merpati Tak Pernah Pulang tiba-tiba mulai memberikan arahan parkir dalam bentuk puisi haiku yang medioker. Awalnya, orang menganggapnya eksentrik. Lucu, mungkin sedikit mengganggu bagi pengendara yang terburu-buru ingin membeli onde-onde diskon di toko seberang.
+
+Namun, keesokan harinya, seorang ibu rumah tangga, Nyonya Puspita Rengganis, saat menawar harga kangkung di pasar, bersikeras bahwa kangkung tersebut sebenarnya adalah spesies langka alga bercahaya dari palung Mariana yang secara keliru terdampar di lapak sayur Pak Bejo. Dia menjelaskan dengan detail ilmiah yang meyakinkan—namun sepenuhnya fiktif—tentang siklus hidup alga tersebut, lengkap dengan diagram yang digambarnya di atas kantong kresek menggunakan arang bekas bakar sate. Pak Bejo, yang lebih peduli pada potensi pembusukan kangkungnya daripada asal-usul laut dalamnya, hanya bisa menggaruk-garuk kepala dengan tatapan nanar.
+
+Dalam seminggu, fenomena ini, yang kemudian oleh media massa—setelah melalui perdebatan sengit antara "Sindrom Pinokio Akut" dan "Gangguan Fabulasi Massal"—akhirnya secara resmi dinamai **Sindrom Narasi Spontan (SNS)**, telah menyebar seperti gosip murahan di arisan pejabat. Orang-orang dari berbagai lapisan masyarakat, tanpa peringatan, akan mulai mengarang cerita, fakta alternatif, penjelasan pseudo-ilmiah, atau biografi fantastis tentang objek atau orang di sekitar mereka. Tidak ada demam, tidak ada ruam, tidak ada batuk pilek. Hanya ledakan kreativitas fiksi yang tak terkendali dan seringkali tidak pada tempatnya.
+
+Di sinilah saya, Purbawisesa Gunturprasetyo, staf golongan IIIA di Sub-Direktorat Pencatatan Fenomena Minor dan Kejadian Aneh Tak Terklasifikasi, Kementerian Urusan Hal-Hal Sepele (KemUHaSe), masuk ke dalam narasi ini. Bukan sebagai pahlawan, tentu saja. Peran saya lebih mirip penjaga gudang arsip yang secara kebetulan gedungnya sedang terbakar. Tugas saya adalah mencatat, mengklasifikasikan, dan memastikan semua formulir terkait SNS diisi dengan benar, rangkap tiga, menggunakan pena tinta biru standar ISO 9001:2015.
+
+## Formulir F.47b dan Ancaman Fiksi Kompulsif
+
+Kantor saya terletak di lantai empat gedung KemUHaSe, sebuah bangunan beton brutalistis yang tampak seperti seseorang mencoba membangun benteng pertahanan abad pertengahan menggunakan sisa bahan konstruksi jembatan layang. Udara di dalam selalu berbau kertas tua dan keputusasaan birokratis. Meja saya, Meja 4B-7, diposisikan strategis di antara mesin fotokopi yang sering mengunyah dokumen penting dan dispenser air galon yang selalu mengeluarkan air dengan suhu ruangan yang ambigu.
+
+"Purbawisesa!" Suara Pak Broto, atasan langsung saya yang memiliki kumis lebih lebat dari sapu ijuk dan kesabaran setipis kertas karbon, menggelegar dari ujung koridor. "Formulir F.47b untuk kasus SNS terbaru sudah di meja saya? Yang dari Sektor Pemukiman Padat Penduduk Cendrawasih Menggugat?"
+
+Saya buru-buru memeriksa tumpukan dokumen di sisi kiri meja saya, yang tingginya sudah mulai menyaingi motivasi kerja saya di hari Senin. "Sedang proses verifikasi kelengkapan data pendukung, Pak Broto," jawab saya, nada suara saya sengaja dibuat semonomoton mungkin, sebuah teknik yang saya pelajari untuk meredam potensi kemarahan atasan. "Ada sedikit inkonsistensi pada kolom 'Deskripsi Narasi Spontan'. Pelapor menulis 'Subjek mengklaim bahwa kucing tetangga adalah agen rahasia dari federasi galaksi kucing yang menyamar untuk mencuri resep rahasia pempek kapal selam'. Tapi di lampiran B, kesaksian tetangga pemilik kucing, hanya disebutkan subjek berteriak 'Meong Meong Revolusi!', Pak."
+
+Pak Broto mendengus, suara yang mirip knalpot bocor. "Tidak penting detailnya, Purbawisesa! Yang penting formulirnya lengkap dan masuk sistem sebelum jam makan siang! Direktur Jenderal Urusan Absurditas Publik sudah menelepon tiga kali pagi ini. Beliau panik. Katanya, istrinya semalam tiba-tiba menjelaskan bahwa debu di bawah sofa adalah sisa-sisa peradaban kuno yang menunggu dibangkitkan dengan penyedot debu berkekuatan antimateri."
+
+Inilah inti masalahnya. SNS tidak pandang bulu. Dari tukang parkir hingga istri dirjen, semua bisa terjangkit. Kekacauan mulai terasa dampaknya. Seorang masinis kereta komuter dilaporkan mengumumkan kedatangan di stasiun tujuan sebagai "Pintu Gerbang Dimensi Kelima, hati-hati melangkah, jangan memberi makan gargoyle". Seorang guru matematika mulai mengajarkan kalkulus menggunakan contoh-contoh dari dinamika populasi naga di negeri dongeng. Yang paling mengkhawatirkan adalah laporan dari menara kontrol bandara, di mana seorang petugas lalu lintas udara memberikan izin mendarat kepada pesawat tak dikenal yang, menurutnya, adalah "Kapal Bajak Laut Langit Kapten Janggut Ungu". Beruntung pilotnya cukup waras untuk mengabaikan instruksi tersebut dan memilih mendarat darurat di lapangan golf terdekat.
+
+Di tengah kepanikan yang mulai merayap ini, ada satu detail kecil yang muncul di beberapa laporan awal, yang saya catat di kolom catatan kaki formulir (karena tidak ada kolom standar untuk itu): beberapa penderita SNS mengaku mengalami sakit kepala ringan beberapa jam sebelum episode narasi spontan mereka dimulai. Sakit kepala biasa, jenis yang membuat orang meraih obat pereda nyeri generik terdekat. Dan yang paling sering disebut adalah merek populer nan murah meriah: **Aspirin Cap Kepik Terbang**. Tentu saja, saya mencatatnya hanya sebagai observasi trivial. Sakit kepala dan minum aspirin? Itu sama biasanya dengan politisi ingkar janji. Tidak ada yang signifikan di sana. Fokus saya tetap pada memastikan formulir F.47b terisi sempurna. Prioritas harus jelas.
+
+## Profesor Agastya Wurukeling dan Hipotesis Jamur Kepik
+
+Ketika pemerintah akhirnya menyadari bahwa SNS bukan sekadar lelucon internet yang kebablasan, mereka membentuk Satuan Tugas Khusus Penanggulangan Omong Kosong (SKPOK). Dan seperti biasa dalam situasi krisis nasional yang membingungkan, mereka mencari sosok ilmuwan eksentrik untuk memberikan harapan (atau setidaknya pengalihan isu). Pilihan jatuh pada Profesor Agastya Wurukeling, seorang ahli biokimia interdisipliner yang reputasinya dibangun di atas serangkaian penemuan yang brilian sekaligus sangat aneh. Beliau pernah memenangkan penghargaan Ig Nobel Perdamaian karena berhasil mendamaikan dua koloni semut yang berperang menggunakan feromon sintetis beraroma roti bakar.
+
+Profesor Wurukeling memiliki penampilan yang sesuai dengan reputasinya: rambut putih acak-acakan yang seolah menentang gravitasi, kacamata tebal yang sering melorot ke ujung hidung, dan jas lab yang warnanya pernah putih tapi kini dihiasi konstelasi noda kimia misterius. Beliau mendirikan laboratorium darurat di bekas gedung bioskop tua yang terbengkalai, dengan alasan "akustik ruangannya baik untuk merangsang hipotesis liar".
+
+Teori-teori awal Profesor Wurukeling tentang penyebab SNS sangat beragam dan imajinatif, hampir seperti gejala penyakit itu sendiri.
+"Mungkin ini adalah evolusi kuantum kesadaran kolektif, Purbawisesa!" serunya suatu hari ketika saya mengantarkan tumpukan formulir F.47b terbaru ke labnya (saya ditugaskan sebagai penghubung antara KemUHaSe dan SKPOK, sebuah tugas yang saya curigai diberikan karena tidak ada orang lain yang mau). "Otak manusia, yang bosan dengan realitas banal, secara spontan menghasilkan narasi alternatif sebagai mekanisme pertahanan!"
+Saya hanya mengangguk sopan sambil memastikan cap tanggal di formulir terbaca jelas.
+"Atau," lanjutnya, kini mengamati sampel ludah pasien SNS di bawah mikroskop elektron yang dimodifikasi dengan suku cadang dari pemutar piringan hitam, "Ini bisa jadi infeksi jamur spora langka yang terbawa angin dari hutan Amazon, yang secara spesifik menargetkan lobus temporal bagian penceritaan!"
+Lalu ada teori tentang paparan berlebihan gelombang mikro dari menara pemancar sinetron terbaru, kutukan dari pustakawan kuno yang marah karena buku-bukunya tidak dikembalikan tepat waktu, hingga dugaan bahwa ini adalah efek samping tak terduga dari pemanis buatan rendah kalori generasi terbaru yang ada di minuman soda diet rasa buah naga.
+
+Eksperimennya pun tak kalah absurd. Dia mencoba menyembuhkan pasien dengan menyuruh mereka mendengarkan rekaman suara politisi yang sedang berpidato (hipotesisnya: kebosanan ekstrem akan menetralkan dorongan naratif), memberikan mereka diet ketat hanya makan biskuit tawar dan air putih (hipotesis: kurangnya stimulus sensorik akan meredam imajinasi), bahkan mencoba terapi kejut ringan menggunakan baterai bekas dari mainan robot-robotan. Hasilnya? Pasien yang mendengarkan pidato politisi mulai mengarang biografi heroik sang politisi. Pasien diet biskuit mulai bercerita tentang petualangan epik sebutir remah biskuit. Pasien terapi kejut mengklaim baterai itu memberinya kekuatan super untuk berbicara dengan alat pemanggang roti.
+
+Di tengah kekacauan eksperimental ini, saya beberapa kali mencoba menyelipkan observasi saya tentang Aspirin Cap Kepik Terbang.
+"Profesor," kata saya hati-hati pada suatu kesempatan, sambil menunjuk catatan kaki di salah satu formulir F.47b, "Ada pola menarik di sini. Banyak pasien melaporkan konsumsi Aspirin Cap Kepik Terbang sesaat sebelum gejala muncul."
+Profesor Wurukeling melirik sekilas, lalu mengibaskan tangannya. "Ah, aspirin biasa, Purbawisesa. Korelasi, bukan kausalitas. Sama seperti orang cenderung minum kopi sebelum berangkat kerja. Apakah kopi menyebabkan pekerjaan? Tentu tidak! Sekarang, coba bantu saya memegang tabung reaksi ini sementara saya mencoba menyuling esensi dari bunga sepatu liar. Saya punya firasat kuat tentang potensi flavonoidnya dalam menenangkan neuron pencerita yang terlalu aktif!"
+Saya menghela napas dalam hati. Mencoba menjelaskan anomali data kepada Profesor Wurukeling terasa seperti mencoba mengajari ikan paus menari balet. Sia-sia dan berpotensi basah kuyup.
+
+## Jelita Purnama Mengudara (dan Mengarang)
+
+Tidak ada yang menggambarkan kekacauan SNS lebih baik daripada siaran berita malam Megapolitan Zeta TV yang dipandu oleh Jelita Purnama. Jelita, sebelum wabah, adalah jangkar berita yang disegani, dikenal karena ketenangannya, artikulasinya yang jelas, dan kemampuannya melaporkan berita paling suram sekalipun dengan ekspresi wajah yang netral sempurna. Namun, SNS mengubahnya menjadi ikon kekacauan nasional.
+
+Siaran pertamanya yang "terinfeksi" dimulai dengan normal. "Selamat malam, pemirsa," sapanya dengan senyum profesional. "Berita utama malam ini: Pemerintah mengumumkan paket kebijakan ekonomi terbaru untuk mengatasi inflasi..." Lalu, matanya sedikit menyipit, senyumnya melebar menjadi seringai aneh. "...yang melibatkan penggunaan unicorn sebagai alat tukar resmi dan pajak progresif berdasarkan jumlah mimpi indah yang Anda alami semalam!"
+
+Stasiun TV mencoba menggantinya, tetapi penggantinya pun terjangkit di tengah siaran, mulai melaporkan bahwa kemacetan lalu lintas disebabkan oleh invasi siput raksasa dari dimensi lain. Akhirnya, mereka pasrah. Rating acara Jelita Purnama meroket. Orang-orang menonton bukan untuk mendapatkan berita, tapi untuk menyaksikan pertunjukan absurditasnya.
+
+"Dan laporan cuaca untuk besok," lanjut Jelita di malam berikutnya, sambil menunjuk peta cuaca yang menampilkan simbol matahari dan awan biasa. "Diperkirakan akan terjadi hujan permen kapas di wilayah utara, angin kencang membawa aroma nostalgia masa kecil di pesisir selatan, dan kemungkinan badai meteor marshmallow di pegunungan tengah. Disarankan membawa payung berbahan wafer cokelat."
+
+Dia akan mewawancarai narasumber (yang seringkali juga terjangkit SNS) dengan pertanyaan-pertanyaan seperti, "Pak Menteri, selain kebijakan moneter naga terbang tadi, apakah ada rencana untuk mengatasi kelangkaan kaus kaki belang-belang di pasar gelap peri?" Atau saat melaporkan berita olahraga, "Skor akhir pertandingan sepak bola antara Klub Badak Ngamuk melawan Tim Kucing Oren adalah 3 banding seekor tupai yang berhasil mencuri bola di menit terakhir dan membawanya kabur ke atas pohon."
+
+Anehnya, di tengah semua omong kosong itu, kadang terselip informasi yang—meskipun disampaikan dengan gaya fantastis—secara samar akurat. Suatu malam, Jelita melaporkan tentang "konspirasi pabrik permen lolipop rahasia di pinggir kota yang sebenarnya memproduksi senjata pemusnah massal berbahan dasar gula bit." Belakangan terungkap ada pabrik kimia ilegal di lokasi yang mirip, meskipun produknya bukan senjata, melainkan pupuk oplosan berbahaya. Publik mulai bingung membedakan mana narasi spontan Jelita dan mana berita yang memang sudah aneh dari sananya.
+
+## Pasar Gelap Pil Penenang Imajinasi
+
+Seperti halnya krisis lainnya, SNS dengan cepat melahirkan industri bawah tanahnya sendiri. Ketika kepanikan melanda dan solusi resmi tampak jauh panggang dari api (terutama setelah eksperimen Profesor Wurukeling yang melibatkan penyuntikan ekstrak brokoli ke dalam lobus frontal tidak membuahkan hasil selain membuat pasien bersendawa aroma sayuran selama seminggu), pasar gelap "obat" SNS mulai menjamur.
+
+Di lorong-lorong gelap belakang pasar tradisional dan di forum-forum internet anonim, berbagai macam penawar ajaib ditawarkan dengan harga selangit. Ada "Pil Logika Murni" yang diklaim terbuat dari kristal gunung terpencil (sebenarnya hanya gula batu yang diwarnai biru). Ada "Tetesan Realitas Konsentrat" (air keran dalam botol kecil dengan etiket mengkilap). Bahkan ada yang menjual "Jimat Anti-Fabulasi" berupa batu akik biasa yang dikatakan telah direndam dalam "air mata kebenaran" (kemungkinan besar air mata penjualnya saat menghitung potensi keuntungan).
+
+Saya sendiri nyaris menjadi korban. Suatu sore, sepulang kerja, merasa sedikit pusing (mungkin karena terlalu lama menatap formulir F.47b atau karena aroma pengharum ruangan kantor yang baru, "Aroma Rapat Tak Berujung"), saya mampir ke apotek kecil dekat rumah. Rak obat pereda nyeri tampak agak kosong, terutama bagian Aspirin Cap Kepik Terbang. Di sudut rak, ada tumpukan botol kecil tanpa merek dengan tulisan tangan "Penenang Imajinasi - Dosis Dewasa". Harganya cukup mahal.
+
+"Ini apa, Pak?" tanya saya pada apoteker berkumis tipis yang matanya tampak lelah.
+Dia mencondongkan tubuhnya ke depan, berbisik konspiratif, "Itu ramuan rahasia, Mas. Dari sumber terpercaya. Katanya bisa menekan dorongan mengarang cerita itu. Banyak pejabat diam-diam beli, lho."
+Saya tergoda sejenak. Bayangkan hidup tanpa risiko tiba-tiba menjelaskan teori konspirasi tentang asal-usul staples kepada Pak Broto. Namun, naluri birokratis saya mengambil alih. "Apakah ada nomor izin edar dari Badan Pengawas Obat dan Makanan Absurditas (BPOMA)?" tanya saya.
+Apoteker itu langsung menarik kembali botolnya. "Wah, kalau itu... belum sempat diurus, Mas. Biasalah, birokrasi."
+Saya memutuskan untuk menahan pusing saya dan membeli permen jahe saja. Setidaknya, efek sampingnya hanya sensasi hangat di tenggorokan, bukan potensi mengarang sejarah alternatif permen jahe itu sendiri.
+
+Sementara itu, di kantor, saya mulai memperhatikan sesuatu yang lebih konkret. Saya memutuskan untuk mengabaikan sejenak kolom "Deskripsi Narasi Spontan" yang membingungkan dan fokus pada data demografis dan medis dasar di formulir F.47b. Usia, jenis kelamin, pekerjaan, riwayat kesehatan... dan ya, kolom kecil tentang konsumsi obat bebas sebelum gejala muncul. Dengan menggunakan penggaris dan stabilo warna-warni (sesuai standar operasional prosedur KemUHaSe untuk analisis data visual), saya mulai menandai setiap laporan yang menyebutkan Aspirin Cap Kepik Terbang.
+
+Polanya mengejutkan. Hampir 85% kasus SNS yang tercatat dengan lengkap menyebutkan konsumsi aspirin merek spesifik ini dalam 24 jam sebelum onset. Ini bukan lagi korelasi biasa seperti kopi dan pekerjaan. Ini lebih mirip hubungan antara merokok dan penyakit paru-paru, hanya saja penyakitnya adalah kecenderungan untuk mengarang cerita tentang hamster yang bisa bermain saksofon. Bukti itu ada di depan mata saya, tersembunyi di balik tumpukan kertas dan jargon birokrasi. Tapi mengapa Profesor Wurukeling mengabaikannya? Dan mengapa saya sendiri baru menyadarinya sekarang setelah berminggu-minggu? Mungkin karena fokus saya terlalu terpecah antara keakuratan pengisian formulir dan menghindari tatapan mata Pak Broto. Atau mungkin... narasi saya sendiri sebagai pencatat yang objektif mulai sedikit tidak bisa diandalkan.
+
+## Ketika Aspirin Menjadi Bintang Pertunjukan
+
+Saya memutuskan untuk mengambil risiko. Mengabaikan prosedur standar yang mengharuskan pengajuan memo internal rangkap lima untuk setiap inisiatif lintas-departemen, saya langsung mendatangi laboratorium Profesor Wurukeling lagi. Kali ini, saya tidak membawa formulir, tapi membawa data terpilah saya, yang saya rangkum dalam sebuah grafik batang sederhana yang dicetak di bagian belakang kalender dinding bekas bergambar pemandangan gunung yang meragukan.
+
+"Profesor," kata saya dengan nada lebih tegas dari biasanya, menyela gumamannya tentang potensi terapeutik lendir bekicot. "Lihat ini."
+Saya membentangkan grafik saya di atas meja yang penuh dengan cawan petri berisi cairan berwarna aneh. Grafik itu jelas menunjukkan dominasi absolut Aspirin Cap Kepik Terbang dalam laporan pra-SNS.
+
+Profesor Wurukeling menurunkan kacamatanya, mengamati grafik itu dengan seksama. Alisnya berkerut. Dia mengambil sebutir Aspirin Cap Kepik Terbang dari salah satu sampel pasien yang saya bawa. Kepik merah cerah dengan senyum ganjil tercetak di atas lapisan putih tablet itu.
+"Cap Kepik Terbang..." gumamnya. "Merek termurah di pasaran. Diproduksi massal di pabrik tua di pinggiran kota industri..." Matanya tiba-tiba membelalak. "Pabrik tua! Yang dulu... dulu itu pabrik mainan! Mereka membuat kepik-kepik plastik kecil yang bisa berjalan kalau diputar kuncinya!"
+
+Sebuah hipotesis baru yang lebih terarah mulai terbentuk di benaknya, kali ini tidak melibatkan jamur Amazon atau kutukan pustakawan. "Jangan-jangan..." Profesor Wurukeling berlari ke lemari penyimpanan kimianya, "Bahan baku mereka? Kontaminasi? Atau... sesuatu yang disengaja?"
+
+Dia mulai bekerja dengan semangat baru. Menggerus aspirin, melarutkannya, menganalisisnya dengan spektrometer massa darurat yang dirakitnya dari pemindai barcode kasir dan prisma kristal suvenir. Sementara dia bekerja, saya memperhatikan kemasan Aspirin Cap Kepik Terbang yang tergeletak di meja. Ada tulisan kecil di bagian belakang, di bawah daftar komposisi standar (Asam Asetilsalisilat 100mg, bahan tambahan q.s.). Tulisan itu berbunyi: *"Diproduksi oleh PT Kepik Riang Gembira Sentosa (Dahulu PT Mainan Imajinatif Nusantara)".* Di bawahnya lagi, dengan cetakan yang nyaris tak terbaca: *"Peringatan: Dapat menyebabkan peningkatan apresiasi terhadap hal-hal absurd secara temporer."*
+
+Peringatan? Di kemasan aspirin? Ini bukan lagi sekadar detail kecil. Ini adalah petunjuk sebesar gajah di toko porselen, yang selama ini tersembunyi di depan mata semua orang, termasuk saya. Kami terlalu sibuk dengan kekacauan gejalanya sehingga tidak pernah benar-benar *melihat* kemasan obat yang mungkin jadi pemicunya.
+
+Profesor Wurukeling akhirnya berseru, "Eureka! Atau setidaknya, 'Astaga Naga Bonar!' Purbawisesa, ini bukan aspirin biasa!"
+Menurut analisis cepatnya, tablet itu memang mengandung asam asetilsalisilat, tapi juga tercampur dengan senyawa psikoaktif ringan yang tidak teridentifikasi, yang strukturnya mirip dengan beberapa jenis alkaloid yang ditemukan pada lumut kerak langka yang hanya tumbuh di dinding beton lembab bekas pabrik mainan era 70-an.
+"Senyawa ini," jelas Profesor, matanya berbinar, "Secara teori, bisa merangsang bagian otak yang berhubungan dengan kreativitas, asosiasi bebas, dan... yah, sedikit pembengkokan realitas. Efek pereda nyerinya mungkin hanya efek samping!"
+
+Jadi, SNS bukanlah penyakit infeksi atau kutukan. Itu adalah efek samping massal dari aspirin murah yang terkontaminasi (atau sengaja dirancang?) dengan peningkat imajinasi.
+
+## Purbawisesa dan Wahyu di Tumpukan Kertas
+
+Penemuan Profesor Wurukeling—yang segera bocor ke publik melalui Jelita Purnama yang melaporkannya sebagai "Skandal Pil Halusinasi Kepik Ajaib"—menyebabkan kehebohan baru. PT Kepik Riang Gembira Sentosa langsung tutup buku dan para direksinya menghilang secara misterius (beberapa saksi mata melaporkan melihat mereka terakhir kali mencoba menukar mobil mewah mereka dengan karpet terbang di pasar gelap).
+
+Pemerintah, dalam upaya mengendalikan kerusakan citra (dan mungkin menghindari tuntutan hukum massal), segera memerintahkan penarikan seluruh produk Aspirin Cap Kepik Terbang dari peredaran. SKPOK dibubarkan dengan upacara singkat yang melibatkan pemotongan pita dari kertas formulir F.47b bekas.
+
+Namun, masalah belum selesai. Penarikan aspirin menghentikan munculnya kasus baru, tapi tidak menyembuhkan mereka yang sudah "terinfeksi". Orang-orang masih terus mengarang cerita. Bahkan, beberapa orang yang terbiasa mengonsumsi aspirin itu mulai menunjukkan gejala putus obat yang aneh: mereka menjadi sangat logis, literal, dan membosankan secara ekstrem. Seorang penyair terkenal dilaporkan hanya bisa menulis daftar belanjaan. Seorang komedian tunggal hanya bisa membacakan buku telepon di atas panggung.
+
+Di sinilah peran saya, secara tidak sengaja, kembali menjadi penting. Saat membereskan tumpukan terakhir formulir F.47b sebelum diarsipkan ke gudang bawah tanah KemUHaSe (tempat dokumen-dokumen penting pergi untuk dilupakan), saya menemukan satu formulir yang saya lewatkan. Formulir dari kasus paling awal, tukang parkir yang memberi arahan dalam haiku. Di kolom catatan kaki, saya pernah menulis: "Subjek mengaku sakit kepala setelah minum Aspirin Cap Kepik Terbang yang dilarutkan dalam segelas es teh manis."
+
+Dilarutkan? Dalam es teh manis? Itu tidak biasa. Kebanyakan orang menelan aspirin dengan air putih. Saya teringat peringatan di kemasan: *"Dapat menyebabkan peningkatan apresiasi terhadap hal-hal absurd secara temporer."* Mungkin cara konsumsi berpengaruh?
+
+Saya membawa temuan sepele ini (lagi-lagi, di luar prosedur) ke Profesor Wurukeling, yang kini sedang menikmati masa pensiun singkatnya dengan mencoba mengajari burung beo peliharaannya berbahasa Latin.
+"Dilarutkan dalam teh manis?" Profesor mengernyit. "Gula... Asam... Hmm." Dia mulai mencoret-coret rumus kimia di serbet kertas. "Secara teoritis, pH larutan dan keberadaan sukrosa bisa mengubah sedikit bioavailabilitas senyawa alkaloid aneh itu... mungkin menetralkan efek samping 'naratif'-nya sambil mempertahankan efek pereda nyerinya?"
+
+## Prosedur Penyembuhan yang Tidak Prosedural
+
+Ini adalah hipotesis yang sangat lemah, berdasarkan satu laporan anekdotal dan sedikit spekulasi kimia. Tapi di Megapolitan Zeta yang sudah lelah dengan absurditas, hipotesis lemah pun terasa seperti angin segar.
+
+Dengan dukungan (yang sangat enggan) dari sisa-sisa birokrasi kesehatan, sebuah eksperimen skala kecil dilakukan. Sekelompok penderita SNS kronis diminta mengonsumsi Aspirin Cap Kepik Terbang (stok sitaan terakhir) yang telah dilarutkan dalam berbagai jenis minuman: jus jeruk, susu kedelai, kopi pahit, dan tentu saja, es teh manis.
+
+Hasilnya... ambigu secara spektakuler. Mereka yang minum dengan jus jeruk mulai mengarang cerita tentang vitamin C yang bisa menyanyi opera. Yang minum dengan susu kedelai bercerita tentang konspirasi tahu global. Yang minum kopi pahit menjadi lebih sarkastik dalam narasi mereka. Tapi mereka yang minum dengan es teh manis... perlahan-lahan kembali normal. Mereka berhenti mengarang sejarah alternatif untuk sendok garpu mereka. Mereka bisa memesan makanan tanpa menjelaskan silsilah ayam gorengnya. Sakit kepala mereka (yang muncul lagi setelah aspirin ditarik) juga hilang.
+
+Penyembuhan itu tidak instan. Butuh beberapa hari dosis "aspirin teh manis". Dan efeknya tidak permanen. Jika mereka berhenti minum, kecenderungan mengarang itu perlahan kembali, meskipun lebih ringan. Seolah-olah senyawa aneh itu telah secara permanen sedikit 'membengkokkan' otak mereka.
+
+Pemerintah, yang sangat membutuhkan berita baik, mendeklarasikan "terapi teh manis aspirin" sebagai solusi resmi. Tentu saja, karena Aspirin Cap Kepik Terbang sudah dilarang, mereka menugaskan Profesor Wurukeling (yang dipanggil kembali dari masa pensiun singkatnya) untuk mensintesis senyawa alkaloid aneh itu secara terkontrol, yang kemudian dicampur dengan aspirin biasa dan pemanis buatan rasa teh, lalu dikemas dengan merek baru: "Pil Narasi Normal (Sedikit Tidak Normal Diharapkan)".
+
+## Kesimpulan yang Sama Membingungkannya dengan Awal Mula
+
+Megapolitan Zeta perlahan kembali ke keadaan... yah, semi-normal. SNS tidak sepenuhnya hilang, tapi terkendali. Kadang-kadang masih ada laporan tentang sopir taksi yang menjelaskan teori fisika kuantum menggunakan boneka dasbor, atau kasir supermarket yang memberikan kembalian sambil menyanyikan syair epik tentang diskon mingguan. Tapi itu dianggap sebagai bagian dari "karakter kota" yang baru. Jelita Purnama tetap menjadi pembawa berita populer, meskipun kini narasinya lebih terkendali, mungkin hanya menambahkan sedikit metafora aneh atau fakta alternatif minor sesekali.
+
+Profesor Wurukeling kembali ke labnya, kini mencoba meneliti efek samping jangka panjang "Pil Narasi Normal" dan mengembangkan terapi alternatif menggunakan musik gamelan dan aromaterapi serbuk gergaji.
+
+Dan saya? Purbawisesa Gunturprasetyo? Karena peran saya dalam (secara tidak sengaja) menyoroti pentingnya Aspirin Cap Kepik Terbang dan kemudian (lagi-lagi tidak sengaja) memberikan petunjuk tentang metode "penyembuhan" teh manis, saya mendapatkan promosi. Saya sekarang adalah Kepala Sub-Direktorat Analisis Data Absurditas dan Fenomena Nyaris Logis. Meja saya lebih besar, mesin fotokopi lebih jauh, dan dispenser air galon kini memiliki opsi air dingin (yang rasanya tetap ambigu).
+
+Apakah saya benar-benar memahami apa yang terjadi? Tidak sepenuhnya. Apakah saya sengaja mengarahkan penyelidikan ke arah aspirin karena saya adalah narator yang tidak bisa diandalkan yang secara tidak sadar ingin menjadi pahlawan? Mungkin. Apakah peringatan di kemasan aspirin itu nyata, atau hanya halusinasi kolektif yang disebabkan oleh aspirin itu sendiri? Siapa yang tahu.
+
+Megapolitan Zeta terus berjalan. Langit masih berwarna abu-abu knalpot. Angin masih membawa aroma durian dan ambisi kandas. Dan di suatu tempat di kota, mungkin ada seseorang yang baru saja menelan sebutir "Pil Narasi Normal" dengan segelas es teh manis, merasa sedikit lebih baik, namun juga sedikit lebih... aneh. Dan itu, entah bagaimana, terasa sangat normal di sini. Setidaknya, formulir laporan bulanan saya kini harus dilengkapi dengan kolom baru: "Tingkat Kewajaran Narasi Subjek (Skala 1-10, di mana 1 = Daftar Belanjaan, 10 = Epos Perang Antar Galaksi Sendok Teh)". Kemajuan, bukan?
+
+---
+**Illustration:** "An eccentric, white-haired professor with messy hair and thick glasses (Professor Wurukeling) excitedly analyzing a generic aspirin pill labeled with a whimsical smiling ladybug logo under a makeshift mass spectrometer built from a barcode scanner and a souvenir crystal prism, in a chaotic laboratory set inside an old abandoned cinema. Meanwhile, a bored-looking bureaucrat in a neat but cheap suit (Purbawisesa) stands nearby, pointing unenthusiastically at a simple bar graph printed on the back of a tacky landscape calendar. The scene is filled with bizarre scientific equipment and bubbling beakers. Style: whimsical, slightly surreal cartoon."

@@ -1,0 +1,90 @@
+# Saga Sup Sorgawi dan Sensor Suhu Si Ungu
+
+Purnomo Gelombang, seorang pria yang kesehariannya dihabiskan untuk mengarsipkan dokumen-dokumen sepenting tanggal kedaluwarsa biskuit di Departemen Klasifikasi Benda Lupa, menemukan sebuah peti kayu reyot di sudut paling berdebu di loteng rumah warisan nenek buyutnya. Peti itu tidak terkunci, seolah memang sengaja menunggu ditemukan oleh seseorang yang memiliki cukup waktu luang atau tingkat kebosanan akut, dua kondisi yang sering dialami Purnomo secara bersamaan. Di dalamnya, terbungkus kain beludru hijau lumut yang baunya seperti kenangan dan sedikit kapur barus, terdapat dua benda: sebuah buku resep tulisan tangan dengan sampul kulit yang tampak lelah, dan sebuah payung.
+
+Bukan sembarang payung. Payung ini berwarna ungu pudar, warna yang mengingatkan pada terong yang terlalu lama berjemur atau impian masa muda yang terlupakan. Keunikannya terletak pada gagangnya: sebuah bebek karet berwarna kuning cerah, lengkap dengan paruh oranye dan mata hitam kecil yang, jika Purnomo tidak salah lihat (dan dia sering salah lihat), tampak berkedip sekejap saat dia mengangkatnya. Dia menggoyangnya pelan. Mata bebek itu berkedip lagi. Purnomo memutuskan itu hanya efek cahaya atau awal dari halusinasi ringan akibat debu loteng. Dia menamai payung itu "Si Pengembang Langit", nama yang terdengar megah tapi sama sekali tidak menjelaskan fungsinya, seperti kebanyakan nama proyek pemerintah.
+
+Buku resep itu berjudul, dalam tulisan kaligrafi yang sedikit gemetar, "Hidangan Pembuka Pintu Surga (Dan Kadang Pintu Belakang Tetangga)". Sebagian besar resep tampak normal, jika 'normal' mencakup instruksi seperti "rendam kacang polong dalam air mata penyesalan" atau "panggang hingga berwarna senja di bulan sabit ketiga". Namun, satu resep menarik perhatian Purnomo: "Sup Pembuka Cakrawala". Bahan-bahannya cukup standar: kaldu ayam, beberapa sayuran akar yang tidak jelas namanya, sejumput rempah misterius bernama "Serbuk Ketidakpedulian", dan—ini bagian yang membuat dahi Purnomo berkerut—instruksi memasak yang sangat spesifik.
+
+"Didihkan kaldu dengan api semangat masa muda," tulis resep itu. "Masukkan sayuran dengan gerakan memutar seperti gasing kebingungan. Tambahkan Serbuk Ketidakpedulian secukupnya, atau sampai Anda tidak peduli lagi rasanya bagaimana. Lalu, dan ini paling krusial: Aduk searah jarum jam selama tepat 17 menit di bawah naungan Si Pengembang Langit saat Merkurius melakukan transit anggun di depan konstelasi Kentang Goreng."
+
+Purnomo membaca ulang bagian terakhir. Di bawah naungan Si Pengembang Langit? Payung ungu bergagang bebek itu? Dan konstelasi Kentang Goreng? Dia cukup yakin pernah melihat daftar rasi bintang resmi, dan tidak ada satu pun yang terdengar begitu lezat sekaligus tidak masuk akal. Namun, warisan keluarga adalah warisan keluarga. Mungkin nenek buyutnya adalah seorang ahli gastronomi-astrologi eksentrik. Atau mungkin dia hanya suka menulis resep sambil sedikit mabuk teh jamur. Apapun itu, Purnomo merasa terpanggil untuk mencobanya. Ini adalah tantangan, sebuah petualangan kuliner yang melibatkan unggas karet dan benda langit imajiner.
+
+## Intipan Curiga dan Interpretasi Liar
+
+Keesokan harinya, Purnomo memulai misinya. Dapur kecilnya kini menjadi laboratorium percobaan absurd. Dia menyiapkan bahan-bahan, kecuali Serbuk Ketidakpedulian yang tidak ditemukannya di toko kelontong mana pun (dia menggantinya dengan bubuk lada putih, berharap efeknya mirip). Dia mendidihkan kaldu ("dengan api semangat masa muda," yang dia interpretasikan sebagai api kompor terbesar yang menyala paling biru). Dia melempar sayuran dengan gerakan memutar canggung yang lebih mirip orang kesetrum daripada gasing.
+
+Lalu tibalah bagian krusial. Dia mengambil Si Pengembang Langit, membuka mekanismenya yang sedikit seret, dan memegangnya tinggi-tinggi di atas panci sup yang mengepul. Dengan tangan kirinya memegang payung ungu itu, tangan kanannya mulai mengaduk sup searah jarum jam. Uap panas dari sup membuat bagian dalam payung sedikit lembap. Bau kaldu ayam bercampur dengan aroma samar debu loteng dari kain payung. Mata bebek karet di gagangnya menatap kosong ke arah Purnomo, seolah mempertanyakan kewarasannya.
+
+Purnomo begitu fokus pada prosesi aneh ini sehingga dia tidak menyadari sepasang mata yang mengintip dari celah jendela dapur. Itu adalah Bu Retno Cekikikan, tetangga sebelah Purnomo yang memiliki rasa ingin tahu sebesar lubang hitam mini dan kemampuan menyebarkan informasi (yang seringkali terdistorsi) secepat sinyal Wi-Fi gratisan. Nama "Cekikikan" bukan tanpa alasan; tawanya terdengar seperti kombinasi ayam terkejut dan pintu engsel berkarat, dan sering muncul di saat-saat paling tidak tepat.
+
+Mata Bu Retno melebar melihat pemandangan di dapur Purnomo. Seorang pria paruh baya, sendirian, mengaduk panci sambil memegang payung terbuka *di dalam ruangan*. Interpretasi Bu Retno langsung melesat ke kesimpulan paling logis menurut standarnya yang unik: Purnomo Gelombang sudah gila. Atau, lebih menarik lagi, dia sedang melakukan ritual pemujaan terhadap dewa payung kuno. Atau, ini yang paling mungkin, dia mencoba memasak payung itu. Ya, pasti itu. Sup payung. Mungkin resep baru yang sedang tren di kalangan pemuja benda-benda aneh.
+
+Dalam hitungan jam, kabar "Purnomo Memasak Payung Ungunya" menyebar di kompleks perumahan seperti wabah cegukan. Versi ceritanya berkembang biak: Purnomo menambahkan gagang bebek karet sebagai penyedap rasa; payung itu memberinya kekuatan super untuk membuat sup terenak di galaksi; Purnomo percaya payung itu adalah portal ke dimensi lain yang penuh dengan sup. Purnomo, yang tidak menyadari reputasi barunya sebagai koki avant-garde spesialis alat penahan hujan, hanya bingung mengapa tukang pos menatapnya dengan campuran rasa takut dan iba.
+
+Sementara itu, Purnomo menghadapi masalah lain: konstelasi Kentang Goreng. Kapan Merkurius transit di depannya? Pencarian internetnya sia-sia. Tidak ada peta bintang, blog astronomi, atau bahkan forum teori konspirasi (dan dia sudah memeriksa yang paling aneh, termasuk "Bumi Itu Datar dan Berbentuk Seperti Wajan") yang menyebutkan konstelasi kuliner tersebut. Dia menemukan sebuah forum daring yang sangat tersembunyi bernama "Bisikan Kosmik Kuali Nenek", tempat para anggota mendiskusikan hubungan antara fase bulan dan tingkat kekenyalan bakso, atau pengaruh medan magnet Jupiter pada fermentasi tape. Di sana, seorang pengguna bernama "AstroSup77" menyarankan bahwa "Kentang Goreng" mungkin kode untuk rasi bintang yang bentuknya samar-samar mirip kentang goreng jika dilihat sambil sedikit juling dan setelah minum tiga cangkir kopi tubruk. Saran ini sama sekali tidak membantu. Purnomo memutuskan untuk mengabaikan bagian transit Merkurius dan fokus pada elemen payung saja. Mungkin itu yang paling penting.
+
+## Kompetisi Ambisius dan Kriteria Atmosferik
+
+Beberapa minggu kemudian, sebuah pengumuman ditempel di papan buletin kompleks: "Kompetisi Memasak Tahunan Kompleks Perumahan Lembah Harmoni! Tema Tahun Ini: Inovasi di Bawah Atap!" Hadiah utamanya adalah voucher belanja senilai harga sebuah mesin cuci bekas dan piala berbentuk spatula emas (yang sebenarnya terbuat dari plastik disemprot cat emas).
+
+Sebuah ide gila menyambar Purnomo. Sup Pembuka Cakrawala, dengan metode memasaknya yang melibatkan payung, jelas merupakan puncak "Inovasi di Bawah Atap". Ini kesempatannya untuk membuktikan bahwa resep warisan keluarganya bukan sekadar coretan iseng, tapi sebuah mahakarya kuliner yang disalahpahami. Dan, mungkin secara tidak sadar, ini juga caranya untuk meluruskan rumor aneh yang beredar tentang dirinya dan payung ungunya. Dia akan menunjukkan pada mereka. Dia akan memasak sup terenak yang pernah mereka cicipi, dengan bantuan Si Pengembang Langit.
+
+Pendaftarannya diterima dengan sedikit kebingungan dari panitia ("Anda yakin nama hidangannya 'Sup Pembuka Cakrawala'? Kedengarannya seperti menu di restoran bertema fiksi ilmiah," kata petugas pendaftaran). Purnomo mulai berlatih lebih giat. Setiap sore, aroma kaldu ayam dan pemandangan Purnomo memayungi pancinya menjadi tontonan rutin bagi Bu Retno, yang terus memperbarui gosipnya. "Dia sekarang melatih payungnya!" bisiknya pada tukang sayur. "Katanya payung itu bisa memilih sayuran terbaik hanya dengan menyentuhnya!"
+
+Juri utama kompetisi tahun ini adalah sosok yang cukup terkenal di kalangan pencinta kuliner lokal (dan mungkin juga di kalangan badan meteorologi): Chef Agung Derajat Celsius. Beliau adalah mantan ahli meteorologi yang banting setir menjadi koki setelah mengalami "pencerahan termodinamika" saat meramal cuaca badai petir sambil memanggang sate. Chef Agung terkenal dengan obsesinya pada suhu yang presisi dan keyakinan anehnya bahwa setiap hidangan memiliki "atmosfer"-nya sendiri yang harus selaras dengan kondisi cuaca sekitar.
+
+Dalam sebuah wawancara dengan buletin kompleks (yang biasanya hanya melaporkan kucing hilang atau jadwal kerja bakti), Chef Agung menjelaskan kriteria penilaiannya. "Saya tidak hanya mencari rasa," katanya dengan tatapan menerawang, seolah sedang membaca awan kumulonimbus di langit-langit ruang wawancara. "Saya mencari harmoni. Apakah hidangan ini memiliki tekanan udara yang tepat? Apakah kelembapannya seimbang? Apakah ia menunjukkan potensi pembentukan awan stratus kenikmatan di langit-langit mulut? Saya pernah mendiskualifikasi sup tomat yang sangat lezat hanya karena ia memiliki gradien suhu yang mengingatkan saya pada inversi termal yang menyebabkan kabut asap."
+
+Purnomo membaca wawancara itu dengan perasaan campur aduk antara ngeri dan secercah harapan. Mungkin obsesi Chef Agung pada atmosfer ada hubungannya dengan resepnya yang melibatkan payung? Mungkin Si Pengembang Langit bisa menciptakan "mikroklimat" yang sempurna di atas supnya? Kemungkinan ini sama absurdnya dengan gagasan rasi Kentang Goreng, tapi Purnomo sudah terlalu jauh untuk mundur. Dia mengelus gagang bebek karet payungnya. Anehnya, mata bebek itu berkedip dua kali, seolah setuju. Atau mungkin itu hanya refleksi lampu neon dapurnya.
+
+## Hari Pertarungan Rasa dan Prediksi Tak Terduga
+
+Hari kompetisi tiba, cerah dan sedikit berangin, kondisi yang menurut Chef Agung "cukup kondusif untuk hidangan dengan profil kelembapan sedang hingga tinggi". Area taman kompleks diubah menjadi medan perang kuliner. Meja-meja berderet, kompor portabel mendesis, aroma bawang bombay tumis bercampur dengan bau ambisius dan sedikit kepanikan. Para peserta lain tampak sibuk dengan kreasi mereka: ada "Rendang Rebus Dalam Kendi Tanah Liat Berenergi Kristal", "Nasi Goreng Pelangi Tujuh Cakra", dan "Puding Alpukat Aerodinamis". Dibandingkan mereka, Purnomo dengan sup dan payungnya tampak... hampir normal.
+
+Bu Retno sudah mengambil posisi strategis di barisan penonton terdepan, siap dengan kamera ponsel dan persediaan gosip terbaru. "Lihat! Dia membawa senjata rahasianya!" serunya pada orang di sebelahnya, menunjuk Si Pengembang Langit yang disandarkan Purnomo di mejanya. "Katanya gagang bebek itu bisa bicara dalam tujuh bahasa unggas!"
+
+Purnomo mencoba mengabaikan bisik-bisik dan tatapan penasaran. Dia menata bahan-bahannya, menyalakan kompor portabel merek "Api Abadi (Garansi 3 Bulan)", dan mulai memasak. Kaldu mendidih, sayuran berputar (masih canggung), bubuk lada putih ditaburkan. Lalu, momen puncaknya. Dengan gerakan teatrikal yang tidak disengaja, Purnomo membuka Si Pengembang Langit dan memayungi panci supnya.
+
+Keheningan sesaat melanda area kompetisi. Bahkan suara kompor lain seolah meredup. Semua mata tertuju pada Purnomo dan payung ungu absurdnya. Bu Retno tersenyum penuh kemenangan. "Sudah kubilang!"
+
+Chef Agung Derajat Celsius, yang sedang mengukur suhu uap dari Nasi Goreng Pelangi dengan termometer inframerahnya, berhenti. Alisnya terangkat. Dia berjalan mendekati meja Purnomo, bukan karena tertarik pada aroma sup (yang jujur saja, biasa saja), tapi pada payung itu.
+
+"Menarik," gumam Chef Agung, matanya menyipit mengamati kain ungu pudar itu. "Pola jahitannya... tidak biasa. Seperti peta isobar tekanan rendah."
+
+"Ini bagian dari resep, Chef," kata Purnomo gugup, sambil terus mengaduk sup di bawah naungan payung. "Resep warisan. Harus diaduk di bawah Si Pengembang Langit."
+
+"Si Pengembang Langit?" Chef Agung tampak lebih tertarik. "Nama yang... sugestif. Apakah ia memengaruhi mikroklimat lokal di sekitar panci? Mungkin menciptakan zona konveksi terkontrol untuk distribusi panas yang optimal?"
+
+"Eh... mungkin, Chef? Resepnya bilang begitu. Ada hubungannya juga dengan Merkurius dan Kentang Goreng, tapi saya tidak yakin bagian itunya," Purnomo mencoba menjelaskan, merasa semakin konyol.
+
+Chef Agung tidak mendengarkan lagi. Dia mengeluarkan kaca pembesar kecil dari saku jas kokinya dan mulai memeriksa jahitan payung dengan saksama. "Luar biasa... presisi sudutnya... ini bukan sekadar payung."
+
+Tiba-tiba, tepat ketika Chef Agung menyentuh salah satu jahitan aneh di dekat puncak payung, gagang bebek karet itu mulai berkedip hebat. Bukan kedipan main-main seperti sebelumnya, tapi kedipan merah terang yang menyilaukan. Lalu, dari dalam gagang bebek itu terdengar suara mekanis yang nyaring, seperti suara robot bebek yang sedang panik:
+
+**"KWEK! KWEK! PERINGATAN CUACA EKSTREM LOKAL! KWEK! AKTIVASI PROTOKOL EVAKUASI SEKTOR 7G! DIPERKIRAKAN HUJAN ES SEUKURAN BOLA PINGPONG DALAM LIMA MENIT! KWEK! INI BUKAN LATIHAN! CARI PERLINDUNGAN SEKARANG! KWEK!"**
+
+Semua orang terdiam membeku. Bahkan Bu Retno lupa cara cekikikan.
+
+## Warisan Sebenarnya dan Gosip Baru
+
+Sebelum ada yang sempat bereaksi, puncak payung Si Pengembang Langit terbuka sedikit, dan sebuah proyektor mini menembakkan cahaya ke langit-langit tenda kompetisi (yang untungnya cukup tinggi). Hologram tiga dimensi muncul, menampilkan peta area kompleks perumahan dengan awan badai berwarna merah mengerikan bergerak cepat ke arah mereka. Ada panah-panah yang menunjukkan arah angin, angka-angka yang menunjukkan penurunan suhu drastis, dan ikon bola pingpong berjatuhan di lokasi mereka.
+
+"Astaga!" seru Chef Agung, matanya berbinar bukan karena ngeri, tapi karena takjub. "Ini... ini model prediksi cuaca *real-time* dengan resolusi hiperlokal! Akurasinya... belum pernah kulihat yang seperti ini! Lihat vortisitas potensial di kuadran itu! Indikasinya jelas badai es supercell!"
+
+Purnomo menatap payungnya dengan mulut ternganga. Jadi... ini bukan sekadar payung? Dan resep itu?
+
+Chef Agung, dalam euforia meteorologisnya, mulai menjelaskan dengan cepat, seolah sedang memberikan laporan cuaca darurat. "Payung ini pasti semacam perangkat sensor atmosfer canggih! 'Aduk searah jarum jam di bawah naungan' mungkin prosedur kalibrasi sensor internalnya! Dan 'Merkurius transit di depan Kentang Goreng'... itu pasti kode aktivasi darurat! Entah apa pemicunya—mungkin kombinasi panas kompor Anda dan interferensi frekuensi radio dari mikrofon saya tadi!"
+
+Saat Chef Agung berbicara, suara gemuruh pelan mulai terdengar di kejauhan, semakin keras. Langit yang tadinya cerah mulai gelap dengan kecepatan yang tidak wajar. Benar saja, lima menit kemudian, hujan es seukuran bola pingpong mulai menghantam atap tenda dengan suara keras seperti rentetan tembakan. Semua orang berteriak panik dan berlindung di bawah meja atau apa pun yang bisa menahan serangan es dari langit.
+
+Sup Pembuka Cakrawala Purnomo terlupakan, pancinya terguling dalam kekacauan. Kompetisi dibatalkan seketika. Purnomo tidak memenangkan spatula emas (plastik). Tapi, berkat payung warisan nenek buyutnya yang eksentrik (yang ternyata bukan ahli gastronomi-astrologi, melainkan penemu alat cuaca rahasia yang menyamarkannya sebagai payung dan instruksi resep), seluruh peserta dan penonton kompetisi selamat dari amukan badai es aneh yang hanya berlangsung 10 menit sebelum langit kembali cerah seolah tidak terjadi apa-apa.
+
+Chef Agung Derajat Celsius mendekati Purnomo setelah badai reda, matanya masih berbinar. "Sup Anda... jujur saja, biasa saja. Terlalu banyak lada putih, kurang 'tekanan atmosferik'. Tapi payung Anda! Itu mahakarya! Sebuah revolusi dalam prediksi cuaca mikro! Saya harus mempelajari teknologinya!"
+
+Bu Retno Cekikikan, setelah berhasil menenangkan diri dari keterkejutannya (dan memastikan tidak ada es yang merusak tatanan rambutnya), segera menemukan topik gosip baru yang jauh lebih menarik daripada sup payung. "Purnomo Gelombang!" bisiknya kepada siapa saja yang mau mendengar, dengan nada penuh konspirasi. "Dia bukan sekadar koki! Dia agen rahasia pengendali cuaca! Payung itu senjatanya! Dia yang *memanggil* badai es itu untuk mengacaukan kompetisi!"
+
+Purnomo hanya bisa berdiri di tengah sisa-sisa kekacauan, memegangi Si Pengembang Langit. Payung itu sekarang tampak lebih misterius dari sebelumnya. Saat dia melihatnya, mata bebek karetnya berkedip lagi, kali ini dengan pola yang berbeda: dua kedipan pendek, satu panjang, lalu jeda. Mungkin itu kode Morse. Mungkin hanya gangguan sistem. Atau mungkin, seperti yang disarankan oleh sebuah pemikiran absurd yang melintas di benaknya, itu adalah peringatan dini untuk invasi jangkrik raksasa minggu depan, atau sekadar notifikasi diskon besar di toko perangkat keras terdekat. Dengan Si Pengembang Langit di tangannya, Purnomo merasa hidupnya yang tadinya datar seperti arsip dokumen kini menjadi jauh lebih... bergejolak. Dan mungkin sedikit lebih basah.
+
+---
+**Illustration:** "An absurdly frantic cooking competition scene under a large tent. In the center, a flustered middle-aged man (Purnomo) nervously stirs a pot on a portable stove while holding a faded purple umbrella with a rubber duck handle open directly above the steaming pot. A distinguished chef in a white coat (Chef Agung) ignores the pot and intensely examines the umbrella fabric with a magnifying glass. In the foreground, a gossiping woman (Bu Retno) whispers excitedly to bewildered onlookers. Outside the tent, visible through the entrance, hailstones the size of ping-pong balls are raining down from a suddenly dark sky. The rubber duck handle on the umbrella is flashing a bright red light."

@@ -1,0 +1,138 @@
+# Hari Ketika Garis-Garis Melampaui Batasnya
+
+Parlan Pedomani adalah seorang pria yang hidupnya diatur oleh garis-garis. Bukan garis nasib atau garis keturunan bangsawan yang sudah lama bangkrut, melainkan garis-garis literal yang tercetak rapi di atas formulir kategori B-7 (Revisi 4.2a) di Departemen Klasifikasi Benda Tak Terklasifikasi, sebuah lembaga pemerintah yang keberadaannya sering dipertanyakan bahkan oleh pegawainya sendiri. Tugas Parlan, selama lima belas tahun terakhir, adalah memastikan bahwa setiap huruf, angka, dan tanda centang berada *tepat* di dalam kotak yang telah ditentukan, tidak kurang, tidak lebih, dan yang paling penting, tidak miring barang sepermilimeter pun. Ia adalah maestro penggaris, virtuoso pensil 2B, dan nemesis bagi siapa saja yang berani menorehkan tinta di luar batas yang ditetapkan oleh peraturan nomor 345/SK/DEPKLAS/III/1998 tentang Tata Cara Pengisian Formulir Secara Baik dan Benar (Beserta Lampirannya).
+
+Obsesinya pada keteraturan garis ini merembes ke setiap aspek kehidupannya. Kemejanya selalu bergaris vertikal sempurna, dasinya berpola diagonal presisi, bahkan potongan rambutnya menyerupai ladang gandum yang baru dipanen dengan traktor yang dikemudikan oleh robot ahli bedah saraf. Satu-satunya penyimpangan dari dunia garis lurus ini adalah koleksi perangko langka miliknya, yang ia simpan dalam album berlapis beludru di laci terkunci. Koleksi ini didominasi gambar hewan-hewan dengan pola menarik, terutama yang bergaris. Ada harimau sumatera yang tampak agak bosan, ikan badut yang seolah sedang menyeringai licik, dan primadona koleksinya: seekor Okapi Afrika Tengah yang warnanya salah cetak menjadi ungu lavender yang mencolok, bukan cokelat kemerahan seperti seharusnya. Perangko Okapi ungu ini, yang ia dapatkan dari lelang filateli daring yang meragukan, sering ia pandangi sambil bertanya-tanya tentang kekacauan kosmik yang memungkinkan kesalahan cetak semacam itu terjadi.
+
+Kehidupan Parlan yang terstruktur rapi mulai menunjukkan retakan halus, seperti keramik mahal yang dijatuhkan dari ketinggian yang cukup untuk membuatnya retak tapi tidak pecah berkeping-keping, yang secara estetika justru lebih mengganggu. Dimulai dengan hal-hal kecil. Suatu Selasa pagi, ketika kepala bagiannya, Pak Basir Kumalaputra (seorang pria yang bentuk tubuhnya menyerupai karung kentang yang sedang merenung), menegurnya karena menggunakan stabilo warna kuning neon alih-alih kuning lemon sesuai standar operasional prosedur, Parlan mendapati dirinya tidak hanya menggerutu, tetapi juga mengeluarkan suara dengusan rendah yang aneh dari tenggorokannya. Mirip suara babi hutan yang kesal, atau mungkin… sesuatu yang lain? Ia mengabaikannya sebagai gangguan pencernaan akibat sarapan roti gandum utuh yang terasa terlalu… utuh.
+
+Namun, gejala-gejala aneh terus bermunculan. Saat makan siang di kantin kantor, ia tiba-tiba merasakan dorongan kuat untuk mengunyah rumput jepang yang tumbuh subur (dan agak mencurigakan warnanya) di taman mini dekat jendela. Ia berhasil menahan diri, tetapi tatapan penuh kerinduan yang ia tujukan pada petak hijau itu membuat Bu Kantin, seorang wanita kekar bernama Ibu Lasmi Gambir, menatapnya curiga sambil mengacungkan sendok sayur lodeh.
+
+Puncaknya terjadi pada Jumat sore. Saat sedang mengagumi kejernihan pantulan lampu neon di permukaan sendok teh bekas pengaduk kopi instan favoritnya (merek "Kopi Semangat Membara 45"), Parlan melihatnya. Garis-garis. Bukan pantulan lampu atau goresan pada sendok, tetapi garis-garis halus, samar, berwarna hitam keputihan, tampak menari-nari di kulit pipinya sendiri dalam pantulan itu. Ia mengucek matanya. Garis-garis itu masih ada. Ia meminjam cermin rias dari kolega mejanya, seorang wanita muda bernama Desi Susanti yang hobi mengoleksi pernak-pernik berbentuk alpukat. Di bawah cahaya kantor yang kejam, garis-garis itu tampak lebih jelas, membentang dari pelipis hingga ke rahangnya, seolah seseorang mencoba menggambar pola kamuflase yang sangat buruk di wajahnya.
+
+"Apakah kau melihat sesuatu yang aneh di wajahku, Des?" tanya Parlan, mencoba terdengar santai, padahal jantungnya berdebar seperti genderang perang suku pedalaman yang baru menemukan kafein.
+
+Desi, yang sedang sibuk mengoleskan lip balm rasa alpukat, melirik sekilas. "Tidak, Pak Parlan. Biasa saja. Mungkin Bapak kurang tidur? Atau terlalu banyak menatap formulir B-7? Garis-garisnya bisa menular ke mata, lho." Ia tertawa kecil, sama sekali tidak menyadari kepanikan yang mulai mencengkeram auditor perfeksionis itu.
+
+Parlan memutuskan ini bukan lagi masalah kurang tidur atau efek samping formulir. Ini adalah sesuatu yang lain. Sesuatu yang… bergaris.
+
+## Diagnosa Tak Lazim di Klinik Fauna Urban
+
+Setelah mengunjungi tiga dokter umum (yang menyarankan lebih banyak serat, kacamata baru, dan liburan ke pantai yang tidak ada garis horizonnya) dan seorang dermatologis (yang menawarkan krim pemutih mahal dan diagnosis tentatif "pigmentasi aneh akibat stres pekerjaan monoton"), Parlan merasa putus asa. Garis-garis halus di wajahnya seolah semakin jelas setiap hari, dan dorongan untuk merumput di taman kota semakin sulit ditahan. Ia bahkan mulai merasa sepatu kulit formalnya terlalu mengekang, mendambakan kebebasan berlari tanpa alas kaki di… sabana?
+
+Atas saran Desi Susanti (yang ternyata juga penggemar acara realitas TV tentang penyelamatan hewan eksotis), Parlan memberanikan diri mengunjungi klinik yang agak tidak biasa di pinggiran kota: Klinik Fauna Urban Dr. Agripa Puspalaras. Dr. Agripa adalah sosok legendaris di kalangan pemilik hewan peliharaan non-konvensional. Ia terkenal karena berhasil menyembuhkan seekor iguana depresi dengan terapi musik Gamelan Bali dan pernah melakukan transplantasi hati pada seekor hamster menggunakan hati tikus sawah (hasilnya, menurut rumor, membuat hamster tersebut memiliki aksen medok). Dulunya ia adalah dokter hewan tulen, namun beberapa tahun lalu ia memperluas praktiknya untuk mencakup "kasus-kasus manusia dengan afinitas zoologis yang membingungkan," sebuah bidang yang ia ciptakan sendiri setelah merasa bosan dengan keluhan standar kucing muntah atau anjing kutuan.
+
+Klinik Dr. Agripa lebih mirip laboratorium ilmuwan gila yang berkolaborasi dengan toko barang antik daripada fasilitas medis. Di ruang tunggu, seekor kakatua berjambul kuning berteriak-teriak tentang teori konspirasi pemerintah, sementara seekor kucing Sphynx tanpa bulu menatap tajam dari atas tumpukan jurnal kedokteran hewan usang. Dindingnya dihiasi diagram anatomi hewan-hewan yang tampak janggal (seperti diagram sistem pencernaan Platypus yang diberi label "Teka-teki Eksistensial") dan poster-poster motivasi aneh ("Hari Ini Adalah Hari yang Baik Untuk Menjadi Axolotl!").
+
+Dr. Agripa sendiri adalah seorang wanita paruh baya dengan rambut perak acak-acakan yang seolah memiliki kehendaknya sendiri, kacamata tebal yang melorot di hidungnya, dan jas lab putih yang ternoda sesuatu yang tampak seperti… saus blueberry? Ia menyambut Parlan dengan senyum lebar yang memperlihatkan dua gigi depan yang sedikit renggang.
+
+"Ah, Tuan Pedomani! Kasus menarik, kasus yang sangat menarik!" seru Dr. Agripa, bahkan sebelum Parlan sempat duduk. Ia membolak-balik beberapa lembar kertas yang tampaknya merupakan riwayat medis singkat yang dikirim oleh dokter sebelumnya. "Garis-garis halus? Dorongan merumput? Mendengus saat kesal? Ini klasik! Saya sudah menduganya!"
+
+Parlan mengerjap. "Menduga apa, Dok?"
+
+"Zebranosis Imaginaria Akuta!" umum Dr. Agripa dengan nada penuh kemenangan, seolah baru saja menemukan benua baru. "Sebuah kondisi langka, sangat langka, di mana psikis pasien secara bertahap mengadopsi persona… seekor zebra!"
+
+Parlan terdiam. Zebra? Ia melirik tangannya. Tidak ada kuku berbentuk tapal kuda. Ia mencoba meringkik, tapi yang keluar hanya batuk kering. "Tapi, Dok… saya seorang auditor formulir. Saya tidak pernah dekat-dekat zebra. Paling jauh saya lihat di televisi saat dokumenter alam, itupun saya ganti channel karena garisnya tidak rapi."
+
+"Ah, itu dia intinya!" Dr. Agripa mencondongkan tubuhnya ke depan, matanya berbinar di balik kacamata tebalnya. "Zebranosis Imaginaria tidak memerlukan kontak fisik dengan subjek! Ia bekerja pada level bawah sadar, dipicu oleh… yah, apa saja! Mungkin paparan berulang pada pola garis tertentu? Seperti formulir Anda? Atau mungkin… pernahkah Anda menerima karangan bunga belakangan ini? Terutama yang berbentuk hewan?"
+
+Parlan berpikir keras. "Tidak, Dok. Saya tidak pernah menerima karangan bunga. Terlalu merepotkan perawatannya." Namun, entah kenapa, pertanyaan tentang karangan bunga itu terasa sedikit… janggal.
+
+Dr. Agripa mengangguk-angguk puas. "Tepat seperti yang saya tulis di makalah saya, 'Sindrom Transmutasi Spesies Minoritas Spontan: Ketika Batin Berbicara dalam Bahasa Hewani', diterbitkan di Jurnal Kedokteran Hewan Komparatif & Kuriositas Medis, volume 3, edisi musim semi. Sayang sekali mereka salah cetak nama saya jadi 'Agnes Puspadahlia'." Ia menghela napas. "Bagaimanapun, Tuan Pedomani, Anda adalah kasus manusia pertama yang terkonfirmasi! Ini adalah terobosan!"
+
+Parlan tidak merasa seperti sebuah terobosan. Ia merasa seperti seseorang yang baru saja diberi tahu bahwa jiwanya sedang dalam proses mengubah dirinya menjadi mamalia Afrika pemakan rumput. "Jadi… apa obatnya, Dok?" tanyanya dengan suara lirih.
+
+"Obat?" Dr. Agripa tertawa terbahak-bahak, membuat kakatua di ruang tunggu menyahut dengan teriakan, "Pemerintah menyembunyikan alien kadal!". "Tidak ada obat konvensional, Tuan Pedomani! Kita harus mendekatinya secara holistik! Secara… zebrani!" Ia mulai menulis resep di secarik kertas dengan gambar trenggiling di sudutnya. "Saya sarankan Anda mulai dengan diet tinggi serat – rumput gajah muda sangat bagus jika Anda bisa menemukannya. Kemudian, latihan kardio, cobalah berlari zig-zag di taman. Dan yang paling penting, terima diri Anda apa adanya! Rangkul inner zebra Anda!"
+
+Resepnya juga mencantumkan "Terapi Paparan Lumpur Seminggu Sekali" dan "Meditasi Suara Ringkikan". Parlan keluar dari klinik dengan perasaan lebih bingung daripada sebelumnya, menggenggam resep aneh itu seolah itu adalah peta menuju kewarasan yang hilang, atau mungkin justru sebaliknya.
+
+## Jenggot Merapi Mengendus Skandal Bergaris
+
+Berita tentang "pasien zebra" pertama di Kota Megapolitan Sentosa Abadi Jaya Raya (KMSAJR) menyebar lebih cepat daripada gosip di grup arisan ibu-ibu pejabat. Bukan melalui saluran resmi, tentu saja, tetapi melalui jaringan informasi bawah tanah yang terdiri dari perawat klinik hewan yang suka bergosip, tukang ojek langganan Dr. Agripa, dan akhirnya, sampai ke telinga Jenggot Merapi.
+
+Jenggot Merapi bukanlah nama aslinya. Nama aslinya adalah Bambang Sutjipto, tetapi ia merasa nama itu kurang memiliki 'gigitan' jurnalistik. Ia adalah wartawan lepas untuk tabloid daring "Fakta Terkini & Konspirasi Kemarin Sore", sebuah publikasi yang kredibilitasnya setara dengan ramalan cuaca yang dibuat oleh seekor tupai mabuk. Jenggot Merapi (ia benar-benar memelihara jenggot lebat berwarna kemerahan yang tampak seperti siap terbakar kapan saja) memiliki hidung tajam untuk berita sensasional, meskipun seringkali hidungnya itu mengarah ke arah yang salah total.
+
+"Kasus manusia berubah jadi zebra? Ini emas! Ini Pulitzer!" gumam Jenggot Merapi pada dirinya sendiri sambil mengetik cepat di laptop tuanya yang keyboard-nya beberapa tombolnya diganti dengan tutup botol limun. "Ini pasti ulah korporasi farmasi raksasa yang menguji serum mutan secara diam-diam! Atau mungkin konspirasi pemerintah untuk menciptakan pasukan super-zebra? Aku harus investigasi!"
+
+Investigasi Jenggot Merapi dimulai dengan mewawancarai sumber-sumber yang paling tidak relevan. Ia menghabiskan dua jam mewawancarai penjaga kebun binatang kota, menanyakan apakah ada zebra yang bertingkah aneh belakangan ini (penjaga itu hanya mengeluh tentang seekor babon yang mencuri kunci motornya). Ia kemudian melacak Ibu Lasmi Gambir, si ibu kantin, yang bersumpah bahwa Pak Parlan memang menatap rumput dengan tatapan aneh, "Seperti orang yang belum makan sayur lodeh seminggu!"
+
+Kemudian, Jenggot Merapi mendapatkan apa yang ia anggap sebagai petunjuk besar. Ia mendengar desas-desus (kemungkinan dari kakatua di klinik Dr. Agripa) tentang pertanyaan Dr. Agripa mengenai karangan bunga. Dengan semangat detektif ulung yang salah baca buku manual, Jenggot Merapi segera menyimpulkan bahwa penyakit misterius ini pasti disebarkan melalui karangan bunga terkontaminasi.
+
+Ia menghabiskan sore harinya mengunjungi toko-toko bunga di sekitar kantor Parlan dan klinik Dr. Agripa. Di sebuah toko bunga kecil yang terjepit di antara bengkel las dan warung pecel lele, ia menemukan "bukti" yang ia cari. Pemilik toko, seorang pria kurus berkacamata bernama Pak Kusno Melati, mengonfirmasi bahwa ia memang pernah membuat karangan bunga berbentuk… kuda belang.
+
+"Bukan zebra, Mas," koreksi Pak Kusno sabar. "Itu pesanan untuk ulang tahun klub penggemar film koboi. Bentuknya kuda, tapi karena cat putih saya habis, saya pakai cat hitam sedikit biar ada variasinya. Jadinya belang-belang. Agak mirip zebra memang, kalau dilihat dari jauh sambil menyipitkan mata."
+
+"Aha!" seru Jenggot Merapi, matanya berapi-api. "Karangan bunga zebra! Kapan Anda membuatnya? Siapa pemesannya?"
+
+"Wah, sudah agak lama, Mas. Sekitar… dua minggu lalu? Pemesannya saya lupa, bayar tunai. Tapi seingat saya orangnya agak… kaku? Bicaranya formal sekali."
+
+Deskripsi itu, meskipun samar, cukup bagi Jenggot Merapi. Ia langsung menghubungkannya dengan Parlan Pedomani. Ia tidak mempertimbangkan kemungkinan bahwa ada banyak orang kaku yang berbicara formal di KMSAJR, terutama di sekitar gedung pemerintahan. Baginya, misteri terpecahkan: Parlan pasti memesan atau menerima karangan bunga kuda belang mirip zebra itu, dan entah bagaimana terinfeksi penyakit aneh dari cat atau bunganya. Ini adalah *misdirection* klasik yang diciptakan oleh imajinasi Jenggot Merapi yang terlalu aktif dan kurangnya kafein berkualitas.
+
+Ia segera menulis draf artikel sensasional dengan judul: **"WABAH ZEBRA MENYERANG KOTA! KARANGAN BUNGA MAUT MEMAKAN KORBAN PERTAMA! APAKAH ANDA BERIKUTNYA?"** Ia bahkan menambahkan teori bahwa cat hitam-putih pada karangan bunga itu mengandung spora jamur alien langka yang mengubah DNA manusia. Tabloid "Fakta Terkini & Konspirasi Kemarin Sore" menyambutnya dengan tangan terbuka.
+
+## Transformasi di Lorong Birokrasi
+
+Sementara Jenggot Merapi sibuk menyebarkan kepanikan berbasis bunga, kondisi Parlan Pedomani terus berkembang ke arah yang semakin… ekuin. Ia mencoba mengikuti saran Dr. Agripa dengan sungguh-sungguh, meskipun dengan hasil yang kacau. Upayanya untuk makan rumput gajah muda di taman belakang kantor berakhir dengan teguran keras dari petugas keamanan dan mulut penuh tanah. Lari zig-zag di koridor membuatnya menabrak troli minuman yang penuh dengan gelas kaca, menyebabkan keributan yang tercatat dalam memo internal sebagai "Insiden Pelanggaran Prosedur Evakuasi Tak Terencana".
+
+Yang paling mencolok adalah perubahan penampilannya. Garis-garis halus di wajahnya kini tampak lebih tegas, seolah digambar dengan spidol permanen kualitas rendah. Tidak puas dengan kecepatan transformasi alaminya, Parlan mulai "membantu" proses tersebut. Setiap pagi sebelum berangkat kerja, ia menghabiskan waktu dua puluh menit di depan cermin kamar mandi, dengan hati-hati menggambar garis-garis hitam di tubuh dan wajahnya menggunakan spidol papan tulis yang ia pinjam (tanpa izin) dari ruang rapat. Ia bahkan mencoba mengecat rambutnya dengan cat semprot hitam dan putih, tetapi hasilnya lebih mirip korban ledakan di pabrik cat daripada mamalia anggun dari sabana Afrika.
+
+Perilakunya di kantor juga menjadi semakin aneh. Ia mulai mendengus lebih sering, terutama saat menemukan kesalahan pengisian formulir B-7. Ia menolak duduk di kursi kerjanya, lebih memilih berdiri atau sesekali berlutut di lantai. Puncaknya adalah saat rapat evaluasi triwulanan. Ketika Pak Basir Kumalaputra mempresentasikan grafik pai tentang penurunan efisiensi pengarsipan dokumen, Parlan tiba-tiba berdiri, mengangkat kepalanya, dan mengeluarkan suara ringkikan keras yang melengking, membuat semua peserta rapat terdiam membeku, kecuali Desi Susanti yang secara refleks hampir menawarkan wortel dari kotak bekalnya.
+
+Pak Basir, setelah berhasil menguasai diri (dan memeriksa apakah celananya basah), memutuskan bahwa Parlan membutuhkan cuti. "Mungkin… cuti panjang, Parlan," usulnya dengan suara bergetar. "Untuk… menemukan kembali… ee… garis batas Anda?"
+
+Parlan hanya mendengus lagi, lalu berjalan keluar ruangan dengan langkah agak melompat-lompat yang aneh, seolah sedang mencoba meniru gaya berjalan hewan berkuku empat di lantai keramik yang licin.
+
+Di rumah, obsesi zebranya semakin menjadi-jadi. Ia mengganti semua seprai dan sarung bantalnya dengan motif belang hitam-putih. Ia mulai menonton ulang semua dokumenter alam tentang zebra yang bisa ia temukan, mencatat perilaku mereka dengan cermat di buku catatan bergaris (tentu saja). Ia bahkan mencoba berkomunikasi dengan kucing tetangga dengan suara ringkikan dan decakan lidah, yang hanya dibalas dengan tatapan jijik dan desisan marah.
+
+Namun, di tengah kegilaan bergaris ini, ada satu objek yang sering menarik perhatiannya: album perangko beludrunya. Ia akan membukanya, melewati gambar harimau dan ikan badut, dan berhenti lama di halaman berisi perangko Okapi ungu yang salah cetak itu. Ada sesuatu tentang perangko itu, tentang ketidaksempurnaannya, tentang warnanya yang absurd, yang terasa… familiar? Ia sering tanpa sadar menyentuh permukaan perangko itu, bahkan sesekali – dalam momen distraksi total saat membayangkan padang rumput luas – ia menjilat sedikit bagian belakang perangko yang lemnya tampak sedikit mengkilap, sebuah kebiasaan aneh yang ia lakukan sejak kecil saat merasa cemas atau bingung. Lemnya terasa agak aneh, sedikit pahit dengan aftertaste seperti bahan kimia pembersih lantai. Ia tidak terlalu memikirkannya. Itu hanya perangko tua yang aneh.
+
+## Puncak Kekacauan di Pameran Hewan Bergaris
+
+Kebun Binatang Kota Megapolitan Sentosa Abadi Jaya Raya sedang mengadakan acara tahunan "Hari Apresiasi Hewan Bergaris". Sebuah perayaan yang didedikasikan untuk semua makhluk hidup yang dianugerahi pola garis oleh alam, mulai dari zebra dan harimau hingga ular belang dan lebah madu (meskipun panitia masih berdebat apakah lebah benar-benar 'bergaris' atau hanya 'bersegmen warna kontras'). Acara ini biasanya sepi peminat, hanya dihadiri oleh beberapa keluarga yang kehabisan ide tujuan wisata akhir pekan dan sekelompok pengamat burung yang salah tempat.
+
+Namun, tahun ini berbeda. Berkat artikel sensasional Jenggot Merapi tentang "Wabah Zebra" dan "Karangan Bunga Maut", kebun binatang tiba-tiba dipenuhi pengunjung yang penasaran dan sedikit panik. Mereka datang bukan untuk mengagumi hewan, tetapi untuk mencari tanda-tanda wabah atau, lebih buruk lagi, untuk melihat apakah mereka sendiri mulai menunjukkan gejala garis-garis.
+
+Jenggot Merapi tentu saja hadir, lengkap dengan kamera DSLR sewaan dan notes penuh teori konspirasi baru (melibatkan medan magnet bumi dan frekuensi radio dari pemancar rahasia). Ia berkeliaran di sekitar kandang zebra, mencoba mewawancarai hewan-hewan itu secara langsung, yang tentu saja tidak memberikan hasil apa pun selain tatapan kosong dan beberapa kunyahan rumput kering.
+
+Dr. Agripa Puspalaras juga ada di sana. Ia menganggap acara ini sebagai kesempatan sempurna untuk "terapi paparan terkontrol" bagi pasiennya. Ia datang membawa sebuah wortel raksasa (hasil rekayasa genetika dari laboratorium seorang teman ahli botani eksentrik) yang ia yakini memiliki "vibrasi penyembuhan zebrani". Ia mencari-cari Parlan di tengah kerumunan.
+
+Dan Parlan Pedomani? Ia tidak perlu dicari. Ia datang dengan kesadaran penuh, atau lebih tepatnya, dengan delusi penuh. Ia telah meninggalkan identitas auditornya di rumah, bersama dengan dasi bergaris dan sepatu kulitnya. Ia datang mengenakan setelan piyama bermotif belang hitam-putih yang ia modifikasi dengan menambahkan ekor dari kemoceng bekas dan telinga dari karton sereal. Wajahnya dicat total dengan pola garis yang kini lebih meyakinkan, hasil latihan berjam-jam. Ia tidak berjalan, ia *berlari kecil*, sesekali berhenti untuk "merumput" di petak bunga anyelir dekat pintu masuk (yang membuatnya dikejar-kejar petugas kebersihan).
+
+"Saudara-saudaraku!" teriak Parlan ketika ia berhasil mencapai area dekat kandang zebra, melompat-lompat kecil. "Aku telah kembali! Padang rumput memanggilku!"
+
+Para pengunjung terkejut. Beberapa tertawa, mengira itu bagian dari pertunjukan. Yang lain mundur ketakutan, teringat artikel Jenggot Merapi. Dr. Agripa melihatnya dan bergegas mendekat sambil menyeret wortel raksasanya. "Parlan! Tenang! Fokus pada energi penyembuhan wortel ini!"
+
+Di tengah kekacauan itu, seekor zebra sungguhan di dalam kandang, seekor pejantan muda bernama Zorro yang terkenal pemurung dan mudah stres, merasa terganggu oleh keributan, ringkikan aneh Parlan, dan pemandangan wortel raksasa yang tampak mengancam. Dalam momen panik yang dipicu oleh semua keanehan itu, Zorro berhasil mendobrak gerendel kandangnya yang memang sudah agak longgar (sebuah fakta yang tercatat dalam laporan pemeliharaan bulanan tapi diabaikan karena kekurangan dana untuk baut baru).
+
+Zebra asli kini berlari bebas di tengah kerumunan yang panik. Parlan, melihat Zorro, mengira itu adalah sambutan selamat datang. Ia berlari ke arah Zorro sambil meringkik gembira. Dr. Agripa mengejar Parlan sambil mengacungkan wortel. Jenggot Merapi mengejar mereka semua, mencoba mendapatkan foto "Manusia Zebra Bertemu Zebra Asli dalam Wabah Mematikan". Petugas kebun binatang meniup peluit dengan panik. Pengunjung berlarian ke segala arah. Itu adalah puncak kekacauan bergaris yang sempurna.
+
+## Kebenaran di Balik Lem Perangko Ungu
+
+Di tengah hiruk pikuk, Parlan berhasil mendekati Zorro. Ia mencoba melakukan gerakan "salam persaudaraan zebra" yang ia lihat di dokumenter (melibatkan gesekan leher dan dengusan lembut). Zorro, yang sama sekali tidak mengenali gestur ini dan hanya ingin kembali ke kandangnya yang tenang, bereaksi dengan satu-satunya cara yang ia tahu: ia menendang.
+
+Tendangan Zorro tidak terlalu keras, lebih karena kaget daripada marah, tetapi cukup untuk mengenai dada Parlan dan membuatnya terjatuh ke belakang. Ia mendarat tepat di pangkuan Dr. Agripa, yang juga tersandung kabel pengeras suara saat mencoba mengarahkan wortelnya. Akibat benturan itu, sebuah benda kecil terlepas dari saku piyama belang Parlan dan jatuh ke tanah: album perangko beludrunya.
+
+Album itu terbuka di halaman terakhir, memperlihatkan perangko Okapi ungu yang mencolok. Secara kebetulan yang hanya mungkin terjadi dalam pusaran absurditas ini, wortel raksasa Dr. Agripa menggelinding dan berhenti tepat di atas perangko itu, sedikit menekan permukaannya.
+
+Pada saat itulah Jenggot Merapi, yang berhasil mendekat untuk mengambil foto close-up, mencium bau aneh. Bau kimia yang samar, sedikit pahit, seperti pembersih lantai yang dicampur lem kayu. Bau itu berasal dari… perangko Okapi ungu yang sedikit basah oleh embun dari wortel raksasa.
+
+"Tunggu sebentar…" gumam Jenggot Merapi, naluri investigasinya (yang biasanya salah arah) tiba-tiba mengarah ke sesuatu yang konkret. Ia berjongkok, mengendus perangko itu lebih dekat. "Bau ini… saya kenal bau ini!"
+
+Ternyata, beberapa bulan sebelumnya, Jenggot Merapi pernah menulis artikel (yang tidak pernah diterbitkan karena dianggap terlalu membosankan) tentang skandal kecil di pabrik lem lokal, "Rekat Selamanya". Pabrik itu secara tidak sengaja memproduksi satu batch lem super kuat yang mengandung neurotoksin ringan sebagai efek samping dari formula eksperimental yang gagal. Lem itu seharusnya ditarik dari peredaran, tetapi sebagian kecil tampaknya lolos dan, entah bagaimana, berakhir sebagai perekat di belakang sejumlah kecil perangko langka yang dijual melalui saluran tidak resmi – termasuk perangko Okapi ungu yang dibeli Parlan.
+
+Dr. Agripa, yang kini duduk di tanah dengan Parlan di pangkuannya dan wortel raksasa di sampingnya, mendengar gumaman Jenggot Merapi. Ia mengambil perangko itu. "Neurotoksin? Menarik! Apakah mungkin…?"
+
+Parlan, yang sedikit pusing akibat tendangan dan kejatuhan, menatap perangko itu. Tiba-tiba, potongan-potongan teka-teki aneh itu mulai menyatu di benaknya. Kebiasaan menjilat belakang perangko saat cemas. Rasa kimia aneh. Obsesinya pada garis-garis, baik di formulir maupun pada hewan. Neurotoksin ringan yang mungkin bereaksi secara spesifik dengan struktur otaknya yang terobsesi pada pola, memicu delusi bertema zebra?
+
+"Lem perangko…" bisik Parlan. "Selama ini… lem perangko?"
+
+Dr. Agripa segera bangkit, semangat ilmiahnya kembali berkobar. "Tentu saja! Ini bukan Zebranosis Imaginaria Akuta! Ini… ini adalah Intoksikasi Filatelik Neuro-Transformasional! Sebuah kondisi baru! Saya harus mempublikasikannya! Jurnal Kedokteran Hewan Komparatif & Kuriositas Medis akan menyukainya!" Ia sama sekali tidak peduli bahwa diagnosis awalnya salah total.
+
+Zorro si zebra, melihat kesempatan, berlari kembali ke kandangnya yang kini pintunya ditutup oleh petugas yang sigap. Kerumunan mulai tenang, meskipun masih bingung. Jenggot Merapi sibuk mencatat, otaknya sudah merangkai judul baru: **"SKANDAL LEM BERACUN! PERANGKO LANGKA UBAH AUDITOR JADI ZEBRA GADUNGAN! WORTEL RAKSASA GAGAL MENYEMBUHKAN!"** (Tentu saja, ia tetap memasukkan wortel raksasa itu entah bagaimana caranya).
+
+Parlan Pedomani duduk di tanah, masih mengenakan piyama belang dan cat wajah yang mulai luntur. Ia merasa sangat konyol, tetapi juga… lega? Ternyata ia tidak sedang berubah menjadi zebra. Ia hanya korban dari lem perangko yang buruk dan obsesinya sendiri pada garis. Garis-garis di wajahnya mungkin hanya kombinasi stres, sugesti, dan kualitas buruk spidol papan tulis. Dorongan merumput? Mungkin hanya kekurangan serat yang ekstrem. Ringkikan? Itu mungkin perlu diperiksa lebih lanjut.
+
+Saat petugas keamanan membantunya berdiri dan Dr. Agripa mulai menjelaskan teorinya tentang neurotoksin kepada siapa saja yang mau mendengarkan (termasuk seekor pelikan yang tampak tertarik), Parlan menatap perangko Okapi ungu di tangan dokter itu. Ia tersenyum kecil. Mungkin, sedikit kekacauan dan ketidaksempurnaan dalam hidup tidak seburuk itu. Mungkin garis-garis tidak harus selalu lurus dan berada di dalam kotak. Meskipun begitu, ia berpikir, besok ia akan kembali bekerja dan memastikan formulir B-7 (Revisi 4.2a) tetap terisi dengan presisi absolut. Beberapa garis memang lebih baik tidak dilanggar.
+
+---
+**Illustration:** "A chaotic scene at a zoo's 'Striped Animal Appreciation Day'. In the center, a man (Parlan Pedomani) wearing striped pajamas, badly drawn zebra face paint, a feather duster tail, and cardboard ears, is trying to nuzzle a real, confused-looking zebra (Zorro) that has escaped its enclosure. Nearby, an eccentric female scientist (Dr. Agripa) in a stained lab coat brandishes a ridiculously oversized carrot like a weapon. A frantic journalist (Jenggot Merapi) with a fiery red beard snaps photos amidst panicked zoo visitors. An album with a stamp depicting a purple Okapi lies open on the ground near the giant carrot. The style should be absurd, slightly cartoonish, and capture the humorous panic of the moment, reminiscent of Douglas Adams' book cover art style, highly detailed."

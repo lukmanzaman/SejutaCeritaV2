@@ -1,0 +1,84 @@
+# Requiem Rasa Rambutan
+
+Kota Perasan Limau, pada dasarnya, adalah tempat yang sangat tidak penting dalam skema besar geografi maupun sejarah peradaban. Satu-satunya klaim ketenarannya adalah pernah menjadi lokasi syuting iklan sabun cuci piring tahun 1987 yang menampilkan seekor orangutan mengenakan topi bowler, sebuah fakta yang oleh dewan kota selalu berusaha dilupakan, namun terus menerus diungkit oleh kota tetangga, Kabupaten Kuah Santan, setiap kali ada kesempatan. Kehidupan di Perasan Limau biasanya mengalir selambat sirup mapel yang membeku di kutub utara – tenang, lengket, dan tidak banyak bergerak. Sampai, tentu saja, hari ketika Sindrom Lirik Leci melanda.
+
+Saya ingat betul pagi itu. Matahari bersinar dengan keceriaan yang hampir menghina, burung-burung berkicau dengan nada yang mencurigakan mirip intro lagu disko lawas, dan saya sedang mencoba memutuskan dilema filosofis yang mendalam: apakah selai kacang lebih nikmat dioleskan searah jarum jam atau berlawanan arah. Tiba-tiba, tukang pos kami, Pak Gemetar – dinamai demikian bukan karena kondisi medis tapi karena koleksi perangko langka bergambar gempa buminya – menjatuhkan sepucuk surat dan tanpa sengaja berseru, "Oh, amplop coklat nan tipis / Semoga isinya bukan tagihan meringis!"
+
+Saya terpaku, roti di tangan. Pak Gemetar biasanya hanya menggerutu tentang anjing Nyonya Kesemek atau harga materai. Berpantun spontan jelas bukan bagian dari deskripsi kerjanya. Dia sendiri tampak kaget, menutup mulutnya, lalu buru-buru kabur sambil menggumamkan sesuatu tentang cicilan sepeda motor dan rima yang tidak harmonis. Itulah pertanda pertama. Wabah telah dimulai. Saya, narator Anda yang rendah hati dan (sekarang, sebagian besar) sudah pulih, akan mencoba menyusun kembali kepingan-kepingan peristiwa absurd yang menimpa kota kami tercinta ini. Meskipun, harus diakui, ingatan saya terkadang terasa seperti jeli rasa durian – agak goyah dan beraroma tajam.
+
+## Gejala Aneh dan Dokter Bingung
+
+Dalam beberapa hari, Sindrom Lirik Leci menyebar seperti gosip di arisan ibu-ibu. Gejalanya bervariasi, tetapi memiliki satu benang merah yang aneh: dorongan tak tertahankan untuk berbicara atau berpikir dalam bentuk puisi, pantun, syair, atau bentuk sastra berima lainnya. Tingkat keparahannya berbeda-beda. Ada yang hanya sesekali menyelipkan kuplet saat memesan kopi ("Kopi hitam tanpa gula / Agar hariku tak merana hula-hula!"). Ada pula yang lebih parah, seperti Pak Brongkos, pensiunan petugas karcis bioskop yang kini hanya bisa berkomunikasi melalui soneta epik yang panjangnya minta ampun, seringkali tentang topik-topik seperti betapa menyebalkannya nyamuk atau kegembiraan menemukan kaus kaki yang hilang pasangannya.
+
+Gejala lain bermunculan, menambah kebingungan. Beberapa penderita melaporkan kulit mereka berubah warna sesuai dengan buah terdekat – hijau pucat di dekat alpukat, merah jambu merona di dekat jambu biji. Yang lain bersin mengeluarkan kelopak bunga aster atau, dalam satu kasus yang sangat merepotkan, biji wijen. Seorang guru SD, Bu Melodi, tiba-tiba hanya bisa mengajar matematika dengan gaya rap gaya bebas, yang secara mengejutkan meningkatkan nilai rata-rata kelasnya dalam aljabar, meskipun membuat pusing kepala sekolah.
+
+Pusat kepanikan, tentu saja, adalah klinik satu-satunya di kota, yang dijalankan oleh Dr. Avokadono. Nama aslinya adalah Bambang Sutejo, tapi beliau menggantinya setelah mendapat pencerahan saat bermeditasi di bawah pohon alpukat besar di halaman belakang rumahnya. Dr. Avokadono adalah pria dengan kacamata setebal dasar botol limun dan keyakinan yang goyah pada metode ilmiah. Beliau cenderung mendiagnosis pasien berdasarkan kombinasi antara pemeriksaan suhu tubuh, pembacaan garis tangan, dan analisis pola kulit durian yang dibawanya setiap hari dalam tas kulit imitasi.
+
+"Hmm, denyut nadimu berirama seperti sajak dua belas baris," gumamnya saat memeriksa saya di awal wabah. "Dan lidahmu... ya ampun, warnanya jingga terang! Kau pasti terlalu dekat dengan sekeranjang jeruk kemarin." Beliau kemudian meresepkan saya untuk menghirup uap rebusan daun salam sambil mendengarkan musik gamelan dengan tempo lambat. Tidak berhasil, tentu saja. Puisi saya malah bertambah aneh, penuh metafora tentang peralatan dapur.
+
+Kepanikan mulai merayap di sudut-sudut Perasan Limau. Teori konspirasi bermunculan lebih cepat daripada jamur di musim hujan. Ada yang menyalahkan pabrik kecap di pinggir kota yang baru-baru ini meluncurkan produk "Kecap Manis Rasa Misteri". Ada yang menuding menara pemancar radio baru yang bentuknya memang agak menyerupai nanas raksasa yang sedang merajuk. Nyonya Kesemek, tetangga saya yang higienisnya mencapai tingkat paranoia klinis dan selalu membawa semprotan disinfektan seukuran tabung pemadam kebakaran, mulai menyalahkan buah-buahan impor. "Terlalu banyak pestisida alien!" teriaknya dari balik pagar tanamannya yang dipangkas geometris sempurna. "Kembali ke kearifan lokal! Kembali ke belimbing wuluh!"
+
+Ah, Nyonya Kesemek. Dia adalah karakter kunci dalam drama ini, meskipun saat itu kami semua menganggapnya sedikit… eksentrik. Terutama obsesinya pada satu jenis buah yang sangat spesifik dan tampak tidak berbahaya: Belimbing Wuluh Berduri Neon. Buah ini tidak benar-benar neon, tentu saja, tapi memiliki semburat kehijauan yang aneh dan duri-duri halus yang membuatnya tidak menarik untuk dikonsumsi. Dia menanamnya di pot terakota besar di teras depan rumahnya, mengelusnya setiap pagi, dan kadang-kadang mengajaknya bicara tentang cuaca atau gosip terbaru. Kami semua menganggapnya sekadar hobi aneh seorang wanita kesepian. Betapa salahnya kami.
+
+## Perburuan Buah dan Pencerahan Palsu
+
+Setelah berminggu-minggu kebingungan, bolak-balik antara teori kutukan leluhur dan keracunan monosodium glutamat, Dr. Avokadono akhirnya mengumumkan diagnosisnya dengan penuh percaya diri (yang biasanya merupakan pertanda buruk). Beliau mengumpulkan warga di balai kota yang pengap, berdiri di podium darurat yang terbuat dari tumpukan ensiklopedia kadaluwarsa, kulit duriannya diletakkan dengan hormat di atas mimbar.
+
+"Saudara-saudara sekalian, warga Perasan Limau yang puitis!" serunya, suaranya menggema aneh di ruangan itu. "Setelah melalui perenungan mendalam, konsultasi dengan bintang-bintang melalui medium kulit durian ini, dan, yah, sedikit membaca jurnal medis online yang diskon, saya sampai pada kesimpulan!"
+
+Hening sejenak. Semua mata tertuju padanya. Bahkan Pak Brongkos berhenti menggubah odanya tentang kesedihan kehilangan remot TV.
+
+"Sindrom Lirik Leci," lanjut Dr. Avokadono, "disebabkan oleh defisiensi akut Vitamin Puitika! Vitamin langka yang hanya ditemukan dalam buah-buahan lokal kita yang telah lama kita abaikan demi *superfood* dari negeri antah berantah seperti biji chia dan goji beri!"
+
+Ada gumaman di antara kerumunan. Vitamin Puitika? Kedengarannya seperti sesuatu yang Anda temukan di label sereal sarapan yang meragukan.
+
+"Ironis, bukan?" Dr. Avokadono tersenyum masam. "Kita mencari kesehatan di ujung dunia, padahal obatnya ada di halaman belakang kita sendiri! Jawabannya, saudara-saudara, adalah buah segar! Buah lokal! Rambutan, manggis, duku, salak, sirsak! Makanlah sebanyak mungkin!"
+
+Pengumuman itu memicu reaksi berantai yang bisa diprediksi dalam skala absurditas Perasan Limau. Pasar buah, yang biasanya sepi seperti perpustakaan saat jam makan siang, tiba-tiba menjadi pusat peradaban. Orang-orang berebut buah lokal seolah-olah itu adalah tiket emas terakhir ke pabrik cokelat. Harga melonjak. Sebiji duku yang biasanya dihargai recehan kini setara dengan biaya sewa rumah sebulan. Penjual buah dadakan bermunculan di setiap sudut jalan, menjajakan pisang dengan klaim bisa menyembuhkan rima yang buruk atau mangga yang konon bisa meningkatkan kualitas metafora seseorang.
+
+Saya sendiri, harus diakui, terbawa arus. Sebagai narator yang (mengira) sudah mulai pulih berkat dosis awal terapi buah-buahan dari kebun sendiri (yang mungkin hanya kebetulan), saya mulai melihat "keindahan" dalam wabah ini. Saya menceritakan kepada siapa saja yang mau (atau terpaksa) mendengarkan tentang bagaimana Sindrom Lirik Leci telah membangkitkan jiwa seni terpendam warga Perasan Limau. Lihatlah Pak Brongkos, bukankah syairnya tentang kesulitan membuka toples selai begitu menyentuh? Perhatikan Bu Melodi, bukankah rap aljabarnya adalah inovasi pedagogis yang brilian?
+
+Tentu saja, saya (mungkin secara tidak sadar) mengabaikan fakta bahwa Pak Brongkos juga mengeluh sakit perut kronis dan Bu Melodi kadang-kadang lupa cara berbicara normal sama sekali. Saya juga menertawakan Nyonya Kesemek yang masih setia pada Belimbing Wuluh Berduri Neon-nya, menolak ikut dalam hiruk-pikuk perburuan buah massal. "Dasar wanita tua keras kepala," pikir saya waktu itu. "Terjebak di masa lalu, tidak mau menerima kemajuan vitamin Puitika." Narator yang tidak bisa diandalkan? Mungkin. Tapi saat itu, saya merasa sangat tercerahkan dan puitis.
+
+## Keraguan Merayap dan Hujan Sirsak
+
+Namun, seperti halnya rima yang dipaksakan, euforia buah segar tidak bertahan lama. Beberapa minggu setelah "pencerahan" Dr. Avokadono, gambaran mulai retak. Tidak semua orang sembuh. Beberapa orang, setelah melahap berkeranjang-keranjang rambutan, malah mendapati puisi mereka berubah menjadi limerick cabul yang tidak pantas. Yang lain, seperti Pak Tarub, penjual es cincau keliling, kulitnya mulai mengembangkan pola kotak-kotak hijau dan hitam seperti kulit semangka setelah minum jus jambu biji dalam jumlah industri. Yang lebih aneh lagi, ada laporan tentang orang-orang yang mulai melayang beberapa senti di atas tanah setelah mengonsumsi terlalu banyak buah naga.
+
+Dr. Avokadono mulai terlihat cemas. Pasien terus berdatangan dengan gejala yang semakin aneh. Kulit duriannya tampak lebih keriput dari biasanya, seolah ikut merasakan beban keraguan tuannya. Beliau terlihat mondar-mandir di kliniknya, menggumamkan sesuatu tentang interaksi vitamin yang tidak terduga dan kemungkinan efek samping musiman pada buah salak.
+
+Kelompok penentang teori buah semakin vokal. Mereka kembali menunjuk pada menara pemancar berbentuk nanas atau asap misterius dari pabrik kecap. Pertemuan kota menjadi ajang perdebatan sengit yang seringkali berakhir dengan adu pantun yang tidak elegan.
+
+"Menara nanas sumber derita!" teriak seorang warga.
+"Bukan, itu asap kecap durjana!" balas yang lain.
+"Kalian semua buta akan fakta / Salahkan saja buah mangga!" timpal pendukung Dr. Avokadono.
+
+Sementara itu, saya sendiri mulai merasakan hal aneh. Meskipun saya bersikeras bahwa saya sudah sembuh total, terkadang saya mendapati diri saya secara tidak sadar mengetuk-ngetukkan jari dengan irama daktilik atau menyusun ulang daftar belanjaan menjadi haiku. Dan ada satu ingatan yang terus mengganggu: malam sebelum wabah benar-benar merebak, saya ingat melihat cahaya kehijauan yang aneh berdenyut dari arah rumah Nyonya Kesemek, dari pot Belimbing Wuluh Berduri Neon miliknya. Saat itu saya mengabaikannya sebagai pantulan lampu jalan atau kunang-kunang yang terlalu banyak minum nektar. Tapi sekarang...
+
+Puncak kekacauan terjadi pada suatu sore yang lembap. Sebuah truk besar yang kelebihan muatan sirsak kehilangan kendali di jalan utama kota yang menanjak (dan satu-satunya). Truk itu terguling dengan gerakan lambat yang dramatis, menumpahkan ribuan buah sirsak berduri ke jalanan. Warga yang kebetulan berada di dekatnya, bukannya menolong sopir yang malang (yang terjebak di kabin sambil mencoba menulis soneta tentang bahaya muatan berlebih), malah berebut memunguti sirsak gratis itu.
+
+Hasilnya adalah bencana puitis. Dalam beberapa menit, alun-alun kota dipenuhi orang-orang yang tiba-tiba terserang Sindrom Lirik Leci tingkat akut. Ada yang menangis sambil mendeklamasikan elegi tentang sirsak yang memar, ada yang menari-nari sambil menyanyikan lagu tentang manfaat serat buah, ada pula yang hanya bisa mengeluarkan suara "Ngiiik... duri... ngiiik... manis..." secara berulang-ulang. Peristiwa ini kemudian dikenal sebagai "Insiden Hujan Sirsak" dan menjadi titik balik dalam sejarah wabah ini.
+
+## Belimbing Berduri dan Akhir yang Ambigu
+
+Di tengah kekacauan pasca-Hujan Sirsak, ketika Dr. Avokadono hampir menyerah dan mempertimbangkan untuk beralih profesi menjadi peramal cuaca, sesuatu yang tak terduga terjadi. Nyonya Kesemek, yang selama ini mengamati dari balik pagarnya dengan ekspresi campuran antara cemas dan "Sudah kubilang", keluar dari rumahnya sambil mendorong pot terakota berisi Belimbing Wuluh Berduri Neon kesayangannya.
+
+Dengan tekad bulat yang biasanya hanya ia tunjukkan saat membasmi gulma, dia mendorong pot itu ke tengah alun-alun, tepat di pusat kerumunan yang sedang dilanda kegilaan puitis. Orang-orang terlalu sibuk dengan rima dan metafora mereka untuk benar-benar memperhatikannya.
+
+Dan kemudian, hal aneh terjadi. Belimbing Wuluh Berduri Neon itu mulai berpendar. Bukan cahaya neon terang, tapi semburat hijau lembut yang berdenyut pelan, hampir seperti detak jantung. Duri-durinya tampak sedikit bergetar. Tidak ada suara, tidak ada ledakan, hanya cahaya hijau yang tenang itu.
+
+Perlahan, sangat perlahan, kekacauan mulai mereda. Orang yang tadinya menangis tersedu-sedu sambil memeluk sirsak, kini hanya terisak pelan. Orang yang menari-nari, kini hanya bergoyang kikuk. Syair-syair epik Pak Brongkos (yang kebetulan juga terjebak di alun-alun) mulai memendek, kembali ke keluhan-keluhan biasa tentang sakit punggungnya, meskipun masih dengan sedikit irama. Seolah-olah volume puitis kota itu perlahan-lahan dikecilkan.
+
+Dalam satu jam, alun-alun menjadi relatif tenang. Orang-orang tampak bingung, lelah, dan sedikit malu dengan ledakan sastra mereka. Mereka memandang Belimbing Wuluh Berduri Neon yang masih berpendar lembut itu dengan campuran rasa heran dan curiga.
+
+Apakah belimbing itu obatnya? Dr. Avokadono, setelah memeriksa denyut nadi buah itu (dan menyatakan bahwa iramanya "agak aneh, seperti balada yang belum selesai"), tidak yakin. Beliau mengajukan teori baru tentang "frekuensi harmonik botani" yang menetralisir "miasma puitis" di udara. Teori yang sama membingungkannya dengan teori Vitamin Puitika.
+
+Wabah Sindrom Lirik Leci tidak langsung hilang begitu saja. Butuh beberapa minggu lagi sampai Perasan Limau kembali ke keadaan normalnya yang membosankan. Orang-orang perlahan berhenti berpantun saat memesan makanan. Kulit mereka kembali ke warna aslinya. Tidak ada lagi yang bersin mengeluarkan kelopak bunga (meskipun beberapa orang masih melaporkan menemukan biji wijen di tempat-tempat aneh).
+
+Apa yang sebenarnya terjadi? Tidak ada yang tahu pasti. Apakah itu benar-benar penyakit? Atau histeria massal yang dipicu oleh sesuatu – menara nanas, kecap misteri, atau mungkin serbuk sari dari bunga eksperimental di kebun raya kota sebelah yang tertiup angin? Apakah buah segar benar-benar membantu, atau hanya plasebo raksasa? Dan apa sebenarnya Belimbing Wuluh Berduri Neon itu? Apakah itu tanaman biasa dengan mutasi aneh? Jimat keberuntungan? Atau, seperti yang digumamkan oleh beberapa orang di sudut-sudut kedai kopi, semacam entitas nabati semi-sadar yang secara kebetulan menyukai ketenangan?
+
+Nyonya Kesemek hanya tersenyum misterius ketika ditanya, sambil terus menyirami belimbing kesayangannya. Dr. Avokadono akhirnya menerbitkan sebuah buku kecil berjudul "Puisi, Pencernaan, dan Peran Durian dalam Keseimbangan Kosmik", yang sebagian besar berisi resep masakan berbahan dasar alpukat. Pak Brongkos kembali menjadi pensiunan biasa, meskipun kadang-kadang dia masih terlihat menggumamkan kuplet saat antre di kantor pos.
+
+Dan saya? Saya kembali menulis prosa, sebagian besar. Meskipun kadang-kadang, saat sedang melamun atau mengoleskan selai kacang (searah jarum jam, saya putuskan), sebuah rima nakal atau metafora aneh menyelinap masuk. Dan setiap kali saya batuk sedikit terlalu keras, saya tidak bisa tidak bertanya-tanya apakah itu hanya debu, atau mungkin... hanya mungkin... sebutir biji markisa kecil yang mencoba menyapa dunia. Perasan Limau mungkin sudah tenang kembali, tapi gema Requiem Rasa Rambutan itu, entah bagaimana, masih terasa sedikit di udara.
+
+---
+**Illustration:** "An eccentric, slightly panicked doctor (Dr. Avokadono) with thick glasses is examining a distressed old man (Pak Brongkos) whose skin has a swirling batik pattern. The old man is dramatically reciting epic poetry about indigestion. In the background, a stern-looking elderly woman (Nyonya Kesemek) lovingly strokes a strange, thorny starfruit plant (Belimbing Wuluh Berduri Neon) that glows with a soft, eerie green light. The scene is chaotic yet comical, set in a messy town square littered with bruised soursop fruits. Indonesian town setting details. Absurdist humor style."

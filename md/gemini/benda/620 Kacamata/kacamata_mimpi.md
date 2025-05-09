@@ -1,0 +1,113 @@
+# Optika Alam Bawah Sadar Yang Bocor
+
+Zulkifli Penggaris, seorang pria yang menjalani hidup dengan tingkat keseruan setara menonton cat mengering di dinding berwarna krem pucat, tanpa sengaja memperoleh sepasang kacamata yang mengubah total cara pandangnya terhadap realitas. Bukan sekadar memperbaiki masalah rabun jauhnya yang disebabkan oleh insiden tragis melibatkan hamster peliharaan dan dokumen pajak penting, alat optik misterius ini justru membuka jendela visual lebar-lebar ke dalam lanskap mental orang-orang di sekitarnya. Fragmen-fragmen mimpi mereka yang paling absurd, acak, dan seringkali agak memalukan kini terpampang nyata, melapisi dunia nyata yang sudah cukup membingungkan. Kehidupan monoton Zulkifli pun sontak bertransformasi menjadi sebuah karnaval surealis yang tak pernah ia minta, namun terpaksa ia hadiri setiap hari.
+
+## Kehidupan Sepia dan Kebutuhan Akan Koreksi Visual
+
+Zulkifli Penggaris bukanlah orang yang menarik. Bahkan kata 'biasa' pun terasa terlalu berlebihan untuk mendeskripsikannya. Hidupnya berputar dalam siklus yang dapat diprediksi dengan akurasi yang menakutkan: bangun, mengaudit pola kaus kaki untuk sebuah perusahaan yang bahkan karyawannya sendiri tidak yakin apa produk utamanya (selain kaus kaki dengan pola sayur-mayur yang meresahkan), makan siang nasi kotak dengan lauk yang sama setiap Selasa (rendang imitasi berbahan dasar jamur tiram), pulang, menonton siaran ulang debat kusir anggota dewan perwakilan rakyat daerah tahun 1998, lalu tidur. Kota tempat tinggalnya, Kota Tepian Awan, juga tidak banyak membantu. Meski namanya terdengar puitis, kota itu lebih mirip kumpulan bangunan beton yang didirikan dengan semangat 'yang penting jadi' dan memiliki beberapa keunikan minor, seperti trotoar di Jalan Protokol Utama yang kadang terdengar mengeluh pelan saat dilewati lebih dari tiga orang sekaligus, atau sistem transportasi publik yang jadwalnya ditentukan oleh fase bulan dan mood masinisnya.
+
+Hari itu, monotonitas hidup Zulkifli sedikit terusik. Kacamata kesayangannya, sebuah artefak optik berbingkai kawat tipis yang telah menemaninya selama satu dekade terakhir, menemui ajalnya dengan cara yang kurang bermartabat. Gregorius, hamster peliharaannya yang memiliki pandangan filosofis yang mengejutkan tentang eksistensi (meskipun Zulkifli hanya menduga-duga dari bunyi decitannya), secara tidak sengaja menggunakan kacamata itu sebagai landasan pendaratan darurat setelah gagal melakukan lompatan akrobatik dari atas tumpukan formulir pajak penghasilan. Hasilnya adalah kacamata yang bentuknya lebih mirip pretzel gepeng daripada alat bantu penglihatan.
+
+Dengan dunia yang kini tampak seperti lukisan cat air yang kehujanan, Zulkifli menyadari bahwa kunjungan ke optik tak terhindarkan. Penglihatannya yang kabur membuatnya salah mengira pot kaktus di mejanya sebagai Gregorius dan hampir saja menawarinya biji bunga matahari. Ini pertanda buruk. Kebutuhan akan koreksi visual menjadi prioritas utama, menggeser agenda penting hari itu: memilah koleksi penjepit kertas berdasarkan tingkat kilauannya.
+
+## Optik Flimflam dan Diagnosa Yang Meragukan
+
+Mencari optik di Kota Tepian Awan biasanya semudah mencari politisi jujur – perlu usaha ekstra dan seringkali berakhir kecewa. Namun, saat Zulkifli sedang menyipitkan mata mencoba membaca nama jalan (yang hurufnya tampak menari salsa dengan huruf di sebelahnya), sebuah papan nama yang tidak pernah ia lihat sebelumnya menarik perhatiannya. Atau lebih tepatnya, warna papan nama itu yang menarik perhatian – perpaduan antara ungu terong dan hijau lumut yang secara estetika sangat menyinggung perasaan. Papan itu bertuliskan: "Optika Zygomatikus: Penglihatan Melampaui Yang Terlihat".
+
+Ragu-ragu, Zulkifli mendorong pintu yang mengeluarkan bunyi seperti angsa tercekik. Interiornya lebih aneh lagi. Kursi pemeriksaan terbuat dari substansi mirip jeli berwarna amber yang bergoyang-goyang pelan. Bagan mata di dinding tidak menampilkan huruf Latin biasa, melainkan serangkaian simbol yang tampak seperti coretan alien yang sedang bosan, diselingi gambar-gambar binatang yang tidak ada dalam buku biologi manapun (seperti udang berkaki seribu dan beruang kutub berbulu pelangi). Udara di dalam ruangan berbau seperti ozon setelah badai petir bercampur aroma samar kayu manis dan kaus kaki basah.
+
+Seorang pria dengan rambut berdiri seperti baru saja berjabat tangan dengan stopkontak bertegangan tinggi muncul dari balik tirai manik-manik yang terbuat dari tutup botol soda bekas. Dia mengenakan jas lab berwarna oranye menyala, dasi kupu-kupu yang berputar pelan, dan sepasang kacamata dengan lensa setebal dasar botol kecap.
+"Selamat datang, selamat datang!" sapanya dengan suara yang terlalu bersemangat untuk jam sepuluh pagi. "Anda pasti Tuan... eh... Seseorang yang Membutuhkan Pencerahan Optik!"
+"Saya Zulkifli Penggaris," jawab Zulkifli, merasa sedikit pusing oleh kombinasi warna dan bau di ruangan itu. "Kacamata saya rusak."
+"Rusak? Ah, kata yang menyedihkan! Kita lebih suka menyebutnya 'mengalami transisi eksistensial ke bentuk yang kurang fungsional'," kata pria itu, yang memperkenalkan diri sebagai Dr. Flimflam Zygomatikus, Optometris Interdimensional dan Konsultan Realitas Paruh Waktu.
+
+Pemeriksaan mata yang dilakukan Dr. Zygomatikus jauh dari kata konvensional. Alih-alih diminta membaca huruf, Zulkifli diminta menebak emosi dari serangkaian pola awan abstrak dan mengidentifikasi aroma dari kapas-kapas berwarna aneh yang disodorkan ke hidungnya. Diagnosanya pun tak kalah ajaib.
+"Hmm, kasus yang menarik," gumam Dr. Zygomatikus sambil mengamati hasil 'tes'-nya yang entah bagaimana tercetak pada selembar roti tawar panggang. "Anda menderita Sindrom Kekurangan Imajinasi Kronis stadium lanjut, dengan komplikasi ringan berupa rabun jauh dan astigmatisma minor pada mata kiri saat memikirkan hari Rabu."
+
+## Spektakel Proyektor Onirik dan Dunia Baru Yang Berkilauan (Secara Metaforis)
+
+Zulkifli hanya bisa mengerjap. Dia datang untuk kacamata biasa, bukan diagnosis psikologis aneh yang tercetak di atas karbohidrat.
+"Jadi... saya butuh kacamata baru?" tanyanya hati-hati.
+"Oh, tentu saja! Tapi bukan sembarang kacamata!" seru Dr. Zygomatikus, matanya berbinar di balik lensa tebalnya. "Anda membutuhkan solusi revolusioner! Sesuatu yang tidak hanya memperbaiki fokus visual Anda, tapi juga... memperkaya lanskap mental Anda!"
+Dokter aneh itu kemudian menghilang ke ruang belakang dan kembali membawa sebuah kotak beludru berwarna biru tua yang tampak usang. Di dalamnya tergeletak sepasang kacamata dengan bingkai hitam tebal yang anehnya terasa hangat saat disentuh. Lensanya tampak bening biasa, tapi ada kilauan halus seperti minyak di atas air saat terkena cahaya.
+"Perkenalkan," kata Dr. Zygomatikus dengan nada dramatis, "Spektakel Proyektor Onirik! Teknologi terbaru dalam fusi optik dan psiko-visualisasi subliminal!"
+
+Zulkifli menatap kacamata itu dengan curiga. "Onirik? Seperti... mimpi?"
+"Tepat sekali! Kacamata ini tidak hanya mempertajam pandangan Anda ke dunia luar, tapi juga memberikan sekilas pandang ke... yah, sebut saja 'siaran internal' orang-orang di sekitar Anda. Gelombang otak, residu mimpi, imajinasi liar... semua divisualisasikan secara halus!"
+Zulkifli ragu. Ini terdengar seperti sesuatu yang akan menyebabkan sakit kepala parah atau tuntutan hukum. "Harganya berapa?"
+Dr. Zygomatikus tersenyum lebar. "Harganya sangat terjangkau! Hanya tiga kancing baju bekas Anda – yang paling kusam, kalau boleh – dan sebuah janji tulus bahwa Anda tidak akan pernah lagi menyanyikan lagu dangdut dengan lirik yang salah di kamar mandi."
+Ini adalah penawaran paling aneh yang pernah diterima Zulkifli. Tapi penglihatannya benar-benar kabur, dan dia *memang* sering salah lirik saat menyanyikan 'Kopi Dangdut'. Merasa tidak punya banyak pilihan, dia menyerahkan tiga kancing dari kemejanya yang paling membosankan dan mengucapkan janji tersebut dengan sungguh-sungguh.
+
+Memakai Spektakel Proyektor Onirik terasa aneh. Dunia seketika menjadi jauh lebih tajam dan jelas. Detail-detail kecil yang sebelumnya luput kini terlihat – retakan halus di langit-langit, pola debu di udara, ekspresi bosan di wajah seekor lalat yang hinggap di jendela. Tapi ada sesuatu yang lain. Di sudut matanya, Zulkifli melihat kilatan-kilatan warna transparan yang aneh, seperti fatamorgana mini yang muncul dan menghilang secepat kedipan mata. Dia menganggapnya efek samping biasa dari lensa baru dan berterima kasih kepada Dr. Zygomatikus sebelum bergegas keluar dari optik aneh itu, berharap tidak perlu kembali lagi.
+
+## Penampakan Pertama: Ayam Balerina dan Lautan Puding
+
+Kembali ke kantor terasa seperti memasuki dimensi alternatif yang familiar namun salah. Semuanya tampak normal di permukaan. Rekan-rekan kerjanya membungkuk di atas meja mereka, berpura-pura sibuk. Suara ketukan keyboard dan dengungan AC mengisi udara. Tapi melalui lensa Spektakel Proyektor Onirik, dunia menjadi panggung pertunjukan absurd.
+
+Saat Pak Purnomo, bosnya yang berperut buncit dan selalu tampak setengah mengantuk, berjalan melintasi ruangan, Zulkifli terbelalak. Di sekitar Pak Purnomo, melayang proyeksi semi-transparan seekor ayam jago raksasa mengenakan rok tutu balerina berwarna pink cerah. Ayam itu tampak mengejar Pak Purnomo dengan gerakan anggun yang mengerikan, paruhnya terbuka seolah hendak mematuk kepala botaknya. Pak Purnomo sendiri tampaknya tidak menyadari keberadaan unggas surealis tersebut dan terus berjalan menuju ruangannya sambil menguap.
+
+Zulkifli mengucek matanya, mengira dia berhalusinasi karena kurang tidur atau efek samping roti panggang diagnostik Dr. Zygomatikus. Tapi saat dia melihat ke arah Mbak Wati, staf administrasi yang terkenal pendiam, pemandangan aneh lainnya muncul. Di sekeliling Mbak Wati terhampar visualisasi lautan luas berwarna cokelat keemasan yang beriak lembut. Mbak Wati sendiri tampak sedang melakukan gaya punggung santai di lautan itu, meskipun tubuh fisiknya sedang sibuk mengetik laporan dengan kecepatan kilat. Zulkifli mendekat sedikit, dan samar-samar mencium aroma manis karamel. Lautan puding karamel. Tentu saja. Kenapa tidak?
+
+Perlahan tapi pasti, Zulkifli mulai memahami. Kacamata ini benar-benar melakukan apa yang dikatakan Dr. Zygomatikus – memproyeksikan mimpi atau pikiran bawah sadar orang lain ke dalam bidang pandangnya. Awalnya ini terasa lucu, seperti menonton film komedi absurd pribadi yang hanya bisa dia lihat. Dia melihat Pak Joko dari bagian akunting dikelilingi oleh angka-angka menari tango. Bu Retno dari HRD tampaknya sedang memimpin orkestra simfoni yang seluruh pemainnya adalah kucing siam. Ini adalah jendela ke dalam pikiran terdalam umat manusia, atau setidaknya, bagian yang paling aneh dan tidak masuk akal.
+
+## Kegunaan Praktis (dan Bencana) Dari Visi Onirik
+
+Setelah beberapa jam terpesona (dan sedikit mual) oleh parade visualisasi absurd, sebuah pikiran licik muncul di benak Zulkifli. Jika dia bisa melihat apa yang ada di pikiran orang lain, bukankah ini bisa dimanfaatkan? Mungkin dia bisa mencari tahu apa yang sebenarnya diinginkan bosnya untuk mendapatkan promosi yang selama ini hanya ada dalam angan-angannya (yang mungkin melibatkan unicorn terbang atau gaji yang masuk akal).
+
+Kesempatan datang saat Pak Purnomo memanggilnya ke ruangannya untuk membahas laporan pola kaus kaki terbaru (tema minggu ini: brokoli bermata satu). Melalui Spektakel Proyektor Onirik, Zulkifli melihat visualisasi baru di sekitar bosnya. Ayam balerina itu hilang, digantikan oleh adegan Pak Purnomo berdiri di podium, menerima medali emas besar, sementara kerumunan orang (yang semuanya berwajah seperti Zulkifli) bersorak-sorai memujanya. Detail penting: dalam visualisasi mimpi itu, Pak Purnomo mengenakan dasi kupu-kupu polkadot ungu yang sangat mencolok.
+
+"Kerja bagus, Zulkifli," kata Pak Purnomo dengan nada datar, menunjuk grafik penurunan popularitas pola kaus kaki bergambar lobak.
+"Terima kasih, Pak," sahut Zulkifli, mencoba terdengar santai. Lalu, dengan senyum penuh harap, dia menambahkan, "Ngomong-ngomong, Pak, dasi kupu-kupu polkadot ungu Bapak hari ini terlihat... luar biasa!"
+Pak Purnomo berhenti bicara. Dia menatap Zulkifli, lalu perlahan menurunkan pandangannya ke lehernya sendiri, yang hanya dihiasi dasi standar berwarna biru dongker membosankan. Keheningan canggung menggantung di udara, hanya dipecahkan oleh suara dengung samar dari komputer Pak Purnomo.
+"Penggaris," kata Pak Purnomo pelan, nadanya berubah dingin, "Apakah Anda baik-baik saja? Mungkin Anda perlu mengambil cuti."
+Upaya pertama Zulkifli memanfaatkan visi oniriknya berakhir dengan dia dianggap mengalami gangguan jiwa ringan oleh atasannya.
+
+Tak kapok, dia mencoba lagi di lingkungan rumah. Tetangganya, Bu Rumi, terkenal dengan sambal terasinya yang legendaris, resep yang dia jaga kerahasiaannya seperti kode nuklir. Saat berpapasan dengan Bu Rumi di lorong apartemen, Zulkifli melihat visualisasi mimpi di sekelilingnya: Bu Rumi sedang tertawa terbahak-bahak sambil menggenggam selembar kertas perkamen bertuliskan "Resep Rahasia Sambal Terasi Penakluk Dunia".
+"Selamat pagi, Bu Rumi!" sapa Zulkifli ceria. "Saya dengar sambal terasi Ibu itu enak sekali. Boleh tidak saya minta sedikit... bocoran resepnya?"
+Mata Bu Rumi menyipit curiga. "Kenapa kamu tanya-tanya resep saya, Zulkifli? Kamu mata-mata dari perusahaan sambal sebelah, ya? Mau mencuri rahasia dapur saya?!"
+Sebelum Zulkifli bisa menjelaskan, Bu Rumi sudah membanting pintu apartemennya dengan keras. Ternyata, mencoba menggali informasi dari alam bawah sadar orang lain lebih sering menghasilkan kesalahpahaman dan paranoia daripada keuntungan pribadi. Solusi untuk masalah ini jelas bukan memanfaatkan mimpi-mimpi aneh ini, tapi entah bagaimana Zulkifli terlalu sibuk menghindari visualisasi Bu Rumi yang kini bermimpi melempari Zulkifli dengan ulekan raksasa.
+
+## Kucing, Merpati, dan Eskalasi Kekacauan Visual
+
+Kekacauan visual tidak terbatas pada manusia. Saat Zulkifli pulang ke apartemennya, dia mendapati Gregorius si hamster sedang tertidur pulas di dalam serutan kayu. Di atasnya, melayang visualisasi samar seekor ikan mas koki bersirip pelangi yang mengenakan topi fedora. Ikan itu tampak sedang mengeluh dengan suara melengking (yang untungnya tidak terdengar Zulkifli) kepada Gregorius tentang kenaikan harga plankton gourmet dan sulitnya mencari dasi yang cocok untuk insang. Zulkifli hanya bisa menggelengkan kepala. Bahkan hamster pun punya drama bawah sadar yang rumit.
+
+Situasi semakin parah ketika dia mencoba melihat ke luar jendela. Seekor merpati pos hinggap di kabel telepon, tampak lelah. Melalui kacamata Zulkifli, merpati itu dikelilingi oleh proyeksi selembar kertas teka-teki silang raksasa yang sebagian besar kotaknya masih kosong. Pertanyaan-pertanyaan seperti "Sungai terpanjang di Atlantis (7 huruf)" dan "Nama tengah Ratu Lebah Madu (5 huruf, dimulai dengan Q)" tampak menyiksa burung malang itu. Dunia mimpi benar-benar merembes ke mana-mana.
+
+Kota Tepian Awan kini menjadi kanvas surealis yang terus berubah bagi Zulkifli. Berjalan di trotoar (yang hari itu terdengar menggerutu tentang berat badannya) menjadi latihan mental yang melelahkan. Dia harus menavigasi antara pejalan kaki sungguhan dan proyeksi onirik seekor tapir bermain saksofon, atau menghindari visualisasi hujan meteor marshmallow yang tampaknya hanya menimpa seorang petugas kebersihan jalan. Kepalanya mulai pusing. Batas antara apa yang nyata dan apa yang merupakan produk sampingan dari tidur orang lain menjadi semakin kabur. Dia bahkan mulai curiga apakah rasa lapar yang tiba-tiba ingin makan sate bekicot adalah keinginannya sendiri atau 'bocoran' dari mimpi sopir angkot yang baru saja lewat.
+
+Orang-orang di sekitarnya pun mulai bertingkah sedikit lebih aneh dari biasanya. Pak Purnomo terlihat datang ke kantor mengenakan dua sepatu yang berbeda warna. Mbak Wati kedapatan menyiram tanaman kaktus dengan kopi susu. Bu Rumi mulai menyapa kucing liar dengan sebutan "Yang Mulia Kaisar Bawang". Zulkifli curiga ini bukan kebetulan. Mungkinkah ada semacam 'interferensi onirik' tingkat rendah yang mempengaruhi semua orang, sementara hanya dia yang bisa melihat sumbernya?
+
+## Pencarian Dr. Zygomatikus yang Sia-sia (atau Tidak?)
+
+Cukup sudah. Zulkifli tidak tahan lagi hidup dalam lukisan Salvador Dali yang terus bergerak. Dia harus mengembalikan Spektakel Proyektor Onirik ini kepada penciptanya yang eksentrik. Dia rela kembali memakai kacamata lamanya yang berbentuk pretzel gepeng daripada harus melihat visualisasi mimpi Gregorius tentang invasi alien berbentuk wortel.
+
+Dengan tekad bulat, dia kembali ke lokasi di mana Optika Zygomatikus berada. Namun, yang dia temukan di sana bukanlah toko optik aneh dengan pintu berbunyi seperti angsa tercekik. Sebagai gantinya, berdiri sebuah toko baru yang menjual kaus kaki. Hanya kaus kaki. Dengan motif sayuran. Brokoli bermata satu, terong menari, lobak merenung. Tidak ada jejak Dr. Flimflam Zygomatikus. Tidak ada papan nama ungu-hijau yang menyakitkan mata. Seolah-olah optik itu tidak pernah ada, menguap begitu saja seperti logika dalam mimpi buruk.
+
+Zulkifli bertanya kepada pemilik toko kaus kaki (seorang wanita paruh baya yang tampak sama bosannya dengan Zulkifli sebelum era kacamata mimpi).
+"Permisi, Bu. Dulu di sini ada toko kacamata, kan? Namanya Optika Zygomatikus?"
+Wanita itu menatapnya kosong. "Toko kacamata? Di sini? Sejak saya sewa tempat ini setahun lalu, isinya gudang kosong bekas pabrik kecap manis gagal. Anda yakin tidak salah alamat, Mas?"
+Zulkifli merasa putus asa. Dr. Zygomatikus dan optiknya telah menghilang seolah ditelan kabut pagi atau ditarik kembali ke dimensi asal mereka yang kemungkinan besar tidak mengenal hukum fisika dan peraturan tata ruang kota. Dia terjebak dengan kacamata ini. Selamanya. Membayangkan sisa hidupnya dihabiskan melihat ayam balerina dan lautan puding membuatnya ingin duduk di trotoar (yang sedang mengeluh tentang cuaca panas) dan menangis.
+
+## Pola Batik dan Solusi Tak Terduga
+
+Duduk di bangku taman terdekat, meratapi nasibnya yang absurd, pandangan Zulkifli jatuh pada satu-satunya benda peninggalan Dr. Zygomatikus selain kacamata terkutuk itu: kain lap pembersih lensa. Kain itu terbuat dari bahan mikrofiber halus berwarna abu-abu netral, tapi dihiasi pola batik yang rumit dan tidak biasa. Zulkifli biasanya tidak terlalu peduli pada pola batik, tapi hari ini, dalam keputusasaannya, dia memperhatikannya lebih saksama.
+
+Pola itu aneh. Garis-garisnya tampak berkelok-kelok dengan cara yang tidak geometris, membentuk spiral dan sudut yang sepertinya melanggar hukum Euklides. Semakin lama Zulkifli menatapnya, pola itu seolah... bergerak halus? Berdenyut pelan? Dia teringat pada obsesi anehnya sendiri di masa lalu, mengumpulkan gambar-gambar pola batik kuno dari berbagai daerah, mencoba memahami filosofi di baliknya (sebuah hobi yang dia tinggalkan karena dianggap terlalu seru oleh standar hidupnya).
+
+Sebuah ide gila melintas di benaknya. Mungkinkah ini bukan sekadar kain lap? Mungkinkah pola batik ini adalah semacam... instruksi? Manual pengguna yang disamarkan? Dengan tangan sedikit gemetar, Zulkifli mulai melipat kain lap itu, mengikuti alur pola batik yang paling menonjol. Lipatan pertama, kedua, ketiga... rasanya seperti mencoba memecahkan origami tiga dimensi yang dirancang oleh M.C. Escher setelah minum terlalu banyak kopi.
+
+## Perpisahan (atau Pergantian Frekuensi?) dengan Dunia Mimpi
+
+Saat Zulkifli menyelesaikan lipatan terakhir, membentuk sebuah objek kecil berbentuk bintang segi delapan yang aneh dari kain lap itu, sesuatu terjadi. Kacamata Spektakel Proyektor Onirik yang masih bertengger di hidungnya mulai bergetar hebat. Awalnya pelan, lalu semakin kencang, seolah ada seratus lebah terjebak di dalamnya. Getaran itu menjalar ke seluruh kepalanya, disertai suara mendenging tinggi seperti seratus teko teh yang mencapai titik didih secara bersamaan di dalam tengkoraknya.
+
+Visualisasi mimpi di sekelilingnya – seekor bajing terbang bermain ukulele, awan berbentuk donat raksasa, sekelompok pensil yang berbaris seperti tentara – mulai berkedip-kedip liar, warnanya memudar, lalu lenyap seketika seperti gelembung sabun yang pecah. Suara mendenging berhenti. Getaran mereda.
+
+Zulkifli membuka matanya perlahan. Taman itu tampak... normal. Hanya taman biasa dengan pohon-pohon biasa, bangku-bangku biasa, dan beberapa orang biasa yang berjalan-jalan (tanpa ada proyeksi ayam balerina atau lautan puding di sekitar mereka). Dia melihat ke langit. Hanya awan putih biasa, bukan awan berbentuk donat. Dia melihat seekor merpati. Hanya merpati biasa yang mematuk remah roti, bukan merpati yang stres karena teka-teki silang kosmik.
+
+Kacamata itu masih ada di wajahnya, tapi terasa dingin dan mati. Lensanya kembali menjadi lensa biasa yang hanya berfungsi mempertajam pandangannya terhadap dunia nyata yang membosankan. Apakah kacamata itu rusak? Atau apakah melipat kain lap batik itu seperti menekan tombol 'off' atau mengganti frekuensi ke saluran realitas standar? Zulkifli tidak tahu pasti. Dia melepas kacamata itu dan melipat kain lap berbentuk bintang itu dengan hati-hati, menyimpannya di saku dadanya.
+
+Kehidupan Zulkifli Penggaris kembali ke ritme monotonnya yang familiar. Pekerjaan mengaudit pola kaus kaki, makan siang rendang jamur tiram, siaran ulang debat kusir tahun 1998. Namun, ada sesuatu yang berbeda. Kebosanan itu kini terasa... menenangkan. Dapat diprediksi. Aman. Dia belajar menghargai ketidakadaan ayam balerina dalam hidupnya. Kadang-kadang, dia mengeluarkan kain lap berbentuk bintang itu, menatap pola batiknya yang rumit, dan bertanya-tanya. Tapi dia tidak pernah mencoba memakai kacamata itu lagi. Setidaknya, belum. Dia juga jadi lebih sering memperhatikan pola-pola batik di sekitarnya, seolah mencari instruksi tersembunyi lainnya dalam desain sarung bantal atau taplak meja. Dunia mungkin kembali normal, tapi sedikit keajaiban (atau kegilaan) optik Dr. Zygomatikus tetap tersimpan aman di sakunya.
+
+---
+
+**Illustration:** "A bewildered man, Zulkifli Penggaris, wearing thick black glasses, stands in a mundane office cubicle. Around his oblivious, pot-bellied boss, a translucent, giant rooster wearing a pink ballerina tutu is chasing him. Next to them, a female colleague is visualized swimming backstroke in a shimmering, translucent sea of caramel pudding that surrounds her desk. The overall style should be absurd, slightly surreal, and brightly colored projections against a dull office background."

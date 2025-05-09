@@ -1,0 +1,98 @@
+# Fenomena Tidur Tersambar Frekuensi Ganjil
+
+Glembus Pangkur adalah seorang pria yang menganggap tidur bukan sekadar kebutuhan biologis, melainkan sebuah bentuk seni tingkat tinggi, sebuah ritual sakral yang harus dijalani dengan presisi dan dedikasi penuh. Baginya, delapan jam terlelap bukanlah kuantitas, melainkan kualitas kanvas kosong tempat semesta batinnya melukis mahakarya nokturnal. Ritualnya dimulai tepat pukul sembilan malam, diawali dengan menyeduh teh kamomil impor dari lereng gunung yang namanya sulit diucapkan dan konon hanya tumbuh saat bulan purnama miring tiga derajat ke kiri. Kemudian, ia akan melakukan peregangan ringan yang gerakannya ia klaim diunduh langsung dari mimpi seorang biksu Shaolin yang tersesat di pusat perbelanjaan. Dilanjutkan dengan pemilihan piyama – bukan sembarang piyama, melainkan koleksi piyama sutra dengan motif berbeda untuk setiap hari dalam seminggu (Senin motif awan kumulonimbus kalem, Selasa motif roti bakar mentega, Rabu motif kunci Inggris berkarat, dan seterusnya). Puncaknya adalah penyetelan suhu ruangan ke 18.7 derajat Celcius, tidak kurang tidak lebih, dan pemilihan suara latar: rekaman eksklusif desiran angin di padang bunga Edelweis palsu di Swiss, yang ia beli seharga dua kali gaji bulanannya dari sebuah situs web yang meragukan.
+
+Malam itu, Glembus tengah memasuki fase krusial ritualnya. Piyama motif konstelasi Ursa Minor (yang anehnya lebih mirip kumpulan noda saus tomat) sudah terpasang pas di badannya yang mulai melunak dimakan usia dan camilan larut malam. Teh kamomil gunung misterius sudah tandas, meninggalkan endapan aneh berbentuk seperti tapir memakai topi fedora di dasar cangkirnya. Rekaman desiran angin Swiss palsu mulai mengalun lembut dari pengeras suara berbentuk jamur merang. Glembus merebahkan diri di atas kasur ortopedi yang dilengkapi sensor pendeteksi dengkuran dini, menarik selimut berbahan serat bambu organik hasil tenun tangan para perawan desa terpencil (begitu klaim labelnya), dan memejamkan mata. Ia siap menyambut mahakarya nokturnal malam ini.
+
+Namun, semesta rupanya punya selera humor yang agak kejam, atau mungkin hanya sedang iseng. Tepat ketika kesadaran Glembus mulai melayang di perbatasan antara dunia nyata dan alam mimpi, sebuah kilatan cahaya membutakan menerobos tirai kamarnya, disusul suara gemuruh yang menggetarkan tulang rusuk dan membuat koleksi gelas kristal warisan neneknya berdenting nyaring di lemari pajangan. Petir. Bukan sembarang petir, tapi petir kategori "Dewa Zeus sedang latihan lempar lembing" yang memutuskan untuk menyambar antena televisi model lama yang masih bertengger dengan gagah (dan sedikit berkarat) di atap rumah Glembus.
+
+Biasanya, sambaran petir hanya akan membuat Glembus terbangun dengan jantung berdebar dan sumpah serapah tertahan di tenggorokan. Tapi kali ini berbeda. Sangat berbeda. Alih-alih terlempar dari tidurnya, Glembus justru merasa seperti ditarik lebih dalam, ke sebuah pusaran mimpi yang terasa… terlalu nyata.
+
+## Orkestra Penguin dan Aroma Amis yang Membekas
+
+Glembus mendapati dirinya berdiri di tengah hamparan es Antartika yang membutakan. Angin dingin menggigit pipinya yang biasanya hangat terlindung selimut serat bambu. Ia mengenakan setelan tuksedo lengkap yang entah muncul dari mana, terasa sedikit ketat di bagian pinggang. Di tangannya tergenggam sebuah tongkat konduktor berwarna perak berkilauan. Di hadapannya, bukan barisan pemain biola atau cello, melainkan seratus ekor penguin Kaisar yang berdiri tegak dengan instrumen musik mini yang aneh. Ada penguin peniup terompet kerang, penguin pemukul drum dari batok kelapa beku, bahkan seekor penguin gemuk yang memegang bass betot terbuat dari tulang ikan paus purba.
+
+Dan Glembus, sang konduktor dadakan, tahu persis apa yang harus dilakukan. Dengan ayunan tongkat yang mantap, ia memberi aba-aba. Orkestra penguin itu pun mulai memainkan… lagu dangdut koplo "Birunya Cinta" dengan aransemen brass band yang hingar bingar. Para penguin bergoyang mengikuti irama, kepala mereka mengangguk-angguk sinkron, sementara Glembus memimpin dengan penuh semangat, sesekali ikut berteriak "Asololeee!" ke arah langit kutub selatan yang kelabu. Anehnya, ia merasa sangat menikmati momen itu. Dinginnya es, aroma amis ikan yang samar tercium dari napas para penguin, dan hentakan irama dangdut koplo menciptakan sebuah simfoni surealis yang membekas.
+
+Ketika Glembus terbangun keesokan paginya, bukan oleh alarm, melainkan oleh rasa dingin yang menusuk tulang meskipun suhu kamar masih 18.7 derajat Celcius, ia merasa ada yang salah. Sangat salah. Ia bisa bersumpah masih mencium aroma amis ikan samar-samar di udara kamarnya. Dan entah kenapa, kakinya terasa sedikit pegal, seolah semalaman ia bergoyang mengikuti irama koplo di atas permukaan es. Di samping tempat tidurnya, Mesin Seduh Mimpi Otomatis—sebuah perangkat aneh yang dibelinya dari saluran telemarketing pukul tiga pagi karena tergiur janji "tidur berkualitas setara hibernasi beruang grizzly"—berkedip-kedip dengan lampu indikator berwarna ungu lembut, sesuatu yang belum pernah dilakukannya sebelumnya. Glembus mengabaikannya, menganggapnya hanya korsleting kecil akibat lonjakan listrik semalam. Toh, mesin itu selama ini hanya berfungsi sebagai pembuat teh herbal biasa yang sedikit lebih mahal.
+
+## Frekuensi Mimpi yang Tersesat dan Birokrasi Onirik
+
+Kejadian aneh itu ternyata bukan yang terakhir. Setiap kali badai petir—bahkan yang hanya berupa kilatan jauh di ufuk atau gemuruh samar—mengunjungi kota tempat Glembus tinggal, tidurnya berubah menjadi portal acak ke alam mimpi orang lain. Suatu malam, ia bermimpi menjadi astronot yang sedang memperbaiki panel surya stasiun luar angkasa sambil menyanyikan lagu anak-anak tentang cicak di dinding. Malam berikutnya, ia adalah seekor kucing oranye yang panik dikejar-kejar anjing pudel berwarna merah muda di sebuah labirin yang terbuat dari sosis. Lalu ia menjadi akuntan pajak yang mencoba menghitung laba rugi penjualan awan kumulus. Mimpinya menjadi kolase absurd dari keinginan, ketakutan, dan obsesi orang-orang tak dikenal yang kebetulan juga sedang tertidur (dan mungkin rumahnya juga dekat dengan jalur petir).
+
+Tidurnya yang dulu merupakan kanvas berkualitas tinggi kini menjadi coret-coretan abstrak yang melelahkan. Ia bangun dengan perasaan campur aduk: kadang merasa heroik setelah memenangkan lomba lari karung melawan alien berkaki tiga, kadang merasa malu karena bermimpi memakai celana badut di rapat penting dewan direksi perusahaan entah berantah. Puncaknya adalah ketika ia bermimpi menjadi sepotong keju cheddar tua yang sedang merenungi arti kehidupan di dalam lemari es yang gelap dan dingin. Cukup sudah.
+
+Glembus memutuskan untuk bertindak. Ia mulai dengan melapor ke PLN, menduga ada kebocoran arus listrik liar yang mengganggu gelombang otaknya. Petugas PLN yang datang, setelah memeriksa meteran dan instalasi dengan tatapan bosan, hanya menyarankan Glembus untuk mengurangi konsumsi listrik atau mencoba memakai topi dari aluminium foil. "Katanya sih bisa menangkal sinyal aneh, Pak," ujar si petugas sambil lalu.
+
+Kemudian ia mencoba BMKG, berpikir mungkin ada anomali cuaca spesifik yang menyebabkan fenomena ini. Petugas BMKG memberinya brosur tentang jenis-jenis awan dan jadwal pasang surut air laut, sama sekali tidak membantu. Ia bahkan sempat menelepon Dinas Kebersihan, dengan teori gila bahwa ada "sampah mimpi" yang beterbangan di udara dan terhirup saat ia tidur. Petugas di ujung telepon hanya tertawa terbahak-bahak sebelum menutup panggilan.
+
+Putus asa, Glembus menceritakan masalahnya pada Kliwon, teknisi elektronik langganannya yang juga merangkap sebagai tukang reparasi segala macam barang rusak dan penganut teori konspirasi kelas kakap. Kliwon, dengan mata berbinar penuh semangat konspiratif, langsung punya teori.
+
+"Ini jelas, Mas Glembus! Ini pasti transmisi onirik intersubjektif via jaringan ether-elektromagnetik! Petir itu cuma pemicu, katalisator! Frekuensi mimpi Mas Glembus jadi kayak radio rusak, nangkap siaran dari mana-mana!" Kliwon menjelaskan sambil mengutak-atik antena TV Glembus yang hangus dengan obeng multifungsi yang terlihat mencurigakan. "Ini kerjaan 'Mereka', Mas! Pasti lagi uji coba teknologi pengendali pikiran!"
+
+Kliwon berjanji akan membuatkan Glembus "Perisai Harmonisa Gelombang Delta Pribadi" dari onderdil bekas microwave dan saringan teh. Sementara menunggu alat ajaib itu selesai, Kliwon menyarankan Glembus melapor ke satu instansi terakhir yang mungkin relevan: BUMG, Badan Urusan Mimpi Gemilang. Sebuah lembaga pemerintah yang keberadaannya samar-samar, tugasnya tidak jelas, dan kantornya terletak di gedung tua berdebu yang terjepit di antara toko obat cacing dan pegadaian.
+
+Dengan langkah gontai dan harapan tipis, Glembus mendatangi kantor BUMG. Interiornya persis seperti yang ia bayangkan: remang-remang, berbau kertas tua dan kapur barus, dengan tumpukan formulir menggunung di setiap sudut. Di balik meja resepsionis yang kakinya diganjal buku telepon edisi 1987, duduk seorang wanita paruh baya dengan sanggul ketat, kacamata berbingkai tebal, dan ekspresi wajah seolah sedang mencerna peraturan pajak terbaru. Namanya tersemat di dada: Ny. Petunia Merpati, Staf Ahli Divisi Regulasi Konten Nokturnal Sub-Seksi Fenomena Atmosferik Tak Lazim.
+
+"Selamat siang," sapa Glembus ragu. "Saya ingin melaporkan... gangguan tidur."
+
+Ny. Petunia mengangkat sebelah alisnya, tidak terkesan. "Gangguan tidur jenis apa? Insomnia? Mimpi buruk berulang? Sindrom kaki gelisah? Atau mungkin…," ia mencondongkan tubuh sedikit, suaranya berbisik konspiratif, "...terpapar narasi mimpi non-standar?"
+
+Glembus terperangah. "Eh, mungkin yang terakhir itu, Bu. Sejak rumah saya tersambar petir, mimpi saya jadi aneh. Saya mimpi jadi penguin konduktor, jadi kucing dikejar pudel merah muda, jadi keju..."
+
+Ny. Petunia mengangguk pelan, seolah itu hal paling wajar di dunia. "Ah, ya. Kebocoran transmisi onirik intersubjektif akibat fluktuasi elektro-atmosferik tak terduga. Kasus klasik. Sudah mengisi Formulir BUMG-MMP/07-Revision-XII-Subseksi-Petir?"
+
+Tentu saja Glembus belum. Ny. Petunia dengan sigap menyodorkan setumpuk kertas setebal kamus kecil, penuh kolom-kolom isian yang membingungkan dan pertanyaan-pertanyaan absurd seperti: "Sebutkan tiga warna dominan dalam mimpi terakhir Anda (gunakan kode pantone jika memungkinkan)", "Apakah Anda merasakan sensasi rasa atau bau yang tidak biasa saat bermimpi? (Lampirkan sampel jika ada)", dan "Berikan rating kepuasan Anda terhadap plot twist dalam mimpi Anda (skala 1-5, 1=sangat mudah ditebak, 5=membuat saya mempertanyakan realitas)".
+
+## Topi Aluminium Foil Modifikasi dan Inspeksi Mendadak
+
+Sementara Glembus berjibaku dengan formulir BUMG yang lebih rumit dari soal ujian masuk agen rahasia, Kliwon datang membawa hasil karyanya: sebuah helm sepeda bekas yang dilapisi aluminium foil mengkilap, dengan tambahan beberapa antena dari sendok garpu bengkok dan sebuah dinamo kecil yang diambil dari mainan mobil-mobilan. "Ini dia, Mas! Perisai Harmonisa Gelombang Delta Pribadi! Dijamin menangkal 98.7% frekuensi mimpi liar! Yang 1.3% itu biasanya cuma mimpi iklan pasta gigi atau acara kuis jadul."
+
+Malam itu, dengan sedikit skeptis namun putus asa, Glembus mencoba tidur memakai helm buatan Kliwon. Hasilnya? Bencana. Alih-alih mimpi orang lain, ia malah bermimpi terjebak di dalam siaran radio AM tahun 1970-an, lengkap dengan suara kresek-kresek, iklan obat kuat legendaris, dan lagu keroncong lawas yang diputar berulang-ulang. Rupanya, alat Kliwon malah berfungsi sebagai penangkap sinyal radio butut.
+
+Di sisi lain, Ny. Petunia dari BUMG mulai menaruh curiga pada Glembus. Laporan mimpi yang Glembus serahkan (setelah tiga hari penuh perjuangan mengisi formulir) terlalu… beragam. Terlalu kaya konten. Menurut peraturan BUMG pasal 117 ayat 3b, warga negara hanya diizinkan memiliki variasi mimpi dalam batas kewajaran. Mimpi menjadi kaya mendadak memerlukan izin pajak mimpi progresif. Mimpi terbang harus disertai sertifikat kelaikan terbang onirik yang dikeluarkan oleh Sub-Direktorat Aeronautika Alam Bawah Sadar. Mimpi Glembus yang meloncat-loncat dari penguin ke astronot ke keju dianggap sebagai "penyimpanan konten mimpi ilegal dan tidak berlisensi".
+
+Kecurigaan Ny. Petunia semakin menguat ketika ia melakukan pengecekan silang data aset warga dengan database BUMG. Sebuah anomali terdeteksi di alamat Glembus Pangkur. Tercatat sebuah perangkat bernama "Mesin Seduh Mimpi Otomatis", nomor seri BUMG-PROTO-X7-HLG. Perangkat prototipe BUMG yang hilang setahun lalu saat diuji coba oleh seorang intern yang ceroboh! Perangkat itu, yang seharusnya berfungsi menyaring dan menstandarisasi kualitas mimpi, malah disalahgunakan (atau lebih tepatnya, tidak disadari fungsinya) oleh Glembus sebagai… pembuat teh herbal! Dan kemungkinan besar, perangkat inilah yang menjadi "reseptor" mimpi-mimpi liar yang diperkuat oleh sambaran petir, bukan sekadar antena TV biasa.
+
+Ny. Petunia, yang ternyata bukan sekadar staf ahli biasa tetapi Kepala Divisi Penindakan Pelanggaran Nokturnal yang menyamar (peran gandanya terungkap hanya melalui memo internal yang bocor dan segera direklasifikasi sebagai 'sangat rahasia bahkan dari diri sendiri'), memutuskan untuk melakukan inspeksi mendadak. Ia harus menyita "Reseptor Onirik Tak Sah Kelas-3" itu sebelum menyebabkan kekacauan lebih lanjut pada ekosistem mimpi regional.
+
+Malam itu, Glembus sedang bersiap untuk tidur—kali ini tanpa helm Kliwon, hanya pasrah—ketika bel pintunya berbunyi nyaring. Di depan pintu berdiri Ny. Petunia, tidak lagi dengan penampilan birokrat kaku, melainkan mengenakan seragam BUMG berwarna abu-abu gelap yang tampak efisien, didampingi dua petugas berwajah datar yang membawa alat seperti penyedot debu industri dengan banyak lampu kedip.
+
+"Glembus Pangkur?" tanya Ny. Petunia tegas. "Kami dari BUMG. Ada laporan dugaan kepemilikan perangkat onirik ilegal. Kami perlu melakukan inspeksi."
+
+Glembus panik. Satu-satunya perangkat "onirik" yang ia punya adalah Mesin Seduh Mimpi Otomatis, yang saat itu sedang berkedip ungu lembut di meja samping tempat tidurnya, siap menyeduh teh kamomil seperti biasa. "Ilegal? Itu cuma pembuat teh!"
+
+"Itu yang akan kami tentukan," balas Ny. Petunia sambil memberi isyarat kepada dua petugasnya untuk masuk.
+
+Saat itulah Kliwon muncul dari halaman belakang, membawa versi terbaru alatnya: sebuah ransel penuh kabel menjuntai yang berdengung keras, dengan antena parabola mini di atasnya. "Jangan khawatir, Mas Glembus! Saya bawa Pengacau Frekuensi Sub-Eterik Mark II! Akan saya netralkan gelombang otak mereka!"
+
+Kekacauan pun pecah. Glembus mencoba menghalangi petugas mengambil Mesin Seduh Mimpi kesayangannya (ia mulai curiga mesin itu memang lebih dari sekadar pembuat teh). Ny. Petunia berteriak memerintahkan penyitaan. Kliwon menyalakan alatnya, yang alih-alih mengacaukan gelombang otak, malah membuat semua lampu di rumah Glembus berkedip-kedip liar dan memutar lagu tema serial ksatria baja hitam versi remix dangdut dari speaker jamur merang Glembus.
+
+## Pertukaran Mimpi Kosmik dan Aroma Penguin yang Menetap
+
+Di tengah hiruk-pikuk kejar-kejaran di ruang tamu Glembus yang sempit, diiringi lagu Ksatria Baja Hitam versi koplo, langit di luar kembali bergemuruh. Sebuah kilatan petir yang lebih dahsyat dari sebelumnya menyambar—bukan antena TV kali ini, melainkan langsung mengenai parabola mini di ransel Kliwon, merambat melalui kabel, dan menyetrum Mesin Seduh Mimpi Otomatis tepat saat Ny. Petunia berhasil merebutnya dari tangan Glembus.
+
+Terjadi ledakan energi psionik berwarna pelangi yang hening namun kuat. Glembus, Ny. Petunia, Kliwon, dan dua petugas BUMG terlempar ke belakang, mendarat di tumpukan bantal sofa dan karpet bulu domba sintetis.
+
+Hening sejenak. Lalu, Glembus membuka mata. Ia merasa… aneh. Ia merasa ingin sekali menyortir tumpukan formulir berdasarkan abjad dan tanggal revisi. Ia merasa perlu memastikan semua margin rata kiri dan kanan. Ia bermimpi menjadi Ny. Petunia yang terjebak dalam lingkaran birokrasi tanpa akhir, mengisi Formulir BUMG-MMP/07-Revision-XII-Subseksi-Petir berulang-ulang.
+
+Ny. Petunia mengerjap. Ia merasa dingin. Sangat dingin. Dan ia punya keinginan kuat untuk bergoyang sambil memimpin seratus penguin memainkan lagu "Birunya Cinta". Aroma amis ikan terasa begitu nyata. Ia bertukar mimpi dengan Glembus.
+
+Kliwon? Ia merasa kecil, keras, dan berputar-putar. Ia bermimpi menjadi sekrup Phillips longgar di dalam blender rusak yang sedang digunakan untuk membuat jus alpukat.
+
+Dua petugas BUMG bertukar mimpi satu sama lain, yang satu bermimpi menjadi kucing oranye dikejar pudel merah muda, yang lain menjadi astronot yang menyanyikan lagu cicak di dinding.
+
+Setelah beberapa menit yang terasa seperti keabadian dalam lanskap mimpi masing-masing, mereka semua tersadar kembali di ruang tamu Glembus yang berantakan. Mesin Seduh Mimpi Otomatis tergeletak di lantai, layarnya gelap, tidak lagi berkedip ungu. Ransel Kliwon mengeluarkan asap tipis berbau ozon dan sendok gosong.
+
+Perlahan, semua orang bangkit. Ny. Petunia menatap Glembus, Glembus menatap Kliwon, Kliwon menatap langit-langit. Sesuatu telah berubah.
+
+Ny. Petunia, biasanya kaku dan formal, tiba-tiba bersenandung pelan nada awal "Birunya Cinta". Ia menggelengkan kepalanya. "Baiklah, Tuan Pangkur. Sepertinya… ada sedikit anomali tak terduga. Anggap saja inspeksi ini selesai. Formulir… ah, lupakan formulir." Ia dan petugasnya pergi begitu saja, meninggalkan Glembus dan Kliwon dalam kebingungan.
+
+Sejak malam itu, tidur Glembus kembali normal. Atau hampir normal. Ritualnya tetap sama, namun ia tak lagi terlalu khawatir soal kualitas mimpi. Mesin Seduh Mimpi Otomatis itu secara misterius menghilang saat kekacauan terjadi, atau mungkin Glembus menyimpannya di tempat yang sangat aman. Ia tak yakin. Kadang, saat angin bertiup dari arah tertentu, ia masih mencium aroma amis ikan yang samar. Dan sesekali, saat ia benar-benar rileks, ia bisa mendengar sayup-sayup irama dangdut koplo dari kejauhan.
+
+Ny. Petunia dilaporkan menjadi sedikit lebih eksentrik di kantor BUMG. Ia sering kedapatan menggoyangkan pinggul pelan saat memeriksa dokumen dan kadang menyapa koleganya dengan "Asololeee!" Kliwon, terinspirasi oleh pengalamannya menjadi sekrup, membuka jasa baru: "Terapi Rotasi Sub-Atomik untuk Keseimbangan Jiwa". Entah apa maksudnya, tapi beberapa orang mengaku merasa lebih 'bulat' setelah sesi dengannya.
+
+Glembus sendiri? Ia tetap mencintai tidurnya. Hanya saja, kini setiap kali langit mendung dan petir mulai mengancam, seulas senyum tipis terukir di bibirnya. Mungkin sedikit kekacauan frekuensi sesekali tidak terlalu buruk juga. Setidaknya, itu lebih menarik daripada mimpi tentang pajak atau keju cheddar.
+
+---
+**Illustration:** "An absurdly chaotic living room scene. A middle-aged man (Glembus) in Ursa Minor constellation pajamas is trying to protect a strange-looking tea-making machine (Mesin Seduh Mimpi Otomatis) with a faint purple glow. A stern-looking woman in a grey uniform (Ny. Petunia) is trying to grab it. Another man (Kliwon) wearing a ridiculously modified bicycle helmet with aluminum foil and cutlery antennas is aiming a backpack device sparking erratically. Two deadpan officers in similar uniforms look bewildered. Outside the window, a massive lightning bolt strikes nearby. Penguins in tiny tuxedos playing makeshift instruments are subtly visible fading in the background like a dream overlay. The style should be humorous, slightly surreal, reminiscent of quirky sci-fi book covers."

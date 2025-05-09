@@ -1,0 +1,106 @@
+# Hikayat Roda dan Keliru Tunjuk Jari
+
+Di Kota Roda Riang, kehidupan tidak hanya berjalan, tetapi menggelinding. Setiap warga, dari balita yang baru bisa berdiri hingga lansia yang giginya tinggal kenangan, terbiasa meluncur di atas sepatu roda. Trotoar didesain landai sempurna, tangga adalah konsep barbar dari masa lalu, dan satu-satunya kemacetan yang dikenal adalah tumpukan manusia akibat salah memberi isyarat belok di persimpangan pasar kaget. Komunikasi verbal dianggap kurang efisien dan, terus terang, agak kampungan. Bahasa sejati Kota Roda Riang adalah tarian rumit isyarat tangan yang dieksekusi sambil menjaga keseimbangan di atas delapan roda poliuretan. Dalam pusaran inilah Budi Pekerti menemukan dirinya, terjebak antara keinginan untuk memesan es teh manis dan ketidakmampuan akut untuk menggerakkan jari telunjuknya tanpa menyebabkan tabrakan beruntun minor.
+
+## Isyarat Sarapan yang Menjadi Petaka Kecil
+
+Pagi itu dimulai seperti pagi-pagi lainnya di Kota Roda Riang: dengan simfoni decit roda dan keheningan percakapan yang dipecah hanya oleh desahan angin dan, sesekali, bunyi gedebuk lembut seseorang yang salah mengartikan isyarat "permisi" sebagai "mari berdansa waltz mendadak". Budi Pekerti, seorang pria dengan nama yang ironisnya menyiratkan keluhuran budi namun memiliki koordinasi motorik seekor tapir mabuk, sedang berusaha keras memesan sarapan.
+
+Ia berdiri (atau lebih tepatnya, bergoyang-goyang tak stabil di atas sepatu rodanya) di depan warung lontong sayur legendaris Mbah Giro. Di sekelilingnya, warga lain meluncur anggun, memesan, menerima pesanan, bahkan menyeruput kuah lontong tanpa setetes pun tumpah, semuanya melalui pertukaran isyarat tangan yang cepat dan presisi.
+
+Budi menarik napas dalam-dalam. Ia sudah berlatih semalaman di depan cermin kamar kosnya yang retak. Isyarat untuk "lontong sayur satu porsi, pakai kerupuk, jangan pedas, minumnya teh tawar hangat" seharusnya cukup sederhana: putaran pergelangan tangan kanan diikuti tepukan lembut di siku kiri, lalu jari kelingking dan ibu jari membentuk huruf 'O' sambil sedikit membungkuk ke depan, diakhiri dengan kibasan tiga jari tengah ke arah langit-langit warung. Teorinya mudah.
+
+Praktiknya? Saat Budi memulai putaran pergelangan tangan, ia kehilangan keseimbangan. Untuk menstabilkan diri, ia secara refleks mengulurkan tangan kirinya, yang tanpa sengaja membentuk isyarat kuno yang sudah jarang dipakai: "Saya mencurigai kualitas tempe bacem di radius lima meter ini dan siap memperdebatkannya secara filosofis."
+
+Mbah Giro, seorang pria tua yang telah menyaksikan ribuan isyarat salah selama enam dekade berjualan lontong, hanya mengangkat alis. Namun, seorang pelanggan di sebelahnya, Profesor Semiotika Roda dari Universitas Lokal Keseimbangan (ULK), tersinggung berat. Profesor itu, yang sedang menikmati lontongnya sambil meluncur pelan dalam pola angka delapan, langsung berhenti dan membalas dengan isyarat yang jauh lebih kompleks: serangkaian putaran jari, tepukan bahu imajiner, dan lirikan tajam yang diterjemahkan bebas sebagai "Anda mempertanyakan integritas tempe Mbah Giro? Sungguh lancang! Apakah Anda juga meragukan teorema dasar perputaran roda kosmik?"
+
+Budi, panik, mencoba memberi isyarat "Maaf, salah paham!", yang melibatkan gerakan mengusap telinga sambil menjulurkan lidah sedikit. Namun, karena gugup, gerakannya lebih mirip isyarat "Saya lihat ada diskon khusus untuk pelanggan yang bisa melakukan putaran 720 derajat sambil mengutip pantun lama."
+
+Akibatnya bisa ditebak. Profesor Semiotika, merasa ditantang, mencoba melakukan putaran 720 derajat. Ia hanya berhasil 540 derajat sebelum menabrak gerobak es dawet, yang kemudian terguling menimpa seorang ibu yang sedang memberi isyarat "anak saya ranking satu di kelas sinkronisasi roda junior", menyebabkan ibu itu secara tak sengaja memberi isyarat "Evakuasi! Ada serangan koloni kumbang geometris!". Kekacauan kecil pun terjadi.
+
+Di tengah keributan itu, Budi hanya bisa berdiri terpaku, sepatu rodanya terasa seperti tertanam di aspal. Seekor kucing belang tiga dengan kalung lonceng kecil, yang dikenal sebagai Roda Gigi, meluncur melewatinya, berhenti sejenak, mengibaskan ekornya dua kali ke kiri dan sekali ke kanan (isyarat universal kucing untuk "Dasar amatir!"), lalu melesat pergi mengejar seekor capung yang terbang dengan pola tak beraturan.
+
+## Warisan Roda dan Ambisi Durian
+
+Setelah insiden lontong sayur, Budi menyadari bahwa hidup di Kota Roda Riang tanpa penguasaan isyarat tangan adalah seperti mencoba berenang di lautan bubur sumsum: melelahkan dan berpotensi memalukan. Tekadnya bulat. Ia harus belajar. Bukan hanya untuk memesan sarapan, tapi ada tujuan yang lebih besar: Lomba Sinkronisasi Roda Agung tahunan.
+
+Lomba ini bukan sekadar adu keindahan gerakan di atas sepatu roda. Ini adalah ajang prestise tertinggi, di mana tim-tim dari berbagai penjuru kota menampilkan koreografi rumit yang dipenuhi isyarat tangan dengan makna berlapis. Konon, tim pemenang tidak hanya mendapat trofi berbentuk roda emas bertatahkan batu akik, tapi juga kehormatan tak tertulis untuk menentukan pemasok durian unggulan bagi seluruh pejabat kota selama setahun ke depan. Ini adalah rahasia umum yang dibisikkan melalui gestur-gestur halus di kedai kopi atau saat menunggu lampu hijau (yang tentu saja dioperasikan oleh petugas berspatu roda dengan sistem bendera isyarat).
+
+Budi sendiri tidak terlalu peduli dengan durian. Masalahnya, mendiang kakeknya, Eyang Roda Muter, adalah legenda di Kota Roda Riang. Beliau bukan hanya juara bertahan Sinkronisasi Roda Agung selama lima belas tahun berturut-turut, tetapi juga pencipta beberapa isyarat paling ikonik, termasuk "Saya setuju namun dengan sedikit keraguan filosofis mengenai implikasi jangka panjangnya terhadap harga pasar lobak" (gerakan menggaruk dagu sambil berputar pelan di tumit roda depan).
+
+Sebelum wafat, Eyang Roda Muter mewariskan sepasang sepatu roda antik kepada Budi. Bukan sembarang sepatu roda, melainkan "Sepatu Roda Filosofis". Terbuat dari paduan logam misterius dan kayu cendana wangi, sepatu ini konon hanya bisa berfungsi maksimal jika penggunanya merenungkan makna perputaran roda dalam skala kosmik dan domestik secara bersamaan. Di dalamnya, tersimpan gulungan perkamen kecil berisi catatan samar tentang "Isyarat Tersembunyi Pengendali Aroma Durian". Budi, yang lebih sering merenungkan kenapa kaus kakinya selalu hilang sebelah di mesin cuci, merasa warisan ini agak berlebihan.
+
+Namun, demi kehormatan keluarga (dan mungkin sedikit rasa penasaran tentang sepatu roda aneh itu), Budi memutuskan untuk mencoba. Langkah pertama: mencari guru. Dan di Kota Roda Riang, hanya ada satu nama yang bergema ketika berbicara tentang penguasaan isyarat roda tingkat dewa: Ibu Roda.
+
+## Berguru pada Sang Maestro Isyarat (dan Kucingnya)
+
+Menemukan Ibu Roda bukanlah perkara mudah. Beliau tidak punya alamat tetap. Konon, ia menghabiskan waktunya meluncur tanpa henti di seluruh penjuru kota, hanya berhenti untuk memberi wejangan samar melalui isyarat tangan kepada mereka yang dianggapnya "memiliki potensi putaran jiwa yang benar".
+
+Setelah bertanya ke sana kemari (dengan isyarat yang lebih sering diartikan sebagai "Di mana toilet terdekat?" atau "Apakah ada promo beli satu gratis satu untuk ban dalam?"), Budi akhirnya menemukan Ibu Roda sedang bermeditasi di tengah taman kota, berdiri dengan satu kaki di atas sepatu rodanya, mata terpejam, sementara tangannya bergerak lambat membentuk isyarat yang tampaknya berarti "Angin hari ini membawa aroma nostalgia dan sedikit kemungkinan hujan gerimis nanti sore."
+
+Budi mendekat perlahan, berusaha tidak membuat suara decitan roda yang memalukan. Ia berhenti beberapa meter di depan Ibu Roda dan mencoba memberi isyarat hormat yang diajarkan mendiang kakeknya: membungkuk dalam-dalam sambil menyilangkan tangan di dada, lalu mengangkat jari telunjuk dan kelingking.
+
+Ibu Roda membuka sebelah matanya. Ia menatap Budi dari atas ke bawah, lalu memberi isyarat singkat: jari tengah menunjuk ke sepatu roda Budi, diikuti gerakan memutar pergelangan tangan seperti membuka kaleng biskuit. Budi bingung. Apakah itu berarti "Sepatumu bagus" atau "Lepaskan sepatumu dan pergi"?
+
+Untungnya, Roda Gigi si kucing tiba-tiba muncul entah dari mana. Ia duduk di depan Budi, lalu dengan anggun menjilat kaki depannya, mengedipkan mata kanannya dua kali, dan menggerakkan ujung ekornya membentuk spiral kecil. Budi pernah membaca di buku panduan isyarat hewan peliharaan (edisi revisi ketiga), bahwa kombinasi itu berarti "Beliau bertanya tentang warisan Eyangmu. Tunjukkan Sepatu Roda Filosofis itu."
+
+Budi terkejut. Seekor kucing lebih paham darinya. Dengan canggung, ia memberi isyarat terima kasih kepada Roda Gigi (mengelus udara di atas kepala kucing sambil membuat suara 'klik' dengan lidah), lalu melepas ranselnya dan mengeluarkan Sepatu Roda Filosofis yang tampak kusam namun berwibawa.
+
+Ibu Roda membuka kedua matanya. Beliau meluncur mendekat, mengitari Budi dan sepatu roda itu tiga kali. Tangannya bergerak cepat, membentuk serangkaian isyarat kompleks yang melibatkan tepukan di lutut, putaran siku, dan kedipan mata ritmis. Roda Gigi, yang tampaknya bertindak sebagai penerjemah tidak resmi, mendekati Budi dan menggosokkan badannya ke kaki Budi sambil mendengkur dengan pola tiga ketukan pendek, dua panjang. Terjemahannya kira-kira: "Beliau bilang, sepatu ini membawa beban sejarah dan potensi aroma buah yang kuat. Beliau bersedia mengajarimu, tapi syaratnya berat: kau harus bisa memesan kopi tubruk tanpa gula dengan isyarat yang benar dalam tiga hari. Jika gagal, kau harus membersihkan semua bantalan roda di museum kota menggunakan sikat gigi bekas."
+
+Budi menelan ludah. Membersihkan bantalan roda museum dengan sikat gigi bekas terdengar seperti pekerjaan yang membutuhkan waktu berbulan-bulan. Tapi ini kesempatannya. Ia mengangguk mantap, lalu mencoba memberi isyarat "Saya terima tantangannya!" (kepalan tangan diangkat tinggi, diikuti lompatan kecil di tempat). Sayangnya, lompatan kecil itu membuatnya oleng dan hampir jatuh jika Roda Gigi tidak sigap menyundulkan kepalanya ke betis Budi untuk menyeimbangkan. Ibu Roda hanya menutup matanya lagi, tangannya membentuk isyarat yang samar-samar terlihat seperti "Harapan itu tipis, setipis kulit lumpia sebelum digoreng."
+
+Maka dimulailah pelatihan Budi. Hari pertama dihabiskan untuk belajar isyarat dasar: "Ya", "Tidak", "Tolong", "Terima kasih", dan yang paling penting, "Awas!". Ibu Roda mendemonstrasikan dengan keanggunan balerina bersenjata laser, sementara Budi menirunya dengan gaya orang kesetrum yang mencoba menangkap nyamuk. Roda Gigi mengamati dari bawah bangku taman, sesekali mengoreksi postur Budi dengan kibasan ekor atau tatapan mencela.
+
+Hari kedua fokus pada isyarat pemesanan makanan dan minuman. Di sinilah letak kesulitan sesungguhnya. Isyarat untuk "kopi hitam" dan "oli samping" ternyata hanya berbeda pada sudut kemiringan jari kelingking. Isyarat untuk "gula sedikit" dan "taburi ranjau darat di sini" juga mirip secara mencurigakan. Budi berkali-kali salah, membuat Ibu Roda menggelengkan kepala sambil memberi isyarat "Potensi ada, tapi tersembunyi di balik lapisan kebingungan yang tebal."
+
+Menjelang akhir hari ketiga, Budi merasa putus asa. Ia belum juga menguasai isyarat kopi tubruk tanpa gula (gerakan menuang imajiner dari teko kecil, diikuti kibasan tangan tegas ke samping dan tatapan mata lurus ke depan). Setiap kali mencoba, ia malah memberi isyarat "Saya ingin menukar sepatu roda ini dengan seekor kambing" atau "Apakah perpustakaan keliling sudah lewat?".
+
+Saat itulah Sepatu Roda Filosofis di kakinya mulai bergetar lembut. Awalnya Budi mengira itu hanya efek samping dari terlalu banyak minum es teh manis kemarin (yang berhasil ia pesan setelah secara tak sengaja memberi isyarat "Saya adalah duta besar dari negeri penghasil awan"). Tapi getaran itu semakin kuat, disertai bisikan samar di benaknya, seperti suara Eyang Roda Muter yang sedang menjelaskan relativitas waktu menggunakan analogi dodol garut.
+
+"Fokus pada aliran," bisik suara itu. "Roda berputar, kopi mengalir, gula tiada. Ini bukan tentang menghafal, tapi merasakan."
+
+Budi menarik napas dalam. Ia memejamkan mata, mencoba merasakan aliran energi dari sepatu roda itu, membayangkan kopi tubruk yang pekat dan pahit. Lalu, ia membuka mata dan, dengan gerakan yang terasa alami dan tidak dipaksakan, tangannya membentuk isyarat itu. Sempurna.
+
+Ibu Roda, yang sedang mengamati seekor kupu-kupu dengan intensitas seorang ahli bedah saraf, membuka matanya lebar-lebar. Beliau tidak berkata apa-apa, hanya memberi isyarat singkat: anggukan kepala yang hampir tak terlihat, diikuti tepukan lembut di udara. Roda Gigi melompat ke pangkuan Budi dan mulai mendengkur puas. Budi Pekerti telah lulus ujian pertamanya. Jalan menuju Sinkronisasi Roda Agung (dan mungkin, supremasi durian) kini terbuka.
+
+## Sinkronisasi Agung dan Isyarat Durian yang Keliru
+
+Hari Lomba Sinkronisasi Roda Agung tiba dengan kemeriahan yang hanya bisa disaingi oleh festival diskon baut roda tahunan. Arena utama di alun-alun kota dipenuhi penonton berspatu roda, semua berkomunikasi dalam bisikan gestur dan kibasan tangan. Udara dipenuhi aroma pelumas roda berkualitas tinggi dan, samar-samar, antisipasi aroma durian Musang King.
+
+Budi, meskipun tidak secara resmi berkompetisi, diundang oleh Ibu Roda untuk duduk di barisan kehormatan (sebuah platform sedikit lebih tinggi yang membutuhkan manuver naik yang cukup rumit). Ia mengenakan Sepatu Roda Filosofisnya, yang terasa hangat dan berdengung pelan, seolah ikut bersemangat. Di sebelahnya, Ibu Roda duduk tegak lurus, matanya menyapu arena dengan ketajaman elang. Roda Gigi tidur pulas di pangkuan Ibu Roda, sesekali ekornya bergerak memberi isyarat mimpi tentang ikan sarden raksasa.
+
+Tim-tim mulai tampil. Ada Tim "Pusaran Harmoni" dari Kecamatan Barat Daya yang menampilkan formasi spiral kompleks sambil memberi isyarat puisi tentang keindahan got yang bersih. Ada Tim "Kilat Roda Malam" dari Utara yang gerakannya cepat dan agresif, isyarat mereka menceritakan legenda urban tentang hantu pengendara sepatu roda tanpa kepala. Semuanya indah, presisi, dan penuh makna tersembunyi.
+
+Di tengah penampilan Tim "Anggrek Meluncur" dari Pusat Kota, yang terkenal dengan isyarat halus nan ambigu, Budi melihat sesuatu yang menarik perhatiannya. Salah satu penari di barisan belakang tampak memberi isyarat yang sangat mirip dengan catatan di perkamen Eyang Roda Muter: sebuah kombinasi putaran pergelangan tangan, sentuhan di lutut kiri, dan lirikan cepat ke arah tribun juri. Menurut catatan Eyang, itu adalah bagian dari "Isyarat Tersembunyi Pengendali Aroma Durian"—kode rahasia untuk memesan varietas durian tertentu dari pemasok ilegal di gang belakang.
+
+Budi menyipitkan mata. Apakah ini bagian dari koreografi resmi, atau pesan tersembunyi? Sepatu Roda Filosofisnya mulai bergetar lebih kencang. Bisikan Eyang kembali terdengar, "Perhatikan polanya, Budi. Roda kebenaran berputar lambat, tapi pasti."
+
+Saat itulah, salah satu juri, seorang pria tambun dengan kumis melintang yang dikenal sebagai Pak Lurah Roda Licin, membalas dengan isyarat yang lebih halus lagi: menggaruk pelipis kanan dengan jari kelingking sambil sedikit menggeser posisi duduknya ke kiri. Budi, dengan pengetahuan barunya yang terbatas namun dibantu getaran sepatunya, mencoba menerjemahkan. "Pesanan diterima. Kirim ke alamat biasa. Hindari patroli roda malam."
+
+Sebuah konspirasi durian sedang berlangsung di depan matanya! Budi merasa perlu melakukan sesuatu. Tapi apa? Ia melirik Ibu Roda, tapi sang maestro tampak tenggelam dalam apresiasi estetikanya, tangannya sesekali bergerak memberi komentar halus tentang teknik pengereman tim yang sedang tampil.
+
+Tiba-tiba, seorang bocah penjual kacang rebus berspatu roda kehilangan keseimbangan dan menabrak barisan penonton di dekat Budi. Terjadi sedikit kekacauan. Dalam upaya menghindar agar tidak tertimpa tumpukan kacang, Budi secara refleks mengulurkan tangannya. Sialnya, gerakan paniknya itu membentuk isyarat lain dari catatan Eyang Roda Muter. Isyarat yang jauh lebih berbahaya: kombinasi tepukan paha, putaran 360 derajat di tempat (yang secara ajaib berhasil dilakukannya berkat Sepatu Roda Filosofis), dan acungan dua jari membentuk huruf 'V'.
+
+Menurut perkamen Eyang, isyarat itu berarti: "Batalkan semua pesanan durian sebelumnya! Gandakan pesanan varietas 'Runtuh Mertua'! Kirim ke alamat balai kota, tagihannya atas nama Pak Lurah!"
+
+Hening sejenak. Pak Lurah Roda Licin, yang sedang asyik memberi isyarat "poin artistik 8.5", tiba-tiba membeku. Wajahnya pucat pasi. Ia menoleh ke arah Budi dengan tatapan tak percaya campur horor. Penari dari Tim Anggrek Meluncur yang tadi memberi isyarat rahasia juga tampak kaget, hampir kehilangan keseimbangan rodanya.
+
+Ibu Roda membuka matanya perlahan. Beliau menatap Budi, lalu ke Pak Lurah, lalu kembali ke Budi. Sebuah senyum tipis, setipis kulit ari, tersungging di bibirnya. Beliau kemudian memberi isyarat yang sangat sederhana namun penuh makna: mengangkat bahu sedikit sambil memutar telapak tangan ke atas. Isyarat universal Kota Roda Riang untuk "Yah, mau bagaimana lagi? Roda sudah berputar."
+
+## Akibat Roda, Durian, dan Kucing yang Bijak
+
+Keesokan harinya, Kota Roda Riang gempar. Bukan karena hasil Lomba Sinkronisasi (yang secara mengejutkan dimenangkan oleh tim debutan dari panti jompo dengan tema "Keindahan Rematik dalam Gerakan Lambat"), melainkan karena munculnya dua truk penuh durian varietas "Runtuh Mertua" di depan balai kota, lengkap dengan tagihan astronomis atas nama Pak Lurah Roda Licin.
+
+Pak Lurah tentu saja menyangkal keras, menggunakan serangkaian isyarat panik yang diterjemahkan sebagai "Itu fitnah! Saya alergi durian! Saya lebih suka nangka!". Namun, bukti rekaman kamera pengawas (yang dioperasikan oleh petugas berspatu roda) menunjukkan isyarat ambigu Pak Lurah saat lomba, yang oleh dewan etik isyarat kota ditafsirkan sebagai "persetujuan implisit terhadap transaksi buah berduri skala besar." Karir politik Pak Lurah tamat sudah, digantikan oleh wakilnya yang lebih dikenal karena kemahirannya memberi isyarat "mari kita bekerja sama demi kemajuan (dan diskon suku cadang roda)."
+
+Budi Pekerti, sang penyebab kekacauan tanpa sengaja, menjadi semacam pahlawan lokal yang canggung. Orang-orang tidak sepenuhnya mengerti apa yang terjadi, tapi mereka tahu Budi ada hubungannya dengan jatuhnya rezim durian Pak Lurah. Beberapa warga bahkan mencoba meniru isyarat "pesan durian ganda" ala Budi, yang seringkali berakhir dengan mereka secara tak sengaja memesan pupuk kandang atau berlangganan majalah perbengkelan roda.
+
+Ibu Roda memanggil Budi ke taman kota. Kali ini, beliau tidak menyuruhnya memesan kopi. Beliau hanya meluncur mengelilingi Budi tiga kali, lalu berhenti dan memberi isyarat yang kompleks: menunjuk ke Sepatu Roda Filosofis, lalu ke langit, lalu ke tanah, diakhiri dengan tepukan lembut di bahu Budi. Roda Gigi, seperti biasa, menerjemahkan dengan caranya sendiri: menggosokkan kepalanya ke sepatu Budi, mendongak ke langit sambil mengeong pelan, lalu menggaruk tanah dengan cakarnya, dan akhirnya melompat ke bahu Budi. Terjemahannya: "Sepatumu memiliki takdirnya sendiri. Kau mungkin tidak akan pernah menjadi master isyarat, tapi kau membawa perubahan dengan caramu sendiri. Teruslah berputar, walau kadang oleng."
+
+Budi tidak menjadi master isyarat tangan. Ia masih sering salah pesan di warung Mbah Giro (suatu kali ia ingin pesan teh botol tapi malah memberi isyarat "Saya siap memimpin ekspedisi pencarian kota Atlantis dengan sepeda roda satu"). Namun, ia belajar menerima kekurangannya dan bahkan menemukan kegunaan unik Sepatu Roda Filosofisnya: getarannya ternyata akurat untuk memprediksi kapan tukang bakso favoritnya akan lewat.
+
+Kota Roda Riang terus berputar. Isyarat tangan tetap menjadi bahasa utama, meskipun kini ada sedikit lebih banyak tawa ketika seseorang salah memberi isyarat. Dan konon, pasokan durian untuk pejabat kota kini diatur oleh komite khusus yang anggotanya dipilih berdasarkan kemampuan mereka menyeimbangkan neraca anggaran sambil melakukan putaran *pirouette*. Roda Gigi si kucing? Ia mendapat pasokan ikan segar seumur hidup dari balai kota yang baru, sebagai penghargaan atas perannya yang (secara tak langsung) membongkar skandal durian. Kadang, ia terlihat memberi isyarat kepada Budi dari seberang jalan, kibasan ekornya seolah berkata, "Sudah kubilang, kan? Ini semua soal keseimbangan... dan sedikit keberuntungan roda."
+
+---
+**Illustration:** "A chaotic scene in an Indonesian town square where everyone is on roller skates. In the foreground, a clumsy man (Budi Pekerti) wearing old-fashioned, slightly glowing roller skates accidentally makes a complex hand signal (V-sign combined with a spin). In the background, a large, mustachioed official (Pak Lurah) on roller skates looks horrified, dropping his ice cream cone. A wise-looking old woman (Ibu Roda) on skates nearby gives a subtle shrug signal. A tabby cat (Roda Gigi) wearing a small bell collar sits calmly amidst the chaos, seemingly judging everyone. Two trucks overloaded with durian fruit are visible arriving in the background near a city hall building."

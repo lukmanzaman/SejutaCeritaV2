@@ -1,0 +1,86 @@
+# Aria Kertas Kosong
+
+Ignatius Guludan memandang dunia melalui kacamata setebal dasar botol soda yang sudah tidak diproduksi lagi sejak skandal pemanis buatan yang melibatkan hamster laboratorium yang tiba-tiba fasih berbahasa Swedia. Dunianya adalah Perpustakaan Umum Kota Kecil Entah-Dimana, sebuah bangunan bergaya neo-gotik yang dibangun oleh seorang arsitek yang jelas-jelas lebih tertarik pada gargoyle daripada aksesibilitas kursi roda. Bagi Ignatius, perpustakaan bukanlah sekadar tempat penyimpanan buku; itu adalah benteng pertahanan terakhir melawan musuh bebuyutannya: Kebisingan.
+
+Kebisingan, dalam segala bentuknya yang hina – mulai dari batuk kering pengunjung yang menderita alergi debu buku langka hingga dering ponsel dengan nada polifonik lagu pop tahun 90-an yang seharusnya sudah punah bersama dinosaurus – adalah kutukan bagi eksistensinya. Ignatius mendambakan kesunyian absolut, jenis kesunyian yang begitu pekat hingga kau bisa mendengar sel-sel kulitmu sendiri mengeluh tentang kurangnya pelembap. Rutinitas hariannya adalah simfoni sunyi yang dikoreografikan dengan presisi seorang ahli bedah saraf yang mencoba mengeluarkan kenangan memalukan dari otak pasiennya. Pukul 08:00, membuka pintu perpustakaan dengan engsel yang sudah dilumasi minyak ular (secara harfiah, menurut rumor lokal). Pukul 08:05, menyeduh teh kamomil dengan kantong teh yang sama selama seminggu ("Ekstraksi maksimal," gumamnya). Pukul 08:15 hingga 16:59, menjaga kuil kesunyiannya dengan tatapan setajam elang yang mencurigai seekor tikus mencoba menyelundupkan keju ke bagian fiksi ilmiah. Pukul 17:00 tepat, mengunci pintu dengan bunyi klik yang memuaskan, seolah-olah mengunci monster kebisingan di luar.
+
+Namun, ada satu anomali dalam benteng kesunyian Ignatius, sebuah rahasia kecil yang disimpannya di laci meja paling bawah, terkunci dengan gembok yang membutuhkan kombinasi tiga digit berdasarkan tanggal lahir penyair lirik paling membosankan yang pernah dikenalnya. Di dalamnya, terbungkus kain beludru ungu pudar, terdapat sebuah buku tulis tua bersampul kulit pecah-pecah. Buku ini adalah warisan dari Kakek Buyut Albinus Guludan, seorang pria yang dikenal di keluarganya sebagai "Si Eksentrik dengan Seruling Tembaga" atau, lebih sering, "Paman yang Membuat Ayam Tetangga Bertelur Kubus".
+
+Buku tulis itu tidak berisi catatan harian atau resep kue keluarga. Isinya adalah halaman demi halaman notasi musik yang tampak seperti digambar oleh seekor laba-laba mabuk tinta: balok not yang meliuk-liuk tak keruan, tanda kunci yang menyerupai simbol alkimia yang gagal, dan instruksi tempo seperti "Allegro con Furia Topografica" (Cepat dengan Kemarahan Topografis) atau "Lento ma Sospettoso" (Lambat tapi Mencurigakan). Menurut legenda keluarga yang dibisikkan saat Ignatius masih kecil, Kakek Buyut Albinus percaya bahwa musik ini, jika dimainkan dengan benar pada instrumen yang tepat (yang spesifikasinya hilang ditelan waktu, kemungkinan besar karena dimakan rayap yang kritis terhadap seni), dapat memanipulasi struktur molekuler benda-benda tertentu. Fokus utamanya, anehnya, adalah kertas. Dia terobsesi dengan gagasan "Simfoni Selulosa" atau "Opera Origami", sebuah komposisi yang bisa membuat lembaran kertas bernyanyi atau melipat diri menjadi bentuk-bentuk yang rumit. Tentu saja, dia dianggap gila, dan karir musiknya berakhir ketika satu-satunya penampilannya di balai kota menyebabkan seluruh arsip pajak daerah secara spontan melipat diri menjadi ribuan angsa kertas kecil, memicu kepanikan birokrasi yang belum pernah terjadi sebelumnya. Buku tulis itu adalah satu-satunya peninggalannya yang tersisa, sebuah artefak kegagalan yang absurd. Ignatius menyimpannya bukan karena sentimen, tetapi karena buku itu sunyi. Sampai sekarang.
+
+## Invasi Desibel yang Tak Diundang
+
+Hari kiamat akustik bagi Ignatius datang dalam bentuk spanduk berwarna norak yang dipasang semalam di tiang lampu tepat di depan pintu perpustakaan. Dengan huruf-huruf kapital yang menyakitkan mata, spanduk itu mengumumkan: "GEBYAR SUARA EMAS KOTA KECIL ENTAH-DIMANA! Tunjukkan Bakat Vokalmu & Menangkan Voucher Belanja Satu Juta Rupiah (Syarat & Ketentuan Berlaku, Termasuk Kemampuan Menahan Malu)!"
+
+Sebuah kontes menyanyi. Di depan perpustakaannya. Ignatius merasakan pembuluh darah di pelipisnya berdenyut seirama drum solo yang dimainkan oleh seekor gorila hiperaktif. Ini bukan sekadar kebisingan; ini adalah deklarasi perang terhadap kesunyian itu sendiri.
+
+Pagi kontes tiba seperti migrain yang diiringi paduan suara katak serak. Panggung reyot didirikan di trotoar, lengkap dengan sistem suara yang tampak seperti dirakit dari suku cadang radio bekas dan amplifier gitar yang pernah terbakar. Para peserta mulai berdatangan, sekumpulan individu yang tampaknya salah mengartikan "bakat vokal" dengan "kemampuan menghasilkan suara keras secara acak". Ada seorang pria paruh baya dengan kumis melintang yang menyanyikan lagu rock klasik dengan nada sumbang yang menyakitkan. Ada seorang remaja putri yang membawakan balada cinta dengan ekspresi wajah seolah-olah sedang mencoba menelan landak. Ada trio ibu-ibu PKK yang mencoba menyanyikan lagu daerah secara akapela tiga suara, namun masing-masing terdengar seperti berada di kunci dan tempo yang berbeda, menciptakan disonansi harmonik yang bisa membuat komposer musik atonal paling berani pun meringis.
+
+Ignatius meringkuk di balik mejanya, mencoba meredam serangan sonik dengan menyumpal telinganya menggunakan gumpalan kapas yang biasanya digunakan untuk membersihkan tumpahan tinta. Namun, itu sia-sia. Getaran bass dari pengeras suara murahan itu merambat melalui lantai marmer perpustakaan, menggoyangkan rak-rak buku dan membuat kacamata Ignatius bergetar di hidungnya.
+
+Lalu, tibalah giliran Melodia Senandika.
+
+Namanya saja sudah merupakan pertanda buruk. Melodia adalah wanita bertubuh subur dengan gaun bermotif bunga matahari yang menyilaukan dan senyum selebar pintu garasi. Kepercayaan dirinya memancar begitu kuat hingga hampir terlihat sebagai medan gaya yang kasat mata. Dia melangkah ke panggung, merebut mikrofon dari MC yang tampak ketakutan, dan tanpa basa-basi, mulai bernyanyi.
+
+Itu bukan nyanyian. Itu adalah serangan sonik terstruktur. Suara Melodia memiliki volume sebuah sirene serangan udara dan kejernihan sebuah gergaji mesin yang memotong logam. Kaca-kaca jendela perpustakaan bergetar hebat. Burung-burung pipit yang sedang bertengger di pohon depan perpustakaan jatuh pingsan dari dahan mereka. Ignatius merasakan isi perutnya bergejolak.
+
+Namun, bukan hanya volume yang membuat Ignatius terperanjat. Melodi yang dinyanyikan Melodia... anehnya terasa familiar. Itu bukan lagu pop, bukan lagu daerah, bukan pula lagu rock klasik yang disiksa. Melodi itu meliuk-liuk, naik turun dengan interval yang ganjil, penuh dengan perubahan tempo yang tiba-tiba. Itu... itu terdengar seperti notasi acak-acakan di buku tulis Kakek Buyut Albinus. Kemungkinan itu begitu absurd hingga Ignatius hampir tertawa histeris, kalau saja dia tidak terlalu sibuk merasakan gendang telinganya memohon ampun.
+
+## Detektif Desibel dan Bisikan Serat Kayu
+
+Saat Ignatius sedang mempertimbangkan kemungkinan bahwa kewarasannya akhirnya menyerah pada serangan akustik ini, pintu perpustakaan berderit terbuka. Seorang pria dengan setelan jas hujan berwarna krem (meskipun hari itu cerah berawan), topi fedora yang sedikit miring, dan tatapan mata yang tajam namun sedikit bingung, melangkah masuk. Di tangannya tergenggam sebuah perangkat aneh yang tampak seperti persilangan antara walkie-talkie dan pengering rambut.
+
+"Permisi," kata pria itu dengan suara bariton yang tenang namun penuh selidik. "Saya Detektif Guntur Prakoso, penyelidik swasta. Saya di sini untuk menginvestigasi laporan adanya... anomali akustik."
+
+Ignatius hanya bisa menatapnya kosong. "Anomali akustik?" ulang Ignatius, suaranya serak. "Anda menyebut *itu*," dia menunjuk dengan gemetar ke arah jendela yang masih bergetar karena suara Melodia, "sebagai 'anomali akustik'? Itu adalah genosida pendengaran!"
+
+Detektif Guntur mengangkat perangkat di tangannya. "Meteran Desibel Spektral saya mencatat lonjakan aneh di frekuensi 3.7 kHz, bertepatan dengan resonansi harmonik yang tidak biasa pada material berbasis selulosa di area ini. Sangat menarik." Dia mengeluarkan buku catatan kecil berwarna neon jingga dan mulai menulis dengan pulpen yang mengeluarkan bunyi klik setiap kali ditekan. "Apakah Anda memperhatikan fenomena getaran kertas yang tidak wajar belakangan ini, Tuan...?"
+
+"Guludan. Ignatius Guludan. Pustakawan," jawab Ignatius, masih mencoba memproses kata-kata "resonansi harmonik pada material berbasis selulosa". "Getaran kertas? Seluruh bangunan ini bergetar seperti jeli raksasa! Dan itu semua karena wanita di luar sana yang bernyanyi seolah-olah mencoba berkomunikasi dengan paus sperma di lautan lain!"
+
+"Ah, ya, Nona Senandika," gumam Detektif Guntur, melirik ke luar jendela. "Subjek utama anomali. Menurut data awal saya, output vokalnya melampaui batas aman OSHA untuk paparan kebisingan jangka pendek. Tapi bukan itu intinya. Ada... *pola* dalam fluktuasi desibelnya. Pola yang anehnya berkorelasi dengan kerapatan tumpukan buku di rak bagian barat daya perpustakaan ini." Dia mengetuk-ngetuk meterannya. "Apakah Anda memiliki buku-buku yang sangat tua atau mungkin... bermuatan energi tertentu di bagian itu?"
+
+Ignatius merasa kepalanya berputar. Detektif ini sama anehnya dengan situasi di luar. Namun, pertanyaan tentang buku tua mengingatkannya pada warisan Kakek Buyut Albinus. Mungkinkah ada hubungannya? Pikiran itu terlalu absurd untuk dipertimbangkan.
+
+Sementara Detektif Guntur berkeliling perpustakaan, mengarahkan meterannya ke rak-rak buku dan bergumam tentang "gelombang sonik longitudinal" dan "efek piezoelektrik pada lignin", Ignatius memutuskan untuk melakukan sesuatu yang belum pernah dilakukannya: membuka buku tulis kakek buyutnya di siang hari bolong.
+
+Dia membuka laci terkunci itu, mengeluarkan buku bersampul kulit, dan membukanya di bawah cahaya lampu baca mejanya. Notasi aneh itu menatapnya kembali, mengejek. Di margin halaman pertama, dengan tulisan tangan miring yang nyaris tak terbaca, tertulis: *Proyek Selulosa Sonata No. 1: 'Bisikan Serat Kayu'. Peringatan: Dapat menyebabkan pelipatan spontan pada media kertas dalam radius 10 meter jika nada G# oktaf keenam ditahan lebih dari 3 detik.*
+
+Ignatius membeku. Bisikan Serat Kayu. Dia ingat sesuatu. Beberapa hari yang lalu, Melodia Senandika datang ke perpustakaan, mencari "buku puisi yang inspiratif". Ignatius, yang ingin segera menyingkirkannya, secara acak memberikan buku puisi tua berjudul... *Bisikan Serat Kayu*. Sebuah buku antologi kecil berisi puisi-puisi tentang alam yang sangat membosankan, diterbitkan oleh penerbit independen yang bangkrut pada tahun 1930-an. Mungkinkah? Mungkinkah Melodia mendapatkan inspirasi lagu anehnya dari buku itu? Dan mungkinkah buku itu, entah bagaimana, terhubung dengan karya Kakek Buyut Albinus?
+
+Dia bergegas ke bagian puisi, mencari buku itu. Kosong. Catatan peminjaman menunjukkan buku itu memang dipinjam oleh Melodia Senandika tiga hari yang lalu. Kebetulan? Atau sesuatu yang lebih aneh sedang terjadi?
+
+## Crescendo Kertas dan Origami Spontan
+
+Saat Ignatius kembali ke mejanya, kontes di luar tampaknya mencapai puncaknya. Melodia Senandika sedang menyanyikan bagian akhir lagunya, sebuah rangkaian nada tinggi melengking yang membuat anjing-anjing di seluruh kota melolong serempak. Detektif Guntur berdiri terpaku di tengah ruangan, meterannya berkedip-kedip liar seperti lampu disko.
+
+"Luar biasa!" seru Guntur. "Pembacaan melebihi skala! Ada semacam... medan energi sonik yang terkonsentrasi di sini! Terutama di sekitar..." Matanya tertuju pada buku tulis tua di meja Ignatius.
+
+Saat itulah hal-hal aneh mulai terjadi. Awalnya samar. Buku-buku di rak terdekat mulai bergetar lebih keras, bukan hanya karena getaran dari luar, tetapi seolah-olah dari dalam. Halaman-halaman beberapa kamus tebal mulai membalik sendiri dengan cepat, seperti sedang mencari kata tertentu dengan panik. Sebuah buku panduan merajut di bagian hobi tiba-tiba mengeluarkan suara siulan lembut.
+
+"Apakah Anda mendengar itu?" bisik Ignatius pada Guntur.
+
+"Mendengar apa? Siulan di frekuensi 12 kHz? Tercatat!" jawab Guntur, sibuk menulis di buku catatan neonnya.
+
+Lalu, Melodia mencapai nada terakhirnya. Sebuah nada G# oktaf keenam yang ditahan, panjang, menusuk, dan entah bagaimana, resonan secara aneh.
+
+Seluruh perpustakaan bergetar hebat seolah dilanda gempa bumi mini. Lampu gantung bergoyang liar. Dan kemudian, buku tulis Kakek Buyut Albinus di meja Ignatius terangkat ke udara dengan sendirinya. Buku itu terbuka, halaman-halamannya berkibar sesaat sebelum mulai melipat diri dengan kecepatan dan presisi yang mustahil. Dalam hitungan detik, halaman-halaman notasi musik itu berubah menjadi burung bangau kertas yang mengepakkan sayapnya, perahu layar mini yang bergoyang, dan topi penyihir mungil yang berputar-putar.
+
+Fenomena itu menular. Seolah-olah nada terakhir Melodia adalah perintah yang tak terhindarkan. Formulir peminjaman di meja Ignatius melipat diri menjadi katak-katak kertas yang melompat-lompat. Katalog kartu tua menyemburkan ribuan kupu-kupu kertas berwarna krem. Bahkan gulungan tisu toilet di kamar kecil belakang, menurut laporan panik dari seorang pengunjung yang malang, secara spontan melipat diri menjadi angsa-angsa anggun yang kemudian menyumbat saluran pembuangan.
+
+Udara di dalam perpustakaan dipenuhi oleh kepakan ribuan origami kertas yang beterbangan dalam tarian surealis yang bisu. Ignatius dan Detektif Guntur hanya bisa berdiri terpaku, mulut ternganga, menyaksikan opera kertas yang tak terduga itu. Di luar, nyanyian Melodia berhenti mendadak, digantikan oleh keheningan yang canggung dan kemudian tepuk tangan yang agak ragu-ragu dari penonton yang bingung.
+
+## Coda yang Membingungkan
+
+Begitu musik berhenti, keajaiban kertas itu pun berakhir. Semua origami yang beterbangan jatuh dengan lembut ke lantai seperti salju musim gugur yang terbuat dari selulosa. Perpustakaan kini dipenuhi tumpukan kecil burung, perahu, katak, kupu-kupu, dan angsa kertas. Buku tulis Kakek Buyut Albinus jatuh kembali ke meja dengan bunyi gedebuk lembut. Halaman-halamannya kini kosong melompong. Notasi aneh itu telah lenyap.
+
+Detektif Guntur Prakoso adalah yang pertama pulih. Matanya berbinar dengan semangat seorang ilmuwan gila yang baru saja membuktikan teori paling liarnya. "Fenomena sonokinetik interdimensional yang terinduksi oleh resonansi selulosa! Luar biasa!" gumamnya, berlutut dan mulai mengumpulkan origami-origami itu dengan hati-hati ke dalam tas sampel plastik. "Bukti ini akan merevolusi bidang akustik forensik! Atau setidaknya membuat atasan saya mempertanyakan kewarasan saya lagi. Harus segera membuat laporan!" Tanpa pamit lebih lanjut, dia bergegas keluar dari perpustakaan, meninggalkan Ignatius sendirian di tengah kekacauan kertas yang sunyi.
+
+Di luar, terdengar pengumuman bahwa Melodia Senandika memenangkan kontes menyanyi. Alasannya tidak jelas, kemungkinan besar karena juri terlalu terkejut, tuli sementara, atau hanya ingin acara itu segera berakhir.
+
+Ignatius memandang sekeliling perpustakaannya yang kini menyerupai TK setelah pesta kerajinan tangan yang lepas kendali. Anehnya, dia tidak merasa marah. Obsesinya pada kesunyian absolut terasa sedikit... konyol sekarang. Ada semacam keindahan dalam kekacauan absurd yang baru saja terjadi. Dia mengambil buku tulis kakek buyutnya yang kini kosong. Mungkin Albinus tidak sepenuhnya gila. Atau mungkin ini semua hanyalah kebetulan fisika akustik yang sangat, sangat aneh yang melibatkan buku puisi usang dan seorang wanita dengan pita suara titanium. Siapa yang tahu?
+
+Saat dia mulai membereskan origami-origami itu satu per satu, dia menemukan sesuatu yang aneh di lantai dekat mejanya. Sebuah origami kecil berbentuk not musik seperdelapan, terlipat rapi dari secarik kertas katalog. Dia mengambilnya dan memasukkannya ke saku rompinya. Mungkin, pikirnya, sedikit kebisingan yang terstruktur dan aneh sesekali tidak terlalu buruk. Mungkin kakek buyutnya hanya mencoba mengatakan bahwa bahkan kertas pun ingin bernyanyi sesekali. Dan mungkin, hanya mungkin, kesunyian absolut itu sedikit membosankan.
+
+---
+**Illustration:** "An old, dusty library interior filled with thousands of paper origami cranes, frogs, boats, and swans fluttering in the air like a chaotic snowstorm. In the center, a flabbergasted, middle-aged librarian with thick glasses (Ignatius) and a bewildered private detective in a trench coat holding a strange scientific meter (Guntur) stare upwards in amazement. An old, leather-bound notebook floats open mid-air, its pages now blank. Outside the large library window, a large woman in a sunflower dress (Melodia) can be seen singing powerfully into a microphone on a makeshift stage, oblivious to the paper chaos indoors. The style should be whimsical, slightly surreal, and humorous, reminiscent of quirky book illustrations."

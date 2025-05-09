@@ -1,0 +1,102 @@
+# Melodi Mendengkur Di Kota Penggali Jari Kaki
+
+Kepudang Riang, sebuah nama yang ironisnya dipilih oleh komite penamaan kota yang anggotanya terkenal paling murung se-kabupaten, adalah jenis tempat di mana peristiwa paling menarik dalam setahun biasanya adalah ketika kucing Pak Pos berhasil mencuri roti isi selai kacang milik Bu Lurah saat upacara bendera Tujuhbelasan. Kehidupan berjalan dengan kecepatan siput yang sedang mempertimbangkan untuk pensiun dini. Namun, ketenangan yang membosankan ini, seperti halnya gelembung sabun di tangan balita yang hiperaktif, pecah tanpa peringatan dengan cara yang paling musikal dan, terus terang saja, agak gatal di bagian kaki.
+
+Semua dimulai pada suatu Selasa pagi yang seharusnya biasa saja, kecuali fakta bahwa matahari tampak sedikit lebih kuning dari biasanya, mungkin karena lupa menyetel filternya. Warga Kepudang Riang terbangun, bukan oleh kokok ayam jago Pak RT yang suaranya mirip klakson truk kehabisan aki, melainkan oleh simfoni aneh yang bergema dari hampir setiap kamar tidur di kota: dengkuran. Tapi bukan sembarang dengkuran. Ini adalah dengkuran yang terstruktur, melodius, dan secara spesifik mengikuti irama dasar musik keroncong langgam Jawa. Bayangkan paduan suara parau dari seratus mesin pemotong rumput yang mencoba menyanyikan "Bengawan Solo" dalam tidur mereka.
+
+Kepanikan, seperti saus sambal gratis di warung makan, menyebar dengan cepat. Orang-orang keluar rumah dengan piyama kusut dan rambut acak-acakan, saling menatap dengan mata merah kurang tidur dan telinga berdenging irama keroncong. Fenomena ini segera diberi nama oleh Profesor Agapit Sungsang, satu-satunya penduduk Kepudang Riang dengan gelar akademis (meskipun diraih dari Universitas Korespondensi Antah Berantah jurusan "Studi Komparatif Pola Migrasi Rayap dan Kebiasaan Makan Politisi Lokal"), sebagai "Sindrom Dengkur Berirama Keroncong", atau disingkat SDKBK agar terdengar lebih ilmiah dan menakutkan.
+
+Namun, dengkuran keroncong hanyalah pembuka. Gejala kedua muncul beberapa jam kemudian: dorongan aneh dan tak tertahankan untuk menggali lubang-lubang kecil di tanah menggunakan jari telunjuk kaki kiri. Di pasar, ibu-ibu tiba-tiba berhenti menawar harga kangkung untuk mulai menggaruk-garuk tanah di bawah lapak dengan jari kaki mereka. Di kantor kelurahan, para staf terlihat gelisah, kaki kiri mereka bergerak-gerak di bawah meja seperti ingin melarikan diri dan memulai karir baru sebagai penggali profesional berskala mikro.
+
+Di tengah kekacauan sonik dan pedal ini, hiduplah Bambang Guling. Bambang adalah pria dengan optimisme geologis yang tak tergoyahkan dan pemilik satu-satunya bor tanah raksasa di Kepudang Riang, sebuah mesin berkarat dan berisik bernama "Si Gerutu" yang lebih sering mengeluarkan sumpah serapah mekanis daripada mengebor secara efektif. Sebelum menekuni panggilan jiwanya sebagai "Ahli Geologi Amatir dan Pengebor Paruh Waktu", Bambang pernah mencoba peruntungan sebagai penjual ensiklopedia keliling, sebuah karir yang berakhir tragis ketika ia mencoba menjual satu set lengkap ensiklopedia tentang jamur kepada seorang petani jamur profesional.
+
+Bambang Guling, dengan keyakinan teguh yang hanya bisa disaingi oleh orang yang yakin bumi itu datar dan berbentuk seperti kue lapis, sama sekali tidak percaya pada SDKBK. "Karangan!" gerutunya kepada siapa saja yang mau (atau terpaksa) mendengarkan, sambil mengelap oli dari wajah Si Gerutu. "Ini jelas konspirasi! Mereka tahu aku hampir menemukan lapisan 'Adamantium Kepudangium' yang legendaris itu! Penyakit ini sengaja dibuat untuk menghentikan pengeboranku!" Tentu saja, "Adamantium Kepudangium" ini kemungkinan besar hanyalah lapisan kerikil sungai biasa yang tertimbun di bawah lapisan tanah liat yang sangat membosankan, tetapi bagi Bambang, itu adalah El Dorado versi lokal.
+
+Narator cerita ini, yang kebetulan adalah saya dan memiliki akses terbatas pada informasi yang tidak selalu akurat (karena sumber utama saya adalah obrolan di warung kopi dan selebaran fotokopian yang kualitasnya meragukan), cenderung setuju dengan Bambang soal aspek konspirasi. Meskipun, saya pribadi lebih curiga ini ada hubungannya dengan kualitas air ledeng atau efek samping jangka panjang dari makan kerupuk melempem. Tapi siapa saya untuk menentang seorang ahli geologi amatir dengan bor raksasa?
+
+## Laboratorium Kecap dan Bros Capung Misterius
+
+Pusat penelitian resmi SDKBK, jika bisa disebut begitu, terletak di gudang bekas pabrik kecap "Cap Jempol Kaki" yang sudah bangkrut (kabarnya karena pemiliknya terlalu sering mencicipi produknya sendiri). Di sinilah Profesor Agapit Sungsang mendirikan laboratorium daruratnya, dikelilingi oleh botol-botol reagen berdebu, tumpukan jurnal ilmiah usang (termasuk beberapa edisi majalah memancing), dan aroma samar kecap basi yang menolak untuk hilang.
+
+Profesor Sungsang adalah tipe ilmuwan yang antusiasmenya jauh melampaui metodologinya. Dia menyambut wabah SDKBK dengan semangat seorang anak kecil yang baru diberi mainan baru yang bisa mendengkur dan menggali. "Fenomenal! Absolut fenomenal!" serunya kepada Wartini Klepon, pemilik warung kopi "Kopi Senggol Bacok" yang mampir untuk mengantarkan kopi dan mengumpulkan gosip terbaru. Wartini, seorang wanita dengan sanggul setinggi menara Pisa dan kemampuan mendengar percakapan dari jarak tiga blok, adalah episentrum informasi (dan disinformasi) di Kepudang Riang.
+
+"Jadi, Profesor," tanya Wartini, matanya berkeliling mengamati kekacauan di laboratorium, "Sudah ketemu penyebabnya? Kata Parjo di pasar, ini gara-gara alien kadal dari dimensi ketujuh yang menyamar jadi penjual cilok."
+
+Profesor Sungsang mengabaikan teori alien kadal (untuk saat ini). Dia sedang sibuk mengamati grafik aneh di layar komputernya yang berkedip-kedip. "Saya punya beberapa hipotesis awal, Wartini," katanya sambil menunjuk grafik yang tampak seperti coretan anak TK yang sedang marah. "Pertama, kemungkinan adanya spora jamur intergalaksi yang bereaksi dengan gelombang radio dari stasiun dangdut lokal. Kedua, bisa jadi ini efek samping psikologis massal akibat kenaikan harga cabai rawit. Atau," tambahnya dengan nada berbisik penuh konspirasi, "Ini adalah senjata sonik biologis yang dikembangkan oleh sindikat produsen obat tidur pesaing!"
+
+Wartini manggut-manggut, menyerap setiap kata untuk diolah kembali menjadi versi yang lebih dramatis di warungnya nanti. Matanya kemudian tertuju pada sebuah benda kecil berkilauan yang tersemat di kerah jas lab Profesor Sungsang yang agak kekecilan: sebuah bros berbentuk capung dengan mata dari batu akik imitasi berwarna hijau lumut. Bros itu tampak agak kuno dan tidak pada tempatnya di tengah peralatan lab darurat. "Bros bagus, Prof," komentar Wartini iseng.
+
+"Oh, ini?" Profesor Sungsang menyentuh bros capungnya. "Peninggalan bibi buyut saya. Katanya ini membawa keberuntungan... atau gangguan sinyal radio, saya lupa yang mana." Dia tertawa kecil, menganggapnya lelucon. Tapi entah kenapa, narator (yaitu saya) punya firasat aneh tentang bros capung itu. Mungkin hanya efek kopi Wartini yang terlalu kuat.
+
+Sementara Profesor Sungsang sibuk merumuskan teori-teori yang semakin fantastis (termasuk kemungkinan bahwa dengkuran keroncong adalah bahasa rahasia ikan lele yang mencoba berkomunikasi tentang lubang ozon), Pak Lurah Jatmiko Pedal, seorang pria dengan kumis melintang yang tampak lebih panik daripada kumisnya, mencoba mengendalikan situasi dengan cara yang hanya bisa dilakukan oleh birokrat yang bingung.
+
+## Peraturan Absurd dan Gemuruh di Bawah Tanah
+
+Pak Lurah Jatmiko Pedal, yang diduga banyak orang (terutama Bambang Guling dan para pembaca selebaran fotokopian berkualitas rendah) menggunakan isu SDKBK untuk menutupi skandal dugaan korupsi dana perbaikan trotoar (yang sekarang kondisinya lebih mirip medan perang miniatur), mengeluarkan serangkaian peraturan darurat yang tingkat keabsurdannya hanya bisa disaingi oleh resep masakan di majalah fiksi ilmiah.
+
+Peraturan pertama melarang warga mendengarkan musik keroncong setelah pukul tujuh malam, dengan asumsi ini akan mengurangi "paparan irama" penyebab dengkuran. Hasilnya? Warga yang biasanya tidur lebih awal kini terjaga lebih lama karena bosan, dan ketika akhirnya tertidur, dengkuran keroncong mereka terdengar lebih keras dan sumbang karena kurang latihan.
+
+Peraturan kedua mewajibkan semua warga memakai sepatu bot karet setiap saat, bahkan di dalam rumah, untuk mencegah "kontak jari kaki kiri yang tidak sah dengan permukaan tanah". Ini menyebabkan lonjakan kasus kaki bau dan insiden terpeleset di kamar mandi. Bambang Guling secara terbuka menentang peraturan ini, menyatakan bahwa sepatu bot menghalangi "koneksi spiritualnya dengan perut bumi".
+
+Peraturan ketiga, yang paling membingungkan, adalah larangan "penggunaan sendok dan garpu secara bersamaan saat bulan purnama". Tidak ada yang mengerti hubungannya dengan SDKBK, termasuk Pak Lurah sendiri. Ketika ditanya oleh Wartini di warung kopinya, Pak Lurah hanya bergumam sesuatu tentang "keseimbangan kosmik" dan "anjuran dari konsultan spiritualnya" (yang ternyata adalah keponakannya yang baru lulus kursus meramal online).
+
+Di tengah kekacauan peraturan ini, Bambang Guling melanjutkan misinya. Si Gerutu, bor tanah kesayangannya, meraung dan bergetar siang malam, menggali semakin dalam di petak tanah di belakang rumahnya. Suara bisingnya kini menjadi soundtrack permanen Kepudang Riang, bersaing dengan simfoni dengkur keroncong di malam hari. Protes warga mulai bermunculan. Sekelompok ibu-ibu membawa poster bertuliskan "Hentikan Bor Anda, Kembalikan Tidur Kami!" dan "Keroncong Oke, Getaran Bor No Way!".
+
+Bambang menanggapi protes itu dengan membagikan pamflet buatannya sendiri yang berisi diagram geologi yang tampak rumit (tapi sebenarnya hanya coretan acak) dan klaim tentang cadangan "Kuarsa Kebijaksanaan" dan "Granit Keberuntungan" yang akan segera ia temukan. "Ini untuk kemakmuran kita semua!" teriaknya dari atas Si Gerutu. "Sedikit getaran dan dengkuran adalah harga kecil untuk kejayaan!"
+
+Namun, belakangan ini, Si Gerutu mulai mengeluarkan suara tambahan selain raungan standarnya. Sesekali, terdengar bunyi *ngiiing* bernada tinggi yang aneh, seolah-olah mesin itu sedang mencoba bersiul atau mengeluhkan beban kerjanya. Bambang mengabaikannya, menganggapnya hanya "karakter" mesin tuanya. Tapi suara *ngiiing* itu... terasa familiar bagi narator ini, meskipun saya tidak yakin mengapa. Mungkin suara itu mirip dengan dengung samar yang kadang terdengar di dekat tiang listrik saat hujan gerimis. Atau mungkin saya hanya terlalu banyak minum kopi Wartini.
+
+## Teori Kopi Senggol Bacok dan Korelasi Kecap
+
+Di warung "Kopi Senggol Bacok", teori konspirasi berkembang lebih subur daripada jamur di musim hujan. Wartini Klepon, dengan secangkir kopi hitam pekat di tangannya, memaparkan teori terbarunya kepada para pelanggan yang mendengarkan dengan campuran antara ketertarikan dan ketakutan.
+
+"Jadi begini," Wartini memulai, suaranya sedikit berbisik meskipun warung hampir kosong, "Saya dengar dari sepupu ipar teman kerja adik saya, yang katanya kenal orang dalam di kantor kecamatan sebelah... SDKBK ini sebenarnya bukan penyakit. Ini adalah efek samping dari proyek rahasia pemerintah untuk berkomunikasi dengan lumba-lumba menggunakan frekuensi keroncong bawah tanah!"
+
+Seorang pelanggan, Pak Sobirin, seorang pensiunan guru SD yang kini menghabiskan hari-harinya memecahkan teka-teki silang dan meragukan kewarasan tetangganya, mengerutkan kening. "Tapi, Wartini," katanya perlahan, "Kepudang Riang kan jauh dari laut? Di mana lumba-lumbanya?"
+
+Wartini mendengus. "Itu bagian dari konspirasinya, Pak! Lumba-lumbanya ada di bunker rahasia di bawah kantor kelurahan! Mereka dilatih untuk mendeteksi... uh... koruptor trotoar!"
+
+Sementara itu, Profesor Sungsang di laboratorium kecapnya mengalami "terobosan". Setelah berhari-hari menganalisis sampel tanah dari lubang galian jari kaki warga dan data rekaman dengkuran (yang ia coba transkripsikan menjadi not balok keroncong), ia menemukan korelasi yang mengejutkan.
+
+"Eureka!" serunya pada dirinya sendiri (karena tidak ada orang lain di sana kecuali seekor cicak yang tampak skeptis di dinding). "Pola frekuensi dengkuran tertinggi tercatat pada warga yang tinggal dalam radius 50 meter dari... Warung Kopi Senggol Bacok!"
+
+Tentu saja, korelasi ini kemungkinan besar disebabkan karena warga yang tinggal dekat warung lebih sering mampir minum kopi dan saling menularkan kepanikan (atau mungkin kualitas kopi Wartini memang berpengaruh pada pola tidur), tapi Profesor Sungsang, dengan bantuan ketidaksadaran dari bros capung antiknya yang kadang berdengung pelan ketika ia mendekati peralatan elektroniknya, sampai pada kesimpulan yang berbeda.
+
+"Jelas sekali!" gumamnya sambil mencatat di buku hariannya yang bersampul kulit imitasi ular. "Wartini Klepon adalah *carrier zero*! Atau mungkin... kopinya! Ya, kopinya! Mungkin biji kopinya terkontaminasi spora jamur keroncong intergalaksi saat proses penjemuran!" Ia segera merencanakan misi rahasia untuk mengambil sampel bubuk kopi dari warung Wartini pada tengah malam, sebuah rencana yang pasti akan berakhir dengan kekacauan komedi jika benar-benar dilaksanakan.
+
+Tanpa disadari Profesor Sungsang, bros capung di kerahnya memang sesekali menangkap suara *ngiiing* bernada tinggi dari bor Si Gerutu yang getarannya merambat melalui tanah. Bros itu, yang ternyata memiliki komponen radio mini warisan bibi buyutnya yang eksentrik (seorang penggemar radio amatir dan teori konspirasi capung), secara tidak sengaja menguatkan dan memancarkan ulang frekuensi aneh itu dalam skala kecil di dalam laboratorium. Frekuensi inilah yang tertangkap oleh peralatan sensitif Profesor Sungsang dan salah diartikannya sebagai pola dengkuran yang signifikan secara statistik. Bros itu adalah biang keladi tersembunyi di balik "penemuan" ilmiahnya.
+
+## Klimaks Bergetar dan Kesunyian yang Memekakkan
+
+Situasi di Kepudang Riang mencapai titik didih. Warga semakin frustrasi dengan dengkuran, galian jari kaki, peraturan aneh, dan suara bor Bambang yang tak henti-hentinya. Pak Lurah Jatmiko Pedal, didesak oleh warganya dan mungkin sedikit khawatir skandal trotoarnya akan terungkap jika perhatian publik beralih, akhirnya mengeluarkan ultimatum kepada Bambang Guling: hentikan pengeboran dalam 24 jam, atau Si Gerutu akan disita dan dijadikan monumen "Perjuangan Melawan Gangguan Suara".
+
+Bambang Guling, merasa misinya hampir tercapai (berdasarkan getaran tanah yang menurutnya "terasa lebih berharga"), memutuskan untuk melakukan satu pengeboran terakhir yang paling dalam dan paling berisiko. "Malam ini," katanya pada Si Gerutu seolah mesin itu bisa mengerti, "Kita akan buktikan mereka semua salah!"
+
+Malam itu, di bawah cahaya bulan purnama yang anehnya membuat larangan sendok-garpu Pak Lurah terasa sedikit lebih relevan (meskipun tetap tidak masuk akal), Bambang menyalakan Si Gerutu. Mesin itu meraung lebih keras dari biasanya, tanah bergetar hebat hingga cangkir-cangkir di warung Wartini berdenting mengikuti irama yang bukan keroncong. Suara *ngiiing* bernada tinggi kini terdengar jelas, melengking menembus raungan mesin.
+
+Di laboratorium kecapnya, Profesor Sungsang sedang bersiap mempresentasikan "penemuan" besarnya tentang korelasi kopi Wartini kepada Pak Lurah (yang datang dengan enggan, lebih tertarik membahas kemungkinan menaikkan pajak PBB). Tiba-tiba, peralatannya menggila. Grafik di layar komputernya melonjak liar, dan bros capung di kerahnya mulai bergetar hebat dan mengeluarkan percikan api kecil.
+
+"Luar biasa! Reaksi sonik mencapai puncaknya!" seru Profesor, salah mengira gangguan teknis sebagai konfirmasi teorinya.
+
+Tepat pada saat itu, di halaman belakang rumah Bambang, Si Gerutu mengeluarkan suara terakhir yang mirip orang tersedak knalpot, diikuti ledakan kecil yang tidak spektakuler namun cukup untuk membuat mesin itu terbatuk-batuk dan akhirnya mati total. Asap hitam mengepul dari mesin yang kini diam membisu.
+
+Dan kemudian... terjadi keheningan.
+
+Bukan keheningan total, tentu saja. Masih ada suara jangkrik, desah angin, dan dengung samar dari kulkas Bu RT. Tapi satu suara yang paling dominan selama berminggu-minggu terakhir lenyap: dengkuran keroncong massal. Di seluruh Kepudang Riang, orang-orang yang tertidur tiba-tiba berhenti mendengkur dengan irama itu. Mereka mungkin masih mendengkur biasa, atau mengigau tentang harga cabai, tapi melodi keroncong itu hilang.
+
+Secara bersamaan, dorongan untuk menggali dengan jari kaki kiri juga lenyap. Orang-orang yang tadinya gelisah merasakan kelegaan aneh di kaki mereka, seolah-olah baru saja melepaskan sepatu yang terlalu sempit.
+
+## Kesimpulan yang Dipaksakan dan Makalah yang Ditolak
+
+Keesokan paginya, Kepudang Riang terbangun dalam kebingungan dan kelegaan yang canggung. SDKBK telah menghilang secepat ia datang. Pak Lurah Jatmiko Pedal, dengan kecepatan seorang politisi yang mencium peluang, segera mengklaim kemenangan. "Program pencegahan kita berhasil!" umumnya dalam pidato dadakan di depan kantor kelurahan. "Kombinasi larangan keroncong, sepatu bot karet, dan pengaturan penggunaan sendok garpu saat purnama telah menyeimbangkan kembali energi kosmik kota kita!" Tidak ada yang berani membantah, terlalu lega untuk peduli pada logikanya. Skandal trotoar terlupakan seketika.
+
+Di laboratorium kecap, Profesor Sungsang sedang meratapi bros capungnya yang hangus sebagian. Saat memeriksanya, ia menemukan komponen radio mini di dalamnya. Dengan kening berkerut, ia mulai menyatukan kepingan-kepingan puzzle: suara *ngiiing* aneh, getaran hebat dari arah rumah Bambang, matinya Si Gerutu, dan hilangnya SDKBK secara tiba-tiba. Sebuah kesadaran yang agak memalukan mulai merayapinya. Mungkin bukan jamur intergalaksi atau konspirasi obat tidur. Mungkin... hanya bor tua yang rewel?
+
+Bambang Guling duduk termenung di samping Si Gerutu yang kini bisu. Tidak ada Adamantium Kepudangium, hanya tagihan perbaikan yang mahal dan kesadaran samar bahwa ia mungkin secara tidak sengaja telah menyebabkan wabah dengkur massal. Namun, ia tidak pernah mengakuinya. Baginya, Si Gerutu gugur sebagai pahlawan dalam pencarian kejayaan geologis.
+
+Profesor Sungsang, meskipun curiga pada kebenaran yang lebih sederhana (dan lebih membosankan), tetap menulis makalah ilmiah berjudul "Analisis Resonansi Frekuensi Rendah dari Aktivitas Pengeboran Tanah Liat Terhadap Pola Tidur Nokturnal dan Impuls Pedal Digitus Minor: Studi Kasus Sindrom Dengkur Berirama Keroncong di Kepudang Riang". Makalah itu, tentu saja, ditolak oleh semua jurnal ilmiah yang ia kirimi, bahkan oleh buletin klub memancing lokal.
+
+Wartini Klepon memiliki cerita baru yang fantastis untuk dibagikan di warungnya: bagaimana kekuatan kopi spesialnya dan doa kolektif warga (dipimpin oleh konsultan spiritual Pak Lurah) berhasil mengusir alien kadal penyebab SDKBK. Kehidupan di Kepudang Riang kembali normal, atau setidaknya, kembali ke tingkat keanehan standarnya. Dan narator (saya lagi), setelah semua ini, memutuskan untuk mengurangi konsumsi kopi Wartini dan mungkin mulai membaca selebaran fotokopian dengan sedikit lebih kritis. Atau mungkin tidak. Lagipula, di mana serunya hidup tanpa sedikit misteri sonik dan jari kaki yang gelisah?
+
+---
+**Illustration:** "An absurdly chaotic scene in a small town square at night. Dozens of Indonesian villagers in pajamas are half-asleep, some leaning against walls, others sitting on the ground, all involuntarily snoring loudly with musical notes depicting 'Keroncong' rhythm floating above their heads. In the foreground, a man in slightly-too-small scientist lab coat (Professor Sungsang) is frantically pointing a strange antenna made of spoons and forks towards a ridiculously large, rusty, steaming drilling machine (Si Gerutu) operated by another man with a determined, slightly crazy look (Bambang Guling). A small, antique dragonfly brooch on the scientist's collar emits tiny sparks. The town mayor (Pak Lurah) stands nearby looking panicked, holding a ridiculous proclamation banning the simultaneous use of spoons and forks during a full moon. A woman with a giant hair bun (Wartini) watches from her coffee stall ('Kopi Senggol Bacok') window with amusement. The style should be whimsical, colorful, and reminiscent of quirky cartoon illustrations, emphasizing the absurdity and the musical snoring."

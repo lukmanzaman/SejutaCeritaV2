@@ -1,0 +1,82 @@
+# Saga Pukulan Sepiring Nasi
+
+## Aroma Persaingan di Gulat Gabah Arena
+
+Gulat Gabah Arena bukanlah sekadar tempat adu jotos biasa. Tempat ini adalah monumen agung bagi simbiosis paling aneh dalam sejarah peradaban modern: persatuan sakral antara olahraga tinju dan perberasan nasional. Udara di dalamnya merupakan koktail membingungkan antara bau minyak gosok, keringat petarung, dan aroma wangi pandan yang menguar samar dari sudut-sudut tertentu—diduga berasal dari karung-karung beras kualitas premium yang digunakan sebagai bantalan samsak, atau mungkin dari kantin yang menyajikan Nasi Goreng Spesial KO. Tali ring tinju, jika diperhatikan lebih dekat, bukanlah tali biasa, melainkan anyaman rumit dari jerami padi pilihan yang dipernis hingga berkilauan di bawah sorotan lampu neon yang cahayanya agak kehijauan, seolah mensimulasikan warna sawah di pagi hari.
+
+Malam ini, atmosfer di Gulat Gabah Arena terasa lebih padat dari biasanya, lebih kental dari bubur sumsum yang dimasak terlalu lama. Pertandingan puncak akan segera digelar: perebutan Trofi Butir Emas yang legendaris, sebuah piala berbentuk sebutir padi raksasa yang konon (meski belum pernah diverifikasi secara independen oleh lembaga penilai perberasan manapun) diisi penuh dengan varietas beras paling langka dan paling mahal di galaksi—atau setidaknya di kecamatan tersebut.
+
+Di sudut biru, duduk dengan tenang di atas bangku berbentuk miniatur *rice cooker*, adalah sang juara bertahan: Jagoan Beras Ketan. Sosoknya besar dan mengesankan, otot-ototnya tampak padat namun lentur, seperti ketan yang dikukus dengan sempurna. Filosofinya sederhana: kekuatan sejati berasal dari konsistensi lengket beras ketan. Ia percaya bahwa dengan menyatu secara spiritual (dan nutrisional) dengan sifat ketan, ia bisa menempel pada kemenangan dan membuat lawannya tak berkutik. Ritual pra-pertandingannya melibatkan meditasi mendalam sambil menatap sebakul ketan kukus yang masih mengepul, sesekali mencoleknya dan merenungkan makna keliatan.
+
+Komentator legendaris, Komentator Karung Goni, sudah siap di posnya, mikrofonnya terbungkus kain goni asli untuk alasan yang hanya diketahui olehnya dan mungkin oleh bagian personalia stasiun TV. "Selamat malam, para penggila adu pukul dan penggemar karbohidrat!" suaranya menggelegar, sedikit teredam oleh goni. "Malam ini, saudara-saudara, kita akan menyaksikan pertarungan epik! Akankah Jagoan Beras Ketan mempertahankan gelarnya dengan kelengketan khasnya, ataukah ia akan *pera* di tangan penantangnya? Ngomong-ngomong soal pera, istri saya kemarin masak nasi agak keras, katanya berasnya baru..." Untungnya, produser segera memotong iklan sabun cuci piring beraroma gabah sebelum Komentator Karung Goni sempat membahas menu makan malamnya lebih lanjut.
+
+Di tengah hiruk pikuk persiapan, sebuah percakapan singkat terjadi di lorong belakang panggung, dekat tumpukan karung beras cadangan. Dua petugas kebersihan berbisik-bisik. "Kau dengar soal Beras Pandan Wangi Supernova itu?" tanya yang satu, sambil menyapu sesuatu yang tampak seperti debu beras berkilauan samar. "Ah, itu cuma mitos, kan? Beras yang katanya bisa bikin orang kuat kayak kerbau tapi otaknya jadi kayak bubur?" jawab yang lain. "Katanya sih begitu. Ada yang bilang harganya selangit di pasar gelap. Warnanya agak... aneh, katanya. Hijau neon." Mereka terkekeh dan melanjutkan pekerjaan, tanpa menyadari sebutir beras berwarna hijau ganjil terguling pelan dan berhenti tepat di dekat pintu ruang ganti penantang.
+
+## Penantang Pulen dan Ilmuwan Eksentrik
+
+Penantang di sudut merah adalah antitesis dari Jagoan Beras Ketan. Namanya Pukulan Pulen Perkasa. Gayanya lebih modern, lebih licin, seperti nasi putih pulen yang baru matang. Ia adalah wajah dari berbagai merek beras komersial, sponsor utamanya adalah "Beras Instan Siap Tinju: Cukup Seduh Dengan Air Panas, Langsung Tonjok!". Pelatihannya melibatkan teknologi canggih: simulator tinju virtual reality yang lawannya adalah karung beras digital, dan diet ketat berbasis suplemen beras yang dirancang khusus oleh ilmuwan nutrisi paling kontroversial di kota itu, Doktor Pera Perantara.
+
+Doktor Pera Perantara adalah sosok kurus dengan kacamata tebal yang selalu tampak sedikit berembun. Ia berbicara dengan cepat, seringkali menggunakan analogi beras yang membingungkan. "Lihat," katanya kepada Pukulan Pulen Perkasa dalam sesi latihan terakhir, sambil menunjuk grafik kompleks tentang indeks glikemik berbagai varietas padi, "Metabolisme karbohidratmu harus mencapai puncak pelepasan energi tepat pada ronde ketujuh, seperti nasi Japonica yang mekar sempurna saat dimasak. Jangan sampai *nglethis* atau terlalu *lembek*!"
+
+Pukulan Pulen Perkasa hanya mengangguk, berusaha keras memahami. Ia lebih fokus pada latihan fisik: meninju karung-karung beras sungguhan (merek sponsor, tentu saja) dengan kecepatan kilat. Ia cepat, lincah, dan pukulannya, menurut Komentator Karung Goni, "terasa ringan namun mengenyangkan di perut lawan." Kontras dengan Jagoan Beras Ketan yang mengandalkan kekuatan lengket dan daya tahan, Pukulan Pulen Perkasa adalah tentang kecepatan, presisi, dan pemasaran.
+
+Di belakang layar gemerlap Pukulan Pulen Perkasa, Doktor Pera Perantara menjalani kehidupan ganda. Selain menjadi ahli gizi olahraga beras, ia adalah pemain kunci di pasar gelap komoditas pertanian eksotis. Ponselnya tak henti berdering dengan pesan-pesan kode. "Suhu tanam Rojo Lele stabil," atau "Pasokan Mentik Wangi mengalami gangguan hama wereng digital." Tidak ada yang tahu bahwa Doktor Pera sebenarnya lebih tertarik pada fluktuasi harga Beras Pandan Wangi Supernova daripada hasil pertandingan tinju itu sendiri. Baginya, Pukulan Pulen Perkasa hanyalah variabel dalam eksperimen pasar yang jauh lebih besar.
+
+## Intrik di Istana Gabah
+
+Jauh dari panasnya arena, di puncak gedung pencakar langit yang terbuat dari beton bertulang dan fasad berpanel komposit sekam padi, Ratu IR64 memimpin kerajaannya. Ratu IR64 bukanlah bangsawan sungguhan, melainkan julukan yang melekat pada Dirgahayu Indah Ratnawati ke-64, CEO dari Korporasi Padi Parahyangan (KPP), perusahaan yang menguasai hampir seluruh rantai pasok beras di negeri itu, dari bibit hingga distribusi ke warung tegal. Meja kerjanya terbuat dari kayu jati solid, namun kursi singgasananya, sebagai simbol kekuasaan, benar-benar dibuat dari beras ketan yang dipadatkan dan dipernis hingga sekeras batu. Duduk di atasnya, menurut rumor, membutuhkan penyesuaian tulang punggung yang signifikan.
+
+Ratu IR64 sedang menerima tamu istimewanya: Doktor Pera Perantara. Di antara mereka tersaji teh melati dan sepiring kecil rengginang berlapis emas tipis (bisa dimakan, tapi tidak direkomendasikan).
+
+"Jadi, Doktor," Ratu IR64 memulai, suaranya datar seperti sawah yang baru diratakan traktor, "Bagaimana 'stabilitas pasokan' untuk acara malam ini? Saya harap tidak ada 'hama' yang mengganggu rencana 'panen' kita."
+
+Doktor Pera menyesuaikan kacamatanya. "Semua terkendali, Ratu. 'Pupuk' sudah disebar sesuai jadwal. 'Irigasi' diatur untuk hasil maksimal. Saya memprediksi 'lonjakan permintaan' yang signifikan untuk varietas tertentu setelah 'pengumuman hasil' nanti malam." Ia melirik sebuah tablet yang menampilkan grafik rumit menyerupai pergerakan harga saham, namun labelnya bertuliskan "Indeks Harga Beras Spekulatif (IHBS)".
+
+"Bagus," Ratu IR64 mengangguk puas. "KPP telah berinvestasi besar dalam 'infrastruktur logistik' di sekitar Gulat Gabah Arena. Pastikan semua berjalan sesuai 'protokol tanam'." Ia tidak peduli siapa yang menang tinju. Yang penting adalah KPP bisa memanfaatkan momentum acara untuk menaikkan harga beras-beras premiumnya dan mengendalikan pasokan beras di kantin-kantin arena, memaksa penonton membeli produk KPP dengan harga melambung. Doktor Pera, dengan jaringannya di pasar gelap dan pengaruhnya pada Pukulan Pulen Perkasa, adalah alatnya untuk menciptakan 'kejutan pasar' yang diperlukan. Keduanya tidak menyadari bahwa mereka sedang memainkan permainan yang berbeda dengan bidak yang sama. Ratu ingin menguasai pasar beras legal, Doktor Pera ingin menguasai pasar gelap Beras Supernova.
+
+Sementara itu, di konferensi pers pra-pertandingan, suasana berubah menjadi debat sengit tentang filosofi perberasan.
+
+"Beras ketan adalah metafora kehidupan!" seru Jagoan Beras Ketan, mengepalkan tinjunya yang sebesar buah kelapa. "Ia lengket, menyatukan, dan butuh kesabaran untuk mengolahnya menjadi kekuatan sejati!"
+
+"Omong kosong!" balas Pukulan Pulen Perkasa, sambil tersenyum ke arah kamera. "Era modern butuh kecepatan dan efisiensi! Seperti Beras Instan Siap Tinju! Cukup tambahkan air panas, dan *boom*! Kekuatan instan! Fleksibilitas Japonica mengalahkan kekakuan Indica!"
+
+Komentator Karung Goni mencoba menengahi. "Saudara-saudara, mari kita tenang. Mungkin kita bisa kompromi? Bagaimana dengan nasi liwet? Ada unsur kebersamaan ketan, tapi juga kepraktisan..." Lagi-lagi, mikrofonnya dimatikan oleh produser.
+
+Di sudut ruangan, seorang petugas kebersihan tanpa sengaja menyenggol sebuah tas perlengkapan milik tim Pukulan Pulen Perkasa. Sebuah kantong kecil berisi butiran hijau berpendar jatuh dan isinya sedikit tumpah di lantai dekat sepatu sang petinju sebelum buru-buru disembunyikan kembali oleh salah satu asisten pelatih yang tampak gugup. Tak ada yang memperhatikan, kecuali mungkin seekor kecoa yang tiba-tiba berlari dengan kecepatan tidak wajar setelah mengendus salah satu butiran hijau itu.
+
+## Ronde Beras Merah dan Kejutan Supernova
+
+Lonceng ronde pertama berbunyi, bunyinya seperti dentingan sendok pada mangkuk bubur kacang hijau. Pertarungan dimulai. Jagoan Beras Ketan bergerak lambat tapi pasti, mencoba mendekat untuk menerapkan strategi 'pelukan ketan'-nya. Pukulan Pulen Perkasa menari-nari mengelilinginya, melepaskan jab-jab cepat yang menurut Komentator Karung Goni, "seperti taburan bawang goreng di atas nasi uduk, renyah tapi kurang nendang!"
+
+Ronde demi ronde berlalu. Penonton terbagi antara mereka yang mengagumi daya tahan Jagoan Beras Ketan ("Lihat! Dia menyerap pukulan seperti beras menyerap air!") dan mereka yang terpesona oleh kecepatan Pukulan Pulen Perkasa ("Gerakannya licin kayak belut di sawah!"). Doktor Pera Perantara terlihat semakin gelisah di pinggir ring, bukan karena jalannya pertarungan, tapi karena layar tabletnya yang menunjukkan fluktuasi liar pada harga Beras Pandan Wangi Supernova. Ratu IR64, dari ruang VIP-nya, tersenyum tipis melihat antrean panjang di stan Nasi Goreng Spesial KO KPP.
+
+Memasuki ronde ketujuh, sesuatu yang aneh mulai terjadi. Pukulan Pulen Perkasa, yang seharusnya mulai menunjukkan tanda-tanda kelelahan menurut perhitungan Doktor Pera, malah terlihat semakin bertenaga. Terlalu bertenaga. Pukulannya mulai mengeluarkan percikan kehijauan samar, dan matanya bersinar dengan cahaya yang tidak wajar.
+
+"LUAR BIASA!" teriak Komentator Karung Goni. "Pukulan Pulen Perkasa seperti kesetrum gardu induk! Atau mungkin dia tadi sarapan pakai baterai AA? Pukulannya sekarang bukan cuma pulen, tapi juga... berkilauan?"
+
+Pukulan Pulen Perkasa mulai bergerak tidak menentu. Terkadang ia melepaskan rentetan pukulan super cepat yang membuat Jagoan Beras Ketan kewalahan, namun sedetik kemudian ia bisa berhenti mendadak, menatap kosong ke arah penonton, seolah lupa sedang berada di mana atau mengapa tangannya dibungkus sarung tinju.
+
+"Efek sampingnya..." gumam Doktor Pera cemas, melihat grafik IHBS yang kini meroket tajam. "Dosisnya tidak stabil! Ini akan merusak prediktabilitas pasar!"
+
+Jagoan Beras Ketan, meskipun babak belur, tetap tenang. Ia teringat filosofi ketannya. Ketika lawan tidak stabil, jadilah perekat yang menstabilkan... dengan cara yang paling literal. Di ronde kesembilan, saat Pukulan Pulen Perkasa sedang dalam fase 'berkilauan' dan menyerbu maju, Jagoan Beras Ketan melakukan manuver tak terduga. Ia sengaja membiarkan dirinya terpojok di sudut ring yang lantainya basah oleh tumpahan minuman soda penonton dan keringatnya sendiri yang luar biasa lengket (berkat diet ketannya).
+
+Saat Pukulan Pulen Perkasa melepaskan pukulan pamungkasnya yang kini berdesis seperti setrika panas, Jagoan Beras Ketan mengelak sedikit, lalu menggunakan tubuhnya yang lengket dan lantai yang basah untuk... menempelkan sarung tinju Pukulan Pulen Perkasa ke kanvas. Bukan KO, tapi lebih seperti... ditempel. Pukulan Pulen Perkasa mencoba menarik tangannya, tapi sia-sia. Ia terjebak, seperti lalat di kertas perangkap lalat, atau lebih tepatnya, seperti petinju di kanvas lengket.
+
+Wasit, setelah kebingungan beberapa saat dan berkonsultasi dengan buku peraturan (yang ternyata tidak memiliki pasal tentang petinju yang menempel di kanvas), akhirnya menghitung Pukulan Pulen Perkasa. Hitungan sampai sepuluh, Pukulan Pulen Perkasa masih berusaha melepaskan tangannya yang menempel erat, sambil sesekali mengeluarkan percikan hijau.
+
+## Trofi Bubur Instan dan Lenyapnya Sang Dalang
+
+Pertandingan berakhir dengan cara paling antiklimaks dan paling lengket dalam sejarah Gulat Gabah Arena. Jagoan Beras Ketan dinyatakan menang TKO (Tempelan Kanvas Obliterasi?). Pukulan Pulen Perkasa kemudian didiskualifikasi setelah tim medis menemukan residu hijau aneh di sarung tinjunya dan sampel darahnya menunjukkan kadar klorofil yang tidak wajar bagi seorang manusia. Berita tentang "Beras Supernova Ilegal" menyebar cepat, membuat harga varietas itu di pasar gelap anjlok seketika setelah meroket gila-gilaan.
+
+Rencana Ratu IR64 untuk mengeruk keuntungan dari penjualan beras di arena juga berantakan. Penonton terlalu sibuk membahas insiden 'petinju nempel' dan teori konspirasi beras hijau sehingga lupa membeli Nasi Goreng Spesial KO. Ia merugi besar malam itu.
+
+Doktor Pera Perantara, sang dalang yang tak terlihat, justru berhasil. Meskipun Pukulan Pulen Perkasa kalah (atau lebih tepatnya, menempel), fluktuasi harga Beras Supernova yang liar sebelum akhirnya jatuh telah memberinya keuntungan spekulatif yang luar biasa. Namun, saat pihak berwenang (dari Departemen Pertanian dan Komisi Tinju Nasional cabang Perberasan) mulai mencari-cari keterlibatannya, Doktor Pera telah lenyap tanpa jejak, hanya meninggalkan catatan di mejanya yang bertuliskan: "Penelitian lapangan lanjutan: potensi padi transgenik di Segitiga Bermuda."
+
+Jagoan Beras Ketan akhirnya menerima Trofi Butir Emas yang didambakannya. Dengan penuh haru, ia mengangkat piala berbentuk butir padi raksasa itu. Anehnya, terasa ringan. Saat ia tak sengaja mengguncangnya, terdengar bunyi gemerisik. Penasaran, ia membuka tutup tersembunyi di ujung piala. Isinya bukanlah beras paling langka di galaksi, melainkan ratusan sachet bubur ayam instan. Kekecewaan tergambar jelas di wajahnya, sebuah kekecewaan gastronomi yang mendalam.
+
+"Yah," kata Komentator Karung Goni, menutup siaran malam itu. "Mungkin ini bukan akhir yang kita harapkan, tapi setidaknya ini adalah akhir yang paling bergizi dalam sejarah tinju perberasan nasional! Selamat kepada Jagoan Beras Ketan, semoga Anda menikmati sarapan instan Anda! Sampai jumpa di pertarungan berikutnya, di mana kita akan mencari tahu apakah diet ubi jalar bisa mengalahkan strategi lontong isi!"
+
+Dan sebutir beras hijau neon yang terguling di dekat ruang ganti Pukulan Pulen Perkasa? Tak ada yang tahu pasti ke mana perginya. Beberapa mengatakan ia dimakan oleh kecoa super cepat tadi. Yang lain bersumpah melihatnya dibawa pergi oleh petugas kebersihan yang sama, yang kini kabarnya membuka warung nasi uduk paling laris di kota, dengan menu andalan "Nasi Uduk Kilat Supernova" yang misterius. Tapi itu, tentu saja, cerita untuk lain waktu.
+
+---
+**Illustration:** "An absurd boxing ring scene. A huge, muscular boxer resembling sticky rice (Jagoan Beras Ketan) looks confusedly at his opponent (Pukulan Pulen Perkasa) who is stuck face-down, one glowing green boxing glove firmly glued to the wet canvas floor. The referee is scratching his head, consulting a tiny rulebook. In the background, a commentator with a burlap sack over his microphone (Komentator Karung Goni) gestures wildly. A single, faintly glowing green grain of rice lies conspicuously near the stuck glove. The ring ropes are made of woven straw. Banners for fictional rice brands hang around the arena. Style: humorous, slightly surreal, detailed cartoon."

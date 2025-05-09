@@ -1,0 +1,115 @@
+# Pertarungan Final Perebutan Kerupuk Tengik Antar Tetangga
+
+## Prolog Siaran Langsung yang Sedikit Terlambat
+
+Selamat malam, pemirsa yang terhormat, atau mungkin selamat pagi jika zona waktu Anda sedikit eksentrik, atau selamat sore jika Anda terjebak dalam anomali temporal lokal yang sayangnya tidak ditanggung oleh asuransi kesehatan standar. Saya Hargiyono, ketua panitia merangkap komentator utama, pembawa acara paruh waktu, dan satu-satunya orang yang tampaknya ingat di mana kunci ruang kontrol disimpan untuk Liga Tinju Taktis Antar-Rukun Warga, atau yang lebih mesra kita sapa LTTRW. Malam ini, hadirin sekalian, adalah puncak dari segala puncak, klimaks dari segala kemelut, final dari segala final! Pertarungan akbar antara RW 07 Melati Berkembang Melawan Layu dan RW 09 Mawar Berduri Demi Keamanan Lingkungan!
+
+Di sudut biru, mewakili RW 07 yang terkenal dengan program daur ulang tutup botol paling ambisius se-kelurahan, kita punya Bambang "Palu Kiri" Sutiknyo! Jangan biarkan julukannya menipu Anda; kekuatan pukulan kirinya, sejauh yang tercatat dalam dokumen resmi Lampiran Formulir 7B ayat 3, belum pernah secara definitif terbukti lebih merusak daripada palu sungguhan. Julukan itu, menurut rumor yang beredar di warung kopi Pak Cecep (sumber informasi tidak resmi namun seringkali akurat secara mengejutkan), berasal dari insiden pra-pertandingan tahun lalu yang melibatkan alat pertukangan dan seorang wasit yang kurang waspada. Bambang malam ini tampak... tenang. Mungkin terlalu tenang. Seperti ketenangan sebelum petugas pajak datang, atau ketenangan danau yang di bawahnya hidup spesies gurita darat pemakan sandal jepit.
+
+Dan di sudut merah, sang juara bertahan! Kebanggaan RW 09, yang baru-baru ini memenangkan lomba menghias gapura tingkat kecamatan dengan tema 'Futurisme Nostalgia Era Orde Baru'! Dialah Suparman "Aerodinamis" Wicaksono! Julukan "Aerodinamis," hadirin sekalian, bukanlah sekadar kiasan puitis. Legenda urban—atau lebih tepatnya, legenda kompleks perumahan—menyebutkan bahwa bentuk kepalanya yang unik, sedikit memanjang ke belakang seperti bagian belakang mobil sedan era 70-an, memberinya keuntungan sepersekian detik saat menghindari jebakan-jebakan udara macam bandul karung berisi serbuk gergaji atau ayunan bola disko bekas. Dia tampak percaya diri, melangkah dengan gaya yang seolah berkata, "Gravitasi hanyalah opini."
+
+Malam ini, mereka tidak hanya bertarung demi Trofi Bergilir Kebanggaan Bersama (yang tahun ini sedikit penyok di bagian gagang akibat insiden peminjaman tanpa izin oleh tim voli ibu-ibu), tapi juga demi suplai kerupuk ikan tengik sponsor utama kita selama setahun penuh! Dan tentu saja, yang paling penting, sesuai Anggaran Dasar LTTRW Bab IV Pasal 11 ayat c, adalah Hak Pamer Antar Tetangga selama dua belas bulan ke depan.
+
+Perlu saya ingatkan, hadirin sekalian, LTTRW bukanlah sekadar adu jotos biasa. Oh, tidak. Ini adalah Tinju *Taktis*. Di sini, kecerdikan menghindari jebakan yang dipasang oleh komite perangkap masing-masing RW sama pentingnya—bahkan mungkin lebih penting, tergantung pada interpretasi subyektif wasit terhadap Buku Panduan Peraturan Edisi Revisi ke-7 jilid 3—daripada melayangkan pukulan. Ring malam ini, seperti biasa, adalah mahakarya instalasi seni kinetik yang berbahaya. Karya kolaboratif antara Komite Perangkap RW 07 pimpinan Mang Ujang, yang terkenal dengan filosofi "lebih banyak pegas lebih baik", dan Komite Perangkap RW 09 di bawah arahan Bu Siti, seorang maestro jebakan psikologis yang bisa membuat perangkap tikus terlihat seperti undangan pesta teh.
+
+Dan jangan lupakan peraturan sarung tinju! Wajib menggunakan "Sarung Tinju Berbantalan Kapuk Randu Organik Anti-Statis Model 7-Beta" yang telah disetujui liga. Detail ini sangat krusial, tercantum jelas dalam memorandum internal nomor 345/LTTRW/II/2024. Kapuknya harus organik, dipanen saat bulan purnama oleh petugas bersertifikat yang tidak memiliki alergi debu. Anti-statisnya penting untuk mencegah percikan api tak terduga saat bersentuhan dengan jebakan berbasis listrik statis yang, terus terang, semakin populer di kalangan komite perangkap junior. Model 7-Beta, tentu saja, adalah satu-satunya model yang kompatibel dengan sensor poin otomatis kami... yang sayangnya sedang dalam perbaikan sejak musim lalu. Jadi penilaian kembali manual. Semuanya serba canggih dan sedikit membingungkan, persis seperti yang kita suka di LTTRW. Baiklah, tanpa basa-basi lebih lanjut, mari kita mulai Ronde Pertama! Loncengnya mana, ya? Oh, itu dia. *Tring! Tring!*
+
+## Ronde Pertama: Tarian Kaki di Atas Misteri
+
+Bel sepeda yang merdu itu menggema—atau lebih tepatnya, berdenting pelan—di GOR Serbaguna Kelurahan Suka Mundur yang malam ini disulap menjadi arena gladiator modern dengan anggaran terbatas. Bambang "Palu Kiri" bergerak maju dengan langkah-langkah tentatif, matanya tidak tertuju pada Suparman, melainkan pada lantai ring yang tampak seperti peta harta karun yang digambar oleh seorang anak hiperaktif dengan akses tak terbatas ke toko barang bekas. Ada bercak-bercak mencurigakan, beberapa ubin yang terlihat sedikit lebih tinggi dari yang lain, dan kabel-kabel warna-warni yang meliuk-liuk seperti ular disko.
+
+Suparman "Aerodinamis", sebaliknya, meluncur ke tengah ring dengan keanggunan yang dipaksakan. Dagunya terangkat, kepalanya sedikit miring—mungkin untuk memaksimalkan efek aerodinamisnya, atau mungkin hanya karena kerah bajunya terlalu ketat. Dia melakukan beberapa gerakan *footwork* yang rumit, nyaris menginjak sesuatu yang tampak seperti tombol merah besar bertuliskan "JANGAN DITEKAN KECUALI ANDA BENAR-BENAR INGIN TAHU". Dia berhenti tepat pada waktunya, tersenyum miring ke arah penonton RW 09 yang bersorak sambil mengacungkan spanduk bertuliskan "Suparman: Kepala Lancip, Prestasi Mantap!"
+
+"Ya, pemirsa, kita lihat di sini strategi klasik LTTRW," saya bergumam ke mikrofon, berusaha terdengar berwibawa sambil diam-diam menyeka tumpahan kopi instan dari catatan saya. "Kedua petarung saling mengukur... bukan kekuatan pukulan, tentu saja, tapi radius potensial aktivasi jebakan lantai. Bambang tampak waspada terhadap sektor Delta-7 ring, area yang terkenal karena instalasi 'Kejutan Karpet Lengket' Mang Ujang tahun lalu. Sementara Suparman, ah, dia menari di sekitar zona 'Lubang Kamuflase Ilusi Optik' Bu Siti. Sungguh sebuah tontonan strategi tingkat tinggi... atau sekadar dua orang dewasa yang berusaha keras tidak terpeleset."
+
+Bambang tiba-tiba berhenti. Kakinya melayang di atas sebuah ubin yang sedikit bergoyang. Dia mencondongkan tubuh ke depan, mengendus udara seperti anjing pelacak yang kehilangan jejak donat. Dari sudut matanya, dia melihat kilatan kecil. Refleks? Bukan. Hanya pantulan lampu sorot dari salah satu bola disko bekas yang digantung Bu Siti sebagai bagian dari jebakan "Disorientasi Disko Maut".
+
+Suparman memanfaatkan momen keraguan Bambang. Dia meluncur maju, bukan untuk menyerang, tapi untuk menguji pertahanan Bambang terhadap... sebuah tali nilon tipis yang terhubung ke ember berisi sesuatu yang tampak seperti... saus kacang? Bambang melompat mundur, nyaris terjerat. Ember itu bergoyang sedikit, menumpahkan beberapa tetes saus ke kanvas. Wasit, Pak Sukirno—yang juga merangkap sebagai petugas kebersihan GOR di hari biasa—mencatat kejadian itu di papan klipnya. "Pelanggaran Minor: Potensi Pengotoran Arena," gumamnya.
+
+"Manuver yang cerdik dari Suparman!" seru saya, mencoba membangkitkan semangat. "Dia hampir saja memicu jebakan saus kacang RW 07! Menurut buku peraturan, halaman 87, paragraf 4, jika lawan berhasil membuat Anda terpicu oleh jebakan tim Anda sendiri, itu dihitung sebagai... sebentar... ah, ya... 'Blunder Taktis Memalukan', penalti dua poin dan wajib mentraktir wasit es teh setelah pertandingan."
+
+Bambang membalas. Dia tidak memukul. Dia menunjuk! Menunjuk ke arah sudut tempat Suparman berdiri. Ada sesuatu yang berkilauan di dekat tali ring. Sesuatu yang tampak seperti... kulit pisang yang dipernis? Suparman melirik ke bawah, sedikit terkejut. Dia mundur selangkah, nyaris menginjak perangkap pegas Mang Ujang yang disamarkan sebagai tumpukan brosur properti.
+
+"Dan Bambang membalas dengan manuver 'Tunjuk Jebakan Tersembunyi'!" saya melanjutkan komentar. "Sebuah teknik klasik yang jarang digunakan sejak insiden 'Salah Tunjuk Sarang Tawon' tahun 2019. Apakah itu benar-benar jebakan? Atau hanya sampah visual? Ketegangan semakin terasa, hadirin sekalian! Seperti menunggu giliran di kantor kelurahan!"
+
+Ronde pertama berakhir tanpa satu pukulan pun mendarat. Skor sementara: Bambang 1 (berhasil menunjuk potensi bahaya), Suparman 2 (hampir memicu jebakan lawan dan berhasil menghindar). Wasit meniup peluitnya (kali ini peluit sungguhan, bukan bel sepeda), dan kedua petarung mundur ke sudut masing-masing, disambut oleh tim mereka yang segera menyodorkan bukan air, tapi peta topografi ring terbaru.
+
+## Ronde Kedua: Intervensi Unggas dan Kekacauan Birokrasi
+
+Ronde kedua dimulai dengan intensitas yang... sama membingungkannya. Bu Siti dari RW 09, tampak tidak puas dengan kurangnya kekacauan di ronde pertama, terlihat memberi isyarat kepada operator jebakannya (cucunya yang berusia 12 tahun, yang lebih tertarik bermain game di ponselnya). Tiba-tiba, serangkaian cermin kecil yang digantung di langit-langit mulai berputar, memantulkan sinar laser pointer merah ke seluruh penjuru ring. Sinar itu menari-nari acak, sesekali mengenai mata penonton, wasit, dan bahkan seekor cicak yang sedang merenung di dinding. Bersamaan dengan itu, rekaman suara mengeong bernada tinggi mulai diputar dari pengeras suara yang tersembunyi di bawah ring.
+
+"Ah, ini dia! Jebakan andalan Bu Siti!" saya mengumumkan dengan nada campuran antara kagum dan khawatir. "Kombo 'Disko Laser Kucing Silau'! Tujuannya adalah membingungkan sistem navigasi internal lawan, membuatnya salah langkah dan... ya ampun! Sinar lasernya mengenai piala!" Saya menahan napas saat sinar merah menari di permukaan Trofi Bergilir Kebanggaan Bersama yang sudah penyok itu. Syukurlah, tidak terjadi apa-apa. Mungkin piala itu sudah kebal terhadap drama.
+
+Suparman "Aerodinamis" bereaksi dengan cara yang aneh. Dia tidak tampak bingung. Sebaliknya, dia mulai melakukan gerakan mengelak yang sangat teatrikal, meliuk-liuk di bawah sinar laser seolah sedang menari limbo di pesta pantai. Penonton RW 09 bersorak, menganggapnya sebagai demonstrasi keahlian menghindar yang luar biasa. Namun, saya, sebagai komentator berpengalaman (dan satu-satunya yang cukup dekat untuk melihat keringat dingin di pelipisnya), punya firasat lain. Dia bukan menghindari laser. Dia menghindari ubin lantai nomor J-12, yang dari sudut ini terlihat sedikit amblas. Mungkin dia tahu sesuatu yang tidak kita ketahui. Sebuah contoh klasik dari apa yang para ahli sebut sebagai 'Pengetahuan Lokal Spesifik Arena'.
+
+Melihat jebakan Bu Siti tidak efektif—atau setidaknya, tidak seefektif yang diharapkan—Mang Ujang dari RW 07 memutuskan sudah waktunya untuk bertindak. Dengan seringai lebar yang memperlihatkan beberapa gigi emasnya, dia menarik sebuah tuas besar berkarat di sisi ring. Terdengar suara *klontang* yang keras, diikuti oleh suara kepakan sayap panik. Dari bawah salah satu sudut ring, muncul... seekor angsa. Bukan angsa putih anggun seperti di dongeng, tapi angsa kampung berwarna abu-abu kusam dengan tatapan mata penuh dendam eksistensial.
+
+Angsa itu tampak bingung sejenak oleh lampu sorot dan suara mengeong. Lalu, matanya tertuju pada sesuatu yang berkilau. Bukan Suparman. Bukan Bambang. Tapi gesper ikat pinggang Pak Sukirno, sang wasit, yang memang agak mencolok. Dengan pekikan perang yang mengerikan, angsa itu menyerbu ke tengah ring, mengabaikan kedua petinju, dan langsung menyerang ikat pinggang wasit.
+
+"INTERVENSI UNGGAS!" saya berteriak, sedikit terlalu antusias. "Mang Ujang memainkan kartu liarnya! Seekor unggas taktis telah memasuki arena! Ini tidak ada dalam buku peraturan! Sebentar, saya cek..." Saya membolak-balik buku panduan tebal saya. "Ah, ini dia... Lampiran Z, Bagian 3, Sub-bagian 'Fauna Tak Terduga': Jika seekor hewan non-domestik (kecuali serangga di bawah ukuran 5 cm) memasuki ring dan menunjukkan agresi, wasit berhak... menunda pertandingan dan mencoba bernegosiasi dengan hewan tersebut? Atau, jika negosiasi gagal, pertandingan dilanjutkan dengan hewan tersebut dianggap sebagai 'Elemen Ring Dinamis Tak Terduga' (ERDT)."
+
+Pak Sukirno, sementara itu, sedang sibuk melakukan tarian panik menghindari patukan angsa, sambil sesekali mencoba meniup peluitnya yang sekarang tergantung miring di lehernya. Bambang dan Suparman membeku di tempat, tidak yakin apakah mereka harus melanjutkan pertarungan, membantu wasit, atau sekadar memanfaatkan kekacauan untuk memeriksa ulang posisi jebakan terdekat.
+
+"Sungguh situasi yang kompleks, pemirsa!" saya melanjutkan, benar-benar menikmati kekacauan ini. "Kita punya jebakan laser kucing yang masih aktif, seekor angsa agresif yang jelas punya masalah pribadi dengan aksesori wasit, dan dua petinju yang tampaknya lebih tertarik pada keselamatan pribadi daripada skor. Ini adalah esensi sejati dari LTTRW! Strategi, adaptasi, dan kemampuan untuk tidak panik ketika seekor angsa mencoba mencuri ikat pinggang Anda!"
+
+Ronde kedua berakhir dengan angsa berhasil merebut peluit wasit dan membawanya ke sudut netral, sementara Pak Sukirno bersembunyi di belakang ember saus kacang. Skor masih belum jelas karena wasit terlalu sibuk untuk mencatat. Saya memutuskan secara sepihak untuk memberi angsa itu satu poin untuk "Inisiatif Taktis Tak Terduga".
+
+## Ronde Ketiga: Sarung Tangan Kapuk dan Keajaiban Busa
+
+Memasuki ronde ketiga, suasana terasa... lengket. Bukan hanya karena tumpahan saus kacang, tapi juga karena ketegangan yang entah bagaimana berhasil bertahan di tengah absurditas. Angsa itu masih berpatroli di sudut netral, sesekali mematuk kanvas dengan kesal. Pak Sukirno telah diberi peluit cadangan (yang bunyinya lebih mirip decitan tikus) dan berdiri dengan waspada di dekat tali ring, menjaga jarak aman dari unggas tersebut.
+
+Bambang dan Suparman kembali ke tengah ring. Kali ini, ada sedikit perubahan. Suparman tampak lebih fokus, mungkin karena timnya mengingatkannya tentang suplai kerupuk tengik yang dipertaruhkan. Dia mulai melakukan beberapa jab percobaan—lebih sebagai upaya menakut-nakuti daripada serangan sungguhan—sambil terus memindai lantai.
+
+Bambang, di sisi lain, tampak gelisah. Dia terus menerus melihat ke arah sarung tangan kirinya, yang merupakan sarung tangan "Palu Kiri"-nya. Dia meremas-remasnya, menyesuaikan talinya, seolah ada sesuatu yang tidak beres. Gerakannya tidak luput dari perhatian saya.
+
+"Ada yang menarik di sini, pemirsa," saya mengomentari, menyipitkan mata. "Bambang tampaknya memiliki sedikit masalah dengan sarung tangan kirinya. Mungkin talinya kendor? Atau mungkin... kapuk randu organiknya terasa sedikit... menggumpal? Kita tahu betapa krusialnya kenyamanan sarung tangan dalam olahraga presisi tinggi seperti LTTRW. Satu gumpalan kapuk di tempat yang salah bisa mengganggu konsentrasi saat mencoba menghindari lubang jebakan berisi jeli."
+
+Suparman, melihat Bambang terganggu, mencoba memanfaatkan situasi. Dia melancarkan serangan tipuan, sebuah gerakan melingkar yang dirancang untuk memancing Bambang ke arah... sebuah panel lantai yang tampak sangat mencurigakan. Panel itu sedikit bergetar saat Suparman mendekat. Jebakan Mang Ujang? Atau hanya lantai GOR yang memang sudah tua?
+
+Tapi perhatian saya teralih kembali ke sarung tangan Bambang. Ada sesuatu yang aneh. Sarung tangan kirinya... tampak sedikit... lebih besar? Mengembang? Mungkin hanya ilusi optik karena laser kucing Bu Siti yang masih sporadis menyala?
+
+"Tunggu sebentar," saya bergumam, mendekatkan wajah ke monitor. "Apakah sarung tangan Bambang... mengembang? Seperti adonan roti yang dibiarkan terlalu lama di tempat hangat?"
+
+Dan saat itulah terjadi. Bambang, mungkin karena gugup atau hanya karena ingin menyesuaikan sarung tangannya sekali lagi, memukul pelan paha kirinya dengan sarung tangan tersebut. Terdengar suara *pfffttt* yang aneh, seperti kaleng semprot yang bocor. Seketika, sarung tangan kiri Bambang mulai mengembang dengan kecepatan yang mengkhawatirkan. Bukan sedikit mengembang. Tapi mengembang secara masif.
+
+Dalam hitungan detik, tangan kiri Bambang terbungkus dalam gumpalan busa putih keabu-abuan yang terus membesar, menelan lengannya hingga siku. Busa itu tampak lengket dan berbau samar seperti bahan kimia industri. Ukurannya kini sebesar karung beras 50 kg.
+
+Seluruh GOR terdiam. Bahkan angsa itu berhenti mematuk dan menatap gumpalan busa itu dengan ekspresi yang bisa dibilang bingung. Bambang sendiri tampak paling terkejut, menatap lengan kirinya yang kini menyerupai awan kumulonimbus pribadi yang lengket.
+
+"APA YANG TERJADI DI SINI?!" saya berseru, lupa sejenak pada ketenangan profesional saya. "Sarung tangan Bambang... meledak? Atau... berevolusi? Ini jelas bukan kapuk randu organik! Ini... ini busa insulasi ekspansi!"
+
+Wasit Pak Sukirno mendekat dengan hati-hati, meniup peluit tikusnya berulang kali. "Pelanggaran! Pelanggaran sarung tangan! Modifikasi ilegal!" teriaknya, meskipun tidak yakin pasal mana yang dilanggar oleh sarung tangan yang secara spontan berubah menjadi gumpalan busa raksasa.
+
+Bambang mencoba menggoyangkan tangannya, tetapi busa itu sudah mulai mengeras. Dia kehilangan keseimbangan karena berat yang tiba-tiba di lengan kirinya dan terhuyung ke belakang... tepat ke arah sudut tempat angsa itu berjaga.
+
+Angsa itu, melihat gumpalan putih besar bergerak ke arahnya, tampaknya menganggapnya sebagai ancaman eksistensial baru. Ia mengeluarkan pekikan marah dan menyerang... bukan Bambang, tapi gumpalan busa itu. Paruhnya menancap di permukaan busa yang lengket dan... terjebak. Angsa itu mengepak-ngepakkan sayapnya dengan panik, mencoba melepaskan diri, tetapi busa itu menahannya dengan kuat. Dalam sekejap, unggas agresif itu telah dinetralisir, terjebak di lengan busa raksasa Bambang seperti lalat di kertas perangkap.
+
+## Epilog: Kemenangan Tak Terduga dan Kerupuk yang Diragukan
+
+Kekacauan mencapai puncaknya. Suparman berdiri terpaku, tidak yakin apakah harus tertawa atau mengajukan protes. Bu Siti dan Mang Ujang saling pandang, seolah berkata, "Bahkan jebakan *kita* tidak seaneh ini." Wasit Pak Sukirno meniup peluitnya tanpa henti sambil mencoba mencari pasal yang relevan dalam buku peraturan yang kusut.
+
+Saya sendiri, sebagai ketua panitia dan satu-satunya orang yang (secara teori) memahami kerumitan LTTRW, mulai menghubungkan titik-titik absurd ini. "Tunggu... tunggu sebentar!" saya berseru ke mikrofon, membuat semua orang menoleh. "Sarung Tangan Berbantalan Kapuk Randu Organik Anti-Statis Model 7-Beta! Itu kuncinya!"
+
+Saya membuka buku peraturan dengan tergesa-gesa, jari saya menelusuri halaman-halaman yang ternoda kopi. "Pasal 112-Gamma, tentang Aktivasi Mekanisme Non-Standar! Dikatakan: 'Aktivasi perangkat atau mekanisme non-standar yang tidak disetujui oleh Komite Teknis LTTRW di dalam arena selama pertandingan berlangsung akan mengakibatkan diskualifikasi langsung...'"
+
+Wajah Suparman mulai bersinar. Tim RW 09 bersorak.
+
+"...KECUALI!" saya melanjutkan dengan suara lantang, membungkam sorakan itu. "Kecuali jika aktivasi tersebut secara bersamaan dan tidak disengaja berhasil menetralisir (a) jebakan aktif lawan yang terdaftar, atau (b) Elemen Ring Dinamis Tak Terduga (ERDT) yang menunjukkan agresi, sebagaimana didefinisikan dalam Lampiran Z."
+
+Saya menunjuk ke arah Bambang, yang masih berdiri canggung dengan lengan busa raksasa dan seekor angsa yang menempel di sana, mengepak tak berdaya. "Busa insulasi itu jelas mekanisme non-standar! Tapi aktivasinya yang tidak disengaja TELAH menetralisir ERDT yang agresif, yaitu angsa malang itu! Menurut peraturan yang sangat spesifik dan mungkin ditulis saat rapat larut malam ini... Bambang Sutiknyo adalah pemenangnya!"
+
+Keheningan melanda GOR, hanya dipecahkan oleh suara kepakan sayap angsa yang semakin melemah dan desisan samar dari busa yang terus mengeras.
+
+Suparman memprotes keras, menunjuk ke arah sarung tangannya sendiri. "Tapi dia curang! Sarung tangannya ilegal!"
+
+"Ah, benar!" kata Pak Sukirno, akhirnya menemukan relevansinya. "Sarung tangan Anda juga harus diperiksa!" Setelah pemeriksaan singkat, ditemukan bahwa sarung tangan Suparman... sepenuhnya sesuai standar. Tidak ada kerikil keberuntungan, tidak ada modifikasi ilegal. Hanya kapuk randu organik biasa. Protesnya ditolak karena tidak ada dasar pelanggaran. Ironisnya, kecurangannya sendiri yang membawa kemenangan bagi Bambang.
+
+Maka, dengan lengan kiri masih terbungkus busa semi-keras yang menahan seekor angsa yang kelelahan, Bambang "Palu Kiri" Sutiknyo dinobatkan sebagai juara LTTRW tahun ini. Dia menerima Trofi Bergilir Kebanggaan Bersama yang penyok dan sebuah kardus besar berisi kerupuk ikan tengik dengan ekspresi bingung total. Dia tidak pernah melayangkan satu pukulan pun. Dia tidak pernah dengan sengaja menghindari jebakan. Dia hanya ingin memastikan sarung tangannya nyaman, dan secara tidak sengaja menciptakan senjata busa massal yang melumpuhkan unggas.
+
+Suparman "Aerodinamis" meninggalkan ring dengan kepala tertunduk, bentuk aerodinamisnya tampak tidak relevan dalam menghadapi kekalahan birokratis yang absurd ini. Bu Siti dan Mang Ujang mulai berdebat tentang siapa yang akan bertanggung jawab membersihkan busa dan menenangkan angsa itu.
+
+"Dan itulah akhir dari final LTTRW yang paling... berbusa dalam sejarah!" saya menutup siaran, berusaha menyembunyikan kelelahan saya. "Sebuah bukti nyata bahwa dalam Tinju Taktis, logika adalah konsep yang fleksibel, peraturan adalah labirin, dan terkadang, kemenangan datang dalam bentuk busa insulasi yang mengembang. Jangan lupa saksikan pertandingan persahabatan minggu depan antara tim lansia RW 03 melawan tim Karang Taruna RW 05 dalam cabang 'Halang Rintang Kursi Roda'. Sampai jumpa, dan jangan lupa, selalu periksa kandungan kapuk dalam sarung tinju Anda! Selamat malam!"
+
+---
+
+**Illustration:** "An absurd boxing ring aftermath. In the center stands a bewildered boxer (Bambang) with his entire left arm encased in a huge, hardened blob of greyish expanding foam, about the size of a large sack. Stuck comically to the side of the foam blob is an angry-looking grey goose, flapping its wings weakly, unable to escape. The referee, looking flustered, is trying to consult a ridiculously thick, coffee-stained rulebook. In the background, another boxer (Suparman) with a slightly pointed head looks on in disbelief. The ring floor is littered with bizarre contraptions: tripwires, spilled peanut sauce, a large red button labeled 'DO NOT PUSH', and scattered plastic spoons. The style should be chaotic, slightly grimy, and humorous in a bizarre way, reminiscent of bureaucratic absurdity meets low-budget sporting event."

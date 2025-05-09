@@ -1,0 +1,108 @@
+# Operasi Perjamuan Paprika Paralel
+
+Broto Wijoyo adalah seorang pria yang hidupnya diatur oleh spreadsheet. Bukan metafora. Daftar belanjaannya tersusun rapi dalam format .xlsx, jadwal tidurnya dikalkulasi berdasarkan siklus REM optimal yang diprediksi oleh aplikasi pihak ketiga dengan akurasi meragukan, dan tingkat kebahagiaannya ia ukur mingguan menggunakan skala Likert subjektif yang ia plot dalam grafik batang tiga dimensi. Broto adalah Kepala Seksi Pembukuan Sementara di Koperasi Simpan Pinjam "Untung Terus Walau Merugi Sedikit", sebuah posisi yang terdengar lebih mengesankan daripada kenyataannya, yang sebagian besar melibatkan memastikan staples tidak habis dan mesin fotokopi tidak mengunyah dokumen penting lebih dari tiga kali sehari.
+
+Namun, sebuah kesempatan emas, atau setidaknya kesempatan berwarna perunggu kusam, terbentang di hadapannya: posisi Manajer Departemen Kertas Klip Berwarna yang baru dibentuk. Sebuah lompatan karir signifikan yang menjanjikan wewenang atas pemilihan warna kertas klip untuk seluruh koperasi. Merah menyala untuk memo darurat, biru teduh untuk laporan bulanan, hijau pastel untuk pengajuan cuti – kemungkinan strategisnya tak terbatas. Satu-satunya penghalang? Kandidat lain, dan yang lebih penting, meyakinkan Pak Hardiman, Direktur Utama yang lebih tertarik pada filateli bertema sayuran daripada neraca keuangan.
+
+Strategi Broto, yang dirumuskannya setelah tiga malam analisis SWOT pribadi dan simulasi Monte Carlo menggunakan dadu monopoli, adalah sebuah manuver berani dan belum pernah terjadi sebelumnya: mentraktir. Bukan sekadar mentraktir kopi basi dari dispenser kantor atau donat diskon dekat tanggal kedaluwarsa. Tidak. Broto akan mentraktir makan malam. Di rumahnya. Dengan masakan buatannya sendiri.
+
+Keputusan ini, dalam skala kepanikan internal Broto, setara dengan memutuskan menyeberangi Atlantik menggunakan rakit bambu yang diikat tali sepatu. Broto Wijoyo tidak bisa memasak. Pemahamannya tentang seni kuliner terbatas pada memanaskan makanan beku sesuai instruksi pada kemasan (yang seringkali ia masukkan ke spreadsheet terpisah untuk analisis efisiensi pemanasan) dan merebus air untuk mi instan (dengan termometer digital untuk memastikan suhu 100°C tercapai presisi).
+
+Sumber inspirasinya? Sebuah buku masak warisan nenek buyutnya, "Resep Rahasia Keluarga Wijoyo untuk Kemakmuran dan Perut Kenyang (Edisi Perbaikan Ejaan 1932)". Buku itu bersampul kulit imitasi yang sudah mengelupas, halamannya rapuh dan berbau kapur barus, dan resepnya ditulis dalam campuran Bahasa Melayu Tinggi, aksara Jawa kuno, dan simbol-simbol misterius yang mungkin lebih cocok untuk ritual pemanggilan arwah daripada membuat tumis kangkung.
+
+Dapurnya sendiri adalah monumen bagi ambisi yang tak sejalan dengan kemampuan. Ada pemisah kuning telur bertenaga uap mini yang dibelinya saat diskon kilat di toko online antah-berantah (belum pernah berhasil memisahkan satu telur pun tanpa menyemburkan uap panas ke langit-langit). Ada set pisau keramik presisi tinggi yang konon diasah menggunakan laser (ia terlalu takut menggunakannya karena khawatir memotong jarinya dengan presisi tinggi juga). Dan di sudut rak paling atas, berdebu dan hampir terlupakan, teronggok sebotol kecil cairan berwarna jingga terang berlabel "Ekstrak Kebahagiaan Instan – Produk Impor dari Republik Demokratik Rakyat Agraphia". Label belakangnya, dalam tulisan sekecil semut kurang gizi, memperingatkan tentang "kemungkinan euforia temporal sementara, disorientasi ringan terhadap konsep linearitas waktu, dan keinginan mendadak untuk bernyanyi opera dalam kondisi stres" jika dikonsumsi berlebihan. Broto membelinya karena tertarik kata "Instan" dan "Kebahagiaan", dua konsep yang sulit ia capai melalui spreadsheet. Ia melirik botol itu sekilas, lalu mengabaikannya. Hari ini, ia akan mengandalkan resep nenek buyut dan presisi akuntansinya. Apa yang bisa salah?
+
+## Ritual Dapur yang Meragukan
+
+"Tumis Sinkronisasi Anggaran," gumam Broto, membaca resep dari buku kuno itu. Simbol-simbol aneh mengikuti nama hidangan itu. Satu simbol tampak seperti ayam jago menari salsa, yang lain seperti gurita bermain ukulele. Broto memutuskan untuk menginterpretasikannya sebagai "tumis semua bahan yang warnanya mirip uang kertas". Dengan semangat seorang auditor yang menemukan ketidaksesuaian senilai lima rupiah, ia mulai mengumpulkan bahan: paprika hijau (mirip uang dua puluh ribuan), buncis (seribu), sawi hijau (lima puluh ribu), dan beberapa lembar daun salam kering yang warnanya entah kenapa mengingatkannya pada formulir pajak yang belum diisi.
+
+Proses memasak dimulai. Broto, dengan keyakinan penuh pada presisi, menimbang garam menggunakan timbangan surat digitalnya. "Lima koma tujuh tiga gram," katanya pada dirinya sendiri, puas. Resep hanya menulis "secukupnya", tapi bagi Broto, "secukupnya" adalah konsep yang terlalu ambigu dan berpotensi menimbulkan anarki dapur. Ia memotong paprika dengan penggaris besi untuk memastikan setiap potongan berukuran persis dua kali dua sentimeter. Beberapa potongan meluncur liar dan berakhir di bawah lemari es, bergabung dengan koloni debu dan mungkin beberapa koin hilang dari tahun fiskal sebelumnya. Broto menganggapnya sebagai "penyusutan aset dapur yang dapat diterima".
+
+Hidangan kedua, "Sup Rekonsiliasi Akhir Bulan", tampak lebih menantang. Resepnya menyebut "kaldu dari tulang kebijaksanaan" dan "air mata penyesalan". Broto, tidak memiliki keduanya di lemari es, memutuskan untuk menggunakan kaldu ayam instan dan air keran biasa. Namun, ia menambahkan sentuhan pribadinya: beberapa tetes pewarna makanan biru, dengan harapan warnanya akan menenangkan dan mengingatkan pada tinta pulpen yang digunakan untuk menandatangani laporan rekonsiliasi yang sukses. Hasilnya adalah cairan biru kehijauan keruh yang beriak-riak misterius di dalam panci, mengeluarkan aroma samar kaldu ayam dan sesuatu yang tak terdefinisi, mungkin keputusasaan.
+
+Dalam narasinya yang berjalan di kepalanya, Broto merasa semuanya berjalan lancar. "Pemotongan presisi? Selesai. Penimbangan akurat? Tentu saja. Interpretasi resep kuno dengan logika modern? Brilian!" Ia mengabaikan fakta bahwa dapurnya kini terlihat seperti zona bencana skala kecil, dengan percikan minyak di dinding membentuk pola abstrak yang bisa jadi karya seni kontemporer atau sekadar bukti kegagalannya mengendalikan wajan panas. Ia meyakinkan dirinya sendiri bahwa aroma aneh yang memenuhi udara adalah "buket kompleks dari rempah-rempah eksotis", bukan bau gosong samar dari bawang bombay yang terlupakan di sudut wajan.
+
+## Parade Ekspektasi di Ambang Pintu
+
+Bel pintu berbunyi, mengirimkan gelombang kejut panik melalui sistem saraf Broto yang sudah tegang. Ia buru-buru menyeka keringat di dahinya dengan lap piring yang mungkin pernah digunakan untuk membersihkan tumpahan sup biru kehijauan.
+
+Tamu pertama adalah Agnes Puspitasari, Kepala Seksi Korespondensi Internal dan Eksternal (yang berarti dia ahli menulis email pasif-agresif). Agnes masuk dengan aura seorang kritikus restoran bintang Michelin yang terpaksa makan di warteg pinggir jalan. Matanya yang tajam langsung memindai apartemen Broto, berhenti sejenak pada grafik batang kebahagiaan di dinding. "Oh, Broto," sapanya, nadanya semanis sirup jagung yang sudah difermentasi. "Dekorasimu... sangat... *informatif*. Aku tak sabar mencicipi masakan legendarismu. Aku dengar kau pakai resep keluarga?" Senyumnya tipis, menyimpan potensi sarkasme yang bisa memotong baja.
+
+Berikutnya adalah Togar Simanjuntak dari Divisi Pengadaan Barang (spesialisasinya adalah menemukan diskon pulpen terbesar). Togar masuk seperti angin topan lapar, matanya langsung tertuju ke arah dapur, hidungnya mengendus-endus udara seperti anjing pelacak yang kehilangan jejak truffle. "Waduh, Broto! Mantap kali acaranya! Baunya udah kecium dari lift! Ada rendang? Sate? Gulai kepala ikan?" tanyanya bertubi-tubi, tanpa menunggu jawaban, perutnya berbunyi keroncongan sebagai latar musik.
+
+Kemudian datang Susi Wulandari, Staf Administrasi Umum yang terkenal karena kepolosannya yang ekstrem dan daftar alerginya yang lebih panjang dari daftar aset tetap koperasi. Ia membawa sebuah map tebal berwarna merah muda. "Selamat malam, Mas Broto," sapanya lembut. "Ini daftar alergi saya yang terbaru, edisi revisi bulan ini. Ada tambahan: saya sekarang bereaksi terhadap kombinasi peterseli kering dan cahaya lampu neon dengan suhu warna di atas 4000 Kelvin. Oh, dan juga lada putih yang digiling berlawanan arah jarum jam." Ia menyerahkan map itu pada Broto, yang menerimanya dengan perasaan campur aduk antara ngeri dan kasihan.
+
+Terakhir, sang target utama: Pak Hardiman. Direktur Utama itu masuk dengan langkah pelan, matanya agak menerawang. "Selamat malam, Broto," katanya, suaranya serak. "Tempat yang bagus. Sangat... geometris. Apakah kau punya koleksi perangko? Aku baru saja dapat edisi terbatas Perangko Kembang Kol Raksasa Aljazair tahun 1953. Sangat langka. Bentuknya persis seperti..." Ia berhenti, mencoba mengingat. "...sesuatu yang berbentuk seperti kembang kol."
+
+Broto tersenyum kaku, mencoba memancarkan aura kompeten dan calon manajer yang layak. "Selamat datang, Bapak, Ibu sekalian! Silakan duduk. Minuman pembuka segera hadir!" Ia bergegas kembali ke dapur, jantungnya berdebar lebih kencang daripada mesin fotokopi yang mencoba menelan laporan setebal kamus.
+
+## Hidangan Pembuka: Pertanda Buruk dalam Mangkuk Kecil
+
+Broto muncul kembali dengan nampan berisi empat mangkuk kecil berisi "Salad Negosiasi Kontrak". Salad itu terdiri dari potongan mentimun yang dipotong dengan presisi penggaris, beberapa helai selada layu yang tampak pasrah pada nasib, dan taburan biji wijen yang penempatannya dianalisis Broto agar simetris secara visual. Sausnya adalah campuran mayones, saus tomat, dan sedikit kecap asin – sebuah kombinasi yang menurut Broto melambangkan kompromi dalam negosiasi.
+
+Agnes mengambil satu mangkuk dengan ujung jarinya, seolah takut terkontaminasi. Ia mengendus salad itu dengan hati-hati. "Hmm, presentasi yang... *berani*, Broto. Sangat *minimalis*. Kau yakin ini semua bahannya?" Ia mengambil secuil mentimun, mengunyahnya perlahan, ekspresinya tak terbaca.
+
+Togar, sebaliknya, tidak membuang waktu. Ia menelan isi mangkuknya dalam dua suapan besar. "Mantap, Broto! Segar! Ada lagi?" tanyanya sambil menjilati sisa saus di bibirnya.
+
+Susi mengeluarkan kaca pembesar seukuran piring kecil dari tas tangannya dan mulai memeriksa setiap komponen salad. "Mentimun, aman. Selada, tampaknya tidak terpapar cahaya neon berlebihan. Biji wijen... oh! Apakah ini wijen yang disangrai di bawah bulan purnama, Mas Broto? Ada sedikit perbedaan tekstur." Broto hanya bisa mengedipkan mata, sama sekali tidak tahu kapan atau bagaimana wijen itu disangrai.
+
+Pak Hardiman menatap mangkuknya dengan kecewa. "Tidak ada bentuk perangko di sini," gumamnya sedih. "Mungkin di hidangan utama?" Ia menyendok sedikit salad tanpa antusiasme.
+
+Broto, mengamati dari ujung meja, menafsirkan semua ini sebagai kesuksesan besar. Agnes jelas terkesan dengan keberaniannya (meskipun Broto tidak yakin keberanian apa). Togar menyukainya (tentu saja). Susi hanya melakukan prosedur standarnya. Dan Pak Hardiman... yah, ekspektasinya spesifik. "Mereka menyukainya!" bisik Broto pada dirinya sendiri. "Promosi ini sudah di tangan!" Keyakinannya tumbuh, mengabaikan tatapan skeptis Agnes dan keroncongan perut Togar yang semakin keras.
+
+## Simfoni Kekacauan di Meja Makan
+
+Dengan kepercayaan diri yang baru ditemukan (dan sama sekali tidak berdasar), Broto menyajikan hidangan utama: sepiring besar "Tumis Sinkronisasi Anggaran" yang berwarna hijau kecoklatan misterius, dan semangkuk "Sup Rekonsiliasi Akhir Bulan" yang biru kehijauan dan masih beriak-riak aneh. Aroma di ruang makan kini menjadi campuran kompleks antara bawang gosong, kaldu ayam instan, paprika, dan sesuatu yang samar-samar mirip pembersih lantai aroma pinus.
+
+Keheningan canggung menyelimuti meja makan saat para tamu menatap hidangan di depan mereka.
+
+Agnes adalah yang pertama memecah keheningan. "Wow, Broto. Warnanya... sungguh... *tak terduga*. Sangat *avant-garde*. Kau benar-benar mendobrak batasan kuliner konvensional." Ia mengambil sesendok kecil sup biru itu, meniupnya dengan hati-hati seolah itu adalah bahan peledak cair, lalu memasukkannya ke mulut. Matanya sedikit melebar. "Rasanya... hmm... mengingatkanku pada sesuatu... ah, ya! Air cucian piring setelah pesta barbekyu." Komentarnya disampaikan dengan senyum manis yang sama sekali tidak cocok dengan kata-katanya.
+
+Togar, seperti biasa, tidak peduli. Ia menyendok tumisan dan sup ke piringnya dengan porsi seorang kuli bangunan yang baru selesai mengangkat seribu sak semen. "Jos gandos, Broto! Ini baru makanan! Bumbunya nendang!" serunya di sela-sela kunyahan cepatnya. Sulit untuk mengatakan apakah dia benar-benar menikmatinya atau hanya menjalankan fungsi utamanya: mengubah materi organik gratis menjadi energi.
+
+Susi, setelah melakukan analisis spektroskopi visual pada tumisan, tiba-tiba tersentak. Wajahnya memucat. "Mas Broto," bisiknya, suaranya bergetar. "Apakah... apakah ini paprika kuning? Dan... ketumbar?" Broto mengangguk ragu. "Dan... apakah Anda memasaknya di bawah suhu 78 derajat Celcius? Karena... paprika ini terasa... *distinctly* 77.8 derajat Celcius!" Sebelum Broto bisa menjawab, mata Susi mulai berputar-putar sedikit, dan ia mulai bergumam pelan dalam bahasa yang tidak dikenal, terdengar seperti campuran Bahasa Sunda dan suara modem dial-up.
+
+Sementara itu, Pak Hardiman tiba-tiba berseru gembira. "Aha! Ini dia!" Ia menunjuk sepotong brokoli dalam tumisan Broto dengan garpunya. "Lihat! Bentuknya persis seperti Perangko Kembang Kol Raksasa Aljazair tahun 1953! Luar biasa! Kau tahu, perangko ini dicetak dengan teknik *intaglio* yang sangat halus, menggunakan tinta dari sari kembang kol asli. Ada legenda bahwa perangko ini bisa membawa keberuntungan dalam negosiasi harga sayuran di pasar..." Pak Hardiman mulai berceramah panjang lebar tentang sejarah filateli sayuran, detail pencetakan perangko, dan konspirasi global yang melibatkan pemalsuan perangko brokoli langka, sama sekali tidak menyadari bahwa Susi kini sedang mencoba berkomunikasi dengan sendok garpunya dalam bahasa purba.
+
+Broto melihat pemandangan di depannya: Agnes tersenyum sinis sambil menusuk-nusuk tumisannya, Togar makan seperti tidak ada hari esok, Susi memasuki dimensi lain, dan Pak Hardiman hilang dalam dunia perangko sayuran. Promosi itu terasa semakin jauh, mungkin sudah berada di galaksi lain. Kepanikan mulai merayap kembali, dingin dan menusuk seperti angin malam di bulan Desember.
+
+## Keputusasaan Rasa Botolan
+
+"Harus ada cara," desis Broto pada dirinya sendiri, mundur perlahan ke dapur seolah sedang melarikan diri dari lokasi kecelakaan. Matanya liar mencari solusi. Resep nenek buyut? Gagal total. Presisi akuntansi? Tidak relevan dalam menghadapi sup biru. Lalu matanya tertumbuk pada botol kecil berwarna jingga terang di rak atas. "Ekstrak Kebahagiaan Instan".
+
+Peringatan tentang euforia temporal dan keinginan bernyanyi opera terasa sangat tidak penting sekarang dibandingkan dengan prospek kehilangan promosi Manajer Departemen Kertas Klip Berwarna. Ini adalah situasi darurat fiskal... eh, kuliner. Tindakan drastis diperlukan.
+
+Hidangan penutup adalah Puding Neraca Lajur – sebuah eksperimen ambisius yang melibatkan lapisan agar-agar berwarna berbeda (merah untuk debit, hitam untuk kredit, menurut interpretasi Broto) yang ternyata gagal menyatu dan kini lebih mirip lumpur berwarna abstrak. Kesempatan sempurna.
+
+Dengan tangan gemetar, Broto membuka botol ekstrak itu. Aromanya aneh, seperti campuran jeruk, bunga melati, dan kaus kaki basah. Mengabaikan instruksi dosis ("satu tetes per porsi"), Broto menuangkan sekitar seperempat isi botol ke dalam adonan puding yang sudah gagal itu, lalu mengaduknya dengan cepat. "Untuk kebahagiaan!" bisiknya, merasa seperti ilmuwan gila yang baru saja menemukan serum kejeniusan (atau kegilaan). Ia juga menambahkan beberapa tetes lagi ke dalam teko berisi es teh lemon yang akan disajikannya bersama puding. "Langkah jenius," pikirnya. "Semua orang akan senang, mereka akan memuji masakanku, Pak Hardiman akan terkesan, promosi aman!" Logikanya, yang biasanya setajam pisau bedah, kini tumpul seperti sendok kayu.
+
+## Euforia Temporal dan Wahyu Perangko
+
+Broto menyajikan Puding Neraca Lajur (yang kini berwarna jingga keruh) dan es teh lemon dengan senyum lebar yang terasa agak kaku di wajahnya. Para tamu, mungkin karena putus asa atau sopan santun yang dipaksakan, mulai mencicipi hidangan penutup dan minuman.
+
+Efeknya tidak instan, tetapi ketika datang, datangnya seperti gelombang pasang di pantai yang tenang.
+
+Agnes, yang biasanya menjaga sikap sinisnya seperti benteng, tiba-tiba tertawa terbahak-bahak. "Hahahaha! Air cucian piring! Jenius sekali aku bilang begitu! Hahaha!" Ia tertawa begitu keras hingga air matanya keluar, menepuk-nepuk meja, sama sekali lupa pada puding di depannya.
+
+Togar, yang sudah menghabiskan dua porsi puding, mendadak berdiri tegak. Matanya berkaca-kaca penuh emosi. Ia menarik napas dalam-dalam, lalu mulai bernyanyi dengan suara bariton yang mengejutkan. *Ooooh, makanan gratiiis, kau pujaan hatiii! Setiap suapanmu, bagai emas permataaa! Brotooo, kau pahlawan perut laparkuuuu!* Ia bernyanyi dengan penuh penghayatan, mengabaikan fakta bahwa liriknya hanya tentang makanan gratis.
+
+Susi, yang sebelumnya bergumam dalam bahasa purba, kini matanya bersinar jernih. Ia menatap vas bunga di tengah meja dengan penuh kasih sayang. *Oh, vase de fleurs, mon amour, mon trésor!* serunya dengan aksen Prancis Kuno yang fasih. *Tes pétales de verre brillent comme les étoiles dans la nuit la plus sombre! Ton eau est le nectar des dieux oubliés!* Ia mulai mendeklarasikan puisi cinta yang panjang dan rumit kepada vas bunga kaca murahan itu.
+
+Dan Pak Hardiman... oh, Pak Hardiman. Euforia ekstrak tampaknya memberinya kejernihan sesaat. Ia menatap brokoli di piringnya lagi. "Tunggu sebentar," katanya, matanya menyipit. "Ini... ini bukan Perangko Kembang Kol Raksasa Aljazair! Ini... ini hanya brokoli biasa!" Kekecewaan mendalam melintas di wajahnya. Tapi sedetik kemudian, matanya tertuju pada taplak meja, tempat tumpahan sup biru Broto membentuk pola abstrak. "Astaga! Lihat!" serunya, menunjuk pola itu dengan jari gemetar. "Ini... ini peta rute pos kuno Kekaisaran Austro-Hongaria! Jalur Wina ke Budapest via Bratislava! Luar biasa! Detailnya sempurna! Garis ini pasti melambangkan pengiriman surat kilat kuda!" Ia mulai menelusuri pola saus itu dengan jarinya, bergumam tentang tarif pos abad ke-19.
+
+Broto memandang kekacauan euforik di sekelilingnya. Agnes tertawa histeris, Togar bernyanyi opera, Susi merayu vas bunga, Pak Hardiman menemukan peta di taplak meja. Dari sudut pandangnya yang kini sedikit berkabut oleh aroma ekstrak yang menguar, ini tampak seperti... kesuksesan? Mereka semua tampak bahagia, bukan? Ia tersenyum puas. Misinya berhasil.
+
+## Pagi Setelah Pesta Absurd
+
+Keesokan paginya di kantor Koperasi Simpan Pinjam "Untung Terus Walau Merugi Sedikit", suasananya terasa... aneh. Lebih aneh dari biasanya, maksudnya.
+
+Agnes Puspitasari duduk di mejanya dengan senyum lebar permanen yang sedikit mengerikan, sesekali terkikik tanpa alasan jelas saat mengetik email pasif-agresifnya. Togar Simanjuntak membawa bekal makan siang dalam wadah plastik seukuran peti kecil, dan bersenandung nada opera pelan sambil menyortir katalog pulpen. Susi Wulandari terlihat membolak-balik kamus tebal berjudul "Percakapan Sehari-hari dalam Bahasa Prancis Kuno untuk Pemula" dan sesekali melirik penuh arti pada dispenser air galon di sudut ruangan.
+
+Pak Hardiman tidak ada di ruangannya. Menurut sekretarisnya, beliau sedang sibuk di ruang arsip, mencoba melaminating taplak meja kotor yang dibawanya dari rumah Broto, sambil menggumamkan sesuatu tentang "melestarikan artefak kartografi penting".
+
+Dan Broto Wijoyo? Ia duduk di mejanya, menatap tumpukan formulir reimbursemen dengan pandangan kosong. Tidak ada ucapan selamat. Tidak ada memo promosi. Yang ada hanyalah sebuah edaran baru yang ditempel di papan pengumuman, ditandatangani oleh Pak Hardiman (dengan tanda tangan yang agak bergelombang), berjudul: "Pemberitahuan: Larangan Keras Mengadakan Acara Traktiran Karyawan yang Melibatkan Substansi dengan Efek Samping Psikoaktif Ringan, Euforia Temporal, Disorientasi Linguistik, atau Wahyu Filateli/Kartografi Palsu."
+
+Di laci mejanya, tersembunyi di balik tumpukan kertas klip standar (bukan yang berwarna), tersisa botol "Ekstrak Kebahagiaan Instan" yang isinya tinggal tiga perempat. Broto menatapnya lama. Mungkin... mungkin jika dosisnya lebih besar? Mungkin itu bisa memperbaiki spreadsheet anggaran kuartal depan yang tampak suram? Pikiran itu melintas sejenak, sebelum ia menggelengkan kepala dan kembali menatap formulir reimbursemen. Setidaknya, ia masih punya pekerjaan. Untuk saat ini.
+
+---
+**Illustration:** "A chaotic dinner party scene in a slightly weird apartment living room. A middle-aged man (Broto) looks on in bewildered semi-satisfaction. Around the table: a woman (Agnes) laughs hysterically alone, a large man (Togar) sings opera dramatically with food in his mouth, another woman (Susi) romantically speaks to a cheap glass flower vase in fluent Old French (subtitles optional), and an elderly boss (Pak Hardiman) excitedly traces spilled sauce patterns on the tablecloth, believing it's an ancient map. A half-eaten, unappetizing blue-green soup and a strange orange pudding are on the table. The overall style is absurdist, slightly retro, and comedic."

@@ -1,0 +1,108 @@
+# Kata Meletup di Mulut
+
+Namaku Jatmiko, dan tugasku secara resmi adalah Asisten Riset Senior untuk Profesor Agamemnon Kwaci. Secara tidak resmi, aku adalah penerjemah antara logika Profesor yang, katakanlah, *berkelok*, dengan dunia nyata yang membosankan dan bersikeras pada hal-hal sepele seperti hukum fisika dan jadwal makan siang. Profesor Kwaci bukanlah sekadar filolog biasa; beliau adalah pelopor, mungkin satu-satunya praktisi, di bidang yang diciptakannya sendiri: Leksikopopkornologi. Sebuah disiplin ilmu yang, menurut brosur yang ditulisnya sendiri (dan dicetak miring dengan font Comic Sans berwarna jingga), adalah "penyelidikan mendalam tentang resonansi semantik laten dalam struktur molekuler *Zea mays everta* yang dipanaskan secara eksplosif." Dalam bahasa manusia normal, beliau percaya bahwa kata-kata, jika diproses dengan benar, bisa menghasilkan popcorn dengan rasa dan bentuk yang mencerminkan maknanya. Dan kamus adalah kitab sucinya.
+
+Kami sedang berada di puncak musim paling menegangkan tahun ini: persiapan menuju Palagan Kata Berondong Emas Tahunan ke-37 Kota Klaten Selatan (yang secara geografis sebenarnya sedikit ke barat dari Klaten Utara, sebuah anomali tata ruang yang selalu membuat turis dan petugas pos kebingungan). Kompetisi ini adalah ajang di mana para leksikografer dan penggemar kata adu kebolehan, bukan hanya dalam mendefinisikan kata, tapi juga dalam 'mewujudkannya' menjadi popcorn melalui metode pilihan masing-masing. Ini seperti Olimpiade, tapi dengan lebih banyak remah dan risiko tersedak definisi yang terlalu rumit.
+
+Senjata andalan Profesor Kwaci adalah sebuah artefak keluarga yang tampak sederhana namun penuh misteri: "Kamus Etimologi Rasa Nusantara", edisi ketiga, cetakan tahun 1958. Buku tebal bersampul kulit imitasi warna cokelat kusam ini terlihat seperti bisa dipakai untuk mengganjal pintu bahtera Nuh. Keistimewaannya, selain catatan pinggir tulisan tangan kakek buyut Profesor yang berisi resep sambal terasi yang membingungkan, adalah adanya noda aneh di halaman 1024, tepat di bawah entri kata 'Manis'. Noda itu berwarna kecokelatan seperti saus barbekyu yang sudah berumur, bentuknya agak mirip pulau Sulawesi jika dilihat oleh orang yang sedang pusing. Profesor selalu menganggapnya sebagai cacat cetak yang unik, semacam tanda lahir linguistik. Aku, Jatmiko, menganggapnya sebagai tempat yang baik untuk tidak meletakkan jariku.
+
+Metode Profesor Kwaci dalam 'memasak' kata melibatkan mesin buatannya sendiri, "Manifestator Semantik V.3.14". Mesin ini tampak seperti persilangan antara samovar tembaga antik, mesin jahit Singer tua, dan sesuatu yang mungkin Anda temukan di bagian belakang bengkel sepeda yang sudah bangkrut. Mesin ini tidak menggunakan listrik atau gas biasa. Ia ditenagai oleh apa yang disebut Profesor sebagai "bahan bakar konseptual". Misalnya, untuk menghasilkan popcorn rasa karamel yang sempurna untuk kata 'bahagia', mesin ini perlu diisi dengan "tiga sendok teh nostalgia masa kecil yang otentik" dan "sejumput optimisme yang tidak rasional". Mencari bahan bakar ini adalah bagian lain dari tugasku yang tidak tercantum di kontrak. Hari ini, kami sedang mencoba menghasilkan esensi kata 'rumit'.
+
+"Jatmiko!" seru Profesor Kwaci, kepalanya muncul dari balik kepulan asap beraroma seperti kaus kaki basah dan melati. "Manifestator menolak metafora 'benang kusut'! Dia bilang terlalu klise! Coba berikan analogi birokrasi pengurusan KTP!"
+
+Aku menghela napas. "Tapi, Prof, terakhir kali kita pakai analogi birokrasi, popcornnya jadi alot dan rasanya seperti formulir yang belum ditandatangani."
+
+"Justru itu intinya, Jatmiko! Rumit! Alot! Penuh penantian sia-sia!" Profesor bersikeras, mengelap jelaga dari kacamatanya yang tebal dengan saputangan berpola kamus. "Sekarang, cepat! Sebelum momentum semantiknya hilang!"
+
+Aku pun mulai membacakan dengan nada monoton prosedur standar operasional pengajuan klaim asuransi jiwa untuk seekor marmut peliharaan yang hilang di Segitiga Bermuda (sebuah kasus hipotetis yang kami temukan di forum daring pecinta teori konspirasi). Anehnya, mesin mulai berderak setuju.
+
+## Pertarungan Para Leksikografer
+
+Persaingan di Palagan Kata Berondong Emas sangatlah ketat, terutama dari Dr. Hortensia Kamusmegah. Jika Profesor Kwaci adalah seorang seniman kata yang eksentrik, Dr. Hortensia adalah perwujudan efisiensi korporat dalam dunia leksikografi. Dia selalu tampil necis dengan setelan blazer abu-abu, rambut disanggul ketat seolah menolak ide-ide liar masuk, dan membawa senjata andalannya: Leksikon-9000. Sebuah tablet super canggih yang diklaimnya memiliki akses *real-time* ke setiap kata yang pernah diucapkan atau ditulis di alam semesta, termasuk beberapa bahasa alien minor yang hanya terdiri dari bunyi klik dan desahan kecewa.
+
+"Metode Anda itu klenik, Kwaci," cibir Dr. Hortensia saat kami bertemu di sesi pendaftaran peserta, matanya yang dingin menatap Manifestator Semantik dengan jijik. "Leksikografi adalah ilmu pasti, bukan pertunjukan sirkus alkimia. Kata-kata adalah data, bukan adonan kue."
+
+"Ah, Hortensia," balas Profesor Kwaci dengan senyum ramah yang menyembunyikan kegembiraan seorang ilmuwan gila yang baru saja berhasil membuat roti bakar bernyanyi opera. "Justru di situlah Anda keliru. Kata-kata punya jiwa, punya rasa. Leksikon-9000 Anda mungkin bisa memberi definisi 'cinta' dalam 0,002 detik, tapi bisakah ia menghasilkan popcorn berbentuk hati kecil yang hangat dengan rasa manis sedikit pahit seperti kenangan mantan?"
+
+Dr. Hortensia mendengus. "Tujuan leksikografi adalah presisi, bukan melodrama sentimental dalam bentuk camilan jagung." Dia kemudian mendemonstrasikan Leksikon-9000 dengan meminta definisi kata 'ketidakpedulian'. Tablet itu berdengung pelan, lalu mengeluarkan sebiji popcorn berwarna abu-abu pucat, berbentuk kubus sempurna, dan, menurut pengakuan Dr. Hortensia sendiri, "tidak memiliki rasa apa pun secara signifikan." Efisien, memang, tapi menyedihkan.
+
+Aku, Jatmiko, sebagai pengamat setia Profesor, tentu saja memihak pada pendekatan yang lebih 'berperasaan'. Namun, aku harus mengakui, aku sempat melihat Dr. Hortensia beberapa kali mengamati Kamus Etimologi Rasa Nusantara milik Profesor dari kejauhan menggunakan teropong binokular kecil yang gagangnya berhiaskan sesuatu yang berkilau seperti berlian imitasi. Aku menganggapnya hanya rasa penasaran akademis biasa. Mana mungkin seorang yang begitu terobsesi dengan teknologi digital tertarik pada buku tua bernoda? Mungkin dia hanya ingin mengejek sampulnya yang usang. Aku lebih sibuk mengkhawatirkan pasokan "humor sarkastik kelas menengah" yang mulai menipis untuk Manifestator Semantik.
+
+Hadiah utama tahun ini adalah Piala Berondong Emas yang didambakan semua peserta – piala berbentuk tongkol jagung emas raksasa yang konon bisa memprediksi cuaca jika digosok dengan benar – dan pasokan jagung varietas langka "Mentari Senja" selama setahun penuh. Jagung ini terkenal karena menghasilkan popcorn dengan warna oranye kemerahan seperti matahari terbenam dan rasa gurih yang unik. Profesor Kwaci sangat menginginkannya untuk eksperimen rasa kata 'senja'.
+
+## Babak Penyisihan yang Menggelitik (dan Sedikit Gatal)
+
+Babak penyisihan Palagan Kata Berondong Emas selalu menjadi tontonan yang... unik. Para juri, campuran akademisi puritan, chef selebriti lokal yang kariernya sedang meredup, dan seorang birokrat pensiunan bernama Pak Wibawa Sentosa yang tampaknya lebih tertarik pada ketebalan kertas formulir penilaian daripada substansi kata, duduk di meja kehormatan. Mereka tidak hanya menilai akurasi definisi, tapi juga "presentasi kinetik letupan", "tekstur akhir produk", dan "resonansi emosional rasa".
+
+Profesor Kwaci mendapat giliran menjelaskan kata 'merdeka'. Dengan penuh semangat, beliau membacakan definisi dari Kamus Etimologi Rasa Nusantara edisi ketiganya, sambil memasukkan sejumput "keberanian sipil" dan "debu arsip proklamasi" (yang entah didapatnya dari mana) ke dalam Manifestator Semantik. Hasilnya? Popcorn kecil-kecil berbentuk seperti kepalan tangan terkepal, berwarna merah putih, dengan rasa pedas manis yang anehnya membuatku ingin menyanyikan lagu perjuangan sambil berbaris. Para juri tampak terkesan, kecuali Pak Wibawa yang hanya mencatat sesuatu di formulirnya dengan ekspresi datar.
+
+Kemudian giliran Dr. Hortensia. Kata untuknya adalah 'prosedural'. Leksikon-9000 berdengung efisien, menampilkan diagram alir definisi di layarnya, dan mengeluarkan popcorn berbentuk anak panah kecil berwarna biru steril. Rasanya? Seperti menunggu di antrean loket pelayanan publik. Akurat secara menyakitkan.
+
+Selama Profesor Kwaci membuka kamusnya, aku (Jatmiko) melihat sesuatu yang aneh. Pak Wibawa Sentosa, sang juri birokrat, tampak mencondongkan tubuhnya sedikit ke depan. Matanya tidak tertuju pada Profesor atau popcorn yang dihasilkan, tapi terpaku pada halaman kamus yang terbuka. Lebih spesifik lagi, pada noda saus kecokelatan di dekat entri 'Manis' itu. Alisnya berkerut sejenak, seolah sedang mencoba memecahkan kode rahasia. Tapi kemudian dia kembali menegakkan badan dan menulis di formulirnya. Aku mengabaikannya. Mungkin dia hanya terganggu karena buku tua itu terlihat kurang terawat dibandingkan tablet mengkilap Dr. Hortensia. Pak Wibawa memang terkenal sangat menjunjung tinggi kerapian dan keteraturan. Perfeksionis birokratis, pikirku.
+
+Di tengah keriuhan itu, aku menyadari sesuatu yang mengerikan: pulpen keberuntunganku hilang! Pulpen itu berbentuk tongkol jagung mini, hadiah dari nenekku. Aku selalu membawanya saat mendampingi Profesor berkompetisi. Aku mulai panik, merogoh semua saku, memeriksa tasku, bahkan melihat ke bawah kursi juri (yang membuat Pak Wibawa menatapku curiga). Hilang. Ini pertanda buruk. Sangat buruk. Mungkin pulpen itu mengandung 'keberuntungan terstruktur' yang dibutuhkan Manifestator Semantik?
+
+## Aroma Sabotase dan Kecurigaan yang Salah Alamat
+
+Menjelang babak final, suasana semakin tegang. Dan aneh. Mesin Manifestator Semantik Profesor Kwaci mulai bertingkah tidak karuan. Ketika kami mencoba menghasilkan esensi kata 'harmoni', mesin itu malah mengeluarkan popcorn berbentuk pecahan kaca dengan rasa seperti pertengkaran tetangga karena masalah jemuran. Ketika mencoba kata 'pencerahan', hasilnya adalah popcorn hitam legam yang rasanya pahit seperti kekecewaan eksistensial (sebuah rasa yang Profesor klaim sangat sulit direplikasi).
+
+"Sabotase!" geram Profesor Kwaci, mengamati selang karet Manifestator yang tampak sedikit lebih kendur dari biasanya. "Ini pasti ulah Hortensia! Dia iri dengan pendekatan holistik kita!"
+
+Aku, Jatmiko, langsung setuju. Aku ingat pernah melihat Dr. Hortensia mondar-mandir di dekat area persiapan kami tadi pagi, membawa sesuatu yang berkilauan di tangannya. Mungkin kunci inggris kecil? Atau obeng sonik? Aku tidak melihatnya dengan jelas karena terhalang oleh tumpukan ensiklopedia botani jagung. Dia pasti telah merusak kalibrasi metafora mesin kami! Wanita licik berjas abu-abu itu! Semua kecurigaanku terpusat padanya. Dia yang paling diuntungkan jika Profesor gagal.
+
+Namun, di tengah keyakinanku yang membara akan kelicikan Dr. Hortensia, ada detail lain yang kutangkap sekilas namun kuabaikan. Pak Wibawa Sentosa, sang juri, terlihat beberapa kali mendekati meja Profesor Kwaci selama waktu istirahat. Alasannya selalu sepele: menanyakan ulang aturan tentang ukuran font pada label bahan bakar konseptual, atau mengklarifikasi definisi 'letupan simultan'. Tapi setiap kali dia berbicara, matanya selalu melirik cepat ke arah Kamus Etimologi Rasa Nusantara yang tergeletak di meja. Seolah kamus itu adalah tersangka utama dalam kasus pelanggaran kode etik penjurian. Aku menganggapnya sebagai bagian dari dedikasinya yang berlebihan pada tugas. Orang ini benar-benar hidup untuk aturan dan regulasi, pikirku. Dia mungkin sedang memeriksa apakah ketebalan kertas kamus itu sesuai standar kompetisi. Aku bahkan sempat berpikir untuk memberinya pulpen jagungku jika kutemukan, mungkin itu bisa sedikit mencerahkan harinya yang penuh aturan.
+
+"Jangan khawatir, Prof," kataku menenangkan. "Kita masih punya Kamus Etimologi Rasa Nusantara. Itu sumber kekuatan kita. Selama kamus itu ada, kita bisa membalikkan keadaan." Profesor mengangguk setuju, menepuk sampul kamus tuanya dengan penuh kasih sayang. Noda saus di halaman 'Manis' itu tampak berkilau sesaat di bawah lampu neon aula.
+
+## Klimaks di Palagan Kata: Saus Rahasia dan Birokrat Berkumis
+
+Babak final. Udara terasa kental oleh antisipasi dan aroma samar jagung bakar. Tinggal Profesor Agamemnon Kwaci melawan Dr. Hortensia Kamusmegah. Tantangan terakhir diumumkan oleh pembawa acara yang suaranya bergetar karena terlalu banyak mengonsumsi popcorn rasa 'ketegangan dramatis': mendefinisikan dan mewujudkan kata paling sulit dalam leksikon lokal, sebuah kata yang bahkan membuat ahli bahasa paling berpengalaman menggaruk kepala: "Glugut".
+
+Bagi yang belum tahu, 'glugut' adalah bulu-bulu halus dan tajam yang terdapat pada batang bambu, yang jika terkena kulit akan menyebabkan rasa gatal yang luar biasa dan sulit hilang. Sebuah konsep yang secara inheren tidak menyenangkan.
+
+Dr. Hortensia maju pertama. Dengan ketenangan seorang ahli bedah saraf, dia mengetikkan 'Glugut' ke Leksikon-9000. Layar menampilkan definisi multi-layered yang sangat akurat, lengkap dengan analisis mikroskopis struktur filamen bambu dan dampak dermatologisnya. Tablet itu kemudian berdengung, dan mengeluarkan kepulan kecil popcorn berwarna hijau pucat, berbentuk seperti serpihan kecil yang tajam. Efeknya instan. Seluruh barisan depan penonton, termasuk para juri (kecuali Pak Wibawa yang entah bagaimana tampak kebal), mulai bersin-bersin dan menggaruk-garuk leher mereka tak terkendali. Efektif, tapi tidak nyaman.
+
+Kini giliran Profesor Kwaci. Dengan langkah mantap, beliau mendekati podium, membawa Kamus Etimologi Rasa Nusantara-nya yang berharga. Manifestator Semantik, meskipun sedikit rewel, tampak siap beraksi. Profesor membuka kamus tua itu, mencari entri 'Glugut' di bawah huruf 'G'. Udara terasa hening, hanya terdengar sesekali suara garukan dari penonton.
+
+"Glugut," Profesor memulai dengan suara khidmat, "berasal dari akar kata Jawa kuno yang..."
+
+Tepat pada saat itu, terjadi sesuatu yang sama sekali tidak terduga dan tidak ada dalam buku peraturan Palagan Kata Berondong Emas (yang tebalnya 300 halaman). Pak Wibawa Sentosa, sang juri birokrat yang pendiam dan terobsesi aturan, tiba-tiba melompat dari kursinya, menerobos pembatas tali beludru, dan melesat ke atas panggung seperti seekor musang yang terlambat membayar pajak. Dengan gerakan cepat yang mengejutkan untuk pria seusianya yang tampaknya hanya hidup dari formulir dan memo internal, dia menyambar Kamus Etimologi Rasa Nusantara dari tangan Profesor Kwaci!
+
+"INI DIA!" teriak Pak Wibawa, matanya berkilat penuh kemenangan yang aneh. "Setelah bertahun-tahun mencari! Akhirnya!"
+
+Semua orang terperangah. Aku, Jatmiko, mulutku terbuka lebar. Profesor Kwaci membeku, tangannya masih terulur di udara. Dr. Hortensia mengangkat alisnya yang rapi 0.5 sentimeter, sebuah ekspresi keterkejutan maksimal baginya.
+
+"Pak Wibawa! Apa maksudnya ini?" tanya Profesor Kwaci, bingung. "Itu kamus warisan keluarga saya!"
+
+"Tepat!" seru Pak Wibawa, memeluk kamus itu erat-erat. "Tapi ini juga warisan *keluarga saya*! Anda pikir saya duduk di kursi juri membosankan ini selama lima tahun terakhir hanya karena saya peduli pada definisi kata 'ambigu'? Tidak! Saya mencari ini!" Dia menunjuk dengan jarinya yang gemetar ke arah noda saus kecokelatan di halaman dekat entri 'Manis'.
+
+"Noda itu?" tanyaku, masih tidak mengerti. "Itu kan cuma cacat cetak?"
+
+"Cacat cetak katamu, anak muda?" Pak Wibawa tertawa getir. "Ini bukan noda biasa! Ini adalah *tanda*! Kode rahasia yang ditinggalkan kakek saya, Pustakawan Purnomo, salah satu editor edisi ketiga kamus terkutuk ini! Dia adalah penemu resep legendaris 'Saus Popcorn Seribu Rempah Euforia' yang hilang! Resep itu terlalu berharga untuk ditulis, terlalu mudah dicuri. Jadi, dia menyamarkannya! Bukan sebagai tulisan, tapi sebagai *noda* ini! Bentuknya, warnanya, bahkan posisinya relatif terhadap kata 'Manis' adalah bagian dari resep itu! Saya adalah cucunya, Wibawa Purnomo Sentosa, dan saya datang untuk mengambil kembali warisan kuliner keluarga saya!"
+
+Kepalaku terasa berputar. Jadi, noda saus itu... adalah resep? Bukan ulah Dr. Hortensia? Bukan masalah mesin? Selama ini aku mencurigai orang yang salah? Semua perhatianku pada persaingan akademis, pada teknologi versus tradisi, ternyata hanyalah pengalih perhatian dari sebuah drama keluarga yang melibatkan saus popcorn rahasia dan kamus tua? Aku merasa sangat, sangat bodoh. Dan sedikit lapar.
+
+## Resolusi Rasa Campur Aduk (Dengan Sedikit Gatal)
+
+Kekacauan pecah. Penonton bergumam. Juri lain tampak bingung harus mengisi formulir apa untuk insiden semacam ini. Pak Wibawa, menyadari dirinya kini menjadi pusat perhatian dan mungkin buronan leksikografis, mencoba melarikan diri dari panggung. Namun, dalam kepanikannya, kakinya tersangkut kabel karet panjang yang menjulur dari Manifestator Semantik Profesor Kwaci (kabel yang tadi pagi kucurigai disabotase Hortensia, padahal mungkin hanya kendur karena usia).
+
+Pak Wibawa tersandung dengan gaya yang tidak elegan. Kamus Etimologi Rasa Nusantara terlepas dari pelukannya, melayang di udara dalam gerakan lambat dramatis, seperti adegan penting dalam film aksi berbujet rendah. Tampaknya buku berharga itu akan jatuh dan rusak.
+
+Namun, dalam momen intervensi yang lebih mengejutkan daripada pengakuan Pak Wibawa, Dr. Hortensia Kamusmegah bergerak. Dengan kecepatan dan kecekatan yang tidak terduga dari seseorang yang tampaknya menghabiskan sebagian besar waktunya di depan layar, dia mengeluarkan penjepit es krim perak dari saku blazernya (yang selalu dibawanya "untuk menjaga suhu optimal lobus frontalis," menurutnya) dan *jep!* – dia menangkap kamus itu di udara sebelum menyentuh lantai.
+
+Dia berjalan tenang menghampiri Profesor Kwaci yang masih terpaku, dan menyerahkan kamus itu kembali. "Persaingan intelektual itu satu hal, Profesor," katanya datar, merapikan kembali blazernya. "Pencurian properti, apalagi yang melibatkan resep saus obskur, itu tidak efisien dan tidak etis."
+
+Profesor Kwaci menerima kamusnya kembali, menatap Dr. Hortensia, lalu menatap Pak Wibawa yang kini terduduk lesu di lantai panggung dikelilingi kabel. Alih-alih marah, ekspresi Profesor berubah menjadi... tertarik.
+
+"Pak Wibawa," kata Profesor Kwaci, "Anda punya semangat. Dan tampaknya, Anda punya pengetahuan tentang saus legendaris. Bagaimana kalau kita lupakan sejenak kompetisi ini? Mari kita coba gabungkan definisi 'Glugut' saya dengan 'Saus Seribu Rempah Euforia' Anda? Mungkin kita bisa menciptakan pengalaman rasa yang benar-benar baru: gatal yang memuaskan?"
+
+Pak Wibawa, melihat rencananya berantakan dan kini dihadapkan pada pilihan antara kolaborasi aneh atau kemungkinan tuntutan hukum atas percobaan pencurian kamus antar-generasi, mengangguk pasrah. "Baiklah," gumamnya. "Tapi saya yang mengatur proporsi pala-nya."
+
+Palagan Kata Berondong Emas ke-37 berakhir tanpa pemenang resmi. Piala Berondong Emas tetap di tempatnya, mungkin menunggu kompetisi tahun depan yang lebih normal (meskipun itu diragukan). Namun, semua orang yang hadir malam itu mendapat kesempatan langka mencicipi hasil kolaborasi pertama Kwaci-Wibawa: Popcorn Glugut Saus Euforia. Rasanya? Sulit dideskripsikan. Ada sensasi gatal halus di lidah, diikuti ledakan rasa rempah yang kompleks dan membingungkan, dan meninggalkan *aftertaste* seperti nostalgia akan liburan musim panas di desa nenek buyut yang belum pernah Anda temui tapi entah kenapa Anda rindukan. Aneh, tapi tidak bisa berhenti makan.
+
+Saat kekacauan mereda dan orang-orang mulai pulang dengan mulut sedikit gatal dan pikiran penuh kebingungan, aku, Jatmiko, menemukan sesuatu yang menambah daftar ketidakpastian hari itu. Saat membantu Pak Wibawa berdiri, aku merasakan sesuatu yang keras di saku celananya. Aku merogohnya (dengan izin, tentu saja, aku bukan pencuri pulpen). Itu adalah pulpen keberuntunganku. Pulpen jagung mini itu. Bagaimana bisa ada di sana? Apakah dia mengambilnya saat mendekati meja kami? Apakah dia sebenarnya bukan hanya mengincar resep, tapi juga keberuntungan kami? Atau apakah aku yang ceroboh menjatuhkannya dan dia hanya menyimpannya?
+
+Aku menatap pulpen jagung itu, lalu ke arah Profesor Kwaci yang sedang antusias berdiskusi tentang potensi rasa kata 'paradoks' dengan Pak Wibawa dan Dr. Hortensia (yang tampak hampir tersenyum, mungkin?). Dunia Leksikopopkornologi memang penuh misteri. Dan aku, Jatmiko, sang asisten riset sekaligus narator yang tampaknya tidak bisa diandalkan ini, hanya bisa menghela napas, memasukkan pulpenku ke saku, dan mengambil segenggam lagi popcorn gatal yang anehnya enak itu. Mungkin jawabannya ada di dasar kantong popcorn ini. Atau mungkin tidak.
+
+---
+**Illustration:** "An eccentric, slightly disheveled professor (Profesor Kwaci) and a stern, suited woman (Dr. Hortensia) looking bewildered as a flustered, mustachioed bureaucrat (Pak Wibawa) clutches an old, stained dictionary protectively on a stage decorated with giant popcorn kernels. In the background, a bizarre machine made of copper pipes and old sewing machine parts (Manifestator Semantik) emits colorful smoke. The professor is holding a single, oddly shaped piece of popcorn representing 'freedom'. The scene is chaotic yet comical, set during an absurd popcorn-lexicography competition. Style: Whimsical, slightly retro, cartoonish realism with exaggerated expressions."

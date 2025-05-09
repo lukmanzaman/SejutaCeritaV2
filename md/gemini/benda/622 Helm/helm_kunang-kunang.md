@@ -1,0 +1,54 @@
+# Navigasi Nokturnal Berbasis Serangga
+
+Reginald Puddlewick adalah pria yang percaya pada persiapan. Bukan persiapan jenis "simpan makanan kaleng untuk kiamat zombie mutan radioaktif" – meskipun ia punya beberapa kaleng kacang polong untuk keadaan darurat tingkat sedang – melainkan persiapan jenis "memastikan setiap aspek kehidupan sehari-hari diasuransikan terhadap kemungkinan paling kecil dari ketidaknyamanan minor". Inilah sebabnya, ketika memutuskan untuk kembali menekuni hobi masa mudanya, bersepeda keliling kompleks perumahan Griya Tentram Sejahtera III, prioritas utamanya bukanlah sepeda itu sendiri (yang ia beli bekas dari seorang pria mencurigakan yang mengklaimnya pernah dipakai juara Tour de France kategori "Peserta Paling Lambat"), melainkan helmnya.
+
+Setelah berminggu-minggu riset mendalam yang melibatkan perbandingan tabel spesifikasi, pembacaan ulasan daring yang ditulis oleh orang-orang dengan nama pengguna seperti "RodaGila69", dan konsultasi singkat dengan kucing tetangga yang hanya mendengkur acuh tak acuh, pilihan Reginald jatuh pada "Helm Keselamatan Neuro-Luminescent Mark VII". Nama itu sendiri terdengar mengesankan, menjanjikan perlindungan tingkat lanjut yang ambigu. Brosurnya penuh dengan jargon teknis seperti "Matriks Polikarbonat Terintegrasi Sinergis" dan "Sistem Ventilasi Aliran Vorteks Dinamis", yang bagi Reginald terdengar seperti sesuatu yang akan membuatnya sangat, sangat aman, meskipun ia tidak sepenuhnya yakin bagaimana caranya. Harganya didiskon besar-besaran, yang menurut logika Reginald, pasti berarti kualitasnya sangat tinggi sehingga produsen ingin segera menyebarkannya ke masyarakat demi keselamatan umat manusia.
+
+Helm itu sendiri berwarna kuning stabilo yang menyilaukan, warna yang menurut Reginald akan membuatnya terlihat oleh pengemudi truk tronton bahkan dari balik tikungan tajam di malam tanpa bulan saat gerhana total. Bentuknya agak aneh, sedikit lebih bulat dari helm biasa, dengan tonjolan misterius di bagian belakang yang tidak dijelaskan fungsinya di buku manual setebal tiga halaman (yang sebagian besar isinya adalah peringatan hukum dalam enam belas bahasa berbeda, termasuk Klingon dan Bahasa Isyarat Paus Bungkuk). Reginald menganggap tonjolan itu mungkin semacam spoiler aerodinamis untuk kecepatan ekstra, atau mungkin tempat menyimpan permen darurat.
+
+## Debut Pendar yang Membingungkan
+
+Sore pertama Reginald menggunakan helm barunya dimulai dengan cukup normal. Ia mendorong sepedanya keluar garasi, dengan hati-hati mengencangkan tali dagu Helm Mark VII hingga terasa pas namun tidak mencekik (sesuai instruksi halaman 1, paragraf 2, sub-bagian A). Matahari sore memantul dari permukaan kuning helmnya dengan intensitas yang membuat beberapa burung pipit di kabel listrik menyipitkan mata.
+
+Saat ia mulai mengayuh pedal dengan kecepatan yang lebih cocok untuk parade pemakaman daripada olahraga, sesuatu yang aneh terjadi. Seekor kunang-kunang muncul, melayang-layang di depan wajahnya. Reginald, yang terakhir kali melihat kunang-kunang saat piknik perusahaan tahun 1998 (yang berakhir dengan insiden keracunan makanan massal akibat salad kentang yang meragukan), tersenyum kecil. "Oh, halo teman kecil," gumamnya.
+
+Kemudian muncul satu lagi. Lalu lima. Lalu dua puluh. Dalam waktu kurang dari lima menit, Reginald dikelilingi oleh awan kecil kunang-kunang yang berdenyut lembut. Mereka tidak tampak agresif, hanya... ada. Melayang-layang di sekeliling helm kuningnya seperti satelit mini yang mengorbit planet neon.
+
+"Ini... tidak biasa," pikir Reginald, sedikit mengernyit. Ia mencoba mengayuh lebih cepat, berharap meninggalkan mereka. Tapi kunang-kunang itu mengikutinya, mempertahankan formasi longgar di sekitar kepalanya. Kecepatan mereka menyesuaikan diri dengan sempurna dengan kecepatan Reginald yang, sejujurnya, tidak terlalu impresif.
+
+Agnes Periwinkle, tetangga sebelah Reginald yang memiliki kemampuan mengendus gosip dari jarak tiga blok dan punya koleksi teropong yang mencurigakan, sedang menyiram tanaman petunianya yang tampak bosan. Matanya menyipit saat melihat Reginald lewat, dikelilingi cahaya berkelap-kelip. "Lihat itu, Bartholomew," katanya pada patung gnome taman di sebelahnya. "Puddlewick akhirnya benar-benar gila. Dikerubungi peri atau semacamnya. Pasti karena helm barunya itu. Mungkin memancarkan frekuensi aneh. Atau mungkin alien." Bartholomew si gnome tetap diam, ekspresinya tak terbaca.
+
+## Eskalasi Kecerlangan dan Teori Konspirasi Lokal
+
+Hari-hari berikutnya, fenomena kunang-kunang itu terus berlanjut, bahkan semakin intens. Mereka tidak lagi sekadar mengikuti; mereka mulai terbang dalam formasi yang rumit. Kadang-kadang seperti panah, menunjuk ke arah tertentu (biasanya ke arah toko es krim atau tempat sampah umum, yang membuat Reginald bingung). Di lain waktu, mereka membentuk spiral yang berputar di atas helmnya seperti galaksi mini yang mabuk.
+
+Reginald mulai panik. Ia mencoba segalanya. Menyemprot helmnya dengan pengusir serangga beraroma lavender (kunang-kunang itu tampak bersin serempak, lalu melanjutkan formasi mereka). Memakai topi aluminium foil di bawah helm (ini hanya membuat kepalanya gatal dan menarik perhatian Agnes Periwinkle, yang sekarang yakin Reginald sedang mencoba memblokir sinyal pengendali pikiran dari helm aliennya). Ia bahkan mencoba bersepeda di siang bolong, berharap cahaya matahari akan mengalahkan pendar mereka. Tapi kunang-kunang itu tetap ada, meskipun cahaya mereka kurang terlihat, melayang seperti debu emas yang gigih di sekitar kepalanya.
+
+"Mereka terorganisir," bisik Reginald pada dirinya sendiri suatu malam, sambil mengamati kunang-kunang itu dari jendela kamarnya. Mereka berkumpul di pagar tamannya, berkedip dalam pola yang tampak... disengaja? "Tidak mungkin. Itu konyol. Mereka hanya serangga." Tapi keraguan mulai merayapinya. Bagaimana jika Agnes benar? Bukan tentang alien, tentu saja, tapi mungkin... sesuatu yang lain?
+
+Ia mulai meneliti kunang-kunang di internet, melewati situs-situs tentang biologi dasar dan langsung menuju forum-forum konspirasi tepi jurang. Ia menemukan teori tentang kunang-kunang sebagai drone pengintai pemerintah, sebagai manifestasi energi psikis kolektif, bahkan sebagai portal mini ke dimensi lain. Tak satu pun yang terasa benar, tapi semuanya terasa lebih mungkin daripada penjelasan "hanya serangga yang kebetulan suka helm kuning".
+
+Sementara itu, berita tentang "Pria Kunang-Kunang dari Griya Tentram Sejahtera III" mulai menyebar. Anak-anak kecil menunjuknya saat ia lewat. Beberapa remaja mencoba merekamnya untuk TikTok dengan filter kilauan. Kepala keamanan kompleks, Pak Bronto (yang namanya sama sekali tidak cocok dengan perawakannya yang kurus dan mudah gugup), memberinya peringatan tertulis karena "menyebabkan gangguan visual nokturnal yang tidak sah".
+
+## Manuver Malam Hari dan Proyeksi Tak Terduga
+
+Suatu malam, saat Reginald dengan enggan melakukan ritual bersepeda sore-menjelang-malamnya (ia merasa bersalah jika tidak menggunakan helm yang sudah ia beli dengan susah payah), kunang-kunang itu menjadi sangat aktif. Mereka terbang dalam formasi V yang rapat, seperti angsa migrasi mini, dan mulai "mendorong" setang sepedanya ke arah yang tidak ia inginkan. Bukan mendorong secara fisik, tentu saja, tapi dengan kepungan cahaya yang begitu intens di satu sisi sehingga Reginald secara naluriah berbelok ke sisi lain untuk menghindari silau.
+
+"Hei! Mau ke mana kalian?" protes Reginald, tapi ia mendapati dirinya diarahkan menjauh dari rute biasanya, menuju taman kota tua di ujung kompleks yang jarang dikunjungi orang karena rumor angker (dan ayunannya yang berderit mengerikan).
+
+Mereka membawanya ke tengah-tengah lapangan berumput yang gelap. Begitu ia berhenti, terengah-engah dan bingung, kunang-kunang itu mengubah formasi. Mereka membentuk lingkaran rapat di sekeliling helmnya, lalu mulai berkedip. Bukan kedipan acak yang lembut seperti biasanya, melainkan pola yang cepat, kompleks, dan sinkron. Seperti kode Morse yang dimainkan oleh orkestra cahaya.
+
+Dan saat itulah terjadi. Tonjolan misterius di belakang Helm Keselamatan Neuro-Luminescent Mark VII – detail kecil yang Reginald anggap sebagai spoiler atau tempat permen – mulai bersinar lembut. Bukan dengan cahaya kuning helm, tapi cahaya biru pucat. Cahaya itu memproyeksikan sesuatu ke udara di depan Reginald.
+
+Sebuah peta. Tapi bukan peta Griya Tentram Sejahtera III atau bahkan peta Bumi. Itu adalah peta bintang yang rumit dan berputar perlahan, penuh dengan konstelasi aneh dan nebula spiral yang tampak asing. Garis-garis cahaya menghubungkan beberapa titik, dan satu titik tertentu berdenyut-denyut, seolah menandakan tujuan. Pola kedipan kunang-kunang tampak berinteraksi dengan peta itu, menyebabkan beberapa bagiannya membesar atau berputar.
+
+Reginald terpaku, mulutnya ternganga. Helmnya. Tonjolan itu. Itu bukan spoiler. Itu adalah... proyektor? Proyektor peta bintang? Yang diaktifkan oleh kunang-kunang?
+
+"Ini... ini tidak ada di brosur," gumamnya, otaknya berputar mencoba memproses absurditas situasi. Kunang-kunang di sekelilingnya terus berkedip dengan antusiasme yang tampak jelas, seolah berkata, "Nah, ini dia! Akhirnya kau mengerti! Ayo berangkat!"
+
+Dari balik semak-semak di tepi taman, sepasang mata mengintip melalui teropong. Agnes Periwinkle menahan napas. "Sudah kuduga," bisiknya pada Bartholomew si gnome yang entah bagaimana berhasil ia bawa tanpa suara. "Invasi. Mereka memanggil kapal induk mereka dengan helm itu. Aku harus menghubungi pihak berwenang! Atau setidaknya, menulis postingan blog yang sangat mendesak."
+
+Reginald Puddlewick berdiri sendirian di tengah taman gelap, diterangi oleh cahaya biru dari peta bintang holografik yang diproyeksikan dari helm sepedanya, dikelilingi oleh sekawanan kunang-kunang yang tampaknya memiliki rencana perjalanan antargalaksi. Ia sama sekali tidak tahu apa yang harus dilakukan selanjutnya. Haruskah ia mencoba mengikuti peta itu? Haruskah ia melepas helmnya dan lari? Haruskah ia menawarkan permen kepada kunang-kunang itu? Satu hal yang pasti, bersepeda keliling kompleks tidak akan pernah sama lagi. Dan mungkin, hanya mungkin, kaleng kacang polong daruratnya tidak cukup untuk menghadapi situasi ini.
+
+---
+**Illustration:** "A bewildered middle-aged man, Reginald Puddlewick, wearing a ridiculously bright yellow bicycle helmet, stands frozen in a dark park at night. A dense swarm of fireflies surrounds his head, blinking in complex, synchronized patterns. The strange bulge on the back of his helmet projects a detailed, glowing blue holographic star map into the air in front of him. In the bushes nearby, a nosy neighbor woman peers through binoculars with a look of panicked certainty. Absurdist, slightly comical style."
