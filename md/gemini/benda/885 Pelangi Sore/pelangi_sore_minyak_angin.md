@@ -1,0 +1,116 @@
+# Aroma Tujuh Warna Senja
+
+## Kliwon dan Kehidupan Normal yang Terlalu Normal
+
+Kliwon Basuki adalah seorang pria yang kehidupannya bisa diringkas dalam satu kata: biasa. Bukan biasa yang membosankan sampai ingin melompat ke kawah gunung berapi, tapi biasa yang nyaman, bisa diprediksi, dan agak... datar. Pagi hari di Kelurahan Liku Langit ia habiskan dengan menyeduh kopi tubruk yang ampasnya selalu tersisa dalam jumlah yang sama persis, membaca koran lokal yang berita utamanya seringkali tentang kucing hilang atau lomba gaple antar RW, lalu berangkat kerja sebagai staf administrasi tingkat menengah di kantor kecamatan – sebuah posisi yang definisinya adalah sinonim dari kata 'biasa'.
+
+Kelurahan Liku Langit sendiri, tempat Kliwon menjalani siklus kehidupannya yang teratur ini, juga tidak kalah biasa. Kecuali satu hal. Kelurahan ini, entah karena posisi geografisnya yang unik terjepit di antara dua bukit kembar yang bentuknya mirip roti sobek raksasa atau karena alasan meteorologis yang hanya dipahami oleh awan kumulonimbus itu sendiri, diberkahi (atau dikutuk, tergantung perspektif) dengan frekuensi kemunculan pelangi sore yang jauh di atas rata-rata nasional. Pelangi-pelangi ini indah, tentu saja, lengkungan warna-warni yang membentang megah setelah hujan gerimis sore, menjadi latar belakang yang agak puitis untuk aktivitas warga seperti menjemur kerupuk atau bermain catur di pos ronda. Tapi karena terlalu sering muncul, pelangi di Liku Langit sudah kehilangan daya magisnya. Warga melihatnya seperti melihat tiang listrik atau pedagang siomay keliling – bagian dari lanskap sehari-hari.
+
+Hingga sore itu. Sore yang dimulai seperti sore-sore biasa lainnya. Gerimis reda, matahari sore mengintip malu-malu, dan seperti yang sudah diduga, sebuah pelangi mulai terbentuk di ufuk timur. Namun, kali ini ada yang berbeda. Pelangi itu... terlalu *pelangi*. Warnanya lebih tajam, lebih jernih, seolah baru saja dicuci dan disetrika oleh malaikat yang kelebihan waktu luang. Lengkungannya begitu presisi, nyaris seperti digambar menggunakan jangka raksasa milik dewa geometri. Dan yang paling aneh, saat Kliwon menatapnya dari jendela ruang tamunya yang menghadap ke timur, hidungnya menangkap sesuatu yang sangat tidak pada tempatnya. Aroma yang tajam, menusuk, namun familiar. Aroma... minyak angin?
+
+Kliwon mengernyit. Ia mengendus udara lagi. Ya, tidak salah lagi. Campuran menthol, kamper, dan entah apa lagi yang biasa ia gunakan untuk meredakan pusing atau gigitan nyamuk. Tapi dari mana datangnya? Ia memeriksa sekeliling ruangan. Tidak ada botol minyak angin terbuka. Ia melongok ke luar jendela. Tetangganya, Pak Sobirin, sedang asyik memandikan burung perkututnya, jelas tidak sedang melakukan ritual pijat massal. Aneh. Sangat aneh.
+
+Di ujung jalan, di sebuah toko kelontong yang merangkap sebagai pusat informasi gosip kelurahan bernama "Sumber Waras Sejati", pemiliknya, Ibu Mentholia Wangi, juga sedang menatap pelangi dengan ekspresi berbeda. Ibu Mentholia adalah wanita paruh baya energik yang juga menjabat sebagai distributor tunggal minyak angin legendaris merek "Angin Segar Cap Badak Terbang" di Liku Langit. Baginya, aroma minyak angin yang samar namun jelas tercium di udara bersamaan dengan munculnya pelangi bukanlah hal aneh, melainkan sebuah... mukjizat pemasaran.
+
+"Lihat, Jeng Sri!" serunya pada pelanggan setianya yang sedang memilih terasi. "Bahkan langit pun tahu khasiat Badak Terbang! Ini pasti pertanda! Pelangi Aromaterapi! Eksklusif di Liku Langit!" Jeng Sri hanya mengangguk sambil terus mencium-cium terasi, lebih tertarik pada aroma udang fermentasi daripada fenomena atmosferik beraroma balsam.
+
+Sementara itu, di sebuah rumah kecil yang agak terpencil di pinggang bukit roti sobek sebelah utara, Profesor Kalerius Prismawan, seorang akademisi eksentrik yang mendedikasikan hidupnya untuk studi pelangi (sebuah bidang yang, harus diakui, tidak terlalu banyak peminatnya), sedang mengkalibrasi higrometer buatannya yang terbuat dari rambut ekor kuda impor dan kaleng biskuit bekas. Ia belum menyadari keanehan di langit sore itu, terlalu sibuk dengan grafiknya yang menunjukkan tingkat kelembaban udara yang "secara statistik signifikan lebih lembab dari Selasa kemarin".
+
+Kehidupan biasa di Kelurahan Liku Langit baru saja akan menjadi sedikit... tidak biasa. Dan semuanya dimulai dengan pelangi sore yang berbau seperti lemari obat nenek-nenek.
+
+## Kehebohan Spektral dan Promosi Gaib
+
+Berita tentang pelangi beraroma menyebar lebih cepat daripada gosip tentang Pak Lurah yang salah pakai sepatu saat upacara bendera. Dalam hitungan jam, Kelurahan Liku Langit terbagi menjadi beberapa kubu. Kubu Optimis, yang dipimpin secara tidak resmi oleh Ibu Mentholia, meyakini ini adalah berkah tersembunyi, semacam spa langit gratis yang akan meningkatkan kesehatan dan vitalitas warga. Mereka mulai menghirup udara dalam-dalam setiap kali pelangi muncul, berharap mendapatkan efek relaksasi instan.
+
+Lalu ada Kubu Pesimis, yang mencurigai adanya konspirasi. "Ini pasti limbah pabrik baru di kota sebelah!" gerutu Pak Sobirin sambil mengelap sangkar perkututnya dengan cemas. "Atau jangan-jangan alien mencoba mengendalikan pikiran kita dengan gas menthol!" spekulasi lain terdengar di warung kopi Pak Gembul, tempat teori konspirasi tumbuh lebih subur daripada jamur di musim hujan.
+
+Dan ada Kubu Bingung, yang jumlahnya paling banyak, termasuk Kliwon Basuki. Mereka tidak tahu harus berpikir apa. Di satu sisi, aroma minyak angin itu nyata. Di sisi lain, gagasan tentang pelangi yang mengeluarkan bau balsam terdengar seperti sesuatu yang keluar dari mimpi demam setelah makan durian terlalu banyak.
+
+Ibu Mentholia, tidak menyia-nyiakan kesempatan emas ini, segera melancarkan kampanye pemasaran gerilya. Ia memasang spanduk di depan tokonya: "Rasakan Sensasi Pelangi Langit, Hirup Khasiat Badak Terbang! Diskon 10% Setiap Pelangi Muncul!" Ia bahkan mencoba menciptakan slogan baru: "Badak Terbang: Aroma Resmi Pelangi Liku Langit!" Hasilnya? Penjualan minyak anginnya memang sedikit meningkat, meskipun lebih banyak didorong oleh rasa penasaran daripada keyakinan pada klaim aroma pelanginya.
+
+Kliwon, sementara itu, semakin menderita. Hidungnya yang tampaknya lebih sensitif dari rata-rata warga Liku Langit membuatnya merasa seperti terjebak di dalam botol minyak angin raksasa setiap kali pelangi itu menampakkan diri. Ia mencoba menutup jendela rapat-rapat, menyumbat lubang ventilasi dengan kain bekas, bahkan sempat terpikir untuk memakai masker gas peninggalan almarhum kakeknya yang pernah bertugas sebagai hansip kehormatan. Usahanya sia-sia. Aroma itu seperti hantu tak kasat mata, merembes masuk melalui celah terkecil sekalipun.
+
+Dalam keputusasaannya, Kliwon mulai memperhatikan detail-detail kecil di sekitarnya. Pandangannya tertuju pada sebuah botol kaca kecil berwarna hijau kusam yang tergeletak di sudut meja dekat jendela. Botol itu adalah minyak angin "Angin Segar Cap Badak Terbang", tapi bukan yang biasa dijual Ibu Mentholia. Ini adalah edisi sangat lawas, mungkin peninggalan dari orang tuanya, atau bahkan kakeknya. Labelnya sudah pudar, gambar badak bersayapnya tampak lebih kurus dan kurang optimis dibandingkan versi modern. Yang paling penting, Kliwon ingat bahwa tutup botol logamnya agak longgar. Tidak pernah benar-benar bisa tertutup rapat. Ia mengambil botol itu, mengendusnya. Aromanya memang kuat, tapi tidak sekuat aroma yang ia cium saat pelangi muncul. Ia mengangkat bahu, menganggapnya kebetulan, lalu meletakkannya kembali di dekat jendela. Sebuah detail kecil yang tampak tidak berarti di tengah kehebohan pelangi beraroma.
+
+Media lokal, "Suara Liku Langit" (sebuah koran mingguan yang dicetak di atas kertas daur ulang berkualitas rendah), tentu saja ikut memanaskan suasana. Mereka menerbitkan artikel utama dengan judul bombastis: "FENOMENA AJAIB ATAU ANCAMAN KIMIA? PELANGI MINYAK ANGIN GEMPARKAN WARGA!" Artikel itu menampilkan wawancara dengan Ibu Mentholia yang penuh semangat, kutipan cemas dari Pak Sobirin, dan sebuah kolom opini dari 'pengamat fenomena gaib lokal' (yang ternyata adalah penjual batu akik di pasar malam) yang berspekulasi tentang portal dimensi lain yang terbuka di balik pelangi. Fokus semua orang tertuju pada pelangi itu sendiri, pada warnanya yang aneh, pada aromanya yang membingungkan. Tidak ada yang curiga bahwa sumber masalahnya mungkin jauh lebih dekat, dan jauh lebih... berminyak.
+
+## Sang Profesor Turun Gunung (atau Bukit)
+
+Kehebohan akhirnya sampai ke telinga Profesor Kalerius Prismawan. Awalnya, ia mengabaikannya sebagai "histeria massa yang dipicu oleh sugesti olfaktori kolektif"—istilah ilmiah yang diciptakannya sendiri untuk 'orang sekampung salah cium bau'. Namun, ketika aroma minyak angin yang samar mulai tercium bahkan sampai ke laboratorium sederhananya di pinggang bukit, lengkap dengan laporan dari asistennya (seekor kucing belang tiga bernama Newton yang hanya bisa mengeong) bahwa ia melihat kilatan warna ekstra di antara hijau dan biru pada pelangi sore itu, rasa penasarannya terusik.
+
+"Ini tidak bisa dibiarkan!" gumam Profesor Kalerius pada Newton, yang hanya menjawab dengan mengeong malas. "Fenomena atmosferik harus dijelaskan secara rasional, bukan dengan klaim minyak angin terbang! Ini penghinaan terhadap optika geometris!"
+
+Maka, sang profesor pun turun gunung (atau lebih tepatnya, menuruni lereng bukit yang tidak terlalu curam) dengan membawa persenjataan ilmiahnya: sebuah spektrometer portabel rakitan sendiri yang melibatkan prisma kaca dari lampu gantung bekas dan kotak sepatu, sebuah anemometer yang baling-balingnya terbuat dari sendok es krim, dan yang paling aneh, sebuah 'alat pengumpul sampel udara' yang terdiri dari corong besar yang terhubung ke tabung reaksi melalui selang akuarium, yang rencananya akan ia gunakan untuk 'menangkap' molekul aroma pelangi.
+
+Kedatangan Profesor Kalerius di pusat keramaian—warung kopi Pak Gembul, yang kini lebih mirip forum ilmiah dadakan—disambut dengan campuran antara rasa hormat dan skeptisisme.
+
+"Ah, Profesor!" sapa Ibu Mentholia dengan senyum lebar, melihat potensi dukungan ilmiah untuk klaimnya. "Anda pasti setuju, kan, kalau ini bukti keajaiban alam yang bersinergi dengan produk lokal unggulan?"
+
+Profesor Kalerius mendengus, memperbaiki posisi kacamatanya yang melorot. "Ibu Mentholia, dengan segala hormat terhadap... badak terbang Anda," katanya dengan nada kering, "pelangi adalah fenomena optik yang disebabkan oleh refraksi, dispersi, dan refleksi cahaya matahari oleh tetesan air hujan. Tidak ada mekanisme fisika yang dikenal yang memungkinkan pelangi mengeluarkan senyawa volatil aromatik seperti menthol atau kamper."
+
+"Tapi baunya nyata, Prof!" sahut Pak Sobirin. "Hidung saya tidak mungkin salah!"
+
+"Hidung manusia adalah instrumen yang sangat tidak bisa diandalkan, Pak," balas Profesor Kalerius. "Mudah dipengaruhi sugesti, memori, bahkan kondisi sinus. Yang kita butuhkan adalah data empiris!" Ia mulai merakit spektrometernya di atas meja warung, mengabaikan genangan kopi dan remah-remah gorengan.
+
+Sementara Profesor Kalerius sibuk mengarahkan kotak sepatunya ke arah langit (pelangi sudah mulai memudar), Kliwon Basuki, yang kebetulan mampir ke warung untuk membeli obat sakit kepala (ironisnya, bukan minyak angin), mulai merasa gelisah. Argumen Profesor Kalerius tentang 'tidak ada mekanisme fisika' membuatnya teringat kembali pada botol minyak angin tua di rumahnya. Mungkinkah ada hubungannya? Tapi bagaimana? Mana mungkin sebotol kecil minyak angin bisa mempengaruhi seluruh kelurahan?
+
+Ide gila mulai terbentuk di benak Kliwon. Bagaimana jika... bagaimana jika bukan pelanginya yang berbau, tapi sesuatu yang lain *bereaksi* terhadap pelangi? Ia bergegas pulang, meninggalkan perdebatan sengit antara Ibu Mentholia ("Ini pasti gelombang energi penyembuhan!") dan Profesor Kalerius ("Itu hanya difraksi atmosferik biasa! Mungkin sedikit anomali pada panjang gelombang 520 nanometer, tapi tidak signifikan!").
+
+Di rumahnya, Kliwon melakukan eksperimen sederhana. Saat pelangi sore berikutnya muncul, dengan aroma minyak anginnya yang khas mulai menguar, ia mengambil botol minyak angin tua itu dan memindahkannya dari meja dekat jendela ke dalam lemari pakaian di kamar tidur, lalu menutup pintunya rapat-rapat. Ia kembali ke ruang tamu, mengendus udara dekat jendela. Anehnya, aroma minyak angin di sana terasa *berkurang* secara signifikan. Namun, ketika ia membuka pintu lemari pakaian, aroma tajam yang sama menyeruak keluar dari dalam lemari.
+
+"Tidak mungkin..." gumam Kliwon. Ia mencoba lagi. Meletakkan botol itu di dapur. Aroma terkuat muncul di dapur. Meletakkannya di kamar mandi. Kamar mandi mendadak beraroma seperti panti pijat. Kesimpulannya tak terhindarkan, betapapun absurdnya: botol minyak angin tua itu adalah sumber aroma, dan entah bagaimana, pelangi sore bertindak sebagai pemicunya.
+
+Sementara itu, di warung kopi, Profesor Kalerius akhirnya mendapatkan data awal dari spektrometernya. "Menarik..." gumamnya sambil mengamati grafik kasar di layar laptop bututnya. "Ada lonjakan energi yang tidak biasa pada spektrum hijau kebiruan... dan... apa ini? Jejak senyawa organik volatil? Tidak... tidak mungkin berasal dari pelangi itu sendiri... tapi seolah... *dipicu* oleh cahaya pada panjang gelombang spesifik itu?"
+
+Dua keping puzzle yang berbeda, di dua lokasi yang berbeda, mulai mendekati gambaran yang sama. Gambaran yang melibatkan pelangi, sebotol minyak angin tua, dan seorang alkemis gagal dari masa lalu.
+
+## Konsentrat Badak Euforia dan Klimaks Pijat Massal
+
+Profesor Kalerius, dengan data spektrometernya yang membingungkan, memutuskan untuk melakukan pendekatan yang lebih holistik (atau mungkin hanya lebih putus asa). Ia mulai meneliti sejarah lokal, mencari anomali atau kejadian aneh yang mungkin terkait dengan fenomena atmosfer atau... aroma terapi. Di perpustakaan kecamatan yang berdebu, di antara tumpukan arsip sensus penduduk dan laporan panen singkong tahunan, ia menemukan sebuah catatan kaki yang nyaris tak terbaca dalam buku sejarah Kelurahan Liku Langit edisi pertama. Catatan itu menyebutkan tentang seorang 'peracik parfum eksentrik' bernama Ki Ageng Badak Miber (leluhur jauh dari garis keturunan pendiri merek Badak Terbang?) yang tinggal di wilayah itu pada abad ke-19. Ki Ageng terkenal karena eksperimennya yang gagal dalam menciptakan 'parfum abadi' dan 'minyak pembangkit semangat'. Salah satu eksperimennya yang paling terkenal, menurut catatan itu, melibatkan 'ekstrak langka dari kelenjar badak mistis' (kemungkinan besar hanya terpentin dan imajinasi berlebih) yang direaksikan dengan 'cahaya tujuh warna senja'. Catatan itu berakhir dengan samar, hanya menyebutkan bahwa laboratorium Ki Ageng terbakar habis dalam sebuah insiden misterius yang menyebabkan seluruh desa mencium bau 'balsam dan kebahagiaan' selama tiga hari.
+
+"Senyawa badak volatil... direaksikan dengan cahaya tujuh warna senja..." Profesor Kalerius membaca ulang catatan itu. "Jangan-jangan..."
+
+Secara bersamaan, Kliwon Basuki, setelah eksperimen pemindahan botolnya yang sukses, merasa perlu membagikan penemuannya. Pilihan pertamanya adalah Profesor Kalerius, satu-satunya orang yang mungkin bisa memahami (atau setidaknya tidak langsung menertawakannya). Ia membawa botol minyak angin tua itu dengan hati-hati, membungkusnya dengan beberapa lapis kantong plastik untuk menahan aromanya, dan bergegas menuju rumah Profesor di pinggang bukit.
+
+Namun, nasib memiliki selera humor yang aneh. Di tengah jalan, ia berpapasan dengan Ibu Mentholia, yang baru saja selesai menempelkan poster promosi terbarunya ("Pelangi Sehat, Badak Kuat!"). Ibu Mentholia, dengan indra penciumannya yang terlatih untuk mendeteksi aroma produk andalannya dari jarak jauh, segera mencium bau samar minyak angin yang keluar dari bungkusan Kliwon.
+
+"Pak Kliwon! Apa itu yang Anda bawa?" tanyanya curiga, matanya menyipit. "Baunya seperti... Badak Terbang edisi *vintage*?"
+
+Kliwon, yang tidak pandai berbohong, tergagap. "Ini... ini hanya minyak angin tua, Bu. Mau saya tanyakan ke Profesor Kalerius, mungkin ini..."
+
+"Minyak angin tua?" Mata Ibu Mentholia berbinar. "Jangan-jangan ini... *sumber* aroma pelangi itu? Biang keroknya? Atau justru... formula rahasianya?" Naluri bisnisnya mengambil alih. "Pak Kliwon, serahkan botol itu pada ahlinya! Saya bisa menganalisisnya, mungkin mereplikasinya! Bayangkan potensi pasarnya! Minyak Angin Aktivasi Pelangi!"
+
+Sebelum Kliwon bisa bereaksi, Ibu Mentholia mencoba merebut bungkusan plastik itu. Kliwon, secara refleks, menariknya kembali. "Tidak, Bu! Ini berbahaya, sepertinya!"
+
+Tepat pada saat itu, Profesor Kalerius, yang juga sedang dalam perjalanan turun untuk mencari Kliwon (setelah mendapat firasat ilmiah yang kuat), muncul di tikungan jalan. Ia melihat perebutan botol itu dan langsung mengerti.
+
+"Hentikan!" seru Profesor Kalerius. "Benda itu mungkin sangat tidak stabil! Menurut riset awal saya, itu bisa jadi Konsentrat Esensi Badak Euforia peninggalan Ki Ageng Badak Miber!"
+
+"Konsentrat apa?" tanya Ibu Mentholia, semakin yakin bahwa botol itu berisi harta karun.
+
+"Intinya, jangan sampai pecah!" teriak Profesor Kalerius.
+
+Terlambat. Dalam kekacauan itu, Kliwon tersandung akar pohon mahoni yang (seperti banyak hal di Liku Langit) tumbuh di tempat yang agak tidak strategis. Bungkusan plastik terlepas dari tangannya, melayang sejenak di udara sore yang mulai dihiasi lengkungan pelangi baru, sebelum akhirnya jatuh menghantam batu dengan bunyi 'Prak!' yang memilukan.
+
+Botol kaca hijau tua itu pecah berkeping-keping. Cairan kental berwarna kekuningan di dalamnya tumpah dan—terkena sinar langsung dari pelangi sore yang sedang bersinar paling terang—menguap seketika dengan desisan lembut. Awan tipis beraroma minyak angin super pekat menyebar cepat ke seluruh penjuru Kelurahan Liku Langit.
+
+Efeknya instan dan serempak. Dimulai dengan bersin. Bukan bersin biasa, tapi bersin kolektif yang menggema dari ujung kelurahan satu ke ujung lainnya. Lalu diikuti oleh tawa cekikikan yang tak tertahankan. Pak Sobirin tiba-tiba merasa sangat ingin memijat bahu burung perkututnya. Ibu Mentholia, alih-alih marah karena formula rahasianya hilang, malah mulai menawarkan pijat gratis kepada Profesor Kalerius. Sang Profesor sendiri, meskipun berusaha mempertahankan sikap ilmiahnya, tidak bisa menahan keinginan aneh untuk mengurut pelipis Kliwon sambil menjelaskan teori resonansi kuantum pada senyawa aromatik.
+
+Seluruh Kelurahan Liku Langit, selama beberapa jam ke depan, berubah menjadi sesi pijat massal dan festival cekikikan dadakan. Orang-orang saling memijat bahu orang asing di jalan, mengoleskan balsam imajiner ke dahi patung pahlawan di taman kota, dan tertawa tanpa alasan jelas setiap kali melihat warna hijau atau biru pada pelangi yang perlahan memudar. Itu adalah sore yang paling aneh, paling membingungkan, namun entah mengapa, paling melegakan dalam sejarah Liku Langit.
+
+## Kembalinya Kenormalan (Yang Sedikit Berbeda)
+
+Seperti semua hal aneh yang terjadi secara tiba-tiba, efek Konsentrat Esensi Badak Euforia pun memudar seiring dengan menghilangnya pelangi terakhir dari langit senja. Satu per satu, warga Kelurahan Liku Langit berhenti cekikikan, melepaskan pijatan mereka dari bahu orang atau benda terdekat, dan saling memandang dengan ekspresi bingung bercampur malu. Keheningan canggung menyelimuti kelurahan, hanya dipecahkan oleh suara sesekali orang yang masih bersin karena sisa-sisa aroma di udara.
+
+Pelangi sore yang muncul keesokan harinya, dan hari-hari berikutnya, kembali normal. Indah, berwarna-warni, tapi sama sekali tidak beraroma. Kehidupan di Liku Langit perlahan kembali ke ritme biasanya yang datar.
+
+Ibu Mentholia, meskipun kecewa berat karena kehilangan potensi produk revolusionernya, tidak patah semangat. Ia mencoba berbagai cara untuk mereplikasi 'efek pelangi' itu, mencampurkan minyak angin Badak Terbang dengan ekstrak bunga tujuh rupa, menyinarinya dengan lampu disko warna-warni, bahkan mencoba membacakan mantra Jawa kuno yang ia temukan di internet. Hasilnya nihil. Ia akhirnya menyerah dan kembali fokus menjual minyak angin standarnya, meskipun sekarang dengan sedikit tambahan cerita dramatis tentang 'hari ketika langit beraroma Badak Terbang'.
+
+Profesor Kalerius Prismawan menuangkan seluruh pengalamannya ke dalam sebuah makalah ilmiah setebal 80 halaman berjudul "Investigasi Fenomena Resonansi Spektral Aromatik Spontan pada Senyawa Badak Volatil Hipotetis dalam Konteks Anomali Atmosferik Lokal: Studi Kasus Kelurahan Liku Langit". Makalah itu penuh dengan grafik rumit, persamaan fisika yang meragukan, dan spekulasi tentang sifat psikoaktif menthol terkonsentrasi. Sayangnya, semua jurnal ilmiah ternama yang ia kirimi menolak menerbitkannya dengan alasan mulai dari "kurang bukti empiris" hingga "terlalu mirip plot komik strip surealis". Sang profesor akhirnya membingkai halaman pertama makalah itu dan menggantungnya di dinding laboratoriumnya, di sebelah foto kucingnya, Newton.
+
+Dan Kliwon Basuki? Ia akhirnya mendapatkan kembali ketenangan sore harinya. Tidak ada lagi aroma minyak angin misterius yang mengganggu hidungnya. Namun, pengalaman itu meninggalkan sedikit bekas. Ia mendapati dirinya sedikit bergidik setiap kali melihat pelangi, dan ia memutuskan untuk membuang semua persediaan minyak angin di rumahnya, beralih total ke minyak kayu putih cap Ayam Jago yang aromanya jauh lebih 'membumi'. Kehidupannya kembali normal, mungkin bahkan sedikit lebih normal dari sebelumnya, karena sekarang ia punya cerita aneh untuk dikenang (atau coba dilupakan).
+
+Kelurahan Liku Langit kembali menjadi tempat yang biasa-biasa saja, terkenal hanya karena pelanginya yang sering muncul. Meskipun, jika Anda perhatikan baik-baik, kadang-kadang masih terdengar suara orang bersin tanpa alasan yang jelas saat pelangi sore sedang memamerkan warnanya. Bukan karena aroma, tapi mungkin hanya... sisa-sisa ingatan kolektif akan hari ketika seluruh kelurahan berubah menjadi spa pijat raksasa beraroma menthol. Sebuah kenormalan baru yang sedikit lebih... harum.
+
+---
+**Illustration:** "An absurd, chaotic scene inside a modest Indonesian living room during sunset. A brightly colored rainbow is visible through the window. In the center, a middle-aged man (Kliwon) has just tripped, causing a small, old-fashioned green glass bottle labeled with a faded flying rhino to shatter on the floor, releasing a visible yellowish vapor towards the rainbow light. An energetic middle-aged woman in a shopkeeper's apron (Ibu Mentholia) is lunging towards the broken bottle, while an eccentric, bespectacled professor (Profesor Kalerius) in a slightly disheveled lab coat gestures wildly, holding a strange homemade scientific instrument made of a shoebox and a funnel. All three characters are mid-sneeze and simultaneously trying to awkwardly massage each other's shoulders or heads with comical expressions of confused euphoria. The style should be reminiscent of quirky, humorous illustrations, capturing the peak moment of the absurd chaos. Detailed, vibrant, slightly exaggerated features."

@@ -1,0 +1,62 @@
+# Perihal Sarapan Pagi dan Ledakan Bintang Tetangga
+
+## Arsip, Ambisi, dan Alat Makan yang Meragukan
+
+Pargito Kelumun adalah tipe individu yang keberadaannya begitu halus sehingga sering kali perlu tiga kali pengecekan daftar hadir hanya untuk memastikan dia benar-benar masuk kerja. Pekerjaannya di Arsip Sentral Konfederasi Galaksi Kluster 7B—sebuah bangunan megah berwarna krem pucat yang arsitekturnya sengaja dirancang untuk mempromosikan rasa bosan yang mendalam—adalah mengurutkan. Mengurutkan apa? Apa saja yang bisa diurutkan dan, yang lebih penting, apa saja yang membutuhkan formulir pengurutan rangkap tujuh dengan kode warna yang membingungkan. Hari itu, nasib baik (atau buruk, tergantung sudut pandang mana yang Anda anut, dan jujur saja, kebanyakan sudut pandang cenderung melihatnya sebagai buruk) memberinya tumpukan Formulir F-773-Gamma: Permohonan Penggantian Bohlam Lorong Sub-Basement Gamma.
+
+Pargito, seperti biasa, mendekati tugasnya dengan kesungguhan yang biasanya hanya ditemukan pada orang-orang yang mencoba melipat sprei pas tanpa bantuan. Di mejanya, selain tumpukan formulir yang mengancam stabilitas gravitasi lokal, tergeletak bekal makan siangnya: sebuah buah Xylosian. Buah ini terkenal bukan karena rasanya yang, terus terang, biasa saja—seperti kardus basah yang diberi sedikit pemanis buatan—tetapi karena kulitnya yang sekeras prinsip politisi yang baru terpilih. Untuk mengatasi tantangan kuliner ini, Pargito selalu membawa senjata andalannya: "Si Pengupas Takdir".
+
+Nama itu terdengar megah, tapi kenyataannya jauh dari itu. "Si Pengupas Takdir" adalah pisau dapur sederhana, sedikit penyok di ujungnya, dengan gagang plastik berwarna oranye pudar yang dibelinya dari obralan "Barang Sitaan Antarplanet" dengan diskon 90%. Pargito yakin pisau itu memiliki sejarah kelam dan heroik, mungkin pernah digunakan oleh koki pemberontak legendaris atau pembunuh bayaran yang menyamar jadi tukang masak. Kenyataannya, kemungkinan besar pisau itu disita karena pemilik sebelumnya lupa membayar denda parkir pesawat ulang-aliknya. Narator kisah ini, yang kebetulan punya akses ke catatan penjualan obralan tersebut—jangan tanya bagaimana—bisa mengonfirmasi teori kedua. Tapi jangan beritahu Pargito, itu akan menghancurkan ilusi kecilnya.
+
+Saat Pargito mengangkat "Si Pengupas Takdir", siap menaklukkan kekerasan kulit buah Xylosian, sesuatu yang aneh terjadi. Bukan, bukan karena pisaunya tiba-tiba bersinar atau berbicara dalam bahasa purba. Itu akan terlalu klise. Yang terjadi adalah, saat ujung pisau menyentuh permukaan buah dengan tekanan yang mantap (Pargito telah melatih teknik ini selama bertahun-tahun), seluruh bangunan Arsip Sentral bergetar hebat. Bukan getaran gempa biasa, lebih seperti getaran mesin cuci raksasa yang sedang mencoba mencuci satu sepatu bot timah. Alarm mulai meraung-raung, lampu berkedip-kedip seperti disko murahan, dan dari speaker interkom terdengar suara panik yang mencoba mengatakan sesuatu tentang "anomali tak terduga" dan "segera evakuasi ke zona aman terdekat, jika Anda bisa menemukannya di antara tumpukan formulir."
+
+## Birokrasi Menghadapi Bencana (dan Sebaliknya)
+
+Kekacauan adalah undangan terbuka bagi birokrasi untuk menunjukkan kehebatannya, atau lebih tepatnya, ketidakhebatannya yang spektakuler. Inspektur Jenderal Glabag-Glibug, seorang pria (atau setidaknya, makhluk humanoid yang mengisi formulir sebagai "pria") dengan wajah yang tampak seperti dipahat dari puding basi dan kumis yang menentang hukum fisika, muncul entah dari mana.
+
+"Ada apa ini?!" bentaknya, lebih ditujukan pada udara daripada pada siapa pun secara khusus. "Prosedur alarm darurat nomor 4B ayat 7 menyatakan bahwa aktivasi harus didahului oleh pengisian Formulir Peringatan Dini rangkap tiga! Siapa yang bertanggung jawab atas pelanggaran ini?!"
+
+Sebelum ada yang sempat menjawab (atau mencoba mencari Formulir Peringatan Dini di antara kekacauan), sesosok makhluk lain tergopoh-gopoh mendekat. Dia adalah Dr. Zamrudius Pudar, kepala departemen "Fenomena Kosmik yang Mungkin Terjadi Tapi Mungkin Juga Tidak" yang baru dibentuk. Dr. Pudar adalah tipe ilmuwan yang antusiasmenya berbanding terbalik dengan akurasi prediksinya.
+
+"Inspektur Jenderal!" seru Dr. Pudar, kacamatanya melorot ke ujung hidungnya. "Detektor kami menangkap lonjakan energi masif dari arah konstelasi Kecoak Terbang! Skalanya... Skalanya belum pernah terjadi sebelumnya! Saya curiga... ini supernova prematur!"
+
+Glabag-Glibug mendengus. "Supernova? Prematur? Itu bukan alasan untuk mengabaikan prosedur pengisian formulir, Dokter! Apakah supernova itu sudah mengisi Formulir Permohonan Meledak?"
+
+Sementara kedua pejabat tinggi itu berdebat tentang prioritas antara kiamat kosmik dan tata kelola administrasi, Pargito merasakan sesuatu yang aneh. "Si Pengupas Takdir", yang masih tergenggam erat di tangannya, terasa sedikit hangat. Bukan hangat biasa, tapi hangat yang berdenyut lembut, disertai dengungan frekuensi rendah yang hampir tak terdengar. Ketakutan yang dingin menjalari tulang punggung Pargito. Mungkinkah... tidak, itu tidak mungkin. Itu hanya pisau dapur. Pisau dapur murahan. Tapi narator kisah ini, yang diam-diam mengamati dari sudut pandang yang sedikit lebih tinggi dan jauh lebih sinis, berpikir, *Oh, Pargito sayang, kau tidak tahu setengahnya saja.* Dengan gerakan cepat dan bersalah, Pargito menyelipkan pisaunya kembali ke dalam tas bekalnya, berharap tidak ada yang memperhatikan. Pengalihan fokus pada perdebatan Glabag-Glibug dan Dr. Pudar sangat membantu.
+
+## Komite, Kopi, dan Kaus Kaki Kosmik
+
+Dalam waktu singkat, Inspektur Jenderal Glabag-Glibug melakukan apa yang paling dikuasainya: membentuk komite. Lahirlah Komite Investigasi Supernova Prematur (KISP), sebuah entitas birokrasi baru yang tujuan utamanya tampaknya adalah menghabiskan anggaran secepat mungkin sambil menghasilkan sesedikit mungkin kesimpulan konkret. Rapat pertama KISP langsung terjebak dalam perdebatan sengit selama tiga jam tentang apakah map untuk laporan investigasi sebaiknya berwarna biru langit atau biru laut, dan apakah kopi yang disajikan harus berasal dari biji Arabika atau Robusta (yang ternyata memicu perdebatan sampingan tentang etika perdagangan antarplanet).
+
+Di tengah hiruk-pikuk komite, ada satu anggota yang tampak sangat tidak nyaman: Blorf. Blorf adalah Duta Besar dari sistem Gelatina Prime, makhluk transparan berbentuk gumpalan besar yang berkomunikasi melalui perubahan warna dan aroma halus. Biasanya, Blorf memancarkan warna biru tenang dan aroma pinus segar. Namun, setiap kali Pargito Kelumun kebetulan lewat di dekat ruang rapat KISP (biasanya dalam perjalanan mengambil formulir lagi), Blorf seketika berubah menjadi ungu gelap pekat dan mengeluarkan aroma yang oleh alat penerjemah universal diidentifikasi sebagai "Keinginan kuat yang tak tertahankan untuk menyantap jeli rasa anggur dalam jumlah besar." Tidak ada yang menganggap ini aneh; semua orang hanya berasumsi Blorf memang sangat menyukai jeli anggur.
+
+Sementara itu, Dr. Pudar, yang secara teknis adalah satu-satunya anggota KISP yang benar-benar mencoba menyelidiki supernova, kembali dengan penemuan yang membingungkan. "Inspektur Jenderal! Anggota Komite yang terhormat!" serunya dalam rapat kedua KISP (yang sedang membahas jenis stapler yang paling efisien). "Saya telah menganalisis tanda tangan energi dari supernova itu! Sangat aneh!"
+
+"Aneh bagaimana, Dokter?" tanya Glabag-Glibug, sambil menguji kekuatan jepretan stapler model baru pada setumpuk formulir kosong.
+
+"Tanda tangan energinya," kata Dr. Pudar, menelan ludah, "Cocok sekali dengan... dengan... yah, dengan emisi latar belakang dari alat pengiris roti listrik model ToastMaster Deluxe 3000 buatan Terra!"
+
+Ruangan menjadi sunyi senyap, kecuali suara *klik-klak* stapler Glabag-Glibug. "Alat pengiris roti?" ulang Inspektur Jenderal, alisnya terangkat. "Omong kosong! Ini pasti kesalahan departemen katering! Saya selalu bilang standar kebersihan mereka meragukan!"
+
+Di mejanya, jauh dari ruang rapat yang penuh absurditas itu, Pargito mulai merasa semakin gelisah. Narator di kepalanya (yang suaranya semakin mirip kritikus film yang sarkastik) terus berbisik tentang kemungkinan-kemungkinan aneh. *Bagaimana jika pisau itu bukan sekadar pisau? Bagaimana jika obralan itu adalah kedok? Bagaimana jika kau, Pargito, secara tidak sengaja memegang kunci kehancuran alam semesta... atau setidaknya kunci untuk sarapan yang sangat aneh?*
+
+Didorong rasa ingin tahu yang bercampur panik, Pargito mengeluarkan sebuah apel hijau biasa dari laci mejanya. Dengan tangan gemetar, dia mengambil "Si Pengupas Takdir". Perlahan, dia mulai mengupas kulit apel itu. Tidak ada getaran. Tidak ada alarm. Hanya... lampu neon di atas mejanya mulai berkedip-kedip pelan, mengikuti irama detak jantungnya yang semakin cepat.
+
+## Resolusi yang Tidak Memuaskan (Tapi Setidaknya Ada Sarapan)
+
+Pargito panik. Pisau ini jelas bukan pisau biasa. Ini adalah sumber masalah. Ini adalah alat pengiris roti kosmik yang menyamar. Ini adalah alasan mengapa Blorf ingin makan jeli anggur! (Oke, mungkin yang terakhir tidak berhubungan, tapi Pargito sedang tidak dalam kondisi berpikir jernih). Dia harus menyingkirkan pisau ini.
+
+Dia berlari ke sudut lorong, tempat tempat sampah daur ulang logam berdiri dengan angkuh. Dengan napas tertahan, dia melemparkan "Si Pengupas Takdir" ke dalam lubang tempat sampah.
+
+Alih-alih bunyi dentang logam yang memuaskan, yang terjadi adalah sesuatu yang jauh lebih aneh. Pisau itu, sesaat sebelum menyentuh dasar tempat sampah, tiba-tiba berputar di udara, memancarkan cahaya oranye redup. Kemudian, dengan suara *fwip* yang lembut, pisau itu seperti mengiris udara itu sendiri, membuka sebuah lubang kecil, tidak lebih besar dari piring makan. Dari lubang itu, mulai turun hujan... kaus kaki. Kaus kaki bekas, dalam berbagai warna dan ukuran, sebagian besar kehilangan pasangannya.
+
+Pargito terpaku, menyaksikan hujan kaus kaki yang absurd itu. Ternyata, "Si Pengupas Takdir" bukanlah alat pengiris roti kosmik. Itu adalah artefak kuno dari peradaban yang sangat maju tapi sangat buruk dalam menulis buku manual. Pisau itu dirancang untuk "mengupas lapisan-lapisan realitas," sebuah konsep yang terdengar keren tapi sangat tidak praktis. Instruksi penggunaannya hilang berabad-abad lalu, dan entah bagaimana artefak itu berakhir di tumpukan barang sitaan, disalahartikan sebagai pisau dapur biasa. Supernova itu? Efek samping tak sengaja. Seperti percikan api yang muncul saat Anda mencoba memotong kabel listrik aktif dengan gunting basah, hanya saja dalam skala galaksi. Upaya Pargito membuka buah Xylosian yang super keras rupanya memberikan energi yang cukup untuk 'mengupas' sedikit ruang-waktu di konstelasi Kecoak Terbang.
+
+Beberapa minggu kemudian, KISP mengeluarkan laporan akhirnya setebal 500 halaman (dicetak di atas kertas biru laut, setelah perdebatan panjang). Kesimpulannya: supernova itu disebabkan oleh "fluktuasi kuantum spontan yang kebetulan memiliki kemiripan sepintas dengan pola energi alat pemanggang roti domestik." Kasus ditutup. Glabag-Glibug dipuji karena kepemimpinannya yang tegas. Dr. Pudar diberi dana penelitian tambahan untuk menyelidiki hubungan antara sarapan pagi dan fenomena astrofisika.
+
+Pargito Kelumun kembali ke mejanya, ke tumpukan formulirnya. "Si Pengupas Takdir" telah menghilang ke dalam dimensi kaus kaki. Namun, di atas mejanya, buah Xylosian yang tadi pagi coba dikupasnya kini tergeletak dengan kulit terkupas sempurna. Dan di tengah daging buahnya yang berwarna krem, tertancap dengan rapi sebuah kaus kaki anak-anak bermotif polkadot hijau.
+
+Narator tersenyum tipis. *Yah,* pikirnya, *setidaknya dia dapat sarapan. Dan bonus kaus kaki. Tidak semua bencana kosmik berakhir seburuk itu.*
+
+---
+**Illustration:** "An absurd cartoon scene inside a drab, beige office building labeled 'Galactic Confederacy Archives Cluster 7B'. A nervous, nondescript office worker named Pargito Kelumun stares in shock at a strange Xylosian fruit on his desk, which is perfectly peeled but has a single green polka-dot sock sticking out of it. Outside the office window, a faint, cartoony star explosion (supernova) is visible in the distant space. Nearby, a pompous, pudding-faced official (Inspector General Glabag-Glibug) with an impossibly styled mustache is angrily arguing with a cleaning robot holding a stack of forms, oblivious to the cosmic weirdness."

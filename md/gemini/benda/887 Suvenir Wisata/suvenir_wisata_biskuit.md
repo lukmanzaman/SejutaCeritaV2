@@ -1,0 +1,106 @@
+# Opera Sabun Rasa Biskuit Ungu di Pesisir Plintiran
+
+Barnabas Pongs, seorang pria yang bentuk tubuhnya mengingatkan orang pada kentang yang mencoba menyamar sebagai manusia, adalah pemilik dan kurator tunggal "Kenangan Kilat Kliwon". Toko suvenir ini berlokasi strategis di Pesisir Plintiran, sebuah kota wisata yang daya tarik utamanya adalah fakta bahwa ia belum sepenuhnya tenggelam ke laut, setidaknya belum untuk minggu ini. Rak-rak tokonya dipenuhi artefak yang eksistensinya saja sudah merupakan pertanyaan filosofis yang rumit: gantungan kunci berbentuk ikan buntal yang jika dipencet malah mengeluarkan suara modem dial-up era 90-an, bola salju yang isinya bukan salju tapi serpihan ketombe sintetis berputar di sekitar miniatur tugu kota yang terkenal karena tidak mirip apa pun, dan tentu saja, kartu pos bergambar matahari terbenam yang warnanya lebih mirip tumpahan saus tomat basi.
+
+Bisnis, seperti biasanya di Pesisir Plintiran, berjalan lambat. Sangat lambat, sebetulnya. Cukup lambat hingga Barnabas punya waktu untuk memberi nama pada setiap lalat buah yang berani mampir dan menyusun silsilah keluarga mereka di belakang struk belanja lama. Sumber utama kekesalannya, selain gravitasi dan fakta bahwa kaus kakinya selalu hilang sebelah di mesin cuci, adalah Bu Cempaka. Wanita ini, dengan senyum permanen yang bisa menerangi landasan pacu dan optimisme yang mungkin ilegal di beberapa negara bagian, mengelola "Cinderamata Cemerlang Cempaka" tepat di seberang jalan. Toko Bu Cempaka menjual jenis suvenir yang berbeda: yang *laku*. Hal ini, bagi Barnabas, adalah penghinaan pribadi yang setara dengan menemukan marmut menari poco-poco di atas sereal paginya.
+
+## Kiriman Misterius dan Dilema Penganan
+
+Suatu Selasa pagi yang mendung dan berbau amis seperti biasanya, sebuah paket tergeletak di depan pintu Kenangan Kilat Kliwon. Bentuknya kaleng logam bundar, tanpa alamat pengirim, hanya stiker pudar bertuliskan "Sangat Penting Sekali Mungkin". Barnabas, yang tingkat kewaspadaannya terhadap paket tak dikenal biasanya setara dengan seekor sloth yang baru saja minum obat penenang, membukanya dengan rasa ingin tahu yang malas.
+
+Di dalamnya, tersusun rapi, adalah selusin biskuit bundar berwarna ungu pucat yang aneh. Warnanya bukan lavender yang menenangkan, lebih ke arah lebam yang sudah berumur tiga hari. Di tutup kalengnya ada tulisan samar: "Biskuit Bulan Sabit Biru – Gigitan Menuju Kemungkinan Tak Terbatas (atau Tidak)". Tidak ada daftar bahan, tidak ada tanggal kedaluwarsa, hanya aura misteri yang samar-samar beraroma vanila dan keputusasaan ringan.
+
+Barnabas mengendus salah satu biskuit. Aromanya membingungkan. Ada sedikit manis, sedikit asin, dan sesuatu yang mengingatkannya pada bau perpustakaan tua yang sedikit lembap. Penasaran, dia menggigit sepotong kecil. Rasanya… kenyal. Tidak renyah seperti biskuit seharusnya, tapi lebih seperti permen karet yang sudah kehilangan semangat hidupnya. Aftertaste-nya aneh, campuran antara bunga melati, debu kosmik, dan kaus kaki pemain sepak bola setelah pertandingan final yang berlangsung hingga babak perpanjangan waktu dan adu penalti di bawah terik matahari khatulistiwa.
+
+"Aneh," gumam Barnabas pada seekor kecoak yang kebetulan melintas. Kecoak itu berhenti sejenak, menggerak-gerakkan antenanya seolah mempertimbangkan, lalu melanjutkan perjalanannya menuju tumpukan struk yang belum disortir. Merasa tidak yakin apa yang harus dilakukan dengan artefak kuliner aneh ini, Barnabas meletakkan kaleng itu di rak paling belakang, di sebelah patung bekantan porselen yang sedang memainkan ukulele. Patung itu sudah ada di sana sejak Barnabas membeli toko ini, dan belum pernah ada yang menanyakan harganya sekalipun. Mungkin patung itu adalah pemilik sebenarnya, dan Barnabas hanyalah penjaga sementara. Pikiran itu membuatnya sedikit merinding. Kaleng biskuit ungu itu, diabaikan untuk sementara waktu, duduk diam menunggu takdirnya.
+
+## Perang Dingin Cinderamata dan Biskuit Jahe Berbentuk Lumba-lumba
+
+Musim turis, seperti penyakit musiman yang tak terhindarkan, mulai melanda Pesisir Plintiran. Gerombolan manusia dengan celana pendek berwarna cerah dan ekspektasi yang tidak realistis membanjiri jalanan sempit kota. Namun, arus utama turis tampaknya mengalir deras ke arah Cinderamata Cemerlang Cempaka. Penyebabnya? Biskuit jahe berbentuk lumba-lumba buatan Bu Cempaka yang terkenal itu.
+
+"Rasanya seperti kebahagiaan murni yang dipanggang!" seru seorang turis dengan topi matahari selebar piring terbang, sambil menjejalkan lumba-lumba jahe ketiga ke mulutnya.
+
+Barnabas mengamati dari balik etalase tokonya yang berdebu dengan perasaan campur aduk antara iri hati dan keinginan untuk melempar miniatur mercusuar miringnya ke arah kerumunan. "Kebahagiaan murni? Omong kosong," gerutunya. "Itu hanya jahe dan gula. Di mana seninya? Di mana absurditasnya?"
+
+Dipicu oleh rasa persaingan yang membara seperti sariawan di lidah, Barnabas memutuskan untuk melawan. Dia meluncurkan serangkaian strategi pemasaran yang hanya bisa digambarkan sebagai tindakan putus asa yang kreatif. Pertama, dia mencoba membuat suvenir tandingan: "Pasir Pantai dalam Botol yang Bisa Bersiul". Idenya adalah setiap botol berisi pasir asli Pesisir Plintiran dan mekanisme peluit kecil yang akan berbunyi jika botolnya digoyang dengan cara tertentu. Hasilnya? Botol-botol itu lebih sering mengeluarkan suara seperti tikus terjepit daripada siulan merdu, dan beberapa turis mengeluh pasirnya keluar dan mengotori tas tangan mahal mereka.
+
+Kemudian, dia menawarkan promosi "Beli Tiga Suvenir Aneh, Gratis Satu Misteri yang Mungkin Mengecewakan". Paket misteri ini biasanya berisi barang-barang yang sudah terlalu lama mendekam di gudang: magnet kulkas bergambar walikota yang sedang menguap, pembuka botol berbentuk kaki ayam, atau sekumpulan kelereng yang warnanya luntur jika terkena sinar matahari. Tanggapannya, bisa ditebak, kurang antusias.
+
+Puncak kampanyenya adalah pemasangan spanduk besar di depan toko. Sayangnya, karena anggaran yang terbatas dan percetakan lokal yang memiliki standar kualitas setara dengan lotere acak, spanduk itu bertuliskan: "KENANGAN KILAT KLIWON: SIVENIR TEBAIK DI PLINTIRAN! DISKON HINGGA... *Harga Berlaku*". Kesalahan ketik dan ketidakjelasan diskon itu hanya menambah aura kebingungan di sekitar toko Barnabas. Fokusnya pada perang suvenir ini begitu intens, begitu menyita perhatian, sehingga dia hampir melupakan kaleng biskuit ungu aneh yang teronggok di rak belakang. Hampir.
+
+## Efek Samping Tak Terduga dari Penganan Ungu
+
+Suatu sore yang gerah, ketika pasokan sampel gratis keripik singkong rasa rumput lautnya habis, Barnabas, dalam momen impulsif yang didorong oleh kebosanan dan sedikit keputusasaan, meraih kaleng Biskuit Bulan Sabit Biru. "Coba ini," tawarnya pada sepasang turis asal Jerman yang tampak bingung memilih antara asbak berbentuk kepiting atau tatakan gelas bergambar peta Pesisir Plintiran yang skalanya salah total.
+
+Pasangan itu, Hans dan Gretel (nama asli mereka mungkin berbeda, tapi Barnabas tidak terlalu peduli), saling pandang, mengangkat bahu, dan masing-masing mengambil satu biskuit ungu. Mereka mengunyahnya perlahan, ekspresi wajah mereka berubah dari penasaran menjadi sedikit bingung, lalu kembali ke ekspresi turis standar yang sedikit tersesat. Mereka akhirnya membeli tatakan gelas yang salah skala itu dan pergi.
+
+Barnabas tidak terlalu memikirkannya sampai keesokan harinya. Hans dan Gretel kembali ke tokonya. Tapi kali ini, mereka tidak terlihat bingung. Hans, seorang pria tambun berkacamata tebal, berbicara dengan lancar… dalam bahasa Klingon. Bukan hanya beberapa frasa, tapi pidato penuh semangat tentang kehormatan, pertempuran, dan resep *gagh* terbaik yang pernah dia coba. Gretel, sementara itu, dengan tekun mencoba menyeimbangkan sebuah nanas di ujung hidungnya sambil menyenandungkan lagu tema serial TV anak-anak dari tahun 70-an.
+
+Barnabas ternganga. "Apa… apa yang terjadi pada kalian?"
+
+"Qapla'!" seru Hans, mengangkat tinjunya. "Kemarin kami hanya turis biasa. Hari ini, kami menemukan panggilan jiwa kami! Semua berkat biskuit ungu ajaibmu!" Gretel mengangguk setuju, nyaris menjatuhkan nanasnya.
+
+Kejadian serupa mulai bermunculan. Seorang pensiunan guru sejarah yang mencoba biskuit itu tiba-tiba menjadi ahli beatboxing kelas dunia, mampu meniru suara drum machine TR-808 dengan akurasi yang menakutkan. Seorang akuntan muda yang pendiam mendadak terobsesi membangun replika Menara Eiffel dari tusuk gigi bekas. Seorang wanita paruh baya mulai berkomunikasi hanya melalui pantomim yang menggambarkan adegan-adegan dari film bisu Swedia.
+
+Pola itu mulai terlihat jelas: biskuit ungu itu memicu semacam kemampuan atau obsesi laten yang sangat spesifik, seringkali absurd, dan hampir selalu tidak berguna dalam kehidupan sehari-hari. Keanehan ini, yang awalnya dianggap sebagai bagian dari pesona eksentrik Pesisir Plintiran, kini mulai terasa… terorganisir. Barnabas, yang rasa ingin tahunya akhirnya mengalahkan keengganannya untuk mencoba makanan berwarna ungu mencurigakan, menggigit sepotong kecil biskuit sisa. Awalnya tidak terjadi apa-apa. Lalu, beberapa jam kemudian, dia mendapati dirinya memiliki keinginan yang tak tertahankan untuk menyusun koleksi lengkap tutup botol limun soda merek "Glegek Segar" produksi lokal. Dia bahkan mulai bisa membedakan nuansa warna tutup botol dari batch produksi yang berbeda.
+
+"Oh tidak," bisik Barnabas pada koleksi tutup botolnya yang baru mulai terbentuk. "Ini lebih serius dari perang biskuit jahe."
+
+## Investigasi Amatir dan Teori Konspirasi Lokal
+
+Didorong oleh obsesi barunya terhadap tutup botol dan kecurigaan yang semakin membesar, Barnabas memutuskan untuk menyelidiki asal-usul Biskuit Bulan Sabit Biru. Misi ini terbukti lebih sulit dari yang dia bayangkan, terutama karena dia tidak tahu harus mulai dari mana dan satu-satunya alat investigasi yang dia miliki adalah kaca pembesar murahan dan insting bisnis yang biasanya salah.
+
+Pertama, dia mencoba melacak pengirim paket melalui nomor resi yang sudah pudar. Hasilnya nihil. Perusahaan kurir lokal mengklaim tidak memiliki catatan pengiriman tersebut, meskipun petugasnya sempat menawarkan teori bahwa paket itu mungkin dikirim oleh "peri pos antar-dimensi" yang kadang-kadang salah alamat saat mengirimkan tagihan pajak ke alam semesta paralel. Barnabas mencatat teori ini, meskipun dengan sedikit skeptis.
+
+Selanjutnya, dia mencoba menghubungi nomor telepon acak yang dia temukan di buku telepon Pesisir Plintiran edisi 1987 (satu-satunya yang dia miliki). Setelah serangkaian percakapan yang membingungkan dengan orang-orang yang mengira dia adalah petugas sensus, penjual panci, atau keponakan jauh yang ingin pinjam uang, dia menyerah.
+
+Dia bahkan mencoba bertanya pada Pak Tua Gembus, nelayan paling senior di Pesisir Plintiran, yang dikenal suka berbicara dalam teka-teki dan mengklaim bisa berkomunikasi dengan biota laut.
+"Pak Tua," tanya Barnabas, sambil menunjukkan sepotong biskuit ungu, "Pernah lihat makanan seperti ini? Mungkin terbawa arus dari pulau misterius?"
+Pak Tua Gembus mengunyah tembakaunya perlahan, menatap biskuit itu, lalu menatap laut. "Angin laut membawa banyak rahasia, Nak," katanya dengan suara serak. "Ada yang asin, ada yang manis, ada yang membuatmu ingin memakai topi dari ubur-ubur."
+"Jadi… Anda tahu sesuatu?" desak Barnabas.
+"Ikan pari kemarin bilang," lanjut Pak Tua Gembus, mengabaikan pertanyaan Barnabas, "bahwa pasang akan tinggi malam ini. Dan jangan pernah percaya pada pelikan yang menawarkan investasi properti."
+Barnabas menghela napas. Investigasinya menemui jalan buntu yang dilapisi kebijaksanaan maritim yang ambigu.
+
+Satu-satunya petunjuk nyata adalah Bu Cempaka. Tokonya terus ramai, dan dia tampak lebih ceria dari biasanya, seolah baru saja memenangkan lotre atau menemukan cara mengubah sinar matahari langsung menjadi uang tunai. Apakah dia ada hubungannya dengan biskuit ini? Apakah senyumnya yang menyilaukan itu menyembunyikan rahasia gelap tentang penganan ungu pemicu hobi aneh? Atau mungkin dia hanya… benar-benar pandai menjual biskuit jahe berbentuk lumba-lumba? Barnabas merasa ada sesuatu yang lebih besar sedang bermain, sebuah tangan tak terlihat yang menarik tali dari balik layar, mengarahkan arus turis dan mungkin juga nasib koleksi tutup botol limunnya.
+
+## Rahasia di Balik Kaleng dan Divisi Pengembangan Kegemaran Absurd
+
+Frustrasi dan hampir kehabisan ide (dan tutup botol Glegek Segar batch terbaru), Barnabas kembali memeriksa kaleng Biskuit Bulan Sabit Biru yang kini hampir kosong. Dia membaliknya, mengocoknya, bahkan mencoba membukanya dari bawah, berharap menemukan petunjuk tersembunyi. Dan saat itulah dia melihatnya. Tertempel di bagian dasar kaleng, tersembunyi di bawah lapisan tipis debu dan sisa remah ungu, ada selembar kertas kecil yang terlipat rapi. Selama ini dia hanya fokus pada isi dan tulisan di tutupnya.
+
+Dengan tangan sedikit gemetar (efek samping lain dari biskuit itu, atau mungkin hanya kafein dari kopi paginya), Barnabas membuka lipatan kertas itu. Isinya diketik dengan font yang tampak resmi namun sedikit miring:
+
+**MEMORANDUM INTERNAL – SANGAT RAHASIA (JANGAN DIBACA JIKA ANDA BUKAN PENERIMA YANG DITUJU, ATAU JIKA ANDA SEDANG MERASA ISENG)**
+
+**DARI:** Divisi Pengembangan Kegemaran Absurd (DPKA), Sub-Departemen Peningkatan Produktivitas Melalui Obsesi Minor, Lantai Minus Dua, Gedung Birokrasi Kebosanan Nasional.
+**KEPADA:** Laboratorium Eksperimen Lapangan Pesisir (Kode: Cempaka Tersembunyi)
+**SUBJEK:** Pengiriman Sampel Eksperimen Kognitif Subliminal No. 7B (Biskuit Aktivator Hobi Terpendam – Rasa Ungu Misterius)
+
+**ISI:** Terlampir adalah batch terbaru Eksperimen No. 7B. Mohon segera distribusikan kepada subjek uji coba terpilih (lihat lampiran protokol Z-9, sub-bagian Gamma). Tujuan utama: mengaktifkan dan mengukur potensi hobi terpendam dalam populasi umum sebagai sarana pengalihan dari pemikiran kritis dan keluhan tentang layanan publik. Algoritma pemilihan hobi mungkin masih memerlukan penyesuaian (laporan awal menunjukkan kecenderungan anomali terhadap filateli jamur dan bahasa fiksi ilmiah). Harap laporkan semua hasil observasi, termasuk tingkat keanehan hobi yang muncul dan dampaknya pada konsumsi produk terkait hobi tersebut, ke kantor pusat melalui kurir merpati pos terenkripsi (kata sandi: "Fluffy").
+
+**PERINGATAN:** Efek samping mungkin termasuk, namun tidak terbatas pada: keinginan tak terkendali untuk merajut dari bahan makanan, kemampuan linguistik tak terduga, obsesi pengumpulan benda sehari-hari, dan keyakinan bahwa hewan pengerat dapat memberikan nasihat keuangan yang baik. DPKA tidak bertanggung jawab atas segala bentuk transformasi karir mendadak atau perselisihan domestik akibat perbedaan hobi baru.
+
+**TTD,**
+**Dr. Alistair Crumplebottom (Kepala Divisi Sementara, karena Kepala Divisi sebelumnya tiba-tiba terobsesi membuat patung es seukuran aslinya dari mentega tawar)**
+
+Barnabas membaca memo itu dua kali. Lalu tiga kali. Semuanya masuk akal sekarang. Biskuit itu bukan produk alien atau sihir kuno, tapi produk birokrasi yang salah arah dan mungkin sedikit gila. Sebuah departemen pemerintah yang tugasnya membuat orang terobsesi dengan hal-hal aneh agar tidak mengeluh? Itu adalah tingkat absurditas yang bahkan melampaui gantungan kunci modem dial-up miliknya.
+
+Dan bagian "Laboratorium Eksperimen Lapangan Pesisir (Kode: Cempaka Tersembunyi)"? Hanya ada satu Cempaka yang dia kenal di Pesisir Plintiran. Tiba-tiba, kesuksesan Bu Cempaka yang tampak ajaib menjadi masuk akal. Tokonya bukan sekadar toko suvenir; itu adalah *fasad* untuk laboratorium rahasia pemerintah yang melakukan eksperimen aneh pada turis! Paket biskuit itu salah alamat; seharusnya dikirim ke laboratorium *di bawah* toko Bu Cempaka. Tangan tak terlihat yang dia rasakan bukanlah Bu Cempaka sendiri, tapi jaringan birokrasi tak terlihat yang secara tidak sengaja menjadikan Barnabas sebagai distributor lapangan mereka. Bu Cempaka mungkin tidak menjalankan eksperimennya, tapi dia pasti tahu ada sesuatu yang aneh sedang terjadi di bawah kakinya, dan cukup cerdik untuk memanfaatkannya—menjual benang kepada perajut spageti, kamus Klingon, tusuk gigi dalam jumlah besar.
+
+## Kebangkitan Sang Kolektor Tutup Botol
+
+Sebuah gagasan mulai terbentuk di benak Barnabas, sebuah gagasan yang berkilauan seperti tutup botol limun edisi terbatas di bawah sinar matahari. Jika pemerintah bisa secara tidak sengaja menciptakan pasar untuk hobi-hobi absurd, mengapa dia tidak memanfaatkannya? Dia sekarang tahu sumber biskuit itu. Dengan sedikit keberuntungan dan mungkin sedikit peretasan etis (atau setidaknya tidak terlalu ilegal) ke sistem pemesanan internal DPKA yang tampaknya memiliki keamanan setara pintu kasa nyamuk, dia mungkin bisa mendapatkan lebih banyak.
+
+Dia menghabiskan malam itu, didorong oleh kopi kental dan obsesi barunya, mencoba berbagai kombinasi kata sandi di portal online DPKA yang anehnya bisa diakses publik (meskipun tersembunyi di balik tautan "Laporan Tahunan Konsumsi Stapler Nasional"). Setelah mencoba "password", "123456", "admin", dan akhirnya, dalam keputusasaan, "Fluffy", dia berhasil masuk. Sistem pemesanannya sangat rumit, penuh dengan formulir birokrasi digital dan pilihan dropdown yang membingungkan ("Pilih Tingkat Keanehan Hobi yang Diinginkan: A. Ringan/Sedikit Eksentrik, B. Sedang/Memerlukan Penjelasan, C. Berat/Berpotensi Merusak Hubungan Sosial"). Barnabas memesan sebanyak mungkin Biskuit Bulan Sabit Biru Rasa Ungu Misterius yang dia bisa, menggunakan dana darurat toko yang seharusnya untuk memperbaiki atap yang bocor.
+
+Keesokan harinya, Kenangan Kilat Kliwon mengalami transformasi. Spanduk "Sivenir Tebaik" diturunkan, digantikan oleh yang baru, dicetak dengan benar kali ini: "KENANGAN KILAT KLIWON: TEMUKAN HOBI BARU ANDA YANG MENGUBAH HIDUP (HASIL DAPAT BERVARIASI SECARA DRAMATIS)! COBA PAKET AKTIVASI HOBI KEJUTAN KAMI!"
+
+Paket itu sederhana: sebuah kotak kecil berisi satu Biskuit Bulan Sabit Biru dan kartu instruksi samar yang ditulis oleh Barnabas sendiri ("Konsumsi dengan pikiran terbuka. Biarkan alam bawah sadar Anda memilih. Kami tidak bertanggung jawab atas obsesi baru Anda terhadap pola pada sayap ngengat atau keinginan untuk membangun replika Colosseum dari gabus anggur.").
+
+Hasilnya fenomenal. Turis dan penduduk lokal, yang selalu mencari sesuatu yang berbeda di Pesisir Plintiran yang agak monoton, berbondong-bondong mencoba "Aktivasi Hobi Kejutan". Kota itu segera berubah. Alun-alun dipenuhi orang-orang yang mencoba juggling dengan buah-buahan eksotis, kelompok belajar bahasa Isyarat Paus Sperma berkumpul di pantai, dan kompetisi tahunan merangkai bunga digantikan oleh Lomba Seni Instalasi dari Sampah Daur Ulang yang Ditemukan di Selokan.
+
+Toko Barnabas menjadi pusat dari kegilaan baru ini. Dia menjual biskuit lebih cepat daripada kemampuannya memesan ulang. Dia bahkan mulai menjual aksesori terkait hobi: kaca pembesar untuk pengamat pola debu, buku catatan untuk pencatat mimpi koala, set pemula untuk seni melipat tisu toilet menjadi bentuk origami hewan ternak. Cinderamata Cemerlang Cempaka, dengan biskuit jahe lumba-lumbanya yang kini terasa membosankan, mulai kehilangan pelanggan. Bu Cempaka masih tersenyum, tetapi senyumnya kini tampak sedikit kaku, sedikit dipaksakan, seperti senyum seseorang yang baru menyadari laboratorium rahasia di bawah tokonya salah mengirim produk andalannya ke pesaing beratnya.
+
+Barnabas Pongs, mantan penjual suvenir gagal, kini adalah raja tak terbantahkan di Pesisir Plintiran. Tentu, dia sekarang menghabiskan sebagian besar keuntungannya untuk membeli album perangko antik dan berburu edisi langka perangko bergambar jamur lendir dari tahun 1950-an. Dia sering ditemukan di belakang meja kasirnya, menjilati perangko dengan konsentrasi penuh, air liurnya yang entah bagaimana masih menyisakan sedikit aftertaste debu bintang dan keputusasaan ringan. Tapi dia bahagia. Atau setidaknya, dia sibuk. Dan di Pesisir Plintiran, itu mungkin hal yang sama. Kota itu mungkin aneh, penuh dengan orang-orang yang terobsesi dengan hal-hal yang tidak masuk akal, tapi setidaknya, mereka tidak bosan lagi. Dan itu semua berkat sebuah kaleng biskuit ungu yang salah alamat.
+
+---
+**Illustration:** "An absurdly cluttered souvenir shop interior. The shop owner, a potato-shaped man (Barnabas Pongs) with an intense expression, is meticulously arranging a collection of colorful bottle caps on the counter. Behind him, shelves overflow with bizarre souvenirs: a key-chain making dial-up modem sounds, snow globes with dandruff, a porcelain monkey playing ukulele. In the background, through the dusty shop window, tourists outside are engaged in strange new hobbies: one man speaks Klingon animatedly, a woman tries to balance a pineapple on her nose, another knits with spaghetti. A misplaced, almost empty tin can labeled 'Blue Crescent Biscuits' sits prominently but subtly on a back shelf. Style: Whimsical, slightly chaotic, reminiscent of quirky British humor illustrations."

@@ -1,0 +1,97 @@
+# Tanda Kehormatan Sang Sofa Beludru
+
+Kota Megapolitan Sentosa Raya, sebuah nama yang menyiratkan kemegahan infrastruktur dan keteraturan surgawi, pada praktiknya lebih mirip tumpukan beton ambisius yang sambung-menyambung secara serampangan oleh komite-komite yang tidak pernah saling bicara. Namun, semangat untuk *terlihat* teratur tak pernah padam. Inisiatif terbaru, yang digagas oleh Departemen Penataan Lalu Lintas dan Ornamen Pinggir Jalan (DPLTOPJ), adalah "Program Rambu Revolusioner"—sebuah upaya mulia untuk mengganti rambu-rambu lama yang membosankan dengan sesuatu yang... yah, revolusioner. Masalahnya, tidak ada yang benar-benar tahu apa arti "revolusioner" dalam konteks sepotong logam di tiang.
+
+Di sinilah Budiwiryo Pranotoasmoro, Petugas Tata Kota tingkat III Divisi Implementasi Rambu Sektor Tujuh Belas Kuda Nil, masuk ke dalam narasi. Budiwiryo adalah tipe pegawai negeri sipil yang dedikasinya pada prosedur mengalahkan akal sehat dan mungkin juga insting bertahan hidup dasar. Baginya, formulir adalah kitab suci, stempel adalah sabda ilahi, dan memo antar-departemen adalah wahyu kenabian. Tugas terbarunya: memasang unit perdana Rambu Revolusioner, kode Rambu Prioritas A-77X/Omega, di lokasi paling strategis dan paling memusingkan seantero kota: Perempatan Paling Rumit Se-Kota (nama resminya, tercantum dalam plakat perunggu kecil yang sudah penyok tertabrak gerobak siomay).
+
+Perempatan ini adalah sebuah mahakarya kekacauan urban: pertemuan lima jalan dengan lebar bervariasi, dihiasi pulau lalu lintas berbentuk amuba, dan diperparah oleh jalur sepeda yang tiba-tiba muncul dan menghilang begitu saja ke dalam selokan. Mengatur lalu lintas di sini lebih mirip meramal cuaca menggunakan usus ayam daripada sains eksakta.
+
+Proses pengadaan Rambu Prioritas A-77X/Omega sendiri adalah sebuah epopeya birokrasi. Melibatkan tidak kurang dari tujuh belas formulir (rangkap lima, warna berbeda untuk setiap departemen terkait, termasuk Departemen Normalisasi Ukuran Kerikil), sesi debat sengit mengenai jenis baut yang paling "berkelanjutan secara fiskal", dan insiden tragis di mana satu set dokumen penting tercelup ke dalam kuah soto ayam saat rapat penentuan lokasi. Klimaksnya terjadi di Gudang Pusat Logistik Perkotaan (sebuah bangunan lembap yang lebih mirip bunker Perang Dunia II yang terlupakan), di mana formulir permintaan Rambu A-77X/Omega milik Budiwiryo secara tidak sengaja tertukar dengan pesanan pribadi Kepala Divisi Kenyamanan Interior Perkantoran, yang baru saja memesan "Kursi Empuk Eksekutif Kelas Omega" untuk merayakan kenaikan pangkatnya (yang kebetulan tertunda karena kasus soto ayam tadi). Kesalahan ini diperparah oleh fakta bahwa petugas gudang saat itu sedang mengalami krisis identitas ringan setelah membaca pamflet motivasi yang terlalu bersemangat.
+
+Maka, alih-alih menerima sebuah konstruksi logam pipih dengan simbol-simbol membingungkan yang diharapkan, Budiwiryo Pranotoasmoro justru disodori sebuah... kursi. Bukan sembarang kursi, tapi sebuah mahakarya kenyamanan berlapis beludru berwarna merah marun pekat, dengan sandaran tangan berukir motif awan mega mendung dan kaki-kaki kayu jati yang dipelitur hingga berkilau seperti janji politisi. Kursi itu begitu mewah, begitu empuk, begitu *tidak* menyerupai rambu lalu lintas dalam bentuk apa pun.
+
+Budiwiryo mengerjap. Ia memeriksa kembali formulir di tangannya. Kode: A-77X/Omega. Deskripsi Barang: "Unit Prioritas Utama, Implementasi Segera." Tanda tangan: Lengkap. Stempel: Ada tujuh, termasuk satu dari Dinas Pertamanan yang entah bagaimana ikut terlibat. Ia memandang kursi itu lagi. Lalu ke formulirnya. Lalu kembali ke kursi. Logika internalnya, yang ditempa oleh bertahun-tahun kepatuhan buta pada kertas, mulai berputar. "Ini," gumamnya pada petugas gudang yang masih tampak termenung menatap tumpukan karung goni, "adalah Rambu Prioritas A-77X/Omega?"
+
+Petugas gudang itu mengangguk perlahan, seolah mengkonfirmasi sebuah kebenaran universal yang baru saja terungkap padanya. "Sesuai dokumen, Pak. Kelas Omega. Prioritas tertinggi."
+
+Budiwiryo menghela napas. Siapa dia untuk mempertanyakan kebenaran yang tertulis di formulir rangkap lima? "Baiklah," katanya tegas, berusaha menyembunyikan keraguan sebesar gajah di balik kemeja safari kremnya. "Muat ke truk. Perempatan Paling Rumit Se-Kota sudah menunggu revolusinya."
+
+## Instalasi Absurditas di Tengah Kekacauan
+
+Mengangkut kursi eksekutif raksasa ke tengah perempatan tersibuk di kota pada jam sibuk bukanlah tugas mudah. Dibutuhkan tiga kuli angkut yang bersungut-sungut, dua klakson yang meledak karena terlalu sering dibunyikan, dan satu negosiasi alot dengan pedagang kaki lima yang merasa teritorial lapak pisang gorengnya dilanggar oleh kemewahan beludru merah marun.
+
+Akhirnya, dengan susah payah, Kursi Empuk Eksekutif Kelas Omega itu berhasil ditanamkan—secara harfiah—di tengah pulau lalu lintas berbentuk amuba. Budiwiryo, dengan ketelitian seorang ahli bedah otak yang memasang sekrup terakhir, memastikan kursi itu menghadap ke arah arus lalu lintas utama (meskipun arah mana yang 'utama' di perempatan itu masih menjadi perdebatan filosofis). Ia bahkan memasang plakat logam kecil yang telah disiapkannya di kaki kursi: "RAMBU PRIORITAS A-77X/OMEGA. HARAP DIPATUHI. DPLTOPJ."
+
+Reaksi pertama datang dari seorang pengendara motor matic yang nyaris menabrak tiang lampu karena terlalu fokus memandangi anomali mewah di hadapannya. Kemudian, seperti riak di air, kebingungan menyebar. Klakson mulai bersahutan, bukan karena macet (itu sudah biasa), tapi karena ketidakpahaman kolektif. Apa artinya sebuah kursi beludru di tengah perempatan?
+
+Di bangku taman terdekat, duduklah Gembul Santoso, atau akrab dipanggil Pak Gembul. Pak Gembul adalah pensiunan pustakawan yang kini mendedikasikan hidupnya pada studi perilaku burung merpati urban. Baginya, dunia adalah panggung besar bagi drama merpati, dan manusia hanyalah figuran yang berisik. Namun, bahkan obsesinya pada klasifikasi pola terbang merpati jenis *Columba livia domestica varian trotoar* terusik oleh pemandangan baru di perempatan.
+
+"Hmm," gumam Pak Gembul pada buku catatannya yang penuh coretan diagram kotoran burung. "Subjek Merpati #37B ('Si Kaki Pincang') menunjukkan respons kebingungan moderat terhadap introduksi objek vertikal berlapis tekstil. Berbeda dengan reaksi terhadap truk sampah kemarin, yang memicu formasi terbang defensif pola 'Badai Cucian Kotor'." Ia menyipitkan mata ke arah kursi. "Objek tersebut tampaknya... mengundang. Merpati #42 ('Si Mata Juling') bahkan tampak mempertimbangkan untuk mendarat di sandaran kepalanya. Fenomena menarik."
+
+Pak Gembul, dalam kapasitasnya sebagai pengamat tidak resmi (dan tidak dapat diandalkan) dari segala sesuatu yang terjadi di sekitar habitat merpatinya, menjadi saksi mata pertama dari kekacauan interpretatif yang dipicu oleh Rambu A-77X/Omega. Ia melihat seorang wanita paruh baya dengan tas belanja penuh kangkung berhenti, memandang kursi itu, lalu menghela napas panjang dan duduk sejenak sebelum melanjutkan perjalanan dengan wajah lebih rileks. Tak lama kemudian, seorang kurir paket, terjebak macet, dengan santai meletakkan sebuah kotak di pangkuan kursi sebelum berlari mengantarkan paket lain di seberang jalan.
+
+"Interpretasi fungsional dimulai," catat Pak Gembul. "Merpati #12 ('Si Tukang Kawin') tampaknya menganggap objek ini sebagai teritori baru yang potensial. Terlihat upaya pendekatan agresif terhadap Merpati #09 ('Si Pemalu')."
+
+## Perang Tafsir dan Fraksi Kursi
+
+Dalam beberapa jam, Perempatan Paling Rumit Se-Kota telah berubah menjadi laboratorium sosial dadakan. Teori-teori mengenai makna Rambu Kursi bermunculan secepat jamur di musim hujan (atau, dalam kasus Megapolitan Sentosa Raya, secepat lubang baru di aspal setelah hujan).
+
+*   **Kelompok "Relaksasi Wajib":** Dipelopori oleh Ibu Kangkung tadi, kelompok ini percaya bahwa kursi itu adalah perintah subliminal dari pemerintah untuk lebih santai dalam menghadapi kemacetan. Mereka mulai mempraktikkan teknik pernapasan dalam dan meditasi singkat setiap kali terjebak di dekat kursi.
+*   **Mazhab "Prioritas Kelelahan":** Terdiri dari para pekerja shift malam dan supir angkot, mereka yakin kursi itu menandakan bahwa siapa pun yang merasa lelah berhak mendapat prioritas jalan. Ini menyebabkan beberapa argumen sengit ketika seorang pemuda berkafein tinggi mencoba menyalip seorang kakek yang sedang menguap lebar.
+*   **Pandangan "Simbolisme Eksistensial" (meski mereka tidak menggunakan kata itu persis):** Seorang filsuf jalanan bernama Purnomo Jati Waskito (yang biasanya menawarkan jasa ramal nasib menggunakan tutup botol bekas) mendeklarasikan kursi itu sebagai "manifestasi kekosongan makna dalam pusaran konsumerisme urban yang absurd." Deklarasinya disambut anggukan setuju oleh beberapa orang yang tidak mengerti apa yang dia katakan tapi menyukai pilihan katanya.
+*   **Faksi "Fungsionalis Pragmatis":** Para kurir, tukang ojek, dan pedagang asongan melihat kursi itu sebagai apa adanya: tempat yang nyaman untuk istirahat sejenak atau menitipkan barang. Mereka adalah kelompok yang paling sering berinteraksi fisik dengan sang Rambu.
+
+Pak Gembul, tentu saja, memiliki teorinya sendiri, yang terus berkembang seiring observasinya. "Jelas ini adalah alat pemikat merpati yang sangat canggih," tulisnya dengan antusias. "Warna merah marunnya mungkin meniru buah beri langka. Tekstur beludrunya dirancang untuk kenyamanan cengkeraman kaki merpati. Para manusia ini hanya efek samping, gangguan dalam eksperimen ornitologi skala besar yang brilian!" Ia mengamati seorang remaja mencoba melakukan *selfie* dengan kursi itu. "Subjek manusia menunjukkan perilaku teritorial narsistik. Merpati #37B tampak tidak terkesan."
+
+Sementara itu, Budiwiryo Pranotoasmoro, setelah melaporkan keberhasilan instalasi (tanpa menyebut detail bentuk rambu), menerima telepon dari atasannya, Kepala Bidang Penempatan Strategis Objek Vertikal, Bapak Drs. H. Raden Mas Panji Agung Kusumo Wibisono VII (nama yang panjangnya berbanding terbalik dengan tinggi badannya).
+
+"Budiwiryo! Kerja bagus! Saya dengar instalasi Rambu Omega berjalan lancar?" suara Bapak Kepala Bidang terdengar bersemangat di ujung telepon. "Sudah ada laporan awal tentang 'dampak positif pada aliran kesadaran komuter'. Inovatif sekali! Terus terang, saya sendiri tidak tahu persis bagaimana bentuk Rambu Omega itu, tapi hasilnya bicara sendiri!"
+
+Budiwiryo menelan ludah. "Eh, betul, Pak. Sangat... berdampak. Masyarakat merespons dengan... antusiasme interpretatif," jawabnya hati-hati.
+
+Di tengah hiruk-pikuk penafsiran, sebuah detail kecil nyaris luput dari perhatian. Di bawah sandaran tangan kanan kursi beludru itu, tersembunyi di antara lipatan kain, terdapat sebuah tuas kecil berwarna perak kusam. Hampir tidak terlihat. Suatu ketika, seorang anak kecil yang mengejar bola kelerengnya yang menggelinding tanpa sengaja menyenggol tuas itu saat bersandar di kursi. Ada bunyi *klik* lembut, tapi tertelan oleh raungan klakson truk tronton. Pak Gembul, yang kebetulan sedang melacak pergerakan 'Si Kaki Pincang' di dekatnya, melihat kejadian itu sekilas. "Anomali taktil minor pada objek," catatnya. "Merpati #37B tidak bereaksi. Kemungkinan tidak signifikan secara ekologis." Ia lalu kembali fokus pada diagram pola jatuhnya bulu merpati.
+
+## Media Menggila dan Tuas Terlupakan
+
+Berita tentang "Kursi Misterius di Perempatan Neraka" (begitu salah satu portal berita daring menyebutnya) menyebar seperti gosip di arisan ibu-ibu pejabat. Wartawan dari berbagai media—mulai dari koran sore lokal yang oplahnya terus menurun hingga *vlogger* kuliner yang tiba-tiba merasa perlu meliput isu tata kota—berbondong-bondong ke lokasi.
+
+Headline-headline bombastis bermunculan:
+*   "SOFA SAKTI PENENANG KEMACETAN? WARGA MEGAPOLITAN TERBELAH!" (Tabloid Sensasi Sore)
+*   "Analisis Semiotika Rambu Kursi: Dekonstruksi Kebijakan Urban atau Lelucon Birokrasi Tingkat Dewa?" (Jurnal Studi Perkotaan Kritis, edisi daring)
+*   "NYOBAIN DUDUK DI KURSI VIRAL! EMPUK BANGET GAES! AUTO RILEKS!" (Channel YouTube 'Makan Mulu Gak Gendut')
+*   "DPLTOPJ Luncurkan Terobosan Manajemen Stres Lalu Lintas Berbasis Furnitur?" (Buletin Resmi Humas Pemkot, mencoba *spin control*)
+
+Perempatan Paling Rumit Se-Kota kini bukan hanya macet karena lalu lintas, tapi juga karena kerumunan orang yang ingin melihat, menyentuh, duduk, berfoto, atau sekadar berdebat tentang makna kursi tersebut. Muncul pedagang dadakan yang menjual miniatur Rambu Kursi dari tanah liat, kaos oblong bergambar kursi dengan tulisan "Saya Selamat dari Perempatan Paling Rumit", bahkan ada yang menawarkan jasa "Terapi Duduk Rambu Kursi" dengan tarif per menit.
+
+Budiwiryo Pranotoasmoro mulai merasa cemas. Pujian dari atasannya terasa semakin hampa seiring meningkatnya kehebohan media. Ia mencoba menelepon Gudang Pusat Logistik, tapi yang menjawab hanyalah nada sibuk permanen (petugas gudang yang sama kini sedang mengikuti lokakarya daring tentang "Menemukan Jati Diri Melalui Inventarisasi Barang").
+
+Di tengah kekacauan yang semakin menjadi-jadi, tuas kecil di bawah sandaran tangan kanan kursi tetap terlupakan. Sesekali tersenggol oleh tas belanja, terantuk lutut orang yang mencoba duduk, atau dijadikan tempat hinggap sementara oleh seekor lalat buah yang sedang kontemplasi. Setiap senggolan menghasilkan bunyi *klik* yang semakin pelan, seolah ada mekanisme internal yang perlahan bergerak ke posisi akhirnya. Pak Gembul, yang kini harus bersaing tempat observasi dengan kru televisi, mencatat dalam bukunya: "Aktivitas antropogenik di sekitar objek meningkat secara eksponensial. Pola istirahat Merpati #42 terganggu. Stres teramati pada frekuensi kedipan mata."
+
+## Klimaks Holografik dan Protokol Durian
+
+Puncaknya terjadi pada suatu sore yang gerah, ketika seekor kucing belang tiga bernama Oyen—terkenal seantero kelurahan karena keberaniannya yang bodoh dan rasa ingin tahu yang tak terbatas—sedang mengejar seekor merpati yang tampak sangat mirip dengan 'Si Mata Juling' milik Pak Gembul. Kejar-kejaran sengit itu membawa mereka melintasi pulau lalu lintas. Dalam upaya terakhir untuk menangkap mangsanya yang terbang rendah, Oyen melompat ke atas Rambu Kursi. Cakar-cakarnya mencengkeram beludru merah marun, dan dalam prosesnya, satu cakar belakangnya secara tidak sengaja menarik tuas perak kusam itu dengan keras.
+
+Kali ini, bunyinya bukan sekadar *klik*. Ada bunyi *ZRRRRTTTT* rendah yang bergetar, diikuti desisan seperti mesin kopi espresso yang terlalu bersemangat. Semua mata (kecuali mata Pak Gembul yang masih terpaku pada Oyen dan merpati) tertuju pada kursi.
+
+Perlahan tapi pasti, dari kompartemen tersembunyi di sandaran kepala, sebuah piringan metalik kecil terangkat, berputar, lalu memproyeksikan seberkas cahaya hijau ke dinding gedung kantor pegadaian di seberang jalan. Cahaya itu membentuk sebuah diagram holografik tiga dimensi yang sangat kompleks. Bukan peta lalu lintas biasa. Bukan pula pesan selamat datang.
+
+Yang terpampang di dinding adalah skema rumit bertuliskan: **"PROTOKOL PARKIR DARURAT KENDARAAN ANGKUT CEPAT TENAGA BIO-METANA FERMENTASI DURIAN (KACTBDFD) – ZONA EVAKUASI SEKTOR 7-BETA."** Di bawahnya terdapat serangkaian instruksi yang membingungkan tentang sudut pendaratan optimal, prosedur pengisian bahan bakar durian cair, dan larangan parkir bagi KACTBDFD yang membawa muatan alpukat mentega melebihi 1,2 ton metrik.
+
+Keheningan melanda Perempatan Paling Rumit Se-Kota. Klakson mendadak bungkam. Perdebatan tentang makna kursi terhenti seketika. Semua orang, dari Ibu Kangkung hingga Purnomo Jati Waskito, menatap hologram hijau itu dengan mulut ternganga.
+
+Kursi Empuk Eksekutif Kelas Omega itu ternyata bukanlah kursi biasa yang salah kirim. Ia adalah—atau setidaknya, menyamar sebagai—Unit Kontrol Proyeksi Protokol Darurat super canggih untuk moda transportasi masa depan yang melibatkan durian. Kesalahan birokrasi telah menempatkan teknologi rahasia (dan mungkin sedikit prematur) ini di tengah lalu lintas paling kacau di kota.
+
+Pak Gembul adalah yang pertama memecah keheningan. "LUAR BIASA!" serunya sambil mencatat dengan panik. "Hologram tersebut jelas merupakan simulator lingkungan predator elang raksasa! Perhatikan bagaimana Merpati #09 langsung mencari perlindungan di bawah spanduk pinjaman dana tunai! Ini penemuan abad ini!"
+
+## Warisan Absurditas dan Nasib Budiwiryo
+
+Keesokan harinya, Rambu Kursi A-77X/Omega telah lenyap. Tidak ada penjelasan resmi. Hanya ada bekas galian dangkal di pulau lalu lintas dan beberapa helai benang beludru merah marun yang tertiup angin. Beberapa saksi mata (yang kredibilitasnya diragukan, termasuk seorang pria yang mengaku diculik alien untuk diajari cara membuat tempe bacem) mengklaim melihat sekelompok orang berpakaian serba hitam membawa kursi itu ke dalam van tanpa jendela di tengah malam. Hologram KACTBDFD juga padam seketika kursi itu diangkat.
+
+Budiwiryo Pranotoasmoro dipanggil menghadap komite disiplin internal. Ironisnya, ia tidak dihukum karena memasang kursi sebagai rambu lalu lintas (kesalahan itu dengan cepat ditimpakan pada petugas gudang yang kini telah memutuskan untuk berganti karir menjadi penari interpretatif). Budiwiryo justru dikenai sanksi administratif berat karena "mengaktifkan secara tidak sah protokol transportasi berbasis durian tanpa otorisasi tingkat Omega-Alfa-Gamma-Plus." Pembelaannya bahwa seekor kucing yang melakukannya tidak banyak membantu.
+
+Perempatan Paling Rumit Se-Kota kembali ke kondisi normalnya: macet total dan membingungkan. Namun, kini ada elemen baru dalam kekacauan itu. Warga tidak lagi hanya mengeluhkan kemacetan; mereka kini berdebat tentang makna hologram durian, teori konspirasi tentang KACTBDFD, dan apakah pemerintah diam-diam sedang mengembangkan armada angkutan umum bertenaga buah berbau menyengat. Ibu Kangkung bersumpah ia mencium aroma durian samar setiap kali melewati perempatan itu pada malam hari. Purnomo Jati Waskito kini menawarkan jasa ramal nasib menggunakan interpretasi sisa-sisa energi hologram.
+
+Dan Pak Gembul? Ia menemukan sebuah baut kecil berwarna perak kusam di dekat bekas lokasi kursi. Meyakini itu adalah bagian dari mekanisme pemikat merpati yang hilang, ia menyimpannya dengan hati-hati di kotak koleksi spesimennya, diberi label "Artefak Ornitologi Tak Dikenal – Potensi Supra-Teknologi." Ia masih duduk di bangku taman setiap hari, mengamati merpati-merpatinya, sesekali melirik ke arah perempatan, seolah menunggu kursi beludru atau hologram durian itu muncul kembali, membawa serta revolusi (atau setidaknya kebingungan) berikutnya. Kota Megapolitan Sentosa Raya terus berjalan, satu formulir, satu kesalahpahaman, dan satu potensi bencana durian pada satu waktu.
+
+---
+**Illustration:** "An absurdly plush, ornate maroon velvet armchair installed like a traffic sign in the middle of a chaotic five-way intersection. Confused drivers honk. A street philosopher gestures wildly at the chair. Pigeons perch nearby, observed by an old man (Pak Gembul) taking notes. In the background, a faint green holographic diagram showing complex instructions involving durian fruit is projected onto a building wall from the chair. Style: Whimsical, slightly cartoonish, reminiscent of humorous book illustrations."

@@ -1,0 +1,124 @@
+# Sonata Sumbat Semesta Sunyi
+
+Dinas Pengesahan Entitas Mimpi (DPEM) bukanlah tempat kerja impian bagi kebanyakan orang, kecuali jika impian Anda melibatkan tumpukan formulir berwarna krem pudar yang menggunung hingga menyentuh langit-langit berpola awan kapas bernoda kopi, dan aroma samar keputusasaan yang meresap dari karpet motif labirin tak berujung. Namun, bagi Agam Subagyo, pegawai junior Divisi Sinkopasi Tidur Terstandarisasi, DPEM adalah kanvasnya, dan stempel karet adalah kuas agungnya. Agam bukan sekadar pegawai; dia adalah seorang maestro stempel, seorang virtuoso tinta, seorang filsuf tekanan pada gagang kayu. Setiap cap yang dia bubuhkan adalah sebuah pernyataan, sebuah simfoni ketegasan birokrasi. Dia bisa membedakan antara bunyi "TOK!" yang menandakan persetujuan bersyarat dan "DUK!" yang berarti penolakan dengan sedikit rasa kasihan, hanya dari resonansi getaran di ujung jarinya.
+
+Obsesinya pada stempel, harus diakui, sedikit berlebihan. Koleksinya mencakup stempel dari era Kesultanan Debu Kapuk, stempel yang konon pernah digunakan untuk mengesahkan resep kue bulan pertama, hingga stempel futuristik yang bisa mencetak hologram mini seekor tapir menguap. Namun, permata koleksinya, yang selalu tergeletak dengan anggun di sudut mejanya yang penuh sesak, adalah sebuah stempel antik berwarna ungu kehijauan yang aneh. Gagangnya terbuat dari kayu eboni yang dipelintir, dan bagian karetnya menampilkan pola spiral kompleks yang seolah berdenyut jika dilihat terlalu lama. Agam tidak tahu pasti apa fungsinya; warisan dari kakek buyutnya yang seorang penemu jam kukuk kuantum, katanya. Dia jarang menggunakannya untuk urusan resmi, lebih sering hanya memandangnya, merasakan getaran aneh yang memancar darinya, atau sesekali mencapkannya pada kertas tisu bekas sebagai latihan kalibrasi tekanan.
+
+Hari itu, bagaimanapun, dimulai dengan cara yang berbeda. Bukan dengan tumpukan formulir baru (meskipun itu juga ada, tentu saja), melainkan dengan sebuah memo interdepartemen yang dicetak miring pada kertas berwarna salmon menyilaukan. Memo itu berasal dari lantai tertinggi, dari kantor Kepala Dinas Probo Sutejo sendiri – seorang pria legendaris yang, menurut rumor kantor, belum pernah mengucapkan sepatah kata pun sejak insiden malfungsi mesin faks tahun 1998 dan kini berkomunikasi secara eksklusif melalui serangkaian ketukan stempel pribadinya yang rumit.
+
+Memo itu, setelah diterjemahkan dari bahasa ketukan stempel oleh Divisi Hermeneutika Perkusi Birokrasi (sebuah proses yang melibatkan tiga analis, semangkuk keripik kentang, dan diagram Venn yang sangat membingungkan), menugaskan Agam sebuah proyek monumental: "Proyek Lullaby Universal". Tujuannya? Menciptakan dan mengesahkan satu lagu pengantar tidur definitif yang mampu menidurkan *segala sesuatu*. Bukan hanya bayi rewel atau manula insomnia, tapi juga entitas yang lebih menantang seperti mesin fotokopi yang hiperaktif di lantai tiga, konsep abstrak "penyesalan membeli alpukat terlalu matang", dan, target paling ambisius, "kekecewaan kolektif setiap hari Senin pagi".
+
+Kepala Dinas Probo Sutejo, melalui ketukan stempelnya yang diterjemahkan sebagai "*Tidur Produktif, Bangsa Efisien*", percaya bahwa lagu ini akan merevolusi birokrasi dan kehidupan secara umum. Bayangkan, rapat dewan yang membosankan bisa dipercepat dengan menidurkan anggota yang terlalu banyak bertanya. Antrean panjang di loket bisa ditenangkan. Bahkan kemarahan di jalan raya bisa diredam menjadi dengkuran massal yang harmonis.
+
+Agam, meskipun sedikit gentar dengan skala tugas ini, merasakan denyut kegembiraan yang tak biasa. Ini adalah kesempatan emas untuk menggabungkan dua hasrat terbesarnya: stempel dan... yah, setidaknya sesuatu yang *berpotensi* membutuhkan banyak stempel pengesahan di setiap tahapnya.
+
+## Kolaborasi Nada dan Karet
+
+Proyek sebesar ini jelas membutuhkan kolaborasi. Memo Kepala Dinas (setelah diterjemahkan lebih lanjut dengan bantuan algoritma pemecah kode pola ketukan) menunjuk dua pakar eksternal untuk membantu Agam. Yang pertama adalah Profesor Quentin Zurbaggan, seorang akademisi eksentrik dari Universitas Taplak Meja Kusut, yang menyandang gelar Doktor Kehormatan dalam bidang Onomatopoeia Terapan dan merupakan kolektor suara dengkuran paling terkemuka di belahan bumi ini (dan beberapa bagian dari yang lain). Laboratoriumnya, yang terletak di ruang bawah tanah bekas pabrik biskuit jahe, dipenuhi tabung-tabung reaksi bergelembung yang masing-masing diberi label dengan deskripsi suara dengkuran yang spesifik dan aneh: "Dengkuran Lembut Kucing Persia yang Baru Saja Mencuri Ikan Salmon", "Geraman Rendah Beruang Grizzly yang Mimpi Dikejar Petugas Pajak", "Siulan Halus Knalpot Bocor di Malam Berkabut", dan favorit pribadi Profesor, "Dengkuran Berirama Mesin Penjual Otomatis yang Kehabisan Cokelat Batangan".
+
+Yang kedua adalah Juwita Melodi, seorang penyanyi kabaret yang karirnya agak terhambat oleh fakta bahwa vokalnya memiliki frekuensi resonansi yang tepat untuk memecahkan kaca spion mobil dalam radius dua puluh meter. Namun, secara paradoks, suara yang sama itu memiliki efek menenangkan yang luar biasa pada badak Jawa yang sedang marah dan bayi tapir yang kolik. Bakatnya yang aneh ini membuatnya menjadi kandidat ideal, meskipun pertemuan pertama mereka harus diadakan di lapangan parkir terbuka untuk alasan keamanan struktural.
+
+Pertemuan awal ketiga kolaborator ini berlangsung di Kafe "Dengkuran Pagi", sebuah tempat trendi di distrik seni Antah-Berantah Tengah yang dindingnya dilapisi peredam suara dari bulu angsa sintetis dan menyajikan kopi yang diseduh dengan air mata kebahagiaan (sumbernya dirahasiakan).
+
+"Jadi," Agam memulai, dengan hati-hati meletakkan stempel ungu kehijauannya di atas serbet kertas (kebiasaan yang sulit dihilangkan), "target kita adalah lagu pengantar tidur universal. Sesuatu yang bisa menidurkan... segalanya." Dia mengatakannya seolah memesan roti bakar.
+
+Profesor Zurbaggan, seorang pria kurus dengan kacamata setebal dasar botol soda dan rambut yang berdiri seolah baru saja tersengat listrik statis dari karpet nilon murah, mengangguk antusias. "Menarik! Sangat menarik! Tantangan utamanya adalah frekuensi resonansi dormansi universal. Kita perlu menemukan nada dasar yang beresonansi dengan korteks serebral mesin fotokopi sekaligus amigdala konsep abstrak." Dia mengeluarkan buku catatan kecil dan mulai mencoret-coret persamaan yang melibatkan simbol musik, diagram gelombang sinus, dan gambar seekor wombat yang mengenakan topi tidur.
+
+Juwita Melodi, seorang wanita flamboyan dengan gaun berpayet yang berkilauan bahkan dalam pencahayaan kafe yang redup, menyesap teh herbalnya dengan hati-hati. "Suaraku," katanya dengan nada rendah yang bergetar, membuat cangkir teh di meja sebelah bergetar pelan, "biasanya lebih efektif untuk... pembongkaran daripada peniduran. Tapi aku pernah menidurkan seluruh penonton di konser amal untuk penderita alergi debu. Mereka bilang itu penampilan paling damai yang pernah mereka alami, meskipun beberapa mengeluh kehilangan dompet saat tertidur."
+
+Agam, yang lebih fokus pada aspek birokrasi, mengeluarkan setumpuk formulir DPEM seri K-7b (Permohonan Pengesahan Frekuensi Audio Sub-Harmonis). "Kita perlu mendokumentasikan setiap langkah. Setiap nada, setiap lirik, setiap jeda... harus disahkan dengan stempel yang sesuai. Aku sudah menyiapkan matriks stempel berdasarkan tingkat potensi kantuk." Dia menunjukkan bagan rumit yang menampilkan berbagai bentuk stempel dengan deskripsi seperti "Agak Ngantuk", "Tertidur Pulas Level 3", dan "Koma Sementara (Reversibel)".
+
+Profesor Zurbaggan mencondongkan tubuh ke depan, matanya berbinar di balik lensanya. "Stempel! Tentu saja! Getaran fisik dari stempel itu sendiri bisa menjadi bagian dari formula! Kita bisa menyematkan mikro-resonansi pada setiap cap! Mungkin menggunakan tinta yang mengandung partikel nano-osilator?"
+
+Agam tampak tersinggung. "Profesor, dengan segala hormat, seni stempel adalah tentang tekanan, sudut, dan penyerapan tinta yang sempurna. Bukan tentang... nano-osilator murahan." Dia mengelus stempel ungu kehijauannya dengan protektif. "Ini tentang *jiwa* dari cap itu."
+
+Juwita menengahi. "Bagaimana kalau kita mulai dengan sesuatu yang sederhana? Seperti... mencoba menidurkan tanaman hias di sudut sana?"
+
+Mereka bertiga menatap Ficus Benjaminina yang tampak lesu di dekat jendela. Profesor Zurbaggan mulai mengeluarkan serangkaian suara dengkuran bernada rendah dari tenggorokannya, meniru suara "Lemari Es Tua yang Merenungkan Kehampaan". Juwita menyenandungkan melodi lembut yang, untungnya, tidak cukup keras untuk memecahkan kaca jendela kafe, meskipun beberapa sendok garpu di meja tampak mulai membengkok. Agam, merasa perlu berkontribusi, mengambil salah satu formulir K-7b dan dengan khidmat mencapkan stempel "Agak Ngantuk" di atasnya.
+
+Anehnya, Ficus Benjaminina itu tampak sedikit lebih terkulai. Salah satu daunnya bahkan terjatuh dengan lembut ke lantai.
+
+"Berhasil!" seru Profesor Zurbaggan.
+
+"Atau mungkin hanya kebetulan," gumam Juwita.
+
+Agam tersenyum puas. "Langkah pertama telah disahkan," katanya, sambil dengan bangga mengagumi cap stempelnya di formulir. Dia sama sekali tidak memperhatikan bahwa saat dia mencap, stempel ungu kehijauan di sampingnya sempat berkedip redup sepersekian detik. Narasi yang akan dia tulis nanti tentang momen ini, tentu saja, akan menekankan kejeniusan pilihan stempelnya sebagai faktor kunci keberhasilan awal ini.
+
+## Simfoni Absurditas dan Formulir Berlapis
+
+Proses penciptaan lagu pengantar tidur universal ternyata jauh lebih rumit daripada menidurkan tanaman hias yang kurang tidur. Tim Agam mendirikan markas darurat di salah satu gudang arsip DPEM yang paling jarang dikunjungi – sebuah ruangan luas yang dipenuhi rak-rak logam berkarat yang menjulang tinggi, dijejali kotak-kotak bertuliskan label seperti "Mimpi Buruk yang Dibatalkan Karena Kesalahan Teknis", "Keluhan Warga Tentang Gravitasi yang Terlalu Konsisten", dan "Proposal Liburan ke Bulan (Ditolak, Anggaran Terbatas)".
+
+Di tengah kekacauan arsip inilah simfoni absurditas mereka mulai terbentuk. Profesor Zurbaggan membawa koleksi tabung reaksi dengkurannya, merangkainya menjadi apa yang dia sebut "Orkestra Dengkuran Fisiologis". Dia mengklaim bisa menciptakan harmoni yang sempurna dengan menggabungkan dengkuran kecebong Antartika dengan geraman halus mesin pembuat kopi espresso yang rusak. Salah satu tabung, berlabel "Desahan Pasrah Pintu Geser Otomatis", tampak sangat menarik bagi Agam karena warnanya yang mirip dengan stempel ungu kehijauannya, meskipun Profesor bersikeras itu tidak memiliki properti akustik yang signifikan.
+
+Juwita Melodi, setelah serangkaian eksperimen terkontrol (yang melibatkan pemakaian pelindung telinga industri oleh Agam dan Profesor, serta pemindahan semua benda pecah belah ke gedung sebelah), menemukan bahwa menyanyikan lirik dari buku manual perbaikan pemanggang roti dengan nada minor yang sangat rendah memiliki efek menenangkan yang mengejutkan pada tikus laboratorium dan beberapa jenis jamur tertentu.
+
+Sementara itu, Agam tenggelam dalam dunianya sendiri: dunia stempel dan formulir. Dia merancang sistem pengesahan multi-lapis yang melibatkan setidaknya dua belas stempel berbeda untuk setiap baris partitur. Ada stempel untuk nada, stempel untuk ritme, stempel untuk dinamika (mulai dari "Bisikan Semut" hingga "Raungan Gunung Berapi Mini"), bahkan stempel khusus untuk jeda dan tanda istirahat. Obsesinya mencapai puncaknya ketika dia menghabiskan tiga hari penuh mencoba menciptakan cap stempel yang sempurna untuk konsep "keheningan yang canggung".
+
+"Ini bukan sekadar keheningan biasa, Profesor!" Agam menjelaskan dengan frustrasi ketika Zurbaggan menyarankan untuk membiarkan bagian itu kosong saja. "Ini adalah keheningan yang sarat makna, keheningan yang membuat Anda mempertanyakan pilihan hidup Anda saat menunggu lift! Harus ada stempel yang menangkap esensi itu!" Akhirnya, dia memutuskan menggunakan stempel bergambar tanda tanya terbalik dengan sedikit noda tinta di sudutnya.
+
+Komunikasi dengan Kepala Dinas Probo Sutejo tetap menjadi tantangan. Setiap pagi, kurir akan mengantarkan selembar kertas kosong yang hanya berisi satu atau dua cap stempel dari Kepala Dinas. Tugas menerjemahkannya jatuh ke tangan Agam, yang interpretasinya seringkali... kreatif. Satu cap bergambar siput mengenakan helm konstruksi ditafsirkan Agam sebagai "Percepat progres, tapi utamakan keselamatan!". Dua cap berurutan bergambar awan dan palu godam dianggap berarti "Pendekatan harus lembut namun tegas!". Agam, dalam narasinya nanti, akan mengklaim memiliki pemahaman intuitif yang mendalam tentang bahasa stempel Kepala Dinas, meskipun Profesor Zurbaggan diam-diam mencurigai Agam hanya mengarang sebagian besar artinya agar sesuai dengan apa yang ingin dia lakukan.
+
+Suatu sore, saat Profesor Zurbaggan sedang mencoba menyetel "Orkestra Dengkuran Fisiologis"-nya menggunakan garpu tala raksasa yang dipinjam dari Divisi Pengaturan Frekuensi Garpu Tala Nasional, dan Juwita sedang berlatih vokal rendah yang membuat debu di rak-rak bergetar membentuk pola geometris aneh, Agam sedang asyik mengaplikasikan stempel "Potensi Kantuk Ringan (Dapat Ditingkatkan)" pada draf awal partitur. Dia begitu fokus pada tekanan dan sudut capnya sehingga dia tidak sengaja menyenggol stempel ungu kehijauannya. Stempel itu jatuh ke lantai dengan bunyi *klang* yang aneh, tidak seperti bunyi kayu atau karet biasa. Saat Agam memungutnya, dia merasa ada getaran hangat sesaat, tapi dia mengabaikannya, menganggapnya hanya imajinasinya atau efek samping dari terlalu lama menghirup udara gudang arsip. Dia meletakkannya kembali di sudut meja, di atas tumpukan formulir DPEM seri XJ-42 (Laporan Kemajuan Proyek Dengan Potensi Mengubah Peradaban). Formulir ini, seperti kebanyakan formulir DPEM, memiliki cetakan sangat kecil di bagian bawah halaman terakhir yang menyatakan: "Peringatan: Penggunaan stempel non-standar pada formulir ini dapat menyebabkan anomali realitas sementara. Penafian: DPEM tidak bertanggung jawab atas pergeseran paradigma mendadak atau kemunculan spontan flamingo." Tentu saja, Agam tidak pernah membacanya. Siapa yang punya waktu membaca cetakan kecil ketika ada begitu banyak permukaan yang perlu dicap?
+
+Lagu itu sendiri mulai terbentuk, meskipun terdengar seperti sesuatu yang diciptakan oleh komite yang terdiri dari komposer avant-garde yang mabuk, insinyur suara yang tuli nada, dan seekor kucing yang berjalan di atas keyboard synthesizer. Ada bagian solo untuk suara dengkuran mesin cuci, duet antara vokal subsonik Juwita dan suara gemericik tabung reaksi Profesor, dan bagian perkusi yang dimainkan Agam dengan mengetukkan berbagai stempel pada permukaan meja (dia bersikeras ini adalah bagian integral dari komposisi).
+
+"Saya pikir kita hampir sampai," kata Profesor Zurbaggan suatu hari, sambil menyeka keringat di dahinya dengan saputangan bergambar tabel periodik unsur. "Tinggal menambahkan sedikit... *je ne sais quoi*."
+
+"Mungkin sedikit lebih banyak stempel?" saran Agam penuh harap.
+
+"Mungkin," Juwita menyahut pelan, suaranya membuat bola lampu di atas mereka berkedip-kedip, "kita hanya perlu... menyanyikannya?"
+
+## Debut Dengkuran dan Dismorfia Stempel
+
+Hari presentasi akhirnya tiba. Dewan Kota Antah-Berantah Tengah berkumpul di aula utama Balai Kota – sebuah ruangan megah dengan langit-langit berkubah yang dilukis pemandangan pertempuran legendaris antara birokrat dan mesin fotokopi macet. Audiensnya, bagaimanapun, agak tidak konvensional. Karena sifat proyek yang sangat rahasia (dan potensi lagu tersebut untuk secara tidak sengaja menidurkan anggota dewan yang sebenarnya selama berhari-hari), diputuskan bahwa presentasi akan dilakukan di hadapan audiens pengganti: selusin manekin toko baju kelas atas yang dipinjam dari butik "Gaya Gravitasi Nol", dan seekor kucing oranye gemuk bernama Oyen, yang merupakan Penasihat Senior Urusan Kebosanan Tidak Resmi Balai Kota.
+
+Kepala Dinas Probo Sutejo duduk di balkon kehormatan, tidak terlihat di balik tirai beludru tebal. Kehadirannya hanya ditandai oleh sesekali bunyi *TOK* atau *DUK* samar yang bergema di aula, yang segera dicatat oleh asistennya untuk diterjemahkan nanti.
+
+Agam, Profesor Zurbaggan, dan Juwita berdiri di panggung darurat. Profesor Zurbaggan siap dengan "Orkestra Dengkuran Fisiologis"-nya, tabung-tabung reaksinya bergelembung lembut. Juwita tampak gugup, memegangi mikrofon berlapis timah (sebagai tindakan pencegahan). Agam berdiri di depan podium, bukan untuk berbicara, tetapi untuk memberikan sentuhan akhir: mencap halaman terakhir partitur dengan stempel "Disetujui Secara Universal (Sementara Menunggu Hasil Uji Coba Lapangan)". Dia menggunakan stempel emas edisi terbatas yang baru saja dia peroleh. Dan, tentu saja, stempel ungu kehijauan kesayangannya diletakkan di sudut podium, sebagai jimat keberuntungan.
+
+"Baiklah," bisik Profesor Zurbaggan. "Dalam tiga... dua... satu..."
+
+Orkestra dengkuran dimulai dengan suara gemuruh rendah yang mengingatkan pada perut kosong raksasa. Kemudian, vokal Juwita masuk – nada subsonik yang dalam dan bergetar, menyanyikan lirik dari bab "Mengatasi Pesan Error E42" manual pemanggang roti. Getarannya begitu kuat sehingga dasi kupu-kupu salah satu manekin mulai berputar perlahan.
+
+Anehnya, kombinasi itu bekerja. Suara dengkuran yang tidak harmonis dan vokal Juwita yang biasanya destruktif tampaknya saling meniadakan sisi negatifnya, menciptakan lanskap suara yang anehnya... damai. Bahkan Agam, yang biasanya hanya tergerak oleh bunyi cap stempel yang sempurna, merasa kelopak matanya memberat.
+
+Saat lagu mencapai bagian perkusi stempel Agam (yang dia mainkan dengan penuh semangat, memastikan setiap "TOK" dan "DUK" memiliki bobot emosional yang tepat), efeknya menjadi lebih jelas. Salah satu manekin perempuan, yang mengenakan gaun malam sutra, terkulai ke depan, kepalanya bersandar di bahu manekin pria di sebelahnya. Manekin lain, yang berpose seolah sedang berjalan cepat, membeku di tempat dan kemudian perlahan-lahan merosot ke lantai seolah tulangnya meleleh.
+
+Oyen si kucing, yang awalnya tampak acuh tak acuh dan sibuk menjilati bulunya, tiba-tiba menguap lebar, berguling telentang dengan keempat kaki di udara, dan mulai mendengkur keras, bunyinya hampir menyatu dengan orkestra Profesor Zurbaggan.
+
+Di balkon, bunyi stempel Kepala Dinas melambat, menjadi serangkaian *duk... duk... duuuk...* yang semakin jarang, sebelum akhirnya berhenti sama sekali. Asistennya, yang mengintip dari balik tirai, melaporkan bahwa Kepala Dinas tertidur pulas di kursinya, stempelnya tergeletak di pangkuannya.
+
+Para manekin kini semuanya dalam berbagai pose tidur yang aneh. Satu bersandar di dinding, yang lain tergeletak di lantai, beberapa saling menopang dalam tumpukan yang canggung secara artistik. Aula itu sunyi senyap, kecuali dengkuran Oyen dan gelembung lembut dari tabung reaksi Profesor Zurbaggan.
+
+"Berhasil!" bisik Profesor Zurbaggan, matanya berkaca-kaca. "Universal!"
+
+"Luar biasa," tambah Juwita, tampak lega karena tidak ada kaca yang pecah kali ini.
+
+Agam tersenyum lebar. Dia merasa bangga luar biasa. Lagu itu sukses besar. Dia sudah membayangkan formulir pengesahan akhir, cap stempel "ULTRA-DISETUJUI" yang akan dia gunakan. Dia meraih stempel ungu kehijauannya dari podium, ingin mengaguminya dalam momen kemenangan ini.
+
+Saat itulah dia menyadari sesuatu. Mesin fotokopi besar di sudut aula, yang selalu berdengung dan berkedip gelisah (bahkan saat dimatikan), masih berdengung dan berkedip dengan energi yang sama. Dan perasaan samar "kekecewaan hari Senin" yang selalu menghantui sudut-sudut Balai Kota tampaknya tidak berkurang sama sekali; Agam masih bisa merasakannya, seperti bau kaus kaki basah yang samar di udara.
+
+"Tunggu," kata Agam, senyumnya memudar. "Mesin fotokopinya... dan hari Senin... mereka tidak tidur."
+
+Profesor Zurbaggan mengerutkan kening. Dia mendekati mesin fotokopi, mendengarkan dengungannya. "Aneh. Seharusnya frekuensi dormansi sub-mekanis sudah tercakup."
+
+Juwita mencoba menyanyikan beberapa nada rendah lagi ke arah mesin itu, tetapi mesin itu hanya berkedip lebih cepat sebagai respons.
+
+Saat itulah Agam, sambil membolak-balik stempel ungu kehijauan di tangannya, tanpa sadar menekannya ke partitur yang tergeletak di podium. Tidak ada tinta, tentu saja, tapi ada bunyi *klik* pelan saat dia menekannya. Dan seketika, dengungan mesin fotokopi itu melambat, lampu-lampunya meredup, dan akhirnya mati total dengan desahan mekanis yang panjang. Perasaan "kekecewaan hari Senin" yang samar itu juga lenyap, digantikan oleh ketenangan yang hampa.
+
+Mereka bertiga terdiam, menatap stempel di tangan Agam.
+
+"Stempel itu..." bisik Juwita. "Apa yang dilakukannya?"
+
+Profesor Zurbaggan meraih stempel itu dengan hati-hati (setelah meminta izin Agam, tentu saja). Dia memeriksanya di bawah cahaya. Pola spiral kompleks di bagian karetnya tampak berdenyut sedikit lebih jelas sekarang. "Ini bukan sekadar stempel," katanya. "Kayu eboni terpelintir... pola spiral kuantum... Ini semacam... artefak peredam kesadaran residual! Atau mungkin penahan konsep abstrak!"
+
+Dia teringat sesuatu. "Kakek buyutmu, penemu jam kukuk kuantum? Dia pernah menerbitkan makalah kontroversial tentang 'Menyegel Paradoks Temporal dalam Wadah Stasioner'! Jangan-jangan ini..."
+
+Agam menatap stempel itu, lalu ke partitur, lalu ke manekin yang tertidur dan mesin fotokopi yang kini diam. Sebuah kesadaran yang mengerikan mulai merayapinya. Selama ini, stempel itu ada di mejanya, di dekatnya saat mereka bekerja. Saat dia dengan obsesif mencap setiap halaman partitur, getaran dari stempel lain, atau mungkin hanya keberadaannya saja, telah secara tidak sengaja *mengaktifkan* kemampuan stempel ungu kehijauan itu pada target-target yang paling sulit: mesin dan konsep abstrak. Stempel itu tidak menidurkan mereka, tetapi *menjaga mereka tetap terjaga*, menahan efek lagu pengantar tidur universal yang sebenarnya *sangat* efektif. Solusinya, atau lebih tepatnya sumber masalahnya, telah tergeletak di depan matanya selama ini, disalahartikan sebagai jimat keberuntungan belaka.
+
+Ironisnya, lagu itu berhasil *justru karena* Agam terlalu fokus pada stempel lain sehingga secara tidak sengaja menetralisir efek penahan dari stempel ungu kehijauan pada target utamanya saat lagu itu diciptakan. Namun, saat presentasi, dengan meletakkan stempel itu di podium, dia kembali mengaktifkan efek penahannya pada mesin fotokopi dan konsep kekecewaan. Baru setelah dia menekannya lagi secara tidak sengaja pada partitur di akhir, barulah efek penahan itu terlepas dan target terakhir pun tertidur.
+
+Tentu saja, dalam laporan resmi yang kemudian dia tulis (dengan sangat hati-hati, menggunakan stempel "Rahasia Tingkat Quark"), Agam Subagyo tidak menyebutkan detail kecil ini. Dia menggambarkan keberhasilan proyek dengan sedikit penyesuaian naratif. Dia mengklaim bahwa stempel ungu kehijauan adalah "alat kalibrasi frekuensi akhir" yang dirancang secara strategis, dan penekanannya pada saat terakhir adalah puncak dari manuver teknis yang brilian. Dia menerima pujian (dalam bentuk cap stempel bergambar jempol ke atas dari Kepala Dinas yang baru bangun), promosi kecil ke Divisi Validasi Kebisingan Putih, dan yang paling penting, pasokan tinta stempel seumur hidup. Lagu pengantar tidur universal itu sendiri, meskipun efektif, dianggap terlalu berisiko untuk penggunaan massal dan akhirnya diarsipkan di gudang yang sama tempat lagu itu diciptakan, di bawah label "Berpotensi Menyebabkan Kiamat Kantuk Skala Kecil". Agam tetap menyimpan stempel ungu kehijauannya, meskipun sekarang dia sedikit lebih berhati-hati saat meletakkannya di dekat formulir penting. Kadang-kadang, dia masih memandangnya, bertanya-tanya apa lagi yang bisa dilakukannya, sebelum mengalihkan perhatiannya kembali pada tugas yang ada: menyempurnakan bunyi "TOK!" pada stempel barunya.
+
+---
+**Illustration:** "An absurdly cluttered bureaucratic office archive room. In the center, a nervous junior bureaucrat (Agam) is obsessively stamping a musical score with numerous rubber stamps. Next to him, an eccentric professor (Zurbaggan) conducts an 'orchestra' made of bubbling test tubes emitting faint snoring sounds. A glamorous cabaret singer (Juwita) sings into a tin-plated microphone, causing nearby filing cabinets to vibrate ominously. In the foreground, placed prominently on a desk amidst the chaos, sits a strange, ornate, faintly glowing greenish-purple rubber stamp with a swirling pattern. The style should be whimsical, slightly chaotic, and reminiscent of vintage sci-fi book covers mixed with bureaucratic absurdity."

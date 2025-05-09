@@ -1,0 +1,88 @@
+# Balada Spektral Terminal Tiga
+
+## Anomali Sore Hari di Harapan Semu
+
+Bandara Udara Harapan Semu bukanlah tempat yang dirancang untuk ketenangan jiwa. Lebih mirip laboratorium raksasa yang didedikasikan untuk menguji batas kesabaran manusia melalui antrean tak berujung, pengumuman yang bergema membingungkan, dan aroma samar kesedihan ditinggal pergi bercampur parfum bebas bea. Sore itu, tingkat kekacauan standar bandara—yang biasanya berkisar antara ‘agak merepotkan’ hingga ‘mimpi buruk birokratis berskala sedang’—sedang bersiap untuk sebuah lompatan kuantum menuju absurditas murni.
+
+Semua dimulai sekitar pukul 16:37, tepat ketika matahari mulai bernegosiasi dengan cakrawala untuk kesepakatan penurunan harga cahaya harian. Di tengah hiruk pikuk Terminal 3, dekat Gerbang C17 yang terkenal karena kursinya yang secara ergonomis dirancang untuk menyebabkan sakit punggung ringan, sebuah fenomena muncul. Bukan sekadar fenomena biasa seperti penumpang yang kehilangan paspornya lima menit sebelum boarding atau mesin kopi yang memutuskan untuk menyajikan air panas rasa logam. Ini adalah pelangi.
+
+Bukan pelangi biasa yang sopan menggantung di langit setelah hujan. Pelangi ini ada *di dalam* terminal. Melengkung anggun dari dekat kios majalah impor yang menjual edisi kemarin dengan harga besok, melintasi jalur pejalan kaki yang bergerak (yang tentu saja sedang tidak bergerak), dan berakhir tepat di depan toilet pria penyandang disabilitas. Pelangi ini tampak… solid. Memiliki kedalaman, tekstur yang hampir seperti jeli berwarna-warni yang bergetar lembut. Cahayanya tidak memantul dari permukaan; ia *memancar*, membuat ubin lantai di bawahnya berkilauan dengan cara yang agak mencurigakan, seolah-olah sedang mempertimbangkan untuk berubah menjadi disko era 70-an.
+
+Agung Prasetiya, Asisten Deputi Manajer Urusan Operasional Darurat Skala Kecil hingga Menengah (dan Insiden Spektral Tak Terduga, sesuai klausul kecil di kontrak kerjanya yang ia tandatangani tanpa membaca), merasakan kedutan familiar di mata kirinya. Kedutan itu biasanya muncul saat ada penerbangan dialihkan karena kawanan burung camar yang secara kolektif memutuskan untuk melakukan protes duduk di landasan pacu, atau ketika sistem bagasi memutuskan bahwa koper ke Denpasar sebenarnya lebih ingin berlibur ke Murmansk. Pelangi *di dalam ruangan* jelas melampaui skala kedutan standar.
+
+"Ini tidak ada di buku panduan," gumam Agung pada dirinya sendiri, sambil membolak-balik buku 'Prosedur Operasional Standar Bandara Harapan Semu: Edisi Ke-17 Revisi Minor (Dengan Lampiran Cuaca Aneh)'. Tentu saja tidak ada. Lampiran Cuaca Aneh hanya mencakup hujan es seukuran bola golf, kabut yang berbau seperti kembang kol rebus, dan angin puting beliung miniatur yang secara spesifik hanya menargetkan troli bagasi. Pelangi dalam ruangan jelas merupakan teritori baru yang birokratisnya belum dipetakan.
+
+Di tengah kebingungan awal para penumpang—campuran antara kekaguman ("Wow, lihat itu!"), kebingungan praktis ("Permisi, bisakah pelanginya minggir sedikit? Saya mau ke toilet."), dan oportunisme digital ("Selfie dulu! #RainbowIndoor #BandaraAneh #FilterNggakPerlu")—sosok lain mendekat dengan antusiasme yang mengkhawatirkan.
+
+Dr. Seruni Wulandari, satu-satunya orang di planet ini (sejauh yang ia ketahui) dengan gelar PhD di bidang Spektrologi Komparatif dari Universitas Online Vanuatu (kampusnya kemudian menghilang secara misterius dari internet), melangkah maju dengan mata berbinar. Ia menyeret sebuah koper roda yang dimodifikasi dengan berbagai antena, piringan berputar, dan kabel warna-warni yang tampak seperti hasil hubungan terlarang antara teleskop radio dan mesin pembuat spaghetti.
+
+"Luar biasa! Fenomena Arcus Interior Spontan Tingkat 7!" serunya pada siapa saja yang mau mendengarkan (yang ternyata hanya Agung dan seorang petugas kebersihan paruh baya yang sedang menyemir tanda 'Awas Licin' dengan konsentrasi seorang biksu Zen). "Frekuensi kromatiknya tidak stabil! Ada disonansi resonansi di pita nila! Ini lebih baik dari tesis saya tentang Aurora Borealis yang Muncul di Atas Depok!"
+
+Petugas kebersihan itu, Pak Bejo namanya, hanya mengangguk pelan, terus menyemir. "Biasalah, Mbak," katanya dengan nada datar. "Kemarin lusa juga ada awan kumulonimbus kecil di ruang tunggu VIP. Bikin karpetnya lembab."
+
+Agung merasakan kedutan di matanya bertambah parah. Ini akan menjadi sore yang sangat, sangat panjang. Dan entah kenapa, ia punya firasat buruk tentang formulir laporan insiden yang harus ia isi nanti. Mungkin perlu lampiran tambahan. Atau jilid baru.
+
+## Eskalasi Kromatik dan Konsekuensi Kafkaesque
+
+Keberadaan pelangi solid di tengah terminal bandara ternyata lebih dari sekadar keanehan visual. Pelangi itu mulai *berinteraksi* dengan lingkungannya dengan cara-cara yang membuat hukum fisika menggaruk-garuk kepalanya yang botak dan bertanya-tanya di mana ia salah belok.
+
+Pertama, masalah bagasi. Konveyor di dekat Gerbang C17 mulai bertingkah aneh. Bukannya mengeluarkan koper-koper membosankan berisi pakaian kotor dan oleh-oleh yang dipertanyakan, ia malah memuntahkan rentetan jellybean aneka rasa. Penumpang yang menunggu tas mereka terbagi menjadi dua kubu: mereka yang kesal karena tas mereka mungkin kini sedang menuju dimensi lain yang penuh gula, dan mereka yang senang karena mendapat camilan gratis (meskipun beberapa rasa jellybean itu agak mencurigakan, seperti 'kaus kaki basah' dan 'penyesalan pagi hari').
+
+Kemudian, papan informasi keberangkatan di seluruh Terminal 3 mulai menampilkan puisi-puisi haiku yang samar-samar melankolis tentang kesepian burung camar dan makna eksistensi mesin penjual otomatis. Pengumuman dari pengeras suara, yang biasanya dibacakan dengan nada monoton menenangkan yang dirancang untuk membuat orang lupa bahwa mereka terjebak di purgatorium perjalanan udara, kini diselingi dengan suara cekikikan tertahan dan pertanyaan filosofis seperti, "Jika pesawat terbang di hutan dan tidak ada yang mendengarnya lepas landas, apakah jadwalnya tetap dianggap tertunda?"
+
+Pintu otomatis menjadi sangat pemilih. Mereka hanya mau terbuka untuk orang-orang yang memakai kaus kaki belang-belang atau mereka yang bisa menyanyikan bait pertama lagu kebangsaan Tuvalu dengan benar. Antrean panjang terbentuk di depan pintu-pintu yang kini bertingkah seperti penjaga klub malam yang sangat eksentrik.
+
+Agung Prasetiya merasa dunianya runtuh perlahan, digantikan oleh versi realitas yang ditulis oleh seorang penulis komedi yang terlalu banyak minum kopi dan membaca terlalu banyak manual birokrasi. Ia mencoba mengikuti prosedur. Ia menelepon Departemen Pemeliharaan Fasilitas Spektral Tak Terduga (yang ternyata hanya sebuah bilik kosong dengan telepon yang berdering tanpa henti). Ia mencoba mengisi Formulir 7-Bravo-Charlie tentang 'Anomali Visual Dengan Potensi Disrupsi Operasional Minor Hingga Apokaliptik'. Formulir itu terus menolak inputnya, mengklaim bahwa 'pelangi dalam ruangan' bukanlah kategori yang valid dan menyarankan agar ia mencoba 'kebocoran pipa dengan efek prismatik'.
+
+Sementara itu, Dr. Seruni Wulandari berada dalam elemennya. Ia telah mendirikan 'laboratorium lapangan'-nya di dekat ujung pelangi yang berakhir di toilet pria penyandang disabilitas. Peralatannya berdengung, berputar, dan sesekali mengeluarkan kepulan asap ungu beraroma lavender.
+
+"Fascinating!" gumamnya, menempelkan stetoskop aneh ke permukaan pelangi yang bergetar. "Ada fluktuasi temporal mikro! Dan... apakah saya baru saja mendeteksi jejak samar quark pesona dengan rasa vanila?" Ia mencatat sesuatu dengan cepat di buku catatannya yang terbuat dari kertas daur ulang struk belanjaan lama. Salah satu alatnya, sebuah konstruksi rumit dari logam bengkok, tabung vakum, dan sesuatu yang tampak seperti pemukul lalat elektrik yang dimodifikasi, ia sebut sebagai "Modulator Resonansi Prismatik". Alat itu tampak lebih mungkin menyebabkan korsleting daripada memecahkan misteri spektral, tapi Dr. Seruni menepuknya dengan penuh kasih sayang. "Kau akan berguna nanti, sayangku," bisiknya pada mesin itu.
+
+Di tengah kekacauan yang meningkat, sebuah subplot kecil namun tragis mulai terungkap. Seorang bocah lelaki menangis tersedu-sedu di dekat Gerbang C17. Hamster kesayangannya, Reginald—juara bertahan Lomba Lari Roda Hamster Antar-Kecamatan se-Jabodetabek—hilang. Kandang Reginald terakhir terlihat di dekat titik awal pelangi, dekat kios majalah. Ada teori yang berkembang bahwa Reginald mungkin telah tersedot ke dalam pelangi, atau mungkin ia hanya menggunakan kekacauan itu sebagai kesempatan untuk melarikan diri dan memulai hidup baru sebagai hamster liar perkotaan.
+
+Pak Bejo, yang entah bagaimana berhasil menjaga area kecil di sekitar pelangi tetap bersih mengkilap meskipun ada lalu lalang orang dan tumpahan jellybean sesekali, mendekati Agung. "Masalahnya bukan di warnanya, Mas," katanya pelan, sambil memeras kain pelnya ke dalam ember berisi air yang warnanya kini agak pelangi juga. "Coba dengarkan baik-baik. Bukan apa yang kelihatan, tapi apa yang *tersembunyi* di baliknya."
+
+Agung mencoba mendengarkan. Yang ia dengar hanyalah dengungan pendingin udara, pengumuman yang semakin aneh ("Perhatian kepada penumpang tujuan... entahlah, mungkin suatu tempat yang lebih baik? Mohon segera naik ke... sesuatu yang menyerupai pesawat terbang di Gerbang... oh, lihat, kupu-kupu!"), tangisan bocah yang kehilangan hamster, dan suara Dr. Seruni yang bergumam tentang "kemungkinan paradoks kromodinamika kuantum". Ia tidak mendengar apa pun yang luar biasa. Kedutan di matanya kini terasa seperti sedang melakukan tarian salsa.
+
+## Simfoni Senyap dan Solusi Poles Lantai
+
+Kekacauan mencapai puncaknya ketika efek pelangi yang lebih meresahkan mulai muncul. Bukan lagi sekadar keanehan visual atau logistik. Pelangi itu mulai mengeluarkan suara. Bukan suara keras atau menggelegar, tapi dengungan rendah yang nyaris tak terdengar, seperti suara lemari es tua yang merenungkan masa lalunya. Kebanyakan orang tidak menyadarinya di tengah kebisingan bandara, perhatian mereka masih tertuju pada warna-warni yang mencolok.
+
+Namun, dengungan itu memiliki efek. Jam digital di seluruh terminal mulai berkedip tak menentu. Jam analog besar di tengah aula utama berputar mundur dengan kecepatan mengkhawatirkan. Waktu, di zona-zona tertentu di sekitar pelangi, mulai bertingkah seperti remaja labil. Seorang pria paruh baya yang terlalu dekat dengan ujung pelangi dekat toilet tiba-tiba mendapati janggutnya tumbuh sepanjang Gandalf dalam hitungan detik. Secangkir kopi yang baru dibeli mendingin menjadi es, lalu sedetik kemudian mendidih kembali hingga cangkirnya retak. Proses boarding untuk penerbangan ke Singapura tampak berjalan mundur, dengan penumpang berjalan terbalik keluar dari garbarata.
+
+Di sinilah peran penting Modulator Resonansi Prismatik milik Dr. Seruni mulai terlihat. "Dengungan itu!" seru Dr. Seruni, hampir menjatuhkan perangkatnya yang tampak seperti pengering rambut era Soviet. "Bukan spektrum visualnya! Ini resonansi frekuensi sub-sonik yang mengganggu matriks ruang-waktu lokal! Tentu saja! Sangat jelas!"
+
+Agung tidak mengerti sepatah kata pun, tapi ia menangkap nada urgensi. "Bisakah Anda menghentikannya?" tanyanya, suaranya sedikit melengking.
+
+"Modulator saya bisa menetralkan frekuensinya," jelas Dr. Seruni, menepuk-nepuk alatnya. "Tapi... daya operasinya tidak cukup! Baterai lithium-ion standar tidak akan mampu menangani distorsi temporal seperti ini. Saya butuh sumber energi... sesuatu yang stabil namun memiliki potensi elektrostatik yang unik dan... agak organik!"
+
+Agung menatapnya kosong. "Organik? Seperti... kentang?"
+
+Dr. Seruni memutar matanya. "Bukan, bodoh! Sesuatu yang... ada di sini! Sesuatu yang sering diabaikan!"
+
+Saat itulah Pak Bejo, yang sedang mengelap tumpahan jellybean rasa 'keheningan canggung' dengan gerakan tenang, angkat bicara. "Mungkin lilin lantai ini, Mbak?" katanya, menunjuk ke kaleng besar berisi cairan kental berwarna kuning pucat di troli kebersihannya. "Merek 'Kilau Abadi'. Ada campuran getah pinus langka dari Kalimantan dan... yah, resep rahasia perusahaan. Bikin lantai licin, tapi juga menghasilkan listrik statis yang lumayan kalau digosok pakai kain yang tepat."
+
+Mata Dr. Seruni melebar. "Listrik statis... getah pinus... komposisi molekul tak terduga... YA! Itu dia!" Ia menyambar kaleng lilin lantai dan kain lap microfiber khusus Pak Bejo (yang menurut rumor terbuat dari seragam daur ulang pramugari yang sudah pensiun). "Agung! Cepat! Bantu saya mengoleskan ini ke kapasitor fluks Modulator!"
+
+Adegan berikutnya adalah sesuatu yang mungkin hanya bisa dibayangkan oleh Salvador Dali setelah minum terlalu banyak es kopi susu. Asisten Deputi Manajer bandara dan seorang Spektrologis Komparatif berlutut di lantai terminal yang berkilauan pelangi, dengan panik mengoleskan lilin lantai ke sebuah mesin aneh yang berdengung, sementara seorang petugas kebersihan memberikan instruksi tentang teknik menggosok yang benar untuk menghasilkan muatan statis maksimal. Penumpang di sekitar mereka, yang sebagian kini tampak sedikit lebih tua atau lebih muda dari beberapa menit sebelumnya, menonton dengan campuran kebingungan dan penerimaan pasrah terhadap absurditas hari itu.
+
+Dengan percikan api kecil dan bau samar getah pinus bercampur ozon, Modulator Resonansi Prismatik menyala dengan cahaya putih terang. Dr. Seruni mengarahkannya ke pangkal pelangi. Dengungan rendah yang meresahkan itu perlahan memudar, digantikan oleh keheningan relatif (jika Anda mengabaikan pengumuman yang kini bertanya apakah ada yang melihat kunci mobilnya).
+
+Pelangi itu tidak langsung lenyap. Ia bergetar sekali lagi, warnanya menjadi sedikit lebih pudar, lalu perlahan-lahan menipis, seperti hantu yang memutuskan sudah waktunya pulang. Dalam beberapa menit, ia hilang sama sekali, hanya menyisakan lantai yang sedikit lengket dan aroma samar jellybean di udara. Efek waktu mulai normal kembali, meskipun pria berjanggut Gandalf kini harus mencari tukang cukur darurat. Jam-jam kembali menunjukkan waktu yang (kira-kira) benar.
+
+## Formulir, Filsafat, dan Hamster Fasih
+
+Bandara Udara Harapan Semu kembali ke tingkat kekacauan 'normal'. Penerbangan mulai diumumkan dengan benar (meskipun dengan sedikit keraguan dalam suara penyiar). Pintu otomatis kembali melayani semua orang tanpa diskriminasi kaus kaki. Konveyor bagasi kembali memuntahkan koper, meskipun beberapa di antaranya kini tampak sedikit berkilauan.
+
+Agung Prasetiya duduk di mejanya, menatap tumpukan formulir baru yang harus diisi. 'Laporan Insiden Anomali Kromatik-Temporal dengan Interferensi Spektrum Terdengar'. Ia bahkan tidak tahu harus memulai dari mana. Kategori 'Penyebab Insiden' memiliki opsi drop-down, tapi tidak ada yang mencakup 'pelangi dalam ruangan yang ditenangkan oleh lilin lantai'. Ia akhirnya memilih 'Lain-lain' dan di bagian deskripsi hanya menulis: 'Rumit.'
+
+Dr. Seruni Wulandari sedang sibuk mengemasi peralatannya, bersenandung gembira. "Data yang luar biasa! Ini akan merevolusi bidang Spektrologi Komparatif! Mungkin saya akhirnya bisa mendapatkan dana penelitian dari Institut Teknologi Bandung, bukan hanya Universitas Online Vanuatu!" Ia memberikan Agung kartu nama yang terbuat dari karton sereal bekas. "Hubungi saya jika ada fenomena spektral lainnya. Terutama jika melibatkan pola tartan atau kilau metalik."
+
+Pak Bejo kembali melanjutkan pekerjaannya, menyemir lantai tempat pelangi tadi berada hingga lebih berkilau dari sebelumnya. "Sudah saya bilang, Mas," katanya pada Agung tanpa menoleh. "Kadang solusi paling aneh ada di depan mata. Hanya perlu melihat melampaui warna-warni yang mencolok." Ia kemudian mulai bersiul pelan, sebuah melodi yang entah kenapa terdengar sangat mirip dengan puisi haiku yang tadi muncul di papan keberangkatan.
+
+Dan bagaimana dengan Reginald, hamster yang hilang? Ia ditemukan beberapa saat kemudian, sedang duduk tenang di atas tumpukan majalah penerbangan di kios majalah. Ia tampak tidak terluka, meskipun bulunya sedikit acak-acakan. Ketika bocah pemiliknya dengan gembira mengambilnya, Reginald menatap Agung dengan mata manik-maniknya yang cerdas dan mencicit sesuatu yang terdengar sangat mirip, "Obrigado."
+
+Tidak ada yang tahu bagaimana atau mengapa Reginald tiba-tiba bisa mengucapkan terima kasih dalam bahasa Portugis dasar. Tapi di Bandara Udara Harapan Semu, setelah sore yang melibatkan pelangi dalam ruangan, jellybean misterius, dan lilin lantai penyelamat dunia, seekor hamster poliglot adalah hal yang paling tidak aneh yang terjadi hari itu. Agung memutuskan untuk tidak memasukkannya ke dalam laporan insiden. Formulirnya sudah cukup rumit.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a modern airport terminal (Terminal 3, Gate C17). A fading, translucent rainbow arc stretches across the middle ground, ending near a men's disabled toilet sign. In the foreground, a stressed middle-aged airport manager in uniform (Agung Prasetiya) looks utterly frazzled, holding a large, complex form. Next to him, an eccentric female scientist (Dr. Seruni Wulandari) excitedly packs a bizarre contraption made of antennas, dials, and wires that looks like a mix between a telescope and a spaghetti maker, faintly smoking. Nearby, an elderly janitor (Pak Bejo) calmly mops the floor where the rainbow was, ignoring the surrounding chaos. Scattered jellybeans litter the floor. In the background, departure boards display nonsensical poetry, and a few passengers look confused, some slightly older or younger than they should be. One man has a ridiculously long grey beard. A small hamster (Reginald) sits calmly on a pile of magazines nearby. Style: Whimsical, slightly surreal, detailed, humorous."

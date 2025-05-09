@@ -1,0 +1,190 @@
+# Simfoni Sumbangan Senyap Para Serangga
+
+## Prolog di Lorong Berkarpet Lusuh
+
+Bambang Sutonohadiwiryo, atau Suton bagi mereka yang malas melafalkan simfoni suku kata namanya, sedang mengalami hari yang bisa dideskripsikan sebagai "kurang optimal". Sebenarnya, sebagian besar hari-harinya kurang optimal, tetapi hari ini terasa istimewa dalam kekurangoptimalannya. Ia berdiri termangu di depan pintu kantor atasannya, Tuan Purnomo Wicaksono Adiningrat (yang bersikeras dipanggil "Pak Purwa", seolah singkatan itu memberinya aura kebapakan alih-alih kesan terburu-buru), sambil memegangi sebuah kotak amal berbahan akrilik murah yang mengeluarkan dengungan samar nan konstan. Kotak itu terasa sedikit hangat di tangannya, seperti hamster elektronik yang sedang demam.
+
+Dengungan itu bukan bagian dari desain. Setidaknya, Suton *berharap* begitu. Kotak amal itu seharusnya hanya menjadi wadah pasif untuk koin dan lembaran rupiah yang mungkin, secara kebetulan kosmik yang langka, dilemparkan oleh orang-orang yang hatinya tersentuh oleh misi mulia Yayasan Kebaikan Universal Cabang Kompleks Ruko Melati Indah Blok C-7. Misi mulia yayasan itu sendiri agak... cair, seperti agar-agar yang dibiarkan terlalu lama di bawah sinar matahari. Terakhir kali Suton memeriksa papan pengumuman internal (yang lebih sering menampilkan jadwal piket menyiram tanaman kaktus bernama Ferdinand daripada visi strategis jangka panjang), misinya adalah "Mewujudkan Harmoni Ekosistem Debu Rumah Tangga Melalui Pendekatan Holistik, Sinergis, dan Berkelanjutan Menggunakan Partikel Sub-Atomik Pilihan". Suton tidak yakin apa artinya itu, terutama bagian partikel sub-atomik, tapi kedengarannya cukup penting dan ilmiah untuk ditulis di kop surat dan brosur tiga warna mereka (yang ironisnya mudah sekali mengumpulkan debu).
+
+"Masuk, Suton! Jangan hanya berdiri di situ seperti patung selamat datang yang kehabisan baterai dan sedang mempertimbangkan pilihan karir alternatif!" Suara Pak Purwa menggelegar dari balik pintu, menembus kayu lapis tipis seolah itu hanya tirai manik-manik yang terbuat dari jeli. Suaranya memiliki kualitas bariton yang bisa memecahkan gelas kristal atau setidaknya membuat cangkir teh di meja bergetar simpatik.
+
+Suton menarik napas dalam-dalam, mencoba mengabaikan dengungan kotak amal yang kini terasa berdenyut seirama dengan sakit kepalanya yang mulai muncul. Ia mendorong pintu, yang berderit seperti tikus kejepit yang sedang mencoba menyanyikan lagu opera. Kantor Pak Purwa adalah sebuah ruangan kecil yang dijejali tumpukan map berwarna krem kusam yang menggunung seperti miniatur pegunungan Alpen yang terbuat dari birokrasi. Ada sebuah kalender dinding tahun 2017 yang menampilkan pemandangan air terjun imajiner di planet Mars ("Sebuah kesalahan cetak yang inspiratif," klaim Pak Purwa). Dan tentu saja, ada Pak Purwa sendiri, seorang pria tambun dengan kumis melintang yang lebat dan tampak memiliki kehidupan serta ambisinya sendiri, mungkin melibatkan pencalonan diri sebagai presiden asosiasi kumis sedunia.
+
+"Duduk, Suton, duduk!" Pak Purwa menunjuk ke kursi di depan mejanya, sebuah artefak kantor yang salah satu kakinya diganjal dengan kamus tebal berjudul "Kosakata Baku Bahasa Entah Apa Edisi Revisi Ketujuhbelas". Kursi itu tampak sama lelahnya dengan Suton. "Ada kabar krusial! Sangat krusial! Lebih krusial dari penemuan bahwa kaus kaki sering menghilang di mesin cuci karena mereka sebenarnya adalah portal ke dimensi lain!"
+
+Suton duduk dengan hati-hati, merasakan kamus di bawah kakinya bergeser sedikit, mengancam keseimbangan kosmiknya. Ia meletakkan kotak amal berdengung itu di pangkuannya, melindunginya seperti telur naga yang rapuh. "Kabar baik, Pak Purwa?" tanyanya dengan nada penuh harap yang dipaksakan, seperti suara penyiar radio yang mencoba terdengar ceria saat mengumumkan lalu lintas macet total.
+
+"Tergantung sudut pandangmu tentang 'baik', Suton," sahut Pak Purwa, menyeringai lebar hingga kumisnya ikut terangkat seperti alis kedua yang antusias. "Target donasi kuartal ini... kita naikkan! Tiga kali lipat!" Ia mengatakannya dengan nada seseorang yang baru saja mengumumkan penemuan obat untuk kebosanan.
+
+Mata Suton melebar seperti piring makan malam. "T-tiga kali lipat, Pak? Tapi... target sebelumnya saja sudah setinggi harapan orang tua pada anak tunggalnya yang baru lulus kuliah seni pertunjukan dengan spesialisasi patung es bawah air!" protesnya. "Kita bahkan belum berhasil mengumpulkan dana untuk membeli partikel sub-atomik pilihan itu!"
+
+"Justru itu, Suton! Ambisi! Visi! Momentum!" Pak Purwa menggebrak meja dengan antusiasme yang berlebihan, membuat tumpukan map bergoyang seperti menara jenga yang mabuk dan kamus pengganjal kursi Suton bergeser lagi, kali ini menyebabkan Suton sedikit miring ke kiri. "Kita perlu menunjukkan pada dunia bahwa ekosistem debu rumah tangga adalah isu global yang mendesak! Lebih mendesak dari pertanyaan apakah kucing benar-benar memiliki sembilan nyawa atau hanya ahli dalam negosiasi dengan malaikat maut!" Pak Purwa mencondongkan tubuhnya ke depan, suaranya menjadi bisikan konspiratorial. "Dan aku punya target spesifik untukmu. Sumber dana terbesar kita yang potensial. Seorang dermawan eksentrik bernama Nyonya Pramudita Wulandari."
+
+"Nyonya Pramudita? Yang tinggal di Griya Kencana Asri nomor satu itu, Pak? Yang rumahnya dijaga patung flamingo dari perunggu setinggi jerapah?" Suton pernah melewati rumah itu dalam perjalanan pulang, sebuah bangunan megah yang tampak seperti hasil persilangan antara istana Versailles, kuil Aztec, dan toko kue pernikahan raksasa yang ditinggalkan oleh alien kaya raya dengan selera arsitektur yang dipertanyakan. Rumor mengatakan kolam renangnya diisi dengan air soda impor.
+
+"Tepat sekali! Dia terkenal sangat dermawan... tapi juga sangat... partikular," kata Pak Purwa, menurunkan suaranya lebih jauh, seolah berbagi rahasia negara tentang lokasi resep rahasia rendang terenak di galaksi. "Ada rumor dia punya ketakutan aneh. Sesuatu tentang... arah perputaran. Atau mungkin tekstur beludru? Atau warna ungu pada hari Selasa? Aku tidak yakin detailnya. Intinya, kau harus bisa meyakinkannya, Suton. Gunakan pesonamu! Gunakan... eh... retorikamu yang... kadang-kadang tidak membingungkan itu! Gunakan apa pun yang kau punya!" Pak Purwa menatap kotak amal di pangkuan Suton, dahinya berkerut. "Ngomong-ngomong, kenapa kotak amal itu bersuara seperti lemari es tua yang sedang merenungkan makna kehidupan sambil mencoba mendinginkan sebongkah keju?"
+
+Suton menelan ludah, tenggorokannya terasa sekering Gurun Sahara di musim kemarau. "Ini... fitur baru, Pak. Interaktif. Untuk menarik perhatian calon donatur. Teknologi *resonant feedback philanthropy*," improvisasinya, berharap istilah itu cukup membingungkan dan terdengar cukup mahal untuk dibenarkan. "Menghasilkan vibrasi simpatik yang selaras dengan... kemurahan hati intrinsik manusia."
+
+Pak Purwa menyipitkan mata, kumisnya bergerak-gerak seolah sedang berpikir keras. Setelah hening sejenak yang terasa seperti satu dekade, ia mengangguk perlahan. "Hmm, inovatif. Kedengarannya seperti sesuatu yang akan kita baca di majalah bisnis masa depan. Pastikan saja resonansinya tidak mengganggu ekosistem debu di rumah Nyonya Pramudita atau menyebabkan patung flamingonya mulai menari salsa. Sekarang, pergilah, Suton! Taklukkan Nyonya Pramudita! Demi debu! Demi partikel sub-atomik! Demi masa depan yayasan yang agak kabur ini!"
+
+## Pertemuan Tak Sengaja dengan Ahli Arthropoda
+
+Dengan semangat yang layu sebelum berkembang seperti bunga plastik yang lupa disiram dan kotak amal yang berdengung seperti lebah terjebak dalam stoples selai kacang, Suton berjalan gontai keluar dari kompleks ruko. Misinya terasa seperti mencoba menjual ensiklopedia usang tentang sejarah penjepit kertas kepada suku pedalaman yang baru saja menemukan teknologi teleportasi. Bagaimana cara meyakinkan seorang wanita kaya raya yang mungkin takut pada arah putaran jarum jam untuk menyumbang demi 'harmoni ekosistem debu' yang melibatkan partikel sub-atomik? Itu adalah tantangan yang membuat tugas Herkules membersihkan kandang Augeas tampak seperti pekerjaan rumah tangga ringan.
+
+Saat merenungkan absurditas eksistensinya (meskipun ia berjanji pada dirinya sendiri untuk tidak menggunakan kata itu, tapi situasinya benar-benar mendesak) dan kemungkinan mencari karir baru sebagai penguji rasa biskuit anjing, perhatiannya teralih oleh keributan kecil di trotoar dekat tempat sampah umum yang meluap. Seorang pria kurus berkacamata setebal dasar botol soda sedang berjongkok, berbicara dengan penuh semangat kepada... barisan semut yang sedang berparade membawa remah-remah kerupuk.
+
+"Tidak, tidak, Kawan Kecil nomor 734!" seru pria itu, menunjuk dengan pinset berujung runcing ke seekor semut yang tampaknya sedikit keluar jalur. "Formasi donasi kita harus membentuk spiral Fibonacci ganda yang dimodifikasi, bukan elips biasa! Efisiensi feromon komunikasinya beda 17,3 persen! Kita sudah membahas ini dalam rapat komite logistik minggu lalu!"
+
+Suton berhenti, terpesona oleh pemandangan itu. Ini adalah tingkat keanehan baru, bahkan untuk standar Kompleks Ruko Melati Indah yang sudah terkenal sebagai magnet bagi individu-individu dengan realitas yang sedikit melengkung. Pria itu mendongak, matanya yang diperbesar oleh lensa kacamata bertemu pandang dengan Suton. Pupilnya tampak berdilatasi karena antusiasme ilmiah atau mungkin karena terlalu lama menatap semut.
+
+"Ah, halo!" sapanya riang, seolah berbicara dengan semut tentang efisiensi feromon adalah kegiatan sore yang paling normal di dunia, setara dengan minum teh atau mengeluh tentang cuaca. "Anda tampak seperti seseorang yang menghargai keindahan logistik arthropoda dan mungkin memiliki pertanyaan mendalam tentang dinamika fluida di tingkat mikro. Saya Profesor Agabus Kutuadi, pakar terkemuka di bidang... yah, banyak hal menarik yang melibatkan kaki lebih dari empat dan antena yang sangat sensitif."
+
+"Saya Suton," jawab Suton, masih sedikit bingung dan bertanya-tanya apakah pria ini adalah bagian dari tes kewarasan tersembunyi. "Dari Yayasan Kebaikan Universal. Kami bergerak di bidang... debu. Dan partikelnya."
+
+Mata Profesor Kutuadi tampak tercerahkan, seperti bola lampu hemat energi yang tiba-tiba mendapat lonjakan voltase. "Debu! Tentu saja! Habitat mikro yang kaya akan tungau *Dermatophagoides pteronyssinus*! Sumber protein potensial untuk koloni *Formicidae* tertentu! Arena pertempuran epik bagi *Pseudoscorpiones*! Menarik sekali!" Ia berdiri dengan gerakan yang sedikit kaku, membersihkan debu (ironisnya) dari celana korduroi cokelatnya yang sudah usang. "Apakah yayasan Anda sudah mempertimbangkan potensi filantropi berbasis serangga? Ini adalah perbatasan baru dalam penggalangan dana!"
+
+Suton mengerjap. "Filantropi... berbasis serangga?" Ia membayangkan lebah membawa keranjang sumbangan mini atau belalang menagih donasi dari pintu ke pintu. Gambaran itu agak... meresahkan.
+
+"Tepat! Bayangkan," Profesor Kutuadi berujar dengan mata berbinar seperti kunang-kunang yang sedang jatuh cinta, "pasukan kumbang pengumpul dana yang terlatih secara khusus untuk mendeteksi aura kemurahan hati! Lebah kurir supersonik yang mengantarkan proposal dengan presisi sonik yang dipandu oleh medan magnet bumi! Atau bahkan, sistem donasi mikro pasif yang memanfaatkan energi kinetik dari kepakan sayap jutaan ngengat sutra yang bermigrasi!"
+
+Ini gila. Ini benar-benar melampaui batas kewarasan yang diketahui Suton. Tapi... di tengah keputusasaannya yang semakin dalam, secercah ide gila lainnya muncul di benak Suton, seperti jamur liar yang tumbuh di tempat gelap. Mungkin kegilaan adalah satu-satunya senjata yang bisa melawan kegilaan Nyonya Pramudita? Mungkin api harus dilawan dengan api... atau dalam kasus ini, fobia arah dilawan dengan pasukan serangga terlatih?
+
+"Profesor," kata Suton hati-hati, memilih kata-katanya seperti sedang menjinakkan bom waktu linguistik. "Apakah Anda punya... semacam demonstrasi? Sesuatu yang bisa... mengesankan seorang donatur yang sangat... partikular? Mungkin sesuatu yang tidak melibatkan 'penyerbuan' atau kecepatan supersonik?"
+
+Wajah Profesor Kutuadi berseri-seri seperti lampu neon yang baru saja memenangkan lotre. "Apakah saya punya? Tentu saja! Saya memiliki prototipe yang sempurna! Mari ke laboratorium saya! Hanya sepelemparan batu dari sini, di belakang toko fotokopi yang juga secara misterius menjual acar bawang dalam jumlah industri."
+
+## Laboratorium Keajaiban Berkaki Enam
+
+Laboratorium Profesor Kutuadi bukanlah laboratorium dalam pengertian konvensional yang penuh tabung reaksi bersih, grafik data rapi, dan ilmuwan berjas putih yang tampak serius. Tempat itu lebih mirip perpaduan antara gudang kolektor eksentrik yang terobsesi dengan entomologi, bengkel penemu gila, dan lokasi syuting film B tentang invasi serangga mutan. Terarium berbagai ukuran dan bentuk berjejer di rak-rak reyot yang melengkung di bawah beban pengetahuan (dan kaca). Masing-masing berisi ekosistem mini yang berdengung, merayap, mengklik, atau sekadar diam mengamati dengan ribuan mata majemuk mereka yang misterius. Udara dipenuhi campuran bau tanah lembap, feromon tak dikenal yang membuat hidung Suton gatal, sedikit aroma kamper yang samar, dan jejak ozon dari peralatan listrik aneh di sudut.
+
+"Selamat datang di pusat inovasi arthropoda saya!" umum Profesor Kutuadi dengan bangga, merentangkan tangannya seolah mempersembahkan kerajaan pribadinya. "Di sini, kami tidak hanya mempelajari serangga, kami *berkolaborasi* dengan mereka! Mereka bukan subjek penelitian, mereka adalah kolega berkaki enam!"
+
+Suton melihat sekeliling dengan campuran rasa ngeri, takjub, dan sedikit mual. Ada seekor belalang sembah raksasa berwarna hijau neon yang tampak sedang bermeditasi Zen di atas tumpukan buku filsafat Timur. Ada koloni kecoak Madagaskar yang berbaris rapi membawa potongan kecil kertas bertuliskan rumus matematika kompleks yang tampak seperti persamaan medan Einstein yang dimodifikasi. Dan di sudut, dalam sebuah kandang kaca besar yang diterangi cahaya ungu lembut, ada sesuatu yang tampak seperti... jaring laba-laba yang ditenun dari benang emas murni?
+
+"Itu Agni," jelas Profesor Kutuadi dengan nada penuh kasih sayang, menunjuk jaring emas yang berkilauan itu. "Laba-laba penenun sutra *Nephila aurumica*, hasil rekayasa genetika saya. Sutranya memiliki konduktivitas bio-elektrik yang luar biasa dan kekuatan tarik yang melebihi baja. Kami sedang menjajaki potensinya untuk jaringan komunikasi antar-spesies berkecepatan tinggi dan mungkin sebagai bahan rompi anti peluru organik."
+
+Suton merasa otaknya mulai mengalami korsleting logika. Komunikasi antar-spesies? Rompi anti peluru laba-laba? Ini jauh melampaui masalah debu rumah tangga. "Jadi... Profesor," katanya, mencoba menarik percakapan kembali ke rel kenyataan (atau setidaknya rel kenyataan versi Kompleks Ruko Melati Indah). "Bagaimana semua keajaiban berkaki enam ini bisa membantu saya mengumpulkan donasi dari seorang wanita kaya yang takut pada arah?"
+
+"Ah, tentu saja! Filantropi! Tujuan mulia!" Profesor Kutuadi menggosok-gosok tangannya dengan antusiasme seorang anak kecil di toko permen. "Saya punya proyek unggulan yang mungkin cocok: 'Operasi Simpati Semut'. Kami melatih koloni semut api (*Solenopsis invicta*, tapi versi yang lebih sopan) untuk mendeteksi tingkat empati manusia melalui analisis jejak kimia mikro volatil pada epidermis. Semut-semut ini kemudian akan 'melakukan pendekatan terkoordinasi' kepada individu dengan tingkat empati tinggi, membawa brosur donasi mikro-enkapsulasi yang dirancang khusus untuk larut di ujung jari!"
+
+"Pendekatan terkoordinasi?" Suton membayangkan Nyonya Pramudita yang kaya raya tiba-tiba merasakan sengatan kecil di jarinya dan menemukan seekor semut api sopan meninggalkan brosur mini. Gambaran itu tidak terlalu menjanjikan kesuksesan finansial.
+
+"Istilah teknis, tentu saja," Profesor Kutuadi terkekeh, menyadari keraguan Suton. "Lebih seperti... kunjungan kolektif yang terstruktur dan penuh hormat. Tapi mungkin itu terlalu... invasif secara personal untuk Nyonya Pramudita Anda yang partikular." Ia mengetuk-ngetuk dagunya dengan jari telunjuk, berpikir keras hingga kacamatanya sedikit melorot. "Bagaimana dengan 'Proyek Kumbang Karisma'?"
+
+Ia membawa Suton ke sebuah terarium besar yang berisi puluhan kumbang badak (*Dynastes hercules*) dengan cangkang berwarna-warni seperti permata hidup. Beberapa di antaranya tampak sedang mendorong bola-bola kecil berkelap-kelip dengan tanduk mereka yang mengesankan.
+
+"Kumbang-kumbang ini," bisik Profesor Kutuadi dengan nada konspiratorial, "bukan sembarang kumbang. Mereka dilatih secara intensif untuk memancarkan aura ketenangan, kepercayaan, dan kemurahan hati melalui vibrasi subsonik yang dihasilkan oleh gesekan elytra dan gerakan kaki belakang mereka yang tersinkronisasi. Mirip seperti dengkuran kucing, tapi pada frekuensi yang secara spesifik menargetkan pusat kemurahan hati di otak mamalia. Jika ditempatkan secara strategis di ruangan yang sama dengan target donatur, mereka secara halus akan meningkatkan kecenderungan individu tersebut untuk... yah, membuka dompetnya dan menandatangani cek dengan banyak angka nol."
+
+Suton menatap kumbang-kumbang itu dengan skeptis. Mereka tampak seperti kumbang badak biasa, mungkin sedikit lebih berkilau dan berperilaku lebih teratur daripada kumbang liar. "Anda yakin ini berhasil, Profesor? Kedengarannya seperti... sihir kumbang."
+
+"Sains, Tuan Suton! Sains yang sedikit... di luar kebiasaan, saya akui," jawab Profesor Kutuadi dengan senyum penuh arti. "Kita bisa membawa beberapa spesimen terbaik saya, juara-juara karisma kumbang, saat bertemu Nyonya Pramudita. Anggap saja mereka sebagai... katalisator atmosfer filantropis."
+
+Saat itu, kotak amal di tangan Suton berdengung lebih keras, dengan pola ritme yang aneh. Anehnya, dengungan itu tampak beresonansi dengan dengungan samar yang datang dari salah satu terarium di sudut ruangan yang gelap, sebuah terarium yang tampak kosong kecuali beberapa ranting kering dan seonggok kapas. Profesor Kutuadi melirik ke arah terarium itu dengan cepat, ekspresinya sedikit tegang.
+
+"Oh, abaikan saja itu," kata Profesor Kutuadi cepat, sedikit terlalu cepat, sambil mengalihkan perhatian Suton kembali ke kumbang karisma. "Hanya... eksperimen kalibrasi frekuensi sampingan. Proyek internal. Tidak penting untuk misi kita."
+
+Suton merasa ada sesuatu yang disembunyikan Profesor, seperti bau kamper yang samar namun persisten di udara laboratorium. Namun, ide membawa pasukan kumbang pemancar karisma ke rumah Nyonya Pramudita terdengar cukup gila dan putus asa untuk dicoba. Ditambah lagi, dengungan aneh dari kotak amalnya yang kini terasa hampir bertujuan seolah memberinya semacam... dorongan tak terlihat. Mungkin kotak itu benar-benar memiliki *resonant feedback philanthropy*?
+
+"Baiklah, Profesor," kata Suton dengan helaan napas pasrah. "Mari kita coba 'Proyek Kumbang Karisma'. Tapi tolong, pastikan mereka tidak mulai mendorong bola-bola berkelap-kelip itu ke arah Nyonya Pramudita. Dan sama sekali tidak ada 'pendekatan terkoordinasi' dari semut jenis apa pun."
+
+## Audiensi dengan Sang Dermawan Partikular
+
+Rumah Nyonya Pramudita Wulandari bahkan lebih megah dan surealis dari yang Suton bayangkan atau yang pernah digambarkan oleh brosur properti paling hiperbolis sekalipun. Pintu depannya saja terbuat dari kayu jati solid setinggi dua kali Suton, dengan ukiran rumit yang tampaknya menggambarkan adegan perburuan mitologis melibatkan griffin, centaur, dan mesin pembuat kopi espresso otomatis. Mereka disambut oleh seorang kepala pelayan bernama Jarwo, seorang pria jangkung kurus dengan sikap kaku seperti manekin dan tatapan kosong yang membuat Suton curiga ia mungkin adalah android yang sangat canggih yang diprogram untuk kesopanan ekstrem atau hanya sangat, sangat bosan dengan pekerjaannya melayani dermawan eksentrik.
+
+Mereka diantar melalui serangkaian koridor yang dilapisi karpet tebal berwarna magenta dan dihiasi patung-patung abstrak yang tampak seperti kecelakaan di pabrik logam, menuju sebuah ruangan yang disebut Jarwo dengan nada datar sebagai "Ruang Santai Pagi Sisi Timur dengan Pemandangan Air Mancur Merak". Ruangan itu didekorasi dengan gaya yang hanya bisa digambarkan sebagai "Barok Tropis Futuristik dengan Sentuhan Dadaisme". Ada sofa beludru ungu berbentuk kerang raksasa, air mancur mini dalam ruangan yang menyemburkan air berwarna pelangi ke patung merak perak, dan lukisan-lukisan abstrak di dinding yang tampak seperti hasil pertarungan sengit antara pelangi, mesin fotokopi, dan sekawanan simpanse yang diberi terlalu banyak kafein.
+
+Di tengah kemewahan yang membingungkan itu, duduk di kursi berlengan emas murni dengan bantalan sutra hijau limau yang menyilaukan, adalah Nyonya Pramudita Wulandari. Ia seorang wanita paruh baya dengan rambut ditata menyerupai sarang burung merak yang baru saja terkena badai listrik dan gaun yang berkilauan dengan begitu banyak payet sehingga bisa berfungsi sebagai bola disko darurat. Di pangkuannya, di atas bantal sutra kecilnya sendiri yang berwarna senada dengan sofa kerang, duduk seekor kumbang badak besar berwarna hitam legam dengan cangkang yang dipoles mengkilap seperti mobil sport mewah. Kumbang itu tampak sangat tenang dan agung.
+
+"Selamat datang, Tuan... Sutonohadiwiryo? Nama yang sangat... melodius. Dan... Profesor... Kutuadi?" suara Nyonya Pramudita terdengar merdu tapi dingin, seperti dentingan lonceng angin yang terbuat dari es di puncak gunung Himalaya. "Jarwo bilang Anda ingin mendiskusikan... *debu*?" Ia mengucapkan kata "debu" dengan sedikit kerutan di hidungnya, seolah itu adalah penyakit menular yang memalukan atau topik pembicaraan yang sangat tidak pantas di kalangan atas.
+
+"Benar sekali, Nyonya Pramudita," Suton memulai, mencoba menyembunyikan kegugupannya yang membuat telapak tangannya berkeringat dan dengungan kotak amal yang kini terasa seperti bor listrik mini di dalam perutnya. "Yayasan kami, Yayasan Kebaikan Universal Cabang Kompleks Ruko Melati Indah Blok C-7, berdedikasi untuk..."
+
+"Ah, ya, ya, harmoni ekosistem debu dan pendekatan holistik serta partikel sub-atomik pilihan," potong Nyonya Pramudita, melambaikan tangannya yang dihiasi cincin permata besar dengan tak acuh. "Saya sudah membaca sekilas brosur tiga warna Anda yang dikirim Jarwo tadi pagi. Sangat... informatif, meskipun sedikit kering. Seperti debu itu sendiri." Ia mengelus lembut kumbang di pangkuannya dengan ujung jarinya. "Ini Reginald. Dia tidak suka debu. Mengganggu kilap cangkangnya."
+
+Reginald si kumbang tampak menggerakkan antenanya sedikit dengan anggun, seolah setuju sepenuhnya dengan pernyataan majikannya.
+
+Profesor Kutuadi maju selangkah dengan hati-hati, membawa sebuah kotak kayu berukir kecil yang berisi beberapa kumbang karisma pilihannya. Kumbang-kumbang itu tampak sedikit gugup berada di lingkungan semewah itu. "Nyonya Pramudita, sebuah kehormatan besar bisa berada di hadapan Anda dan Tuan Reginald," ujarnya, membungkuk sedikit dengan gaya yang agak kaku. "Saya membawa beberapa rekan kerja Reginald. Spesimen unggul dari genus *Dynastinae*, dilatih khusus dalam seni subtil memancarkan vibrasi positif dan meningkatkan atmosfer kemurahan hati di sekitar mereka."
+
+Nyonya Pramudita mengangkat alisnya yang dicabut rapi. "Serangga terlatih? Sungguh konsep yang menarik. Seperti sirkus mini. Tapi saya harap mereka tidak berjalan... berlawanan arah jarum jam." Nada suaranya tiba-tiba menjadi tegang.
+
+Suton dan Profesor Kutuadi saling pandang, alarm internal mereka berbunyi. "Berlawanan arah jarum jam, Nyonya?" tanya Suton hati-hati. Ini dia, fobia aneh yang dirumorkan itu.
+
+"Ya! Saya tidak tahan melihat sesuatu bergerak melawan arus waktu universal yang agung! Itu... tidak alami! Mengganggu harmoni kosmik! Membuat saya merasa... pusing dan sedikit ingin menata ulang furnitur!" seru Nyonya Pramudita, sedikit panik. Tangannya mencengkeram lengan kursi emasnya. Reginald di pangkuannya tampak sedikit gelisah, menggeser posisi kakinya.
+
+"Ah, tentu saja tidak, Nyonya! Sama sekali tidak!" sahut Profesor Kutuadi cepat, mencoba terdengar meyakinkan. "Kumbang-kumbang kami secara eksklusif dilatih untuk bergerak searah jarum jam, atau paling banter, secara linier maju atau mundur. Kami sangat memperhatikan keselarasan temporal dan preferensi arah dalam protokol pelatihan kami. Ada modul khusus tentang itu."
+
+Suton tidak yakin seratus persen apakah Profesor berbohong atau memang memiliki modul pelatihan arah putaran untuk kumbang, tapi Nyonya Pramudita tampak sedikit lebih tenang, meskipun masih waspada.
+
+"Baiklah," katanya, mengendurkan cengkeramannya. "Lanjutkan presentasi Anda tentang... debu dan partikelnya. Tapi tolong, buatlah singkat dan menarik. Reginald sebentar lagi jadwalnya minum teh kamomil organik dan mendengarkan musik harpa."
+
+Suton baru saja akan membuka mulut untuk meluncurkan pidato yang telah ia latih semalaman (yang melibatkan metafora tentang debu sebagai arsip sejarah mikro alam semesta), ketika kotak amal di tangannya tiba-tiba berdengung sangat keras, hampir melompat dari genggamannya seperti ikan yang baru ditangkap. Getarannya begitu kuat hingga Suton bisa merasakannya di giginya. Pada saat yang sama, Reginald di pangkuan Nyonya Pramudita tiba-tiba mengangkat sayap depannya (elytra) dan mengeluarkan serangkaian bunyi klik-klik-klik ritmis yang aneh dan cukup keras. Kumbang-kumbang karisma di kotak Profesor Kutuadi juga mulai bergerak gelisah, semuanya serempak menghadap ke arah kotak amal Suton seolah tertarik oleh kekuatan tak terlihat.
+
+"Apa-apaan ini?!" pekik Nyonya Pramudita, melompat dari kursinya dengan kecepatan yang mengejutkan untuk seseorang yang mengenakan gaun penuh payet. "Reginald tidak pernah bersuara seperti itu sejak insiden dengan penyedot debu! Dan kumbang-kumbang Anda... mereka menatap kotak itu seolah itu adalah Ratu Kumbang!"
+
+Profesor Kutuadi tampak pucat pasi seperti kertas tisu. "Ini... ini di luar parameter! Frekuensi resonansinya... tidak seharusnya sekuat ini! Ada interferensi! Atau... sinkronisasi tak terduga!" gumamnya, matanya melesat antara kotak amal, Reginald, dan kumbangnya sendiri.
+
+Kotak amal Suton mulai bergetar hebat, dengungannya kini berubah menjadi nada tinggi yang nyaris tak terdengar namun menyakitkan telinga, seperti peluit anjing kosmik. Tiba-tiba, dengan bunyi 'pop' yang keras seperti gabus sampanye yang meletus, tutup akrilik kotak amal itu terlepas dan terbang melintasi ruangan, nyaris mengenai patung merak perak. Dan dari dalamnya, bukan koin atau lembaran rupiah, melainkan ribuan... gegat perak (*Lepisma saccharina*) beterbangan keluar, memenuhi ruangan dalam awan berkilauan yang bergerak dengan pola spiral yang kompleks dan membingungkan.
+
+## Wahyu Berkilauan dari Para Gegat
+
+Kekacauan total pecah dalam sekejap. Nyonya Pramudita menjerit, tetapi kali ini bukan karena takut pada arah putaran, melainkan lebih karena kombinasi kejutan dan kekesalan yang murni. "Gegat! Kenapa harus gegat?! Mereka selalu memakan koleksi puisi haiku edisi pertama saya yang paling berharga! Dan mereka meninggalkan debu perak yang sulit dibersihkan!"
+
+Jarwo si kepala pelayan bergerak dengan kecepatan dan efisiensi yang mengejutkan, seperti ninja yang menyamar sebagai pelayan. Ia mencoba menangkap gegat-gegat itu dengan lap perak berukuran besar, namun serangga-serangga kecil itu terlalu banyak, terlalu cepat, dan terlalu berkilauan untuk ditangkap secara efektif. Mereka menari-nari di udara seperti konfeti hidup.
+
+Suton hanya bisa berdiri terpaku di tengah badai gegat, memegangi kotak amal yang kini kosong dan sunyi senyap. Jadi, dengungan misterius itu berasal dari gegat? Tapi bagaimana mereka bisa masuk ke sana? Dan mengapa mereka berdengung? Pertanyaan-pertanyaan itu berputar di kepalanya lebih cepat daripada gegat-gegat itu sendiri.
+
+Profesor Kutuadi, alih-alih panik seperti Suton atau kesal seperti Nyonya Pramudita, justru tampak terpesona hingga ke tingkat ekstasi ilmiah. Matanya berbinar di balik kacamata tebalnya saat ia mengamati awan perak yang bergerak. "Luar biasa! Fenomenal! Ini bukan gegat biasa, Suton! Lihat struktur sayap mikro mereka! Pola terbang kolektifnya! Ini *Lepisma saccharina resonans*, spesies rekayasa genetika rahasia saya! Mereka berkomunikasi melalui vibrasi ultrasonik terkoordinasi yang terkumpul dan diperkuat oleh akrilik kotak itu! Itu bukan dengungan kerusakan, itu... simfoni bio-sonik kolektif mereka!"
+
+"Simfoni apa?!" teriak Suton di tengah kepakan ribuan sayap perak yang menciptakan angin sepoi-sepoi aneh di ruangan itu. "Bagaimana mereka bisa masuk ke kotak amal saya?! Kotak ini seharusnya untuk donasi, bukan inkubator gegat!"
+
+"Saya... eh... mungkin secara tidak sengaja menaruh beberapa kepompong resonan eksperimental di dekat tumpukan kotak amal kosong di gudang belakang toko fotokopi saat sedang mencari spesimen tungau debu *Glycyphagus domesticus* yang langka beberapa minggu lalu," aku Profesor Kutuadi dengan nada yang campuran antara malu dan bangga atas hasil eksperimennya yang tak terduga. "Saya pikir itu hanya debu berkilauan yang aneh! Ternyata itu adalah benih revolusi filantropi berbasis gegat!"
+
+Anehnya, gegat-gegat itu tidak menyerang apa pun atau siapa pun. Mereka hanya terbang berputar-putar di tengah ruangan, membentuk pola-pola geometris yang rumit dan indah diterpa cahaya dari jendela besar. Dan yang lebih aneh lagi, setelah kejutan awal, Nyonya Pramudita berhenti menjerit. Ia berdiri diam, kepalanya mendongak, menatap awan gegat yang berputar itu dengan ekspresi aneh di wajahnya – campuran antara kebingungan, kekaguman, dan mungkin sedikit kelegaan.
+
+"Mereka..." bisiknya pelan, nyaris tak terdengar di antara dengungan samar yang kini dihasilkan oleh ribuan sayap kecil itu. "Mereka terbang... searah jarum jam."
+
+Memang benar. Seluruh kawanan gegat perak itu berputar dalam spiral raksasa yang anggun dan teratur, bergerak dengan presisi matematis searah jarum jam. Tidak ada satu pun gegat yang berani menentang arus kosmik universal versi Nyonya Pramudita.
+
+Reginald si kumbang, yang tadi sempat terkejut dan bersembunyi di balik kaki kursi, kini tampak benar-benar tenang. Ia bahkan berjalan perlahan ke tengah ruangan (searah jarum jam, tentu saja) dan mendongak, menggerakkan kepalanya mengikuti putaran gegat, seolah sedang menonton pertunjukan balet udara pribadi yang sangat memukau. Kumbang-kumbang karisma di kotak Profesor Kutuadi juga tampak tenang, seolah simfoni gegat itu memiliki efek menenangkan pada sistem saraf kumbang.
+
+"Profesor," kata Nyonya Pramudita pelan, matanya masih tertuju pada tarian perak di udara. "Apakah... apakah serangga Anda yang berkilauan dan patuh pada arah ini bisa... melakukan sesuatu yang berguna? Selain terbang searah jarum jam dan tidak memakan haiku saya?"
+
+Profesor Kutuadi, melihat kesempatan emas sebesar rumah Nyonya Pramudita itu sendiri, langsung menyambar. Otaknya yang brilian bekerja cepat merumuskan aplikasi praktis untuk gegat resonan. "Tentu saja, Nyonya! Tentu saja! Mereka adalah komunikator ulung! Kolektor data mikro atmosfer! Mereka bisa memetakan aliran udara di rumah Anda dengan presisi nanometer untuk mengoptimalkan... harmoni ekosistem debu! Mereka bisa mendeteksi polutan mikro sebelum tercium oleh hidung manusia! Mereka bisa berfungsi sebagai sistem alarm kebakaran biologis! Mereka bisa..."
+
+"Bisakah mereka," potong Nyonya Pramudita, akhirnya menoleh ke Profesor dengan tatapan tajam dan penuh harap, "membantu Reginald menemukan pasangan?"
+
+Suton dan Profesor Kutuadi terdiam seketika. Keheningan canggung menggantung di udara, hanya dipecahkan oleh dengungan lembut ribuan gegat yang patuh.
+
+"Maaf, Nyonya?" tanya Profesor Kutuadi, tidak yakin apakah ia salah dengar.
+
+"Reginald sudah sangat kesepian sejak Reginilda... mengalami insiden tragis dengan penyedot debu otomatis merek terbaru itu tahun lalu," lanjut Nyonya Pramudita, suaranya bergetar oleh emosi yang tulus. "Saya sudah mencoba semua platform kencan daring khusus kumbang badak, menghadiri pameran entomologi, bahkan menyewa pawang kumbang profesional dari Amazon, tapi tidak ada yang cocok. Reginald punya standar tinggi. Dia mencari pasangan yang tidak hanya cantik cangkangnya, tapi juga memiliki kedalaman jiwa dan apresiasi terhadap musik harpa."
+
+Profesor Kutuadi berpikir sejenak, matanya yang tajam menatap gegat yang masih berputar harmonis, lalu ke Reginald yang tampak mendengarkan dengan penuh perhatian. Roda gigi di otaknya berputar lebih cepat daripada gegat itu. "Gegat resonan ini, Nyonya," mulainya perlahan, "memiliki kemampuan unik untuk memodulasi dan memancarkan sinyal feromon spesifik dalam jangkauan yang luas melalui vibrasi kolektif mereka. Jika kita bisa mengisolasi dan mereplikasi profil feromon kumbang badak betina yang ideal untuk Tuan Reginald... secara teoritis... ya. Mereka bisa bertindak sebagai... biro jodoh antar-spesies berbasis bio-sonik dan feromon."
+
+Wajah Nyonya Pramudita berseri-seri seperti matahari terbit di atas tumpukan emas. "Benarkah? Anda bisa melakukannya? Anda bisa menemukan Ratu untuk Raja saya?"
+
+"Dengan sumber daya yang cukup untuk penelitian lanjutan, pengembangan protokol feromon kustom, dan mungkin beberapa antena parabola mini... tentu saja!" kata Profesor Kutuadi penuh keyakinan, melihat visi laboratorium baru yang canggih terbentang di depan matanya.
+
+Nyonya Pramudita menoleh ke Suton, yang masih berdiri dengan mulut sedikit terbuka, mencoba memproses belokan tak terduga dari penggalangan dana debu menjadi perjodohan kumbang. "Tuan Sutonohadiwiryo! Berapa banyak dana yang Anda butuhkan untuk... harmoni debu yang sangat penting ini... DAN misi perjodohan maha agung untuk Reginald?"
+
+Suton, yang otaknya masih mencoba melakukan reboot setelah mengalami blue screen of absurdity, tergagap. "Eh... target kami... tiga kali lipat dari target kuartal lalu, Nyonya... yang sudah cukup ambisius..."
+
+"Ambil lima kali lipat!" seru Nyonya Pramudita dengan kemurahan hati yang tiba-tiba meledak. "Bahkan enam kali lipat! Asalkan Reginald menemukan kebahagiaan sejatinya! Dan pastikan gegat-gegat ini tidak kelaparan dan mulai memakan permadani Persia saya! Beri mereka makanan gegat terbaik!"
+
+## Epilog: Debu, Cinta, dan Dengungan Baru
+
+Beberapa minggu kemudian, Yayasan Kebaikan Universal Cabang Kompleks Ruko Melati Indah Blok C-7 mengalami transformasi radikal. Mereka tidak lagi hanya berfokus pada harmoni ekosistem debu dan partikel sub-atomik (meskipun divisi itu tetap ada, kini dengan dana yang cukup untuk membeli partikel sungguhan, atau setidaknya replikanya). Berkat donasi enam kali lipat dari Nyonya Pramudita, mereka kini memiliki divisi baru yang bergengsi: "Pusat Riset Lanjutan Filantropi Arthropoda dan Kesejahteraan Romantis Kumbang" (disingkat PRLFAKRK), yang tentu saja dikepalai oleh Profesor Agabus Kutuadi.
+
+Suton, meskipun masih sedikit bingung dengan bagaimana semua itu terjadi dan mengapa kotak amalnya menjadi inkubator gegat, setidaknya berhasil melampaui target donasinya secara spektakuler. Pak Purwa sangat senang, memberinya bonus berupa voucher makan di warteg langganannya dan promosi menjadi "Kepala Staf Urusan Donasi Tak Terduga". Pak Purwa masih belum sepenuhnya paham bagaimana gegat yang terbang searah jarum jam bisa menghasilkan dana sebesar itu, tapi ia memutuskan untuk tidak terlalu memikirkannya dan mulai merencanakan ekspansi yayasan ke bidang "Konsultasi Feng Shui Mikroba".
+
+Profesor Kutuadi sibuk bukan main di laboratorium barunya yang super canggih (lengkap dengan terarium berlapis emas untuk Reginald dan calon pasangannya nanti), mencoba menguraikan kode feromon kompleks untuk cinta sejati kumbang badak. Gegat-gegat resonan kini ditempatkan di sebuah 'Reaktor Simfoni Bio-Sonik' khusus, dengungan kolektif mereka dimanfaatkan untuk penelitian komunikasi antar-spesies (dan sesekali digunakan sebagai musik latar yang menenangkan di kantor yayasan). Mereka diberi makan biskuit organik bebas gluten rasa buku antik.
+
+Nyonya Pramudita secara teratur mengunjungi laboratorium, membawa Reginald (yang kini memiliki tanduk yang dipoles setiap hari) untuk 'sesi konsultasi perjodohan' dan pemindaian aura feromon. Reginald tampak jauh lebih ceria dan optimis, mungkin karena prospek menemukan cinta baru, atau mungkin karena kini ia memiliki bantal sutra baru berwarna biru langit dan akses tak terbatas ke teh kamomil organik.
+
+Adapun Suton, ia diberi tugas baru oleh Pak Purwa: mencari sumber pendanaan untuk proyek ambisius berikutnya, "Proyek Investigasi Pola Pikir Filosofis dan Kecenderungan Artistik Kutu Buku". Suton menghela napas panjang. Setidaknya kali ini tidak melibatkan serangga yang berdengung keras atau memiliki preferensi arah putaran yang spesifik. Atau begitulah harapannya.
+
+Di mejanya, sebuah penjepit kertas baru yang tampak normal, yang baru saja ia ambil dari laci, mulai mengeluarkan bunyi klik-klik-klik yang sangat samar dan berirama. Suton memutuskan untuk mengabaikannya. Untuk saat ini. Beberapa misteri lebih baik dibiarkan tak terpecahkan.
+
+---
+**Illustration:** "An absurdist scene inside a lavishly decorated room (baroque tropical futuristic style). A flustered man in a cheap suit (Suton) stands awkwardly beside an empty, open acrylic donation box lying on the floor. Thousands of tiny, silvery booklice (gegat) are flying in a perfect, mesmerizing clockwise spiral in the center of the room, glowing faintly. An eccentric, wealthy woman (Nyonya Pramudita) in a sparkly dress beams with ecstatic joy, clapping her hands lightly. A nerdy professor (Prof. Kutuadi) in a lab coat gestures excitedly towards the flying insects with a pair of tweezers. On a luxurious silk cushion near the woman's feet, a large, polished rhinoceros beetle (Reginald) calmly watches the swirling insects with apparent fascination."

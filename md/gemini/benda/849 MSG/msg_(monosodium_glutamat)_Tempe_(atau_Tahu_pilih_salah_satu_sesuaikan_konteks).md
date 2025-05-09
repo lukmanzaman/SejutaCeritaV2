@@ -1,0 +1,140 @@
+# Ketika Miselium Bertemu Monosodium
+
+## Bab I: Laporan Anomali Umami dan Kegelisahan Birokratis
+
+Agung Purnomo menjalani hidupnya di antara tumpukan kertas formulir berwarna pastel dan aroma samar disinfektan kantor yang bercampur dengan bau fotokopian yang terlalu panas. Ia adalah Staf Analis Tingkat III di Badan Regulasi Citarasa Nasional (BRCN), sebuah entitas pemerintah yang keberadaannya sering dipertanyakan oleh masyarakat, terutama oleh mereka yang baru saja menikmati semangkuk bakso dengan tambahan micin yang *agak* berlebihan dan merasa dunia tiba-tiba menjadi lebih cerah dan penuh kemungkinan. Tugas utama Agung, setidaknya menurut deskripsi pekerjaannya yang terdiri dari dua belas halaman (termasuk lampiran diagram alir persetujuan memo antar-departemen), adalah memastikan bahwa pengalaman rasa masyarakat tetap berada dalam koridor aman, terstandarisasi, dan, yang terpenting, tidak terlalu menarik.
+
+Namun, jauh di lubuk hatinya yang terbungkus kemeja lengan panjang abu-abu sedikit kusam, Agung menyimpan rahasia kelam: ia adalah pecandu rasa gurih yang akut. Keripik singkong berlumur bubuk kaldu, mi instan dengan tiga bungkus bumbu, bahkan kadang-kadang, dalam momen kelemahan yang paling privat, ia kedapatan menjilat sisa bumbu di dasar mangkuk bekas soto ayam. Gairah terlarang ini membuatnya merasa seperti agen ganda di dunia cita rasa, seorang penegak hukum yang diam-diam merindukan pelanggaran itu sendiri.
+
+Pagi itu, sebuah laporan mendarat di mejanya dengan bunyi ‘pluk’ yang tidak menyenangkan, seolah-olah laporan itu sendiri lelah dengan isi yang dibawanya. Laporan itu berasal dari cabang BRCN di wilayah antah-berantah yang namanya terdengar seperti kombinasi acak dari nama desa dan jenis penyakit kulit: Desa Sendang Gilo. Isinya, secara ringkas (meskipun ‘ringkas’ dalam bahasa birokrasi berarti ‘hanya lima halaman, tidak termasuk catatan kaki’), melaporkan adanya lonjakan ‘Indeks Umami Tak Wajar’ (IUTW) pada sampel tempe lokal. Bukan sekadar gurih biasa, laporan itu menggunakan istilah-istilah seperti "kelezatan yang meresahkan", "profil rasa yang menantang paradigma sensorik", dan yang paling aneh, "potensi aktivitas psiko-gurih".
+
+Agung mendengus. "Psiko-gurih? Istilah macam apa itu? Pasti si Bambang dari cabang Sendang Gilo kebanyakan makan onde-onde lagi." Namun, ada satu detail yang menarik perhatiannya, sebuah catatan kecil di lampiran C, bagian 4, sub-ayat ii: penemuan sebuah artefak di dekat lokasi pengambilan sampel tempe anomali tersebut. Artefak itu dideskripsikan sebagai 'Sendok Pengukur Gurih' dengan bentuk yang tidak lazim, terbuat dari logam kusam yang tidak teridentifikasi, dan memiliki lekukan spiral yang aneh di gagangnya. Foto terlampir menunjukkan benda yang lebih mirip alat penyiksa miniatur abad pertengahan daripada alat dapur. "Paling-paling sendok suvenir dari tempat wisata murahan," gumam Agung, menepisnya sebagai detail tidak relevan yang sering menyusup ke dalam laporan dari cabang-cabang terpencil. Ia memutuskan fokus pada kemungkinan pelanggaran utama: penggunaan Monosodium Glutamat (MSG) ilegal atau berlebihan. Itu adalah pelanggaran klasik, membosankan, tapi setidaknya bisa diproses dengan Formulir 7-Bravo.
+
+Maka, dengan berat hati meninggalkan prospek makan siang dengan tambahan ekstra bawang goreng dan bubuk kaldu rahasia dari laci mejanya, Agung Purnomo mengemas tas kerjanya yang berisi formulir-formulir penting, sebuah penggaris metrik yang presisi (entah untuk apa), dan sebungkus permen rasa jeruk sebagai penangkal godaan rasa gurih di perjalanan. Ia akan menuju Desa Sendang Gilo untuk menyelidiki anomali umami ini dan, mudah-mudahan, kembali sebelum akhir pekan untuk menikmati maraton acara masak di televisi dengan semangkuk besar keripik kentang favoritnya. Sedikit yang ia tahu, perjalanan ini akan menguji batas kewarasan birokratisnya dan memperkenalkannya pada sisi tempe yang tidak pernah ia bayangkan ada. Narasi internalnya, yang biasanya dipenuhi pasal-pasal peraturan dan kekhawatiran tentang tenggat waktu laporan, mulai terasa sedikit... berbeda. Seolah-olah ada suara lirih di benaknya yang berbisik, "Lebih banyak MSG... eh, maksudku, lebih banyak data..."
+
+## Bab II: Perjalanan Absurd dan Pesona Desa Sendang Gilo
+
+Perjalanan menuju Desa Sendang Gilo adalah sebuah uji kesabaran yang dirancang oleh entitas kosmik dengan selera humor yang buruk. Bus yang ditumpangi Agung, yang dinamai "Harapan Jaya Namun Sering Terlambat", tampaknya memiliki perseteruan pribadi dengan konsep waktu dan arah. Sopirnya, seorang pria gempal bernama Pak Udin yang mengenakan kacamata hitam bahkan di malam hari, terlibat dalam debat sengit dengan aplikasi GPS di ponselnya. "Kau bilang belok kiri, Mesin Sialan! Tapi hatiku berkata lurus! Siapa kau mengatur-atur jalanku?!" teriaknya pada ponsel yang hanya menjawab dengan suara wanita monoton yang menyarankan rute alternatif melalui sawah.
+
+Agung duduk terjepit di antara seorang wanita paruh baya yang membawa keranjang berisi ayam hidup yang tampak gelisah (atau mungkin hanya lapar) dan seorang pemuda berkaus oblong dengan tulisan "Filsafat Mi Instan: Aku Mengaduk Maka Aku Ada" yang dengan antusias menjelaskan kepada Agung tentang bagaimana tekstur mi yang berbeda dapat mewakili berbagai aliran pemikiran pasca-strukturalis. Agung hanya bisa mengangguk sopan sambil mencoba mengabaikan bulu ayam yang sesekali menempel di lengannya dan aroma samar kuah kari dari ransel pemuda itu. Sesekali, Agung melirik ke luar jendela, berharap melihat pemandangan yang menenangkan, namun yang terlihat hanyalah serangkaian papan reklame aneh untuk produk-produk seperti "Obat Kuat Cap Badak Terbang" dan "Klinik Gigi Spesialis Gigi Bungsu yang Bandel". Pikiran Agung melayang pada Sendok Pengukur Gurih itu. Bentuknya aneh sekali. Spiralnya itu... mengingatkannya pada sesuatu, tapi apa? Ah, sudahlah, mungkin hanya pola di taplak meja neneknya.
+
+Akhirnya, setelah perjalanan yang terasa seperti melintasi beberapa zona waktu alternatif, bus itu terbatuk-batuk dan berhenti di depan gapura reyot bertuliskan "Selamat Datang di Desa Sendang Gilo: Pusat Tempe Berkualitas (dan Hal-Hal Aneh Lainnya)". Udara desa terasa... kental. Bukan kental karena polusi, tapi kental dengan aroma fermentasi kedelai yang intens dan sedikit aroma tanah basah, dengan lapisan tipis aroma manis yang tak teridentifikasi, seperti bunga yang mekar di tempat yang salah.
+
+Agung mendapati desa itu anehnya terorganisir di sekitar tempe. Rumah-rumah dicat dengan warna putih kusam seperti jamur tempe, ada patung-patung kecil berbentuk potongan tempe di sudut-sudut jalan, dan bahkan anjing-anjing liar tampak mengunyah sesuatu yang mencurigakan mirip lembaran tempe kering. Yang lebih aneh lagi adalah kebiasaan penduduk desa berkumpul setiap senja di alun-alun kecil untuk melakukan apa yang mereka sebut 'Puja Puji Tempe', sebuah ritual yang melibatkan nyanyian monoton tentang kebaikan fermentasi dan keajaiban miselium, dipimpin oleh seorang pria berjubah cokelat yang memegang sebatang bambu berhiaskan potongan tempe kering.
+
+Agung, dengan naluri birokratnya yang tajam, langsung mencatat potensi pelanggaran Peraturan Daerah No. 3 tentang Kebisingan Lingkungan dan Penggunaan Ruang Publik untuk Kegiatan Non-Esensial. Namun, fokus utamanya adalah menemukan sumber tempe anomali itu. Penduduk desa, ketika ditanya, semua menunjuk ke arah gubuk kecil di pinggir hutan bambu, tempat tinggal Mbah Rumi, sang maestro tempe legendaris desa itu.
+
+Gubuk Mbah Rumi lebih mirip laboratorium alkemis yang berantakan daripada rumah seorang nenek. Rak-rak dipenuhi toples berisi cairan berwarna aneh, dindingnya digantungi untaian jamur kering yang beberapa di antaranya tampak berpendar redup, dan di tengah ruangan duduklah seekor ayam jago berbulu hitam legam dengan tatapan yang cerdas secara tidak wajar. Ayam itu, yang kemudian Agung ketahui bernama Jago, sedang asyik mematuki sepotong tempe berwarna keemasan pucat yang diletakkan di atas alas daun pisang.
+
+Mbah Rumi sendiri adalah seorang wanita tua keriput dengan mata yang bersinar jenaka. Ia menyambut Agung dengan senyum ompong dan secangkir teh herbal yang rasanya seperti campuran rumput dan harapan yang terlupakan. Ketika Agung mencoba menanyakan tentang metode pembuatan tempenya dan potensi penggunaan MSG, Mbah Rumi hanya menjawab dengan teka-teki.
+
+"MSG, Tuan?" katanya sambil terkekeh. "Bumbu duniawi itu terlalu kasar untuk anak-anakku." Ia menunjuk ke arah rak-rak tempe yang sedang berfermentasi. "Mereka lebih suka bisikan bumi, nyanyian jamur, dan rasa gurih yang datang dari hati kedelai itu sendiri."
+
+Agung mencatat: "Subjek (Mbah Rumi) memberikan jawaban evasif. Indikasi penggunaan zat aditif non-standar, kemungkinan berasal dari sumber botani/fungi tak teridentifikasi. Perlu investigasi lebih lanjut sesuai Protokol Pemeriksaan Bahan Pangan Alternatif 12-Gamma."
+
+Saat Agung hendak bertanya lebih lanjut, matanya menangkap sesuatu di sudut gubuk, di antara tumpukan karung goni dan keranjang bambu. Sebuah benda logam kusam dengan gagang berlekuk spiral. Sendok Pengukur Gurih. Tampak persis seperti di foto laporan. Sebelum Agung sempat berkomentar, Mbah Rumi sudah mengalihkan perhatiannya dengan menawarkan sepotong tempe segar. "Cobalah, Tuan. Rasakan denyut kehidupan di dalamnya."
+
+Agung ragu-ragu. Perutnya keroncongan. Aroma tempe itu memang luar biasa menggoda, gurihnya terasa sampai ke tulang sumsum. "Hanya satu gigitan kecil," pikirnya, "untuk tujuan analisis sensorik, tentu saja." Ia mengambil potongan kecil itu. Rasa gurih yang meledak di mulutnya begitu dahsyat, begitu kompleks, hingga ia hampir lupa nama dan nomor induk pegawainya. Ada rasa kacang panggang, aroma hutan setelah hujan, sedikit rasa keju tua, dan sesuatu yang lain... sesuatu yang terasa seperti... pemahaman?
+
+Saat ia sedang terhanyut dalam ekstasi umami itu, Jago sang ayam jago menatapnya lekat, lalu berkokok pelan, seolah-olah berkata, "Sudah kubilang, kan?" Agung menggelengkan kepalanya, mencoba mengembalikan fokus birokratisnya. Ini jelas bukan sekadar kasus MSG ilegal. Ada sesuatu yang jauh lebih aneh sedang terjadi di Desa Sendang Gilo. Dan entah kenapa, ia merasa sendok logam aneh itu adalah kuncinya. Atau mungkin ia hanya lapar. Sulit untuk membedakannya akhir-akhir ini.
+
+## Bab III: Laundromat, Ilmuwan Nyentrik, dan Teori Fungi Komunikatif
+
+Penyelidikan Agung menemui jalan buntu yang dilapisi miselium. Mbah Rumi tetap misterius, penduduk desa terlalu sibuk memuja tempe, dan Jago si ayam jago hanya menatapnya dengan superioritas unggas yang menjengkelkan. Namun, bisik-bisik di warung kopi lokal (yang menyajikan kopi dengan ampas berbentuk seperti spora jamur) memberikan petunjuk baru: seorang "wanita kota" yang aneh sering terlihat mengamati kegiatan Mbah Rumi dari kejauhan, sering membawa peralatan yang tampak seperti alat pendeteksi hantu murahan. Deskripsinya cocok dengan satu nama yang pernah muncul dalam arsip kasus-kasus aneh BRCN: Dr. Esmeralda Kutilang.
+
+Dr. Kutilang adalah seorang ilmuwan pangan brilian yang karirnya di BRCN berakhir tragis setelah ia mempresentasikan makalah berjudul "Potensi Monosodium Glutamat sebagai Antarmuka Komunikasi Lintas Spesies: Studi Kasus Awal pada Kapang Roti dan Kecoa". Presentasinya disambut dengan keheningan yang canggung, diikuti dengan tawaran pensiun dini yang sangat disarankan. Sejak itu, ia menghilang dari peredaran, diduga membuka praktik konsultasi nutrisi holistik atau bergabung dengan sirkus keliling sebagai penjinak ragi.
+
+Agung, dengan bantuan alamat samar yang didapat dari seorang penjual onde-onde yang mengaku pernah melihat Dr. Kutilang membeli deterjen dalam jumlah mencurigakan, akhirnya melacak sang ilmuwan ke sebuah laundromat di kota kecamatan terdekat. Laundromat "Cuci Cemerlang Tanpa Noda (dan Tanpa Pertanyaan)" tampak normal di permukaan, dengan deretan mesin cuci yang berputar monoton dan aroma pelembut kain yang menusuk hidung. Namun, di balik pintu bertuliskan "Ruang Khusus Karyawan (Dilarang Mengintip Proses Kimiawi)" tersembunyi laboratorium darurat Dr. Esmeralda Kutilang.
+
+Ruangan itu adalah perpaduan surealis antara stasiun penelitian NASA yang kekurangan dana dan dapur nenek yang bereksperimen dengan resep berbahaya. Ada tabung reaksi berisi cairan berwarna pelangi, mikroskop yang terhubung ke pemanggang roti tua, dan sebuah papan tulis penuh dengan diagram alir yang menghubungkan struktur molekul MSG dengan pola pertumbuhan jamur tempe dan, entah kenapa, diagram sirkuit radio transistor. Di tengah kekacauan itu berdiri Dr. Kutilang, seorang wanita dengan rambut liar berwarna ungu terang (hasil eksperimen pewarna makanan alami yang gagal), kacamata setebal dasar botol soda, dan jas lab yang ternoda sesuatu yang tampak seperti saus tiram dan tinta cumi.
+
+"Ah, Tuan Purnomo dari BRCN! Saya sudah menduga Anda akan muncul," kata Dr. Kutilang tanpa menoleh, sibuk menyolder kabel ke sepotong tempe. "Bau birokrasi Anda tercium dari jarak tiga blok. Ingin menganalisis kandungan pemutih ilegal di deterjen saya, atau Anda akhirnya tertarik pada potensi komunikasi fungal?"
+
+Agung, sedikit terkejut dengan sambutan itu (dan aroma ozon samar dari tempe yang disolder), mencoba menjaga sikap profesionalnya. "Dokter Kutilang, saya di sini terkait laporan anomali umami di Desa Sendang Gilo. Kami menduga adanya..."
+
+"Penggunaan MSG ilegal? Oh, Tuan Purnomo, pikiran Anda begitu... terestrial," potong Dr. Kutilang, akhirnya berbalik. Matanya berkilat di balik kacamata tebalnya. "Ini jauh lebih menarik dari sekadar bumbu penyedap! Mbah Rumi, wanita jenius itu, dia tidak *menambahkan* MSG. Dia *membangkitkannya*!"
+
+Agung mengerutkan kening. "Membangkitkan?"
+
+"Tepat! Melalui simbiosis unik antara strain *Rhizopus oligosporus* lokal dengan jenis jamur tanah berpendar yang hanya tumbuh di bawah rumpun bambu tertentu di Sendang Gilo! Kombinasi ini tidak hanya menghasilkan tingkat umami yang memecahkan semua skala Richter rasa, tapi juga... yah, meningkatkan kesadaran kolektif miselium di dalam tempe itu sendiri!"
+
+Agung membuka mulut, lalu menutupnya lagi. Regulasi BRCN tidak memiliki pasal untuk "kesadaran kolektif miselium".
+
+"Tempe Mbah Rumi," lanjut Dr. Kutilang dengan penuh semangat, "sedang mencoba berkomunikasi! Rasa gurih yang luar biasa itu adalah efek samping dari upaya mereka mengirimkan pesan. Seperti statis radio sebelum Anda menemukan frekuensi yang tepat."
+
+"Ini... ini tidak masuk akal," bantah Agung, otaknya yang terstruktur rapi mulai terasa seperti diaduk-aduk. "Tempe itu makanan. Dari kedelai. Difermentasi."
+
+"Ah, naifnya!" Dr. Kutilang menepuk pundak Agung dengan simpatik. "Dan Anda tahu apa alat untuk menyetel frekuensi itu? Untuk menerjemahkan gumaman gurih itu?" Ia berjalan ke sebuah meja dan mengambil sebuah benda logam kusam dengan gagang berlekuk spiral. Sendok Pengukur Gurih.
+
+"Ini bukan sendok, Tuan Purnomo," katanya dengan dramatis. "Ini adalah Garpu Tala Fungal! Resonator Bio-Sonik! Lekukan spiral ini dirancang untuk mengamplifikasi getaran halus yang dipancarkan oleh jaringan miselium yang sangat aktif!"
+
+Agung menatap sendok itu, lalu ke Dr. Kutilang, lalu ke tempe yang masih berasap di meja solder. Ia teringat rasa tempe Mbah Rumi, sensasi pemahaman sesaat itu. Tidak mungkin. Pasti hanya efek plasebo, atau mungkin keracunan makanan ringan. Ia kembali ke zona nyamannya: birokrasi.
+
+"Dokter," katanya dengan suara tegas, "terlepas dari teori Anda yang... imajinatif... penggunaan jamur tanah tak teridentifikasi dalam produksi pangan jelas melanggar Peraturan BRCN Bab IV, Pasal 17b tentang Interaksi Fungal yang Diizinkan dalam Produk Kedelai. Dan alat ini," ia menunjuk sendok/garpu tala itu, "jelas tidak sesuai standar peralatan pengolahan pangan SNI 01-3548-1994."
+
+Dr. Kutilang memutar bola matanya begitu keras hingga Agung khawatir lensanya akan lepas. "Sementara Anda sibuk mengutip pasal, sebuah bentuk kehidupan baru yang lezat mungkin sedang mencoba memberitahu kita rahasia alam semesta! Atau setidaknya, resep sambal terasi yang sempurna. Festival Tempe Agung akan segera dimulai. Mbah Rumi akan memamerkan mahakaryanya. Saya khawatir... tempe itu punya sesuatu yang penting untuk dikatakan."
+
+Agung menghela napas panjang. Festival Tempe Agung. Potensi kerumunan massa, makanan non-standar, dan sekarang... tempe yang ingin bicara? Laporannya akan menjadi mimpi buruk. Tapi ia harus ke sana. Tugasnya adalah memastikan kepatuhan regulasi, bahkan jika regulasi itu sama sekali tidak siap menghadapi kemungkinan tempe yang bisa curhat. Ia melirik Garpu Tala Fungal itu sekali lagi. Spiral itu... begitu familiar... seperti pola di... ah, lupakan. Mungkin ia memang butuh makan siang. Yang sangat, sangat gurih.
+
+## Bab IV: Klimaks di Festival Tempe Agung dan Wahyu Umami
+
+Festival Tempe Agung Desa Sendang Gilo adalah perayaan yang melampaui batas kewajaran kuliner. Udara dipenuhi aroma tempe goreng, tempe bacem, sate tempe, keripik tempe, es krim rasa tempe (yang ini agak dipertanyakan), dan tentu saja, aroma fermentasi dasar yang kini terasa seperti medan energi yang berdenyut. Penduduk desa mengenakan kostum bertema tempe – beberapa tampak seperti potongan tempe raksasa, yang lain memakai topi berbentuk jamur *Rhizopus*. Ada lomba makan tempe tercepat, kontes mengukir tempe, dan sebuah panggung utama tempat band lokal bernama "The Miseliums" memainkan lagu-lagu rock dengan lirik tentang keunggulan protein nabati.
+
+Agung Purnomo berdiri di pinggir kerumunan, merasa sangat tidak pada tempatnya dengan kemeja abu-abunya dan tas kerja berisi formulir. Ia mencoba melakukan inspeksi visual cepat terhadap standar kebersihan kios-kios makanan, tetapi perhatiannya terus teralih oleh energi aneh festival itu. Narasi internalnya semakin kacau. Satu bagian otaknya mencoba menyusun draf laporan pelanggaran sanitasi, sementara bagian lain terus-menerus membayangkan rasa gurih tempe Mbah Rumi. Ia bahkan sempat berpikir, sejenak, bahwa lirik lagu The Miseliums tentang "ikatan spora yang tak terpisahkan" mungkin memiliki makna ganda.
+
+Di tengah alun-alun, Mbah Rumi, didampingi oleh Dr. Esmeralda Kutilang yang membawa Garpu Tala Fungal dengan hati-hati seolah itu adalah bayi kerajaan, bersiap untuk mengungkap mahakarya festival: sebuah patung tempe raksasa. Patung itu ditutupi kain putih besar, bentuknya samar-samar terlihat seperti... sesuatu yang besar dan agak kotak. Di kaki Mbah Rumi, Jago si ayam jago berjalan mondar-mandir dengan gelisah, sesekali mematuk tanah seolah sedang mengirimkan pesan kode morse.
+
+Dengan gerakan dramatis, Mbah Rumi menarik kain penutup. Kerumunan menahan napas, lalu terkesiap. Di sana berdiri sebuah patung tempe setinggi dua meter, permukaannya putih bersih diselingi bintik-bintik hitam spora, memancarkan aura kelezatan yang hampir kasat mata. Bentuknya abstrak, tetapi entah bagaimana mengingatkan Agung pada... sesuatu yang pernah ia lihat di buku teks biologi sel? Atau mungkin hanya bentuk balok tempe biasa yang diperbesar?
+
+Saat kerumunan bertepuk tangan, Jago tiba-tiba melompat ke atas alas patung dan mulai mematuk permukaan tempe raksasa itu dengan irama yang aneh dan teratur. Tuk-tuk-tuk... tuk-tuk... tuk.
+
+"Sekarang!" seru Dr. Kutilang. Ia mengangkat Garpu Tala Fungal tinggi-tinggi dan mendekatkannya ke patung tempe. Seketika, sebuah dengungan rendah memenuhi udara, getarannya terasa sampai ke sol sepatu Agung. Permukaan patung tempe itu mulai beriak. Pola-pola rumit muncul dan bergeser di atas lapisan miselium putih, seperti kode visual yang kompleks atau screensaver organik raksasa.
+
+Penduduk desa terpesona, mengira itu bagian dari pertunjukan. "Luar biasa!" "Teknologi tempe terkini!" seru mereka.
+
+Tapi Agung merasakan sesuatu yang lain. Rasa lapar yang tadi mengganggunya kini berubah menjadi dorongan yang tak tertahankan. Di dekatnya, ada sebuah kios yang menawarkan sampel gratis "Tempe Istimewa Mbah Rumi". Tanpa pikir panjang, didorong oleh kekuatan umami purba yang tak bisa ia lawan lagi, Agung menyambar potongan terbesar dan memasukkannya ke dalam mulut.
+
+Ledakan rasa itu sepuluh kali lipat lebih dahsyat dari yang ia rasakan di gubuk Mbah Rumi. Gurihnya begitu dalam, begitu berlapis, hingga terasa seperti seluruh sejarah fermentasi kedelai meledak di otaknya. Bersamaan dengan itu, dengungan dari Garpu Tala Fungal dan pola-pola di patung tempe raksasa tiba-tiba menjadi... masuk akal.
+
+Ia tidak mendengar suara, tidak melihat tulisan. Tapi ia *mengerti*. Pesan itu mengalir langsung ke kesadarannya, melewati filter logika dan birokrasi. Itu adalah permohonan. Desakan mendesak dari kesadaran kolektif tempe itu. Tempe raksasa itu telah mencapai puncak kesempurnaan fermentasi, sebuah kondisi pencerahan miselium yang hanya bisa diimpikan oleh tempe-tempe biasa. Ia tidak ingin dimakan. Ia ingin... *berevolusi*. *Melampaui*. *Mengasensi*. Menjadi sesuatu yang lebih dari sekadar lauk pauk.
+
+Agung Purnomo, Staf Analis Tingkat III BRCN, berdiri terpaku di tengah festival tempe yang riuh, mulutnya penuh dengan bukti hidup (atau setidaknya, sangat sadar) dari anomali yang sedang ia selidiki, dan kepalanya dipenuhi pesan telepati dari sebuah produk fermentasi kedelai raksasa yang ingin mencapai nirwana tempe.
+
+"Mereka... mereka mau dimakan!" teriak seorang penduduk desa dengan gembira, salah mengartikan pola cahaya di patung sebagai undangan kuliner.
+
+Agung tersadar dari keterkejutan umaminya. Dilema melandanya. Di satu sisi, tugasnya adalah menegakkan regulasi. Tempe ini jelas produk non-standar, berpotensi berbahaya (setidaknya bagi konsep realitas yang diterima umum), dan jelas tidak memiliki izin edar untuk "tempe dengan aspirasi transendental". Di sisi lain... ia baru saja melakukan percakapan batin dengan seonggok tempe. Dan tempe itu punya permintaan yang cukup spesifik.
+
+Apa yang harus dilakukan seorang birokrat yang berdedikasi ketika dihadapkan pada kudapan yang sadar? Formulir mana yang harus ia isi?
+
+## Bab V: Regulasi Sebagai Senjata dan Epilog yang Meragukan
+
+Panik mulai menjalari Agung. Kerumunan semakin bersemangat, beberapa orang sudah membawa piring dan garpu, mendekati patung tempe raksasa dengan niat kuliner yang jelas. Mbah Rumi tampak pasrah, sementara Dr. Kutilang mencoba menjelaskan tentang "hak asasi miselium" tapi suaranya tenggelam oleh keriuhan festival.
+
+"Hentikan!" teriak Agung, tapi suaranya hilang ditelan musik The Miseliums. Ia harus bertindak cepat. Naluri birokratnya mengambil alih, mencari solusi prosedural untuk masalah yang sangat tidak prosedural ini. Jika logika dan penjelasan tidak berhasil, mungkin... kebosanan absolut bisa?
+
+Ia melompat ke atas panggung kecil di dekatnya, merebut mikrofon dari vokalis The Miseliums yang tampak bingung. "Perhatian, perhatian!" suara Agung menggema, memecah keriuhan sejenak. Semua mata tertuju padanya.
+
+"Warga Desa Sendang Gilo yang terhormat!" ia memulai, suaranya monoton dan datar seperti laporan audit internal. "Sesuai dengan Peraturan Badan Regulasi Citarasa Nasional Nomor 11/BRCN/REG-IV/2019 tentang Standarisasi Ukuran dan Penyajian Produk Olahan Kedelai Fermentasi untuk Konsumsi Publik Skala Besar..."
+
+Kerumunan terdiam, bingung.
+
+"...Pasal 3, ayat 2b, menyatakan bahwa setiap produk tempe yang disajikan dalam acara publik dengan potensi konsumsi melebihi 50 (lima puluh) orang harus disertai dengan sertifikat analisis komposisi proksimat yang diterbitkan oleh laboratorium terakreditasi Komite Akreditasi Nasional, tidak lebih dari 3 (tiga) bulan sebelum tanggal penyajian..."
+
+Agung terus berbicara, membacakan pasal demi pasal, ayat demi ayat, dari berbagai peraturan BRCN yang paling obskur dan membosankan. Ia membahas tentang batas maksimum kadar air, standar ukuran pori miselium, prosedur pelabelan kandungan spora residual, hingga regulasi tentang penggunaan alas daun pisang (pisang jenis apa, tingkat kematangan berapa, metode pemotongan yang disetujui).
+
+Efeknya luar biasa. Wajah-wajah di kerumunan mulai mengglasir. Orang-orang yang tadi bersemangat membawa piring kini tampak lesu, energi mereka terkuras oleh rentetan jargon birokrasi yang tak berujung. Bahkan The Miseliums berhenti bermain, gitarisnya tertidur sambil berdiri. Dalam beberapa menit, antusiasme festival telah digantikan oleh kebosanan kolektif yang mencekik.
+
+Di tengah kelesuan massal itu, Agung melihat Mbah Rumi dan Dr. Kutilang, dibantu oleh Jago yang entah bagaimana berhasil mengoperasikan sebuah troli kecil, dengan sigap mendorong patung tempe raksasa itu menjauh dari alun-alun, menuju ke arah gubuk Mbah Rumi atau mungkin laundromat Dr. Kutilang. Tak ada yang memperhatikan. Tak ada yang peduli. Mereka terlalu sibuk mencoba memahami perbedaan antara "kadar abu tak larut asam" dan "residu pestisida organoklorin".
+
+Ketika Agung akhirnya kehabisan pasal untuk dibacakan (atau mungkin hanya kehabisan napas), festival itu praktis sudah bubar. Orang-orang pulang dengan perasaan aneh, seolah mereka baru saja menghadiri seminar pajak yang sangat panjang, bukan perayaan tempe.
+
+Beberapa minggu kemudian, Agung Purnomo duduk kembali di mejanya di kantor BRCN. Laporannya tentang insiden di Desa Sendang Gilo setebal 50 halaman, penuh dengan grafik, tabel, dan referensi silang ke berbagai peraturan. Laporan itu menyimpulkan bahwa anomali umami disebabkan oleh "kombinasi unik kondisi atmosfer lokal yang tidak stabil dan variasi musiman dalam mikroflora tanah, yang sementara mempengaruhi proses fermentasi standar," dan merekomendasikan "pemantauan berkala terhadap indeks kelembaban relatif dan pH tanah di area tersebut." Tidak ada kata-kata tentang tempe bicara, garpu tala fungal, atau ayam jago yang mencurigakan.
+
+Anehnya, laporan itu diterima dengan baik. Agung bahkan menerima surat penghargaan dari atasannya atas "penanganan situasi yang berpotensi mengganggu stabilitas pasar tempe lokal dengan ketenangan dan kepatuhan prosedur yang patut dicontoh."
+
+Hidup Agung kembali normal, atau setidaknya senormal kehidupan seorang birokrat pencinta micin. Namun, kadang-kadang, ketika kantor sepi, ia mengeluarkan Sendok Pengukur Gurih (yang ia simpan sebagai pemberat kertas eksotis) dari lacinya. Ia mengetuk-ngetukkannya pelan ke meja. Tidak terjadi apa-apa, tentu saja. Tapi ia tidak bisa menahan diri untuk tidak melirik stapler merah mudanya dengan curiga, bertanya-tanya apakah benda itu punya pendapat menarik tentang efisiensi penggunaan klip kertas.
+
+Sementara itu, jauh di belakang laundromat "Cuci Cemerlang Tanpa Noda", di bawah cahaya lampu neon redup dan dikelilingi tabung reaksi, Dr. Esmeralda Kutilang dan Mbah Rumi mengamati patung tempe raksasa. Permukaan tempe itu kini memancarkan cahaya keemasan lembut, dan pola-pola aneh masih bergeser perlahan di atasnya. Di sudut ruangan, Jago si ayam jago duduk di depan mesin tik tua, dengan serius mengetik sesuatu dengan paruhnya. Entah apa yang mereka rencanakan, tapi sepertinya babak baru dalam hubungan antara manusia, jamur, dan monosodium glutamat baru saja dimulai. Dan mungkin, hanya mungkin, rasanya akan sangat lezat.
+
+---
+**Illustration:** "An absurdly large, slightly glowing block of tempeh (fermented soybean cake) sculpted into an abstract shape, standing on a pedestal in a chaotic village square festival setting. An eccentric old woman (Mbah Rumi) and a mad scientist woman with wild purple hair (Dr. Kutilang) are nervously looking at it. A strangely intelligent-looking black rooster (Jago) is pecking rhythmically at the giant tempeh's surface. Nearby, a bewildered bureaucrat in a dull grey shirt (Agung Purnomo) is stuffing a large piece of tempeh into his mouth with a look of cosmic revelation, while holding a bizarre, spiral-handled metal spoon (the Fungal Tuning Fork). The surrounding villagers look bored and glazed over, some falling asleep standing up. Style: whimsical, detailed, slightly cartoonish, capturing the Douglas Adams-esque humor."

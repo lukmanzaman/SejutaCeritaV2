@@ -1,0 +1,67 @@
+# Nada Sumbang Formulir Antarplanet
+
+## Di Mana Merpati Bertemu String Teori (Secara Tidak Sengaja)
+
+Barnabas Purnomo, atau Barni bagi mereka yang cukup malang untuk mengenalnya lebih dari lima menit, sedang menatap tumpukan kertas di mejanya dengan ekspresi yang biasanya diasosiasikan dengan seseorang yang baru saja diberitahu bahwa kaus kaki favoritnya telah memutuskan untuk mengejar karir di bidang perbankan investasi. Tumpukan itu, yang secara teknis dikenal sebagai draf Bab Tiga skripsinya, memancarkan aura keputusasaan yang begitu kental hingga hampir bisa dibotolkan dan dijual sebagai parfum avant-garde dengan nama "Esensi Prokrastinasi Akademik".
+
+Judul skripsi Barni, yang terpampang dengan megah (dan sedikit miring) di halaman sampul, adalah "Analisis Komparatif Pola Resonansi Akustik Vokal *Columba Livia Domestica* dalam Merespon Kenaikan Harga Mi Instan di Kawasan Urban Padat Penduduk". Bagi orang awam, ini berarti Barni menghabiskan enam bulan terakhir mencoba mencari tahu apakah burung merpati di kota mengeluarkan bunyi "kurrr" yang berbeda nadanya ketika harga mi instan rasa kari ayam naik dua ratus perak. Ini adalah jenis penelitian yang membuat orang tua Barni saling berpandangan cemas di meja makan dan diam-diam memeriksa brosur sekolah pertukangan.
+
+Pembimbingnya, Dr. Lembayung Senja, seorang wanita yang gaya berpakaiannya tampaknya terinspirasi oleh katalog mebel antik dan yang kecintaannya pada catatan kaki melebihi batas kewajaran, tidak banyak membantu. Komentar terakhirnya pada draf Bab Dua berbunyi: "Purnomo, analisis Anda kurang *gravitas* teoretis. Sudahkah Anda mempertimbangkan implikasi string teori pada struktur vokal merpati perkotaan? Saya lampirkan jurnal astrofisika kuantum sebagai referensi awal. Mohon kutip dengan benar, format APA edisi ke-7."
+
+Barni menatap catatan itu, lalu ke arah gitar akustik usangnya yang bersandar di sudut ruangan. Gitar itu, yang ia beri nama "Si Kusam" karena warnanya yang... kusam, adalah satu-satunya pelariannya. Itu adalah benda yang tidak menuntut catatan kaki atau kerangka teoretis yang rumit. Ia hanya meminta untuk dipetik, kadang-kadang sedikit disetem, dan sesekali dibersihkan dari debu yang tampaknya tertarik secara magnetis padanya.
+
+Sambil mendesah, Barni meraih Si Kusam. Jemarinya menari di atas senar-senar yang sudah agak berkarat, memainkan akord G minor ketujuh yang melankolis. Itu adalah akord andalannya saat merasa dunia, atau setidaknya dunia akademik, sedang berkomplot melawannya. Anehnya, setiap kali ia memainkan akord itu sambil menatap tumpukan skripsinya, ia merasa ada sesuatu yang... berubah. Seperti ada getaran aneh di udara, atau mungkin hanya telinganya yang berdenging karena kurang tidur dan terlalu banyak kafein instan.
+
+Yang tidak Barni ketahui, dan terus terang saja tidak seorang pun di planet ini (atau setidaknya di Tata Surya ini) tahu, adalah bahwa Si Kusam bukanlah sekadar gitar akustik biasa buatan pabrik entah berantah di Tangerang. Si Kusam sebenarnya adalah Perangkat Pendataan Lapangan Xylosian Model 7B, yang secara tidak sengaja tertinggal sekitar tujuh puluh lima tahun yang lalu oleh seorang auditor antar-dimensi bernama Glarfnik Zorpax saat ia sedang melakukan inspeksi mendadak terhadap kepatuhan standar kebersihan warung pecel lele di galaksi Bima Sakti sektor ZZ9 Plural Z Alpha. Glarfnik, yang terkenal pelupa, terutama setelah makan siang, meninggalkan perangkat itu dan kembali ke Xylos dengan hanya membawa sampel sambal terasi dan nota pembelian yang tidak bisa diklaim. Perangkat itu kemudian berpindah tangan melalui serangkaian kesalahpahaman, penjualan loak, dan hadiah ulang tahun yang tidak diinginkan, hingga akhirnya mendarat di tangan Barni.
+
+Akord G minor ketujuh yang sering dimainkan Barni, secara kebetulan kosmik yang luar biasa, adalah kode aktivasi awal untuk mode input data perangkat tersebut. Dan pik gitar unik yang selalu digunakan Barni – sebuah benda segitiga berbahan aneh, berwarna ungu buram dengan bintik-bintik perak, yang ia temukan tertanam di dalam buah nangka setengah matang setahun lalu – ternyata terbuat dari paduan logam meteorik langka yang berfungsi sebagai stylus input yang sempurna. Setiap kali Barni memainkan akord itu sambil memikirkan (atau lebih tepatnya, mengeluhkan) skripsinya, Si Kusam secara halus merekam data emosional dan kognitifnya, serta data akustik sekitar – termasuk suara "kurrr" merpati di luar jendela – dan mencoba mengkategorikannya sesuai protokol audit Xylosian standar untuk "Formulir 734-Omega: Laporan Ketidakpuasan Organik Tingkat Rendah".
+
+## Sabotase Linguine dan Tuning Peg yang Mencurigakan
+
+Sementara Barni bergulat dengan string teori (yang ia bayangkan melibatkan senar gitar yang sangat rumit) dan merpati yang tampaknya semakin apatis terhadap fluktuasi harga mi instan, ancaman lain muncul dalam wujud Gloriana Manisrenggo. Gloriana adalah mahasiswi ambisius dari departemen sebelah yang sedang mengerjakan skripsi tentang "Dampak Penggunaan Peluit Berbeda Frekuensi oleh Juru Parkir terhadap Tingkat Kepatuhan Pengendara Roda Dua di Persimpangan Tanpa Lampu Lalu Lintas". Ia yakin seyakin-yakinnya bahwa Barni telah menculik subjek penelitian favoritnya, seekor merpati jantan tambun yang ia beri nama "Pak Gendut", yang terkenal karena bunyi "kurrr"-nya yang bass dan berwibawa.
+
+"Aku tahu kau yang mengambil Pak Gendut, Purnomo!" tuduh Gloriana suatu sore di kantin fakultas, sambil menunjuk Barni dengan sendok plastik bekas wadah bubur kacang hijau. "Kembalikan dia! Analisis sonogram peluitku tidak akan lengkap tanpanya!"
+
+Barni, yang sedang mencoba memahami mengapa jurnal astrofisika yang diberikan Dr. Senja lebih banyak membahas lubang hitam daripada burung, hanya bisa mengerjap. "Aku bahkan tidak tahu merpati punya nama," gumamnya. "Dan aku lebih sibuk mencoba mencari korelasi antara mi instan dan kesedihan unggas daripada menculik burung."
+
+Gloriana tidak percaya. Didorong oleh kecemburuan akademis dan keyakinan yang salah, ia merencanakan sabotase. Rencananya sederhana namun licik: mengganti senar gitar Barni dengan linguine kering. Teorinya, senar pasta tidak akan bisa menghasilkan nada yang benar, sehingga mengganggu proses "inspirasi" Barni dan (entah bagaimana) memaksa Pak Gendut kembali.
+
+Malamnya, saat Barni sedang tertidur di perpustakaan dengan wajah menempel pada halaman tentang paradoks informasi Hawking, Gloriana menyelinap ke kamar kos Barni (pintunya tidak pernah dikunci dengan benar; Barni percaya pada kekuatan pencegahan dari tumpukan buku bekas di depan pintu). Dengan hati-hati, ia mengganti senar Si Kusam dengan beberapa helai linguine No. 7. Ia terkikik membayangkan wajah Barni saat gitarnya hanya menghasilkan bunyi "krek" yang menyedihkan. Saat hendak pergi, matanya tertuju pada salah satu *tuning peg* (pemutar senar) Si Kusam. Peg itu tampak aneh – lebih besar dari yang lain, dengan ukiran spiral yang ganjil dan sedikit berpendar dalam gelap. "Aneh," pikirnya, "Pasti barang KW murahan." Ia mengabaikannya dan bergegas keluar.
+
+Keesokan paginya, Barni, dengan mata setengah terpejam, meraih Si Kusam untuk sesi pelampiasan paginya. Ia memetik senar E. Alih-alih nada rendah yang menenangkan, yang terdengar adalah bunyi "plok" yang aneh, diikuti oleh serpihan kecil linguine yang terbang mengenai pipinya. Ia mengerjap, memeriksa senarnya. "Linguine?" bisiknya bingung. "Sejak kapan gitarku jadi penggemar masakan Italia?" Ia mencabut sisa-sisa pasta itu, merasa lebih bingung daripada marah. "Mungkin efek samping membaca jurnal astrofisika," gumamnya, lalu memasang senar cadangannya yang biasa.
+
+Namun, ada satu hal yang hilang. Pik ungu kesayangannya. Ia mencarinya di mana-mana – di saku, di meja, di bawah tumpukan kertas skripsi, bahkan di dalam kaleng biskuit kosong tempat ia menyimpan klip kertas dan harapan yang pupus. Pik itu lenyap. Gloriana, dalam kegembiraannya menyabotase senar, tanpa sadar telah menyenggol pik itu hingga jatuh ke dalam tasnya sendiri.
+
+## Penemuan yang Tidak Disengaja dan Merpati yang Mungkin Tahu Lebih Banyak
+
+Panik karena kehilangan pik kesayangannya (dan tenggat waktu Bab Tiga yang semakin dekat), Barni mulai memainkan Si Kusam dengan jari-jarinya secara asal-asalan, mencoba menenangkan diri. Frustrasi, ia memukul akord G minor ketujuh dengan keras menggunakan kuku jempolnya.
+
+Tiba-tiba, ruangan itu bermandikan cahaya biru kehijauan yang lembut. Udara bergetar. Dari badan Si Kusam, sebuah proyeksi holografik tiga dimensi muncul, menampilkan serangkaian diagram, grafik, dan simbol-simbol aneh yang berputar perlahan. Di tengahnya, terpampang tulisan dalam font yang elegan namun jelas bukan berasal dari Bumi:
+
+**PERANGKAT PENDATAAN LAPANGAN XYLOSIAN 7B**
+**STATUS: SIAGA - INPUT DATA EMOSIONAL RENDAH TERDETEKSI**
+**MEMPROSES FORMULIR 734-OMEGA: LAPORAN KETIDAKPUASAN ORGANIK**
+**SUBJEK PRIMER: *Columba Livia Domestica* (Merpati Batu Lokal)**
+**KORELASI DETEKSI: Fluktuasi Harga Sumber Pangan Sekunder (Kode Lokal: Mi Instan) vs. Tingkat Stres Vokal Subjek**
+**CATATAN TAMBAHAN: Data Pelanggaran Parkir Galaksi Sektor Gamma-9 belum disinkronkan. Harap hubungkan ke terminal standar Xylosian (tersamar sebagai *tuning peg* berukuran besar).**
+
+Barni terpaku. Mulutnya ternganga. Ia mencubit lengannya sendiri. Sakit. Ini nyata. Gitarnya adalah... semacam... alat alien pengumpul data kesedihan merpati? Dan ada hubungannya dengan pelanggaran parkir galaksi? Otaknya mencoba memproses informasi ini, tetapi rasanya seperti mencoba memasukkan gajah ke dalam kotak korek api.
+
+Tiba-tiba, sebuah ide gila melintas di benaknya. Ide yang lahir dari keputusasaan, kafein, dan paparan singkat pada konsep string teori yang disalahpahami. Bagaimana jika... bagaimana jika ini adalah "kerangka teoretis" yang dicari Dr. Senja?
+
+Dengan semangat baru yang agak histeris, Barni mulai mengetik. Ia mengabaikan semua draf sebelumnya. Bab Tiga yang baru akan menjadi sesuatu yang revolusioner. Ia akan mengutip "sumber primer tak teridentifikasi yang terwujud melalui resonansi akustik trans-dimensi". Ia akan membahas "model string sonik interspesies" yang menghubungkan kesadaran merpati dengan struktur sosio-ekonomi perkotaan melalui "fluktuasi kuantum harga kebutuhan pokok". Ia akan memasukkan beberapa diagram dari proyeksi holografik itu (setelah dengan susah payah mencoba menggambarnya ulang di Microsoft Paint), melabelinya sebagai "Representasi Skematis Medan Resonansi Psiko-Akustik".
+
+Beberapa hari kemudian, Barni menyerahkan Bab Tiga yang baru kepada Dr. Senja. Wanita itu membacanya dengan kening berkerut. Ia tidak mengerti sepatah kata pun. Istilah-istilah seperti "paradigma Xylosian", "interferensi data parkir galaksi pada vokal merpati", dan "implikasi formulir 734-Omega" sama sekali tidak ada dalam referensi akademiknya. Namun, ada begitu banyak diagram rumit, kutipan yang tampak penting (meskipun sumbernya hanya diberi label "Proyeksi Holografik Internal, observasi pribadi"), dan jargon yang begitu padat sehingga ia merasa terintimidasi.
+
+"Purnomo," kata Dr. Senja perlahan, meletakkan draf itu. "Ini... tidak konvensional. Sangat... *avant-garde*. Saya harus akui, saya tidak sepenuhnya memahami kerangka 'resonansi trans-dimensi' Anda ini. Tapi... kompleksitasnya tak terbantahkan. Keberanian teoretisnya... patut diacungi jempol." Ia berhenti sejenak, menatap Barni curiga. "Ini bukan semacam metafora post-strukturalis yang belum pernah saya dengar, kan?"
+
+"Eh... tentu saja tidak, Bu Doktor," jawab Barni cepat. "Ini murni sains empiris... dari dimensi lain."
+
+Dr. Senja mengangguk perlahan. "Baiklah. Lanjutkan ke Bab Empat. Tapi tolong, Purnomo, kurangi sedikit referensi tentang pelanggaran parkir galaksi. Agak mengganggu fokus pada merpatinya."
+
+Barni berhasil lulus, meskipun tidak ada seorang pun, termasuk dirinya sendiri, yang benar-benar mengerti isi skripsinya. Gloriana tidak pernah menemukan Pak Gendut (yang sebenarnya sedang berlibur di atap gedung DPR, menikmati pemandangan). Pik gitar ungu Barni akhirnya ditemukan Gloriana di dasar tasnya, di antara struk belanja dan permen basi. Ia membuangnya ke tempat sampah, menganggapnya sebagai benda aneh yang tidak berguna.
+
+Dan Si Kusam? Gitar itu kembali bersandar di sudut kamar Barni, tampak kusam seperti biasa. Sesekali, jika cahaya jatuh dengan sudut yang tepat, *tuning peg*-nya yang besar tampak berkedip samar. Di luar jendela, seekor merpati hinggap di kabel listrik, menatap ke arah kamar Barni dengan sorot mata yang anehnya penuh pengertian, sebelum mengeluarkan bunyi "kurrr" yang dalam dan penuh teka-teki. Mungkin ia tahu lebih banyak daripada yang ingin diakuinya. Mungkin semua merpati tahu. Atau mungkin, seperti kebanyakan hal di alam semesta ini, itu semua hanyalah kebetulan yang sangat, sangat aneh. Narator sendiri tidak sepenuhnya yakin, tapi kecurigaan terhadap unggas perkotaan kini tertanam kuat.
+
+---
+**Illustration:** "A chaotic student dorm room. In the center, a beat-up acoustic guitar is projecting a complex, glowing blue-green holographic interface filled with alien symbols, charts about pigeons, and galactic parking violation icons. A bewildered student with messy hair (Barni) stares at it wide-eyed, holding a printout referencing string theory. Scattered around are instant noodle cups, physics journals, and a single strand of dried linguine pasta on the floor. Outside the window, a fat pigeon wearing a tiny, imaginary monocle observes the scene knowingly. Style: whimsical, slightly retro sci-fi, detailed, humorous."

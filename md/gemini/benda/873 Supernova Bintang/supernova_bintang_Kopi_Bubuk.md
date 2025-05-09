@@ -1,0 +1,78 @@
+# Aroma Ledakan Bintang di Cangkir Pagi
+
+Di Kota Rempah-Rempah Kosmik, sebuah pos perdagangan antarplanet yang lebih terkenal karena aroma pala terbangnya daripada ketepatan jadwal pesawat kargonya, sebuah peristiwa astronomi skala besar biasanya hanya menjadi bahan obrolan sambil lalu di kedai teh tarik nebula. Namun, Supernova SN 2024-Rendang, yang meledak di galaksi tetangga (secara kosmik, ‘tetangga’ berarti beberapa juta tahun cahaya, cukup dekat untuk mengeluh jika musiknya terlalu keras), ternyata membawa dampak yang lebih personal bagi seorang warga bernama Komet bin Kopi.
+
+Komet bukanlah astronom terkemuka, bukan juga barista ternama. Ia adalah seorang pria paruh baya yang menjalankan toko kelontong kecil yang menjual segala macam kebutuhan sehari-hari antarspesies, dari baterai alkali standar hingga salep anti-gravitasi untuk sendi lutut ras Octopoidan. Spesialisasinya, atau lebih tepatnya obsesinya, adalah kopi bubuk. Bukan kopi *artisan* yang bijinya dipetik oleh biarawan Zen di bulan Jupiter, melainkan Kopi Bubuk Cap Jempol Kaki—merek lokal yang murah, kasar gilingannya, dan rasanya sering dideskripsikan sebagai "agak mirip ban dalam bekas yang dibakar." Ironisnya, Komet sangat menggemarinya. Dan supernova terbaru ini, entah bagaimana, telah mengubah segalanya tentang secangkir kopi paginya.
+
+## ## Serbuk Bintang di Dasar Gelas
+
+Semuanya dimulai pada suatu Selasa pagi yang biasa-biasa saja di Kota Rempah-Rempah Kosmik. Matahari kembar kota itu—satu berwarna jingga kusam, satu lagi biru elektrik—baru saja memanjat cakrawala berdebu. Komet, seperti biasa, memulai harinya dengan ritual menyeduh Kopi Bubuk Cap Jempol Kaki kesayangannya. Prosedurnya sederhana: dua sendok makan munjung bubuk kopi, air panas dari dispenser yang bunyinya seperti sekumpulan serangga logam sedang berdebat, aduk tiga setengah kali searah jarum jam, lalu biarkan ampasnya mengendap seperti harapan yang pupus.
+
+Namun pagi itu, ada yang berbeda. Saat Komet menuangkan air panas, bubuk kopi itu tidak hanya larut dengan enggan seperti biasanya. Sebaliknya, ia mulai berpendar lembut dengan cahaya keunguan pucat. Gelembung-gelembung kecil naik ke permukaan, bukan dengan bunyi 'blup-blup' yang familiar, tapi dengan desisan halus seperti bisikan rahasia alam semesta. Aromanya pun berubah. Tidak lagi sekadar pahit dan sangit, kini tercium nuansa ozon segar setelah badai petir, sedikit aroma karamel terbakar, dan—yang paling aneh—jejak samar bau buku perpustakaan tua.
+
+"Hm," gumam Komet pada dirinya sendiri, alisnya terangkat sedikit. Ia mengira mungkin semalam salah memasukkan bubuk deterjen ke wadah kopinya lagi. Itu pernah terjadi sebelumnya, dengan hasil akhir yang membuatnya bisa melihat spektrum warna baru selama tiga jam dan merasa sangat ingin membersihkan bagian bawah karpet terbangnya.
+
+Dengan hati-hati, ia menyesap cairan aneh itu. Rasanya... eksplosif. Bukan dalam arti pedas atau terlalu kuat, tapi lebih seperti ada pesta kembang api kecil yang meletus di lidahnya. Sensasi hangat menjalar ke seluruh tubuhnya, diikuti oleh perasaan ringan yang menyenangkan. Sangat ringan, malah. Saat ia meletakkan cangkirnya kembali ke meja, ia mendapati kakinya terangkat sekitar lima sentimeter dari lantai. Ia melayang!
+
+"Wah!" serunya, lebih karena terkejut daripada panik. Ia mengayuh-ayuhkan kakinya di udara seperti sedang berenang gaya katak yang sangat canggung. Efek levitasi itu hanya bertahan sekitar sepuluh detik sebelum ia mendarat kembali dengan bunyi 'gedebuk' pelan di kursinya. Cangkir kopinya bergetar, dan pendaran ungunya memudar.
+
+Komet menatap cangkir itu, lalu ke arah jendela di mana berita tentang Supernova SN 2024-Rendang masih terpampang di layar info-publik holografik. Sebuah ide gila, absurd, dan sangat beraroma kafein mulai terbentuk di benaknya. Mungkinkah debu bintang dari supernova itu, yang entah bagaimana caranya berhasil menyusup ke atmosfer Kota Rempah-Rempah Kosmik, telah bereaksi dengan Kopi Bubuk Cap Jempol Kaki kesayangannya? Mungkinkah kopi murah meriah ini sekarang menjadi... Kopi Kosmik?
+
+## ## Eksperimen Dapur Skala Galaksi
+
+Dipenuhi semangat penemuan (dan sisa kafein supercharged), Komet mengubah dapur kecilnya di belakang toko menjadi laboratorium darurat. Peralatannya jauh dari canggih: beberapa gelas ukur bekas selai kacang antarbintang, saringan teh berlubang, dan yang paling penting, oven pemanggang roti tua bermerek "RotiMax 3000" yang sudah ia modifikasi beberapa tahun lalu dalam upaya sia-sia untuk "memanggang biji kopi dari nebula kepiting". Modifikasi itu melibatkan penambahan beberapa kumparan tembaga aneh, antena parabola mini yang diarahkan ke langit-langit, dan tombol misterius berlabel "Jangan Ditekan Kecuali Bosan Hidup".
+
+Ia mulai dengan hipotesis: partikel eksotis dari supernova, yang untuk sementara ia sebut "Bubuk Rendang Kosmik," telah mengendap di seluruh kota, termasuk di atap pabrik Kopi Bubuk Cap Jempol Kaki (sebuah bangunan kumuh di distrik industri yang terkenal karena sering salah cetak tanggal kedaluwarsa). Bubuk kopi biasa ini sekarang secara tidak sengaja telah terinfusi dengan energi kosmik.
+
+Eksperimen pertamanya adalah mencoba mereplikasi efek levitasi. Ia menyeduh batch baru, kali ini dengan hati-hati mengukur suhu air (sedikit di bawah titik didih air mata Gorgon) dan waktu pengadukan (tepat Pi detik). Hasilnya? Tidak ada levitasi. Malah, setelah meminumnya, ia mendapati dirinya bisa memahami keluhan samar dari kulkasnya ("Oh, dingin sekali di sini... dan kenapa selalu ada sayuran layu di laci bawah? Sungguh tidak sopan.").
+
+"Menarik, tapi bukan itu tujuannya," gumam Komet, sambil mencatat hasil aneh itu di buku catatan bersampul kulit imitasi Xenomorph.
+
+Eksperimen kedua melibatkan pemanasan ulang kopi yang sudah diseduh di dalam RotiMax 3000, dengan tombol misterius ditekan setengah jalan. Oven itu bergetar hebat, mengeluarkan bunyi dengungan rendah yang membuat gigi Komet terasa longgar. Kopi di dalam cangkir mulai berputar dengan sendirinya, membentuk pusaran mini berwarna pelangi. Dengan gemetar, Komet meminum seteguk kecil.
+
+Kali ini, efeknya visual. Warna rambutnya yang semula hitam legam berubah menjadi hijau neon terang. Ia berlari ke cermin kamar mandi, terkejut. Ketika ia merasa panik, rambutnya berubah menjadi merah menyala. Ketika ia mencoba menenangkan diri, warnanya berubah menjadi biru langit yang tenang. Ternyata kopi itu sekarang membuatnya bisa mengekspresikan emosi melalui warna rambut. Berguna untuk permainan tebak suasana hati, tapi mungkin tidak praktis untuk kehidupan sehari-hari.
+
+Komet mulai frustrasi. Efeknya acak dan tidak terkendali. Ia butuh cara untuk menstabilkan atau setidaknya memprediksi hasilnya. Ia menatap tumpukan Kopi Bubuk Cap Jempol Kaki di mejanya. Mungkin masalahnya bukan hanya pada partikel supernova, tapi pada kualitas intrinsik kopi itu sendiri? Kopi ini terkenal karena proses produksinya yang... yah, tidak konsisten. Terkadang bijinya terlalu gosong, terkadang masih agak mentah, terkadang tercampur kerikil kecil atau—pada satu batch yang legendaris—sebuah kancing baju alien.
+
+Di sinilah oven RotiMax 3000 kembali berperan. Komet memutuskan untuk mencoba 'memanggang ulang' bubuk kopi *sebelum* diseduh, menggunakan pengaturan "Nebula Kepiting" yang selama ini tidak pernah berhasil. Ia memasukkan segenggam bubuk kopi ke dalam loyang kecil, memasukkannya ke oven, memutar kenop suhu ke pengaturan tertinggi (bergambar matahari meledak), dan menekan tombol "Jangan Ditekan Kecuali Bosan Hidup" sepenuhnya.
+
+Oven itu meraung seperti Wookiee yang kakinya terinjak. Lampu di seluruh toko berkedip-kedip. Dari ventilasi oven keluar asap berwarna ungu beraroma seperti kayu manis dan sekering terbakar. Setelah lima menit yang menegangkan, oven itu mati dengan bunyi 'klik' yang menyedihkan. Komet dengan hati-hati membuka pintunya. Bubuk kopi di dalamnya kini tampak... berkilauan. Setiap butir memancarkan cahaya lembut seperti bintang-bintang kecil.
+
+## ## Popularitas yang Berkilauan dan Konsekuensi yang Aneh
+
+Dengan bubuk kopi yang telah "diproses ulang" ini, Komet menyeduh secangkir lagi. Kali ini, aromanya lebih harmonis: perpaduan kopi pekat, vanila kosmik, dan sedikit aroma hujan meteor. Pendarannya stabil, berwarna emas hangat. Dan rasanya... sempurna. Tidak ada levitasi instan, tidak ada perubahan warna rambut, tidak ada percakapan dengan peralatan rumah tangga. Hanya rasa kopi terbaik yang pernah ia cicipi, dengan aftertaste energi murni yang membuatnya merasa fokus, kreatif, dan sangat optimis tentang prospek penjualan salep anti-gravitasi hari itu.
+
+Komet memutuskan untuk menyebut ciptaannya "Kopi Supernova Jempolan". Ia mulai menjualnya dalam kemasan kecil di tokonya, awalnya hanya kepada beberapa pelanggan tetap yang cukup berani mencoba sesuatu yang dibuat di oven pemanggang roti yang tampak berbahaya.
+
+Berita menyebar lebih cepat dari kecepatan cahaya (setidaknya, lebih cepat dari kecepatan gosip di Kota Rempah-Rempah Kosmik, yang hampir sama). Dalam beberapa hari, antrean terbentuk di depan toko Komet. Semua orang ingin mencoba Kopi Supernova Jempolan. Para pekerja kantoran mengaku bisa menyelesaikan laporan setebal ensiklopedia dalam satu jam setelah meminumnya. Para seniman mengklaim mendapatkan inspirasi untuk menciptakan mahakarya surealis setelah secangkir. Bahkan para politisi lokal terlihat lebih... berenergi (meskipun argumen mereka tetap tidak masuk akal).
+
+Namun, tentu saja, ada efek samping yang tidak terduga. Beberapa orang melaporkan mengalami mimpi yang sangat jelas tentang menjadi quark dalam sup primordial. Yang lain menemukan bahwa mereka untuk sementara waktu hanya bisa berbicara dalam bentuk puisi limerick setelah cangkir kedua. Seorang pedagang rempah bernama Pak Cengkeh mengeluh bahwa setiap kali ia minum kopi itu, semua tanaman di dekatnya tumbuh beberapa sentimeter secara instan, termasuk kaktus peliharaannya yang kini mengancam akan menembus langit-langit apartemennya.
+
+Masalah terbesar muncul ketika pasokan Kopi Bubuk Cap Jempol Kaki asli mulai menipis. Pabriknya, yang tidak menyadari produk mereka kini menjadi bahan baku minuman kosmik paling dicari, tidak dapat memenuhi permintaan mendadak. Harga Kopi Bubuk Cap Jempol Kaki—yang biasanya lebih murah dari debu—meroket. Pasar gelap kopi bubuk murahan pun muncul, lengkap dengan pemalsuan yang hanya menyebabkan peminumnya bersendawa gelembung sabun atau merasa sangat ingin menyusun ulang koleksi perangko mereka berdasarkan warna.
+
+Komet sendiri kewalahan. Oven RotiMax 3000-nya bekerja non-stop, mengeluarkan suara-suara yang semakin mengkhawatirkan. Ia mulai curiga bahwa menekan tombol "Jangan Ditekan Kecuali Bosan Hidup" setiap lima menit mungkin bukan ide yang berkelanjutan dalam jangka panjang. Selain itu, ia merindukan masa-masa ketika secangkir Kopi Bubuk Cap Jempol Kaki hanyalah secangkir kopi yang agak buruk, bukan fenomena antarplanet.
+
+## ## Krisis Kafein Kosmik dan Solusi Absurd
+
+Situasi mencapai puncaknya saat Walikota Kota Rempah-Rempah Kosmik, seorang makhluk amfibi bertubuh besar dengan kecintaan pada pita birokrasi dan makanan penutup gelatin, mengumumkan keadaan darurat kopi. Ia menuntut agar Komet menyerahkan formula Kopi Supernova Jempolan kepada pemerintah kota untuk "distribusi yang adil dan teratur" (yang biasanya berarti para pejabat tinggi mendapatkan pasokan tak terbatas sementara warga biasa kembali minum air keran).
+
+Komet menolak. Ia mungkin hanya seorang pemilik toko kelontong kecil, tapi ia memiliki prinsip. Dan salah satu prinsipnya adalah tidak membiarkan politisi amfibi mengacaukan resep kopi kosmiknya yang tidak sengaja ia temukan.
+
+Saat itulah Nebula Sentient, awan gas antarbintang berwarna-warni yang kadang-kadang melayang melewati jendela toko Komet dan memberikan komentar filosofis yang samar, memutuskan untuk campur tangan. Melalui kepulan asap berbentuk tanda tanya, ia berbisik (dengan suara yang terdengar seperti ribuan lonceng angin kecil): "Energi supernova itu fana, wahai Pembuat Kopi. Seperti tren mode atau keberadaan semesta itu sendiri. Carilah keseimbangan, bukan eksploitasi."
+
+Komet merenungkan kata-kata nebula itu (setelah memastikan itu bukan hanya efek samping dari menghirup terlalu banyak uap kopi). Energi supernova memang memudar. Kilauan pada bubuk kopi yang baru diproses mulai redup. Efek Kopi Supernova Jempolan menjadi kurang kuat. Orang-orang mulai kembali ke kebiasaan lama mereka—mengeluh tentang pekerjaan, menunda laporan, dan berbicara dalam prosa biasa.
+
+Komet menyadari bahwa ia tidak bisa terus menerus mengandalkan sisa-sisa ledakan bintang. Ia perlu solusi yang lebih... membumi. Atau setidaknya, lebih berbasis oven pemanggang roti.
+
+Ia kembali ke laboratorium dapurnya, kali ini dengan tujuan berbeda. Bukan untuk menciptakan kopi super, tapi untuk mengembalikan Kopi Bubuk Cap Jempol Kaki ke kejayaan (atau ketiadaan jaya) aslinya. Ia mulai bereksperimen dengan RotiMax 3000 lagi, mencoba membalikkan proses "pemanggangan kosmik".
+
+Setelah beberapa upaya yang gagal (satu batch berubah menjadi pasir hisap mini, yang lain menyanyikan lagu tema opera sabun populer dari tahun 70-an), ia menemukan kombinasi yang tepat: suhu rendah, putaran berlawanan arah jarum jam, dan menekan tombol misterius hanya seperempat jalan sambil menyanyikan lagu anak-anak tentang bebek luar angkasa.
+
+Hasilnya adalah bubuk kopi yang tampak... normal. Kusam, kasar, dan beraroma samar ban dalam bekas. Komet menyeduhnya. Rasanya persis seperti Kopi Bubuk Cap Jempol Kaki yang ia kenal dan (secara aneh) cintai. Tidak ada pendaran, tidak ada levitasi, tidak ada efek samping aneh. Hanya secangkir kopi yang jujur dan tidak menginspirasi.
+
+Komet tersenyum. Ia mulai memproduksi "Kopi Normal Jempolan" menggunakan metode barunya dan menjualnya di tokonya dengan harga asli yang murah. Awalnya, orang-orang kecewa. Mereka merindukan sensasi kosmik, fokus super, dan rambut berwarna pelangi. Tapi perlahan, mereka mulai menghargai kenormalan itu kembali. Antrean menghilang. Harga Kopi Bubuk Cap Jempol Kaki kembali stabil. Pak Cengkeh bisa tidur nyenyak tanpa khawatir kaktusnya akan meminta sewa kamar sendiri.
+
+Komet bin Kopi kembali ke rutinitasnya, menjual baterai, salep, dan kopi biasa. Kadang-kadang, saat tidak ada pelanggan, ia akan menatap oven RotiMax 3000-nya, mengenang masa singkat ketika dapurnya adalah pusat alam semesta kafein. Ia menyimpan satu toples kecil berisi Kopi Supernova Jempolan asli, hanya untuk berjaga-jaga jika ia perlu memahami apa yang dikeluhkan oleh mesin pembuat es batunya. Karena bahkan dalam kenormalan, sedikit keajaiban kosmik—atau setidaknya secangkir kopi yang sangat aneh—bisa membuat hari terasa sedikit lebih menarik di Kota Rempah-Rempah Kosmik. Supernova datang dan pergi, tetapi secangkir kopi pagi yang dapat diandalkan (bahkan jika rasanya agak seperti ban) adalah konstanta sejati alam semesta. Setidaknya, di sudut galaksi kecil miliknya.
+
+---
+**Illustration:** "A slightly frazzled middle-aged man with wildly fluctuating neon-colored hair, wearing an apron over everyday clothes, nervously operates a bizarrely modified, sparking toaster oven labeled 'RotiMax 3000' with a 'Don't Press' button. Inside the oven, coffee grounds glow faintly with cosmic light. Outside the shop window, a diverse crowd of alien and human-like figures queue impatiently under the twin suns of a dusty, quirky spaceport city, some levitating slightly, others checking their own strangely colored hair."

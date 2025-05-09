@@ -1,0 +1,94 @@
+# Kejuaraan Kelomang Kilowatt Krendang
+
+Kota Krendang bukanlah tempat yang Anda kunjungi untuk mencari kewarasan. Kewarasan, di Krendang, dianggap sebagai kondisi medis langka yang memerlukan perawatan intensif berupa paparan dosis tinggi terhadap birokrasi pemerintah lokal dan teh basi. Kota ini beroperasi pada frekuensi yang sedikit berbeda dari bagian dunia lainnya, sebuah frekuensi yang tampaknya selaras sempurna dengan dengungan rendah dari lemari es tua dan ambisi yang tidak jelas. Salah satu puncak kalender sosial Krendang, yang bersaing ketat dengan Festival Lobak Merajuk Tahunan dan Kompetisi Menatap Dinding Tingkat Kecamatan, adalah Pacuan Kelomang Internasional Krendang yang Bergengsi (PKIKB).
+
+Dan di jantung pusaran absurditas ini, kita menemukan Bartolomeus Pringgodani. Bartolomeus bukanlah orang jahat. Dia hanya... spesifik. Sangat, sangat spesifik dalam kecintaannya pada dua hal: kelomang pertapa dan lampu hemat energi. Bagi Bartolomeus, kedua hal ini bukan sekadar hobi, melainkan pilar kembar yang menopang seluruh struktur pandangan dunianya yang agak miring. Dia bisa menghabiskan berjam-jam menjelaskan nuansa aerodinamika cangkang Nautilus dibandingkan dengan cangkang Turbo Petholatus, sebelum beralih tanpa jeda ke perbandingan efikasi lumen per watt antara bohlam LED spektrum penuh dan lampu neon kompak spiral generasi ketiga. Anda mungkin berpikir ini membosankan, tetapi bagi Bartolomeus, ini adalah simfoni kehidupan.
+
+Tahun ini, Bartolomeus merasa sangat optimis. Kelomang andalannya, seekor spesimen *Coenobita brevimanus* yang diberi nama heroik 'Si Gesit Merayap', berada dalam kondisi puncak. Cangkangnya baru saja dipoles dengan lilin lebah organik, dan antenanya berkedut dengan apa yang Bartolomeus yakini sebagai antisipasi penuh semangat. Namun, sumber utama optimismenya bukanlah sang kelomang, melainkan senjata rahasianya: Lampu Hemat Energi "Kilau Proton 7000X". Ini bukan sekadar lampu hemat energi biasa yang bisa Anda temukan di toko bangunan lokal yang menjual paku berkarat dan janji-janji kosong. Oh, tidak. Kilau Proton 7000X adalah mahakarya teknologi pencahayaan (setidaknya menurut brosur yang menyertainya, yang ditulis dalam bahasa yang tampaknya merupakan campuran antara jargon teknik dan ramalan astrologi). Lampu ini tidak hanya hemat energi; ia *super* hemat. Begitu hemat, Bartolomeus curiga lampu itu mungkin secara aktif *menghasilkan* listrik dari udara tipis, atau mungkin dari keputusasaan penonton di sekitarnya. Yang lebih penting, lampu itu mengeluarkan cahaya putih kebiruan yang aneh dan berdenyut dengan ritme yang samar-samar mengingatkan pada detak jantung seekor kolibri yang sedang gugup. Bartolomeus yakin seyakin-yakinnya bahwa denyutan ini memiliki efek menenangkan namun memotivasi pada sistem saraf kelomang. Ilmu pengetahuan di baliknya? "Ini... kuantum," gumamnya pada siapa saja yang cukup malang untuk bertanya, berharap kata itu cukup untuk mengakhiri percakapan.
+
+## Arena Pertarungan Para Moluska Lamban
+
+Arena Pacu "Molen Muter Megah" adalah nama yang ambisius untuk apa yang pada dasarnya adalah bagian kosong dari pusat perbelanjaan yang pembangunannya terhenti di tengah jalan pada tahun 1998 karena skandal penggelapan dana yang melibatkan kontrak pasokan adukan semen dan seekor kasuari yang diduga bisa bermain saksofon. Lintasan pacu itu sendiri adalah sebuah jalur melingkar sepanjang sepuluh meter yang ditaburi pasir pantai impor (yang menurut rumor berasal dari halaman belakang rumah walikota). Di sekeliling lintasan, kursi-kursi plastik lipat berwarna oranye pudar disusun dengan ketidakteraturan yang menunjukkan bahwa penatanya mungkin sedang mengalami krisis pribadi.
+
+Penonton yang hadir adalah campuran eklektik dari penduduk lokal Krendang. Ada pensiunan pegawai negeri yang datang untuk mengisi waktu antara jam makan siang dan tidur siang; ada ibu-ibu rumah tangga yang membawa bekal roti lapis isi selai kacang dan gosip terbaru; ada sekelompok remaja tanggung yang tampak bosan tetapi tidak punya tempat lain yang lebih baik untuk dituju; dan tentu saja, ada para penggemar berat pacuan kelomang, sebuah kelompok yang berdedikasi namun jumlahnya tidak mengesankan, yang dapat dikenali dari tatapan mata mereka yang intens dan kecenderungan untuk membawa teropong untuk mengamati hewan yang bergerak dengan kecepatan rata-rata satu meter per jam.
+
+Di antara kerumunan itu, satu sosok menonjol: Nyonya Sumbogo. Dengan kacamata hitam seukuran piring kecil, syal sutra bermotif macan tutul salju (meskipun suhu di dalam ruangan mendekati sauna), dan seekor kelomang juara bernama 'Kilat Ungu' yang bertengger angkuh di atas bantal beludru merah, Nyonya Sumbogo adalah Ratu Lebah tak terbantahkan di kancah pacuan kelomang Krendang. Kilat Ungu, dengan cangkang *Babylonia spirata* yang dicat ungu metalik (sebuah tindakan yang dianggap sebagian puritan sebagai penghinaan terhadap alam), adalah juara bertahan tiga kali. Rumor beredar liar tentang metode pelatihan Nyonya Sumbogo. Ada yang bilang dia memberi Kilat Ungu diet eksklusif kaviar dan air mineral dari mata air pegunungan Alpen. Ada yang berbisik tentang sesi motivasi pribadi dengan psikolog hewan ternama. Dan ada pula desas-desus yang lebih gelap, tentang penggunaan sari pati lumut psikoaktif yang tumbuh hanya di sisi utara batu nisan tertentu di pemakaman tua kota.
+
+Bartolomeus menatap Nyonya Sumbogo dengan campuran antara kekaguman dan kecurigaan akut. Dia menghormati rekor Kilat Ungu, tetapi dia tidak bisa menghilangkan perasaan bahwa ada sesuatu yang tidak beres. Mungkin itu adalah senyum tipis Nyonya Sumbogo yang tampak mengetahui segalanya, atau mungkin cara Kilat Ungu sesekali mengedipkan salah satu tangkai matanya dengan cara yang Bartolomeus anggap sebagai ejekan sombong.
+
+"Siap, Gesit?" Bartolomeus berbisik pada kelomangnya, yang merespons dengan menarik diri lebih dalam ke cangkangnya. Bartolomeus menganggap ini sebagai tanda fokus yang intens. Dia kemudian dengan hati-hati memasang Kilau Proton 7000X pada tripod teleskopik di samping garis start. Lampu itu segera mulai berdenyut dengan cahaya putih kebiruannya yang khas, menarik beberapa tatapan bingung dari penonton dan dengungan protes dari lalat buah terdekat.
+
+"Permisi, Pak Pringgodani," suara serak Pak De Gepeng, komentator pacuan legendaris Krendang (yang mendapatkan namanya karena postur tubuhnya yang menyerupai papan setrika yang terlupakan), menggelegar dari pengeras suara yang sesekali mengeluarkan suara statis. "Itu... eh... lampu disko?"
+
+"Ini bukan lampu disko, Pak De!" balas Bartolomeus, sedikit tersinggung. "Ini adalah Kilau Proton 7000X! Keajaiban efisiensi energi dan, eh, pendorong semangat moluska!"
+
+Pak De Gepeng tampak tidak yakin. "Baiklah... pendorong semangat moluska. Catat itu, pemirsa. Teknologi terbaru di PKIKB tahun ini. Mungkin tahun depan kita akan melihat kelomang dengan spoiler dan knalpot racing." Komentar itu disambut tawa kecil dari beberapa penonton. Bartolomeus hanya mendengus dan memfokuskan kembali perhatiannya pada Si Gesit Merayap. Lampu itu berdenyut. Kelomang itu (tampaknya) siap. Pertarungan akan segera dimulai.
+
+## Drama Lambat di Lintasan Pasir
+
+Pistol start, yang suaranya lebih mirip desisan ban kempes daripada ledakan, ditembakkan oleh seorang pejabat lomba yang tampak mengantuk. Dan... mereka mulai! Atau lebih tepatnya, beberapa dari mereka mulai. Yang lain tampaknya masih merenungkan makna keberadaan atau sekadar memutuskan apakah arah 'maju' benar-benar pilihan yang menarik.
+
+Si Gesit Merayap, mungkin terinspirasi oleh denyutan ritmis Kilau Proton 7000X atau mungkin hanya karena kebetulan, adalah salah satu yang pertama bergerak. Dengan kecepatan yang bisa digambarkan sebagai 'majestik lamban', ia mulai menyeret cangkangnya melintasi pasir. Kilat Ungu, di sisi lain, melesat—dalam konteks kelomang, 'melesat' berarti bergerak sedikit lebih cepat daripada pertumbuhan jamur—meninggalkan sebagian besar pesaingnya.
+
+Pacuan berlangsung dengan kecepatan yang membuat perlombaan maraton siput terlihat seperti balap Formula 1. Pak De Gepeng berusaha keras menjaga semangat penonton tetap hidup dengan komentarnya.
+
+"Ya, pemirsa! Sebuah gerakan berani dari 'Kapten Kusam' di jalur tiga! Dia baru saja... berhenti. Mungkin sedang mempertimbangkan kembali pilihan karirnya. Sementara itu, 'Putri Pelan Tapi Pasti' tampaknya... oh, dia bertukar cangkang dengan 'Si Ragu-Ragu'. Itu ilegal, pemirsa! Akan ada penalti waktu, atau mungkin hanya teguran keras. Sulit dikatakan dengan peraturan tahun ini yang tampaknya ditulis di atas serbet bekas."
+
+Bartolomeus menggigit bibirnya dengan gugup, matanya terpaku pada Si Gesit Merayap dan lampu hemat energinya yang setia. Denyutan lampu itu tampak semakin cepat, atau mungkin itu hanya imajinasinya yang terlalu aktif. Dia melihat ke arah Nyonya Sumbogo, yang sedang mengipasi dirinya dengan kipas bulu burung unta sambil sesekali melirik ke arah lampu Bartolomeus dengan ekspresi yang sulit dibaca. Apakah itu rasa ingin tahu? Atau... kedengkian?
+
+Paranoia mulai merayapi pikiran Bartolomeus. Apakah denyutan lampu itu terlalu kuat? Apakah itu mengganggu kelomang lain? Atau lebih buruk lagi, apakah Nyonya Sumbogo memiliki semacam perisai anti-denyut-lampu-hemat-energi untuk Kilat Ungu? Pikiran itu begitu absurd sehingga Bartolomeus hampir tertawa, tetapi kemudian dia melihat cara Kilat Ungu bergerak—mantap, tanpa henti, seolah-olah tidak terpengaruh oleh apa pun di dunia ini, termasuk hukum fisika dasar yang mengatur pergerakan moluska darat.
+
+"Ada yang tidak beres," gumam Bartolomeus pada dirinya sendiri. "Aku bisa merasakannya di tulang fibulaku." (Bartolomeus sering mengklaim memiliki intuisi tulang, meskipun dokter keluarganya bersikeras bahwa itu hanyalah gejala awal radang sendi).
+
+Di tengah lintasan, terjadi insiden kecil. Dua kelomang, 'Si Keras Kepala' dan 'Jenderal Lamban', terlibat dalam perselisihan sengit mengenai sebutir pasir yang tampak sangat menarik. Mereka saling mendorong dengan capit mereka dalam gerakan lambat yang dramatis, sementara joki mereka (dua pria paruh baya dengan topi memancing yang identik) mulai berdebat tentang etiket pacuan dan kualitas pasir pantai impor.
+
+Bartolomeus hampir tidak memperhatikan. Fokusnya tertuju pada Kilat Ungu yang semakin mendekati garis finis, dan pada Si Gesit Merayap yang, meskipun bergerak dengan gagah berani, tampaknya mulai kehilangan semangat. "Ayo, Gesit!" seru Bartolomeus, mengepalkan tinjunya. "Pikirkan efisiensi! Pikirkan lumen per watt!"
+
+Saat itulah terjadi.
+
+## Ketika Kilowatt Bertemu Kerang
+
+Tanpa peringatan, Kilau Proton 7000X tiba-tiba menyala dengan intensitas yang membutakan. Cahaya putih kebiruannya tidak lagi berdenyut dengan lembut; ia kini berkedip liar seperti lampu strobo di pesta dansa robot yang mengalami korsleting. Suara dengungan rendah yang tadinya hampir tak terdengar kini meningkat menjadi rengekan bernada tinggi yang membuat gigi beberapa penonton di barisan depan bergemeletuk.
+
+Kekacauan instan melanda lintasan pacu.
+
+Beberapa kelomang berhenti total, seolah-olah sistem operasi internal mereka baru saja mengalami *blue screen of death*. Beberapa yang lain mulai bergerak mundur secara acak, tampaknya bingung tentang konsep dasar arah. 'Kapten Kusam', yang tadi sedang merenung, tiba-tiba mulai berputar-putar di tempat seolah sedang mencari kunci mobilnya yang hilang. 'Putri Pelan Tapi Pasti', yang baru saja selesai bertukar cangkang secara ilegal, menjatuhkan cangkang barunya dan berlari (dengan kecepatan kelomang) kembali ke cangkang lamanya, seolah menyadari kesalahannya.
+
+Namun, ada dua pengecualian. Si Gesit Merayap, kelomang Bartolomeus, tampaknya tidak terpengaruh oleh cahaya strobo dan rengekan bernada tinggi itu. Malah, sepertinya ia mendapatkan dorongan energi baru. Dengan kecepatan yang belum pernah terjadi sebelumnya (yaitu, sedikit lebih cepat dari biasanya), ia mulai mengejar ketertinggalan.
+
+Pengecualian kedua adalah Kilat Ungu. Kelomang Nyonya Sumbogo itu juga tidak tampak terganggu. Namun, reaksinya berbeda. Alih-alih mengabaikan lampu itu, Kilat Ungu justru tampak... tertarik. Ia berhenti sejenak, mengangkat tangkai matanya ke arah Kilau Proton 7000X yang berkedip-kedip, dan kemudian, dengan gerakan yang anehnya tampak seperti anggukan kecil, ia berbelok sedikit dari lintasannya, langsung menuju lampu Bartolomeus.
+
+"Apa yang dia lakukan?" pekik Bartolomeus, panik.
+
+"Kilat Ungu tampaknya terpesona oleh... eh... pendorong semangat moluska!" seru Pak De Gepeng, suaranya dipenuhi keheranan. "Sebuah strategi tak terduga dari Nyonya Sumbogo! Atau mungkin kelomangnya hanya menyukai cahaya terang! Siapa yang tahu apa yang ada di pikiran kecil krustasea ini?"
+
+Sementara Kilat Ungu melakukan deviasi aneh menuju sumber cahaya, Si Gesit Merayap terus melaju. Dengan sebagian besar pesaingnya lumpuh atau bergerak ke arah yang salah, jalur menuju garis finis terbuka lebar. Dengan dorongan terakhir yang heroik (atau mungkin hanya kejang otot acak), Si Gesit Merayap menyeret cangkangnya melewati garis finis imajiner beberapa detik sebelum Kilat Ungu, yang kini sedang mencoba memanjat tripod lampu Bartolomeus.
+
+Garis finis dilewati. Si Gesit Merayap adalah... pemenangnya?
+
+Keheningan canggung menyelimuti Arena Pacu "Molen Muter Megah", hanya dipecahkan oleh rengekan bernada tinggi dari Kilau Proton 7000X dan suara capit Kilat Ungu yang bergesekan dengan logam tripod.
+
+## Penjelasan yang Tidak Memuaskan dan Masa Depan Pacuan
+
+"Protes! Saya protes!" Suara melengking Nyonya Sumbogo memecah keheningan. Dia menyerbu ke arah meja panitia (sebuah meja kartu reyot yang ditutupi taplak bermotif bunga matahari), syal macan tutulnya berkibar dramatis di belakangnya. "Itu sabotase! Curang! Lampu disko murahan itu telah menghipnotis kelomang-kelomang malang lainnya! Kecuali Kilat Ungu saya yang pemberani, yang jelas-jelas kebal terhadap trik murahan seperti itu!"
+
+Bartolomeus, yang masih shock karena kemenangannya yang tak terduga dan perilaku aneh lampunya, tergagap. "Itu... itu bukan sabotase! Itu... efisiensi!"
+
+"Efisiensi apa?" bentak Nyonya Sumbogo. "Efisiensi dalam merusak acara olahraga terhormat ini?"
+
+Panitia lomba, sekelompok pria dan wanita paruh baya yang tampak lelah dengan kehidupan secara umum dan pacuan kelomang khususnya, saling pandang dengan bingung. Mereka memeriksa buku peraturan (serbet bekas yang disebutkan Pak De Gepeng tadi), membolak-balik halamannya yang bernoda saus tomat, mencari pasal tentang interferensi lampu hemat energi terhadap sistem saraf moluska. Tentu saja, tidak ada pasal seperti itu.
+
+"Begini," Bartolomeus memulai, mencoba mengambil kembali kendali situasi, sambil menepuk-nepuk Kilau Proton 7000X yang sekarang telah kembali ke denyutan normalnya (meskipun masih sedikit lebih cepat dari sebelumnya). "Lampu ini dirancang untuk... mengoptimalkan frekuensi lingkungan. Ternyata," ia berhenti sejenak, seolah-olah ide itu baru saja muncul di kepalanya, "frekuensi optimal untuk efisiensi energi juga, secara kebetulan, beresonansi dengan... eh... jalur saraf tertentu pada beberapa spesies *Coenobita*. Tapi bukan *semua* spesies! Itu kuncinya! Si Gesit Merayap, karena genetika unggulnya, mampu memanfaatkan gelombang energi positif ini, sementara yang lain... yah, mereka jelas tidak seefisien itu." Dia menatap Nyonya Sumbogo. "Dan Kilat Ungu... mungkin sistem sarafnya sedikit... berbeda? Atau mungkin cat ungunya memblokir frekuensi?"
+
+Penjelasan itu begitu penuh dengan jargon teknis palsu dan lompatan logika yang liar sehingga tidak ada yang benar-benar mengerti apa yang dia katakan. Namun, karena tidak ada penjelasan lain yang tersedia, dan karena semua orang ingin segera pulang untuk makan malam, panitia akhirnya memutuskan—setelah perdebatan sengit selama lima belas menit tentang apakah "resonansi jalur saraf" bisa dianggap sebagai doping—untuk menyatakan Si Gesit Merayap sebagai pemenang sementara, sambil menunggu penyelidikan lebih lanjut yang kemungkinan besar tidak akan pernah terjadi.
+
+Nyonya Sumbogo mendengus marah, menyambar Kilat Ungu (yang masih mencoba mengunyah kabel lampu), dan pergi dengan langkah-langkah penuh amarah, meninggalkan jejak samar parfum mahal dan kekecewaan.
+
+Bartolomeus Pringgodani berdiri di tengah arena yang mulai kosong, memegang piala juara (sebuah mangkuk sup bekas yang disemprot cat emas) di satu tangan dan Kilau Proton 7000X di tangan lainnya. Si Gesit Merayap merayap pelan di kakinya, tampak tidak peduli dengan kemenangannya. Bartolomeus tersenyum. Dia menang. Lampunya berhasil. Sains (atau semacamnya) telah menang.
+
+Tentu saja, narator yang rendah hati ini (yang kebetulan memiliki akses ke beberapa log data internal Kilau Proton 7000X yang tidak sengaja terunggah ke cloud) mungkin bisa menambahkan sedikit konteks. Lampu itu memang sebuah prototipe, tetapi bukan untuk efisiensi energi. Itu adalah perangkat eksperimental yang dirancang oleh keponakan Bartolomeus yang kutu buku (yang bekerja paruh waktu di laboratorium penelitian ngengat) untuk mengusir hama gudang dengan menggunakan frekuensi ultrasonik yang dimodulasi. Bartolomeus, dalam antusiasmenya terhadap segala sesuatu yang berlabel "hemat energi" dan "teknologi baru," salah membaca label dan spesifikasinya. Efeknya pada kelomang adalah kebetulan murni—sebuah kebetulan yang menguntungkan bagi Si Gesit Merayap dan sangat membingungkan bagi semua orang (dan makhluk) lain yang terlibat. Bartolomeus, dalam dunianya sendiri yang penuh dengan lumen dan cangkang, mungkin tidak akan pernah menyadari kebenaran sepenuhnya. Tapi bukankah ketidaktahuan terkadang merupakan kebahagiaan? Terutama di kota seperti Krendang.
+
+Yang pasti, Pacuan Kelomang Internasional Krendang yang Bergengsi tahun depan akan memiliki beberapa aturan baru. Dan kemungkinan besar, akan ada larangan ketat terhadap perangkat elektronik yang berdenyut dengan cahaya putih kebiruan dan mengeluarkan suara rengekan bernada tinggi. Efisiensi energi mungkin penting, tetapi kewarasan (atau apa pun yang tersisa darinya di Krendang) juga perlu dijaga.
+
+---
+**Illustration:** "An absurdly slow hermit crab race inside a half-finished shopping mall. One crab, 'Si Gesit Merayap', is crossing the finish line. Another crab, 'Kilat Ungu' painted metallic purple, is oddly trying to climb a tripod holding a bizarre, pulsing blue energy-saving lightbulb ('Kilau Proton 7000X') that's emitting strange light patterns. The owner, Bartolomeus Pringgodani, a man obsessed with energy efficiency, looks on with a mix of pride and confusion. Other crabs on the track are either stopped, moving backward, or spinning in circles. The commentator, Pak De Gepeng, a man resembling an ironing board, speaks into a crackling microphone with bewildered amusement. Eccentric spectators watch the chaos. Style: whimsical, slightly chaotic, Douglas Adams-esque humor."

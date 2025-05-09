@@ -1,0 +1,60 @@
+# Konspirasi Vokal Kosong
+
+## Episode Menguap yang Meresahkan
+
+Agamemnon "Aggy" Pumble bukanlah tipe orang yang mudah terdistraksi. Fokusnya setajam pisau bedah yang baru diasah, terutama ketika menyangkut anomali dalam pola sehari-hari yang membosankan. Dan belakangan ini, ada anomali besar yang mengganggunya seperti kerikil di sepatu favoritnya: orang-orang menguap. Bukan sekadar menguap biasa karena kurang tidur atau rapat dewan kota yang membosankan. Ini adalah gelombang menguap yang sinkron, mendalam, dan seringkali diikuti oleh ekspresi kebingungan ringan, seolah rahang mereka baru saja melakukan senam aerobik yang tidak direncanakan.
+
+Aggy pertama kali menyadarinya di perpustakaan kota, tempat kesunyian biasanya hanya dipecahkan oleh suara halaman dibalik atau dengkuran halus pustakawan senior di balik tumpukan buku tentang klasifikasi jamur lendir. Tapi hari itu, serangkaian kuapan meletus seperti popcorn di microwave yang terlalu panas. Satu orang mulai, lalu dua, lalu seluruh ruang baca utama bergema dengan suara "hoaahhmm" kolektif yang anehnya melodius.
+
+Yang lebih aneh lagi adalah simbol-simbol kecil yang mulai dilihat Aggy setelah gelombang menguap ini. Coretan aneh di sudut iklan koran, bentuk ganjil yang tergambar di jendela berembun bus kota, bahkan pola tak sengaja pada tumpahan kopi di trotoar. Simbol-simbol ini tidak ada dalam kamus mana pun, tidak mirip huruf Roman, Sirilik, apalagi Kanji. Mereka tampak seperti persilangan kikuk antara simbol matematika yang gagal ujian dan coretan anak TK yang terlalu banyak minum limun. Aggy, dalam kapasitasnya sebagai pengamat pola amatir paling berdedikasi di kotanya (gelar yang ia berikan sendiri), yakin ini adalah sesuatu yang baru. Sesuatu yang signifikan. Mungkin... huruf baru? Dan entah bagaimana, huruf-huruf ini menyebabkan epidemi menguap. Ini adalah satu-satunya penjelasan logis, setidaknya dalam kerangka berpikir Aggy yang seringkali menyerupai labirin yang dibangun oleh arsitek mabuk.
+
+## Konsultasi dengan Barang Antik dan Skeptisisme
+
+"Huruf baru?" Seraphina Quibble mengangkat sebelah alisnya begitu tinggi hingga hampir menyatu dengan poninya yang berwarna ungu elektrik. "Aggy, sayang, kau yakin tidak salah lihat pola awan lagi? Ingat waktu kau yakin bentuk awan kumulonimbus itu adalah konspirasi pemerintah untuk mempromosikan brokoli?"
+
+Aggy duduk di kursi reyot di tengah Toko Serba-Serbi Seraphina yang Sedikit Meragukan, sebuah tempat yang lebih mirip gudang barang-barang yang dilupakan waktu daripada toko. Debu menari di bawah sinar matahari yang menembus jendela kotor, menerangi tumpukan teko tanpa tutup, manekin berkaki satu, dan koleksi perangko bergambar politisi yang ekspresinya sangat masam.
+
+"Ini berbeda, Seraphina," desak Aggy, mengeluarkan buku catatannya yang penuh dengan sketsa simbol-simbol aneh. "Lihat ini. Aku melihatnya di mana-mana. Dan selalu setelah orang-orang... kau tahu... melakukan *itu*." Dia berbisik seolah 'menguap' adalah kata sandi untuk perkumpulan rahasia.
+
+Seraphina memicingkan matanya pada catatan Aggy. "Hmm, yang ini sedikit mirip logo lama pabrik sosis di ujung jalan yang bangkrut karena resepnya terlalu jujur." Dia menunjuk simbol lain. "Dan yang ini? Mirip sekali dengan coretan keponakanku waktu dia mencoba menggambar kucing tapi hasilnya lebih mirip kentang bertopi."
+
+"Itu bukan intinya!" Aggy menggebrak meja pelan, membuat tumpukan piring porselen retak bergetar. "Intinya adalah kemunculannya yang sinkron dengan fenomena menguap massal. Seseorang sedang memperkenalkan huruf-huruf baru ke dalam sistem linguistik kita secara diam-diam, dan efek sampingnya adalah kelelahan vokal kolektif!"
+
+Seraphina menghela napas panjang, suara yang jauh lebih lelah daripada menguap manapun yang dideskripsikan Aggy. "Baiklah, Aggy. Mari kita anggap sejenak kalau kau tidak sedang mengalami delusi ringan akibat terlalu banyak membaca teori konspirasi di forum internet pecinta hamster. Apa rencanamu? Menulis surat protes ke Akademi Bahasa Absurd Nasional?"
+
+"Aku perlu mencari sumbernya," kata Aggy dengan tekad membara. "Siapa yang menciptakan huruf ini? Mengapa? Dan bagaimana cara menghentikan efek menguapnya sebelum seluruh kota tertidur di tengah jalan?"
+
+Seraphina menatap salah satu simbol di buku catatan Aggy, yang bentuknya seperti spiral yang sedikit penyok. "Tahu tidak," katanya pelan, "Simbol ini mengingatkanku pada sesuatu. Ada dokumen tua aneh yang kudapat dari lelang properti milik seorang ahli kaligrafi eksentrik minggu lalu. Isinya penuh dengan simbol-simbol tak berarti. Mungkin ada di tumpukan 'Misteri yang Mungkin Sebaiknya Tidak Dipecahkan' di belakang."
+
+Mata Aggy berbinar. Ini dia! Petunjuk pertama dalam misteri linguistik terbesar abad ini (setidaknya, menurutnya).
+
+## Jejak Serpihan Makna dan Rapat Teh yang Mencurigakan
+
+Dokumen yang diberikan Seraphina ternyata adalah kumpulan resep kue yang ditulis dengan sandi pribadi yang sangat rumit oleh seorang bibi buyut pembuat roti yang paranoid. Simbol-simbol itu memang ada, tetapi setelah Aggy menghabiskan semalam suntuk mencoba memecahkannya (dengan bantuan kamus Bahasa Isyarat Penguin pinjaman dari perpustakaan), dia hanya berhasil menerjemahkan instruksi untuk "mengocok mentega hingga pucat pasi seperti hantu yang baru melihat tagihan pajaknya." Bukan wahyu alfabet baru yang dia harapkan.
+
+Namun, Aggy tidak patah semangat. Dia mulai melihat "huruf-huruf" itu di mana-mana, seperti efek *Tetris* setelah bermain terlalu lama. Di pola retakan trotoar, dalam susunan acak daun gugur, bahkan dalam percikan saus tomat di kemejanya sendiri. Dia yakin ini adalah pesan tersembunyi, bukti yang disamarkan dengan cerdik. Dia mulai membuntuti orang-orang yang tampak menguap lebih sering dari rata-rata, berharap mereka akan membawanya ke sarang konspirator. Salah satu "tersangka" utamanya adalah seorang pria kurus berkacamata tebal yang selalu membawa tas pendingin besar. Aggy mengikutinya selama tiga hari, hanya untuk menemukan bahwa pria itu adalah kurir spesimen medis antar laboratorium dan tas pendinginnya berisi hal-hal yang Aggy lebih suka tidak tahu. Dan kuapannya? Ternyata karena alergi kronis terhadap serbuk sari pohon elm.
+
+Frustrasi mulai merayapi Aggy. Teori konspirasi alfabetnya tampak semakin tipis, seperti sup encer di kantin murah. Namun, sebuah pengamatan baru memberinya harapan. Dia melihat beberapa orang yang sama – orang-orang yang sering menguap dan kadang-kadang terlihat mencoret-coret simbol aneh di buku catatan mereka – memasuki sebuah gedung perkantoran tua yang tampak tak terpakai setiap Selasa malam. Gedung itu hanya memiliki satu plakat kusam di pintunya: "Klub Apresiasi Teh Sore yang Tenang."
+
+"Aha!" seru Aggy dalam hati. Nama yang sempurna untuk menutupi operasi rahasia! Klub teh? Jelas ini adalah kedok untuk Komite Rahasia Introduksi Alfabet Baru (KRIA B), atau nama lain yang sama birokratis dan membosankannya. Selasa malam berikutnya, dengan jantung berdebar seperti genderang perang suku terpencil, Aggy menyelinap ke gedung itu. Dia mengendap-endap di koridor berdebu, mengikuti suara gumaman pelan dan denting cangkir porselen.
+
+Dia menemukan sumber suara itu: sebuah ruangan besar dengan perabotan antik yang nyaman. Di dalamnya, sekitar selusin orang duduk di kursi-kursi berlengan, beberapa dengan mata setengah terpejam, yang lain menatap kosong ke luar jendela. Di atas meja kecil di depan masing-masing orang ada secangkir teh dan sepiring biskuit jahe. Suasana begitu hening dan damai, hampir... mengantuk. Tidak ada diagram alfabet rahasia, tidak ada proyektor yang menampilkan huruf-huruf baru. Hanya ada aroma teh chamomile yang kuat dan beberapa orang yang tampak sangat, sangat rileks. Salah satu anggota, seorang wanita tua dengan rambut putih disanggul rapi, menguap lebar, lalu tersenyum meminta maaf kepada yang lain.
+
+Aggy mengintip dari balik celah pintu, kebingungan total. Di papan tulis kecil di sudut ruangan, seseorang memang telah menggambar salah satu simbol aneh yang selama ini menghantuinya. Tapi di sebelahnya tertulis: "Jangan lupa! Beli biskuit 'ZingZap' untuk rapat minggu depan?"
+
+## Kebenaran yang Menjengkelkan dan Aroma Vanila
+
+Ternyata, "huruf baru" yang diobservasi Aggy dengan begitu teliti bukanlah huruf sama sekali. Itu adalah logo yang gagal total dari sebuah minuman energi baru bernama "ZingZap". Perusahaan pembuatnya, dalam upaya pemasaran viral yang ceroboh, telah menyebarkan stiker dan grafiti kecil bergambar logo itu di seluruh kota beberapa minggu sebelumnya. Ironisnya, alih-alih memberikan energi, formula ZingZap yang salah secara spektakuler justru memiliki efek samping yang aneh: menyebabkan rasa kantuk ringan hingga sedang pada sebagian kecil populasi yang sensitif terhadap salah satu bahan pemanis buatannya yang eksotis (dan mungkin ilegal di beberapa yurisdiksi).
+
+Fenomena menguap massal? Itu adalah kombinasi dari efek samping ZingZap (yang diminum diam-diam oleh beberapa orang karena penasaran atau karena gratis), kebosanan eksistensial kolektif yang memang selalu ada di kota itu, dan – ini adalah bagian yang paling mengejutkan – kebocoran minor namun konstan dari pabrik biskuit di pinggir kota. Pabrik itu, yang memproduksi biskuit rasa vanila paling membosankan di dunia, secara tidak sengaja melepaskan uap vanilin sintetis tingkat rendah ke atmosfer, menciptakan efek menenangkan yang samar namun meresap di seluruh penjuru kota.
+
+Simbol di papan tulis Klub Apresiasi Teh Sore yang Tenang? Itu hanya pengingat belanja biasa. Anggota klub itu memang sering menguap, bukan karena konspirasi linguistik, tetapi karena mereka memang suka minum teh chamomile dan menikmati ketenangan sore hari – aktivitas yang secara inheren memicu kantuk. Coretan-coretan yang dilihat Aggy? Sebagian besar adalah grafiti logo ZingZap yang setengah jadi atau tidak sengaja, sementara sisanya hanyalah coretan acak yang ditafsirkan berlebihan oleh pikiran Aggy yang terlalu aktif.
+
+Semua bukti ada di sana, tersembunyi di tempat terbuka: iklan ZingZap yang cepat hilang, kemasan minuman yang dibuang sembarangan, aroma vanila samar yang selalu dianggap Aggy sebagai "bau kota biasa." Tidak ada konspirasi alfabet. Tidak ada huruf baru. Hanya sebuah produk gagal, polusi udara ringan beraroma manis, dan seorang pria bernama Aggy Pumble yang memiliki terlalu banyak waktu luang dan imajinasi yang terlalu subur.
+
+Aggy berdiri terpaku di koridor berdebu, mendengarkan dengkuran lembut dari dalam ruang rapat Klub Teh. Kebenaran itu begitu biasa, begitu... antiklimaks. Rasanya hampir lebih mengecewakan daripada menemukan konspirasi sungguhan.
+
+Sambil berjalan pulang di bawah langit senja yang berwarna jingga kusam, Aggy menguap lebar. Entah karena sisa-sisa vanilin di udara, kekecewaan, atau hanya karena memang sudah malam. Namun, saat melihat logo ZingZap yang terkelupas di sebuah tempat sampah, sebuah pemikiran baru mulai terbentuk di benaknya. Pabrik biskuit... minuman energi... efek kantuk massal... Mungkinkah ini semua terkait? Mungkinkah pabrik biskuit itu sengaja membocorkan vanilin untuk melemahkan populasi, membuat mereka rentan terhadap... sesuatu? Dan ZingZap? Mungkin itu bukan kegagalan, tapi pengalih perhatian? Ya, itu lebih masuk akal. Jauh lebih masuk akal daripada kebenaran yang membosankan. Konspirasi baru mulai bersemi.
+
+---
+**Illustration:** "An absurdly serious man, Agamemnon 'Aggy' Pumble, wearing a trench coat several sizes too large, peeking through a slightly ajar door into a cozy room. Inside, elderly members of a 'Quiet Afternoon Tea Appreciation Club' are mostly dozing off in comfortable armchairs, holding porcelain teacups precariously. One woman lets out a huge yawn. On a small chalkboard in the corner, a crudely drawn, slightly squashed spiral logo (the 'new letter' Aggy obsessed over) is visible next to the words 'Buy ZingZap biscuits?'. The overall atmosphere is sleepy and mundane, contrasting with Aggy's intense, conspiratorial expression. Style: quirky, slightly surreal cartoon reminiscent of British humour illustrations."

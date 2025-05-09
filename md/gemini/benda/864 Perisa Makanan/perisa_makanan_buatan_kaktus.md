@@ -1,0 +1,144 @@
+# Senandung Sunyi Sukulen Senja
+
+## Prolog Mengenai Rasa dan Realitas yang Agak Berduri
+
+Di alam semesta yang luas dan seringkali membingungkan ini, ada banyak hal yang dianggap manusia sebagai 'rasa'. Ada rasa manis gula tebu yang jujur, rasa pahit kopi pagi yang dibutuhkan untuk menghadapi rapat pukul delapan, dan rasa asam cuka apel yang diklaim bisa menyembuhkan segalanya mulai dari kutil hingga ketidakmampuan mengingat di mana kunci mobil diletakkan. Namun, ada pula ranah rasa yang lebih... spekulatif. Rasa yang diciptakan di laboratorium oleh orang-orang yang mungkin sedikit terlalu banyak menghirup etil asetat, atau mungkin hanya memiliki pemahaman yang agak longgar tentang konsep 'lezat'.
+
+Di jantung industri penciptaan rasa artifisial ini berdirilah 'Rasa Sentosa Abadi', sebuah perusahaan yang namanya terdengar seperti panti jompo futuristik tetapi sebenarnya adalah pabrik penghasil konsentrat perisa. Mereka bertanggung jawab atas beberapa sensasi kuliner paling dipertanyakan dalam dekade terakhir, termasuk 'Esensi Udara Pegunungan Setelah Badai Petir' (yang secara mengejutkan terasa seperti ozon basi dan kaus kaki lembap) dan 'Nostalgia Rumah Nenek' (yang secara misterius membuat semua orang ingin merajut dan mengeluh tentang harga properti).
+
+Ilmuwan kepala mereka, Dr. Ardianto Purnomo, adalah seorang pria dengan semangat yang meluap-luap dan dasi kupu-kupu yang tampaknya memiliki pikirannya sendiri. Ardianto percaya bahwa rasa bukan hanya sensasi kimia di lidah, tetapi portal menuju pengalaman emosional. Keyakinan inilah yang mendorongnya menciptakan produk terbaru dan paling ambisius: 'Sentuhan Sukulen Senja'. Perisa ini, menurut brosur pemasaran yang ditulis oleh departemen yang tampaknya hanya berkomunikasi melalui puisi Haiku, menjanjikan "ketenangan gurun dalam setetes simfoni". Praktisnya, ini adalah perisa rasa kaktus. Bukan kaktus pir berduri yang bisa dimakan itu, oh tidak. Ini adalah esensi dari *gagasan* tentang kaktus – sunyi, tabah, sedikit berduri, dan mungkin sedikit kesepian.
+
+Di sisi lain kota, di sebuah apartemen yang lebih mirip rumah kaca daripada tempat tinggal manusia, hiduplah Profesor Lintang Wibisono. Lintang adalah seorang kaktolog – spesialis kaktus – yang menganggap sebagian besar umat manusia agak kurang menarik dibandingkan dengan *Lithops* kesayangannya (kaktus batu yang terlihat persis seperti kerikil, membuatnya menjadi teman percakapan yang agak pasif). Lintang memiliki koleksi kaktus paling langka dan aneh di belahan bumi selatan, termasuk spesimen yang sangat dijaganya, *Cereus Paradoxus*, kaktus nokturnal pemalu yang menurut legenda kuno (dan catatan samar kakek buyutnya yang juga seorang kaktolog eksentrik) hanya mekar penuh di bawah cahaya gerhana bulan parsial di ketinggian tepat 2.147 meter di atas permukaan laut rata-rata yang dihitung pada hari Selasa ketiga bulan ganjil.
+
+Kehidupan tenang Lintang (dan kaktus-kaktusnya) mulai terusik ketika 'Sentuhan Sukulen Senja' meledak di pasaran. Tiba-tiba, semua orang membicarakan kaktus. Bukan dalam konteks botani yang menarik, tetapi dalam konteks bagaimana perisa baru itu membuat mereka merasa... tenang. Sangat, sangat tenang. Terlalu tenang, mungkin. Orang-orang mulai berbicara lebih lambat. Mereka mengembangkan ketertarikan yang tidak dapat dijelaskan pada pola heksagonal. Beberapa bahkan dilaporkan mencoba menyiram tanaman plastik mereka. Lintang mulai curiga ketika deskripsi rasa di sebuah blog kuliner terkenal menyebutkan "aftertaste samar kepasrahan kosmik dan keinginan mendadak untuk berfotosintesis". Deskripsi itu, secara aneh, mengingatkannya pada *Cereus Paradoxus* miliknya saat sedang 'bermeditasi' (Lintang bersikeras kaktusnya bermeditasi).
+
+Dan di sinilah cerita kita benar-benar dimulai, di persimpangan antara ambisi perisa buatan dan misteri botani yang berduri, di mana satu-satunya hal yang lebih aneh dari rasa kaktus adalah efeknya pada konsumen yang tidak menaruh curiga.
+
+## Gelombang Ketenangan yang Mencurigakan
+
+Popularitas 'Sentuhan Sukulen Senja' melampaui ekspektasi terliar Dr. Ardianto dan, yang lebih penting, ekspektasi departemen keuangan 'Rasa Sentosa Abadi'. Dalam seminggu, produk itu menjadi bahan pembicaraan di seluruh negeri. Perusahaan minuman ringan meluncurkan 'Kaktus Kola Kalem'. Produsen keripik kentang memperkenalkan 'Gigitan Gurun Garing'. Bahkan ada lilin aromaterapi 'Aroma Kaktus Khusyuk' yang laris manis, meskipun tidak ada yang yakin bagaimana seharusnya kaktus khusyuk itu berbau.
+
+Ardianto, pada awalnya, merasa bangga. Dia merasa telah berhasil menangkap esensi ketenangan yang sulit dipahami itu. Dia bahkan mulai menggunakan beberapa tetes di teh paginya, yang menjelaskan mengapa presentasinya tentang potensi pasar perisa rasa lumut kerak menjadi sangat lambat dan penuh jeda panjang yang canggung. Namun, kebanggaan itu perlahan terkikis oleh laporan-laporan aneh yang mulai mengalir masuk.
+
+Pertama, laporan minor. Orang-orang mulai menolak memakai alas kaki di dalam ruangan. Keluhan tentang "energi negatif lantai sintetis" meningkat secara eksponensial. Kemudian, laporan yang sedikit lebih aneh. Seorang akuntan di firma hukum ternama dilaporkan menghabiskan seluruh rapat dewan direksi mengatur ulang klip kertasnya menjadi pola spiral Fibonacci yang sempurna. Seorang presenter berita cuaca tiba-tiba berhenti di tengah siaran untuk merenungkan kefanaan awan kumulonimbus.
+
+Kecurigaan Profesor Lintang semakin dalam. Dia mencoba menghubungi 'Rasa Sentosa Abadi' untuk menanyakan sumber bahan baku mereka. Perjalanannya melalui sistem layanan pelanggan perusahaan itu sendiri merupakan sebuah studi kasus dalam absurditas birokrasi. Pertama, dia harus mengisi formulir online P-38-Jeli (dinamai demikian karena pertanyaan terakhir adalah "Jika Anda adalah rasa jeli, rasa apakah Anda dan mengapa?"), yang tampaknya lebih tertarik pada preferensi astrologinya daripada pertanyaan botaninya. Setelah berhasil melewati formulir (dia menjawab "Jeli Durian Determinisme Keras"), dia dijadwalkan untuk wawancara telepon dengan AI resepsionis bernama 'Seruni', yang menjawab setiap pertanyaan dengan kutipan dari puisi Rumi yang disalahartikan atau lirik lagu pop tahun 80-an.
+
+"Saya ingin tahu asal *Cereus...*" Lintang memulai.
+"Ah," potong Seruni dengan suara sintetis yang menenangkan, "Seperti kata penyair besar, 'Di padang kehampaan, menarilah seolah tak ada yang melihat.' Atau mungkin itu dari film *Flashdance*? Sumber kami, Profesor, adalah rahasia dagang yang dijaga seketat hati nurani seorang politisi."
+"Tapi ini penting! Ada kemungkinan..."
+"Kemungkinan adalah kanvas tak terbatas tempat kita melukis takdir kita," sahut Seruni. "Apakah Anda ingin mendengar penawaran spesial kami untuk perisa 'Embun Pagi di Padang Edelweiss'?"
+
+Lintang menutup telepon dengan frustrasi, yakin bahwa berbicara dengan pot *Sansevieria*-nya akan lebih produktif. Dia memutuskan pendekatan yang lebih langsung diperlukan.
+
+Sementara itu, Dr. Ardianto mulai benar-benar khawatir. Bukan hanya laporan konsumen yang aneh, tapi dia sendiri mulai memperhatikan perubahan halus pada dirinya. Dia mendapati dirinya menatap dinding kantornya selama dua puluh menit, mengagumi tekstur catnya yang monoton. Dia juga mengembangkan keinginan kuat untuk membeli terarium. Dan yang paling mengganggu, dasi kupu-kupunya mulai melengkung ke arah selatan pada sore hari.
+
+Dia membawa kekhawatirannya kepada bosnya, Pak Bronto Wiryawan. Pak Bronto adalah pria tambun dengan kumis melintang dan masa lalu sebagai hipnoterapis panggung yang karirnya berakhir setelah secara tidak sengaja menghipnotis seluruh penonton untuk percaya bahwa mereka adalah ayam kalkun (insiden yang menyebabkan lonjakan penjualan cranberry saus secara nasional). Pak Bronto tidak tertarik pada efek samping filosofis.
+
+"Efek samping, Ardianto? Efek samping?" Bronto menggelegar, sambil memutar-mutar jam saku emasnya (sebuah properti panggung yang tidak pernah dilepaskannya). "Satu-satunya efek samping yang saya pedulikan adalah efek samping pada laba bersih kita! Angka-angkanya luar biasa! Kita mengalahkan 'Flora Fauna Fantasia' dan perisa baru mereka yang konyol, 'Bisikan Jamur Hutan Dalam'!"
+"Tapi, Pak," Ardianto bersikeras, sambil tanpa sadar meluruskan dasinya yang kembali melengkung, "Orang-orang mulai bertingkah aneh. Ada laporan tentang seorang wanita yang mencoba membayar tagihan listriknya dengan kerikil halus!"
+"Inovatif!" seru Bronto. "Mungkin dia sedang merintis sistem barter baru! Pokoknya, selama mereka terus membeli 'Sentuhan Sukulen Senja', biarkan saja mereka mengumpulkan kerikil. Mungkin kita bisa meluncurkan produk sampingan: 'Kerikil Ketenangan Kaktus'."
+
+Ardianto meninggalkan ruangan Pak Bronto dengan perasaan tidak enak. Ada sesuatu yang sangat salah dengan perisanya. Dia mengeluarkan botol kecil dari sakunya – semprotan penyegar mulut rasa mint Arktik super kuat, satu-satunya hal yang tampaknya bisa memotong kabut ketenangan aneh yang kadang menyelimutinya setelah mencicipi kreasinya sendiri. Dia menyemprotkannya dua kali, merasakan sensasi dingin yang menusuk dan kejernihan pikiran yang singkat. Ini adalah jangkar kewarasannya di lautan ketenangan sukulen. Dia ingat pernah membaca sepintas lalu di jurnal botani tua tentang kaktus langka yang hanya aktif dalam kondisi atmosfer tertentu, sesuatu tentang gerhana dan ketinggian... tapi dia mengabaikannya saat itu, terlalu fokus pada profil rasa aldehida. Mungkin dia harus melihat catatannya lagi.
+
+## Penyelidikan Berduri dan Keju Biru Elektrik
+
+Merasa buntu oleh AI puitis 'Rasa Sentosa Abadi', Profesor Lintang memutuskan bahwa infiltrasi adalah satu-satunya pilihan. Mengingat penampilannya yang agak eksentrik dan kecenderungannya membawa pot kaktus kecil ke mana-mana, menyamar bukanlah keahliannya. Namun, setelah mempelajari jadwal pengiriman pupuk organik cair ke pabrik, dia merancang sebuah rencana. Rencana yang melibatkan kostum pot terakota raksasa buatan sendiri dan banyak keberuntungan.
+
+Pada hari pengiriman, Lintang, tersembunyi di dalam kostum potnya (yang untungnya cukup besar untuk menyembunyikan postur tubuhnya yang kurus dan tas berisi peralatan botani darurat), berhasil menyelinap masuk bersama palet-palet pupuk beraroma amonia. Interior pabrik 'Rasa Sentosa Abadi' adalah pemandangan yang surealis. Tangki-tangki baja tahan karat raksasa berdengung di bawah cahaya lampu neon yang berkedip-kedip, sementara pipa-pipa berwarna pastel berkelok-kelok di langit-langit seperti ular logam yang sedang tidur siang. Udaranya kental dengan campuran aroma yang membingungkan – sedikit vanila, sedikit daging panggang asap sintetis, dan aroma dasar yang samar namun persisten dari sesuatu yang mengingatkan Lintang pada tanah gurun setelah hujan langka.
+
+Menghindari petugas kebersihan yang sedang asyik memoles katup pengatur tekanan dengan tingkat konsentrasi seorang biarawan Zen, Lintang menyelinap ke bagian 'Ekstraksi Eksotis'. Di sinilah dia menemukan pemandangan yang paling aneh. Di tengah ruangan, di bawah sorotan lampu disko ungu yang berputar pelan, beberapa tangki ekstraksi yang lebih kecil dihubungkan ke pemutar rekaman yang menyiarkan musik gamelan Jawa dengan volume rendah. Teknisi lab berjubah putih tampak mengukur cairan hijau pucat dengan pipet sambil sesekali mengangguk mengikuti irama gamelan.
+
+"Teknik ekstraksi sonik?" gumam Lintang pada dirinya sendiri di dalam pot. "Agak tidak konvensional untuk perisa makanan." Dia berhasil mengambil sampel kecil cairan hijau itu menggunakan penjepit botani panjang yang diselipkan di 'lubang drainase' kostumnya.
+
+Sementara itu, Dr. Ardianto, didorong oleh firasat buruk dan kekuatan penyegar mulut mint Arktiknya, melakukan penyelidikan internalnya sendiri. Dia memeriksa log produksi, menganalisis batch sampel, dan mewawancarai staf laboratorium (yang sebagian besar tampak sangat tenang dan berbicara dalam kalimat-kalimat pendek yang penuh perumpamaan tentang kesabaran dan pertumbuhan lambat). Awalnya, dia mencurigai kontaminasi silang. 'Rasa Sentosa Abadi' memiliki sejarah insiden semacam itu, yang paling terkenal adalah ketika batch besar perisa 'Kelapa Tropis Krimi' secara tidak sengaja tercampur dengan prototipe 'Kejutan Keju Biru Elektrik' yang gagal. Hasilnya adalah minuman soda edisi terbatas yang menyebabkan konsumen melaporkan melihat warna-warna baru dan mengembangkan keinginan kuat untuk mendengarkan musik polka Swedia.
+
+Selama beberapa hari, semua orang di 'Rasa Sentosa Abadi' (kecuali Pak Bronto, yang terlalu sibuk menghitung keuntungan) fokus pada hipotesis keju biru. Teknisi memeriksa pipa, menganalisis filter, dan mengambil sumpah di bawah detektor kebohongan (yang hasilnya tidak meyakinkan karena sebagian besar sudah terlalu tenang untuk menunjukkan respons emosional yang signifikan). Ini adalah pengalihan perhatian yang sempurna. Sementara semua orang menyalahkan hantu keju biru, masalah sebenarnya, yang berakar pada botani eksotis, terus berfermentasi tanpa terdeteksi.
+
+Takdir, atau mungkin algoritma penjadwalan konferensi yang sangat efisien, mempertemukan Dr. Ardianto dan Profesor Lintang di Konferensi Tahunan ke-12 tentang 'Masa Depan Rasa Buatan dan Implikasinya pada Pola Tidur Platipus' (sebuah acara yang terkenal karena kopi gratisnya yang enak dan sesi breakout yang cenderung melenceng jauh dari topik).
+
+Ardianto sedang menyajikan makalah tentang 'Potensi Pemanfaatan Lumut Kerak Islandia sebagai Agen Penstabil Emosi dalam Produk Susu Alternatif' (presentasi yang dipercepat secara signifikan oleh tiga semprotan mint Arktik sebelumnya), ketika dia melihat seorang wanita di barisan belakang dengan panik membuat catatan di buku sketsa botani, sesekali mengendus udara dengan curiga. Setelah sesi, Lintang mendekatinya.
+
+"Dokter Purnomo," kata Lintang, suaranya tegang. "Perisa kaktus Anda. 'Sentuhan Sukulen Senja'. Sumbernya. Apakah itu *Cereus Paradoxus*?"
+Ardianto terkejut. "Bagaimana Anda tahu nama spesifiknya? Itu... informasi rahasia perusahaan." Dia melirik sekeliling, lalu merendahkan suaranya. "Ya. Kami berhasil mengembangbiakkan varietas yang sedikit lebih kooperatif di lab hidroponik kami. Mengapa?"
+Lintang mengeluarkan botol sampel kecil berisi cairan hijau pucat yang dia ambil dari pabrik. "Karena benda ini," katanya, "bukan sekadar perisa. Ini adalah... sesuatu yang lain."
+Ardianto mengendus cairan itu. Aromanya familiar, tetapi ada lapisan bawah yang halus, sesuatu yang hampir tidak kentara, seperti ozon atau listrik statis. "Apa maksud Anda?"
+"Kaktus itu," Lintang menjelaskan, "Saya telah mempelajarinya selama bertahun-tahun. Dia tidak hanya pasif. Dia... berinteraksi dengan lingkungannya. Memancarkan sesuatu. Semacam... frekuensi kedamaian primordial, mungkin? Mekanisme pertahanan atau komunikasi, saya tidak yakin. Anda tidak hanya mengekstrak rasa, Dokter. Anda telah membotolkan keadaan pikiran kaktus."
+
+Saat itu, ponsel Ardianto berdering. Pesan teks dari asistennya. "LAPORAN BARU: WALIKOTA MENCOBA MEMBANGUN TERARIUM RAKSASA DI BALAI KOTA. MEMINTA PASOKAN PASIR SAHARA 5 TON. MENGGUNAKAN PERISA KAKTUS DI KOPI PAGINYA."
+
+Ardianto menatap Lintang, matanya melebar karena ngeri dan pemahaman. Penyegar mulut mint Arktiknya tiba-tiba terasa tidak cukup kuat. Hipotesis keju biru elektrik menguap seketika. Masalahnya jauh lebih aneh, dan jauh lebih berduri.
+
+## Akar Masalah dan Aroma Mint Arktik
+
+Penemuan bahwa 'Sentuhan Sukulen Senja' pada dasarnya adalah emosi kaktus cair mengubah segalanya. Dr. Ardianto dan Profesor Lintang, kini menjadi sekutu yang tidak mungkin, menggabungkan keahlian mereka – kimia perisa dan botani eksotis – untuk memahami skala bencana yang mereka hadapi. Mereka menghabiskan malam itu di laboratorium universitas Lintang yang penuh sesak, dikelilingi oleh kaktus-kaktus yang tampak mengamati mereka dengan ketabahan sunyi.
+
+"Jadi," kata Ardianto, menggosok pelipisnya sambil menahan keinginan untuk mengatur ulang pensil-pensil di meja Lintang menjadi pola spiral, "Kita telah secara massal mendistribusikan produk yang membuat orang bertindak seperti... yah, seperti kaktus yang sangat introspektif?"
+"Tepatnya," konfirmasi Lintang, membolak-balik buku catatan tua milik kakek buyutnya yang halamannya rapuh dan ditulis dengan tangan yang bergetar. "Dan efeknya tampaknya kumulatif. Semakin banyak dikonsumsi, semakin dalam 'ketenangan' itu meresap."
+
+Saat itulah Lintang menemukan sebuah entri yang terlupakan di bagian belakang buku catatan. Sebuah sketsa kasar logo 'Rasa Sentosa Abadi' versi awal, di samping catatan tentang pertemuan dengan pendiri perusahaan, seorang pria bernama Alistair Finch, yang digambarkan oleh kakek buyut Lintang sebagai "seorang alkemis gagal dengan obsesi pada ketenangan universal dan kecenderungan memakai topi bowler di dalam ruangan."
+
+Catatan itu mengungkapkan bahwa Finch *tahu* tentang properti aneh *Cereus Paradoxus*. Dia tidak tertarik pada rasanya; dia mencari 'Esensi Kedamaian Primordial' itu sendiri. Dia percaya, dengan keyakinan fanatik seorang pria yang mungkin telah mencicipi terlalu banyak ramuannya sendiri, bahwa jika dia bisa membotolkan dan mendistribusikan ketenangan ini, dia bisa mengakhiri semua konflik dunia, atau setidaknya membuat orang berhenti membunyikan klakson mobil dalam kemacetan lalu lintas. Proyek 'Sentuhan Sukulen Senja' adalah warisan dari obsesi Finch, yang dilanjutkan oleh Pak Bronto tanpa benar-benar memahami dasar filosofis (atau botani) di baliknya. Bronto hanya melihat potensi keuntungan dalam 'rasa baru yang menenangkan'.
+
+"Jadi, ini disengaja?" seru Ardianto, ngeri. "Bos saya menjual kedamaian paksa dalam botol?"
+"Tampaknya begitu," kata Lintang muram. "Dan sekarang, efeknya mulai lepas kendali."
+
+Mereka harus menghentikan produksi dan menarik produk dari pasar. Ardianto segera menelepon Pak Bronto. Percakapan itu berlangsung singkat dan bisa ditebak.
+"Hentikan produksi? Tarik produk?" Suara Bronto terdengar seperti gardu listrik yang meledak. "Apakah kamu sudah gila, Ardianto? Kita baru saja menandatangani kontrak ekspor eksklusif dengan Konsorsium Teh Herbal Antarplanetoidoid Gnarf सेवन (Seven)! Mereka memesan cukup 'Sentuhan Sukulen Senja' untuk menenangkan seluruh populasi bulan ketiga mereka selama satu siklus standar!"
+"Tapi, Pak, ini berbahaya! Orang-orang..."
+"Orang-orang menjadi tenang! Apa yang salah dengan itu? Dunia ini butuh lebih banyak ketenangan! Sekarang, kembali bekerja dan mungkin ciptakan perisa 'Kebahagiaan Produktif Produktif', kita butuh sesuatu untuk kuartal berikutnya." Bronto menutup telepon.
+
+Tidak ada pilihan lain. Mereka harus pergi ke pabrik dan menghentikan semuanya sendiri. Rencananya sederhana namun berisiko: menyelinap masuk (Lintang masih menyimpan kostum potnya), mencapai ruang kontrol utama, dan mematikan sistem ekstraksi. Tentu saja, tidak ada yang berjalan sesuai rencana di dunia yang melibatkan kaktus psikoaktif dan mantan hipnoterapis panggung.
+
+Konfrontasi terjadi di jantung pabrik, di ruang 'Ekstraksi Eksotis' yang diterangi lampu disko ungu. Pak Bronto, yang telah diperingatkan oleh sistem keamanan (atau mungkin oleh AI Seruni yang ternyata lebih loyal pada keuntungan daripada puisi Rumi), menunggu mereka bersama dua penjaga keamanan yang tampak sangat tenang dan memegang alat pel otomatis seolah-olah itu adalah senjata Zen.
+
+"Ah, Dr. Purnomo. Dan... Nona Pot Bunga?" sapa Bronto dengan senyum licin. "Saya menghargai semangat Anda, tapi produksi harus terus berjalan. Ketenangan universal tidak akan menyebar dengan sendirinya, bukan?"
+"Ini bukan ketenangan, Bronto!" teriak Ardianto, sambil secara refleks mencengkeram botol semprotan mint-nya. "Ini adalah... penindasan emosional botani!"
+"Detail semantik," balas Bronto. "Sekarang, jika Anda permisi..."
+
+Saat itulah pertarungan absurd pecah. Para penjaga keamanan maju dengan gerakan lambat dan penuh kesadaran, mengayunkan alat pel mereka. Lintang, dengan kelincahan tak terduga untuk seseorang yang baru saja keluar dari kostum pot, menghindari serangan dan mencoba memutuskan kabel daya ke pemutar rekaman gamelan. Ardianto, didorong oleh kepanikan dan mint Arktik, melakukan satu-satunya hal yang bisa dia pikirkan: dia menyemprotkan penyegar mulutnya ke arah para penjaga.
+
+Anehnya, itu berhasil. Semprotan mint super kuat itu tampaknya memotong kabut ketenangan yang disebabkan oleh atmosfer pabrik yang jenuh uap kaktus. Para penjaga tersentak, mengerjap seolah baru bangun dari tidur panjang, dan menatap alat pel di tangan mereka dengan kebingungan.
+
+"Mengapa saya memegang ini?" tanya salah satu penjaga, melihat alat pelnya.
+"Saya... saya tidak tahu," jawab yang lain. "Tiba-tiba saya ingin membersihkan tumpahan imajiner di sudut sana."
+
+Namun, keributan itu berdampak pada penghuni paling penting di ruangan itu: kaktus induk *Cereus Paradoxus* yang disimpan dalam wadah kaca besar di tengah ruangan, sumber dari semua perisa. Merasakan stres dan kekacauan (dan mungkin sedikit aroma mint), kaktus itu mulai 'bernyanyi'. Bukan suara yang terdengar, tetapi gelombang energi yang terasa, getaran ketenangan primordial yang begitu kuat hingga udara terasa menebal.
+
+Semua orang di ruangan itu, kecuali Ardianto yang terlindungi oleh residu mint di udara sekitarnya dan Lintang yang tampaknya memiliki kekebalan alami karena paparan jangka panjang pada kaktus-kaktusnya, menjadi sangat, sangat tenang. Pak Bronto berhenti berteriak dan mulai merapikan kumisnya dengan gerakan lambat dan meditatif. Para penjaga keamanan duduk bersila di lantai, mata mereka terpejam. Staf laboratorium di dekatnya berhenti mengukur cairan hijau dan mulai mengeluarkan benang wol dari saku jubah mereka, memulai proyek merajut dadakan menggunakan kabel data berwarna-warni sebagai benang.
+
+"Oh tidak," bisik Lintang. "Dia panik. Dia membanjiri ruangan dengan gelombang ketenangan."
+Ardianto melihat sekeliling pada pemandangan surealis itu – pabrik perisa berteknologi tinggi yang berubah menjadi sesi meditasi massal yang tidak disengaja. "Bagaimana kita menghentikannya?"
+
+## Simulasi Gerhana dan Epilog Berkerikil
+
+Situasinya genting. Kaktus induk *Cereus Paradoxus* terus memancarkan gelombang ketenangan yang melumpuhkan, mengubah pabrik 'Rasa Sentosa Abadi' menjadi zona Zen paksa. Pak Bronto kini sedang mencoba menyeimbangkan jam sakunya di ujung hidungnya, sementara para teknisi dengan damai merajut selimut data raksasa. Hanya Ardianto, berkat perisai mint Arktiknya yang menipis, dan Lintang, dengan afinitas botaninya yang aneh, yang masih berfungsi relatif normal.
+
+"Kita harus menenangkannya!" seru Lintang, matanya tertuju pada kaktus yang berdenyut lembut di dalam wadahnya. "Ingat catatan kakek buyutku? Kondisi spesifik!"
+Ardianto berpikir keras, kabut ketenangan mulai merayap di tepi kesadarannya. "Gerhana... gerhana bulan parsial... di ketinggian tertentu?"
+"Tepat! 2.147 meter!" kata Lintang. "Kita harus mensimulasikan kondisi itu, di sini, sekarang!"
+
+Ini adalah ide yang sangat absurd, tetapi dalam situasi yang sudah sangat absurd, itu terdengar sangat logis. Mereka bergegas ke departemen 'Pengujian Kondisi Ekstrem' (tempat 'Rasa Sentosa Abadi' biasanya menguji stabilitas perisa dalam kondisi mulai dari badai pasir Mars hingga pesta teh bawah air). Di sana, mereka menemukan peralatan yang mereka butuhkan, atau setidaknya pengganti yang cukup aneh.
+
+Untuk mensimulasikan gerhana bulan parsial, mereka menggunakan proyektor film 16mm tua yang ditemukan di gudang, memproyeksikan rekaman dokumenter hitam-putih tentang migrasi lemming ke dinding di belakang kaktus. Dengan sedikit improvisasi menggunakan filter lampu panggung berwarna jingga dan sepotong karton yang dipotong kasar, mereka berhasil menciptakan efek cahaya redup yang mirip gerhana.
+
+Untuk ketinggian, mereka menemukan 'Simulator Ketinggian Biskuit Atmosferik' – sebuah platform hidrolik besar yang dirancang untuk menguji bagaimana rasa renyah biskuit berubah di berbagai tekanan udara. Dengan sedikit pengaturan ulang kabel dan mengabaikan beberapa lampu peringatan yang berkedip (termasuk satu yang berlabel 'Risiko Keruntuhan Biskuit Spontan'), mereka berhasil menaikkan platform tempat wadah kaktus berada ke ketinggian virtual 2.147 meter (menurut pembacaan digital yang mungkin akurat, atau mungkin hanya menampilkan resep kue jahe dalam kode biner).
+
+Dan untuk sentuhan akhir, Lintang menyalakan pemutar rekaman portabel kecil, memainkan suara angin gurun lembut yang direkamnya bertahun-tahun lalu selama ekspedisi lapangan.
+
+Perlahan, keajaiban absurd terjadi. Di bawah cahaya 'gerhana' lemming yang redup, di 'ketinggian' biskuit yang tepat, diiringi suara angin gurun dari speaker kecil, kaktus induk *Cereus Paradoxus* mulai tenang. Denyut cahayanya melambat. Gelombang ketenangan primordial yang kuat mulai surut, digantikan oleh dengungan damai yang lebih lembut, seperti dengkuran kucing kosmik yang puas.
+
+Efeknya pada orang-orang di pabrik segera terlihat. Pak Bronto menjatuhkan jam sakunya dengan kaget. Para penjaga keamanan berdiri, meregangkan badan seolah baru bangun tidur. Para teknisi menatap selimut kabel data setengah jadi mereka dengan ekspresi bingung. Kabut telah terangkat.
+
+Setelah kekacauan mereda, konsekuensi tak terhindarkan datang. Dewan direksi 'Rasa Sentosa Abadi' (setelah pulih dari periode singkat di mana mereka semua mencoba berkomunikasi hanya melalui tarian interpretatif) mengadakan pertemuan darurat. Pak Bronto, karena kelalaiannya yang hampir menyebabkan 'apokalips ketenangan', diturunkan pangkat menjadi Kepala Bagian Pengaduk Sampel Rasa – pekerjaan yang melibatkan pengadukan manual ribuan sampel perisa setiap hari, sebuah tugas monoton yang merupakan siksaan pribadi baginya.
+
+Dr. Ardianto Purnomo, setelah mengalami pencerahan (dan mungkin sedikit trauma) oleh seluruh cobaan itu, mengundurkan diri dari industri perisa. Dia menemukan panggilan barunya dalam menciptakan *soundscape* relaksasi menggunakan rekaman suara alam yang otentik, bersumpah untuk tidak pernah lagi mencoba membotolkan emosi, terutama yang berasal dari tanaman sukulen. Penyegar mulut mint Arktiknya kini hanya digunakan sesuai tujuan aslinya.
+
+Profesor Lintang Wibisono kembali ke apartemennya dan kaktus-kaktusnya, kini dengan reputasi sebagai 'Penenang Kaktus Psikoaktif'. Dia menerima dana penelitian yang cukup besar dari 'Asosiasi Korban Ketenangan Berlebih' (sebuah kelompok swadaya yang baru dibentuk oleh orang-orang yang masih memiliki keinginan kuat untuk mengumpulkan kerikil atau berbicara dengan tanaman hias mereka). Dia menggunakan dana itu untuk membangun rumah kaca berteknologi tinggi yang dapat mensimulasikan gerhana bulan sesuai permintaan.
+
+Produk 'Sentuhan Sukulen Senja' ditarik dari peredaran, meskipun beberapa botol selundupan masih beredar di pasar gelap antarplanetoidoid, dihargai mahal oleh kolektor sensasi aneh. Sebagian besar orang yang terpengaruh perlahan kembali normal, meskipun banyak yang melaporkan apresiasi baru terhadap kesunyian, pola heksagonal, dan kualitas meditatif dari menyiram tanaman.
+
+Namun, di sudut terlupakan sebuah laboratorium pengujian hewan di pinggiran kota, seekor tikus putih kecil bernama Algernon (nama yang diberikan oleh teknisi lab yang baru saja membaca buku klasik) menemukan setetes cairan hijau pucat yang tumpah dari botol sampel 'Sentuhan Sukulen Senja' yang dibuang secara tidak benar. Setelah menjilatnya, Algernon duduk diam di sudut kandangnya selama beberapa jam. Keesokan paginya, para teknisi menemukan serangkaian goresan rumit di dinding kandang, yang jika diterjemahkan dari bahasa goresan tikus filosofis, berbunyi: "Roda berputar, keju datang dan pergi, tetapi kekosongan... kekosongan tetap ada. Juga, lebih banyak biji bunga matahari, tolong." Dunia mungkin telah menghindari bencana ketenangan massal, tetapi gema sunyi sukulen senja masih tertinggal di tempat-tempat yang paling tidak terduga.
+
+---
+**Illustration:** "A hyper-realistic, slightly absurd scene inside a brightly lit but chaotic food flavoring factory. In the center, a giant, glowing green cactus (*Cereus Paradoxus*) sits on a hydraulic platform labeled 'Biscuit Altitude Simulator'. Strange, dim, orange light simulating an eclipse (cast by an old film projector showing lemmings) illuminates the cactus. Around the platform, several lab technicians in white coats are peacefully knitting with colorful computer cables. A portly man with a large mustache (Pak Bronto) stares blankly at a pocket watch balanced on his nose. A thin man in a lab coat (Dr. Ardianto) frantically sprays arctic mint breath spray towards the ceiling. A woman (Prof. Lintang) wearing large glasses stands beside him, adjusting a portable tape recorder playing desert sounds. The style should be detailed, colourful, slightly fish-eye lens perspective, reminiscent of weird science fiction comedy."

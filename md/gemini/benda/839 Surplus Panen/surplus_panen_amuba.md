@@ -1,0 +1,110 @@
+# Balada Lendir Ungu di Lumbung Padi
+
+## Di Mana Kubis Bertumbuh Lebih Cepat dari Gosip
+
+Desa Suka Makmur Sentosa Jaya Abadi, sebuah nama yang mungkin terdengar seperti hasil rapat panitia yang kelewat bersemangat dan kehabisan ide orisinal menjelang jam makan siang, adalah tempat di mana hal-hal cenderung terjadi dengan kecepatan yang membingungkan atau kelambatan yang menyiksa, jarang sekali di antaranya. Tahun ini, fenomena yang melanda adalah kecepatan. Khususnya, kecepatan pertumbuhan kubis ungu milik Parto Gembul.
+
+Parto bukanlah orang yang mudah terkesan. Ia telah melihat banyak hal aneh dalam hidupnya sebagai petani di desa yang, terlepas dari namanya, seringkali kurang makmur, jarang sentosa, dan jelas tidak abadi. Ia pernah melihat ayam mencoba bernegosiasi harga telur dengan tengkulak, seekor kerbau yang mengembangkan ketertarikan mendalam pada opera sabun radio, dan Pak Lurah Wibowo Sono mencoba menjelaskan konsep blockchain menggunakan wayang kulit. Tapi kubis ungunya tahun ini? Itu adalah level keanehan yang benar-benar baru.
+
+Kubis-kubis itu tidak hanya besar. Mereka kolosal. Mereka adalah jawaban pertanian terhadap pertanyaan yang tidak pernah diajukan siapa pun: "Bagaimana jika sebuah keluarga gajah memutuskan untuk menyamar menjadi sayuran?" Setiap kepala kubis memiliki diameter yang bisa menyaingi meja makan keluarga besar, dengan warna ungu yang begitu pekat hingga tampak menyerap cahaya sekitar, menciptakan aura misterius di ladangnya yang luas. Panennya melimpah ruah, jauh melampaui perkiraan paling optimis sekalipun. Gudang Parto penuh sesak, halaman rumahnya menyerupai medan perang ungu, dan beberapa kubis bahkan terpaksa 'menginap' sementara di ruang tamu, membuat istrinya mengancam akan pindah ke rumah ibunya di desa sebelah yang terkenal hanya menanam singkong (sebuah ancaman yang dianggap Parto cukup serius).
+
+"Ini berkah, Parto! Berkah!" seru Pak Lurah Wibowo Sono saat berkunjung, matanya berbinar bukan karena bangga pada warganya, melainkan karena potensi pendapatan asli desa dan kemungkinan liputan media. "Kita bisa adakan 'Festival Kubis Ungu Gempita'! Kita undang wartawan! Kita buat patung kubis raksasa dari… yah, dari kubis raksasa!"
+
+Parto hanya bisa mengangguk lesu, terlalu lelah karena begadang menjaga kubisnya dari kemungkinan pencurian oleh makhluk malam yang mungkin tertarik pada sayuran berukuran gigantik. Ada satu hal lagi yang mengganggunya, sesuatu yang belum ia ceritakan pada siapa pun. Di sela-sela daun kubis yang rapat dan lembab itu, ia mulai melihat sesuatu yang aneh. Semacam… lapisan tipis berlendir. Awalnya ia mengira itu embun pagi yang malas menguap, tapi lendir ini tampak lebih kental, lebih *berkilau*, dan yang paling aneh, warnanya juga keunguan.
+
+Di sudut gudangnya yang paling gelap, di antara tumpukan karung pupuk kandang fermentasi dan alat penyiram yang bocor, tergeletak sebuah botol semprot logam berdebu. Itu adalah pemberian dari sepupunya, seorang teknisi laboratorium paruh waktu di sebuah institut penelitian yang reputasinya agak meragukan (mereka pernah mencoba menciptakan varietas padi yang bisa menyanyikan lagu kebangsaan saat matang, dengan hasil yang, bisa ditebak, mengecewakan). Label botol itu hanya bertuliskan "Peningkat Pertumbuhan Super & Pengendali Hama Universal EKSPERIMENTAL - Gunakan dengan Hati-hati (atau tidak sama sekali)". Parto belum pernah berani menggunakannya, sebagian besar karena instruksi yang ambigu dan gambar tengkorak kecil yang tersenyum di bagian bawah label. Ia menyimpannya, seperti orang menyimpan banyak barang tidak berguna lainnya, dengan pikiran "siapa tahu suatu hari nanti berguna".
+
+## Kedatangan Sang Ahli Mikrobiologi Eksentrik
+
+Kabar tentang lendir ungu misterius itu, seperti kebanyakan hal di Desa Suka Makmur Sentosa Jaya Abadi, menyebar lebih cepat dari logika. Awalnya hanya bisik-bisik antar petani, kemudian menjadi topik hangat di warung kopi Pak Bejo (yang terkenal dengan kopi pahit dan gosip manisnya), hingga akhirnya sampai ke telinga Pak Lurah. Pak Lurah, yang sedang sibuk merancang logo untuk Festival Kubis Ungu Gempita (sebuah proses yang melibatkan perdebatan sengit tentang apakah kubis harus tersenyum atau terlihat agung), awalnya menganggapnya sebagai "variasi alami dari getah sayur". Namun, ketika laporan menyebutkan lendir itu tampak 'bergerak sendiri' saat tidak ada yang melihat, alarm birokrasinya berbunyi. Ini membutuhkan ahli.
+
+Maka, didatangkanlah Dr. Seruni Puspitarini. Dr. Seruni adalah seorang ahli biologi mikroskopis dari universitas terdekat, seorang wanita paruh baya dengan antusiasme yang meluap-luap terhadap segala sesuatu yang berukuran kecil dan hidup. Ia tiba dengan sebuah van laboratorium berwarna kuning cerah yang dipenuhi mikroskop, tabung reaksi, dan bau samar formaldehida. Kacamata berlensa tebalnya bertengger di hidung, membuatnya tampak seperti seekor burung hantu yang sangat cerdas dan sedikit bingung.
+
+"Luar biasa! Fenomenal!" serunya saat pertama kali melihat lapisan lendir di kubis Parto, sama sekali mengabaikan ukuran kubis yang absurd. Ia mengeluarkan sebuah alat yang tampak seperti sendok es krim perak berukuran mini dan dengan hati-hati mengambil sampel. "Teksturnya menarik! Viskositasnya konsisten! Dan pigmentasi ungu ini… sangat tidak biasa untuk koloni protista di lingkungan terestrial seperti ini!"
+
+Parto, yang berdiri di sampingnya sambil memegangi cangkul (lebih untuk menenangkan diri daripada tujuan praktis), hanya bisa menelan ludah. "Pro...tista? Itu… itu semacam hama baru, Dok?"
+
+Dr. Seruni tertawa kecil, suara tawanya seperti kerikil yang diguncang dalam toples kaca. "Hama? Oh, bukan, Pak Parto. Ini jauh lebih menarik dari sekadar hama! Ini adalah kehidupan! Bentuk kehidupan yang mungkin belum pernah tercatat sebelumnya!"
+
+Beberapa jam kemudian, setelah mengurung diri di van laboratoriumnya dengan sampel lendir, Dr. Seruni muncul dengan wajah berseri-seri. "Saya berhasil! Saya berhasil mengidentifikasinya! Ini adalah spesies amuba yang sama sekali baru! Saya usulkan nama ilmiahnya *Amoeba purpura magnificens*! Amuba Ungu yang Megah!"
+
+Pak Lurah, yang baru saja selesai rapat koordinasi sub-komite seksi acara Festival Kubis, mendekat dengan penuh minat. "Amuba? Seperti yang di buku pelajaran biologi itu? Yang bentuknya berubah-ubah?"
+
+"Tepat sekali, Pak Lurah!" kata Dr. Seruni, matanya berkilat di balik lensa tebalnya. "Tapi yang ini istimewa! Ukurannya jauh lebih besar dari amuba biasa, mereka tampaknya memiliki semacam kesadaran kolektif primitif, dan yang paling menakjubkan, mereka menyerap pigmen antosianin dari kubis ungu ini, itulah mengapa mereka berwarna ungu!"
+
+Parto Gembul merasa pusing. Kesadaran kolektif? Pigmen antosianin? Yang ia tahu hanyalah ladangnya sekarang dipenuhi makhluk lendir ungu yang diberi nama keren oleh seorang ilmuwan eksentrik. "Jadi… apakah mereka berbahaya, Dok?" tanyanya pelan.
+
+"Berbahaya?" Dr. Seruni tampak terkejut. "Sulit dikatakan tanpa penelitian lebih lanjut. Sejauh ini mereka tampak damai. Mereka hanya… ada. Dan berkembang biak dengan sangat cepat berkat nutrisi melimpah dari surplus panen kubis Anda. Sungguh simbiosis yang menarik! Atau mungkin parasitisme tingkat rendah? Perlu observasi jangka panjang."
+
+Pak Lurah Wibowo Sono tiba-tiba mendapat ilham. Matanya berbinar lagi, kali ini bukan karena potensi PAD, tapi potensi branding yang lebih unik. "Amuba Ungu yang Megah! Itu bisa jadi maskot baru desa kita! Kita buat boneka amuba ungu! Kita buat gantungan kunci! Wisata Edukasi Mikroorganisme! Bayangkan saja!"
+
+Parto hanya bisa memijat pelipisnya. Situasi ini berkembang dari sekadar panen berlebih menjadi potensi invasi makhluk lendir yang akan dijadikan maskot desa. Ia mulai curiga bahwa 'Suka Makmur Sentosa Jaya Abadi' adalah nama yang dipilih dengan tingkat ironi yang sangat tinggi. Sementara itu, narator cerita ini (yang kebetulan memiliki akses terbatas pada pikiran Parto dan lebih tertarik pada pola awan di langit) mencatat bahwa hari itu cuacanya cukup cerah dengan sedikit angin semilir dari arah timur laut, kondisi yang ideal untuk menerbangkan layang-layang berbentuk kubis.
+
+## Ketika Lendir Mulai Berdendang dan Menggembala
+
+Hari-hari berikutnya di Desa Suka Makmur Sentosa Jaya Abadi berjalan dalam kabut kebingungan ungu. *Amoeba purpura magnificens*, atau "Si Ungu Menggemaskan" sebagaimana Pak Lurah mulai menyebutnya dalam draf proposal branding desa, berkembang biak dengan kecepatan yang membuat kelinci paling produktif pun tampak malas. Lendir ungu itu kini tidak hanya melapisi kubis-kubis raksasa di ladang dan gudang Parto, tapi juga mulai merayap ke tempat-tempat lain. Mereka terlihat menempel di pagar bambu, membentuk pola-pola aneh di dinding sumur tua, dan bahkan pernah ditemukan satu koloni kecil mencoba 'memanjat' tiang bendera di depan kantor kelurahan.
+
+Dr. Seruni Puspitarini semakin tenggelam dalam penelitiannya. Ia mendirikan laboratorium darurat di balai desa yang tidak terpakai, mengisinya dengan cawan petri, mikroskop elektron portabel (yang ia klaim dipinjam dari 'seorang teman di lembaga antariksa'), dan toples-toples berisi sampel amuba yang diberi label kode rumit seperti APM-007 (yang menunjukkan kecenderungan untuk bergerak dalam formasi spiral) dan APM-042 (yang tampaknya bereaksi terhadap musik dangdut koplo).
+
+"Luar biasa!" seru Dr. Seruni pada suatu pagi, memanggil Parto dan Pak Lurah ke laboratorium daruratnya. "Mereka menunjukkan perilaku yang semakin kompleks! Lihat ini!" Ia menunjuk ke sebuah cawan petri besar di bawah mikroskop. Di layar monitor yang terhubung, terlihat gumpalan-gumpalan amuba ungu bergerak secara terkoordinasi, mendorong beberapa kutu daun kecil ke sudut cawan petri. "Mereka… mereka seperti sedang menggembala!"
+
+Parto menatap layar dengan ngeri. "Menggembala kutu daun? Untuk apa?"
+
+"Itu yang sedang saya coba cari tahu!" jawab Dr. Seruni antusias. "Mungkin sumber makanan tambahan? Atau bagian dari ritual sosial mereka yang belum kita pahami? Dan bukan hanya itu!" Ia kemudian memutar sebuah rekaman audio. Terdengar suara dengungan rendah yang berdenyut, seperti paduan suara biksu Gregorian yang sedang masuk angin dan terjebak di dalam kaleng biskuit. "Mereka mulai 'bernyanyi'! Atau setidaknya menghasilkan vibrasi sonik teratur pada frekuensi rendah. Mungkin cara mereka berkomunikasi antar koloni?"
+
+Pak Lurah, alih-alih khawatir, malah semakin bersemangat. "Bernyanyi? Menggembala? Ini semakin bagus untuk materi promosi! 'Saksikan Keajaiban Amuba Penggembala yang Bernyanyi Merdu di Desa Kami!' Kita bisa jual rekaman suaranya!"
+
+Sementara Pak Lurah sibuk merancang paket wisata 'Safari Lendir Ungu', Parto Gembul semakin putus asa. Kubis ungunya yang berharga kini tampak sedikit layu, warnanya sedikit memudar di beberapa bagian, seolah energinya disedot oleh para 'penyewa' berlendir itu. Ia mencoba menyiram amuba dengan air sabun, menaburinya dengan bubuk cabai, bahkan mencoba menakut-nakuti mereka dengan topeng hantu peninggalan karnaval tahun lalu. Semua usahanya sia-sia. Amuba itu hanya berdenyut sedikit lebih cepat, seolah geli.
+
+Kepanikan mulai menyebar di kalangan warga desa. Ibu-ibu mengeluh jemuran mereka tiba-tiba dilapisi lendir ungu tipis. Anak-anak pulang membawa cerita tentang 'monster lendir' yang mereka lihat di dekat sungai. Rapat koordinasi mingguan di balai desa menjadi tegang, bukan hanya karena perdebatan tentang siapa yang bertanggung jawab membawa konsumsi (isu klasik yang tak pernah lekang oleh waktu), tapi juga karena beberapa koloni amuba mulai merayap masuk melalui celah jendela, membentuk pola abstrak di langit-langit ruangan.
+
+Narator cerita ini, yang seharusnya fokus pada perkembangan plot yang genting, malah terganggu oleh fakta bahwa Pak Lurah selalu membawa bekal makan siang yang sama setiap hari: nasi putih dengan telur mata sapi setengah matang dan kecap manis merek 'Cap Jempol Kaki'. Sebuah detail yang tampaknya tidak relevan, namun entah bagaimana terasa penting untuk dicatat dalam pusaran peristiwa aneh ini. Fokus dialihkan dari potensi ancaman eksistensial mikroorganisme ke kebiasaan makan seorang birokrat desa. Mungkin ada hubungannya? Mungkin tidak. Siapa yang tahu?
+
+## Rapat Koordinasi Lendir dan Klimaks di Alun-alun
+
+Situasi mencapai titik didih (atau mungkin lebih tepatnya, titik gel) saat rapat koordinasi persiapan akhir Festival Kubis Ungu Gempita diadakan. Pak Lurah Wibowo Sono, dengan optimisme birokratis yang tak tergoyahkan, bersikeras bahwa festival harus tetap berjalan. "Ini kesempatan kita untuk menunjukkan pada dunia ketahanan dan inovasi desa kita dalam menghadapi… ee… tantangan mikrobiologis unik!" katanya di depan para kepala dusun, perwakilan karang taruna, dan Dr. Seruni (yang hadir membawa toples berisi amuba 'penjinak' sebagai contoh).
+
+Namun, alam semesta (atau lebih tepatnya, *Amoeba purpura magnificens*) punya rencana lain. Tepat ketika Pak Lurah sedang menjelaskan skema denah stan pameran menggunakan proyektor OHP model lama yang berisik, lendir ungu mulai merembes masuk ke balai desa dalam jumlah yang belum pernah terjadi sebelumnya. Mereka tidak lagi hanya merayap di dinding atau langit-langit. Mereka mengalir dari ventilasi udara, menyelinap dari bawah pintu, berkumpul di tengah ruangan.
+
+"Astaga! Mereka membentuk formasi!" pekik Dr. Seruni, kali ini dengan nada sedikit khawatir bercampur takjub.
+
+Benar saja. Di tengah lantai balai desa, ribuan, mungkin jutaan, amuba ungu berkumpul, berdenyut serempak, dan perlahan membentuk struktur tiga dimensi yang samar-samar menyerupai… miniatur balai desa itu sendiri. Lengkap dengan replika tiang bendera dari lendir yang lebih padat. Dengungan rendah mereka kini memenuhi ruangan, menciptakan getaran aneh yang membuat gigi terasa ngilu.
+
+Rapat berubah menjadi kekacauan. Kepala Dusun III mencoba mengusir amuba dengan sapu lidi, yang langsung diselimuti lendir dan menjadi pajangan abstrak berwarna ungu. Bendahara Karang Taruna pingsan setelah setetes lendir jatuh tepat di atas catatan keuangannya yang rapi. Pak Lurah, untuk pertama kalinya, tampak kehilangan ketenangannya, meskipun ia berusaha menutupinya dengan berteriak ke mikrofon: "Harap tenang! Ini mungkin bagian dari… ee… atraksi kejutan! Mari kita apresiasi kreativitas alam!"
+
+Parto Gembul, yang hadir sebagai 'konsultan ahli kubis' (gelar yang ia terima dengan enggan), melihat miniatur balai desa dari lendir itu dengan perasaan mual. Ini sudah keterlaluan. Kubisnya terancam, desanya diinvasi lendir bernyanyi, dan kini makhluk-makhluk itu mulai bermain arsitektur. Sesuatu harus dilakukan.
+
+Malam itu, situasi semakin memburuk. Koloni-koloni amuba dari seluruh penjuru desa bergerak menuju alun-alun utama, tempat tumpukan kubis ungu terbesar milik Parto dipajang sebagai calon 'Raja Kubis' festival. Di bawah sinar bulan purnama yang kebetulan sedang bersinar penuh (seolah alam semesta sengaja menciptakan pencahayaan dramatis), amuba-amuba itu menyatu. Mereka membentuk satu gumpalan raksasa berwarna ungu tua yang berkilauan, berdenyut dengan energi yang tampak mengganggu medan magnet lokal (beberapa kompas milik anggota Pramuka dilaporkan berputar tak menentu). Gumpalan itu tingginya hampir mencapai puncak tugu pahlawan desa (seorang pejuang kemerdekaan yang terkenal karena berhasil merebut kembali sekantong beras dari tangan penjajah). Dengungan kolektif mereka kini begitu kuat hingga jendela-jendela rumah di sekitar alun-alun bergetar.
+
+Warga desa berkumpul di pinggir alun-alun, campuran antara takut, penasaran, dan sedikit kesal karena acara nonton bareng sinetron favorit mereka terganggu. Pak Lurah, dengan megafon di tangan, mencoba bernegosiasi. "Wahai… ee… Entitas Lendir Ungu yang Terhormat! Atas nama Pemerintah Desa Suka Makmur Sentosa Jaya Abadi, kami mohon kerjasamanya! Mungkin kita bisa diskusikan ini baik-baik? Kami punya formulir keluhan resmi jika diperlukan!"
+
+Dr. Seruni, di sisi lain, melihat ini sebagai kesempatan emas. Ia mendekati gumpalan amuba raksasa itu dengan hati-hati, memegang sebuah penjepit salad stainless steel berukuran besar (alat terdekat yang bisa ia temukan di dapur kantor kelurahan). "Hanya satu sampel kecil saja… untuk ilmu pengetahuan!" gumamnya.
+
+Parto Gembul melihat semua itu dari kejauhan. Kubis-kubisnya, hasil kerja kerasnya, kebanggaannya, kini menjadi singgasana bagi gumpalan lendir raksasa yang bernyanyi sumbang. Tiba-tiba, ia teringat sesuatu. Sesuatu yang teronggok berdebu di sudut gudangnya. Botol semprot logam itu. "Peningkat Pertumbuhan Super & Pengendali Hama Universal EKSPERIMENTAL". Mungkin ini saatnya mencoba sesuatu yang universal dan eksperimental. Dengan tekad bulat (atau mungkin lebih tepatnya, kepanikan akut), ia berlari pulang.
+
+Kembali ke alun-alun beberapa menit kemudian, napasnya tersengal, Parto membawa botol semprot logam itu. Ia memompanya beberapa kali, merasakan tekanan aneh di dalamnya. Label dengan tengkorak tersenyum itu seolah mengejeknya. "Maafkan aku, kubisku," bisiknya, lalu mengarahkan nosel semprotan ke jantung gumpalan amuba ungu raksasa itu. Ia menarik pelatuknya.
+
+Cairan keperakan menyembur keluar, mengenai massa amuba yang berdenyut.
+
+## Sebuah Akhir yang Berkilauan dan Sedikit Lengket
+
+Apa yang terjadi selanjutnya tidak sesuai dengan ekspektasi siapa pun, termasuk Parto yang setengah berharap amuba itu akan meleleh seperti es krim di bawah terik matahari atau setidaknya bersin dengan keras. Sebaliknya, saat cairan eksperimental itu mengenai *Amoeba purpura magnificens* raksasa, terjadi keheningan sesaat. Dengungan berhenti. Denyutan melambat. Kemudian, gumpalan ungu itu mulai bersinar. Bukan sekadar berkilauan, tapi memancarkan cahaya ungu keperakan yang begitu terang hingga menyilaukan.
+
+Seluruh alun-alun bermandikan cahaya aneh itu. Warga desa ternganga. Pak Lurah menjatuhkan megafonnya. Dr. Seruni membeku dengan penjepit salad teracung. Cahaya itu semakin intens, lalu, dengan suara 'poof' lembut yang agak antiklimaks, gumpalan amuba raksasa itu meledak.
+
+Tapi bukan ledakan destruktif. Itu lebih seperti pecahnya balon berisi glitter. Jutaan, mungkin miliaran, spora ungu kecil berkilauan beterbangan ke langit malam, terbawa angin, menyebar ke segala arah seperti hujan meteor mikroorganisme. Mereka melayang naik, semakin tinggi, hingga akhirnya menghilang dari pandangan, meninggalkan alun-alun yang sunyi senyap dan sedikit berbau ozon campur aroma lavender samar.
+
+Apakah itu akhir dari amuba ungu? Apakah Parto telah menyelamatkan desa? Atau ia baru saja menyebarkan spesies invasif baru ke seluruh penjuru negeri (atau bahkan dunia)? Apakah semprotan eksperimental itu pembasmi hama atau pupuk super untuk protista? Tidak ada yang tahu pasti. Ambiguinitas menggantung di udara lebih tebal dari sisa-sisa lendir tipis yang kini melapisi patung pahlawan desa.
+
+Desa Suka Makmur Sentosa Jaya Abadi perlahan kembali ke ritme normalnya, meskipun 'normal' kini menjadi konsep yang relatif. Festival Kubis Ungu Gempita dibatalkan, diganti dengan 'Syukuran Desa Atas Terhindarnya dari Insiden Lendir Musiman', sebuah acara yang lebih sederhana dengan fokus utama pada pembersihan massal sisa-sisa keunguan.
+
+Pak Lurah Wibowo Sono, setelah pulih dari keterkejutannya, dengan sigap menyusun laporan akhir yang penuh dengan jargon birokrasi dan eufemisme. Insiden itu secara resmi diklasifikasikan sebagai "fenomena alam sementara akibat kondisi cuaca mikro yang tidak biasa, yang berhasil diatasi melalui kombinasi kearifan lokal dan intervensi tepat sasaran". Tidak ada penyebutan amuba, apalagi yang bernyanyi atau menggembala.
+
+Dr. Seruni Puspitarini kembali ke universitasnya, membawa beberapa sampel lendir terakhir yang berhasil ia selamatkan. Ia menghabiskan beberapa bulan berikutnya menulis makalah ilmiah spekulatif berjudul "Potensi Bio-luminesensi dan Dispersi Aerosol Sporadis pada Protista Tak Teridentifikasi Pasca-Stimulasi Kimiawi Eksternal Berkomposisi Tidak Diketahui". Makalah itu ditolak oleh beberapa jurnal ternama karena dianggap 'kurang memiliki bukti empiris yang kuat' dan 'terlalu mirip plot film fiksi ilmiah kelas B'.
+
+Dan Parto Gembul? Ia kembali menjadi petani kubis. Panen tahun berikutnya tidak lagi melimpah secara absurd, kembali ke ukuran normal yang membosankan. Namun, ada yang aneh. Kubis-kubis ungunya kini memiliki kilauan metalik samar saat terkena sinar matahari, dan jika didengarkan baik-baik pada malam hari yang sunyi, kadang terdengar dengungan sangat pelan berasal dari ladangnya. Ia tidak pernah lagi melihat lendir ungu, tapi ia juga tidak pernah membuang botol semprot logam kosong itu. Ia menyimpannya di tempat yang aman, di sebelah cangkul kesayangannya. Siapa tahu, suatu hari nanti berguna.
+
+Narator cerita ini, setelah mempertimbangkan semua fakta (dan beberapa dugaan liar), menyimpulkan bahwa pelajaran moral dari seluruh kisah ini mungkin adalah: jangan pernah meremehkan potensi kekacauan dari surplus panen dan mikroorganisme yang terlalu antusias. Atau mungkin, jangan pernah menerima hadiah dari sepupu yang bekerja di laboratorium aneh. Atau bisa jadi, membersihkan lendir ungu dari patung pahlawan ternyata pekerjaan yang sangat sulit dan memakan waktu. Ya, mungkin yang terakhir itu yang paling penting.
+
+---
+**Illustration:** "An absurdly giant, glowing purple amoeba blob pulsating ominously in a village square, towering over huge purple cabbages. A panicked farmer, Parto Gembul, is spraying it with a strange metallic spray bottle emitting silvery liquid. An eccentric female scientist, Dr. Seruni, wearing thick glasses, is trying to poke the blob with giant salad tongs. A flustered village chief, Pak Lurah, is shouting uselessly into a megaphone. Villagers watch in terrified awe from the sidelines. The scene is lit by an eerie purple glow from the amoeba under a full moon. Douglas Adams-esque humor style, detailed, slightly cartoonish."

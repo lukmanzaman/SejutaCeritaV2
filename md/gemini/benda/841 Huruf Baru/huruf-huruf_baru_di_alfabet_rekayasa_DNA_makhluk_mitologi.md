@@ -1,0 +1,67 @@
+# Kronik Konsonan Ketujuh Belas dan Kudapan Perak
+
+## Resah Sang Linguis Di Pagi Berkabut
+
+Profesor Kutilang Menganga menatap nanar ke arah layar komputernya, yang menampilkan dua simbol baru yang kini secara resmi – dan menurutnya, secara tragis – menjadi bagian dari alfabet Republik Kesatuan Patanesia Raya. Simbol pertama, ‘Ghlorp’, dilambangkan dengan §. Yang kedua, ‘Zwümb’, diwakili oleh ¥. Keduanya adalah hasil kerja Komite Pembaruan Bahasa Nasional (KPBN) yang, dalam kebijaksanaannya yang tak terbatas dan mungkin sedikit terburu-buru setelah sesi makan siang prasmanan yang berlebihan, memutuskan bahwa 26 huruf Latin standar sudah terlalu membosankan.
+
+"Ini bencana linguistik," gumam Profesor Kutilang pada koleksi kaktus mininya yang bernama Herbert, Cuthbert, dan Phil. "Bagaimana cara mengucapkannya? § seharusnya dibunyikan seperti 'suara pintu kulkas tua yang dibuka paksa saat engselnya berkarat dan ada seekor marmut terjepit di dalamnya'. Dan ¥? Deskripsi resminya adalah 'dengungan nyamuk kekenyangan setelah menggigit seekor tapir albino tepat di bagian paling sensitif saat bulan purnama'. Ini bukan fonetik, ini instruksi membuat efek suara film horor anggaran rendah!"
+
+Kegelisahan Profesor Kutilang bukan tanpa alasan. Sebagai Kepala Departemen Filologi Komparatif dan Studi Kata-kata yang Bunyinya Aneh di Universitas Metropolitan Patanesia, pekerjaannya adalah memahami bahasa. Huruf-huruf baru ini, menurutnya, bukan hanya tidak perlu, tapi juga secara aktif merusak tatanan fonologis yang sudah rapuh. Belum lagi masalah praktisnya. Keyboard standar tidak memiliki tombol § atau ¥. Perusahaan percetakan meratap. Penulis kaligrafi mengancam mogok kerja massal karena perlu tiga kuas berbeda dan koordinasi tangan-mata tingkat dewa untuk menulis ¥ dengan benar.
+
+"Dan siapa yang butuh huruf ini?" lanjutnya, kini berbicara pada Phil si kaktus berduri panjang. "Apakah ada kata dalam bahasa kita yang tiba-tiba membutuhkan suara marmut terjepit atau nyamuk kekenyangan? Aku ragu kata 'le§¥ap' (yang artinya 'sedikit basah tapi tidak terlalu menyebalkan') akan populer." Ia menghela napas panjang, yang bunyinya mirip suara ban kempes perlahan, sebuah suara yang ironisnya belum masuk nominasi huruf baru. Hari ini ia punya jadwal mengajar mata kuliah "Semantik Kata Seru dalam Bahasa Proto-Austronesia: Sebuah Tinjauan Kritis (Edisi Revisi Dengan § dan ¥)". Ia merasa mual.
+
+## Ambisi Aneh di Laboratorium Lembap
+
+Di sudut lain kota, di sebuah laboratorium bawah tanah yang penerangannya remang-remang dan berbau samar seperti amonia dan roti panggang gosong, Dr. Seruni Kleptomania sedang mengamati ciptaannya dengan campuran antara kebanggaan seorang ibu dan kekecewaan seorang insinyur yang sekrupnya kurang satu. Di dalam kandang titanium yang diperkuat (dibeli dengan dana hibah riset "Potensi Agrikultural Fauna Hibrida untuk Pasar Ekspor Niche"), mondar-mandir sesosok makhluk seukuran ayam jago besar. Tubuhnya berbulu cokelat seperti ayam kampung, namun kepalanya adalah replika miniatur sempurna dari kepala singa, lengkap dengan surai kecil yang acak-acakan dan tatapan mata kuning yang tampak permanen kesal.
+
+"Ferdinand, ayolah, makan bubur gandum organikmu," bujuk Dr. Seruni, menyodorkan mangkuk keramik. Ferdinand, sang "Griffin Miniatur Tipe C" (demikian kode proyeknya), hanya mendengus, suara yang anehnya mirip kombinasi kokok ayam dan geraman kucing. Ia lalu mematuk-matuk jeruji kandang dengan paruhnya yang kokoh.
+
+Dr. Seruni menghela napas. "Proyek Fauna Fantastika Terapan" miliknya ini tidak berjalan semulus yang diharapkan. Tujuannya mulia: menciptakan makhluk mitologi yang jinak dan bisa dipelihara sebagai hewan peliharaan eksotis atau, jika pasar menghendaki, sebagai sumber protein alternatif rendah lemak. Tapi Ferdinand, hasil persilangan DNA ayam hutan Kalimantan dan sampel surai singa museum (yang didapatkannya dengan cara yang sebaiknya tidak ditanyakan), lebih menunjukkan sifat keras kepala ayam dan kemurkaan singa dalam dosis yang tidak seimbang.
+
+Masalah terbesarnya adalah komunikasi. Ferdinand tampaknya tidak memahami perintah sederhana seperti "duduk", "diam", atau "berhenti mencoba menggigit kabel power supply". Dr. Seruni curiga ada yang salah dengan bagian korteks auditori hasil rekayasa genetiknya. "Mungkin aku harus mencoba frekuensi lain," gumamnya sambil mencatat di jurnalnya yang sampulnya bergambar unicorn sedang bermain poker.
+
+Namun, ada satu keanehan lagi pada Ferdinand. Makhluk itu menunjukkan ketertarikan yang tidak wajar pada benda-benda berkilau, terutama perak. Beberapa kali Dr. Seruni memergoki Ferdinand mencoba meraih sendok perak antik yang ia gunakan untuk mengaduk larutan nutrisi (kebiasaan eksentrik warisan neneknya). Awalnya ia menganggapnya lucu, tapi belakangan ini beberapa sendok peraknya mulai hilang dari rak di laboratorium. Ia menyalahkan tikus laboratorium yang kelewat cerdas, atau mungkin petugas kebersihan paruh waktu yang matanya sering jelalatan. Detail kecil ini, hilangnya sendok perak, ia catat di pinggir halaman jurnalnya, di bawah sketsa kasar sirkuit saraf auditori Ferdinand.
+
+## Kertas Kerja, Kopi Dingin, dan Sendok yang Raib
+
+Di gedung pemerintahan yang megah namun jiwanya sekosong formulir pajak yang belum diisi, Bapak Tejo Penggalih, Kepala Sub-Bagian Koordinasi Kebijakan Lintas Sektoral Minor (dan Isu-isu Lain yang Tidak Ada yang Mau Urus), sedang menatap tumpukan dokumen di mejanya dengan tatapan kosong. Di sebelah kiri, setumpuk proposal implementasi huruf § dan ¥, lengkap dengan diagram alir yang rumit dan analisis dampak biaya-manfaat yang terlihat seperti ditulis oleh seseorang yang sangat menyukai grafik pai. Di sebelah kanan, laporan kemajuan triwulanan Proyek Fauna Fantastika Terapan dari seorang Dr. Seruni Kleptomania, penuh dengan istilah ilmiah yang membingungkan dan foto buram seekor ayam berkepala singa.
+
+Pak Tejo menyesap kopi dinginnya. Pikirannya tidak pada huruf baru atau makhluk aneh. Pikirannya tertuju pada misteri yang lebih mendesak: hilangnya sendok-sendok perak antik kesayangan istrinya dari lemari makan di rumah. Sudah tiga yang hilang bulan ini. Istrinya mulai curiga padanya, menuduhnya menggunakan sendok itu untuk menggali pot tanaman bonsai miliknya (tuduhan yang, sejujurnya, tidak sepenuhnya salah, tapi hanya terjadi sekali).
+
+"Mungkin jatuh ke selokan?" gumamnya, mencoba mencari alibi. Matanya kembali tertuju pada tumpukan kertas. Ia samar-samar ingat menandatangani *sesuatu* minggu lalu terkait kedua proyek ini. Mungkin persetujuan dana tambahan? Atau memo antar-departemen? Ah, entahlah. Selama tidak mengganggu jadwal makan siangnya atau mengharuskannya menghadiri rapat lebih dari satu jam, ia tidak terlalu peduli. Ia menandatangani beberapa formulir lagi secara acak, berharap itu akan membuat tumpukan kertasnya sedikit berkurang. Salah satu formulir itu adalah permintaan Dr. Seruni untuk "alat bantu komunikasi sonik frekuensi ultra-rendah" untuk subjek percobaannya. Pak Tejo hanya melihat kata "komunikasi" dan "rendah" (mungkin maksudnya biaya rendah?), lalu membubuhkan parafnya.
+
+## Kekacauan Absurd di Ruang Publik
+
+Implementasi huruf § dan ¥ berjalan persis seperti yang diperkirakan Profesor Kutilang: kacau balau. Sistem komputer perbankan mengalami gangguan sporadis setiap kali ada transaksi yang melibatkan kata dengan huruf baru (kata "di§kon ¥ahud", misalnya, menyebabkan sistem ATM sebuah bank besar mengeluarkan struk berisi resep kue bolu). Papan nama jalan menjadi sumber kebingungan massal. Tanda "Dilarang Berhenti Kecuali Darurat atau Hari ¥" membuat pengendara bertanya-tanya apakah mereka harus mensimulasikan keadaan darurat atau menunggu hari yang bunyinya seperti nyamuk kekenyangan.
+
+Sementara itu, di laboratorium Dr. Seruni, terjadi insiden kecil. Saat ia sedang sibuk mencoba mengkalibrasi "alat bantu komunikasi sonik" barunya (yang anehnya terlihat seperti megafon dimodifikasi dengan corong terompet), Ferdinand, dengan kelicikan yang tak terduga, berhasil membuka kait kandangnya yang sedikit longgar (sekrup yang sama yang sudah longgar selama berminggu-minggu). Makhluk itu menyelinap keluar, matanya tertuju pada kilauan sendok perak yang tergeletak di meja kerja Dr. Seruni. Dengan kecepatan mengejutkan, ia menyambar sendok itu dengan paruhnya dan kabur melalui pintu laboratorium yang sedikit terbuka.
+
+Lintang Tersesat, seorang wartawan lepas yang sedang berusaha menulis artikel investigasi tentang dugaan korupsi dalam tender pengadaan spidol papan tulis untuk kantor pemerintahan (sebuah topik yang ia yakini akan mengguncang dunia jurnalistik), kebetulan berada di dekat gedung laboratorium Dr. Seruni. Ia melihat sesosok makhluk aneh – ayam? singa? keduanya? – berlari keluar gedung sambil membawa sesuatu yang berkilau di paruhnya. "Ini dia! Berita besar!" pikirnya, lalu mulai mengejar, buku catatan dan pena siap di tangan.
+
+## Pertemuan Tak Terduga di Kantin Departemen
+
+Takdir, atau mungkin hanya kebetulan statistik yang sangat tidak mungkin, membawa Profesor Kutilang, Dr. Seruni, dan Pak Tejo ke kantin Gedung Pusat Pemerintahan pada waktu yang bersamaan. Profesor Kutilang mencari pelarian dari kengerian linguistik, Dr. Seruni panik mencari makhluknya yang kabur, dan Pak Tejo hanya ingin makan siang gulai kambing favoritnya. Lintang Tersesat juga berhasil masuk, menyamar sebagai petugas sensus meteran listrik.
+
+Saat Pak Tejo sedang mengambil nampan, sesosok makhluk kecil berbulu cokelat dengan kepala singa melesat masuk ke kantin, langsung menuju nampan Pak Tejo dan menyambar sendok *stainless steel* (Ferdinand tampaknya tidak terlalu pemilih dalam keadaan darurat).
+
+"Ferdinand!" pekik Dr. Seruni.
+"Hei! Sendok saya!" seru Pak Tejo, lebih kesal karena gangguan makan siangnya daripada kehilangan sendok murahan.
+
+Terjadilah kejar-kejaran absurd. Ferdinand berlari zig-zag di antara meja-meja, dikejar oleh Dr. Seruni yang panik, Pak Tejo yang dongkol, dan Lintang yang mencoba mencatat sambil menghindari piring terbang. Profesor Kutilang, yang awalnya hanya terpaku kaget, tiba-tiba mendapat ilham.
+
+"Tunggu!" teriaknya. Ia menarik napas dalam-dalam, berkonsentrasi, lalu mengeluarkan suara yang paling mendekati deskripsi resmi huruf baru itu. "Ghlorp! §! Zwümb! ¥!" Suara aneh itu – kombinasi pintu kulkas rusak, marmut terjepit, nyamuk kekenyangan, dan tapir sensitif – menggema di kantin.
+
+Ajaibnya, Ferdinand berhenti berlari. Ia menoleh ke arah Profesor Kutilang, memiringkan kepala singa mininya, lalu mengeluarkan suara dengkuran puas yang aneh, menjatuhkan sendok *stainless steel* itu.
+
+## Epilog Sendok dan Simbol
+
+Setelah kekacauan mereda dan Ferdinand berhasil diamankan (dengan iming-iming sendok perak cadangan milik kepala koki kantin), beberapa fakta mulai terungkap. Memo internal yang berhasil didapatkan Lintang (setelah menyogok petugas arsip dengan sebungkus permen jahe) menunjukkan bahwa "alat bantu komunikasi sonik" yang disetujui Pak Tejo secara tidak sengaja disetel pada frekuensi yang sama persis dengan representasi akustik resmi dari huruf § dan ¥. Entah bagaimana, frekuensi ini menenangkan pusat amigdala rekayasa Ferdinand.
+
+Lebih jauh lagi, analisis DNA Ferdinand yang lebih teliti oleh Dr. Seruni (setelah ia menemukan sendok perak antiknya yang hilang di tumpukan jerami di kandang Ferdinand) mengungkapkan adanya penanda genetik tak terduga yang terkait dengan obsesi pada logam mulia – kemungkinan kontaminasi silang dari sampel DNA capung berkumis yang secara tidak sengaja tercampur di laboratorium saat ia sedang meneliti proyek sampingan tentang serangga bercahaya (proyek yang juga dibiayai oleh dana hibah yang sama membingungkannya). Pak Tejo akhirnya sadar ke mana perginya sendok-sendok perak istrinya.
+
+Huruf § dan ¥ tetap menjadi bagian alfabet. Membatalkannya akan membutuhkan terlalu banyak rapat dan formulir baru, sesuatu yang sangat dihindari oleh birokrasi. Ferdinand menjadi maskot tidak resmi Sub-Bagian Koordinasi Kebijakan Lintas Sektoral Minor, dibayar dengan jatah harian sendok bekas dan ditenangkan dengan rekaman suara Profesor Kutilang mengucapkan huruf-huruf baru. Profesor Kutilang sendiri akhirnya menerbitkan makalah berjudul "Analisis Fonologis Vokalisasi Hibrida Gallus-Leo Tipe C: Sebuah Studi Kasus pada Respons Terhadap Stimulus Konsonan Frikatif Kompleks § dan ¥". Makalah itu tidak terlalu laku, tapi setidaknya ia merasa sedikit lebih baik.
+
+Di sebuah toko barang antik di pinggir kota, seorang pria berkacamata gelap tersenyum tipis sambil memoles koleksi sendok perak antiknya yang baru bertambah. Di mejanya, tergeletak brosur dari "Asosiasi Produsen Perkakas Tulis Ergonomis Tiga Tangan", menampilkan pulpen model terbaru yang dirancang khusus untuk menulis simbol ¥.
+
+---
+**Illustration:** "An absurd, chaotic chase scene inside a drab government building cafeteria. A small creature, half-chicken body and half-lion head (miniature griffin), is running away clutching a shiny silver spoon in its beak. It's being chased by: a flustered scientist lady in a lab coat, a grumpy-looking bureaucrat in a slightly-too-tight suit, a bewildered linguistics professor holding a cactus, and a sneaky-looking journalist taking notes while dodging flying food. The overall style is comedic, slightly surreal, detailed, reminiscent of humorous science fiction book covers."

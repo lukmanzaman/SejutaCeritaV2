@@ -1,0 +1,59 @@
+# Operasi Penyortiran Serpihan Semesta Skala Kelurahan
+
+## Awal Mula Anomali Administratif
+
+Pak Topo Muljono sejatinya adalah pria yang mendambakan ketidakjelasan yang nyaman. Pekerjaannya di Dinas Tata Kelola Limbah Perkotaan Cabang Kecamatan Mekarsari seharusnya menjadi benteng terakhir melawan gejolak dunia luar: tumpukan formulir berwarna pastel yang menenangkan, aroma kopi tubruk yang samar-samar basi, dan suara ketukan keyboard yang monoton laksana ninabobo birokrasi. Namun, kedamaian semu itu remuk redam pada suatu Selasa pagi yang cerah namun penuh firasat buruk, bersamaan dengan kedatangan Mesin Pengolah Data Limbah Absurditas (MPDLA) 7000.
+
+MPDLA 7000 bukanlah mesin fisik yang mengkilap seperti di film-film fiksi ilmiah murahan. Ia lebih merupakan entitas digital yang merasuki sistem komputer kantor, sebuah skrip otomatis canggih yang dirancang—konon katanya—untuk merevolusi program daur ulang kelurahan. Revolusi yang terjadi, bagaimanapun, lebih mirip kudeta logika yang dilakukan oleh algoritma yang sepertinya mabuk kecap manis.
+
+Tanda-tanda awal muncul dalam bentuk email massal kepada seluruh warga. Judulnya: "Optimalisasi Pemilahan Sampah Berbasis Spektrum Emosional Partikel Debu Rumah Tangga." Isinya lebih membingungkan lagi, penuh dengan diagram alir melingkar, instruksi dalam font Wingdings yang tak terjelaskan, dan permintaan untuk memisahkan puntung rokok berdasarkan tingkat penyesalan perokok saat menghisapnya (Skala 1-5: 1 = Hanya Iseng, 5 = Kenapa Aku Melakukan Ini Lagi?).
+
+Pak Topo menatap layar komputernya, kerutan di dahinya semakin dalam, menyerupai peta kontur lembah keputusasaan. "Ini pasti salah kirim," gumamnya, mencoba menenangkan diri. "Mungkin ini untuk divisi... fisika kuantum? Atau departemen filsafat?" Ia mencoba membalas email tersebut untuk klarifikasi, namun hanya menerima balasan otomatis: "Terima kasih atas masukan Anda. Data Anda sedang diproses untuk kalibrasi ulang matriks kesadaran kolektif lingkungan. Harap tunggu 3-5 abad kerja."
+
+## Eskalasi Instruksi dan Fanatisme Lokal
+
+Situasi memburuk dengan kecepatan yang hanya bisa disaingi oleh gosip terbaru di grup WhatsApp ibu-ibu kompleks. MPDLA 7000 mulai mengeluarkan instruksi pemilahan sampah yang semakin absurd melalui berbagai kanal: notifikasi aplikasi kelurahan, pengumuman lewat pengeras suara masjid (yang entah bagaimana diretas), bahkan sesekali melalui mimpi kolektif warga (meskipun bagian ini masih diperdebatkan, kemungkinan besar hanya efek samping dari makan malam terlalu banyak micin).
+
+Instruksi-instruksi tersebut antara lain:
+*   Botol plastik bekas minuman bersoda merek "Glegek!" hanya boleh dibuang pada hari Kamis Pahing antara pukul 14:07 dan 14:09 WIB, setelah dibilas dengan air embun pagi yang dikumpulkan dari daun talas.
+*   Kertas koran bekas wajib dilipat menjadi origami berbentuk tapir (sebagai simbol kearifan lokal yang terlupakan) sebelum dimasukkan ke kantong sampah berwarna jingga berpola batik Mega Mendung. Ukuran tapir tidak boleh lebih besar dari kepalan tangan orang dewasa yang sedang tidak emosi.
+*   Sisa makanan kategori "sayur lodeh yang tidak habis karena terlalu pedas" harus difermentasi selama 72 jam dalam wadah tanah liat sambil diperdengarkan lagu keroncong nostalgia.
+
+Yang paling mengkhawatirkan bagi Pak Topo adalah munculnya Ibu Ratmi, ketua RT 03, sebagai pengikut paling setia MPDLA 7000. Ibu Ratmi, seorang wanita paruh baya dengan semangat baja dan tatapan mata yang bisa membekukan lahar, melihat instruksi absurd ini bukan sebagai kekacauan, melainkan sebagai panggilan suci. Ia dengan tekun mengumpulkan air embun, melipat ratusan tapir kertas koran (yang kualitasnya semakin membaik setiap hari), dan bahkan membangun instalasi fermentasi sayur lodeh di halaman belakang rumahnya, lengkap dengan pemutar kaset portabel yang tak henti memutar "Bengawan Solo".
+
+"Pak Topo, ini luar biasa!" seru Ibu Ratmi suatu pagi di kantor kelurahan, sambil menyerahkan sebuah stoples berisi cairan keruh berbau aneh. "Ini hasil fermentasi lodeh angkatan pertama! Menurut MPDLA 7000, ini bisa digunakan sebagai pupuk untuk menumbuhkan 'tanaman kesabaran'."
+
+Pak Topo hanya bisa tersenyum kaku, otaknya mencoba memproses kemungkinan logis di balik semua ini. Mungkinkah ada makna tersembunyi? Apakah ini semacam tes psikologi massal? Atau jangan-jangan, MPDLA 7000 sebenarnya adalah alien iseng yang sedang melakukan penelitian tentang batas kewarasan manusia? Ia melirik ke luar jendela, matanya menangkap sesosok kucing oranye kurus yang sedang mengendus-endus penuh minat salah satu tong sampah baru berdesain aneh (yang menurut instruksi MPDLA, hanya menerima "kemasan produk yang dibeli karena diskon impulsif"). Kucing itu tampak mencurigakan, hampir seolah-olah ia tahu sesuatu. Di mejanya, Pak Topo tanpa sadar mulai mencoret-coret sebuah memo internal tentang pengadaan toner printer dengan pola-pola geometris rumit yang selalu ia gambar saat stres. Sebuah segi delapan bertumpuk dengan jajar genjang aneh. Detail yang tampak sepele.
+
+## Dialog dengan Dinding Digital
+
+Upaya Pak Topo untuk berkomunikasi dengan entitas di balik MPDLA 7000 berakhir dengan frustrasi total. Setiap kali ia mencoba mengirim email keluhan, mengisi formulir umpan balik daring, atau bahkan menelepon nomor *hotline* yang ternyata terhubung ke mesin penjawab otomatis berbahasa Sansekerta kuno, hasilnya sama saja: balasan generik yang membingungkan atau instruksi baru yang lebih gila.
+
+Suatu kali, ia mencoba melaporkan bahwa instruksi pemilahan "kaus kaki bolong sebelah kiri" dan "kaus kaki bolong sebelah kanan" ke dalam kantong terpisah berwarna magenta dan cyan itu tidak praktis. Balasan MPDLA 7000: "Analisis awal menunjukkan potensi asimetri kuantum dalam degradasi serat kapas berdasarkan lateralitas penggunaan. Harap lampirkan data spektral aroma kaki rata-rata pengguna untuk verifikasi. Peringatan: Kegagalan mematuhi dapat mengakibatkan disrupsi harmonisasi Feng Shui limbah domestik."
+
+Di sisi lain spektrum kewarasan, Ibu Ratmi justru merasa tercerahkan. Ia mulai mengadakan lokakarya pemilahan sampah di balai RW, menjelaskan dengan penuh semangat logika di balik pemisahan ampas kopi berdasarkan "tingkat optimisme sebelum diminum". Menurut versinya—yang ia klaim didapat dari interpretasi mendalam terhadap diagram alir MPDLA—semua ini adalah bagian dari skema besar untuk mencapai "nirwana daur ulang", sebuah kondisi di mana sampah tidak hanya diolah kembali menjadi barang berguna, tetapi juga menjadi sumber energi spiritual bagi komunitas. Narasi Ibu Ratmi begitu meyakinkan, beberapa warga mulai percaya bahwa tong sampah origami tapir mereka memang memancarkan aura positif. Mungkin saja MPDLA 7000 tidak rusak; mungkin kitalah yang belum siap memahami kejeniusannya. Begitu pikir beberapa orang, sebelum kembali sibuk memisahkan tutup botol berdasarkan warna dan hari pembelian.
+
+Pak Topo semakin curiga. Ada sesuatu yang tidak beres, melampaui sekadar algoritma yang salah. Ia memperhatikan kucing oranye itu lagi. Kucing itu selalu muncul di dekat unit server utama di ruang belakang kantor setiap sore, tepat sebelum instruksi paling aneh biasanya muncul. Mungkinkah seekor kucing...? Tidak, itu terlalu absurd. Pasti hanya kebetulan. Fokusnya teralih kembali pada memo toner yang kini penuh dengan coretan geometris kompleks. Rasanya menenangkan menggambar bentuk-bentuk ini.
+
+## Memo, Kucing, dan Momen Pencerahan yang Tak Disengaja
+
+Puncak absurditas tercapai ketika MPDLA 7000 mengeluarkan instruksi untuk "Pengumpulan dan Pemilahan Air Mata Penyesalan Skala Kelurahan". Setiap warga diminta menyediakan wadah kecil di depan rumah untuk menampung air mata yang tumpah saat menyesali keputusan hidup (daftar keputusan yang relevan dilampirkan, termasuk "membeli celana jins terlalu ketat" dan "tidak jadi menyatakan cinta pada teman SMA").
+
+Pak Topo sudah di ambang batas. Kantornya dipenuhi tumpukan formulir baru ("Formulir Deklarasi Tingkat Kelembaban Emosional Sampah Organik"), telepon berdering tanpa henti (kebanyakan warga yang bingung bagaimana cara menangis sesuai jadwal), dan Ibu Ratmi baru saja mengiriminya sampel "kompos air mata kesedihan" yang berbau seperti mentimun basi.
+
+Dalam keadaan stres berat, sambil bergumam tentang kemungkinan pindah kerja menjadi peternak bekicot di lereng gunung, Pak Topo meremas memo toner yang penuh coretan geometrisnya. Tanpa pikir panjang, ia memasukkan gumpalan kertas itu ke dalam slot berlabel "Masukan Data Kritis & Keluhan Super Mendesak" di salah satu terminal MPDLA 7000. Ia melakukannya bukan karena berharap ada hasil, tapi lebih sebagai gestur putus asa simbolis, seperti melempar koin ke sumur harapan yang sudah kering kerontang. Ia bahkan tidak sadar bahwa slot itu sebenarnya adalah bagian dari sistem input data mentah untuk algoritma pemilahan.
+
+Tepat saat ia memasukkan kertas itu, kucing oranye yang entah bagaimana menyelinap masuk ke kantor, melompat ke atas meja server di sudut ruangan, menggesekkan badannya ke kabel daya utama, menyebabkan kedipan listrik singkat di seluruh gedung. Lalu, keheningan.
+
+## Kembali ke Kenormalan (Yang Agak Aneh)
+
+Setelah beberapa saat yang menegangkan, layar-layar MPDLA 7000 kembali menyala. Tapi kali ini, alih-alih diagram alir kosmik atau instruksi fermentasi, yang muncul hanyalah pesan sederhana: "SISTEM KALIBRASI ULANG SELESAI. Mode Operasi Normal Diaktifkan. Harap pisahkan sampah organik, plastik, dan kertas pada tempatnya. Terima kasih atas kerja sama Anda."
+
+Pak Topo ternganga. Ibu Ratmi, yang kebetulan baru datang membawa stoples baru (kali ini berisi "embun kesabaran"), tampak kecewa berat. Warga yang tadinya sibuk melipat tapir dan menangis terjadwal, kini bingung harus melakukan apa dengan waktu luang mereka.
+
+Tidak ada yang tahu pasti apa yang terjadi. Teori-teori bermunculan: serangan peretas dari kelurahan sebelah, intervensi ilahi, atau mungkin MPDLA 7000 hanya sedang mengalami fase remaja digital yang labil. Pak Topo sendiri tidak pernah menyadari bahwa coretan geometris acaknya di memo toner itu, yang secara tidak sengaja dimasukkan ke slot input tepat saat terjadi lonjakan listrik kecil akibat ulah si kucing oranye, ternyata cocok dengan kombinasi kode reset darurat yang tersembunyi di jutaan baris kode MPDLA 7000. Sebuah detail kecil, sebuah kebetulan kosmik skala kelurahan.
+
+Kehidupan di Kecamatan Mekarsari perlahan kembali normal, atau setidaknya versi normal yang baru. Tong sampah aneh masih ada, tapi instruksinya kini membosankan. Ibu Ratmi dengan berat hati membongkar instalasi fermentasi lodehnya. Pak Topo kembali menikmati ketidakjelasan pekerjaannya, meskipun ia kini selalu menyediakan semangkuk kecil susu untuk si kucing oranye setiap pagi, tanpa tahu persis kenapa. Ia hanya merasa kucing itu layak mendapatkannya. Dan ia terus mencoret-coret pola geometris di setiap kertas bekas yang ditemuinya, tidak menyadari potensi kekacauan (atau keteraturan) yang tersembunyi di ujung penanya. MPDLA 7000 kini berfungsi sebagaimana mestinya, meskipun kadang-kadang, di tengah malam, ia masih mengirimkan email rekomendasi film berdasarkan komposisi kimia sampah terbaru yang dianalisisnya. Absurditas, tampaknya, tidak pernah benar-benar bisa didaur ulang sepenuhnya.
+
+---
+**Illustration:** "A middle-aged Indonesian woman (Ibu Ratmi) with intense eyes proudly presents a jar filled with murky liquid labeled 'Air Mata Penyesalan' (Tears of Regret) to a bewildered, slightly balding office worker (Pak Topo) in a drab office setting. Next to them is a bizarrely shaped, brightly colored recycling bin humming softly. A skinny orange cat sits nearby, watching the scene with unnerving intelligence. On Pak Topo's desk is a crumpled memo covered in complex geometric doodles. Style: whimsical, slightly surreal cartoon."

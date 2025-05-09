@@ -1,0 +1,82 @@
+# Saga Kopi Kelonengan dan Kartu Kromosom
+
+Di sudut Kota Bekasi yang legendaris karena kemampuannya membengkokkan ruang-waktu lalu lintas, tersembunyi sebuah kedai kopi yang eksistensinya sering diragukan oleh aplikasi peta daring. Namanya "Kopi Kelonengan", sebuah tempat yang aromanya merupakan perpaduan membingungkan antara kopi robusta kualitas ekspor, minyak jelantah kemarin sore, dan ozon samar-samar seperti habis ada petir di dalam ruangan. Di balik tirai manik-manik yang lebih sering kusut daripada lurus, terletak ranah Profesor Agam Aksara, seorang pria yang dedikasinya pada sains hanya dilampaui oleh kecintaannya pada kerupuk udang impor dari negara yang bahkan belum ditemukan. Laboratoriumnya, "Lab Labil Langit Ketujuh", lebih mirip gudang barang bekas pecinta elektronik daripada fasilitas riset canggih, namun di sanalah keajaiban—atau setidaknya keanehan—terjadi. Profesor Agam adalah penemu Mesin Duplikat Delirium, sebuah perangkat gemerlapan yang mampu, yah, menduplikasi. Spesifiknya, menduplikasi makhluk hidup. Namun, seperti kebanyakan teknologi revolusioner yang ditemukan di belakang kedai kopi Bekasi, ada sedikit kendala. Hasil kloningnya selalu keluar dengan kondisi fisik yang agak... tertekan. Gepeng. Dan entah bagaimana, proses kloning ini menanamkan obsesi mendalam pada permainan kartu Cangkulan.
+
+## Selamat Datang di Kejuaraan Krio-Kromosom
+
+Bambang Sudiro adalah seorang pria yang hidupnya diatur oleh keseimbangan debit dan kredit. Sebagai akuntan pajak junior di firma "Hitung Mundur & Rekan", hari-harinya dihabiskan menatap angka-angka yang menari monoton di layar komputernya. Sore itu, dalam upaya mencari warung makan baru untuk melarikan diri dari rutinitas nasi kotak kantor yang mulai terasa seperti hukuman kuliner, Bambang mengikuti instingnya—sebuah keputusan yang seringkali membawanya ke situasi yang membutuhkan penjelasan panjang kepada atasannya. Instingnya kali ini, yang tampaknya telah disabotase oleh kadar kafein rendah dan keputusasaan, membawanya ke Kopi Kelonengan.
+
+Aroma aneh itu seharusnya menjadi peringatan pertama. Peringatan kedua adalah papan pengumuman tulisan tangan yang dipaku miring di dinding: "KEJUARAAN KRIO-KROMOSOM DIMULAI PUKUL 16.00 TEGAS! Taruhan: Non-Moneter Absurd. Penyelenggara: Prof. Agam (Bukan Dokter Hewan)". Bambang, yang otaknya secara otomatis menerjemahkan "Krio-Kromosom" sebagai semacam merek biskuit baru dan "Non-Moneter Absurd" sebagai kode untuk "bayar seikhlasnya", menganggap ini adalah turnamen Cangkulan lokal biasa. Sebuah penyimpangan menyenangkan dari kolom-kolom angka. Dia mendaftar dengan nama samaran "Pangeran Pajak", merasa sedikit liar.
+
+Dia baru menyadari kekeliruannya saat memasuki ruangan di balik tirai manik-manik. Ruangan itu remang-remang, diterangi oleh cahaya berkedip dari Mesin Duplikat Delirium yang berdengung di sudut, dan dipenuhi meja-meja kartu bundar. Pesertanya... beragam. Ada beberapa manusia tampak normal (jika "normal" mencakup seorang pria berkumis melintang yang memakai topi fedora di dalam ruangan), tetapi mayoritas adalah makhluk-makhluk... gepeng. Ada seekor kucing yang tampak seperti baru keluar dari mesin press hidrolik, seekor ayam yang lebih mirip kipas tangan berbulu, bahkan sesuatu yang samar-samar menyerupai marmut tapi dengan dimensi vertikal yang sangat minim. Semuanya memegang kartu remi dengan cakar, paruh, atau penjepit kertas yang dimodifikasi.
+
+"Selamat datang, Pangeran Pajak!" sambut Profesor Agam, muncul dari balik mesinnya. Dia adalah pria kurus tinggi dengan kacamata setebal dasar botol soda dan rambut yang tampaknya menentang gravitasi sebagai bentuk protes pribadi. "Anda tepat waktu! Putaran pertama melawan Gumpalan Gepeng Gamma."
+
+Bambang menoleh ke arah lawannya. Gumpalan Gepeng Gamma adalah salah satu kloning ayam. Ayam gepeng itu menatapnya dengan satu mata (yang satu lagi tampaknya terlipat ke dalam), mengocok kartu dengan kecepatan yang mustahil. Bambang menelan ludah. Ini jelas bukan turnamen Cangkulan biasa yang hadiahnya voucher makan bakso.
+
+Aturan Kejuaraan Krio-Kromosom, seperti yang dijelaskan Profesor Agam dengan antusiasme yang agak mengkhawatirkan, memang absurd. Pemenang setiap putaran tidak mendapatkan uang, melainkan "Poin Klon". Poin ini bisa ditukarkan di akhir turnamen untuk hak mengkloning sesuatu milik peserta lain, atau bahkan milik Profesor Agam sendiri (dengan pengecualian kerupuk udang impornya, yang dilindungi oleh klausul keamanan setingkat Pentagon). Daftar hadiah potensial termasuk: koleksi 17 tutup botol limun langka milik Pak RT sebelah, kemampuan untuk sementara waktu berbicara hanya dalam bahasa isyarat Gorila dataran rendah, atau kloning seekor kecoa albino peliharaan bernama Reginald yang konon bisa meramal cuaca (akurasi 12%).
+
+## Strategi Akuntansi Melawan Genetika Gepeng
+
+Permainan dimulai. Bambang, awalnya terguncang, mencoba mengandalkan logika akuntansinya. Cangkulan, bagaimanapun, adalah permainan probabilitas dan memori. Dia mencatat kartu yang keluar, menghitung kemungkinan, mencoba menerapkan prinsip FIFO (First-In, First-Out) pada urutan kartu di tangannya. Sayangnya, logika akuntansi ternyata tidak banyak berguna melawan lawan yang strateginya melibatkan mematuk kartu lawan secara acak atau menggunakan pantulan cahaya dari kepala botaknya (dalam kasus salah satu kloning manusia gepeng) untuk melihat kartu Bambang.
+
+Gumpalan Gepeng Gamma bermain dengan gaya agresif yang mengejutkan untuk seekor unggas terkompresi. Paruhnya bergerak cepat, mengeluarkan kartu dengan bunyi "plok!" yang memuaskan. Bambang kalah di putaran pertama, kehilangan hak hipotetis atas koleksi perangko bergambar sayuran miliknya.
+
+Di meja lain, kekacauan serupa terjadi. Seekor kloning kucing gepeng bernama Pipih Puspita terus-menerus mencoba menukar kartu As dengan ikan asin kering. Seorang pria gemuk bernama Pak Dudung (salah satu peserta manusia) kalah telak dari kloning marmut gepeng yang tampaknya berkomunikasi melalui getaran meja. Atmosfer dipenuhi dengungan mesin kloning, suara kartu dikocok, dan sesekali pekikan frustrasi manusia atau bunyi "kwek" datar dari kloning bebek.
+
+Di tengah semua ini, ada satu sosok yang menarik perhatian Bambang: Nyonya Esmeralda Permatasari. Seorang wanita paruh baya yang berpakaian serba ungu, lengkap dengan kacamata berbingkai permata imitasi dan seekor anjing Chihuahua (yang tampak normal, secara mencurigakan) di pangkuannya. Dia bermain dengan ketenangan seorang ratu yang sedang mengamati pemberontakan petani dari balkon istana. Dia selalu menang. Tangannya bergerak elegan, kartu-kartu seolah melompat ke kombinasi yang tepat. Lawan-lawannya, baik manusia maupun kloning gepeng, selalu berakhir dengan ekspresi bingung dan tumpukan kartu tak berguna. Anjingnya sesekali menyalak kecil, tepat sebelum Nyonya Esmeralda mengeluarkan kartu kemenangan. Mencurigakan.
+
+Sementara itu, Profesor Agam tampak sibuk mondar-mandir antara meja permainan dan Mesin Duplikat Delirium. Sesekali dia mencatat sesuatu di buku notes kumalnya, sesekali dia menyetel kenop di mesin yang mengeluarkan percikan api berwarna lavender. Bambang mulai curiga, apakah turnamen ini hanya kedok untuk eksperimen kloning yang lebih aneh? Apakah Profesor Agam sengaja menciptakan kloning penjudi ulung untuk menguji batas kemampuan genetik—atau sekadar untuk memenangkan taruhan tutup botol Pak RT?
+
+Ada juga Kloning Kadal Kipas, spesimen yang sangat gepeng bahkan untuk standar Lab Labil Langit Ketujuh. Kadal ini memiliki kebiasaan aneh: setiap kali mendapat kartu baru, ia akan mengelapnya dengan hati-hati menggunakan sepotong kain lap kecil bermotif bunga aster sebelum melihatnya. Perilaku ini begitu spesifik dan tidak berguna sehingga Bambang yakin itu pasti petunjuk penting. Mungkin kadal itu menandai kartu? Atau kain lap itu memiliki teknologi nano tersembunyi? Bambang menghabiskan satu putaran penuh mencoba menguraikan pola pengelapan kain lap Kloning Kadal Kipas, hanya untuk kalah lagi karena lupa menghitung kartu Trup.
+
+## Penyok Sedikit, Aksen Berubah Banyak
+
+Seiring berjalannya turnamen, suasana semakin intens dan semakin aneh. Taruhan semakin personal dan absurd. Hak untuk mengkloning kumis Pak RT menjadi rebutan sengit antara Pak Dudung dan Pipih Puspita si kucing gepeng. Profesor Agam berhasil memenangkan hak untuk mengkloning koleksi resep rahasia acar bawang merah milik Nyonya Esmeralda, yang dibalas dengan tatapan dingin dari balik kacamata ungunya.
+
+Bambang, entah bagaimana, berhasil bertahan. Logika akuntansinya, meskipun sering gagal, sesekali memberinya kemenangan tipis melawan kloning yang terlalu percaya diri atau manusia yang terlalu emosional. Dia mulai beradaptasi dengan lingkungan absurd ini, bahkan sempat bertukar strategi Cangkulan dengan Gumpalan Gepeng Gamma (yang ternyata punya teori menarik tentang penggunaan kartu Joker sebagai pengalih perhatian psikologis).
+
+Di tengah putaran perempat final melawan Kloning Marmut Getar (yang strateginya melibatkan menghasilkan frekuensi getaran subsonik untuk mengganggu konsentrasi lawan), terjadi insiden. Salah satu kloning kelinci gepeng, yang dikenal hanya sebagai "Si Lonjong", tiba-tiba berhenti di tengah permainan. Matanya yang biasanya kosong berkedip cepat, lalu dia mulai berbicara. Bukan dengan suara kelinci biasa, tapi dengan aksen Skotlandia kental yang terdengar seperti baru menelan sekantong bagpipe.
+
+"Och, aye! Kartu bagus, laddie! Tapi takkan cukup melawan taktik Highland Fling-ku!" serunya, membanting kartu Raja dengan semangat patriotik yang membingungkan.
+
+Profesor Agam segera berlari menghampiri, membawa alat seperti pengocok telur raksasa. "Ah, sedikit malfungsi temporal-linguistik," gumamnya sambil menyetrum Si Lonjong dengan lembut. Kelinci itu kembali diam, hanya matanya yang masih sedikit menyipit seolah mengenang lembah hijau Skotlandia. "Efek samping kecil dari proses rekalibrasi kromosom gepeng. Jangan khawatir, tidak menular."
+
+Insiden ini, alih-alih menakuti Bambang, justru memberinya ide. Jika kloning ini bisa "malfungsi", mungkinkah ada cara untuk memanfaatkannya? Dia mulai mengamati Profesor Agam lebih dekat. Sang profesor tampak semakin gugup setiap kali Nyonya Esmeralda menang. Apakah ada hubungan antara kemenangan Nyonya Esmeralda dan Mesin Duplikat Delirium? Mungkinkah anjing Chihuahua itu bukan sekadar aksesori mode?
+
+Bambang mencoba taktik baru. Saat bermain melawan salah satu kloning bunglon gepeng (yang keahliannya adalah menyamarkan kartu dengan latar belakang taplak meja), Bambang sengaja menjatuhkan setumpuk formulir pajak PPh 21 yang selalu dibawanya di tas ("untuk jaga-jaga"). Kloning bunglon itu, yang otaknya terprogram untuk merespons stimulus visual kompleks, langsung membeku, mencoba menyatu dengan diagram lingkaran dan pasal-pasal pajak. Bambang memenangkan putaran itu dengan mudah.
+
+## Final Absurd dan Misteri Kain Lap Bunga Aster
+
+Akhirnya, tibalah babak final. Mengejutkan semua orang, termasuk dirinya sendiri, Bambang Sudiro alias Pangeran Pajak berhasil mencapai puncak. Lawannya: bukan Nyonya Esmeralda yang misterius, bukan Profesor Agam yang licik, bukan pula Gumpalan Gepeng Gamma yang agresif. Lawannya adalah Kloning Kadal Kipas, si pengelap kartu bermotif bunga aster.
+
+Seluruh ruangan menahan napas (atau menahan udara di paru-paru gepeng mereka). Profesor Agam tampak berkeringat dingin, sementara Nyonya Esmeralda mengelus Chihuahua-nya dengan senyum tipis yang sulit diartikan. Taruhan terakhir: hak eksklusif untuk mengkloning Mesin Duplikat Delirium itu sendiri (versi mini, seukuran pemanggang roti).
+
+Permainan berlangsung sengit. Kloning Kadal Kipas bermain dengan ketenangan yang menakutkan. Setiap kartu dipegang, dielap dengan kain lap bunga aster, lalu dimainkan dengan presisi tanpa cela. Bambang mencoba semua triknya: logika akuntansi, gangguan formulir pajak, bahkan mencoba meniru aksen Skotlandia Si Lonjong (yang hanya menghasilkan tatapan bingung dari kadal). Tidak ada yang berhasil. Kloning Kadal Kipas seolah tahu setiap langkahnya.
+
+Di tengah keputusasaan, mata Bambang tertuju pada kain lap bunga aster itu lagi. Dia teringat sesuatu yang dikatakan Profesor Agam tentang "rekalibrasi kromosom gepeng". Mungkinkah kain lap itu bukan alat curang, tapi... semacam penstabil? Alat bantu fokus untuk otak kloning yang rentan malfungsi?
+
+Dengan sisa keberanian terakhirnya, saat Kloning Kadal Kipas sedang fokus mengelap kartu Ratu Hati, Bambang dengan sigap meniup selembar tisu bekas dari sakunya ke arah kain lap itu. Tisu itu menempel di kain lap basah karena keringat kadal (atau cairan pelumas internal, siapa tahu?).
+
+Efeknya instan. Kloning Kadal Kipas membeku. Matanya berputar. Lalu, ia mulai mengeluarkan suara mendesis aneh, diikuti serangkaian klik dan kertak. Tangannya yang memegang kartu mulai bergetar hebat. Kartu-kartu berhamburan ke udara.
+
+"Interferensi matriks lap fokus!" seru Profesor Agam, panik. "Protokol darurat!"
+
+Tapi terlambat. Kloning Kadal Kipas, dalam kejang-kejang non-sinkronisasinya, secara tidak sengaja menunjuk ke arah Nyonya Esmeralda. Dari balik lipatan kulit gepengnya, sebuah proyektor mikro tersembunyi menembakkan sinar laser tipis ke arah kacamata Nyonya Esmeralda. Pantulan sinar itu mengenai anjing Chihuahua-nya, yang matanya tiba-tiba bersinar merah. Anjing itu menyalak dengan frekuensi tinggi yang hanya bisa didengar oleh kloning lain.
+
+Ternyata, Nyonya Esmeralda, seorang pensiunan insinyur telekomunikasi yang bosan, telah meretas sistem kontrol Profesor Agam. Anjing Chihuahua-nya adalah pemancar sinyal rahasia yang memberi tahu Nyonya Esmeralda kartu apa yang harus dimainkan melalui getaran subsonik yang hanya bisa dirasakan oleh perhiasan imitasi besarnya. Kemenangannya selama ini adalah hasil teknologi, bukan keberuntungan atau keahlian Cangkulan. Profesor Agam tahu, tapi tak bisa berbuat apa karena Nyonya Esmeralda mengancam akan melaporkan laboratorium ilegalnya ke asosiasi pecinta reptil gepeng.
+
+Kloning Kadal Kipas, setelah mengungkapkan semuanya secara tidak sengaja melalui malfungsi akibat tisu, akhirnya pingsan dengan posisi terlipat yang lebih gepeng dari sebelumnya.
+
+## Epilog di Pinggiran Akal Sehat
+
+Dengan terungkapnya kecurangan Nyonya Esmeralda dan pingsannya Kloning Kadal Kipas, Bambang Sudiro dinyatakan sebagai pemenang Kejuaraan Krio-Kromosom secara default. Hadiahnya, hak mengkloning Mesin Duplikat Delirium versi mini, terasa antiklimaks. Apa yang akan dilakukan seorang akuntan pajak dengan mesin kloning seukuran pemanggang roti yang mungkin hanya bisa menghasilkan hamster gepeng?
+
+Profesor Agam, merasa malu sekaligus lega karena rahasia Nyonya Esmeralda terbongkar, menawarkan Bambang hadiah alternatif: pasokan kerupuk udang impor seumur hidup. Bambang, yang sudah terlalu lelah untuk berpikir rasional, menerimanya.
+
+Sejak malam itu, Kopi Kelonengan menjadi sedikit lebih normal, atau setidaknya, tingkat keanehannya stabil. Nyonya Esmeralda dilarang ikut turnamen Cangkulan lagi, meskipun dia kadang terlihat mengintip dari balik jendela dengan Chihuahua-nya yang kini memakai kerah anti-sinyal. Profesor Agam terus menyempurnakan mesinnya, bermimpi suatu hari bisa mengkloning makhluk tiga dimensi yang tidak terobsesi dengan kartu remi.
+
+Dan Bambang Sudiro? Dia kembali ke firma "Hitung Mundur & Rekan", tetapi sesuatu dalam dirinya telah berubah. Kolom debit dan kredit terasa kurang menarik dibandingkan strategi Cangkulan melawan ayam gepeng. Sesekali, pada Jumat malam, dia akan menyelinap kembali ke Kopi Kelonengan, membawa sebungkus kerupuk udang impor, dan bermain beberapa putaran Cangkulan persahabatan dengan Gumpalan Gepeng Gamma dan kawan-kawan. Dia tidak pernah lagi memandang remeh kekuatan logika absurd dan bahaya tersembunyi dari kain lap bermotif bunga aster.
+
+---
+**Illustration:** "A dimly lit, cluttered laboratory behind a coffee shop. In the center, a bizarre, sparking cloning machine labeled 'Mesin Duplikat Delirium'. Around a round card table, a flustered accountant type (Bambang) plays cards against several hilariously flattened creatures: a pancake-like chicken, a cat resembling a doormat, and a very flat lizard wiping a playing card with a tiny flowery cloth. Professor Agam, a mad scientist figure, nervously watches nearby. In the background, a regal woman (Nyonya Esmeralda) whispers to her glowing-eyed Chihuahua. Style: Absurdist cartoon, reminiscent of Terry Gilliam animations, slightly chaotic."

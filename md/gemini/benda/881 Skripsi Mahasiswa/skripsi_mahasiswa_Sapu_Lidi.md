@@ -1,0 +1,58 @@
+# Tentang Debu Kosmik dan Keajaiban Sapu Lidi Warisan
+
+## Episode Pertama: Krisis Eksistensial di Tengah Tumpukan Kertas
+
+Bambang Purnomo sedang menatap nanar tumpukan kertas revisi skripsinya. Tumpukan itu sudah mencapai ketinggian yang mencemaskan, nyaris menyaingi koleksi botol kecap kosong di sudut kamarnya. Judul skripsinya, "Implikasi Fenomenologis Sapu Lidi dalam Diskursus Kebersihan Domestik Era Pascaindustri: Studi Kasus Kausalitas Antara Arah Sapuan dan Pola Migrasi Cicak Tembok," terdengar begitu megah saat pertama kali ia usulkan. Kini, setelah revisi ke-17 dari Profesor Djatmiko Wibisono, judul itu terasa seperti lelucon kosmik yang sengaja dirancang untuk menyiksanya secara perlahan.
+
+Profesor Djatmiko bukanlah dosen pembimbing biasa. Beliau adalah sosok eksentrik yang lebih sering membahas teori konspirasi tentang peradaban kutu debu purba atau efek medan magnet kulkas terhadap kualitas sinyal Wi-Fi daripada memberikan masukan konstruktif. Revisi terakhirnya berbunyi: "Bambang, tolong tambahkan analisis komparatif antara tekstur debu di bawah sofa dengan debu di atas lemari. Saya curiga ada perbedaan signifikan dalam komposisi mineralnya yang mungkin berkaitan dengan teori Big Bang. Lampirkan minimal 50 sampel debu dalam plastik klip."
+
+Bambang menghela napas panjang, suara napasnya nyaris tertelan oleh keheningan kamar kosnya yang berantakan. Satu-satunya teman setianya dalam perjuangan ini adalah Agnes. Agnes bukanlah pacar atau teman curhat manusia. Agnes adalah sebuah sapu lidi. Bukan sembarang sapu lidi, tapi sapu lidi warisan nenek buyutnya yang, menurut legenda keluarga yang samar-samar diingatnya, terbuat dari lidi pohon kelapa keramat yang pernah tersambar geledek tiga kali saat gerhana matahari cincin parsial. Gagangnya terbuat dari bambu kuning yang katanya pernah dipakai seorang pertapa sakti untuk menggaruk punggung. Tentu saja, Bambang tidak terlalu memercayai cerita itu, tapi Agnes memang terasa berbeda. Terkadang, saat ia benar-benar buntu, ia merasa ujung-ujung lidi Agnes seolah bergetar pelan, seolah ingin mengatakan sesuatu. Atau mungkin itu hanya efek kurang tidur dan terlalu banyak mengonsumsi mi instan rasa kaldu ayam yang sudah kedaluwarsa seminggu.
+
+"Agnes," gumam Bambang pada sapu lidi yang bersandar di dinding, "Menurutmu, apakah kutu debu benar-benar memiliki peradaban maju sebelum manusia? Dan apakah mereka punah karena perang nuklir skala mikro atau hanya karena semprotan insektisida?"
+
+Agnes, tentu saja, tidak menjawab. Hanya sehelai debu halus yang melayang turun dari langit-langit dan mendarat tepat di ujung salah satu lidinya. Bambang menganggap itu sebagai jawaban ambigu.
+
+## Episode Kedua: Sinyal-Sinyal Aneh dari Alam Sapu
+
+Hari-hari berlalu dalam kabut revisi dan keputusasaan. Bambang mencoba mengumpulkan sampel debu sesuai permintaan Profesor Djatmiko, sebuah tugas yang membuatnya merasa seperti arkeolog spesialis reruntuhan peradaban kamarnya sendiri. Ia menemukan remah keripik kentang yang mungkin berasal dari zaman Pleistosen kos-kosannya, sehelai rambut misterius yang warnanya tidak cocok dengan rambutnya sendiri (memicu paranoia singkat tentang penyusup malam hari), dan tentu saja, banyak sekali debu.
+
+Di tengah kekacauan itu, hal-hal aneh mulai terjadi di sekitar Agnes. Suatu sore, saat Bambang frustrasi karena tidak bisa menemukan kutipan penting dari buku "Filsafat Menyapu untuk Pemula" yang dipinjamnya dari perpustakaan tiga bulan lalu dan kini lenyap ditelan tumpukan barang, ia tanpa sengaja menyenggol Agnes. Sapu lidi itu terjatuh, dan saat Bambang mengangkatnya, ia menemukan buku yang dicarinya tergeletak di lantai, tepat di tempat Agnes tadi bersandar, terbuka di halaman yang berisi kutipan yang ia butuhkan. Kebetulan yang sangat, sangat spesifik.
+
+Lain waktu, laptop Bambang tiba-tiba *freeze* saat ia sedang mengetik bab metodologi penelitian (sebuah bab yang ia curigai ditulis oleh alien karena tingkat keabstrakan instruksi Profesor Djatmiko). Panik, ia menggebrak meja, menyebabkan Agnes yang lagi-lagi bersandar di dekatnya, terjatuh menimpa *keyboard*. Ajaibnya, laptop itu kembali normal, seolah tekanan dari gagang bambu Agnes adalah kombinasi tombol rahasia untuk mengatasi *error* sistem.
+
+Narator cerita ini (yang mungkin adalah Bambang sendiri dalam kondisi sedikit delusi akibat stres skripsi, atau mungkin entitas pengamat yang sama bingungnya) mulai bertanya-tanya. Apakah Agnes benar-benar hanya sapu lidi biasa? Atau apakah legenda keluarga tentang lidi tersambar petir itu menyimpan secuil kebenaran absurd? Mungkin getaran-getaran halus yang dirasakan Bambang bukanlah efek kafein, melainkan semacam komunikasi lintas dimensi antar benda mati? Pikiran ini segera ditepis sebagai omong kosong, tentu saja. Sapu lidi tidak berkomunikasi. Kecuali mungkin dalam metafora puitis yang Profesor Djatmiko pasti akan minta dianalisis pengaruhnya terhadap inflasi harga telur puyuh.
+
+Fokus Bambang tetap pada Profesor Djatmiko. Dosen itu adalah sumber segala masalahnya. Revisi-revisinya semakin hari semakin aneh. "Bambang, coba ukur tingkat kelembapan relatif udara sebelum dan sesudah menyapu dengan Agnes. Saya punya hipotesis bahwa gesekan lidi dapat memicu hujan mikro lokal di dalam ruangan." Atau, "Analisis potensi sapu lidi sebagai antena penangkap siaran radio AM dari dimensi lain. Cukup dekatkan ke radio tua, siapa tahu menangkap siaran berita dari Atlantis."
+
+## Episode Ketiga: Wahyu Kerupuk Udang Kuantum
+
+Revisi ke-23 datang bagai palu godam menghantam harapan Bambang yang sudah rapuh. Profesor Djatmiko, setelah tampaknya membaca jurnal fisika kuantum sambil sarapan bubur kacang hijau, meminta hal yang mustahil.
+
+"Bambang, anakku," tulisnya dalam email dengan subjek "PENEMUAN ABAD INI (MUNGKIN)", "Saya baru saja mendapat pencerahan. Ada kemungkinan inheren bahwa sapu lidi, terutama yang memiliki sejarah unik seperti Agnes (Anda pernah cerita kan soal petir?), berinteraksi dengan medan kuantum lokal. Saya ingin Anda membuktikan secara empiris dalam bab terakhir: bagaimana frekuensi sapuan Agnes dapat digunakan untuk memprediksi fluktuasi harga kerupuk udang di pasar induk Kramat Jati. Ini akan merevolusi studi kebersihan dan ekonomi mikro! Batas waktu: besok pagi."
+
+Bambang membaca email itu tiga kali. Kemudian ia tertawa. Tawa yang kering, getir, dan sedikit histeris. Memprediksi harga kerupuk udang dengan sapu lidi? Ini sudah melampaui batas absurditas. Ini adalah undangan terbuka menuju rumah sakit jiwa.
+
+Malam itu, dalam kondisi pasrah total, Bambang memutuskan untuk melakukan hal paling tidak produktif: membersihkan kamarnya. Bukan karena ingin memenuhi permintaan Profesor Djatmiko, tapi lebih karena ia butuh pelampiasan fisik. Ia meraih Agnes. Saat menyapu sudut ruangan yang paling berdebu, di bawah tumpukan majalah bekas dan kotak piza kosong, ia menemukan sebuah gulungan kertas tua. Itu adalah peta bintang peninggalan kakeknya, seorang pelaut eksentrik yang percaya bahwa rasi bintang bisa memprediksi kapan ikan teri akan muncul di permukaan laut.
+
+Iseng, Bambang membentangkan peta itu di lantai. Debu halus beterbangan. Ia mulai menyapu debu di atas peta itu dengan Agnes, gerakannya tanpa tujuan. Namun, ia memperhatikan sesuatu yang aneh. Ujung-ujung lidi Agnes, terutama yang tampak sedikit lebih hangus (bekas sambaran petir, mungkin?), secara konsisten menyapu debu ke arah konstelasi bintang yang tidak ia kenali. Sebuah gugusan bintang aneh yang diberi nama "Rasi Sendok Sayur Bengkok" oleh kakeknya.
+
+Tiba-tiba, sebuah bohlam imajiner meledak di atas kepala Bambang, disusul percikan ide gila. Ia teringat legenda Agnes dan sambaran petirnya. Ia teringat obsesi Profesor Djatmiko pada hal-hal aneh. Ia teringat revisi terakhir tentang kerupuk udang. Mungkinkah? Tidak, ini konyol. Tapi...
+
+Dengan semangat nekat orang yang sudah tidak punya apa-apa lagi untuk kehilangan, Bambang membuka laptopnya. Ia mencari data historis harga kerupuk udang Kramat Jati selama setahun terakhir. Lalu, ia membandingkannya dengan pola sapuan debu Agnes di atas Rasi Sendok Sayur Bengkok. Hasilnya... mencengangkan. Ada korelasi. Korelasi yang tidak masuk akal, melawan semua hukum statistik dan akal sehat, tapi ada di sana. Saat harga kerupuk udang naik, pola debu yang disapu Agnes cenderung membentuk spiral ke kanan. Saat turun, spiral ke kiri. Saat stabil, debu berkumpul membentuk gambar yang samar-samar mirip wajah Pak RT yang sedang cemberut.
+
+## Episode Keempat: Kelulusan yang Meragukan dan Masa Depan Agnes
+
+Bambang begadang semalaman, menuangkan 'penemuan' gilanya ke dalam bab terakhir skripsinya. Ia menggunakan jargon ilmiah sebanyak mungkin, mencampuradukkan teori kuantum (yang ia kutip dari Wikipedia), filsafat kebersihan (yang ia karang sendiri), dan analisis statistik harga kerupuk udang (yang secara ajaib cocok dengan pola sapuan Agnes). Ia menamakan bab itu: "Resonansi Lidi-Kuantum: Sapu Agnes sebagai Indikator Prognostik Fluktuasi Pasar Komoditas Maritim Berbasis Krustasea (Studi Kasus: Kerupuk Udang)."
+
+Paginya, dengan mata merah dan jantung berdebar, ia menyerahkan jilidan skripsi terakhirnya kepada Profesor Djatmiko. Sang profesor menerimanya dengan skeptis, lalu mulai membaca bab terakhir. Ekspresinya berubah dari bingung, menjadi tertarik, lalu terbelalak kaget.
+
+"Bambang..." Profesor Djatmiko meletakkan skripsi itu perlahan. "Ini... ini... luar biasa! Prediksi Anda tentang kenaikan harga kerupuk udang minggu depan karena konjungsi Rasi Sendok Sayur Bengkok dengan Nebula Kepala Udang... sangat berani! Sangat... masuk akal, dalam konteks tertentu yang hanya bisa dipahami oleh para visioner!"
+
+Belakangan, Bambang baru tahu bahwa Profesor Djatmiko adalah investor rahasia yang sangat fanatik pada perdagangan berjangka kerupuk udang. 'Penemuan' Bambang memberinya 'validasi ilmiah' untuk intuisi pasarnya yang selama ini dianggap aneh oleh rekan-rekannya.
+
+Bambang Purnomo lulus dengan nilai A+ dan pujian *cum laude* (atau lebih tepatnya *absurde laude*). Skripsinya menjadi legenda urban di kampus, dikutip dalam berbagai seminar tentang "Pemikiran Lintas Disiplin yang Berani" meskipun tidak ada seorang pun, termasuk Bambang dan Profesor Djatmiko, yang benar-benar bisa menjelaskan bagaimana sapu lidi bisa memprediksi harga kerupuk udang.
+
+Dan Agnes? Ia kembali bersandar di sudut kamar kos Bambang yang kini sedikit lebih rapi. Apakah ia benar-benar sapu ajaib? Apakah lidi tersambar petir itu adalah kunci menuju pemahaman pasar komoditas? Atau apakah semua itu hanyalah rangkaian kebetulan yang luar biasa, yang diinterpretasikan secara liar oleh seorang mahasiswa stres dan seorang dosen eksentrik? Narator tidak bisa memastikannya. Tapi yang jelas, setiap kali Bambang melihat Agnes, ia merasa sedikit merinding, dan entah kenapa, jadi ingin makan kerupuk udang.
+
+---
+**Illustration:** "An extremely stressed university student, Bambang, is frantically sweeping an old star chart spread on his messy dorm room floor with an ancient-looking broom ('Agnes'). The broom's straw tips are glowing faintly and consistently pushing dust towards a bizarre constellation labeled 'Rasi Sendok Sayur Bengkok' (The Bent Ladle Constellation). Floating thought bubbles around Bambang's head show stock market graphs labeled 'Kerupuk Udang Price Index'. In the background, his eccentric professor, Professor Djatmiko, peeks through the door with a look of manic discovery on his face, holding a bag of shrimp crackers. The style should be whimsical, slightly chaotic, and cartoonish, capturing the absurd humor."

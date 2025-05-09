@@ -1,0 +1,152 @@
+# Kegaduhan Kartu Dan Kaus Kaki Sinkron
+
+Di kota Kromatikon yang warnanya selalu berubah sesuai mood kolektif warganya (yang seringkali kacau), seorang pelancong malang bernama Glembus Pustule mendapati dirinya terseret ke dalam turnamen tahunan Kromatiklaps, permainan kartu yang aturannya tampak ditulis oleh seekor babun mabuk di atas serbet basah. Sementara ia berjuang memahami kartu-kartu aneh yang bisa mengubah warna janggut lawan atau memanggil kawanan flamingo imajiner, hidupnya semakin rumit oleh Sistem Pengumuman Publik kota yang terlalu bersemangat, yang tidak hanya mengumumkan jadwal pembersihan selokan tapi juga memberikan komentar pedas tentang pilihan strateginya dalam bermain kartu, sambil menghitung mundur menuju peristiwa misterius yang hanya dikenal sebagai "Sinkronisasi Kaus Kaki Serentak".
+
+## Selamat Datang (Atau Tidak Begitu Selamat) di Kromatikon
+
+Glembus Pustule tiba di Kromatikon bukan karena keinginan pribadi, melainkan karena kombinasi yang kurang menguntungkan antara jadwal kereta api yang ditulis dalam font Wingdings dan seekor merpati pos yang menderita disorientasi arah parah. Kota itu sendiri tampak seperti percobaan seorang dewa yang baru belajar menggunakan palet warna dan memutuskan untuk mencoba semuanya sekaligus. Bangunan-bangunan berganti warna dari magenta menyala menjadi hijau lumut muram dalam hitungan detik, tampaknya merespons gejolak emosi kolektif penduduknya. Saat Glembus melangkah keluar dari stasiun (yang saat itu berwarna kuning telur busuk yang mencurigakan), ia disambut bukan oleh komite penyambutan, melainkan oleh sebuah pengumuman yang menggelegar dari pengeras suara berbentuk kembang kol raksasa yang tertanam di trotoar.
+
+"*PERHATIAN, WARGA DAN PENGUNJUNG YANG KURANG BERUNTUNG! Turnamen Kromatiklaps Tahunan Ke-734 akan segera dimulai! Partisipasi bersifat... yah, katakan saja sangat dianjurkan. Kegagalan untuk berpartisipasi dapat mengakibatkan penalti ringan seperti pengecatan ulang properti Anda dengan warna krem pucat atau kewajiban mendengarkan puisi karya penyair lokal kita, Blorfus Ingusan, selama 72 jam tanpa henti. Meja pendaftaran ada di alun-alun utama, di sebelah patung pendiri kota yang terkenal sedang bergulat dengan seekor badger.*"
+
+Glembus, yang tidak memiliki properti di Kromatikon dan sangat tidak ingin mendengarkan puisi selama tiga hari (terutama dari seseorang bernama Blorfus Ingusan), merasa sedikit tertekan. Alun-alun utama, yang saat ia capai sudah berubah warna menjadi biru kobalt yang menenangkan (atau mungkin menindas, Glembus belum yakin), dipenuhi kerumunan orang yang tampak sama bingungnya atau sama pasrahnya. Meja pendaftaran dijaga oleh seorang wanita dengan rambut ditata menyerupai sarang burung murai yang sedang marah. Namanya, menurut lencana yang disematkan miring di blusnya, adalah Klemensia Serpihan.
+
+"Nama?" tanya Klemensia tanpa mengangkat kepala, sibuk mencoba memisahkan setumpuk kartu yang tampaknya saling menempel dengan zat lengket berwarna ungu.
+
+"Glembus Pustule," jawab Glembus.
+
+"Pustule, ya? Keluarga Pustule dari Lembah Jamur Berdendang?" Klemensia akhirnya mendongak, matanya menyipit.
+
+"Eh, tidak. Saya rasa tidak ada hubungannya," kata Glembus. "Saya hanya... tersesat."
+
+"Semua orang di sini tersesat pada awalnya," gumam Klemensia, menyodorkan setumpuk kartu serupa kepada Glembus. "Ini dek awalmu. Aturannya sederhana: tidak ada aturan yang benar-benar tetap. Kecuali aturan bahwa aturan bisa berubah kapan saja tanpa pemberitahuan. Terutama jika Nyonya Krepitasi sedang dalam mood tertentu."
+
+"Nyonya Krepitasi?" tanya Glembus, merasakan firasat buruk menjalari tulang punggungnya seperti siput dingin.
+
+Sebelum Klemensia sempat menjawab, suara pengumuman menggelegar lagi, kali ini dengan nada yang lebih riang, hampir histeris.
+
+"*PENGUMUMAN PENTING! Departemen Informasi Auditif Publik Kromatikon dengan bangga mengumumkan bahwa hitungan mundur menuju Sinkronisasi Kaus Kaki Serentak Tahunan telah dimulai! Tepat 500 siklus pengumuman lagi! Pastikan kaus kaki Anda siap! Dan bagi pendatang baru, Glembus Pustule, selamat datang! Kartu pertamamu sebaiknya bukan 'Flamingo Khayalan', itu langkah pemula yang menyedihkan.*"
+
+Glembus membeku. Bagaimana suara itu tahu namanya? Dan apa pula Sinkronisasi Kaus Kaki Serentak itu? Ia melirik kartu di tangannya. Salah satunya memang bergambar flamingo merah muda yang mengenakan kacamata hitam dan tampak mencibir. Ini akan menjadi hari yang panjang, pikir Glembus, dan kemungkinan besar sangat aneh.
+
+## Kromatiklaps: Lebih Rumit dari Merakit Lemari Swedia di Bawah Air
+
+Permainan Kromatiklaps dimulai serentak di seluruh alun-alun. Meja-meja lipat bermunculan entah dari mana, masing-masing dengan dua kursi yang tidak serasi. Glembus mendapati dirinya duduk berhadapan dengan seorang pria tua yang janggutnya dikepang menjadi tiga bagian dan dihiasi lonceng-lonceng kecil yang berdentang setiap kali ia menghela napas (yang sering ia lakukan). Namanya, Glembus tidak pernah tahu, karena pria itu hanya berkomunikasi melalui serangkaian dengusan dan kerutan dahi yang kompleks. Ia tampak seperti filsuf yang kehilangan kata-katanya dan memutuskan untuk menggantinya dengan aksesori janggut yang berisik.
+
+Aturan permainan, sejauh yang bisa Glembus pahami dari gumaman Klemensia dan teriakan acak dari pemain lain, melibatkan upaya untuk mengumpulkan set kartu dengan tema warna yang paling tidak cocok satu sama lain, sambil menghindari kartu "Bencana Kecil" seperti "Kopi Tumpah di Celana Baru" atau "Kunci Mobil Hilang Tepat Saat Hujan Deras". Namun, ada kartu "Intervensi Auditif" yang bisa dimainkan kapan saja, yang memicu pengumuman publik acak yang dapat mengubah aturan sementara, menukar kartu antar pemain, atau sekadar mengomentari betapa buruknya selera berpakaian seseorang. Konsep 'tema warna yang tidak cocok' saja sudah cukup membingungkan di kota yang bangunannya bisa berubah dari 'biru elektrik' menjadi 'kuning mustard basi' dalam waktu yang dibutuhkan untuk bersin.
+
+"Baiklah," Glembus bergumam pada dirinya sendiri, mencoba menyusun strategi di tengah kekacauan visual dan auditif. "Jika aku bisa mengumpulkan Merah Jambu Menjijikkan, Hijau Kotoran Burung, dan Coklat Lumpur... itu seharusnya cukup kontras, kan?"
+
+"*PERHATIAN PEMAIN DI MEJA 17!*," suara dari kembang kol raksasa itu menggelegar, membuat Glembus melompat dan hampir menelan kartu 'Flamingo Khayalan'-nya. Pria tua di seberangnya hanya mendengus, sebuah dengusan yang Glembus tafsirkan sebagai campuran antara "sudah biasa" dan "kenapa saya tidak pensiun ke tempat yang lebih tenang seperti gunung berapi aktif?". "*Glembus Pustule, kombinasi warna yang Anda rencanakan secara estetika sangat mengganggu. Bahkan untuk standar Kromatikon. Sebagai penalti, semua kartu coklat Anda sekarang dianggap berwarna ungu lavender. Semoga berhasil menemukan kontras dengan itu.*"
+
+Kartu-kartu di tangan Glembus berkilauan sesaat dengan cahaya ungu yang aneh, dan benar saja, kartu "Coklat Lumpur" miliknya kini menampilkan gambar genangan lumpur berwarna ungu muda yang secara objektif mengerikan. Pria tua itu terkekeh pelan, lonceng di janggutnya berdentang riang seperti paduan suara peri kecil yang sedang mengejek. Glembus mulai curiga sistem pengumuman ini memiliki selera humor yang sangat spesifik dan agak kejam.
+
+Permainan berlanjut dengan cara yang sama kacaunya. Glembus, mencoba membalas, memainkan kartu "Perubahan Gravitasi Lokal Sementara". Efeknya tidak spektakuler seperti yang ia harapkan. Cangkir teh pria tua itu hanya melayang beberapa senti di udara, berputar malas seperti penari balet yang kelebihan berat badan, sebelum jatuh kembali ke meja dengan bunyi 'gedebuk' yang tidak memuaskan. Pria tua itu membalas dengan kartu "Serangan Amnesia Minor", sebuah kartu bergambar otak kartun dengan plester di atasnya. Glembus tiba-tiba merasa sangat bingung. Mengapa ia ada di sini? Siapa pria berjanggut lonceng ini? Dan mengapa ia memegang kartu bergambar flamingo yang tampak begitu sombong? Amnesia itu berlangsung sekitar tiga puluh detik, cukup lama untuk membuat Glembus kehilangan gilirannya dan pria tua itu berhasil mengumpulkan satu set warna 'Pelangi Pudar' yang meragukan.
+
+Suara pengumuman terus menginterupsi dengan frekuensi yang mengkhawatirkan, seolah-olah operatornya dibayar per kata.
+
+"*PENGINGAT: Tinggal 450 siklus pengumuman menuju Sinkronisasi Kaus Kaki Serentak! Apakah kaus kaki Anda sudah dipasangkan dengan benar? Ingat, kaus kaki belang tidak cocok dengan kaus kaki polkadot kecuali hari Selasa ketiga setiap bulan ganjil. Departemen tidak bertanggung jawab atas kaus kaki tunggal yang merasa kesepian atau memulai pemberontakan kecil di laci.*"
+
+"*UPDATE CUACA LOKAL: Peluang 70% hujan kecap asin di sektor barat daya alun-alun. Pemain di area tersebut disarankan menyiapkan payung atau kerupuk. Atau keduanya, jika Anda ambisius.*" Glembus bersyukur mejanya berada di sektor timur laut.
+
+"*PESAN UNTUK KLEMENSIA SERPIHAN DI MEJA PENDAFTARAN: Stok kartu 'Kesialan Birokratis Tak Terduga' Anda hampir habis. Efeknya termasuk formulir pajak yang muncul tiba-tiba, panggilan tak terjawab dari penagih utang imajiner, dan keharusan mengisi survei kepuasan pelanggan tentang kualitas udara di toilet umum. Mohon segera restock sebelum audit formulir internal pukul tiga sore.*"
+
+Klemensia, dari seberang alun-alun, hanya melambaikan tangan dengan lelah ke arah pengeras suara kembang kol, sebuah gestur yang menyiratkan hubungan panjang dan rumit dengan sistem pengumuman tersebut.
+
+Glembus mulai curiga bahwa permainan ini kurang tentang strategi kartu dan lebih tentang daya tahan psikologis terhadap gangguan konstan dan absurditas murni. Ia juga semakin penasaran dengan Nyonya Krepitasi, sosok misterius yang namanya disebut-sebut sebagai penguasa frekuensi radio dan kemungkinan besar memiliki koleksi kaus kaki yang sangat terorganisir.
+
+## Audiensi dengan Sang Ratu Frekuensi
+
+Merasa frustrasi dengan permainan yang terasa seperti mimpi demam yang dirancang oleh komite dan pengumuman yang semakin pribadi ("*Glembus Pustule, gaya rambut Anda hari ini mengingatkan kami pada landak yang baru saja tersengat listrik setelah mencoba mengisi daya ponselnya dengan lemon. Mungkin coba sedikit pomade? Atau topi? Topi besar.*"), Glembus memutuskan untuk mengambil jeda strategis. Dengan alasan perlu mencari toilet (alasan yang sepenuhnya jujur, mengingat efek samping kartu "Hidrasi Berlebihan Mendadak" yang baru saja ia mainkan tanpa sengaja saat mencoba menggaruk hidungnya), ia menyelinap menjauh dari mejanya. Pria tua berjanggut lonceng tampak tidak peduli; ia kini sedang terlibat dalam percakapan satu arah yang intens dengan kartu flamingo Glembus, tampaknya mencoba meyakinkannya tentang manfaat investasi jangka panjang di properti tepi pantai.
+
+Mengikuti kabel-kabel tebal berwarna pelangi yang menjalar dari pengeras suara kembang kol seperti akar logam raksasa, Glembus sampai di sebuah gedung yang tampak mencolok karena... biasa saja. Di antara bangunan-bangunan berwarna bunglon yang terus berubah, gedung ini tetap berwarna abu-abu kusam yang membosankan, seolah menolak ikut serta dalam pesta warna kota. Plakat di depannya, yang terbuat dari kuningan yang sedikit ternoda, bertuliskan: "Departemen Informasi Auditif Publik Kromatikon - Menyiarkan Kebisingan Berkualitas Sejak Entah Kapan". Pintunya terbuka sedikit, mengeluarkan dengungan rendah yang konstan dan bau samar ozon, semir sepatu, dan mungkin sedikit teh kamomil basi.
+
+Dengan hati-hati, Glembus mendorong pintu itu. Di dalamnya, ia menemukan sebuah ruangan yang tampak seperti kokpit pesawat luar angkasa yang dirancang oleh seorang penimbun kompulsif. Tombol-tombol berkilauan dalam berbagai warna dan ukuran, tuas-tuas menjulang seperti hutan logam mini, layar-layar berkedip menampilkan grafik yang tidak dapat dipahami dan sesekali resep kue jahe, dan mikrofon berbagai bentuk (dari model antik berlapis krom hingga sesuatu yang tampak seperti sikat toilet yang dimodifikasi) tersebar di mana-mana. Di tengah semua kekacauan teknologi itu duduk seorang wanita paruh baya dengan kacamata berbingkai tanduk tebal yang bertengger di ujung hidungnya dan ekspresi wajah yang menunjukkan bahwa ia baru saja memenangkan argumen sengit dengan sebuah stapler mengenai superioritas klip kertas. Ini pastilah Nyonya Krepitasi.
+
+"Permisi?" Glembus memulai dengan ragu, merasa seperti penyusup di kuil kebisingan.
+
+Nyonya Krepitasi menoleh, tatapannya setajam pemotong laser yang baru diasah. "Ah, Glembus Pustule. Subjek Prediksi #47B. Saya sudah menunggu Anda. Atau lebih tepatnya, algoritma prediktif probabilistik saya yang memperkirakan kemungkinan 87,4% Anda akan mencari sumber gangguan auditif dalam 20 siklus pengumuman berikutnya, dengan margin kesalahan plus minus aroma kopi basi. Anda sedikit terlambat dari proyeksi median."
+
+"Eh, ya. Maaf," Glembus tergagap, tidak yakin harus lebih terkesan atau terintimidasi oleh algoritma prediktif itu. "Saya hanya ingin bertanya... apa sebenarnya tujuan semua ini? Permainan kartu yang aturannya berubah-ubah? Pengumuman tentang kaus kaki?"
+
+Nyonya Krepitasi terkekeh, suara yang mirip kerikil digiling dalam blender kopi. "Tujuan? Anak muda, Anda berpikir terlalu linier, seperti rel kereta api yang lurus dan membosankan. Kromatikon tidak beroperasi berdasarkan 'tujuan' dalam pengertian kamus standar Anda. Kami beroperasi berdasarkan... *irama*. Getaran kosmik lokal. Kromatiklaps adalah generator kekacauan terkontrol kami, sebuah mesin Brown untuk semangat komunal. Pengumuman adalah metronomnya, penentu denyut nadinya. Ini menjaga kota tetap... *menarik*."
+
+"Menarik?" ulang Glembus. "Saya lebih menggambarkannya sebagai 'membingungkan secara fundamental dan sedikit membuat sakit kepala'."
+
+"Persis!" seru Nyonya Krepitasi, matanya berbinar berbahaya di balik kacamatanya yang tebal. "Kebingungan adalah pupuk bagi kreativitas! Atau setidaknya, itu membuat orang tidak terlalu memperhatikan kenaikan pajak saluran pembuangan baru atau fakta bahwa patung pendiri kota itu sebenarnya sedang kalah bergulat dengan badger tersebut." Ia mencondongkan tubuh ke depan, suaranya berbisik konspiratif, bau ozon semakin kuat. "Dan Sinkronisasi Kaus Kaki Serentak? Itu adalah puncak mahakarya auditif kami! *Magnum opus* frekuensi rendah!"
+
+"Jadi apa yang sebenarnya terjadi saat itu?" tanya Glembus, merasa campuran antara rasa ingin tahu yang morbid dan keinginan kuat untuk berada di tempat lain, di mana saja.
+
+"Ah, itu rahasia departemen tingkat Kaus Kaki Merah!" Nyonya Krepitasi tersenyum licik, memperlihatkan gigi yang sedikit terlalu putih. "Tapi saya bisa memberitahu Anda ini: ini melibatkan harmonisasi resonansi serat kapas dan poliester dalam skala kota. Dan mungkin sedikit kejutan listrik statis yang tidak berbahaya namun cukup untuk membuat kucing Anda melompat ke langit-langit. Sekarang, kembalilah ke permainanmu. Tinggal 300 siklus lagi, berikan atau ambil beberapa interupsi iklan layanan masyarakat tentang bahaya menyisir rambut dengan garpu. Dan coba gunakan kartu 'Panggilan Telepon Misterius dari Nomor Tidak Dikenal'. Efeknya selalu lucu, terutama jika targetnya sedang mencoba berkonsentrasi."
+
+Sebelum Glembus bisa memproses informasi tentang serat kapas atau bertanya lebih lanjut tentang iklan layanan masyarakat garpu, Nyonya Krepitasi menekan sebuah tombol besar berwarna merah menyala dengan tulisan "JANGAN DITEKAN KECUALI ANDA BENAR-BENAR INGIN". Sirene meraung singkat, cukup untuk membuat beberapa mikrofon bergetar simpatik, dan suara pengumuman kembali menggelegar dari luar, kali ini dengan efek gema tiga lapis yang berlebihan.
+
+"*PERINGATAN CUACA MENDADAK! Hujan ikan teri asin yang tidak terjadwal diperkirakan akan segera melanda alun-alun! Sumbernya masih dalam penyelidikan, kemungkinan besar dari kartu 'Kejutan Bahari' yang dimainkan di Meja 3! Berlindunglah di bawah meja atau gunakan lawan main Anda sebagai perisai non-konsensual! Ini bukan latihan! Kecuali jika Anda menganggap dihujani ikan sebagai bentuk latihan kesabaran!*"
+
+Glembus menghela napas panjang. Sepertinya ia tidak akan mendapatkan jawaban yang koheren atau memuaskan hari ini. Ia berbalik untuk kembali ke alun-alun, tepat pada waktunya untuk melihat beberapa ikan kecil berwarna perak yang tampak kebingungan mulai berjatuhan dari langit yang kini berwarna oranye terang seperti jus jeruk keprok. Setidaknya bukan hujan garpu.
+
+## Menuju Sinkronisasi: Flamingo, Ikan Teri, dan Kaus Kaki
+
+Kembali ke meja permainan, Glembus disambut oleh pemandangan yang bahkan lebih sureal dari sebelumnya. Pria tua berjanggut lonceng kini mengenakan topi darurat yang terbuat dari beberapa ikan teri yang diikat bersama dengan tali sepatu cadangan, memberikan aroma laut yang kuat pada penampilannya yang sudah eksentrik. Kartu flamingo Glembus, yang entah bagaimana berhasil menghindari hujan ikan, tampak sedang mencoba menjelaskan teori relativitas umum kepada seekor ikan teri yang mendarat telentang di atas meja, menggeliat-geliat putus asa. Alun-alun kini dipenuhi bau amis yang menyengat dan keluhan para pemain yang mencoba melindungi kartu berharga mereka (seperti 'Kupon Diskon 10% untuk Pembelian Alpukat Berikutnya') dari serangan udara bersisik itu.
+
+"*TINGGAL 150 SIKLUS PENGUMUMAN MENUJU SINKRONISASI KAUS KAKI SERENTAK!*," suara itu mengumumkan dengan nada penuh semangat yang tidak pada tempatnya, seolah hujan ikan teri adalah bagian dari program hiburan terjadwal. "*Pastikan kaus kaki kiri Anda mengetahui apa yang dilakukan kaus kaki kanan Anda! Koordinasi adalah kunci! Kegagalan koordinasi dapat mengakibatkan salah langkah memalukan atau keinginan tiba-tiba untuk menari tango!*"
+
+Permainan Kromatiklaps menjadi semakin tidak terkendali, aturannya melunak dan meregang seperti permen karet di bawah terik matahari. Kartu-kartu baru yang lebih aneh muncul entah dari mana. Glembus mendapatkan kartu "Pembatalan Hukum Gravitasi Sementara Untuk Objek Berwarna Biru", yang ia mainkan dengan sedikit ragu. Efeknya langsung terlihat: beberapa pemain yang sial mengenakan kemeja biru atau topi biru tiba-tiba melayang tak terkendali beberapa meter di atas tanah, berputar pelan sambil mengumpat atau mencoba menavigasi menggunakan payung mereka. Lawannya, pria tua itu, membalas dengan kartu yang lebih membingungkan: "Pertukaran Kepribadian Singkat Dengan Tanaman Pot Terdekat". Akibatnya, pria tua itu tiba-tiba menjadi sangat diam, matanya menatap kosong ke kejauhan, dan kulitnya tampak sedikit menghijau, seolah sedang berfotosintesis dengan tenang. Sementara itu, pot kaktus berduri di dekat meja mereka mulai bergumam tentang sakit punggung dan kebutuhan mendesak akan pupuk kompos berkualitas tinggi. Pertukaran itu berlangsung selama sekitar lima menit sebelum keduanya kembali normal, meskipun pria tua itu sekarang memiliki keinginan aneh untuk disiram air secara teratur.
+
+Glembus, didorong oleh saran Nyonya Krepitasi yang menggema di benaknya (dan sedikit putus asa untuk melakukan sesuatu yang menarik), memutuskan untuk memainkan kartu "Panggilan Telepon Misterius dari Nomor Tidak Dikenal". Seketika, suara dering polifonik yang mengerikan – campuran antara lagu tema opera sabun tahun 80-an dan suara kucing berkelahi – meledak dari saku pria tua itu. Dengan susah payah, pria itu mengeluarkan sebuah telepon genggam model lama yang besar dan berat, tampak terbuat dari batu bata yang dicat hitam. Ia mengangkatnya dengan ragu ke telinganya yang kini sedikit lebih runcing.
+
+"Halo?... Ya?... Siapa ini?... Astaga, bukan Anda lagi!... Penawaran asuransi untuk hewan peliharaan imajiner? Tidak, saya sudah bilang, saya tidak punya... Ya, flamingo itu bukan milik saya, itu kartu sialan!... Tidak, saya tidak tertarik dengan garansi perpanjangan untuk topi ikan teri saya yang baru! Ini bahkan belum kering! Selamat tinggal dan jangan telepon lagi!" Pria itu membanting telepon batu bata itu ke meja dengan kesal, menyebabkan beberapa lonceng di janggutnya copot dan memantul dengan bunyi 'ting' yang menyedihkan.
+
+Suara pengumuman terdengar lagi, kali ini dengan nada geli yang jelas. "*PANGGILAN TELEPON YANG SANGAT MENARIK DI MEJA 17! Tampaknya seseorang butuh perlindungan asuransi untuk flamingo imajinernya! Mungkin Glembus Pustule bisa menawarkan polis dengan premi rendah? Ngomong-ngomong, hitungan mundur berlanjut! Tinggal 50 siklus lagi menuju momen yang ditunggu-tunggu! SIAPKAN KAUS KAKI ANDA! Ulangi: SIAPKAN KAUS KAKI ANDA!*"
+
+Ketegangan – atau mungkin hanya kebingungan massal yang mencapai tingkat baru – di alun-alun mencapai puncaknya. Orang-orang mulai memeriksa kaus kaki mereka dengan gugup, meluruskan lipatan, memastikan pasangannya serasi (atau sengaja tidak serasi, tergantung interpretasi mereka terhadap instruksi yang ambigu). Beberapa mencoba menyembunyikan kaki mereka di bawah meja seolah-olah kaus kaki mereka akan melompat dan melakukan sesuatu yang memalukan. Klemensia Serpihan terlihat sedang sibuk membagikan kaus kaki bergaris-garis berwarna cerah dari sebuah karung goni besar, seperti Sinterklas yang sedikit bingung dan terobsesi dengan alas kaki.
+
+Glembus menatap kartu terakhir di tangannya. Kartu itu sangat sederhana dibandingkan kartu-kartu lain yang penuh gambar aneh dan teks instruksi yang berbelit-belit. Kartu ini hanya berwarna putih polos dengan tulisan hitam tebal di tengahnya: "Tombol Merah Besar". Tidak ada gambar tombol, tidak ada penjelasan efeknya. Hanya tulisan itu. Di sudut kanan bawah kartu, hampir tidak terlihat, ada ikon kecil berupa kaus kaki bergaris tunggal.
+
+"*SEPULUH... SEMBILAN... DELAPAN...*," suara pengumuman memulai hitungan mundur akhir, nadanya kini penuh antisipasi dramatis, seolah-olah alam semesta akan segera dilipat menjadi origami angsa.
+
+Glembus memandang pria tua di seberangnya, yang kini sedang frustrasi mencoba menempelkan kembali lonceng ke janggutnya dengan sisa permen karet bekas dari bawah meja. Ia memandang ke sekeliling alun-alun yang kini merupakan pemandangan kekacauan murni: genangan air asin berbau ikan teri, beberapa orang masih melayang dengan canggung, tanaman pot yang mengomel, dan kerumunan orang yang mencengkeram pergelangan kaki mereka seolah mengharapkan wahyu kaus kaki.
+
+"*TUJUH... ENAM... LIMA...*," Gema suara itu memantul di antara bangunan-bangunan yang kini berkedip-kedip dalam pola warna acak yang memusingkan.
+
+Entah didorong oleh naluri bertahan hidup yang aneh, kelelahan mental total, atau sekadar keinginan untuk mengakhiri semua ini, Glembus menarik napas dalam-dalam dan memainkan kartu terakhirnya. Ia meletakkan kartu "Tombol Merah Besar" di tengah meja dengan ketukan pelan.
+
+"*EMPAT... TIGA... DUA...*,"
+
+Tidak ada yang terjadi. Tidak ada kilatan cahaya. Tidak ada suara ledakan. Tombol merah besar tidak muncul entah dari mana. Pria tua itu hanya menatap kartu itu dengan bingung, lalu kembali mencoba memperbaiki janggutnya.
+
+"*SATU!*," raung suara pengumuman dengan kekuatan penuh. "*SELAMAT DATANG DI SINKRONISASI KAUS KAKI SERENTAK KE-734! RASAKAN HARMONISASI SERATNYA!*"
+
+## Anti-Klimaks Kaus Kaki dan Kepergian yang Canggung
+
+Saat kata "SERENTAK" menggema dan memudar di seluruh alun-alun, terjadi... hampir tidak ada apa-apa. Selama sepersekian detik yang terasa sangat lama, semua orang merasakan sengatan listrik statis yang samar dan sedikit menggelitik, jenis yang biasa Anda dapatkan setelah berjalan di atas karpet wol tebal di musim kemarau sambil menyeret kaki. Rambut beberapa orang berdiri sedikit di ujungnya. Beberapa lonceng di janggut pria tua itu berdenting serempak dengan nada C kres yang aneh. Dan itulah intinya. Tidak ada tarian kaus kaki massal, tidak ada pertukaran kaus kaki antar dimensi, tidak ada wahyu kosmik yang diungkapkan melalui pola rajutan. Hanya sedikit listrik statis.
+
+Keheningan canggung yang pekat menyelimuti alun-alun, hanya dipecahkan oleh suara 'plop' basah dari ikan teri terakhir yang jatuh dari langit dan mendarat tepat di atas tatanan rambut Klemensia yang sudah seperti sarang burung.
+
+Lalu, suara pengumuman kembali, kali ini dengan nada yang terdengar datar dan sedikit kecewa, seperti seorang penyihir yang mantra terbesarnya hanya menghasilkan kepulan asap ungu kecil. "*Sinkronisasi Kaus Kaki Serentak Ke-734 telah selesai. Hasil: tingkat keselarasan statis serat mencapai 98,7%. Sedikit di bawah target optimal 99%, tapi masih dalam batas toleransi yang dapat diterima. Terima kasih atas partisipasi Anda dalam menjaga keseimbangan elektrostatik kota. Turnamen Kromatiklaps sekarang resmi berakhir. Silakan kumpulkan ikan teri Anda saat keluar.*"
+
+Tiba-tiba, kartu "Tombol Merah Besar" di depan Glembus mulai bersinar dengan cahaya putih lembut. Tulisan di atasnya berkedip dan berubah menjadi: "PEMENANG DEFAULT KARENA MEMICU PROSEDUR KEAMANAN ANTI-KLIMAKS SUB-RUTIN 7-GAMMA". Rupanya, memainkan kartu itu tepat sebelum puncak acara telah memicu semacam mekanisme gagal-aman yang dirancang untuk mencegah... yah, Glembus tidak tahu apa, mungkin mencegah Sinkronisasi menjadi terlalu menarik.
+
+Pria tua di seberang meja mendengus untuk terakhir kalinya, sebuah dengusan yang mengandung makna filosofis mendalam tentang kesia-siaan usaha manusia (atau mungkin hanya karena ia menginjak ikan teri). Ia mengangkat bahu, lalu mulai mengumpulkan ikan teri dari topinya ke dalam sakunya seolah itu adalah hadiah hiburan yang sangat berharga.
+
+Klemensia Serpihan, setelah dengan hati-hati melepaskan ikan teri dari rambutnya, mendekati Glembus. Ia membawa sebuah piala kecil yang jelas-jelas terbuat dari beberapa kaleng minuman bekas yang direkatkan dan dihiasi beberapa kaus kaki bayi beraneka warna. "Selamat, Tuan Pustule. Anda menang." Nada suaranya menyiratkan bahwa 'menang' dalam konteks ini adalah konsep yang sangat relatif.
+
+"Menang apa sebenarnya?" tanya Glembus, masih mencoba memproses ketidakberartian acara puncak tadi dan fakta bahwa ia menang karena secara tidak sengaja membuat acara itu semakin tidak berarti.
+
+"Menang... Kromatiklaps?" jawab Klemensia, terdengar tidak yakin seolah ia baru saja mengarangnya. "Hadiahnya adalah piala ini dan hak istimewa untuk meninggalkan Kromatikon segera tanpa harus mendengarkan sesi pembacaan puisi epik tiga hari oleh Blorfus Ingusan tentang tragedi kehilangan penjepit kertas favoritnya."
+
+Bagi Glembus, hadiah kedua terdengar jauh lebih menarik daripada piala kaleng penyok itu. Ia menerima piala itu dengan sopan, mencoba untuk tidak memikirkan dari mana asal kaus kaki bayi itu.
+
+"Apakah ini... apakah hal seperti ini terjadi setiap tahun?" tanya Glembus, merasa perlu konfirmasi bahwa ia tidak mengalami halusinasi massal yang disebabkan oleh kombinasi warna yang berubah-ubah dan bau ikan.
+
+"Oh, ya," kata Klemensia dengan santai, seolah sedang membahas cuaca. "Setiap tahun berbeda, tentu saja. Tergantung pada imajinasi Nyonya Krepitasi dan data apa yang dimasukkan ke Algoritma Sinkronisasi. Tahun lalu, semua orang di kota tiba-tiba memiliki keinginan kuat yang tak tertahankan untuk makan acar bawang bombay selama 24 jam. Tahun sebelumnya, semua tali sepatu di kota secara spontan mengikat diri menjadi simpul kupu-kupu ganda yang sangat rumit. Anda tidak pernah tahu apa yang akan Nyonya Krepitasi pikirkan selanjutnya. Dia pernah mencoba sinkronisasi berbasis aroma roti panggang, tapi itu berakhir... lengket."
+
+Glembus memutuskan bahwa ia sudah cukup mendapatkan 'kejutan' dan 'keunikan' untuk satu hari, atau mungkin satu dekade. Ia mengucapkan selamat tinggal yang canggung kepada Klemensia (yang memberinya brosur tentang 'Tips Perawatan Kaus Kaki Tingkat Lanjut') dan pria tua berjanggut lonceng (yang hanya membalas dengan dengusan terakhir sebelum kembali berdebat dengan pot kaktus), lalu berjalan cepat, nyaris berlari, menuju stasiun kereta api, mencengkeram piala kalengnya seperti jimat pelindung.
+
+Saat ia membeli tiket (kali ini memastikan tujuannya ditulis dalam font Arial yang jelas dan dapat dibaca manusia biasa), suara pengumuman terdengar untuk terakhir kalinya, nadanya kini lebih lembut, hampir melankolis.
+
+"*PENGUMUMAN KEBERANGKATAN: Glembus Pustule, pemenang default Kromatiklaps Ke-734 melalui aktivasi protokol anti-klimaks, akan segera meninggalkan Kromatikon dengan kereta pukul 17:42 menuju... tempat lain yang semoga lebih normal. Semoga perjalanan Anda menyenangkan, atau setidaknya, secara signifikan kurang membingungkan dari kunjungan Anda di sini. Jangan lupakan kaus kaki Anda. Dan piala Anda. Mungkin bisa dijadikan tempat pensil.*"
+
+Glembus tersenyum tipis. Ia mungkin tidak mengerti satu hal pun tentang Kromatikon, logika permainan Kromatiklaps, atau obsesi aneh kota itu dengan kaus kaki, pengumuman publik, dan ikan teri asin. Tapi entah bagaimana, di tengah kekacauan absurd itu, ia merasa telah mengalami sesuatu yang... unik. Sesuatu yang akan sulit dijelaskan kepada siapa pun tanpa terdengar seperti ia baru saja kabur dari institusi tertentu. Sambil melangkah ke peron, ia secara refleks memeriksa kaus kakinya. Keduanya masih ada, terpasang dengan benar di kakinya, dan untungnya, tidak bersenandung, tidak berkilauan, dan tidak mencoba menyelaraskan diri dengan apa pun. Setidaknya untuk saat ini. Warna stasiun kini ungu tua dengan bintik-bintik emas berkilauan, mungkin mencerminkan kelegaan kolektif karena Sinkronisasi Kaus Kaki telah berakhir dan hujan ikan teri telah reda. Atau mungkin hanya karena sudah waktunya makan malam dan warna itu dianggap cocok untuk suasana santai. Dengan Kromatikon, Anda tidak pernah benar-benar tahu. Dan Glembus merasa cukup senang untuk tidak tahu lagi.
+
+---
+**Illustration:** "A chaotic town square with buildings shifting colors (magenta, moldy green). In the center, a man named Glembus Pustule sits at a folding table playing a bizarre card game against an old man with a beard braided with tiny bells. Small silver anchovies are raining down from an orange sky. Glembus holds a card labeled 'Big Red Button' while looking bewildered. A giant cauliflower-shaped loudspeaker is embedded in the pavement nearby. In the background, a woman with hair like an angry magpie's nest (Klemensia) hands out striped socks from a large sack. Whimsical, absurd, slightly frantic atmosphere. Style: detailed cartoonish, vibrant but slightly off-kilter colors."

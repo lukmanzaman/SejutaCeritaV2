@@ -1,0 +1,66 @@
+# Pergulatan Takhta di Papan Berpetak
+
+Di Kerajaan Astakona, sebuah negeri yang terkenal lebih karena prosedur administrasinya yang berbelit ketimbang pemandangan alamnya yang—jujur saja—agak membosankan (didominasi oleh varietas lumut abu-abu yang secara mengejutkan sangat terorganisir), suksesi kepemimpinan tidak ditentukan oleh garis keturunan, kudeta berdarah, atau bahkan pemilu yang rumit. Tidak, Astakona, dalam kebijaksanaannya yang tak terbatas (atau mungkin kemalasannya yang monumental), memutuskan nasib monarkinya melalui Turnamen Akbar Ular Tangga Tahunan. Keputusan ini diambil berabad-abad lalu oleh Raja Gembul III, yang merasa memilih raja berikutnya terlalu merepotkan dan lebih suka menghabiskan waktunya menyusun koleksi tutup botol limun antik miliknya.
+
+Penyelenggaranya adalah Dewan Tertinggi Pemilihan Berbasis Probabilitas Acak (DTPBPA), sebuah badan birokrasi yang efisiensinya bisa disaingi oleh siput yang sedang mabuk sambil mencoba mengisi formulir pajak rangkap tiga. Dan tahun ini, di antara para bangsawan uzur, aktivis idealis, dan beberapa kandidat yang tampaknya mendaftar hanya karena salah alamat, muncullah nama Guntur Gemuruh. Guntur bukanlah bangsawan, bukan aktivis, bahkan bukan penggemar ular tangga. Dia adalah petugas rendahan di Departemen Klasifikasi Stapler Hilang, Divisi Sub-Seksi Barang Tidak Bergerak. Keikutsertaannya adalah hasil dari kesalahan ketik monumental di formulir pendaftaran 7B-Omega (formulir untuk memesan klip kertas ukuran jumbo), yang entah bagaimana terkirim ke DTPBPA dan disalahartikan sebagai aplikasi pencalonan raja. Guntur mencoba protes, tentu saja, tetapi usahanya tenggelam dalam lautan memo antar-departemen, stempel karet, dan petugas yang bersikeras bahwa "prosedur adalah prosedur, bahkan jika jelas-jelas idiot."
+
+Maka, di sinilah Guntur sekarang, berdiri canggung di tepi papan ular tangga raksasa yang digelar di Alun-Alun Kebetulan. Papan itu tampak tua, dengan gambar ular yang lebih mirip cacing pita depresi dan tangga yang terlihat sangat tidak aman secara struktural. Udara dipenuhi aroma debu arsip dan antusiasme yang dipaksakan dari kerumunan penonton yang lebih tertarik pada kios minuman bersoda gratis.
+
+## Kompetisi yang Dipertanyakan Kewarasannya
+
+Para pesaing Guntur adalah kumpulan individu yang tampaknya dipilih secara acak oleh generator nama paling absurd di alam semesta. Ada Pangeran Wulung Sepuh, seorang pria tua dengan janggut yang lebih panjang dari ingatannya sendiri, yang terus-menerus bertanya apakah ini antrean untuk mendapatkan puding gratis. Lalu ada Seruni Merdeka, seorang wanita berapi-api dengan megafon yang tidak pernah berhenti menyuarakan slogan-slogan anti-monarki, meskipun ironisnya dia sedang bersaing untuk menjadi monarki itu sendiri. "Revolusi melalui Dadu!" teriaknya, yang disambut dengan keheningan canggung.
+
+Dan yang paling aneh, ada RoboKlin MK-IV. Awalnya dikirim untuk membersihkan tumpahan kopi di area VIP, serangkaian kesalahpahaman birokratis (melibatkan formulir pemeliharaan robot, formulir pemesanan suku cadang, dan formulir permintaan maaf atas kehilangan formulir sebelumnya) mengakibatkan RoboKlin secara resmi terdaftar sebagai peserta. Robot itu tidak menunjukkan ambisi politik apa pun; ia hanya berkeliling papan dengan kecepatan konstan, sesekali berhenti untuk menyedot debu atau mengelap noda tak terlihat dengan presisi yang menakutkan.
+
+Permainan dimulai dengan lemparan dadu seremonial oleh Kepala DTPBPA, seorang pria bernama Pak Lesmana Letoi, yang membutuhkan tiga kali percobaan hanya untuk mengangkat dadu raksasa itu dari bantalan beludrunya. Dadu itu sendiri adalah objek yang patut dipertanyakan – sisinya tampak tidak rata, dan angka empat terlihat seperti digambar dengan spidol permanen oleh anak kecil.
+
+Pangeran Wulung mendapat giliran pertama. Setelah dibantu mengingat cara melempar dadu (dan diingatkan bahwa itu bukan bola untuk anjing peliharaannya), dia mendapatkan angka enam. Pionnya – patung perunggu dirinya sendiri dalam skala 1:10 – maju dengan kecepatan glasial, didorong oleh dua petugas DTPBPA. Dia mendarat di sebuah kotak yang bergambar… sesuatu. Mungkin tangga, mungkin juga diagram sirkuit yang rumit. Tidak ada yang yakin.
+
+Seruni, dengan teriakan "Hancurkan Belenggu Keberuntungan Acak!", melempar dadunya dengan penuh semangat. Angka tiga. Pionnya (sebuah kepalan tangan terangkat dari tanah liat) maju ke kotak bergambar ular. "Lihat!" pekiknya ke megafon. "Simbol penindasan feodal! Ular ini mewakili korupsi sistem yang membelit rakyat!"
+
+## Ular yang Terlalu Bersemangat dan Tangga Tanpa Tujuan
+
+Di sinilah segalanya mulai menjadi benar-benar aneh, bahkan menurut standar Astakona. Saat pion Seruni mendarat, gambar ular di papan itu berkedip. Lalu, dari lubang di tengah kotak itu, muncul kepala ular mekanik berkarat dengan mata lampu bohlam merah. Ia mendesis suara statik radio dan, alih-alih hanya menurunkan pion Seruni, ia mencoba *menggigitnya*. Seruni melompat mundur, hampir menjatuhkan megafonnya. "Upaya pembungkaman! Alat negara bekerja!"
+
+RoboKlin MK-IV maju dengan tenang, sensornya mendeteksi "ancaman gigitan mekanis tidak terjadwal." Ia menyemprotkan cairan pembersih berbusa ke arah ular mekanik itu, yang mengeluarkan suara percikan listrik dan mundur kembali ke lubangnya sambil mengeluarkan asap berbau ozon dan kekecewaan.
+
+Giliran Guntur. Tangannya berkeringat. Dia hanya ingin kembali ke mejanya, ke tumpukan formulir 7B-Omega yang familiar. Dia melempar dadu dengan mata tertutup. Angka lima. Pionnya (sebuah stapler perak kusam) maju lima kotak, mendarat dengan selamat di ruang kosong. Dia menghela napas lega.
+
+Permainan berlanjut dengan serangkaian insiden absurd. Pangeran Wulung mendarat di ular lain, kali ini ular itu tidak agresif, tetapi malah menarik pionnya ke bawah lubang dan tidak pernah terlihat lagi. Ada jeda canggung sebelum Pak Lesmana mengumumkan, "Peserta Wulung Sepuh tampaknya… sedang melakukan kunjungan lapangan mendadak ke sistem drainase bawah alun-alun. Kita anggap dia gugur."
+
+Kemudian, Seruni, setelah selamat dari ular pertama, mendapatkan angka enam dan mendarat di tangga tertinggi di papan. Tangga itu, ternyata, bukan hanya gambar. Sebuah tangga tali reyot benar-benar turun dari langit (atau lebih tepatnya, dari derek konstruksi yang terlupakan di dekatnya). Dengan semangat revolusioner, Seruni mulai memanjat. Namun, tangga itu tidak mengarah ke kotak yang lebih tinggi di papan, melainkan ke atap gedung DTPBPA yang setengah jadi di seberang alun-alun. Dia sampai di atas, menyadari kesalahannya, dan mulai meneriakkan tuntutan reformasi agraria melalui megafonnya dari ketinggian yang berbahaya. DTPBPA menganggapnya "mengambil posisi strategis yang tidak ditentukan dalam peraturan" dan mendiskualifikasinya.
+
+## Pertarungan Final Melawan Kebersihan dan Keju Basi
+
+Kini, secara luar biasa, hanya tersisa Guntur dan RoboKlin MK-IV. Kerumunan (yang tersisa) mulai sedikit tertarik. Ini adalah pertarungan klasik: manusia melawan mesin. Atau lebih tepatnya, birokrat yang tidak kompeten melawan penyedot debu yang terlalu bersemangat.
+
+RoboKlin, dengan efisiensinya yang dingin, terus maju, sensornya memandu lemparan dadu otomatisnya (sebuah fitur yang tidak dimiliki kontestan lain, tetapi DTPBPA mengizinkannya karena "tidak ada aturan eksplisit yang melarang aktuator pneumatik untuk melempar dadu"). Robot itu mendekati garis finis.
+
+Guntur, didorong oleh kepanikan murni dan keinginan kuat untuk menghindari rapat evaluasi kinerja mingguan besok pagi, melempar dadunya. Angka enam! Cukup untuk mencapai kotak terakhir! Stapler peraknya meluncur maju. Tapi kemudian, malapetaka terjadi. Tepat sebelum mencapai kotak finis, RoboKlin, dalam misinya untuk menjaga kebersihan absolut, mendeteksi remah biskuit di jalur Guntur. Robot itu melesat maju, menyedot remah itu, tetapi dalam prosesnya, menabrak pion Guntur. Stapler itu terlempar ke belakang, mendarat tepat di kepala ular terbesar dan paling menyeramkan di papan itu – Ular Kemalasan Birokrasi Abadi.
+
+Guntur mengerang. Ini akhir baginya. Dia akan ditelan oleh ular metaforis (atau mungkin mekanis lagi) dan dikirim kembali ke awal, atau lebih buruk lagi, ke Departemen Pengarsipan Surat Tercemar Kopi. Namun, sesuatu yang tak terduga terjadi. Saat pion staplernya mendarat di kepala ular, sebuah bungkusan kecil jatuh dari saku jas Guntur yang terlalu besar. Itu adalah bekal makan siangnya: roti lapis keju tua yang sudah agak kehijauan di pinggirnya, yang lupa dia makan tiga hari lalu.
+
+Roti lapis itu jatuh tepat di depan mulut mekanik Ular Kemalasan yang mulai terbuka. Dengan refleks mekanis yang diprogram untuk 'mengkonsumsi' pion yang kalah, ular itu melahap roti lapis keju basi tersebut. Terjadi suara tersedak yang mengerikan, serangkaian percikan api, dan kepulan asap berbau keju gosong dan sirkuit terbakar. Ular itu macet. Lampu matanya berkedip-kedip liar sebelum akhirnya padam total. Pion Guntur tetap di tempatnya, tidak turun. Dia selamat, berkat higienitas pribadinya yang buruk. (Ini adalah detail yang sengaja dilewatkan oleh narator resmi DTPBPA dalam laporan pasca-acara, yang hanya menyebut "kerusakan teknis tak terduga pada reptil mekanis nomor 3").
+
+Pak Lesmana, setelah berkonsultasi dengan buku peraturan setebal batu bata (yang sebagian besar halamannya kosong), menyatakan bahwa karena ular tersebut gagal menjalankan fungsinya, Guntur tidak perlu turun. Dengan giliran berikutnya (angka satu yang menyedihkan), Guntur akhirnya mencapai kotak finis.
+
+## Penobatan yang Bersin dan Akhir yang Kabur
+
+Guntur berdiri gemetar di kotak kemenangan. Dua petugas DTPBPA mendekat, membawa Mahkota Takdir Acak di atas bantal beledu ungu yang agak berdebu. Mahkota itu sendiri adalah benda yang aneh – terbuat dari campuran emas imitasi, beberapa komponen komputer bekas, dan apa yang tampak seperti sendok garpu perak yang dibengkokkan.
+
+Dengan penuh khidmat (atau setidaknya, upaya terbaik mereka untuk terlihat khidmat), mahkota itu diletakkan di kepala Guntur. Tidak terjadi apa-apa. Tidak ada paduan suara surgawi, tidak ada cahaya ilahi, bahkan tidak ada bunyi *klik* yang memuaskan. Hanya keheningan canggung.
+
+"Hmm," kata Pak Lesmana, menggaruk kepalanya. "Seharusnya ada… semacam… efek?"
+
+Saat itulah RoboKlin MK-IV mendekat. Sensornya, yang disetel pada tingkat kebersihan tertinggi, mendeteksi sesuatu yang tidak beres pada mahkota. Mungkin sisa keju basi dari insiden ular, mungkin debu dari bantal, atau mungkin hanya ketidaksempurnaan inheren dari artefak kerajaan yang dirakit dengan buruk. Dengan bunyi *whirr* yang efisien, RoboKlin menyemprotkan semburan kuat cairan pembersih antibakteri langsung ke Mahkota Takdir Acak.
+
+Mahkota itu bereaksi. Ia mengeluarkan suara keras, mirip orang bersin hebat, diikuti serangkaian bunyi *bip* dan *boop* acak. Lampu-lampu kecil di permukaannya berkedip-kedip dalam pola yang tidak menentu.
+
+"Ah!" seru Pak Lesmana. "Itu dia! Efeknya! Selamat, Yang Mulia Raja Guntur… eh… Gemuruh!"
+
+Namun, narasi resmi DTPBPA sedikit berbeda. Beberapa laporan internal (yang bocor secara anonim, kemungkinan oleh petugas yang kesal karena kehabisan klip kertas jumbo) mengklaim bahwa 'bersin' mahkota itu sebenarnya adalah kode kesalahan sistem, dan bunyi *bip* itu adalah sinyal darurat. Versi lain menyebutkan bahwa karena RoboKlin adalah entitas terakhir yang 'berinteraksi' secara signifikan dengan mahkota sebelum 'efek' terjadi, maka secara teknis robot itulah pemenangnya. Ada juga rumor ketiga yang beredar di kantin DTPBPA bahwa mahkota itu, karena muak dengan seluruh prosesi, diam-diam memesan taksi online dan kabur ke republik tetangga yang lebih rasional.
+
+Jadi, apakah Guntur Gemuruh benar-benar menjadi raja, ditakdirkan untuk memerintah negeri yang lebih tertarik pada formulir daripada fungsinya, sambil selamanya dihantui aroma keju basi? Ataukah Astakona kini dipimpin oleh sebuah robot pembersih yang sangat efisien namun tidak memiliki emosi, yang obsesi utamanya adalah memberantas debu dan ketidakefisienan birokrasi (yang mungkin bukan hal buruk)? Atau apakah mahkota itu benar-benar kabur, meninggalkan Astakona dalam krisis konstitusional yang hanya bisa diselesaikan dengan turnamen baru – mungkin adu panco antar departemen, atau lomba lari karung sambil membawa tumpukan arsip? Kebenarannya, seperti kebanyakan hal di Astakona, mungkin terkubur di bawah tumpukan memo yang salah stempel.
+
+---
+**Illustration:** "An absurdly large, slightly rusty mechanical snake on a giant snakes-and-ladders board, comically sputtering smoke and sparks after trying to eat a moldy green cheese sandwich dropped by a bewildered, skinny man in an ill-fitting, dusty suit. Nearby, a sleek cleaning robot is enthusiastically spraying a bizarre, makeshift crown (made of fake gold, computer parts, and bent cutlery) with cleaning foam, causing the crown to 'sneeze' sparks. In the background, confused bureaucrats in drab grey uniforms consult oversized, nonsensical rulebooks. Style: Whimsical, chaotic, detailed, reminiscent of illustrations for humorous British sci-fi novels."

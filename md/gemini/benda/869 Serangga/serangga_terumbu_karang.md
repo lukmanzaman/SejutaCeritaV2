@@ -1,0 +1,106 @@
+# Anomali Akresi Pantai Ketipung Riang
+
+Profesor Kuncoro Wijayaningrat, seorang pria yang rambutnya menyerupai sarang burung manyar setelah diterpa angin muson dan kacamatanya selalu miring seolah sedang mempertimbangkan ulang hukum gravitasi, menganggap dirinya sebagai pelopor bidang studi yang belum diakui—atau bahkan dibayangkan—oleh komunitas ilmiah mana pun: Koralogi Insektomorfik. Markas besarnya adalah sebuah gubuk reyot yang menempel di tebing Pantai Ketipung Riang seperti kerang yang ragu-ragu, sebuah pantai yang terkenal bukan karena keindahannya, melainkan karena kecenderungannya mengumpulkan sampah laut dalam bentuk-bentuk yang membingungkan secara geometris.
+
+Selama berbulan-bulan, Profesor Kuncoro telah mengabdikan hidupnya, pensiun dininya yang dipaksakan dari universitas (sebuah insiden yang melibatkan presentasi tentang "Potensi Aerodinamis Belalang Sembah dalam Kondisi Hipobarik" yang berakhir dengan pemadaman listrik tiga blok kota), dan sebagian besar tabungannya untuk mempelajari apa yang disebutnya "Terumbu Serangga Megah". Ini adalah struktur rumit yang tumbuh di beberapa kolam pasang surut terbesar di pantai itu, menyerupai terumbu karang miniatur dalam segala hal kecuali bahan pembuatnya—yang tampak seperti campuran aneh dari kitin yang mengeras, sutra serangga berwarna aneh, dan semacam lendir berglitter yang belum teridentifikasi.
+
+"Lihat, Adelia! Lihat mahakarya arsitektur proto-sosial ini!" seru Kuncoro pada suatu pagi yang cerah namun berangin kencang, menunjuk dengan antusias ke arah kolam pasang surut yang dimaksud. Tangannya gemetar, bukan karena usia, tetapi karena gejolak penemuan ilmiah yang konstan.
+
+Di sebelahnya berdiri Doktor Adelia Pringgodani, perwakilan resmi dari Institut Kelautan Absurditas (IKA)—sebuah lembaga semi-pemerintah yang misinya tampak berubah-ubah tergantung pada siapa yang terakhir kali mengisi formulir anggaran. Dr. Pringgodani adalah antitesis Kuncoro: rapi, terstruktur, dengan rambut disanggul ketat seolah menahan ide-ide liar agar tidak keluar, dan membawa tas kerja yang berisi lebih banyak formulir dalam rangkap tiga daripada peralatan ilmiah sungguhan. Dia dikirim ke Pantai Ketipung Riang bukan karena potensi penemuan revolusioner, melainkan karena laporan Kuncoro (yang ditulis di belakang tagihan listrik dan dikirim via merpati pos yang tersesat) telah menyebabkan penyumbatan serius pada sistem pengarsipan digital IKA. Selain itu, dia memiliki agenda pribadi yang tersembunyi: mencari tutup botol limun langka bermerek "Belalang Laut Biru" edisi terbatas tahun 1978, yang diyakininya hilang di suatu tempat di pantai ini saat kunjungan lapangan masa kecil yang traumatis (melibatkan kepiting pertapa yang agresif dan es krim rasa durian yang meleleh).
+
+"Profesor," kata Dr. Pringgodani dengan nada datar yang diasahnya selama bertahun-tahun rapat komite, "dengan segala hormat, apa yang saya lihat adalah agregasi detritus organik dan anorganik yang kemungkinan besar disatukan oleh sekresi serangga lokal, mungkin diperparah oleh tingkat polusi mikroplastik yang tidak teratur di area ini. Saya sudah menyiapkan Formulir Penilaian Ekologis Awal 7-B."
+
+"Sekresi?! Polusi?!" Kuncoro terkesiap, seolah Pringgodani baru saja menuduh Mona Lisa hanya coretan krayon. "Ini adalah peradaban, Doktor! Sebuah simfoni biologis! Perhatikan struktur polipoid itu—itu jelas karya Semut Karang Pengukir! Dan spiral konsentris di sana? Sentuhan khas Kumbang Karang Pemikir!"
+
+Pringgodani menghela napas, mengeluarkan clipboard. "Profesor, tidak ada taksonomi yang dikenal untuk 'Semut Karang Pengukir' atau 'Kumbang Karang Pemikir'. Mungkin maksud Anda *Formicidae* pesisir atau *Coleoptera* intertidal?" Dia mulai mencentang kotak-kotak pada formulirnya. "Apakah Anda mengamati adanya biofluoresensi abnormal? Tingkat pH air? Potensi vektor penyakit zoonotik?"
+
+"Penyakit? Mereka sedang membangun utopia!" balas Kuncoro, mengabaikan pertanyaan-pertanyaan membosankan itu. Dia berjongkok di tepi kolam, matanya berbinar. "Dengar! Apakah Anda mendengar klik-klik halus itu? Itu bahasa mereka! Diskusi filosofis tentang sifat fana keberadaan kitin, saya yakin!"
+
+Pringgodani hanya mendengar suara ombak memecah dan kepiting kecil yang berebut sisa roti yang mungkin dijatuhkan Kuncoro kemarin. Dia mulai menyesali keputusannya mengambil tugas lapangan ini, meskipun prospek menemukan tutup botol legendaris itu sedikit menghiburnya. Dia melirik ke sekeliling pantai, matanya menyipit, mencari kilatan biru di antara kerikil dan rumput laut. Sebuah obsesi yang telah menghantuinya selama dekade, sebuah pencarian yang lebih penting baginya daripada serangga apa pun yang sedang berkhayal menjadi arsitek bawah air.
+
+## Investigasi Formalitas dan Fenomena Aneh
+
+Hari-hari berikutnya berjalan dalam pola yang bisa diprediksi secara absurd. Dr. Pringgodani akan tiba di pantai tepat pukul 08:00, membawa serangkaian peralatan yang tampak mengesankan tetapi sebagian besar tidak relevan—spektrometer genggam yang baterainya habis, jaring plankton untuk kolam yang jelas-jelas tidak memiliki plankton, dan formulir, selalu lebih banyak formulir. Dia akan melakukan "pengukuran" yang melibatkan mencelupkan strip litmus ke dalam air (hasilnya selalu "agak asin"), mengambil sampel pasir (yang kemudian dilabeli dengan rumit dan disimpan dalam wadah yang tidak akan pernah dibuka lagi), dan mencoba mengkategorikan "struktur anomali" menggunakan diagram alir birokrasi yang tampaknya dirancang untuk mengklasifikasikan awan atau opini komite.
+
+Sementara itu, Profesor Kuncoro akan memberikan narasi tanpa henti tentang kehidupan sosial dan politik yang rumit dari para penghuni terumbu serangganya. Dia adalah narator yang antusias, jika sama sekali tidak dapat diandalkan. Menurutnya, Kumbang Karang Pemikir sedang mengalami krisis filsafat setelah merenungkan pola busa laut, sementara Semut Karang Pengukir terlibat dalam persaingan sengit untuk membangun menara lendir tertinggi. Dia bahkan mengklaim telah mengidentifikasi "Ratu Lebah Karang"—seekor capung besar yang kebetulan mendarat di dekat kolam selama lima menit untuk mengeringkan sayapnya.
+
+"Ratu sedang melakukan inspeksi kerajaan!" Kuncoro berbisik penuh hormat saat capung itu membersihkan kakinya. "Lihat betapa agungnya dia! Kehadirannya menenangkan perselisihan internal di antara kasta pekerja!"
+
+Pringgodani, yang sedang sibuk mengisi Formulir Pengamatan Fauna Terbang Insidental 12-C, hanya mendengus. "Itu *Anax junius*, Profesor. Capung biasa. Mungkin tertarik pada kilauan... sesuatu." Matanya tanpa sadar kembali memindai pasir di sekitar kolam. Adakah kilatan biru di sana? Mungkin di bawah bongkahan karang palsu itu?
+
+Di tengah-tengah ritual harian ini, fenomena aneh mulai terjadi. Struktur terumbu serangga tampak berubah bentuk sedikit setiap malam, dengan pola-pola geometris baru yang muncul entah dari mana. Klik-klik halus yang didengar Kuncoro menjadi lebih sering dan kompleks, kadang-kadang terdengar seperti kode Morse yang dimainkan oleh seseorang yang sangat kecil dan sedikit gugup. Kepiting-kepiting lokal, biasanya makhluk yang tabah dan pragmatis, mulai menunjukkan perilaku aneh—berjalan mundur dalam lingkaran, mencoba menumpuk kerang dengan cara yang menentang gravitasi, dan menatap terumbu serangga dengan apa yang hanya bisa digambarkan sebagai kecemasan eksistensial (sebuah istilah yang untungnya tidak diketahui Kuncoro).
+
+Kuncoro, tentu saja, memiliki penjelasannya. "Ini adalah evolusi budaya yang dipercepat!" serunya suatu pagi, menunjuk pada pola heksagonal baru yang berkilauan di bawah sinar matahari. "Mereka telah menemukan geometri sakral! Klik-klik itu adalah simfoni baru mereka, mungkin sebuah opera tentang perjuangan melawan arus pasang! Dan kepiting-kepiting itu? Mereka kagum! Terpesona oleh kemajuan peradaban tetangga mereka!"
+
+Pringgodani lebih skeptis. "Perubahan struktur mungkin disebabkan oleh arus mikro dan sedimentasi diferensial," gumamnya sambil mengukur suhu air untuk kelima kalinya hari itu (hasilnya: masih agak asin). "Klik-klik itu bisa jadi suara krustasea kecil atau bahkan gelembung gas metana yang terperangkap. Dan kepiting itu... mungkin mereka hanya... bingung. Atau keracunan alga." Dia membuat catatan di Formulir Observasi Perilaku Krustasea Abnormal 4-G. Namun, jauh di lubuk hatinya, dia mulai merasa ada sesuatu yang lebih dari sekadar pasir dan sekresi. Sesuatu yang aneh, tapi jelas bukan peradaban serangga. Mungkin medan magnet aneh? Atau efek samping dari pabrik acar mentimun di kota sebelah?
+
+Pendapat ketiga datang dari Pak Bronto Sugiarto, nelayan lokal paruh baya yang menghabiskan sebagian besar waktunya duduk di dermaga reyot sambil memahat patung-patung aneh dari teripang kering. Pak Bronto memiliki teori untuk segala sesuatu, biasanya melibatkan konspirasi pemerintah tingkat rendah atau alien yang menyamar sebagai ubur-ubur.
+
+"Terumbu serangga?" Pak Bronto mendengus ketika Pringgodani mencoba mewawancarainya (menggunakan Formulir Wawancara Saksi Mata Lokal 3-A). "Itu bukan serangga, Nona Dokter. Itu proyek seni gagal dari Dinas Pariwisata. Mereka coba bikin replika karang pakai lem epoxy murah tahun lalu, tapi hujannya datang terlalu cepat. Yang tersisa ya gumpalan lengket itu. Serangga cuma kebetulan suka nongkrong di situ, mungkin karena baunya kayak permen karet basi."
+
+Pringgodani mencatat teori Pak Bronto di bawah kategori "Hipotesis Alternatif Lokal (Probabilitas Rendah)", meskipun bagian tentang lem epoxy memberinya jeda sejenak. Bagaimana jika ini semua hanyalah kasus polusi industri skala kecil yang aneh? Itu akan jauh lebih mudah dilaporkan daripada peradaban serangga atau medan magnet misterius.
+
+Di tengah kebingungan ini, sebuah detail kecil yang diperkenalkan Profesor Kuncoro beberapa hari sebelumnya mulai berputar-putar di benak Pringgodani seperti jingle iklan yang mengganggu. Saat pertama kali menunjukkan terumbunya, Kuncoro dengan bangga memamerkan "alat komunikasi antarspesies" buatannya: sebuah kazoo plastik murah yang dimodifikasi dengan antena dari penjepit kertas dan corong dari tutup botol saus tomat.
+
+"Saya sedang menyempurnakan frekuensinya agar sesuai dengan stridulasi *Coleoptera*!" Kuncoro menjelaskan dengan antusias. "Berdasarkan artikel terobosan di 'Jurnal Entomologi Imajiner' edisi Musim Semi!"
+
+Pringgodani saat itu hanya memutar matanya. Tapi sekarang, dia bertanya-tanya. Kazoo itu. Tutup botol saus tomat itu. Itu mengingatkannya pada... obsesinya sendiri. Dia menggelengkan kepalanya. Tidak mungkin. Itu hanya kebetulan. Fokus pada data, Adelia. Fokus pada formulir.
+
+Namun, fokusnya terus terganggu oleh pencarian yang sia-sia. Setiap kilatan di pasir, setiap benda bulat berwarna biru, membuatnya berharap. Dia bahkan mulai memetakan area pencariannya di peta topografi pantai (Formulir Pemetaan Area Investigasi Prioritas 9-D), menandai zona-zona probabilitas tinggi berdasarkan ingatannya yang kabur tentang hari traumatis di tahun 1978 itu. Pantai itu sepertinya mengejeknya, menyembunyikan harta karun kecilnya di suatu tempat di tengah kekacauan alam dan absurditas ilmiah.
+
+## Episentrum Kegempaan dan Epifani Tutup Botol
+
+Ketegangan yang membara di Pantai Ketipung Riang—antara sains Kuncoro yang meragukan, birokrasi Pringgodani yang kaku, dan realitas Pak Bronto yang bengkok—tiba-tiba terguncang oleh peristiwa yang tak terduga: gempa bumi. Bukan gempa besar yang meruntuhkan gedung, melainkan serangkaian getaran halus namun jelas terasa yang membuat cangkir kopi Kuncoro berdansa di atas mejanya dan formulir-formulir Pringgodani berdesir seperti daun kering.
+
+Laporan mulai berdatangan dari stasiun seismologi terdekat (yang dijalankan oleh seorang pensiunan penjaga mercusuar yang juga percaya bahwa gempa disebabkan oleh luak yang terlalu banyak makan kacang). Getaran-getaran itu tampaknya berpusat di suatu tempat di lepas pantai, dekat dengan lokasi terumbu serangga.
+
+Pringgodani segera mengambil tindakan. "Ini dia!" serunya, hampir menjatuhkan setumpuk formulir. "Struktur anomali itu! Saya tahu itu tidak stabil! Akresi biomineral yang tidak teratur ini pasti menciptakan titik lemah di dasar laut lokal, menyebabkan aktivitas seismik mikro!" Dia segera mulai menyusun Memo Peringatan Dini Evakuasi Pantai Mendesak (Rangkap Lima, Stempel Merah). Dia merasa divalidasi; ini adalah jenis krisis yang bisa dijelaskan oleh sains (yang agak dipelintir) dan ditangani dengan prosedur birokrasi yang tepat. Ini jauh lebih baik daripada berurusan dengan serangga filosofis. Kesalahan, tentu saja, ada pada Profesor Kuncoro yang mengganggu ekosistem rapuh itu dengan kazoo-nya.
+
+Kuncoro, sebaliknya, melihat gempa itu sebagai konfirmasi teorinya. "Mereka mencoba berkomunikasi!" pekiknya, berlari menuju kolam pasang surut, kazoo modifikasinya terayun liar di lehernya. "Ini adalah peringatan! Sesuatu yang besar akan terjadi! Mungkin letusan gunung berapi bawah laut! Atau kedatangan armada kepik luar angkasa! Saya harus memperkuat sinyal saya!"
+
+Pak Bronto, yang sedang mencoba menyeimbangkan patung teripang berbentuk angsa di atas tiang dermaga, hanya mengangkat bahu. "Mungkin cuma truk sampah lewat di jalan raya atas sana," katanya. "Atau luak itu lagi."
+
+Saat itulah gempa susulan yang lebih kuat melanda. Tanah berguncang lebih keras, membuat Kuncoro tersandung dan Pringgodani terhuyung. Di tengah kekacauan itu, Profesor Kuncoro secara tidak sengaja menjatuhkan kazoo kesayangannya. Benda itu meluncur menuruni lereng kecil dan mendarat dengan bunyi 'plink' lembut tepat di tepi Terumbu Serangga Megah.
+
+Pada saat yang sama, Pringgodani, yang masih panik dengan prospek keruntuhan struktural dan formulir evakuasi yang belum selesai, tersandung akar pohon yang menonjol. Dia jatuh ke depan, menabrak meja lipat tempat dia menyimpan sampel-sampelnya. Sebuah wadah berisi pasir dan fragmen terumbu terguling, isinya tumpah ke arah kolam.
+
+Tiba-tiba, klik-klik dari terumbu serangga menjadi hiruk-pikuk. Frekuensinya meningkat tajam, ritmenya menjadi lebih teratur, lebih mendesak. Bunyinya tidak lagi seperti obrolan acak, melainkan seperti... pesan yang panik.
+
+"Mereka bicara!" teriak Kuncoro, telinganya menempel ke tanah seperti seekor anjing pelacak. "Mereka mengatakan... 'Bahaya biru! Objek asing mengganggu fondasi! Frekuensi resonansi kritis terlampaui! Keluarkan... keluarkan benda biru menyebalkan itu!'" Tentu saja, ini adalah interpretasi Kuncoro yang sangat diimprovisasi, didorong oleh adrenalin dan keyakinannya yang tak tergoyahkan pada kecerdasan serangga. Tidak ada yang tahu apa yang sebenarnya *dikatakan* oleh klik-klik itu, jika memang mengatakan sesuatu sama sekali.
+
+Pringgodani, bagaimanapun, tidak mendengar terjemahan Kuncoro. Dia terlalu sibuk memulihkan keseimbangannya dan mengutuk kecerobohannya sendiri. Saat dia melihat ke bawah untuk memeriksa apakah sepatunya rusak, matanya menangkap sesuatu di antara struktur kristal aneh terumbu serangga, sebagian terbuka oleh getaran dan pasir yang baru saja tumpah. Sesuatu yang kecil. Sesuatu yang bulat. Sesuatu yang... biru.
+
+Biru kobalt yang familier. Dengan logo belalang yang samar-samar terlihat di bawah lapisan tipis lendir serangga berglitter.
+
+"Tutup botolku!" pekik Pringgodani, semua pikiran tentang gempa, formulir, dan protokol terlupakan seketika. Obsesi puluhan tahun membanjirinya. Itu dia! Harta karunnya! Terselip di jantung anomali biomineral ini!
+
+Tanpa berpikir dua kali, mengabaikan tanah yang masih sedikit bergetar dan klik-klik panik dari struktur di bawahnya, Pringgodani berlutut dan mulai mencoba mencungkil tutup botol "Belalang Laut Biru" itu dari cengkeraman terumbu serangga. Dia menggunakan ujung penanya, lalu kikir kuku dari tasnya, lalu sebuah kerang tajam yang ditemukannya di dekat situ.
+
+"Hati-hati!" teriak Kuncoro. "Anda bisa merusak Ruang Meditasi Kumbang Pemikir!"
+
+Tapi Pringgodani tidak peduli. Dia hampir mendapatkannya. Jari-jarinya menyentuh logam dingin itu. Tepat saat dia berhasil menariknya keluar dengan bunyi 'pop' yang memuaskan, getaran terakhir, yang terkuat, mengguncang pantai.
+
+Lalu, keheningan.
+
+## Kesimpulan yang Membingungkan dan Birokrasi yang Terpuaskan
+
+Getaran berhenti. Tanah diam. Pantai kembali ke keadaan normalnya yang sedikit aneh. Terumbu Serangga Megah, meskipun sedikit tergores oleh upaya penggalian Pringgodani, tetap utuh. Klik-klik panik dari dalam strukturnya mereda menjadi dengungan latar yang tenang, hampir seperti desahan lega kolektif dari ribuan tenggorokan serangga kecil (atau apa pun yang menghasilkan suara itu).
+
+Pringgodani berdiri, memegang tutup botol Belalang Laut Biru yang berharga di tangannya, wajahnya berseri-seri dengan kemenangan yang telah lama ditunggu-tunggu. Dia meniup pasir dan lendir darinya, mengagumi logo belalang yang sedikit pudar itu. Misi pribadinya tercapai.
+
+Profesor Kuncoro mendekat, wajahnya campuran antara kelegaan dan kebanggaan. "Luar biasa, Doktor! Anda berhasil!" serunya. "Anda mengeluarkan artefak biru pengganggu itu! Anda mengindahkan peringatan mereka! Anda menyelamatkan kita semua dari... yah, dari apa pun yang akan terjadi jika benda itu tetap di sana!" Dia menepuk punggung Pringgodani dengan antusias, sama sekali tidak menyadari motif sebenarnya dari tindakan heroik sang doktor.
+
+Pringgodani, yang masih terbuai oleh euforia penemuannya, hanya mengangguk linglung. "Ya... artefak biru," gumamnya. "Sangat mengganggu. Harus... diarsipkan." Dia dengan hati-hati memasukkan tutup botol itu ke dalam kantong plastik berlabel "Bukti Anomali - Item 1A (Biru, Logam, Diduga Berkontribusi pada Ketidakstabilan Struktur)".
+
+Pak Bronto, yang patung teripang angsanya secara ajaib tetap tegak, berjalan mendekat. "Sudah kubilang," katanya dengan tenang. "Cuma truk sampah. Mungkin kali ini bawa muatan berat." Dia melirik terumbu serangga, lalu ke tutup botol di tangan Pringgodani. "Atau mungkin lem epoxynya memang nggak suka warna biru."
+
+Dalam beberapa hari berikutnya, Pantai Ketipung Riang kembali tenang. Gempa tidak terjadi lagi. Dr. Adelia Pringgodani menulis laporan akhir yang panjang, rumit, dan sangat birokratis. Laporan itu menyimpulkan bahwa fenomena di Pantai Ketipung Riang adalah kasus "akresi biomineral atipikal dengan komponen kitin dan sekresi tak teridentifikasi, yang stabilitas strukturalnya untuk sementara terganggu oleh kombinasi aktivitas seismik mikro lokal dan keberadaan kontaminan benda asing (lihat Lampiran 4: Analisis Spektrometri Tutup Botol Limun, circa 1978)." Laporan itu memuji "tindakan cepat dan tegas" dalam "menetralkan sumber gangguan" (yaitu, mengambil tutup botolnya). Dia menerima pujian resmi dari IKA untuk "manajemen krisis lingkungan yang efektif" dan segera mengajukan cuti panjang untuk mengkatalog ulang koleksi tutup botolnya.
+
+Profesor Kuncoro Wijayaningrat, tentu saja, memiliki versinya sendiri. Dia sekarang dianggap (terutama oleh dirinya sendiri) sebagai Bapak Koralogi Insektomorfik, orang pertama yang berhasil berkomunikasi dengan peradaban serangga pembangun terumbu dan menafsirkan peringatan seismik mereka. Dia menulis makalah setebal buku telepon tentang "Implikasi Filosofis Komunikasi Interspesies Melalui Media Klik Kitinous dan Kazoo Modifikasi", yang segera ditolak oleh setiap jurnal ilmiah yang dihubunginya, tetapi menjadi bacaan populer di kalangan klub pecinta teori konspirasi lokal.
+
+Terumbu Serangga Megah terus berkembang di kolam pasang surut, strukturnya semakin rumit, klik-kliknya tetap menjadi misteri. Kadang-kadang, ketika Profesor Kuncoro mencoba memainkan kazoo-nya terlalu dekat, klik-klik itu akan menjadi sedikit lebih keras dan lebih cepat untuk sesaat, seolah-olah mengatakan, "Tolong jangan mulai lagi dengan itu."
+
+Tidak ada yang pernah benar-benar mencari tahu penyebab sebenarnya dari gempa mikro tersebut. Beberapa mil ke daratan, di sebuah pabrik pengolahan makanan otomatis yang kurang terawat, sebuah mesin pemanggang dan pengoles mentega roti industri raksasa (Model Toast-O-Matic 5000) diketahui sering mengalami malfungsi getaran hebat setiap kali mencoba mengoleskan selai kacang pada roti gandum utuh. Tapi itu cerita untuk hari lain, dan jelas tidak ada hubungannya dengan serangga, terumbu karang, atau tutup botol biru yang sangat penting. Atau mungkin ada? Di dunia Pantai Ketipung Riang, logika adalah komoditas yang langka dan seringkali tidak relevan.
+
+---
+**Illustration:** "An eccentric, wild-haired old professor (Profesor Kuncoro) is earnestly playing a modified kazoo with paperclip antennae towards a bizarre, miniature coral reef structure made of glittering insect secretions and chitin in a tide pool. Next to him, a stern-looking, neatly dressed woman scientist (Dr. Pringgodani) ignores the professor and the reef, instead frantically digging in the sand at the base of the reef with a nail file, her eyes wide with manic focus on a small, bright blue bottle cap half-buried there. Weirdly shaped crabs nearby are walking backwards in circles. The scene is absurdly chaotic yet depicted with mundane detail under a bright, sunny sky at a slightly messy beach."

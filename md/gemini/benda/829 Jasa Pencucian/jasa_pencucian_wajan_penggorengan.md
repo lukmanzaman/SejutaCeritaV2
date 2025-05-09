@@ -1,0 +1,118 @@
+# Riwayat Noda yang Menolak Lupa
+
+Bambang Kriptonus adalah seorang pria yang menganggap hubungan pribadinya dengan peralatan dapur jauh lebih serius daripada kebanyakan orang menganggap hubungan mereka dengan pasangan hidup, sistem pajak, atau hukum gravitasi universal. Objek afeksinya yang utama adalah sebuah wajan penggorengan besi cor tua, penyok di beberapa bagian yang strategis (atau mungkin tidak strategis sama sekali, sulit untuk dikatakan), dan memiliki patina kehitaman yang menurut Bambang bukan sekadar lapisan karbon sisa masakan, melainkan "kanvas sejarah kuliner keluarga". Wajan itu bernama Wajanthony.
+
+Masalahnya, Wajanthony sedang tidak baik-baik saja. Bukan sekadar masalah goresan baru akibat spatula yang terlalu antusias atau sedikit lengket saat dipakai menggoreng telur mata sapi dengan tingkat kematangan filosofis (yakni, matang di luar namun merenungkan makna keberadaan di dalam). Masalahnya lebih fundamental, lebih... personal. Wajanthony memiliki Noda.
+
+Bukan sembarang noda. Noda ini membandel seperti birokrat yang menolak pensiun. Terletak persis di tengah dasar wajan, bentuknya menyerupai peta sebuah pulau kecil yang belum pernah ditemukan, mungkin karena memang tidak ada atau karena kartografernya sedang mabuk saat menggambarnya. Warnanya ungu kehitaman misterius, dengan bintik-bintik keemasan yang berkilauan samar di bawah cahaya lampu dapur yang redup. Yang lebih aneh, noda itu mengeluarkan aroma yang membingungkan: perpaduan subtil antara kayu manis hangat dan bau ban bekas yang baru saja melakukan pengereman darurat. Bambang telah mencoba segalanya: sabun cuci piring dengan klaim kekuatan penghancur lemak tingkat galaksi, rendaman cuka semalaman yang hanya membuat wajan berbau seperti acar raksasa, hingga gosokan sikat kawat yang lebih mirip upaya arkeologi daripada pembersihan. Noda itu tetap ada, mengejeknya dalam diam.
+
+Atau mungkin tidak sepenuhnya diam. Inilah bagian yang paling meresahkan Bambang. Belakangan ini, ia bersumpah mendengar suara-suara aneh dari arah Wajanthony, terutama saat dapur sepi dan hanya suara kulkas mendengkur yang mengisi keheningan. Bisikan-bisikan lirih, seperti gema resep yang gagal total ("...terlalu banyak soda kue... gosong lagi...") atau keluhan samar tentang kualitas minyak goreng ("...titik asapnya rendah sekali, memalukan..."). Awalnya Bambang mengira itu hanya suara perutnya yang keroncongan atau tetangga sebelah yang sedang berlatih dialog untuk drama radio amatir tentang konspirasi sayuran. Tapi suara itu persisten, dan tampaknya selalu berpusat di sekitar Wajanthony.
+
+"Ini tidak normal," gumam Bambang pada suatu Selasa pagi yang kelabu, sambil menatap Wajanthony dengan campuran antara kekhawatiran dan rasa sayang kebapakan. "Kau butuh bantuan profesional, Ton." Tentu saja, Wajanthony tidak menjawab, yang justru semakin meyakinkan Bambang bahwa ada sesuatu yang sangat salah.
+
+Pencarian "profesional" untuk masalah wajan berbisik dengan noda berbentuk pulau beraroma ban bekas bukanlah hal yang mudah ditemukan di buku telepon atau direktori online biasa. Namun, setelah berjam-jam menggali di forum-forum internet yang paling aneh (di antara diskusi tentang teori konspirasi topi aluminium dan resep puding lumut), Bambang menemukan secercah harapan: "Institut Kilau Kuali & Filsafat Noda". Institut ini, yang terletak di sebuah ruko sempit di antara toko reparasi mesin tik kuno dan kedai kopi yang khusus menyajikan kopi luwak sintetis, dijalankan oleh seorang sosok legendaris di kalangan pencinta kebersihan ekstrem dan para filsuf perabot dapur: Profesor Albus Sabunius.
+
+## Diagnosa di Institut Kilau Kuali
+
+Kantor Profesor Albus Sabunius lebih mirip laboratorium alkemis yang salah belok ke lorong peralatan rumah tangga daripada tempat cuci piring. Rak-rak logam berderit di bawah beban tabung reaksi berisi cairan sabun berwarna pelangi yang menggelegak pelan, diagram-diagram rumit yang menggambarkan "anatomi psikologis panci presto" tertempel di dinding, dan di sudut ruangan, beberapa spons laut tampak sedang mengikuti sesi meditasi yang dipimpin oleh sebuah sikat botol dengan aura otoritas yang tak terbantahkan. Udara berbau campuran lemon, klorin, dan sesuatu yang samar-samar seperti buku tua yang lembap.
+
+Profesor Sabunius sendiri adalah perwujudan eksentrisitas institusinya. Seorang pria berperawakan kecil dengan rambut putih acak-acakan yang seolah menentang gravitasi, mengenakan jas lab putih bersih di atas kemeja batik bermotif parang rusak, dan kacamata tebal yang membuat matanya terlihat seperti dua telur ceplok yang terlalu antusias. Ia menyambut Bambang dengan jabat tangan yang mengejutkan kuatnya dan senyum yang menyiratkan bahwa ia tahu persis mengapa Bambang datang, bahkan mungkin tahu apa yang Bambang makan untuk sarapan tiga hari yang lalu.
+
+"Ah, Tuan Kriptonus, bukan?" sapanya, suaranya tenang namun beresonansi. "Saya sudah merasakan getaran... ketidakseimbangan utensil dari arah Anda sejak Anda memarkir kendaraan roda empat Anda yang agak terlalu dekat dengan hidran kebakaran."
+
+Bambang, sedikit terkejut oleh persepsi sang profesor, hanya bisa mengangguk sambil memeluk Wajanthony lebih erat, seolah melindungi anaknya dari penilaian dunia luar. Ia kemudian menceritakan masalahnya dengan penuh drama: noda membandel, bentuk pulau misterius, aroma kayu manis-ban bekas, dan yang paling penting, bisikan-bisikan mengganggu itu.
+
+Profesor Sabunius mendengarkan dengan penuh perhatian, sesekali mengangguk atau membuat catatan di buku kecil bersampul kulit imitasi dengan pena bulu angsa (yang tampak curiga seperti bulu ayam yang dicat). Ia tidak menunjukkan tanda-tanda keterkejutan atau skeptisisme. Bagi Profesor Sabunius, wajan berbisik adalah fenomena yang bisa dijelaskan secara ilmiah, atau setidaknya, pseudo-ilmiah.
+
+"Hmm, menarik," gumamnya setelah Bambang selesai. "Gejala klasik 'Kontaminasi Psiko-Kuliner Stadium Lanjut', ditambah dengan apa yang kami sebut 'Resonansi Kerak Membandel Berpola Geografis'. Dan tentu saja, 'Fenomena Akustik Abnormal pada Material Ferrous'. Ini kasus yang cukup... menantang."
+
+Narator cerita ini, yang kebetulan adalah seekor lalat rumah biasa yang sedang beristirahat di bingkai jendela dan memiliki opini kuat tentang segala hal, merasa perlu menambahkan bahwa istilah-istilah Profesor Sabunius terdengar seperti sesuatu yang diciptakan setelah terlalu banyak menghirup uap pemutih. Namun, Bambang Kriptonus tampak benar-benar terkesan dan lega karena masalahnya dianggap serius.
+
+Profesor kemudian meminta izin untuk memeriksa Wajanthony. Ia mengeluarkan serangkaian alat yang tampak tidak pada tempatnya di dekat wastafel. Pertama, sebuah stetoskop berlapis krom, yang ia tempelkan dengan hati-hati ke berbagai bagian wajan, sambil mengerutkan kening dan bergumam, "Detak logamnya sedikit aritmia... stres struktural di kuadran tiga." Kemudian, sebuah kaca pembesar sebesar piring makan, yang ia gunakan untuk meneliti noda pulau itu dengan intensitas seorang ahli permata yang memeriksa berlian langka.
+
+"Ah, ya," katanya, menunjuk ke noda. "Perhatikan formasi bintik emas ini. Ini bukan sekadar residu minyak terbakar biasa. Ini indikasi adanya... 'memori kuliner' yang sangat spesifik dan mungkin sedikit traumatis." Ia mengendus wajan dengan hati-hati. "Dan aroma ini... kayu manis dan... *vulkanisir*? Kombinasi yang sangat tidak lazim. Mengingatkan saya pada kasus 'Panci Sup Sindrom Pulau Rempah Hilang' tahun '98. Berakhir tidak baik bagi pancinya, saya khawatir."
+
+Kekhawatiran Bambang kembali memuncak. "Jadi... apa yang bisa kita lakukan, Profesor?"
+
+Profesor Sabunius menegakkan tubuhnya, matanya berbinar di balik kacamata tebal. "Jangan khawatir, Tuan Kriptonus. Institut Kilau Kuali memiliki prosedur untuk kasus seperti ini. Ini bukan sekadar pencucian. Ini... intervensi terapeutik untuk logam yang tersiksa."
+
+## Terapi Wajan dan Analisis Noda
+
+Proses "intervensi terapeutik" untuk Wajanthony ternyata jauh lebih rumit dan absurd daripada yang bisa dibayangkan Bambang. Profesor Sabunius menjelaskan bahwa mereka tidak bisa sekadar menggosok noda itu hingga hilang. "Itu seperti mencoba menyembuhkan amnesia dengan memukul kepala pasien pakai kamus!" serunya dengan nada tersinggung. "Kita harus memahami nodanya, berkomunikasi dengannya, dan membujuknya untuk melepaskan cengkeramannya pada matriks molekuler wajan."
+
+Tahap pertama adalah "Terapi Rendam Sonik". Wajanthony ditempatkan dengan hati-hati ke dalam sebuah bak porselen antik yang diisi dengan cairan berwarna biru kehijauan yang berkilauan samar. Cairan itu bergetar lembut, bukan karena gelembung sabun biasa, melainkan karena gelombang suara frekuensi rendah yang dipancarkan dari serangkaian speaker bawah air yang memainkan versi instrumental, sangat lambat, dari lagu tema sebuah sinetron populer tahun 80-an.
+
+"Musik elevator yang dimodifikasi," jelas Profesor Sabunius. "Terbukti secara empiris (oleh saya, tentu saja) dapat menenangkan struktur kristal logam yang tegang."
+
+Bambang disuruh menunggu di ruang tunggu Institut, sebuah ruangan kecil yang dindingnya dipenuhi poster-poster motivasi bertema kebersihan seperti "Wajan Bersih, Jiwa Tenang", "Kilau Panci Adalah Cermin Hati", dan "Jangan Biarkan Kerak Menguasai Hidup Anda". Ia mencoba membaca majalah usang berjudul "Popular Detergents Monthly" tapi pikirannya terus kembali ke Wajanthony yang sedang 'direndam sonik'. Apakah ia kesakitan? Apakah ia menikmati musiknya? Pertanyaan-pertanyaan ini berputar di benaknya seperti air sabun di mesin cuci.
+
+Setelah beberapa jam (yang terasa seperti keabadian bagi Bambang), Wajanthony dikeluarkan dari bak rendaman. Nodanya masih ada, mungkin tampak sedikit lebih pucat, atau mungkin itu hanya efek pencahayaan laboratorium yang aneh. Tahap berikutnya adalah "Analisis Spektroskopi Noda".
+
+Profesor Sabunius menempatkan Wajanthony di bawah sebuah mesin yang tampak seperti persilangan antara mikroskop elektron dan mesin disko tua. Mesin itu menembakkan serangkaian laser berwarna-warni (merah, hijau, ungu neon) ke arah noda pulau. Data yang dihasilkan ditampilkan di layar monitor tabung pudar sebagai serangkaian grafik bergelombang yang rumit, simbol-simbol yang tampak seperti campuran antara aksara kuno dan instruksi perakitan perabot Swedia, serta sesekali, gambar seekor kucing kartun yang mengedipkan mata (Profesor mengaku itu adalah 'fitur kalibrasi' yang belum bisa ia hilangkan).
+
+"Luar biasa!" seru Profesor Sabunius setelah beberapa menit mengamati layar dengan saksama. "Seperti yang saya duga! Analisis spektroskopi menunjukkan komposisi noda yang sangat kompleks. Ada jejak lada hitam Tellicherry, kapulaga Malabar, pala Banda... tapi juga... polimer karet sintetis dan residu hidrokarbon aromatik polisiklik. Ini bukan sekadar sisa masakan, Tuan Kriptonus. Ini adalah... jejak dari sebuah eksperimen alkimia kuliner yang sangat ambisius, atau mungkin... sebuah kecelakaan industri kecil yang melibatkan rempah-rempah."
+
+Ini adalah lapisan pertama dari misteri yang mulai terkuak. Noda Wajanthony bukanlah hasil dari Bambang yang lupa mematikan kompor, melainkan warisan dari sesuatu yang jauh lebih aneh. Sementara Profesor Sabunius tenggelam dalam analisis data, narator lalat memutuskan untuk mengambil sedikit *tangent*. Profesor Sabunius, konon, dulunya adalah seorang pencuci piring biasa di sebuah restoran bintang lima yang sangat mewah. Namun, suatu malam, saat menggosok panci sup yang sangat kotor, ia mengalami 'pencerahan sabun' dan menyadari bahwa noda bukan hanya kotoran, melainkan 'arsip sejarah molekuler'. Sejak saat itu, ia mendedikasikan hidupnya untuk 'filsafat noda', mendirikan Institut ini dengan dana dari warisan bibinya yang eksentrik (yang percaya bahwa kucingnya adalah reinkarnasi Firaun). Kisah ini, tentu saja, mungkin benar atau mungkin hanya gosip yang disebarkan oleh sikat gigi listrik di kamar mandi sebelah.
+
+Kembali ke Wajanthony. Setelah analisis spektroskopi, ada sesi "Meditasi Bersama Logam". Ini melibatkan Bambang dan Profesor duduk bersila di depan Wajanthony (yang diletakkan di atas bantal beludru ungu), mencoba 'menyelaraskan energi' mereka dengan wajan sambil melantunkan suara "Oooommm... bersih..." secara monoton. Bambang merasa sangat konyol, tapi Profesor melakukannya dengan kesungguhan seorang biksu Zen yang baru saja menemukan pencerahan di dasar botol pembersih lantai.
+
+## Ketika Wajan Mulai Berbicara (Atau Begitulah Menurut Mereka)
+
+Anehnya, setelah beberapa sesi terapi yang semakin absurd (termasuk 'pijat refleksi gagang wajan' dan 'aromaterapi uap cuka balsamik'), sesuatu mulai berubah. Menurut Bambang, bisikan Wajanthony menjadi lebih jelas, lebih koheren. Bukan lagi gumaman acak tentang kegagalan memasak, tapi terdengar seperti... potongan instruksi.
+
+"Di... bawah... ketapang... ketiga..." bisik Bambang pada Profesor suatu sore, matanya melebar karena campuran antara takjub dan ngeri. "Dekat... selokan... berlumut..."
+
+Profesor Sabunius, alih-alih menyarankan Bambang untuk berkonsultasi dengan ahli medis yang berbeda, justru tampak sangat antusias. "Ah! Komunikasi inter-material! Ini dia! Noda itu bukan hanya memori, tapi juga... semacam peta! Bentuk pulau itu! Bau kayu manis dan ban! Semuanya terhubung!" Ia segera mengambil sketsa kasar noda pulau yang telah dibuatnya sebelumnya. "Ketapang ketiga... selokan berlumut... Ini pasti petunjuk lokasi!"
+
+Bambang mulai panik. "Profesor, jangan-jangan Wajanthony... dirasuki? Oleh arwah koki yang tidak puas atau semacamnya?"
+
+"Dirasuki? Omong kosong!" Profesor mendengus, mengibaskan tangannya. "Ini sains murni, Tuan Kriptonus! Atau setidaknya, sesuatu yang sangat mirip sains jika Anda memicingkan mata dan tidak terlalu banyak bertanya. Ini adalah gema residual, getaran kuantum yang terperangkap dalam struktur paduan besi-karbon! Wajan Anda tidak dirasuki, ia hanya... sangat komunikatif tentang masa lalunya yang traumatis."
+
+Perdebatan sengit pun terjadi antara Bambang yang ketakutan dan Profesor yang bersemangat secara ilmiah. Mereka membahas etika 'mendengarkan' wajan ("Apakah Wajanthony punya hak privasi?"), implikasi filosofis dari memori logam ("Jika wajan bisa mengingat, bisakah ia memaafkan?"), dan pertanyaan praktis tentang siapa yang harus membayar biaya transportasi jika mereka perlu membawa Wajanthony ke lokasi yang ditunjuk oleh 'bisikan' tersebut.
+
+Akhirnya, rasa penasaran mengalahkan ketakutan (dan kekhawatiran tentang biaya). Diputuskan: mereka akan mengikuti petunjuk Wajanthony. Profesor Sabunius, Bambang Kriptonus, dan seorang asisten Profesor yang pendiam bernama Sponsita (seorang wanita muda yang selalu tampak membawa spons lembap di sakunya karena alasan yang tidak pernah dijelaskan) bersiap untuk melakukan ekspedisi lapangan. Misi mereka: menemukan makna di balik noda dan bisikan Wajanthony.
+
+## Ekspedisi ke Taman Ketapang Ketiga
+
+Lokasi yang ditunjuk oleh 'bisikan' Wajanthony dan dikonfirmasi oleh analisis Profesor Sabunius terhadap 'peta noda' ternyata adalah sebuah taman kota kecil yang agak terlupakan di pinggiran kota. Taman itu terjepit di antara depo bus tua dan pabrik pengolahan acar timun skala industri, yang menjelaskan sebagian dari aroma aneh yang kadang tercium di udara.
+
+Tim ekspedisi tiba di taman pada suatu pagi yang cerah namun berangin. Bambang membawa Wajanthony dalam gendongan bayi yang dimodifikasi, melindunginya dari elemen. Profesor Sabunius membawa tas berisi peralatan aneh: kompas yang jarumnya selalu menunjuk ke toko diskon terdekat, alat pendeteksi logam yang lebih sering mendeteksi tutup botol dan koin hilang, serta sekop lipat berwarna ungu neon. Sponsita membawa termos berisi teh herbal penenang (untuk Bambang) dan, tentu saja, beberapa jenis spons eksotis.
+
+Tantangan pertama adalah menemukan "Pohon Ketapang Ketiga". Masalahnya, taman itu penuh dengan pohon ketapang, dan tidak ada yang diberi nomor. Mereka menghabiskan waktu satu jam berdebat tentang pohon mana yang dihitung sebagai 'pertama' (Apakah pohon yang setengah mati di dekat gerbang dihitung? Bagaimana dengan anakan pohon di dekat bangku?). Interaksi mereka dengan seorang petugas taman yang sedang memotong rumput dengan mesin yang bunyinya mirip sekawanan lebah marah hanya menambah kebingungan.
+
+"Ketapang ketiga dekat selokan?" Petugas itu menggaruk kepalanya yang botak. "Semua ketapang di sini dekat selokan, Pak. Selokannya mengelilingi taman. Mungkin maksud Bapak pohon yang sering dipakai burung hantu untuk rapat?"
+
+Setelah melalui proses eliminasi yang melibatkan pengukuran lingkar batang pohon, analisis pola lumut di kulit kayu (Profesor bersikeras lumut di pohon 'ketiga' memiliki 'frekuensi vibrasi' yang berbeda), dan akhirnya lempar koin, mereka menetapkan sebuah pohon ketapang yang tampak biasa saja sebagai target mereka. Pohon itu memang berdiri di dekat bagian selokan yang airnya tampak paling hijau dan paling tidak menarik.
+
+Dengan semangat penjelajah yang menemukan benua baru (atau setidaknya tempat parkir kosong di mal saat akhir pekan), mereka mulai menggali di bawah pohon, tepat di titik yang ditandai Profesor pada sketsa noda Wajanthony. Profesor menggunakan sekop ungu neonnya dengan antusiasme yang tidak sesuai dengan usianya, Bambang menggali dengan hati-hati menggunakan sekop tangan kecil (takut merusak 'akar spiritual' pohon), sementara Sponsita berdiri di dekatnya, siap dengan spons untuk menyeka keringat atau membersihkan tanah dari artefak yang mungkin ditemukan.
+
+Setelah beberapa saat menggali melewati lapisan tanah atas, akar-akar kecil, dan beberapa bungkus permen karet fosil, sekop Profesor membentur sesuatu yang keras. Bukan batu. Logam.
+
+Dengan napas tertahan, mereka membersihkan tanah di sekitar objek tersebut. Itu adalah sebuah kotak logam kecil, berkarat parah, seukuran kotak sepatu anak-anak. Engselnya macet, tetapi dengan sedikit bantuan minyak pelumas serbaguna (yang selalu dibawa Sponsita) dan paksaan dari linggis kecil (yang entah bagaimana juga ada di tas Profesor), kotak itu terbuka dengan bunyi derit yang memilukan.
+
+Di dalamnya... bukanlah harta karun berupa emas permata atau dokumen rahasia negara. Isinya jauh lebih aneh, namun dalam konteks cerita ini, entah bagaimana terasa pas. Di dalam kotak itu terdapat:
+1.  Sebuah buku catatan kecil yang lapuk, berisi tulisan tangan miring yang sulit dibaca.
+2.  Beberapa kantong kecil berisi rempah-rempah yang sudah kehilangan aroma, kecuali satu kantong yang masih berbau samar kayu manis.
+3.  Sebuah benda hitam, keras, berbentuk donat kecil, yang setelah dicium oleh Profesor, diidentifikasi sebagai "sampel karet vulkanisir berkualitas rendah".
+4.  Dan yang paling penting: selembar kertas perkamen yang menguning, berisi resep tulisan tangan berjudul: **"Kue Lapis Legit Spektakuler Rasa Ban Dalam & Kayu Manis Kayangan"**.
+
+## Resolusi Beraroma Karet dan Kesimpulan Filosofis
+
+Buku catatan kecil itu, setelah diterjemahkan dengan susah payah oleh Profesor Sabunius (yang rupanya juga ahli paleografi amatir), menceritakan kisah pemilik Wajanthony sebelumnya: seorang pria bernama Ignatius Gribble, seorang 'alkemis kuliner' eksentrik yang terobsesi menciptakan rasa baru yang radikal. Resep Kue Lapis Legit Rasa Ban Dalam adalah puncak ambisinya, sebuah upaya untuk menggabungkan "kehangatan nostalgia rempah Nusantara dengan ketangguhan industrial modern".
+
+Catatan terakhir Gribble menceritakan eksperimen terakhirnya yang gagal total. Ia mencoba memanggang 'adonan inovatif'-nya langsung di Wajanthony (karena ia percaya besi cor tua akan menambah 'dimensi rasa tanah'), menggunakan api yang terlalu besar. Hasilnya adalah ledakan kecil, gumpalan adonan gosong yang menempel permanen di dasar wajan (membentuk noda peta pulau), dan asap tebal beraroma kayu manis dan karet terbakar yang memenuhi dapurnya. Gribble, dalam kepanikannya, mengubur sisa bahan (termasuk sampel karet) dan resep rahasianya di bawah pohon ketapang terdekat, lalu kabur dari kota, mungkin untuk memulai hidup baru sebagai penjual balon atau kritikus seni abstrak.
+
+'Bisikan' yang didengar Bambang, menurut teori Profesor Sabunius, adalah 'gema psiko-akustik' dari keluhan dan umpatan Gribble saat eksperimennya gagal, yang entah bagaimana terperangkap dalam struktur molekul noda dan logam wajan itu sendiri, dilepaskan perlahan-lahan selama bertahun-tahun. Bentuk pulau pada noda itu hanyalah kebetulan kosmik yang lucu, atau mungkin representasi bawah sadar Gribble tentang keinginannya untuk melarikan diri ke tempat terpencil setelah bencana kulinernya. Bau kayu manis dan ban bekas adalah bukti tak terbantahkan dari komposisi noda tersebut.
+
+Profesor Sabunius sangat gembira. "Ini penemuan abad ini!" serunya, melambai-lambaikan resep kue lapis legit rasa ban. "Bukti definitif teori 'Memori Logam Residual Akibat Trauma Kuliner Eksotis-Industrial'! Saya harus segera menulis makalah!" Ia sudah membayangkan judulnya: "Fenomena Akustik Residual pada Peralatan Masak Ferrous Akibat Paparan Gagal Resep Non-Konvensional: Studi Kasus Wajanthony."
+
+Bambang Kriptonus, di sisi lain, merasa campur aduk. Ia lega Wajanthony tidak dirasuki iblis dapur, tetapi juga sedikit kecewa karena misterinya ternyata 'hanya' tentang resep kue yang sangat buruk. Namun, saat ia menatap Wajanthony, ia merasa hubungannya dengan wajan kesayangannya itu kini lebih dalam. Mereka telah melalui petualangan bersama.
+
+Anehnya, setelah misteri terpecahkan dan kotak itu diangkat dari tanah, noda di Wajanthony tampak mulai memudar dengan sendirinya. Atau mungkin Profesor Sabunius, saat Bambang tidak melihat, diam-diam menggosoknya dengan spons khusus dan larutan pembersih rahasia sambil menggumamkan rumus kimia yang rumit. Ketika mereka kembali ke Institut, noda itu hampir hilang, hanya menyisakan bayangan samar seperti kenangan akan mimpi buruk yang aneh.
+
+Bambang membayar tagihan Profesor Sabunius (yang mencakup biaya 'Terapi Sonik', 'Analisis Spektroskopi', 'Sewa Sekop Ungu Neon', dan 'Konsultasi Lumut Pohon') dengan perasaan ringan. Ia pulang ke rumah membawa Wajanthony yang kini (hampir) bersih dan sunyi. Meskipun, sesampainya di rumah, saat ia meletakkan Wajanthony di rak, ia bersumpah mendengar bisikan yang sangat lirih, "Lain kali... coba resep rendang..."
+
+Profesor Albus Sabunius, sementara itu, sedang sibuk merencanakan Konferensi Internasional Pertama tentang Psikologi Noda dan Etika Peralatan Masak Berkesadaran Semu. Sponsita dengan tenang membersihkan sekop ungu neon. Dan narator lalat, setelah menyaksikan semua absurditas ini, terbang menjauh, merenungkan betapa tipisnya batas antara keterikatan emosional yang mendalam dan kebutuhan mendesak untuk membeli wajan baru. Di alam semesta yang penuh dengan lubang hitam, pajak penghasilan, dan resep kue rasa ban, mungkin hubungan aneh antara seorang pria dan wajan penggorengannya adalah salah satu hal yang paling bisa dimengerti. Atau mungkin juga tidak. Sulit untuk dikatakan.
+
+---
+**Illustration:** "A ridiculously cluttered laboratory filled with bubbling beakers of colorful soap, anatomical diagrams of frying pans, and trained sponges in tiny uniforms. In the center, an eccentric professor wearing a lab coat over a batik shirt (Professor Albus Sabunius) is seriously using a stethoscope to listen to an old, dented frying pan (Wajanthony) held nervously by its owner (Bambang Kriptonus), a man with an overly anxious expression. Strange scientific instruments surround them, including a machine firing colorful lasers at the pan. Style: Absurdist cartoon, detailed, humorous, slightly surreal."

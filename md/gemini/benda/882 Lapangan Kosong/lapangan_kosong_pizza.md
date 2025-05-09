@@ -1,0 +1,105 @@
+# Saga Rumput Sintetis dan Misteri Kepingan Adonan Bundar
+
+Pak Karmin, penjaga Lapangan Rumput Sintetis Abstrak No. 7, memiliki hubungan yang rumit dengan pekerjaannya. Lapangan itu sendiri adalah sebuah keajaiban—atau mungkin kutukan—geometri non-Euclidean yang entah bagaimana berhasil disetujui oleh dewan tata ruang Kompleks Perumahan Geometri Variabel. Rumputnya tidak pernah perlu dipotong, namun secara berkala perlu disapu dengan Penyapu Debu Metafisik khusus untuk menghilangkan residu paradoks minor dan kaus kaki yang tersesat dari dimensi lain. Namun, bukan keanehan inheren lapangan itu yang membuat kening Pak Karmin berkerut setiap Selasa sore, melainkan fenomena anomali kuliner yang kini menjadi bagian tak terpisahkan dari rutinitasnya: kemunculan sebuah pizza.
+
+## Bab Satu: Rutinitas Selasa dan Aroma Oregano yang Mencurigakan
+
+Selasa selalu dimulai seperti hari-hari lainnya di Kompleks Perumahan Geometri Variabel. Matahari terbit dari sudut yang agak janggal—sedikit terlalu ke barat laut—dan bayangan-bayangan tampak meregang dengan cara yang menentang hukum optik konvensional. Pak Karmin memulai harinya dengan secangkir kopi tubruk yang diseduh dengan air yang dikumpulkan dari embun pagi di atas genteng rumahnya yang berbentuk limas terbalik. Ia kemudian mengambil Penyapu Debu Metafisik kesayangannya—sebuah alat dengan gagang bambu kuning dan ujung sapu terbuat dari serat optik kuantum yang berdenyut lembut—dan berjalan menuju Lapangan Rumput Sintetis Abstrak No. 7.
+
+Lapangan itu, seperti biasa, tampak kosong dan tenang. Hamparan hijau sintetisnya berkilauan di bawah cahaya pagi yang aneh. Permukaannya rata secara absolut, kecuali di beberapa titik di mana hukum fisika lokal tampaknya mengendur sejenak, menciptakan gelombang kecil yang bergerak tanpa angin. Pak Karmin mulai menyapu dengan gerakan ritmis yang telah ia kuasai selama bertahun-tahun. Debu metafisik—partikel-partikel halus yang merupakan sisa-sisa dari konsep-konsep yang terlupakan dan kemungkinan-kemungkinan yang tidak terwujud—berkumpul di ujung sapunya, mengeluarkan percikan cahaya redup sebelum lenyap kembali ke ketiadaan. Kadang-kadang, sapunya menangkap objek yang lebih konkret: kancing baju dari era yang belum terjadi, koin mata uang dari peradaban berbasis silikon, atau, yang paling sering, kaus kaki bergaris ungu yang sepertinya memiliki afinitas khusus terhadap medan kuantum lapangan tersebut.
+
+Namun, antisipasi sesungguhnya baru dimulai saat jam mendekati pukul dua siang. Pak Karmin akan menyelesaikan pekerjaannya, duduk di bangku lipatnya yang terbuat dari aluminium daur ulang pesawat luar angkasa mainan, dan menunggu. Matanya tertuju pada titik pusat lapangan, sebuah area yang ditandai dengan pola rumput sintetis yang sedikit berbeda, menyerupai fraktal Mandelbrot jika dilihat dari sudut yang sangat spesifik saat bulan purnama ketiga dalam setahun.
+
+Tepat pukul 14:17, tanpa suara, tanpa kilatan cahaya, tanpa pertanda apa pun kecuali desiran udara yang nyaris tak terdengar dan aroma samar oregano dan keju panggang, sebuah kotak pizza standar berwarna putih polos akan muncul begitu saja di tengah lapangan. Tidak jatuh dari langit, tidak muncul dari tanah. Ia hanya… ada. Seolah-olah keberadaannya di sana adalah fakta fundamental alam semesta yang baru saja memutuskan untuk menegaskan dirinya.
+
+## Bab Dua: Investigasi Awal dan Keju yang Berbisik
+
+Pada awalnya, Pak Karmin mengira itu hanyalah sampah yang dibuang sembarangan. Ia mendekati kotak itu dengan kesal, siap memungutnya dan membuangnya ke Tempat Sampah Berkesadaran Terbatas di sudut kompleks. Namun, saat ia mengangkat kotak itu, ia merasakan kehangatan yang aneh dan bobot yang pas untuk sebuah pizza medium dengan topping standar. Rasa ingin tahu mengalahkan kejengkelannya.
+
+Dibukanya kotak itu. Di dalamnya terbaring sebuah pizza yang tampak normal. Saus tomat, keju mozzarella yang meleleh sempurna, beberapa potong pepperoni yang berkilauan samar. Tidak ada yang luar biasa. Namun, saat ia membawanya kembali ke bangkunya, ia mulai memperhatikan detail-detail kecil. Aroma oregano itu terlalu… sempurna. Setiap hirupan membawa citarasa Mediterania yang begitu otentik hingga ia hampir bisa merasakan angin laut Sisilia menerpa wajahnya—padahal Kompleks Perumahan Geometri Variabel terletak ratusan kilometer dari pantai mana pun, di sebuah dataran tinggi yang terkenal karena anomali gravitasinya.
+
+Minggu pertama, ia hanya membuang pizza itu. Minggu kedua, ia memberanikah diri mencicipi sepotong kecil. Rasanya… membingungkan. Bukan tidak enak, tapi kompleksitasnya melampaui apa pun yang pernah ia rasakan. Satu gigitan terasa seperti nostalgia sore hari di masa kecilnya, gigitan berikutnya seperti pemahaman mendadak tentang kalkulus diferensial, dan gigitan terakhir meninggalkan rasa samar seperti debu bintang dan penyesalan ringan karena tidak mengambil jurusan filsafat.
+
+Minggu-minggu berikutnya menjadi ritual investigasi. Ia mencoba mengukur suhu pizza (selalu 37,7 derajat Celcius, tidak peduli berapa lama didiamkan), menimbangnya (selalu 1,138 kilogram, presisi hingga tiga angka desimal), dan bahkan mencoba menganalisis komposisi kimianya menggunakan alat tes kualitas air kolam renang milik tetangganya, Pak Bronto (hasilnya selalu tidak meyakinkan dan menyebabkan alat tes itu menampilkan pesan "Kesalahan Logika Kausal").
+
+Suatu Selasa, saat sedang mengamati lelehan keju di bawah kaca pembesar—kaca pembesar yang lensanya terbuat dari kristal waktu yang dipadatkan—ia bersumpah mendengar bisikan. Suara-suara kecil, seperti paduan suara semut yang sedang berdebat tentang filsafat pra-Sokrates. Ia mengira itu hanya imajinasinya, sampai minggu berikutnya, saat ia mendekatkan telinganya ke pepperoni, ia mendengar melodi polka yang samar namun tak salah lagi dimainkan dengan akordeon mini.
+
+Pak Karmin mulai mencatat temuannya dalam sebuah buku catatan bersampul kulit imitasi ular piton albino. Entri-entrinya menjadi semakin aneh:
+*   *Selasa ke-5:* Pizza hari ini memiliki topping jamur. Satu jamur tampak berkedip. Mungkin hanya ilusi optik akibat pantulan cahaya matahari yang aneh di kompleks ini. Atau mungkin jamur itu mencoba berkomunikasi. Perlu observasi lebih lanjut.
+*   *Selasa ke-8:* Tepi pizza (crust) hari ini, ketika dipatahkan, mengeluarkan kepulan asap beraroma kayu manis dan menghasilkan diagram tiga dimensi Teori Relativitas Rasa Pepperoni di udara selama 0,7 detik sebelum lenyap. Mencoba memotretnya, tapi kamera ponsel hanya menangkap gambar blur kucing tetangga.
+*   *Selasa ke-12:* Menemukan catatan kecil terlipat di bawah sepotong zaitun. Ditulis tangan dengan tinta emas di atas kertas perkamen mini. Tulisannya: "Suhu oven: Pi radian Celsius. Waktu panggang: Durasi satu pemikiran orisinal. Salam, SM." Siapa SM? Apakah ini petunjuk? Atau hanya resep yang sangat tidak praktis?
+
+Fenomena ini tidak luput dari perhatian penghuni kompleks lainnya. Ibu Retno, seorang pensiunan guru fisika kuantum yang kini mengisi waktu luangnya dengan merajut selimut dari benang Schrödinger (yang secara bersamaan selesai dan belum dimulai), adalah orang pertama yang mengajukan teori. "Jelas ini adalah manifestasi dari fluktuasi vakum kuliner," katanya kepada Pak Karmin suatu sore, sambil menyesuaikan kacamatanya yang salah satu lensanya menunjukkan masa depan yang sedikit berbeda. "Probabilitas kuantum memungkinkan partikel virtual—dalam hal ini, partikel pizza—muncul dari ketiadaan, terutama di area dengan metrik ruang-waktu yang tidak stabil seperti Lapangan No. 7 ini."
+
+Teori lain bermunculan. Ada yang menduga ini adalah program loyalitas pelanggan dari restoran pizza interdimensional. Ada yang menyalahkan goblin lokal yang baru saja kembali dari liburan studi banding ke Napoli. Ada pula yang curiga ini adalah bentuk seni pertunjukan avant-garde oleh seniman misterius yang hanya dikenal sebagai "Sang Koki Paradoks".
+
+## Bab Tiga: Saingan Lapangan Sebelah dan Sabotase Berbasis Formulir Pajak
+
+Ketenaran Lapangan Rumput Sintetis Abstrak No. 7 dan pizza misteriusnya sampai ke telinga Pak Bejo, penjaga Lapangan No. 8. Lapangan No. 8 adalah kebalikan dari No. 7: bentuknya persegi panjang yang membosankan, rumputnya asli dan perlu dipotong setiap minggu, dan satu-satunya anomali yang pernah muncul di sana adalah tumpukan formulir pajak PPh 21 yang tidak bertuan dan sesekali muncul di dekat gawang futsal yang sudah reyot.
+
+Pak Bejo adalah pria yang mudah iri. Ia tidak mengerti mengapa lapangan Pak Karmin yang aneh itu mendapatkan semua perhatian—dan pizza gratis—sementara lapangannya hanya mendapatkan birokrasi kertas. Didorong oleh rasa cemburu dan kebosanan kronis, Pak Bejo mulai merencanakan cara untuk mengganggu fenomena pizza tersebut atau, lebih baik lagi, mengalihkannya ke Lapangan No. 8.
+
+Rencana pertamanya melibatkan penggunaan pengeras suara besar yang ia pinjam dari panitia perayaan Tujuhbelasan tahun lalu. Setiap Selasa pukul 14:15, ia akan memutar lagu-lagu dangdut koplo dengan volume maksimal ke arah Lapangan No. 7, berharap kebisingan itu akan mengganggu "frekuensi resonansi pizza" (istilah yang ia ciptakan sendiri setelah membaca pamflet tentang kristal penyembuh). Hasilnya: pizza tetap muncul tepat waktu, namun beberapa burung dara di sekitar kompleks mulai menunjukkan preferensi tarian yang aneh.
+
+Rencana keduanya lebih licik. Mengetahui reputasi Lapangan No. 8 sebagai magnet formulir pajak, Pak Bejo mengumpulkan tumpukan formulir PPh 21 kosong, menuliskan "Kepada: Entitas Pengirim Pizza Misterius" di bagian alamat, dan menyebarkannya di tengah Lapangan No. 7 sesaat sebelum pukul 14:17. Teorinya, entitas pengirim pizza akan terintimidasi oleh prospek audit pajak antar-dimensi dan memindahkan operasinya ke Lapangan No. 8 yang lebih "ramah birokrasi". Hasilnya: pizza tetap muncul, namun kali ini di atas tumpukan formulir pajak. Di dalam kotak, selain pizza, terdapat formulir SPT Tahunan yang sudah diisi lengkap dengan data finansial entitas bernama "Signora Margherita Pizzeria Gravitasi Nol", yang melaporkan pendapatan nol rupiah dari penjualan pizza di dimensi ini, tetapi pengeluaran signifikan untuk "bahan baku antimateri" dan "biaya lisensi hukum kausalitas".
+
+Pak Karmin menemukan formulir itu dan membacanya dengan kening berkerut. Signora Margherita? Pizzeria Gravitasi Nol? Nama itu terdengar samar-samar familiar, seperti sesuatu yang pernah ia dengar dalam mimpi atau saat sedang membersihkan debu metafisik yang sangat pekat. Ia teringat catatan kecil di bawah zaitun beberapa minggu lalu. "SM". Mungkinkah?
+
+Sementara itu, Pak Bejo semakin frustrasi. Ia mulai mempertimbangkan tindakan yang lebih drastis, seperti menggali parit di perbatasan antara Lapangan No. 7 dan No. 8, atau mencoba memikat pizza dengan umpan berupa saus sambal sachet dalam jumlah besar.
+
+## Bab Empat: Penyapu Debu Metafisik dan Interaksi Kuantum Keju
+
+Saat Pak Karmin sedang merenungkan misteri Signora Margherita dan kegagalan sabotase Pak Bejo, ia memperhatikan sesuatu yang aneh tentang Penyapu Debu Metafisiknya. Biasanya, serat optik kuantum di ujung sapu hanya berdenyut lembut dengan cahaya biru redup. Namun, setiap kali ia menyapu di dekat area tempat pizza biasa muncul, terutama setelah pizza itu lenyap (pizza itu selalu menghilang dengan sendirinya tepat 24 jam setelah muncul, hanya menyisakan kotak kosong dan aroma samar), serat-serat itu akan berpendar hijau terang dan mengeluarkan suara dengungan harmonis yang samar.
+
+Penasaran, Pak Karmin memutuskan untuk melakukan eksperimen. Selasa berikutnya, setelah pizza muncul, ia mendekatinya perlahan dengan Penyapu Debu Metafisik teracung. Semakin dekat ia ke kotak pizza, semakin terang pendaran hijau di ujung sapunya, dan dengungan harmonisnya semakin jelas, hampir membentuk melodi yang mengingatkannya pada lagu pengantar tidur dari masa depan yang belum ia alami.
+
+Ketika ujung sapu berada beberapa sentimeter dari kotak, terjadi interaksi yang aneh. Keju di atas pizza tampak beriak, membentuk pola-pola geometris kompleks yang berubah-ubah. Potongan pepperoni sedikit terangkat dari permukaan, berputar pelan seolah-olah menari mengikuti irama dengungan sapu. Aroma oregano menjadi begitu kuat hingga Pak Karmin merasa bisa melihatnya sebagai gelombang warna hijau dan coklat di udara.
+
+Ia menyadari bahwa Penyapu Debu Metafisik—alat yang ia anggap hanya untuk membersihkan sisa-sisa konsep usang—ternyata berinteraksi dengan apa pun yang menyebabkan fenomena pizza ini. Mungkin alat ini bisa digunakan untuk lebih dari sekadar menyapu. Mungkin ini adalah kunci untuk memahami—atau bahkan mengendalikan—kemunculan pizza tersebut.
+
+Ia teringat lagi catatan dari SM: "Suhu oven: Pi radian Celsius. Waktu panggang: Durasi satu pemikiran orisinal." Itu bukan resep biasa. Itu terdengar seperti... instruksi operasional untuk sesuatu yang fundamental. Mungkinkah Penyapu Debu Metafisik ini adalah semacam "alat pengatur" untuk realitas lokal di sekitar lapangan?
+
+Pada saat yang sama, di seberang lapangan, Pak Bejo sedang mempersiapkan rencana terbarunya: sebuah ketapel raksasa yang dirancang untuk meluncurkan nanas kalengan ke arah titik kemunculan pizza, berdasarkan teori bahwa nanas adalah "antitesis kuliner" dari pizza yang baik dan benar, dan kehadirannya mungkin dapat membatalkan proses kemunculan pizza. Ia tidak menyadari bahwa tindakannya kali ini akan memicu konsekuensi yang jauh lebih aneh dari yang ia bayangkan.
+
+## Bab Lima: Krisis Puncak Pizzeria Paradoks dan Pembersihan Lapangan
+
+Selasa berikutnya datang dengan firasat yang berbeda. Udara terasa lebih berat, lebih padat dengan kemungkinan-kemungkinan aneh. Langit di atas Kompleks Perumahan Geometri Variabel tampak berputar sedikit lebih cepat dari biasanya. Pak Karmin berdiri siap di tepi Lapangan No. 7, Penyapu Debu Metafisik di tangannya, ujungnya sudah berpendar hijau lembut karena antisipasi. Ibu Retno mengamati dari balkon apartemennya dengan teropong bintang yang dimodifikasi untuk mendeteksi anomali kausal. Di Lapangan No. 8, Pak Bejo mengarahkan ketapel nanas raksasanya.
+
+Pukul 14:17. Kali ini, kemunculannya tidak senyap. Ada suara robekan lembut, seperti kain sutra kosmik yang terkoyak. Di tengah lapangan, bukan kotak pizza biasa yang muncul, melainkan sebuah pizza raksasa, berdiameter hampir dua meter, tanpa kotak sama sekali. Pizza itu melayang sekitar tiga puluh sentimeter di atas rumput sintetis.
+
+Toppingnya adalah pemandangan yang menentang deskripsi sederhana. Ada pepperoni yang tampak berdebat sengit satu sama lain dalam bahasa Latin Vulgar. Ada jamur yang memancarkan cahaya bioluminesen dalam pola kode Morse yang kompleks (Ibu Retno kemudian menerjemahkannya sebagai resep sup tomat yang sangat rumit). Ada ikan teri mini yang berenang-renang di genangan saus tomat seolah-olah itu adalah Laut Mediterania pribadi mereka, sambil menyanyikan aria dari opera "La Traviata" dengan suara sopran yang mengejutkan. Dan kejunya… kejunya hidup. Ia berdenyut pelan, membentuk dan menyusun ulang dirinya menjadi fraktal tiga dimensi yang rumit, sesekali membentuk wajah filsuf terkenal sebelum meleleh kembali menjadi pola abstrak.
+
+Pada saat yang sama, Pak Bejo meluncurkan proyektilnya. Sebuah nanas kalengan melesat di udara, berputar-putar, menuju pusat pizza raksasa.
+
+"TIDAAAAK!" teriak Pak Karmin, lebih karena insting daripada pemahaman.
+
+Nanas itu menghantam permukaan pizza yang berdenyut. Untuk sesaat, tidak terjadi apa-apa. Kemudian, sebuah paradoks mulai terbentuk. Keberadaan nanas di atas pizza—sebuah topik perdebatan sengit di banyak dimensi—tampaknya menciptakan simpul kausalitas yang tidak stabil di medan kuantum Lapangan No. 7 yang sudah rapuh.
+
+Udara di sekitar pizza mulai bergetar hebat. Warna-warna mulai bocor dari objek-objek di sekitarnya. Bangku lipat Pak Karmin tiba-tiba berwarna biru terang dan mulai membacakan puisi Vogon (untungnya dengan volume rendah). Rumput sintetis di bawah pizza mulai melengkung ke dalam, mengancam untuk menciptakan lubang hitam mini beraroma mozzarella.
+
+Pak Karmin teringat catatan SM dan interaksi sapunya. "Durasi satu pemikiran orisinal," gumamnya. Ia mengangkat Penyapu Debu Metafisiknya tinggi-tinggi, memfokuskan seluruh konsentrasinya bukan pada pemikiran orisinal (yang terasa terlalu menekan saat ini), tetapi pada konsep "pembersihan". Membersihkan debu, membersihkan anomali, membersihkan paradoks nanas-di-atas-pizza.
+
+Ia mengayunkan sapunya ke arah pizza raksasa. Ujung serat optik kuantum menyentuh permukaan keju fraktal yang berdenyut. Pendaran hijau meledak menjadi cahaya putih cemerlang. Dengungan harmonis meningkat menjadi satu nada murni yang resonan.
+
+Untuk sesaat, Pak Karmin merasa terhubung dengan segalanya: dengan lapangan, dengan pizza, dengan nanas yang malang itu, dengan Pak Bejo yang melongo, dengan Ibu Retno yang mencatat dengan panik, bahkan dengan Signora Margherita di mana pun ia berada. Ia merasakan logika fundamental di balik pizza itu—sebuah ekspresi sukacita kuliner yang melintasi batas-batas realitas. Dan ia merasakan ketidaksesuaian fundamental nanas itu.
+
+Dengan satu gerakan menyapu yang mantap dan terfokus, ia "membersihkan" paradoks tersebut. Pizza raksasa itu bergetar, lalu dengan lembut melipat dirinya sendiri ke dalam, seperti origami kosmik, hingga menjadi titik cahaya kecil yang kemudian lenyap tanpa suara. Nanas kalengan itu jatuh ke rumput dengan bunyi *plop* yang menyedihkan. Udara kembali normal. Bangku lipat Pak Karmin berhenti membacakan puisi dan kembali ke warna aluminium kusamnya. Lapangan Rumput Sintetis Abstrak No. 7 kembali kosong dan tenang, hanya menyisakan aroma samar oregano, opera ikan teri, dan sedikit penyesalan kuantum.
+
+## Bab Enam: Epilog Beraroma Oregano dan Kaus Kaki Teleportasi
+
+Lapangan kembali seperti semula. Yah, hampir. Rumput sintetis di titik pusat tampak sedikit lebih hijau dari sebelumnya, dan jika angin bertiup dari arah yang tepat, kadang-kadang masih tercium aroma samar keju panggang dan kemungkinan tak terbatas.
+
+Pak Karmin duduk di bangkunya, Penyapu Debu Metafisik bersandar di sebelahnya. Ia merasa lelah, tetapi juga anehnya puas. Krisis telah dihindari. Lapangan telah dibersihkan.
+
+Di atas rumput, di tempat pizza raksasa itu lenyap, tergeletak sebuah catatan kecil lagi, kali ini di atas serbet kertas bermotif lubang cacing. Tulisannya masih dengan tinta emas: "Pembersihan yang bagus. Maaf atas kekacauan itu—ada sedikit gangguan di manifold probabilitas topping. Lain kali, coba pepperoni relativitas. Itu favorit pribadi saya. Salam hangat, SM."
+
+Pak Karmin tersenyum tipis. Ia melipat catatan itu dan menyimpannya di saku kemejanya, di sebelah buku catatan kulit imitasi ular piton albino. Mungkin fenomena pizza ini belum berakhir, hanya berubah bentuk.
+
+Pak Bejo kemudian menerima surat teguran resmi dari manajemen Kompleks Perumahan Geometri Variabel atas "penggunaan properti kompleks secara tidak sah untuk meluncurkan buah kalengan ke anomali ruang-waktu lokal". Ia dilarang mendekati Lapangan No. 7 selama satu bulan dan diwajibkan mengikuti seminar tentang "Etika Antar-Dimensi dan Pengelolaan Lapangan yang Bertanggung Jawab".
+
+Kehidupan Pak Karmin kembali ke rutinitasnya, namun dengan sedikit perubahan. Ia kini memandang Penyapu Debu Metafisiknya dengan rasa hormat yang baru. Alat itu bukan hanya pembersih, tapi juga mediator, penyeimbang. Kadang-kadang, saat menyapu, ia masih menemukan kaus kaki bergaris ungu yang tersesat, tapi kini ia juga sesekali menemukan benda-benda lain: sendok teh yang sedikit melengkung oleh gravitasi mikro, resep pai apel dari masa depan, atau kunci pas yang sepertinya cocok untuk memperbaiki mesin waktu.
+
+Setiap Selasa, ia masih duduk di bangkunya sekitar pukul 14:17, bukan lagi dengan kecemasan, tapi dengan rasa ingin tahu yang tenang. Pizza tidak pernah muncul lagi dalam bentuk fisik. Namun, terkadang, tepat pada jam itu, angin sepoi-sepoi akan membawa aroma oregano segar melintasi lapangan, sebuah pengingat halus akan misteri kuliner yang pernah menghiasi Lapangan Rumput Sintetis Abstrak No. 7. Dan Pak Karmin akan tersenyum, karena ia tahu, di suatu tempat di luar sana, atau mungkin di dalam lipatan realitas yang tak terlihat, Signora Margherita masih memanggang, dan alam semesta masih penuh dengan kejutan-kejutan aneh yang menunggu untuk ditemukan, atau mungkin, untuk dibersihkan.
+
+---
+**Illustration:** "A slightly bewildered middle-aged Indonesian groundskeeper, Pak Karmin, standing on an unnaturally perfect green synthetic field, holding a glowing quantum fiber broom (Penyapu Debu Metafisik). In front of him floats a giant, bizarre pizza two meters wide, topped with tiny anchovies singing opera, debating pepperoni slices, glowing fractal cheese patterns, and bioluminescent mushrooms. A single canned pineapple is embedded comically in the center of the pizza, causing reality around it to ripple slightly. In the background, the geometric shapes of the 'Kompleks Perumahan Geometri Variabel' houses are slightly distorted."

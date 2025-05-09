@@ -1,0 +1,83 @@
+# Balada Lap Pemoles Angin Puyuh
+
+## Di Bawah Naungan Lilinoid Glimmermax
+
+Nama saya Gembul Wisesa. Atau setidaknya, itulah nama yang tertera di tagihan listrik saya, dokumen yang saya anggap semi-sakral, sejajar pentingnya dengan akta kelahiran atau resep rahasia gulai kambing mendiang nenek. Saya tinggal di Angin Sepoi-Rusak, sebuah kotapraja yang namanya merupakan contoh ironi geografis paling kejam yang pernah diciptakan oleh departemen tata ruang yang kemungkinan besar dikelola oleh sekumpulan orang iseng dengan selera humor tingkat rendah. Angin di sini jarang sekali *sepoi-sepoi*; lebih sering ia datang dalam bentuk embusan dahsyat yang mampu menerbangkan topi, martabat, dan sesekali, gerobak bakso milik Mang Udin yang malang.
+
+Anda mungkin bertanya, apa yang dilakukan seorang Gembul Wisesa di tempat seperti ini? Jawabannya sederhana: efisiensi. Saya adalah seorang penggiat, tidak, seorang *penganut* fanatik efisiensi energi. Rumah saya adalah kuil bagi lumen per watt, benteng pertahanan melawan pemborosan kilowatt-jam. Dan puncak pencapaian saya, mahakarya dalam koleksi saya, adalah serangkaian bohlam Lilinoid Glimmermax 5000.
+
+Oh, Lilinoid Glimmermax 5000! Bukan sekadar bohlam. Itu adalah pernyataan. Bentuknya bukan bulat atau spiral seperti lampu hemat energi rendahan lainnya. Tidak. Ia berbentuk dodekahedron tak beraturan yang memancarkan cahaya putih kebiruan yang menurut brosurnya "dioptimalkan untuk stimulasi korteks prefrontal dan pertumbuhan selada hidroponik dalam kondisi minim gravitasi". Bohlam ini sedikit berdengung, sebuah nada B-kres minor yang konstan, yang saya anggap sebagai nyanyian efisiensi. Harganya? Mari kita katakan saja, saya harus menunda rencana membeli sepasang kaos kaki baru selama tiga kuartal fiskal.
+
+Tentu saja, obsesi saya ini – atau "dedikasi", begitu saya lebih suka menyebutnya – tidak datang tanpa gesekan sosial. Tetangga sebelah saya, Bu Laksmi Petromaks, adalah antitesis dari segala yang saya perjuangkan. Rumahnya diterangi oleh lampu gantung kristal gaya Austro-Hongaria peninggalan kakek buyutnya yang seorang kolektor debu profesional. Lampu itu menggunakan lusinan bohlam pijar kuno yang memancarkan lebih banyak panas daripada cahaya, cukup untuk menetaskan telur unta dalam radius lima meter. Setiap malam, rumahnya berpendar seperti mercusuar yang memandu kapal-kapal pemborosan energi ke pelabuhan kepunahan ekologis. Perang dingin antara rumah saya yang berpendar efisien dan istananya yang berkilauan boros adalah legenda lokal, seringkali menjadi topik perdebatan sengit di warung kopi Pak Cecep ("Tim Gembul" vs "Tim Laksmi").
+
+Saya ingat betul sore itu. Langit berwarna kuning telur busuk, dan udara terasa berat, seolah atmosfer sedang menahan napas menunggu sesuatu yang tidak menyenangkan terjadi. Saya sedang melakukan ritual sakral saya: membersihkan permukaan geometris kompleks Lilinoid Glimmermax 5000 saya. Bukan dengan sembarang lap, tentu saja. Saya menggunakan lap mikrofiber anti-statis merek "Debu-Lenyap Ultra 9000", satu-satunya material yang menurut forum daring para pencinta bohlam eksotis (ya, itu ada) tidak akan mengganggu "matriks flujo-luminik"-nya. Saya menyimpannya di sebuah wadah kedap udara khusus, di sebelah meteran listrik saya. Detail kecil, mungkin, tapi dalam mengejar efisiensi absolut, tidak ada detail yang terlalu kecil. Atau begitulah yang saya yakini saat itu. Kadang-kadang, ketika saya mencoba mengingat kembali hari-hari menjelang *kejadian itu*, detail-detail kecil tampak kabur, seperti sidik jari di kaca yang berkabut. Mungkin karena guncangan, mungkin juga... ah, sudahlah.
+
+## Resonansi Torsional dan Tanda-Tanda Aneh
+
+Seminggu sebelum puncak keanehan, hal-hal ganjil mulai terjadi di Angin Sepoi-Rusak. Bukan sekadar angin kencang biasa. Ini berbeda. Ada semacam... listrik statis di udara. Kucing-kucing berjalan dengan bulu berdiri tegak seperti landak terkejut. Gagang pintu logam akan menyetrum Anda dengan kekuatan yang cukup untuk membuat gigi Anda bergemeletuk seirama lagu dangdut populer. Dan dengungan. Dengungan B-kres minor samar yang sebelumnya hanya terdengar di dalam rumah saya, kini seolah meresap ke seluruh kota, seperti suara latar alam semesta yang sedang mengalami gangguan teknis minor.
+
+"Ini pasti gara-gara bohlam alienmu itu, Gembul!" seru Bu Laksmi suatu pagi, sambil menunjuk-nunjuk ke arah rumah saya dengan spatula penggorengannya. Spatula itu tampak sedikit melengkung oleh panas dari dapurnya yang seperti reaktor fusi skala kecil. "Sejak kau pasang benda-benda aneh itu, burung-burung bahkan terbang miring!"
+
+"Justru sebaliknya, Bu Laksmi!" balas saya, berusaha menjaga nada suara tetap tenang dan berbasis data. "Ketidakefisienan kronis dari instalasi pencahayaan era Pangeran Diponegoro di rumah Anda itulah yang menciptakan ketidakseimbangan energi lokal! Anda mengganggu medan kuantum alami dengan emisi foton liar tak terkendali!"
+
+Perdebatan kami mungkin akan berlanjut hingga melibatkan diagram alir dan referensi silang ke jurnal fisika teoretis jika tidak diinterupsi oleh siaran mendadak dari Radio Gelombang Kusut, satu-satunya stasiun radio lokal yang masih bertahan karena dibiayai oleh iklan obat kuat herbal dan jasa paranormal lokal. Penyiar yang suaranya terdengar seperti kerikil diaduk dalam kaleng biskuit mengumumkan wawancara eksklusif dengan Profesor Alit Klintir.
+
+Profesor Klintir adalah ilmuwan lokal kami. Spesialisasinya adalah... yah, sulit dikatakan. Ia pernah menerbitkan teori tentang pengaruh pola makan rayap terhadap pergeseran lempeng tektonik, dan pernah mencoba membuktikan bahwa bebek sebenarnya adalah agen rahasia dari dimensi lain yang menyamar. Kali ini, teorinya lebih relevan, meskipun tidak kalah aneh.
+
+"...dan berdasarkan kalkulasi saya," suara Profesor Klintir berderak di radio, terdengar bersemangat seperti anak kecil yang baru diberi permen lolipop seukuran kepalanya, "kombinasi unik antara tekanan barometrik rendah yang persisten, kelembaban udara spesifik di atas 78,4 persen, dan introduksi sumber cahaya ultra-efisien dengan frekuensi harmonik tertentu—seperti, katakanlah, Lilinoid Glimmermax 5000—dapat memicu fenomena yang saya sebut 'Resonansi Atmosfer Torsional'! Ini secara teoretis bisa..." Suara Profesor Klintir tiba-tiba terputus, digantikan oleh jingle iklan keripik singkong pedas level neraka.
+
+Saya mendengus. Resonansi Atmosfer Torsional? Konyol. Jelas-jelas ini semua salah Bu Laksmi dan lampu pemboros energinya. Namun, sebagian kecil dari diri saya—bagian yang biasanya saya abaikan karena tidak efisien—merasa sedikit... gelisah. Saya melirik lap Debu-Lenyap Ultra 9000 saya yang tergantung rapi di pengaitnya. Entah kenapa, benda itu tampak lebih signifikan dari biasanya. Ah, mungkin hanya imajinasi saya. Atau mungkin efek samping dari terlalu banyak membaca forum pencinta bohlam. Sulit untuk membedakannya kadang-kadang.
+
+## Angin Puyuh yang Berpendar dan Beradab
+
+Hari itu tiba seperti akhir dari lelucon kosmik yang buruk. Dimulai dengan pusaran debu kecil di halaman Bu Laksmi. Pusaran itu tidak biasa. Ia tidak berputar acak seperti pusaran debu normal. Sebaliknya, ia bergerak dengan tujuan yang jelas, langsung menuju lampu teras depan rumah Bu Laksmi—sebuah bohlam pijar 100 watt telanjang yang tergantung dengan kabel seadanya. Pusaran debu itu berputar di sekitar bohlam selama beberapa detik, seolah-olah sedang memeriksanya, lalu menghilang begitu saja. Aneh.
+
+Kemudian, di cakrawala, sesuatu yang jauh lebih besar muncul. Bukan awan badai biasa. Ini adalah corong raksasa yang berputar, turun dari langit berwarna memar. Tapi corong ini... berpendar. Ya, berpendar dengan cahaya putih kebiruan yang familier, mirip dengan Lilinoid Glimmermax saya, hanya saja dalam skala yang mengerikan. Dan dengungan B-kres minor itu kini begitu keras hingga jendela-jendela bergetar.
+
+Panik? Seharusnya. Tapi di Angin Sepoi-Rusak, orang memiliki mekanisme koping yang aneh. Beberapa warga keluar dengan kamera ponsel, mengomentari "efek cahayanya lumayan juga". Pak Cecep di warung kopinya dengan tenang memasang papan bertuliskan "Diskon Spesial Tornado! Kopi Hitam Hanya Setengah Harga (selama persediaan dan bangunan masih ada)". Saya sendiri? Saya berdiri di teras, awalnya merasa sedikit puas. Alam semesta, dalam caranya yang dramatis, tampaknya setuju dengan filosofi efisiensi saya.
+
+Tornado itu—Tornado Luminous, begitu saya menjulukinya dalam hati—memasuki kota. Tapi perilakunya sungguh membingungkan. Ia bergerak dengan keanggunan yang aneh, seperti seorang penari balet raksasa yang sedang mabuk. Ia merobohkan beberapa pagar tanaman yang ditanam secara asal-asalan (mungkin dianggap tidak efisien dalam desainnya?), tetapi dengan hati-hati melompati patung perunggu pendiri kota yang terkenal karena posenya yang canggung.
+
+Lalu ia sampai di rumah Bu Laksmi. Saya menahan napas, mengharapkan kehancuran total. Tapi yang terjadi selanjutnya sungguh di luar nalar. Tornado itu berhenti tepat di depan rumahnya. Sebuah tentakel angin yang lebih kecil menjulur keluar, masuk melalui jendela ruang tamu yang (tentu saja) terbuka lebar karena panas dari lampu gantungnya. Ada suara kaca pecah—tapi bukan suara destruktif. Lebih seperti suara seseorang dengan hati-hati membuka kemasan. Beberapa saat kemudian, tentakel angin itu menarik diri, membawa serta semua bohlam pijar dari lampu gantung Bu Laksmi. Sebagai gantinya, ia memasukkan... gumpalan rumput kering yang berpendar? Ya, bola-bola rumput kering bercahaya kini tergantung di tempat bohlam-bohlam boros itu. Tornado itu kemudian melanjutkan perjalanannya.
+
+Ketika mendekati rumah saya, ia melambat. Saya bisa merasakan getarannya di tulang rusuk saya. Dengungan B-kres minor begitu intens hingga saya merasa gigi geraham saya akan copot. Tornado itu berhenti di batas properti saya. Ia tampak... ragu-ragu. Lalu, dengan semacam anggukan angin raksasa, ia berbelok tajam, dengan hati-hati menyusuri garis pagar saya, tidak menyentuh satu pun genteng atau pot bunga geranium saya yang tertata rapi (sesuai prinsip efisiensi ruang, tentu saja).
+
+"Lihat! Lihat!" Sebuah suara melengking memecah keheningan yang penuh dengung. Profesor Alit Klintir berlari-lari di tengah jalan, mengenakan helm sepeda dan membawa alat yang tampak seperti pengering rambut yang dimodifikasi dengan antena TV dan saringan teh. "Selektivitas Vortikal Luminous! Persis seperti yang saya prediksi! Ia tertarik pada inefisiensi termal! Menolak medan harmonik efisien! Ini revolusioner!"
+
+Saya merasa sedikit sombong. Teori saya benar. Efisiensi adalah jalan kebenaran. Tapi kemudian, tornado itu melakukan sesuatu yang lebih aneh lagi. Ia mulai bergerak zig-zag menyusuri jalan utama, tetapi bukannya menghancurkan, ia malah *mengumpulkan* benda-benda tertentu. Patung kurcaci taman? Diambil. Flamingo plastik merah muda? Disedot. Tapi yang paling spesifik: semua kotak dan kemasan bekas bohlam Lilinoid Glimmermax 5000 yang mungkin dibuang sembarangan oleh warga yang kurang bertanggung jawab. Tornado itu seolah sedang melakukan operasi daur ulang berskala besar dan sangat selektif.
+
+Melihatnya menyedot sebuah kotak Lilinoid kosong dari tempat sampah di seberang jalan, perasaan aneh mulai merayapi saya. Perasaan yang tidak efisien dan sulit dikuantifikasi. Kenapa kemasannya? Apa gunanya? Ingatan saya tentang kejadian ini... apakah saya melihatnya dengan benar? Tekanan dan dengungan itu mungkin sedikit mengganggu persepsi saya.
+
+## Pesan dari Manajemen Tornado
+
+Secepat ia datang, seaneh itu pula ia pergi. Tornado Luminous itu menyusut, cahayanya meredup, dengungannya memudar, dan akhirnya lenyap menjadi segumpal awan tipis yang melayang pergi dengan damai, meninggalkan Angin Sepoi-Rusak dalam keadaan... tertata ulang secara aneh.
+
+Rumah Bu Laksmi kini diterangi cahaya lembut dari puluhan bola rumput kering berpendar. Baunya seperti padang rumput setelah hujan dan sedikit ozon. Beliau tampak bingung, tapi tagihan listriknya bulan depan mungkin akan membuatnya tersenyum untuk pertama kalinya dalam dekade ini. Profesor Klintir sedang sibuk menelepon berbagai jurnal ilmiah, mencoba menjelaskan teorinya tentang "tornado pemilah sampah berbasis efisiensi energi", namun hanya disambut tawa atau nada sambung sibuk.
+
+Rumah saya? Tak tersentuh. Sempurna. Bersih. Efisien. Saya berjalan masuk, merasa lega sekaligus sedikit... hampa. Kemenangan efisiensi terasa sedikit antiklimaks. Saya menuju ke tempat saya menyimpan lap Debu-Lenyap Ultra 9000 di sebelah meteran listrik.
+
+Wadah kedap udaranya ada di sana. Tapi kosong. Lapnya hilang.
+
+Saya terdiam. Tidak mungkin. Saya *selalu* mengembalikannya ke tempatnya. Saya orang yang metodis. Saya punya daftar periksa untuk membuat daftar periksa. Kehilangan lap itu sama mustahilnya dengan Bu Laksmi tiba-tiba memasang panel surya. Saya mencari di sekitarnya, di kolong meja, di balik meteran. Tidak ada. Jantung saya mulai berdebar tidak efisien. Apakah... apakah mungkin tornado itu? Tapi kenapa? Apa gunanya lap mikrofiber bagi entitas atmosferik raksasa?
+
+Pikiran saya berputar lebih kencang dari tornado itu sendiri. Mungkin saya hanya salah taruh? Mungkin terjatuh saat saya panik tadi? Tapi saya tidak panik. Saya Gembul Wisesa, pilar ketenangan efisien. Atau... apakah saya benar-benar setenang itu? Ingatan saya tentang momen-momen puncak tornado itu terasa sedikit... licin. Saya ingat cahayanya, dengungannya, tapi detail-detail kecil, urutan pasti kejadian... kabur. Apakah Profesor Klintir benar-benar membawa saringan teh? Apakah Bu Laksmi benar-benar menunjuk dengan spatula? Apakah lap itu benar-benar ada di tempatnya sebelum tornado datang?
+
+Lalu saya melihatnya. Tepat di bawah pengait tempat lap itu seharusnya tergantung, ada secarik kertas kecil. Bukan kertas biasa. Teksturnya agak kaku, berlapis tipis, dengan pola geometris samar yang sangat saya kenal. Itu adalah potongan dari kemasan Lilinoid Glimmermax 5000. Di atasnya, tertulis dengan kaligrafi tangan yang sangat rapi dan elegan, menggunakan tinta yang tampak seperti perak cair:
+
+*Terima kasih atas lapnya.*
+*Sangat diperlukan untuk memoles inti vorteks.*
+*Salam hangat,*
+*Manajemen Tornado Lokal.*
+
+Saya berdiri mematung, memegang catatan itu. Kata-kata itu bergema di kepala saya. Manajemen Tornado Lokal? Memoles inti vorteks? Dengan lap mikrofiber anti-statis saya? Logika saya, fondasi keberadaan saya, runtuh berkeping-keping seperti bohlam pijar yang dijatuhkan dari ketinggian.
+
+Apakah tornado itu semacam... layanan kebersihan kota yang sangat antusias? Apakah ada departemen birokrasi di balik angin puting beliung? Apakah inti vorteks perlu dipoles secara teratur untuk menjaga efisiensinya? Apakah obsesi saya pada Lilinoid Glimmermax dan lap khususnya entah bagaimana memanggil atau memfasilitasi... *ini*?
+
+Saya tidak punya jawaban. Narasi yang tadinya saya yakini—kemenangan efisiensi atas pemborosan—kini terasa seperti cerita yang saya karang sendiri untuk menenangkan diri. Mungkin saya tidak sepenting itu dalam skema besar ini. Mungkin saya hanya seorang pria dengan bohlam aneh dan lap yang kebetulan berguna untuk keperluan pemeliharaan tornado.
+
+Saya duduk di lantai, di sebelah meteran listrik saya, catatan dari Manajemen Tornado Lokal tergenggam di tangan. Dengungan B-kres minor dari Lilinoid Glimmermax 5000 di atas kepala saya tiba-tiba terdengar... sedikit mengancam.
+
+Keesokan harinya, saya mengganti semua Lilinoid Glimmermax saya dengan bohlam LED standar yang membosankan. Sedikit kurang efisien, memang. Tapi entah kenapa, saya merasa sedikit lebih aman. Saya tidak yakin apa yang *sebenarnya* terjadi hari itu. Ingatan saya terasa seperti teka-teki gambar yang beberapa kepingannya hilang dan beberapa kepingan lain berasal dari kotak yang sama sekali berbeda. Tapi satu hal yang pasti: saya tidak akan pernah lagi meremehkan kekuatan lap pembersih yang bagus. Dan saya tidak akan pernah lagi membuang kemasan bohlam sembarangan. Siapa tahu, mungkin ada formulir permintaan layanan yang perlu diisi.
+
+---
+**Illustration:** "An absurdly neat and untouched suburban house (belonging to Pak Gembul) stands pristine next to a neighboring house (Bu Laksmi's) which has glowing tumbleweeds hanging from its chandelier instead of light bulbs. In the street, a bizarre, faintly glowing tornado is carefully vacuuming up discarded packaging of geometrically complex light bulbs (Lilinoid Glimmermax 5000 boxes) while meticulously avoiding a pink flamingo lawn ornament. A scientist wearing a bicycle helmet and holding a hairdryer modified with a TV antenna and tea strainer (Professor Klintir) watches with glee. The overall style is humorous, slightly surreal, cartoonish realism."

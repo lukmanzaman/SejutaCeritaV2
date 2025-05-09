@@ -1,0 +1,56 @@
+# Elegi Kaki Kiri di Pantai Pelintiran
+
+## Mula Cerita yang Agak Amis
+
+Pak Sobirin bukanlah seorang visioner. Ia adalah seorang nelayan. Dan seperti kebanyakan nelayan yang menghabiskan lebih banyak waktu berbicara dengan ombak daripada dengan sesama manusia (yang seringkali lebih tidak bisa diprediksi daripada badai), prioritas utamanya berkisar pada tiga hal: ikan, jaring, dan kopi pagi yang cukup kuat untuk membangunkan ubur-ubur yang sedang koma. Hari itu, masalahnya adalah jaring. Jaringnya sobek sebesar harapan politisi setelah pemilu.
+
+Sementara ia duduk di dermaga reyot yang baunya seperti perpaduan garam, ikan basi, dan penyesalan ringan, Pak Sobirin merenung. Pemberat jaringnya yang lama, terbuat dari timah bekas yang entah bagaimana selalu berhasil lepas dan kabur ke dimensi lain tepat saat dibutuhkan, sudah habis. Matanya menyapu tumpukan sampah urban yang terdampar—botol plastik, sandal jepit tunggal yang merindukan pasangannya, dan… sepasang sepatu hak tinggi berwarna merah menyala. Sepatu itu tampak sangat tidak pada tempatnya, seperti seekor flamingo mencoba menyamar dalam rapat dewan direksi penguin.
+
+Sebuah ide—atau mungkin hanya efek samping dari kopi paginya yang terlalu kuat—berkilat di benak Pak Sobirin. Bagaimana jika…? Tidak, itu konyol. Tapi, semakin ia memikirkannya, semakin masuk akal dalam logika nelayannya yang sudah sedikit terpelintir oleh angin laut. Hak sepatu itu kokoh. Beratnya pas. Dan yang terpenting, jumlahnya ada dua, simetris. Dengan beberapa tali rafia dan simpul pelaut yang rumit (yang ia banggakan bisa mengikat apa saja kecuali lidahnya sendiri saat tawar-menawar harga ikan), ia mulai mengikatkan potongan-potongan jaringnya yang sobek ke sepatu hak tinggi itu. Tujuannya murni praktis: eksperimen pemberat alternatif. Ia sama sekali tidak menyadari bahwa ia baru saja menabur benih kekacauan mode berskala kota. Di sela-sela pekerjaannya, seekor ikan kecil, gepeng dengan ekspresi yang secara aneh tampak seperti senyum sinis, terlepas dari jaring lama dan jatuh kembali ke air dengan bunyi 'plop' yang tidak signifikan. Pak Sobirin hanya mendengus, tidak menyadari pentingnya si Ikan Pipih Tersenyum Sinis itu.
+
+## Sensasi Mendadak di Jagat Maya yang Dangkal
+
+Di sudut lain kota, di sebuah kafe yang harga kopinya bisa membeli jaring baru untuk Pak Sobirin, duduklah Mas Tiko. Mas Tiko adalah seorang "Kurator Gaya Hidup Digital" (pekerjaan yang sepuluh tahun lalu mungkin hanya berarti "pengangguran dengan koneksi internet bagus"). Ponselnya hampir menyatu dengan tangannya, dan matanya memiliki kemampuan unik untuk melihat potensi "konten" dalam segala hal, mulai dari pola retakan di trotoar hingga cara seekor kucing menjilati dirinya sendiri.
+
+Saat sedang mencari inspirasi (baca: menggulir linimasa tanpa tujuan), ia melihat sebuah unggahan dari akun anonim: foto buram sepasang kaki yang mengenakan… sesuatu. Sesuatu yang tampak seperti sepatu hak tinggi, tapi terbuat dari jaring ikan kasar, lengkap dengan beberapa kerang kecil dan rumput laut kering yang menempel strategis. Itu adalah prototipe Pak Sobirin yang setengah jadi, ditinggalkan begitu saja di dermaga saat ia pergi mencari lebih banyak kopi.
+
+Bagi Mas Tiko, itu bukan keanehan. Itu adalah *pernyataan*. Itu adalah *avant-garde*. Itu adalah *lautan yang bertemu beton*. Dengan kecepatan jempol yang terlatih oleh ribuan caption, ia menyimpan gambar itu, menambahkan filter dramatis, dan mengunggahnya kembali dengan tagar: #JaringHek #DeruOmbakDiAspal #FashionNelayanUrban #KakimuAdalahLautan.
+
+Internet, dalam kebijaksanaannya yang tak terbatas dan seringkali membingungkan, setuju. Dalam beberapa jam, #JaringHek menjadi tren. Orang-orang mulai mencoba membuatnya sendiri, menggunakan jaring bekas, saringan teh, bahkan tirai kamar mandi. Sepatu hak tinggi lama yang terlupakan di dasar lemari kini memiliki kehidupan kedua yang agak amis dan sangat tidak nyaman. Para *influencer* lain berlomba-lomba memamerkan versi mereka, masing-masing lebih absurd dari sebelumnya. Ada yang menambahkan lampu LED kelap-kelip ("Inspirasi Ubur-Ubur Elektrik!"). Ada yang mengganti haknya dengan botol saus kosong ("Sentuhan Kuliner Maritim!"). Kota itu, tanpa disadari, sedang berjalan menuju bencana alas kaki.
+
+## Kepanikan Birokrasi dan Inspeksi Sol Sepatu
+
+Di sebuah gedung pemerintah yang warnanya mengingatkan pada puding vanila yang dibiarkan terlalu lama di bawah sinar matahari, Bu Aglaia Buntaran, Kepala Departemen Penyesuaian Mode Perkotaan (DPMP), sedang tidak senang. DPMP adalah lembaga yang tujuan keberadaannya agak kabur, tetapi mereka sangat serius dalam menjalankannya. Tugas mereka, sejauh yang bisa dipahami siapa pun, adalah memastikan bahwa tren mode tidak mengganggu ketertiban umum atau, lebih buruk lagi, membuat orang tampak konyol secara tidak teratur.
+
+Laporan tentang fenomena #JaringHek sampai di mejanya yang penuh dengan formulir tiga rangkap dan stempel bertuliskan "PERLU DIKAJI ULANG". Bu Aglaia, seorang wanita yang percaya bahwa puncak evolusi alas kaki adalah sepatu pantofel berwarna krem dengan hak setinggi maksimal dua sentimeter, merasa ngeri.
+
+"Jaring ikan? Di kaki? Di tengah kota?" desisnya pada ajudannya yang tampak gugup, seorang pemuda bernama Dodo yang selalu terlihat seperti baru saja disuruh menghafal seluruh buku telepon. "Ini bukan sekadar tren, Dodo. Ini adalah anarki! Anarki podiatrik! Bagaimana dengan standar keselamatan? Bagaimana jika jaringnya tersangkut di eskalator? Atau menarik perhatian burung camar yang agresif?"
+
+Bu Aglaia mencurigai adanya konspirasi. Mungkin ini ulah sindikat pasar gelap sepatu impor ilegal? Atau mungkin sabotase dari industri sandal jepit yang merasa terancam? Ia memerintahkan penyelidikan penuh. Timnya, yang terdiri dari orang-orang seperti Dodo yang lebih paham formulir daripada fashion, dikerahkan untuk "menginfiltrasi" komunitas #JaringHek, mengumpulkan "bukti" (yang kebanyakan berupa unggahan Instagram buram), dan mencoba melacak "dalang" di balik semua ini. Fokus mereka, tentu saja, salah arah. Mereka sibuk menganalisis jenis simpul yang digunakan pada Jaring-Hek viral, sementara Pak Sobirin di dermaga masih mengeluh tentang harga umpan.
+
+Bu Aglaia secara khusus tertarik pada gambar Ikan Pipih Tersenyum Sinis yang mulai muncul di beberapa desain Jaring-Hek tiruan. "Lihat senyum itu, Dodo!" katanya, menunjuk layar tablet dengan jari gemetar. "Itu bukan senyum biasa. Itu senyum penuh makna tersembunyi! Kode! Mereka mengejek kita! Temukan arti ikan ini!" Dodo hanya bisa mengangguk, bertanya-tanya apakah departemen asuransi punya formulir untuk klaim kewarasan yang hilang akibat pekerjaan.
+
+## Parade Absurditas dan Peran Seekor Ikan Pipih
+
+Kegilaan Jaring-Hek mencapai puncaknya seminggu kemudian. Para pengikut Mas Tiko, yang kini menganggap dirinya sebagai Nabi Alas Kaki Maritim, mengorganisir "Parade Langkah Lautan" di alun-alun kota. Ratusan orang muncul, mengenakan interpretasi Jaring-Hek mereka yang paling kreatif dan paling tidak praktis. Ada yang menyeret jangkar kecil di belakang sepatu mereka. Ada yang haknya terbuat dari tumpukan kaset bekas. Ada yang jaringnya masih berisi beberapa ikan plastik kecil yang bergoyang-goyang saat mereka berjalan (atau lebih tepatnya, terseok-seok).
+
+Bu Aglaia melihat ini sebagai kesempatan emas untuk menindak tegas. Ia mengerahkan "Pasukan Inspeksi Sol" DPMP, yang dilengkapi dengan penggaris, alat pengukur kelembaban (untuk alasan yang tidak jelas), dan formulir pelanggaran standar alas kaki perkotaan (formulir DPMP/AS/004b). Rencananya adalah melakukan inspeksi mendadak, menyita Jaring-Hek yang dianggap "berbahaya secara estetika", dan memberikan peringatan keras.
+
+Sementara itu, Pak Sobirin kebetulan berada di alun-alun. Bukan untuk ikut parade, tentu saja. Ia sedang mencari toko yang menjual tali pancing diskon. Ketika ia melihat kerumunan orang berjalan tertatih-tatih dengan sepatu aneh yang samar-samar ia kenali, ia hanya bisa menggaruk-garuk kepalanya yang tidak gatal. "Orang kota aneh-aneh saja," gumamnya, lalu kembali fokus mencari toko pancing.
+
+Kekacauan terjadi ketika Pasukan Inspeksi Sol bertemu dengan para peserta parade. Argumen meletus tentang definisi "hak yang stabil" dan "tingkat keamisan yang dapat diterima di ruang publik". Di tengah keributan, sesuatu yang kecil dan pipih terlepas dari salah satu Jaring-Hek yang paling rumit—sebuah replika resin dari Ikan Pipih Tersenyum Sinis. Benda itu mendarat tepat di bawah sepatu pantofel krem Bu Aglaia yang sempurna.
+
+Dalam usahanya untuk menghindari menginjak "barang bukti" yang mencurigakan itu, Bu Aglaia kehilangan keseimbangan. Ia terhuyung, menabrak Dodo, yang kemudian menjatuhkan setumpuk formulir DPMP/AS/004b, menciptakan badai kertas kecil di tengah alun-alun. Momen itu, entah bagaimana, difoto dan menjadi viral berikutnya, dengan tagar #BirokrasiTerpeleset #IkanPipihMenangLagi.
+
+## Surutnya Ombak Tren
+
+Seperti kebanyakan tren internet yang lahir dari kebetulan dan berkembang karena kebosanan kolektif, demam Jaring-Hek surut secepat datangnya. Seminggu setelah insiden "Ikan Pipih Mengalahkan Birokrasi", orang-orang mulai menyadari bahwa berjalan dengan jaring ikan di kaki itu sangat tidak nyaman, bau, dan menarik perhatian kucing liar secara berlebihan. Mas Tiko sudah beralih mempromosikan topi yang terbuat dari kaleng biskuit bekas (#KepalaKaleng #TopiNostalgia).
+
+Bu Aglaia, setelah pulih dari keterkejutannya (dan menulis laporan setebal 250 halaman tentang "Implikasi Keamanan Publik dari Alas Kaki Non-Konvensional Berbasis Fauna Laut"), mengklaim kemenangan DPMP dalam menjaga kesopanan trotoar. Ia tidak pernah tahu siapa pencipta asli Jaring-Hek, dan mungkin itu lebih baik.
+
+Pak Sobirin akhirnya menemukan solusi untuk masalah pemberat jaringnya: ban sepeda bekas yang diisi pasir. Jauh lebih murah dan tidak menarik perhatian aneh dari orang-orang kota. Ia masih sesekali melihat sepatu hak tinggi terdampar di pantai, tapi sekarang ia hanya melewatinya sambil menggelengkan kepala. Ia tidak pernah mengerti mengapa benda itu sempat populer, sama seperti ia tidak pernah mengerti mengapa Ikan Pipih Tersenyum Sinis itu selalu tampak mengejeknya dari kedalaman laut.
+
+Narator cerita ini? Oh, dia hanya seekor camar laut yang kebetulan menyaksikan semua kekonyolan itu dari atas tiang lampu alun-alun. Dan sejujurnya, dibandingkan perilaku manusia yang diamatinya setiap hari, sepatu jaring ikan bahkan tidak masuk dalam daftar sepuluh besar hal teraneh yang pernah dilihatnya. Mungkin nomor sebelas, tepat di bawah pria yang mencoba memberi makan patung perunggu dengan keripik kentang.
+
+---
+**Illustration:** "An absurdly funny scene at a chaotic city square parade: people awkwardly walking in high heels crudely fashioned from fishing nets, some nets still have plastic fish tangled in them. In the center, a stern-looking bureaucratic woman in a beige suit (Bu Aglaia) is slipping dramatically on a small, flat, resin fish replica that has a distinctively sinister smile, while her nervous assistant drops a cascade of official-looking forms around her. A lone, confused fisherman (Pak Sobirin) stands off to the side, scratching his head, completely oblivious. Style: slightly cartoonish, vibrant colors, reminiscent of whimsical book illustrations."

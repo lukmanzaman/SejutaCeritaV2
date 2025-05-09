@@ -1,0 +1,84 @@
+# Dentuman Visual di Persimpangan Absurd
+
+Di Kota Megarasa, sebuah kota yang terkenal dengan koleksi tutup botol soda antik terbesar se-kecamatan dan tradisi lomba lari mundur tahunan, sebuah papan reklame baru muncul dalam semalam di persimpangan Jalan Kepiting Kidal dan Lorong Buntu Berirama. Papan ini tidak mengiklankan deterjen pemutih gigi atau operator seluler dengan bonus kuota akhirat. Papan ini... berbeda. Ia hanya menampilkan warna ungu pekat yang berdenyut pelan, dan siapa pun yang meliriknya terlalu lama akan mengalami sebuah fenomena yang oleh Profesor Linglung, akademisi lokal spesialis Teori Kekusutan Benang Layangan, disebut sebagai "Lompatan Kejutan Minor Nir-horor".
+
+## Bab Satu: Munculnya Anomali Ungu
+
+Pagi itu dimulai seperti biasa di Kota Megarasa. Pak Tejo, pensiunan akuntan yang kini mendedikasikan hidupnya untuk mengkatalogisasi remah-remah biskuit berdasarkan tingkat kerenyahannya, sedang dalam perjalanan rutinnya menuju toko kelontong Pak Kumis untuk membeli sebungkus biskuit marie edisi terbatas rasa semangka bakar. Ia selalu berjalan melewati persimpangan Jalan Kepiting Kidal, tempat di mana biasanya hanya ada papan reklame usang obat kuat cap Kuda Terbang Jungkir Balik.
+
+Namun pagi ini, pemandangan itu berubah. Papan reklame lama lenyap, digantikan oleh sebuah bidang persegi panjang raksasa yang memancarkan cahaya ungu lembut yang anehnya menenangkan sekaligus menggelisahkan, seperti dipijat oleh ubur-ubur sambil mendengarkan musik gamelan terbalik. Pak Tejo berhenti, sedikit mengernyit. "Hmm," gumamnya pada seekor kucing belang tiga yang sedang asyik menjilati genangan air hujan kemarin yang berbentuk seperti peta Pulau Jawa tanpa Cirebon, "Sejak kapan pemerintah kota memasang lampu disko raksasa di sini? Pajaknya pasti mahal."
+
+Ia menatap papan itu beberapa detik lebih lama, mencoba mencari logo atau tulisan. Nihil. Hanya ungu. Ungu yang berdenyut seperti jantung kosmik yang sedang bosan. Tiba-tiba, *DEG!* Pak Tejo merasakan sensasi aneh. Bukan sengatan listrik, bukan pula rasa takut. Rasanya seperti... otaknya baru saja melakukan *shuffle* pada daftar putar ingatan jangka pendeknya. Untuk sepersekian detik, ia yakin seyakin-yakinnya bahwa kaus kaki kanannya bernama Sudirman dan kaus kaki kirinya adalah perwujudan fisik dari rasa bersalah karena tidak pernah belajar bermain ukulele. Ia bahkan sempat merasakan dorongan kuat untuk meminta maaf kepada trotoar karena telah menginjaknya tanpa izin.
+
+Sensasi itu hilang secepat datangnya, meninggalkan Pak Tejo sedikit limbung dan sangat bingung. Ia menggelengkan kepala, mengaitkannya dengan kurang tidur atau efek samping biskuit rasa durian montong palsu yang ia coba kemarin malam. Ia melanjutkan perjalanannya, tetapi sepanjang jalan, ia tak bisa berhenti berpikir apakah sepatunya merasa nyaman dengan Sudirman dan manifestasi rasa bersalah ukulele di dalamnya. Ini adalah 'lompatan kejutan' pertamanya, meski ia belum menyadarinya.
+
+Tak jauh dari sana, Ibu Retno, penjual sayur-mayur yang terkenal karena koleksi bayamnya bisa menyanyikan lagu "Bengawan Solo" (meski sedikit fals), sedang menata dagangannya. Ia mendengar keributan kecil dari arah persimpangan. Beberapa orang berhenti mendadak, mengucek mata, lalu berjalan tergesa-gesa dengan ekspresi wajah campuran antara bingung dan geli, seolah baru saja diberitahu lelucon paling absurd sedunia dalam bahasa Isyarat lumba-lumba.
+
+"Ada apa, ya?" tanyanya pada seikat kangkung yang hari itu sedang mood menyanyikan aria dari opera "Carmen". Kangkung itu hanya bergoyang malas, tidak tahu menahu. Penasaran, Ibu Retno meninggalkan lapaknya sejenak (dijaga oleh patung manekin berkepala labu siam) dan berjalan menuju persimpangan. Matanya langsung tertuju pada papan reklame ungu itu. Warnanya memikat. Ia menatapnya, terpesona oleh denyutan lembutnya.
+
+*KLIK!* Dunia Ibu Retno jungkir balik sesaat. Bukan secara fisik, tapi secara sensorik. Tiba-tiba, suara klakson motor di kejauhan terasa seperti sengatan rasa mint dingin di ujung lidahnya. Aroma knalpot dari angkot yang lewat terlihat sebagai gumpalan asap berwarna kuning mustard dengan bintik-bintik biru elektrik. Dan warna ungu papan reklame itu sendiri terdengar seperti dengungan rendah seekor lebah raksasa yang sedang bermeditasi. Ia menutup mata, pusing. Ketika ia membukanya lagi, persepsinya kembali normal, menyisakan rasa bingung dan keinginan aneh untuk mencicipi warna trotoar. "Wah," bisiknya, "Pasti efek kebanyakan makan terong Belanda kemarin."
+
+## Bab Dua: Teori-Teori Profesor Linglung
+
+Berita tentang papan reklame misterius menyebar lebih cepat daripada gosip tentang kepala desa yang diduga memelihara tuyul bermata juling. Dalam hitungan jam, persimpangan Jalan Kepiting Kidal menjadi pusat perhatian. Orang-orang datang dari penjuru kota, sebagian penasaran, sebagian skeptis, sebagian lagi hanya ingin ikut ramai karena tidak punya kerjaan lain selain menghitung jumlah semut di teras rumah.
+
+Fenomena "Lompatan Kejutan Minor Nir-horor" (nama yang dengan cepat diadopsi oleh media lokal, koran "Suara Megarasa Merdeka" yang oplahnya stabil di angka 17 lembar per hari) menjadi topik hangat. Setiap orang yang menatap papan reklame itu cukup lama melaporkan pengalaman serupa: sebuah sentakan kesadaran singkat yang aneh, tidak menakutkan, tapi jelas membingungkan. Ada yang tiba-tiba fasih berbahasa Swahili selama tiga detik, ada yang merasa yakin bahwa awan terbuat dari permen kapas rasa soto ayam, ada pula yang seketika memahami perasaan terdalam dari tiang listrik di dekatnya (ternyata ia kesepian).
+
+Di tengah kebingungan massal ini, muncullah Profesor Linglung dari Universitas Megarasa Cabang Ilmu Tidak Penting. Dengan janggut putih panjang yang sering tersangkut ritsleting jaketnya dan kacamata setebal dasar botol kecap, Profesor Linglung adalah figur otoritas lokal untuk segala hal yang tidak dapat dijelaskan dengan akal sehat.
+
+"Saudara-saudara sekalian!" seru Profesor Linglung dari atas bangku taman yang reyot, yang ia klaim sebagai podium ilmiah darurat. Kerumunan terdiam, menanti pencerahan. "Setelah melakukan observasi mendalam selama... ah... sekitar tujuh menit dari warung kopi seberang sana, saya punya beberapa hipotesis awal!"
+
+Ia mengangkat jari telunjuknya yang kurus. "Hipotesis pertama: Papan reklame ini adalah produk gagal dari sebuah perusahaan iklan intergalaksi yang mencoba menjual 'Perasaan Nostalgia Akan Masa Depan yang Tidak Pernah Terjadi'. Sinyalnya sedikit rusak saat memasuki atmosfer kita, menyebabkan efek samping berupa lompatan kesadaran acak."
+
+Kerumunan bergumam. Beberapa mengangguk setuju, beberapa tampak semakin bingung.
+
+"Hipotesis kedua," lanjut Profesor Linglung, nyaris terjatuh saat mencoba bergaya dramatis. "Ini adalah manifestasi fisik dari kebosanan kolektif warga Kota Megarasa. Energi psikis monoton kita terkumpul dan secara tidak sengaja menciptakan artefak visual ini. Lompatan kejutan itu adalah upaya alam bawah sadar kita untuk... yah... menyetrum diri sendiri agar tidak terlalu bosan."
+
+Teori ini disambut tawa kecil, tapi Profesor Linglung tampak serius.
+
+"Dan hipotesis ketiga, yang menurut saya paling masuk akal," katanya, merendahkan suaranya seolah akan membocorkan rahasia negara. "Papan reklame ini sebenarnya adalah sebuah portal kuantum super canggih yang dirancang oleh... oleh..." Ia tampak berpikir keras. "...oleh Dinas Pertamanan Kota! Ya! Mereka sedang menguji coba metode baru untuk menyiram tanaman secara nirkabel menggunakan gelombang kesadaran. Efek pada manusia hanyalah efek samping minor yang tidak terduga. Mungkin sedikit gangguan pada persepsi warna atau keyakinan sementara tentang nama kaus kaki."
+
+Pak Tejo, yang berdiri di pinggir kerumunan sambil tanpa sadar mengurutkan remah biskuit di sakunya berdasarkan ukuran, mendengus. "Teori Dinas Pertamanan? Yang benar saja. Mereka bahkan tidak bisa membedakan pohon beringin dengan tiang bendera."
+
+Namun, teori Profesor Linglung, betapapun absurdnya, memberikan semacam kerangka kerja bagi warga untuk memahami fenomena aneh ini. Orang-orang mulai berdebat teori mana yang paling mungkin, sambil sesekali melirik papan reklame itu lagi, berharap mengalami lompatan kesadaran yang lebih 'menarik' dari sebelumnya. Ada semacam kebanggaan tersendiri jika seseorang bisa melaporkan efek yang lebih aneh dari yang lain ("Saya tadi tiba-tiba bisa merasakan tekstur suara tawa!", "Oh ya? Saya barusan paham kenapa ayam menyeberang jalan dari sudut pandang jalannya!").
+
+## Bab Tiga: Komersialisasi Kejutan dan Protes Kaus Kaki
+
+Wali Kota Megarasa, Bapak Drs. Polikarpus Ambisius, M.Si (Master Segala Ilmu, menurut kartu namanya), melihat peluang emas dalam kekacauan ini. Kota Megarasa, yang selama ini hanya dikenal karena lomba lari mundurnya yang sering menyebabkan peserta menabrak gerobak bakso, bisa mendunia!
+
+"Ini bukan bencana, ini berkah!" seru Wali Kota dalam rapat darurat dengan stafnya, yang sebagian besar masih sedikit pusing setelah diperintahkan menatap papan reklame untuk 'riset'. "Kita akan membranding 'Lompatan Kejutan Minor Nir-horor' ini! Jadikan ikon pariwisata baru! Bayangkan slogannya: 'Kota Megarasa: Rasakan Sensasi Otak Anda Di-refresh Secara Acak!'"
+
+Dalam waktu singkat, area di sekitar papan reklame itu disulap menjadi objek wisata dadakan. Spanduk-spanduk dipasang (dengan hati-hati agar tidak terlalu dekat dengan papan reklame ungu itu sendiri), bertuliskan slogan-slogan seperti: "Wisata Unik Megarasa: Alami Kejutan Kognitif Ringan!", "Paket Hemat Lompatan Kesadaran: Hanya Rp 50.000 per Tatapan!", dan "Selfie Bareng Anomali Ungu? Kenapa Tidak!". Pedagang kaki lima dadakan bermunculan, menjual 'Air Mata Papan Reklame' (air mineral biasa dalam botol ungu), 'Keripik Rasa Bingung' (keripik singkong tanpa rasa), dan kaus oblong bergambar papan reklame dengan tulisan "Otakku Pernah Shuffle di Megarasa".
+
+Namun, komersialisasi ini tidak berjalan mulus. Efek papan reklame itu terlalu acak dan personal untuk bisa diprediksi atau dikemas. Seorang turis dari kota sebelah mengeluh karena setelah menatap papan reklame, ia hanya merasakan dorongan kuat untuk merapikan kerikil di jalan berdasarkan warna, bukannya pencerahan filosofis yang dijanjikan brosur. Rombongan ibu-ibu arisan kecewa karena lompatan kesadaran mereka hanya membuat mereka kompak lupa resep rendang andalan masing-masing.
+
+Di tengah hiruk-pikuk komersial ini, Pak Tejo merasa muak. Baginya, papan reklame itu bukan tontonan, melainkan sebuah gangguan serius terhadap rutinitas katalogisasi remah biskuitnya. Ditambah lagi, sensasi bahwa kaus kakinya memiliki identitas dan perasaan mulai mengganggunya secara permanen. Ia merasa perlu melakukan sesuatu.
+
+Suatu sore, Pak Tejo datang ke persimpangan, bukan untuk menatap papan reklame, tapi untuk melakukan protes tunggal. Ia berdiri tepat di seberang papan reklame itu, menghadap kerumunan wisatawan dan pejabat kota. Dengan gerakan teatrikal, ia melepas sepatunya. Semua mata tertuju padanya. Lalu, ia mengangkat kakinya satu per satu, memperlihatkan kaus kakinya. Yang kanan berwarna biru polkadot kuning cerah. Yang kiri berwarna hijau garis-garis oranye menyala. Keduanya jelas-jelas bukan pasangan.
+
+"Lihat!" seru Pak Tejo, suaranya bergetar karena campuran antara gugup dan keyakinan absurd. "Papan reklame ini mungkin membuat kita bingung tentang realitas! Mungkin membuat kita merasa kaus kaki kita punya nama! Tapi saya bertanya pada Anda semua, dan pada papan reklame ungu itu!" Ia menunjuk ke arah papan reklame. "Apakah ketidakserasian ini salah? Apakah Sudirman harus selalu berpasangan dengan kaus kaki biru polkadot lainnya? Tidak! Saya menyatakan bahwa asimetri adalah keindahan! Bahwa ketidakcocokan adalah harmoni baru!"
+
+Anehnya, saat Pak Tejo mengucapkan kata-kata itu sambil menunjuk dengan kakinya yang berkaus kaki belang-belang ke arah papan reklame ungu, denyutan papan itu tampak sedikit melambat. Cahaya ungunya berkedip beberapa kali, seolah terkejut atau... setuju?
+
+Kerumunan terdiam, tidak yakin apakah ini bagian dari atraksi atau hanya aksi orang tua eksentrik. Namun, Ibu Retno, yang kebetulan sedang lewat setelah berhasil mengajari sekelompok lobak menyanyikan reff lagu "Madu dan Racun", tersenyum. Ia merasa ada sesuatu yang benar dalam protes absurd Pak Tejo.
+
+## Bab Empat: Penjelasan yang Lebih Absurd dan Akhir yang Biasa Saja
+
+Protes kaus kaki Pak Tejo, meski tidak langsung menghentikan komersialisasi, menimbulkan riak-riak pertanyaan baru. Apakah papan reklame itu bereaksi terhadap ketidakserasian? Apakah ia memiliki semacam kesadaran estetika yang aneh? Profesor Linglung segera merevisi teorinya.
+
+"Hipotesis keempat!" umumkannya pada konferensi pers dadakan di depan toilet umum dekat persimpangan (karena podium bangku taman sudah ambruk). "Papan reklame ini adalah entitas estetis kuantum! Ia tidak menjual produk, ia tidak membuka portal, ia juga bukan proyek Dinas Pertamanan yang salah sasaran! Ia adalah sebuah... sebuah *penilai*! Ia mengukur tingkat harmoni atau disharmoni di sekitarnya. Lompatan kesadaran itu adalah reaksinya terhadap ketidakseimbangan visual atau konseptual! Protes kaus kaki Pak Tejo tadi... itu adalah bentuk komunikasi! Kita harus lebih banyak menunjukkan asimetri padanya!"
+
+Teori ini memicu gelombang baru keanehan di Kota Megarasa. Orang-orang mulai sengaja memakai baju belang-belang yang tidak serasi, membawa benda-benda aneh dengan bentuk tidak simetris ke persimpangan, bahkan ada yang mencoba membaca puisi surealis dengan intonasi naik turun secara acak di depan papan reklame. Hasilnya beragam. Kadang denyutan papan melambat, kadang malah semakin cepat. Lompatan kesadaran tetap terjadi, namun intensitasnya terasa berkurang, menjadi lebih seperti senggolan mental daripada sentakan.
+
+Wali Kota Ambisius mulai frustrasi. Wisatawan berkurang karena 'atraksi' menjadi kurang 'mengejutkan'. Ia memerintahkan Dinas Pekerjaan Umum untuk mencoba membongkar papan reklame itu. Namun, setiap kali pekerja mendekat dengan alat berat, alat-alat itu mendadak mati atau mengalami gangguan aneh (salah satu bor raksasa tiba-tiba hanya mau mengebor miring ke kiri sambil mengeluarkan suara seperti bebek kejepit).
+
+Dan kemudian, pada suatu pagi yang sama biasanya dengan pagi saat ia muncul, papan reklame itu hilang. Lenyap begitu saja. Tidak ada bekas, tidak ada sisa. Persimpangan Jalan Kepiting Kidal kembali seperti semula, seolah anomali ungu itu tidak pernah ada. Yang tersisa hanyalah kebingungan dan beberapa spanduk wisata lompatan kesadaran yang kini tampak ironis.
+
+Apa yang sebenarnya terjadi? Tidak ada yang tahu pasti. Profesor Linglung mengemukakan hipotesis kelima (dan terakhir): papan reklame itu adalah semacam cegukan kosmik sementara, sebuah anomali ruang-waktu minor yang datang dan pergi sesukanya, mungkin tersinggung oleh upaya pembongkaran atau mungkin hanya bosan dengan Kota Megarasa. Teori lain menyebutkan itu hanyalah prototipe layar iklan canggih yang ditarik kembali oleh pabriknya karena terlalu banyak bug.
+
+Warga Kota Megarasa perlahan kembali ke rutinitas mereka. Pak Tejo tetap mengkatalogisasi remah biskuit, meski kini ia sering memberi nama pada remah-remah favoritnya. Ibu Retno masih menjual sayuran bernyanyi, walau kadang ia bersumpah bisa melihat warna dari nada fals kangkungnya. Lompatan kesadaran sesekali masih dilaporkan oleh beberapa warga, terutama saat mereka sedang melamun di persimpangan itu, seolah ada sisa-sisa energi aneh yang tertinggal.
+
+Kota Megarasa tidak jadi mendunia karena wisata lompatan kesadarannya, tapi mereka mendapatkan cerita baru yang jauh lebih menarik daripada lomba lari mundur. Dan di sudut terdalam benak mereka, setiap warga yang pernah menatap papan reklame ungu itu kini membawa sedikit percikan absurditas ekstra, keyakinan samar bahwa kaus kaki mungkin punya perasaan, dan dunia ini sedikit lebih aneh dari yang mereka kira. Persimpangan itu sendiri, meskipun kembali normal, kini terasa sedikit... berbeda. Kadang, jika angin bertiup dengan cara tertentu, beberapa orang bersumpah bisa mencium bau samar ozon dan... biskuit rasa semangka bakar.
+
+---
+**Illustration:** "A wide, slightly distorted perspective shot of a bustling Indonesian city intersection at midday. Dominating the background is a massive, featureless, deep purple billboard pulsing with a soft, unnerving light. In the foreground, an elderly man (Pak Tejo) stands defiantly on one leg, showing off brightly mismatched socks (one blue polka dot, one green striped) to the confused crowd and the ominous billboard. Around him, people exhibit mild confusion: one woman (Ibu Retno) sniffs the air as if trying to see a smell, another tourist looks intently at a pebble on the ground. Street vendors sell bizarre snacks like 'Confusion Crisps'. The overall mood is sunny but deeply strange and subtly humorous."

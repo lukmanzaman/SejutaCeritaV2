@@ -1,0 +1,58 @@
+# Mandor Palu dan Lapangan yang Terlalu Tenang
+
+## Proyek Perbaikan yang Lebih Mirip Pertunjukan Seni Instalasi
+
+Jalan Kenangan Pudar, sebuah nama yang ironisnya semakin akurat setiap harinya, sedang dalam proses perbaikan. Kata 'proses' di sini digunakan dengan sangat longgar, lebih mirip deskripsi bagaimana gunung berapi 'berproses' membentuk pulau baru selama ribuan tahun, hanya saja dengan lebih banyak kerucut lalu lintas oranye dan suara mesin diesel yang batuk-batuk. Proyek ini telah berlangsung selama… yah, tidak ada yang benar-benar ingat kapan dimulainya. Beberapa warga senior bersumpah proyek ini sudah ada sejak mereka masih memakai celana pendek dan percaya bahwa politisi menepati janji. Yang lain, generasi lebih muda, menganggapnya sebagai bagian permanen dari lanskap urban, seperti tiang listrik atau pedagang kaki lima yang menjual obat kuat dari tanduk badak imitasi.
+
+Berbatasan langsung dengan zona konstruksi yang lebih mirip museum alat berat terbengkalai ini adalah Lapangan Buntu Nomor Tujuh. Namanya tidak kalah puitis. Disebut 'Buntu' karena setiap upaya pembangunan di atasnya selalu berakhir dengan kegagalan spektakuler dan seringkali membingungkan secara birokrasi. Pernah ada rencana membangun pusat perbelanjaan megah (bangkrut sebelum peletakan batu pertama karena sengketa kepemilikan lahan dengan seekor tupai yang sangat gigih), apartemen mewah (dibatalkan setelah cetak biru misterius berubah menjadi resep kue bolu pandan raksasa), dan bahkan taman bermain anak-anak (digagalkan oleh protes dari komunitas pecinta lumut langka yang mengklaim lapangan itu adalah habitat terakhir *Bryophyta Melancholia*). Kini, lapangan itu hanyalah hamparan rumput liar yang tumbuh subur dengan keangkuhan khas area yang diabaikan pemerintah kota.
+
+Mengawasi kekacauan terorganisir (atau lebih tepatnya, ketidakteraturan yang tidak terorganisir) di Jalan Kenangan Pudar adalah Mandor Kliwon. Seorang pria paruh baya dengan tatapan mata yang seringkali menerawang jauh ke cakrawala, seolah sedang merenungkan makna keberadaan kerikil atau mencari pola konstelasi di noda oli mesin giling aspal. Ciri khasnya yang paling mencolok, selain kebiasaannya menyapa tiang rambu lalu lintas seolah mereka adalah kolega lama, adalah sebuah palu godam besar yang selalu disandangnya. Palu itu tampak tua, gagangnya terbuat dari kayu gelap yang dipenuhi ukiran rumit berbentuk spiral dan simbol-simbol yang tampak seperti persilangan antara aksara kuno dan coretan anak balita yang kelebihan gula. Tidak ada yang tahu pasti fungsi palu itu dalam konteks perbaikan jalan modern, mengingat sebagian besar pekerjaan dilakukan oleh mesin-mesin yang menggerutu. Mandor Kliwon sendiri hanya akan tersenyum misterius jika ditanya, kadang menjawab, "Oh, ini? Untuk menjaga keseimbangan kosmik... dan memukul paku sesekali, kalau memang sangat diperlukan."
+
+## Teori Konspirasi dan Secangkir Kopi Pahit
+
+"Ini pasti ulah mereka lagi," gerutu Pak Bejo, seorang pensiunan guru sejarah yang kini mendedikasikan waktunya untuk mengembangkan teori konspirasi paling rumit di kelurahan itu. Ia menyeruput kopi hitamnya di warung semi permanen Bu Tini, yang posisinya strategis untuk mengamati kemalasan terstruktur di seberang jalan. "Lihat saja, Mandor Kliwon itu. Berdiri mematung seperti itu. Jelas sedang menerima transmisi dari markas besar mereka di bulan!"
+
+Bu Tini, seorang wanita bertubuh subur dengan kemampuan multitasking yang legendaris (bisa menggoreng pisang, menghitung kembalian, dan mendengarkan tiga percakapan berbeda secara bersamaan), hanya mengangkat alis. "Transmisi apa toh, Pak Bejo? Paling-paling dia lagi mikir, makan siangnya nanti pakai sambal apa enggak."
+
+"Bukan, Bu! Ini lebih besar dari sekadar sambal!" Pak Bejo mencondongkan tubuhnya, menurunkan suaranya menjadi bisikan konspiratif. "Perbaikan jalan ini hanyalah kedok! Pengalihan isu! Mereka sebenarnya sedang menggali sesuatu di bawah Lapangan Buntu Nomor Tujuh itu! Harta karun peninggalan kerajaan kadal? Atau mungkin portal menuju dimensi lain tempat semua kaus kaki yang hilang berkumpul?"
+
+Bu Tini menghela napas panjang, suara yang sudah sangat familiar bagi para pelanggannya. "Pak Bejo, kalau memang ada portal kaus kaki, saya malah senang. Kaus kaki suami saya hilang sebelah terus. Tapi ya sudahlah, yang penting dagangan saya laku."
+
+Sementara Pak Bejo sibuk merajut benang-benang teorinya yang semakin kusut, fokus warga memang tertuju pada ketidakbecusan proyek perbaikan jalan. Keluhan tentang debu, suara bising di jam-jam tak wajar (seperti pukul tiga dini hari, saat mesin giling aspal "Rintihan Senja" memutuskan untuk menyanyikan lagu opera versi diesel), dan lubang-lubang yang berpindah tempat secara misterius sudah menjadi bagian dari rutinitas harian. Tidak ada yang terlalu memperhatikan Lapangan Buntu Nomor Tujuh, yang kini sebagian tertutup oleh tumpukan pipa beton raksasa dan seng berkarat bertuliskan "MAAF PERJALANAN ANDA TERGANGGU (LAGI)".
+
+Padahal, jika saja ada yang meluangkan waktu untuk mengamati lebih saksama di balik barikade seng itu, mereka mungkin akan melihat hal-hal yang sedikit... ganjil. Rumput liar di tengah lapangan, misalnya, tumbuh dengan pola-pola geometris yang aneh, membentuk spiral dan fraktal yang terlalu sempurna untuk disebut kebetulan alamiah. Di malam hari, beberapa anjing liar menolak mendekati area itu, hanya melolong gelisah dari kejauhan. Dan kadang-kadang, jika angin bertiup dari arah yang tepat, terdengar suara dengungan lembut dan rendah, seperti paduan suara kulkas yang sedang bermeditasi.
+
+## Dentuman Palu di Tengah Keheningan yang Aneh
+
+Suatu sore yang terik dan lengket, ketika bahkan lalat pun tampak terlalu malas untuk terbang, Mandor Kliwon sedang berdiri di tepi Lapangan Buntu Nomor Tujuh. Ia tidak sedang mengawasi para pekerjanya, yang sebagian besar sedang berlindung di bawah bayangan ekskavator sambil bermain catur dengan tutup botol. Ia juga tidak sedang menatap awan. Kali ini, tatapannya tertuju pada pola rumput aneh di tengah lapangan. Palu godam berukirnya tersampir di bahu.
+
+Tiba-tiba, seekor kucing belang tiga melesat entah dari mana, mengejar seekor kupu-kupu dengan determinasi seekor agen rahasia yang memburu mikrofilm curian. Kucing itu berlari zig-zag, nyaris menabrak kaki Mandor Kliwon. Sang mandor, yang pikirannya sedang berkelana di antara filosofi pasir dan kemungkinan adanya kehidupan cerdas di dalam batu bata, sedikit terkejut. Keseimbangannya goyah. Dan palu godam kesayangannya, benda pusaka penjaga keseimbangan kosmik (dan pemukul paku opsional), terlepas dari bahunya.
+
+Dengan gerakan lambat yang dramatis, palu itu jatuh. Bukan ke tanah berbatu di tepi jalan, melainkan melayang beberapa senti lebih jauh dan mendarat dengan bunyi 'DHUK!' yang teredam tepat di pusat pola rumput geometris paling rumit di tengah Lapangan Buntu Nomor Tujuh.
+
+Keheningan seketika menyelimuti area itu. Suara mesin diesel yang batuk-batuk terhenti. Para pekerja yang bermain catur mendongak. Bahkan Pak Bejo, yang sedang menjelaskan teorinya tentang hubungan antara lubang ozon dan harga cabai rawit kepada Bu Tini, terdiam.
+
+Lalu, sesuatu terjadi.
+
+Tanah di sekitar titik jatuhnya palu mulai bergetar lembut. Rumput dengan pola aneh itu mulai bersinar dengan cahaya hijau pucat yang berdenyut. Ukiran di gagang palu godam Mandor Kliwon juga ikut berpendar, seolah merespons. Suara dengungan rendah yang kadang terdengar di malam hari kini menguat, berubah menjadi nada harmonis yang anehnya menenangkan, seperti musik latar film dokumenter tentang kehidupan plankton.
+
+## Ventilasi Pabrik Kue dan Bebek Pengatur Lalu Lintas
+
+Mandor Kliwon menatap palunya dengan ekspresi campuran antara kebingungan dan pencerahan mendadak, seolah baru saja memahami lelucon kosmik yang sangat rumit. Para pekerja mendekat dengan hati-hati, wajah mereka penuh tanda tanya. Pak Bejo sudah berdiri di atas bangku warung Bu Tini, teropong mainan anaknya menempel di mata, bergumam, "Sudah kuduga! Invasi dimulai!"
+
+Namun, alih-alih muncul alien berkepala kadal atau portal kaus kaki, tanah di bawah palu itu merekah. Bukan rekahan menganga yang menakutkan, melainkan lebih seperti tutup botol raksasa yang dibuka perlahan. Dari celah itu, bukan lahar atau monster yang keluar, melainkan kepulan uap harum yang luar biasa. Aroma vanila, mentega, dan gula panggang yang begitu pekat dan membahagiakan menyebar ke seluruh penjuru, membuat semua orang seketika merasa damai dan sedikit lapar.
+
+Ternyata, Lapangan Buntu Nomor Tujuh selama ini berada tepat di atas ventilasi utama sebuah pabrik kue bawah tanah rahasia berskala industri, yang memproduksi kue-kue paling lezat di galaksi Bima Sakti (atau setidaknya di kecamatan itu). Palu godam Mandor Kliwon, yang ukirannya ternyata adalah kunci sonik kuno (atau mungkin hanya kebetulan semata), telah membuka katup pelepas tekanan aroma yang tersumbat selama bertahun-tahun.
+
+Aroma kue itu memiliki efek yang ajaib. Para pekerja konstruksi yang tadinya lesu mendadak bersemangat, bukan untuk bekerja, tapi untuk berbagi resep keluarga. Pak Bejo melupakan teori konspirasinya dan mulai bercerita tentang masa kecilnya saat membantu neneknya membuat kue nastar. Bahkan mesin giling aspal "Rintihan Senja" mengeluarkan suara dengkuran puas yang lembut.
+
+Perbaikan Jalan Kenangan Pudar? Tentu saja langsung terlupakan. Siapa yang peduli jalan berlubang jika udaranya beraroma surga?
+
+Beberapa hari kemudian, situasi menjadi semakin absurd. Karena aroma kue yang terlalu kuat rupanya menarik perhatian sekawanan bebek liar dari danau terdekat. Namun, ini bukan bebek biasa. Mereka datang berbaris rapi, beberapa di antaranya secara misterius mengenakan topi konstruksi mini dan rompi oranye. Entah bagaimana, mereka mulai mengambil alih tugas pengaturan lalu lintas di sekitar area proyek yang terbengkalai, mengarahkan pejalan kaki dan sepeda motor dengan kuakan dan kibasan sayap yang tegas namun sopan. Efektivitas mereka, secara mengejutkan, jauh melampaui kerucut lalu lintas dan pekerja yang seringkali lebih sibuk main ponsel.
+
+Mandor Kliwon kini sering terlihat duduk di tepi lapangan, bukan lagi merenungkan kerikil, tapi mengobrol serius dengan seekor bebek berjambul yang tampaknya adalah pemimpin regu. Palu godamnya disandarkan dengan hormat di dekat lubang ventilasi kue. Pak Bejo sedang sibuk mengembangkan teori baru tentang konspirasi bebek-kue global. Bu Tini? Omzet penjualannya meroket, karena semua orang ingin minum teh manis sambil menikmati aroma kue gratis dan menonton bebek mengatur lalu lintas.
+
+Jalan Kenangan Pudar mungkin tidak akan pernah benar-benar selesai diperbaiki. Tapi setidaknya, sekarang jalan itu menjadi jauh lebih menarik, lebih harum, dan diatur oleh unggas yang kompeten. Keseimbangan kosmik, tampaknya, bekerja dengan cara yang sangat, sangat aneh. Dan mungkin sedikit beraroma mentega.
+
+---
+**Illustration:** "An absurd scene: a dusty, half-finished road construction site bordering a weirdly neat grassy field. In the middle of the field, a large, ornate sledgehammer lies on the ground, right on top of a faintly glowing geometric pattern in the grass. From a small crack in the earth beneath the hammer, fragrant steam smelling strongly of vanilla and butter billows out. A group of construction workers in hard hats stare in bewildered hunger. Nearby, a flock of ducks wearing tiny orange safety vests and hard hats are confidently directing pedestrians and a bewildered cyclist. A man stands on a stool at a roadside stall, peering through toy binoculars with a look of vindicated conspiracy. The overall mood is surreal, slightly chaotic, but strangely peaceful and smells delicious."

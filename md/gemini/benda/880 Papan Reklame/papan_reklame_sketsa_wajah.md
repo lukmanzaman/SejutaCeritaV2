@@ -1,0 +1,76 @@
+# Riwayat Aneh Wajah di Atas Aroma Udang
+
+Di Kota Gembira Ria, sebuah kota yang namanya sendiri merupakan hasil kompromi panitia perayaan tujuh belasan yang kehabisan ide, ketenangan adalah barang langka yang sering tertukar dengan kupon diskon mi instan. Namun, bahkan standar kekacauan kota ini pun terlampaui ketika sebuah papan reklame baru yang megah, didedikasikan untuk mempromosikan primadona lokal, Kerupuk Udang Cap Jempol Pak Basuki, mengalami modifikasi tak terduga dalam semalam. Sebuah sketsa wajah raksasa, digambar dengan gaya yang bisa dibilang "antusias tapi kurang berbakat", tiba-tiba menutupi gambar udang renyah yang seharusnya menggoda selera warga.
+
+## Bab I: Munculnya Misteri Bergaris Arang
+
+Papan reklame itu berdiri gagah di persimpangan utama, tempat di mana kemacetan adalah seni pertunjukan harian dan klakson adalah instrumennya. Dipasang oleh perusahaan "Reklame Kilat Jaya Sentosa" (yang ironisnya terkenal lamban), papan itu adalah puncak ambisi Pak Basuki, pemilik pabrik kerupuk udang legendaris. Beliau percaya bahwa visual udang raksasa yang digoreng sempurna, lengkap dengan efek kilauan minyak imajiner, akan meningkatkan penjualan setidaknya 0,05% per kuartal fiskal.
+
+Namun, pada suatu pagi yang cerah—atau setidaknya, pagi di mana tingkat polusi memungkinkan jarak pandang lebih dari sepuluh meter—warga Kota Gembira Ria dikejutkan oleh pemandangan baru. Di atas gambar kerupuk udang yang menggoda, terpampang sebuah sketsa wajah. Bukan wajah selebriti, bukan pula karikatur pejabat lokal. Hanya sebuah wajah. Matanya agak juling, hidungnya lebih mirip ubi jalar daripada organ penciuman, dan senyumnya… ambigu. Bisa jadi senyum ramah, bisa juga senyum seseorang yang baru saja menelan lalat tapi berusaha tetap sopan.
+
+"Siapa yang berani mencoreng mahakarya udang saya?" raung Pak Basuki ketika menerima kabar tersebut via telepon dari asistennya yang tergagap. Pak Basuki, seorang pria paruh baya dengan kumis yang dipilin rapi dan obsesi tak sehat terhadap aroma kerupuk buatannya (ia mengklaim bisa membedakan tingkat kematangan udang hanya dari hembusan angin yang melewati pabriknya), segera meluncur ke lokasi dengan mobil pick-up tuanya yang knalpotnya mengeluarkan asap beraroma samar-samar bawang putih.
+
+Di lokasi, kerumunan kecil sudah terbentuk. Ada Mbak Juminten, penjual gado-gado di seberang jalan, yang menatap sketsa itu dengan mata berkaca-kaca. "Demi dewa Neptunus pelindung teri asin," bisiknya, "Itu kan… itu kan si Klepon! Parakit saya yang hilang tiga purnama lalu!"
+
+Di sebelahnya, berdiri Detektif Klowor, satu-satunya detektif swasta di kota itu yang lebih terkenal karena koleksi topinya yang eksentrik daripada kasus yang berhasil dipecahkannya. Hari itu ia mengenakan topi fedora yang dihiasi bulu ayam kalkun sintetis. Ia sedang mengamati sketsa itu melalui kaca pembesar seukuran piring makan, sesekali bergumam tentang "komposisi arang aktif" dan "sudut goresan yang menunjukkan preferensi penggunaan tangan kidal dengan kecenderungan artistik yang terpendam akibat trauma masa kecil terkait pensil warna."
+
+Pak Basuki, mengabaikan kerumunan, mendekati tiang reklame dengan amarah membara. "Ini sabotase! Pasti ulah Tuan Wijaya dari pabrik kerupuk ikan sebelah! Dia iri dengan kerenyahan superior kerupuk udang saya!" teriaknya, sambil menunjuk-nunjuk ke arah timur laut, arah di mana pabrik Tuan Wijaya sebenarnya tidak berada.
+
+## Bab II: Investigasi Aroma dan Spekulasi Burung
+
+Detektif Klowor segera mengambil alih kasus ini, bukan karena diminta Pak Basuki (yang lebih percaya pada dukun lokal untuk urusan seperti ini), tapi karena rasa penasarannya terusik. "Tenang, Pak Basuki," katanya dengan nada datar, sambil menyimpan kaca pembesarnya ke dalam tas kulit yang tampak lebih tua dari peradaban itu sendiri. "Investigasi akan segera dimulai. Saya akan menerapkan metode deduksi forensik-psikologis-gastronomis."
+
+Langkah pertama Detektif Klowor adalah menginterogasi saksi potensial: sekawanan burung merpati yang biasa nongkrong di atas papan reklame. Ia mengeluarkan seruling kecil dari sakunya dan memainkan nada sumbang yang menurutnya adalah "bahasa universal unggas perkotaan". Burung-burung itu hanya menatapnya dengan pandangan kosong sebelum kembali mematuk remah roti sisa sarapan seseorang. "Hmm," gumam Detektif Klowor, "Mereka bungkam. Mungkin ada konspirasi tingkat tinggi di dunia perburungan."
+
+Sementara itu, Mbak Juminten semakin yakin bahwa sketsa itu adalah reinkarnasi visual dari parakit kesayangannya, Klepon. "Lihat matanya yang sedikit juling itu," ia menjelaskan kepada siapa saja yang mau mendengarkan, "Persis seperti Klepon kalau sedang melihat biji kuaci! Dan senyumannya itu… dia selalu tersenyum begitu setelah berhasil mencuri sambal dari piring saya." Ia bahkan mulai meninggalkan mangkuk kecil berisi biji bunga matahari dan air gula di kaki tiang reklame sebagai persembahan.
+
+Pak Basuki, di sisi lain, mencoba pendekatannya sendiri. Ia yakin bahwa pelaku vandalisme ini bisa dibujuk pergi jika dihadapkan pada superioritas aroma kerupuk udangnya. Ia memerintahkan anak buahnya membawa beberapa karung kerupuk udang segar dari pabrik dan membakarnya di bawah papan reklame, menciptakan kepulan asap beraroma udang yang pekat. "Hirup itu, wahai seniman jalanan misterius!" serunya ke arah sketsa. "Rasakan kelezatan yang kau tutupi! Bertobatlah!" Asap itu memang berhasil membuat beberapa pengendara motor bersin hebat dan seekor kucing lokal pingsan sejenak, tapi sketsa wajah itu tetap tak bergeming.
+
+Detektif Klowor, setelah gagal berkomunikasi dengan merpati, beralih ke analisis fisik. Ia memanjat tiang reklame menggunakan tangga tali yang tampak reyot (dipinjam dari petugas pemadam kebakaran yang sedang istirahat makan siang). Sesampainya di atas, ia mengambil sampel cat hitam dari sketsa menggunakan kapas steril. "Menarik," gumamnya sambil mengendus kapas itu. "Arang bambu dicampur… minyak jelantah? Dan ada sedikit aroma… petai? Ini lebih rumit dari yang saya duga."
+
+## Bab III: Wajah yang Berubah dan Teori Konspirasi Lokal
+
+Hari-hari berlalu, dan sketsa wajah di papan reklame kerupuk udang menjadi topik pembicaraan utama di Kota Gembira Ria. Lebih populer daripada gosip tentang Pak Lurah yang diduga menggunakan dana desa untuk membeli koleksi perangko langka bergambar capung albino.
+
+Yang lebih aneh, beberapa warga mulai melaporkan bahwa ekspresi wajah di sketsa itu tampak berubah-ubah. Seorang tukang ojek bersumpah melihatnya mengedip ketika ia lewat di pagi hari. Seorang ibu rumah tangga mengklaim senyumnya melebar setelah hujan reda. Mbak Juminten yakin ia melihat wajah itu tampak sedih ketika persediaan biji bunga mataharinya habis.
+
+"Ini fenomena psikologis massa," jelas Profesor Alakadarnya, satu-satunya dosen filsafat paruh waktu di universitas lokal yang kelasnya sering kosong. "Manusia cenderung memproyeksikan emosi mereka pada objek ambigu. Atau," tambahnya dengan bisikan konspiratif, "bisa jadi itu adalah portal ke dimensi lain yang hanya merespon stimulus emosional tertentu, seperti rasa kecewa kolektif saat tim sepak bola lokal kalah lagi."
+
+Pak Basuki semakin frustrasi. Penjualan kerupuknya tidak naik 0,05%, malah sedikit menurun karena orang lebih tertarik membahas wajah misterius daripada kerenyahan produknya. Ia mencoba taktik baru: menyewa seorang ahli hipnotis panggung bernama Ki Jampi Edan. "Ki," pinta Pak Basuki dengan putus asa, "Tolong hipnotis papan reklame itu agar melupakan sketsa wajahnya dan kembali mengingat kodratnya sebagai duta kerupuk udang!"
+
+Ki Jampi Edan, dengan jubah berkilauan dan pendulum kristal palsu, berdiri di bawah papan reklame. Ia mulai menggumamkan mantra-mantra yang terdengar seperti campuran resep masakan Padang dan lirik lagu pop lawas. "Wahai papan reklame yang agung," intonasinya bergetar, "Lupakan wajah itu… ingatlah udang… renyah… gurih… kriuk…" Ia mengayunkan pendulumnya dengan penuh semangat. Sketsa wajah itu, tentu saja, tidak merespon. Yang terhipnotis justru seekor anjing liar yang kemudian tertidur pulas di tengah jalan, menyebabkan kemacetan kecil.
+
+Detektif Klowor, sementara itu, mengikuti petunjuk aroma petai dari sampel cat. Penyelidikannya membawanya ke sebuah warung nasi goreng terpencil di gang sempit, Warung "Malam Syahdu". Pemilik warung, Bang Jago, seorang pria pendiam yang selalu memakai kacamata hitam bahkan di malam hari, mengaku tidak tahu apa-apa. Namun, Detektif Klowor memperhatikan tumpukan arang bambu di belakang warung dan bau minyak jelantah yang khas. "Bang Jago," kata Detektif Klowor dengan nada serius, "Apakah Anda memiliki hubungan emosional yang kompleks dengan papan reklame dan kerupuk udang?"
+
+Bang Jago hanya mengangkat bahu. "Saya cuma masak nasi goreng, Detektif. Kadang pakai petai, kadang tidak. Soal reklame, saya lebih suka gambar pemandangan pantai."
+
+## Bab IV: Intervensi Aroma Udang dan Wahyu yang Absurd
+
+Kegilaan seputar sketsa wajah mencapai puncaknya saat festival tahunan Kota Gembira Ria semakin dekat. Panitia festival, yang dipimpin oleh Ibu Susi Susanti (bukan pemain bulu tangkis, hanya kebetulan namanya sama dan beliau sangat kompetitif dalam lomba tarik tambang antar RW), memutuskan untuk menjadikan sketsa wajah itu sebagai maskot tidak resmi festival. Mereka bahkan mulai menjual kaos dan gantungan kunci bergambar wajah juling tersebut.
+
+Ini adalah penghinaan terakhir bagi Pak Basuki. "Cukup sudah!" geramnya. Ia memutuskan untuk melakukan tindakan drastis. Menggunakan seluruh sisa tabungannya (yang sebagian besar berupa koin receh dalam gentong bekas acar), ia menyewa sebuah helikopter sewaan yang biasanya digunakan untuk menyebar brosur pinjaman online. Rencananya: terbang di atas papan reklame dan menyemprotkan konsentrat aroma kerupuk udang paling kuat yang pernah diciptakan oleh laboratorium pabriknya. Formula rahasia ini dikenal sebagai "Aroma Supernova Udang", yang menurut rumor bisa membuat ikan di sungai melompat ke darat dan menyerahkan diri untuk digoreng.
+
+Operasi dimulai pada suatu sore yang mendung. Helikopter menderu-deru di atas persimpangan, membuat lalu lintas berhenti total. Pak Basuki, memakai masker gas model lama dan kacamata renang, memberi isyarat kepada pilot. Sebuah selang besar diturunkan, dan cairan coklat pekat mulai disemprotkan ke arah papan reklame.
+
+Aroma udang yang luar biasa kuat segera menyelimuti area tersebut. Orang-orang di bawah mulai terbatuk, mata mereka berair. Beberapa melaporkan pengalaman halusinasi ringan, melihat udang-udang menari tango di udara. Mbak Juminten bersumpah aroma itu membuatnya bisa mendengar Klepon memanggil namanya dari kejauhan (atau mungkin itu hanya suara sirine ambulans yang mendekat).
+
+Dan kemudian, sesuatu yang aneh terjadi. Saat semprotan aroma mengenai sketsa wajah, cat hitamnya mulai luntur. Bukan luntur biasa, tapi luntur dengan pola yang aneh, seperti terurai menjadi benang-benang hitam yang menari-nari tertiup angin helikopter sebelum menguap di udara. Dalam beberapa menit, sketsa wajah itu lenyap, meninggalkan gambar kerupuk udang Pak Basuki yang kini tampak sedikit basah dan beraroma sangat, sangat kuat.
+
+Di bawah, kerumunan terdiam, lalu perlahan-lahan mulai bersorak. Bukan karena kembalinya gambar kerupuk udang, tapi karena absurditas pemandangan yang baru saja mereka saksikan. Pak Basuki, dari helikopter, menatap papan reklamenya yang bersih dengan perasaan campur aduk antara kemenangan dan kebingungan. Apakah aroma kerupuknya benar-benar sekuat itu?
+
+Detektif Klowor, yang menyaksikan semuanya dari bawah sambil mengipasi dirinya dengan topinya, mendekati tiang reklame. Ia melihat sesuatu yang berkilauan di tanah, tepat di bawah tempat sketsa itu berada. Sebuah proyektor kecil, model lama, yang tampak rusak dan mengeluarkan asap tipis beraroma petai. Di dekatnya, tergeletak sebuah disket floppy kuno bertuliskan "Proyek Seni Eksperimental: Wajah Ambigu #3 - Jangan Dipakai Dekat Sumber Panas atau Aroma Kuat".
+
+Ternyata, "vandalisme" itu adalah hasil kecelakaan. Sebuah proyektor dari sanggar seni independen di gedung sebelah, yang sedang menguji coba instalasi seni proyeksi, mengalami korsleting dan secara tidak sengaja memproyeksikan gambar sketsa wajah itu ke papan reklame sepanjang malam. Panas dari lampu proyektor dan mungkin sedikit reaksi kimia aneh dengan uap masakan Bang Jago dari warung sebelah (yang ventilasinya mengarah ke sanggar seni) menyebabkan gambar itu "tercetak" semi-permanen pada permukaan papan reklame menggunakan debu dan polusi kota yang diikat oleh residu minyak jelantah dan aroma petai. Semprotan "Aroma Supernova Udang" Pak Basuki, dengan komposisi kimianya yang tak terduga, bertindak sebagai pelarut yang efektif.
+
+## Bab V: Epilog Beraroma Kerupuk
+
+Kota Gembira Ria perlahan kembali ke tingkat kekacauan normalnya. Papan reklame kerupuk udang kembali menampilkan gambar udang yang (sekarang sangat) aromatik. Penjualan kerupuk Pak Basuki memang sedikit meningkat, meskipun ia curiga itu lebih karena orang penasaran dengan aroma legendaris yang berhasil "mengusir" wajah misterius itu.
+
+Mbak Juminten masih sesekali menatap papan reklame dengan sedih, tapi ia menemukan pelipur lara baru: seekor kucing liar belang tiga yang ia beri nama "Klepon II". Detektif Klowor menutup kasus ini dengan laporan setebal 50 halaman yang sebagian besar berisi analisis filosofis tentang sifat ambiguitas visual dan pengaruh aroma petai pada persepsi realitas. Ia mendapatkan klien baru: Pak Lurah, yang ingin menyewa jasanya untuk menemukan perangko capung albino miliknya yang hilang (Detektif Klowor mencurigai keterlibatan sindikat merpati).
+
+Sanggar seni independen tidak pernah mengakui insiden proyektor itu secara publik, tapi mereka diam-diam mengubah tema pameran berikutnya menjadi "Intervensi Aroma dalam Ruang Publik". Bang Jago terus memasak nasi gorengnya, sesekali menambahkan sedikit lebih banyak petai dari biasanya, sambil tersenyum misterius di balik kacamata hitamnya.
+
+Pak Basuki, dalam sebuah langkah pemasaran yang brilian (atau mungkin hanya aneh), meluncurkan varian baru kerupuknya: "Kerupuk Udang Edisi Wajah Misterius", dengan kemasan bergambar sketsa wajah juling yang ambigu itu. Anehnya, produk itu laku keras. Mungkin karena rasanya yang unik (ia menambahkan sedikit ekstrak petai ke dalam adonan), atau mungkin karena warga Kota Gembira Ria diam-diam merindukan sedikit absurditas di tengah rutinitas mereka yang sudah cukup aneh. Papan reklame itu sendiri menjadi semacam legenda urban, tempat di mana aroma udang pernah beradu dengan misteri sebuah wajah.
+
+---
+**Illustration:** "An overhead shot of a chaotic Indonesian city intersection at dusk. A huge billboard advertising shrimp crackers now has a crudely drawn, giant, ambiguous face sketched over the shrimp. Below, a small crowd gathers: a woman leaving birdseed at the billboard's base, a detective examining the pole with a comically large magnifying glass, and a man in a chef's hat furiously fanning smoke from a large wok filled with burning shrimp crackers towards the billboard. A helicopter hovers above, spraying a brown mist onto the billboard face, which seems to be dissolving in wisps."

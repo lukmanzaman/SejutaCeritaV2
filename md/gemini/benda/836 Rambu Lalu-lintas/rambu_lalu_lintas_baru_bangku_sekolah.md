@@ -1,0 +1,138 @@
+# Simfoni Furnitur Jalanan yang Meragukan
+
+## Rambu yang Lebih Membingungkan dari Petunjuk Merakit Lemari Swedia
+
+Kota Megalomania, sebuah metropolis yang terkenal lebih karena efisiensi birokrasinya yang membingungkan daripada tata kotanya yang sebenarnya efisien, baru-baru ini meluncurkan sebuah inovasi. Setidaknya, itulah yang tertera dalam rilis pers setebal dua belas halaman yang dicetak di atas kertas berwarna salmon pucat yang baunya samar-samar seperti penyesalan dan toner printer murah. Inovasi tersebut adalah sebuah rambu lalu lintas baru, dipasang dengan kemegahan seremonial yang biasanya hanya diperuntukkan bagi pembukaan pabrik kecap baru atau kunjungan pejabat tinggi yang lupa kenapa dia berkunjung, tepat di tikungan jalan menuju Sekolah Dasar Harapan Semu.
+
+Rambu itu sendiri adalah sebuah karya seni—jika definisi seni Anda mencakup sesuatu yang tampak seperti hasil persilangan antara gurita yang sedang mencoba merajut syal dengan diagram sirkuit untuk pemanggang roti yang dirancang oleh seseorang yang jelas-jelas membenci roti panggang. Rambu itu berdiri di atas tiang logam berkilauan yang terlalu tinggi, seolah-olah mencoba menjauhkan diri dari kebingungan yang ditimbulkannya di permukaan jalan. Alih-alih menampilkan gambar anak-anak menyeberang yang familiar atau batas kecepatan yang masuk akal, rambu ini berkedip dengan serangkaian simbol yang membuat pusing bahkan para ahli semiotika yang paling tahan banting sekalipun. Kadang-kadang menampilkan siluet seekor trenggiling bermain terompet, di lain waktu diagram alir yang tampaknya menjelaskan cara terbaik untuk kehilangan kunci mobil Anda, dan sesekali, hanya sebuah tanda tanya berwarna ungu neon yang berdenyut lembut.
+
+Yang bertugas menjelaskan keajaiban teknologi lalu lintas ini kepada publik yang, terus terang, lebih peduli pada lubang di jalan daripada simbolisme surealis, adalah Argo Prabuwo. Argo adalah pejabat tingkat menengah dari Departemen Perhubungan, Sub-bagian Penempatan Objek Vertikal Tak Terduga (DPPSOVTT), sebuah posisi yang diciptakannya sendiri setelah menyadari ada kekosongan dalam struktur organisasi untuk orang yang benar-benar pandai menempatkan tiang. Argo adalah pria yang kemejanya selalu tampak satu ukuran terlalu kecil di bagian bahu dan satu ukuran terlalu besar di bagian pinggang, memberinya siluet seperti buah pir yang sedang mencoba menyamar sebagai pegawai negeri.
+
+Di bawah tatapan bosan beberapa wartawan lokal (yang lebih tertarik pada kemungkinan mendapatkan kopi gratis setelah konferensi pers) dan tatapan bingung para orang tua yang baru saja mengantar anak-anak mereka ke sekolah, Argo mencoba terdengar antusias.
+
+"Hadirin sekalian, yang terhormat, dan Anda juga," katanya, suaranya sedikit bergetar, mungkin karena gugup, mungkin karena dasinya terlalu ketat. "Hari ini adalah hari bersejarah! Kita menyaksikan puncak dari Proyek Inisiatif Keselamatan Piktogram Dinamis—sebuah lompatan kuantum dalam manajemen arus lalu lintas pejalan kaki usia dini!"
+
+Seorang wartawan, yang namanya kemungkinan besar Bambang tapi semua orang memanggilnya "Mas Lensa Blur" karena kualitas fotonya, mengangkat tangan dengan lesu. "Maaf, Pak Argo. Jadi... itu artinya apa? Yang gambar trenggiling main terompet?"
+
+Argo berdehem, merapikan dasi bermotif geometris yang sepertinya ikut bingung dengan rambu baru itu. "Ah, pertanyaan bagus! Simbolisme adalah kunci di sini. Trenggiling melambangkan... kewaspadaan! Ya, kewaspadaan mamalia lapis baja. Dan terompet... terompet itu, eh... mengingatkan kita untuk 'meniup klakson' perhatian kita pada keselamatan anak-anak. Sangat intuitif, bukan?"
+
+Keheningan yang mengikuti penjelasannya cukup pekat untuk diiris dengan pisau roti dan diolesi selai ketidakpercayaan. Di sela-sela kalimatnya, Argo memiliki kebiasaan aneh: ia mengeluarkan sebuah *stapler* berwarna kuning kenari cerah dari saku jasnya dan mengelapnya dengan saputangan sutra murahan. Stapler itu tampak baru, berkilauan, dan sama sekali tidak pada tempatnya di tangan seorang birokrat yang menjelaskan rambu lalu lintas. Dia tidak pernah menggunakannya, hanya mengelapnya, seolah-olah itu adalah jimat keberuntungan atau satu-satunya benda di alam semesta yang benar-benar ia pahami.
+
+Konferensi pers berakhir dengan kikuk. Para wartawan menyerbu meja kopi (yang ternyata hanya berisi air putih dan beberapa biskuit basi), sementara para orang tua menggelengkan kepala dan menggiring anak-anak mereka menjauh dari rambu aneh itu, seolah takut kebingungannya menular. Argo Prabuwo, ditinggal sendirian di bawah tatapan tanda tanya ungu neon yang berdenyut, tersenyum puas sambil mengelap stapler kuning kenarinya sekali lagi. Proyeknya berjalan lancar. Setidaknya, menurut memo internal yang diterimanya pagi itu, yang ditulis dengan font Comic Sans dan ditandatangani dengan cap jempol beraroma lavender.
+
+## Gumaman Misterius dari Perabotan Pendidikan
+
+Kehidupan di sekitar Sekolah Dasar Harapan Semu, sebuah institusi yang namanya membangkitkan optimisme yang agak tidak pada tempatnya mengingat bangunannya yang tampak sedikit miring ke kiri, biasanya berjalan dengan ritme yang dapat diprediksi. Bel berbunyi, anak-anak berlarian, guru-guru menghela napas panjang, dan Bu Laksmi, penjual gorengan legendaris di seberang jalan, menggoreng bakwan dengan dedikasi seorang alkemis yang mencoba mengubah tepung terigu menjadi emas (atau setidaknya sesuatu yang cukup renyah untuk membenarkan harga tiga ribu rupiah per buah).
+
+Namun, beberapa hari setelah pemasangan Rambu Piktogram Dinamis yang membingungkan itu, ritme mulai terganggu. Bukan oleh suara klakson mobil yang kebingungan (itu sudah biasa), melainkan oleh sesuatu yang jauh lebih aneh: bangku-bangku sekolah.
+
+Bukan bangku di dalam kelas, melainkan bangku-bangku kayu sederhana yang berjejer di taman bermain kecil di samping sekolah, tempat anak-anak biasanya menunggu jemputan atau bertukar cerita horor tentang tugas matematika. Bangku-bangku ini, yang selama bertahun-tahun hanya berfungsi sebagai tempat duduk pasif dan target grafiti amatir, mulai menunjukkan perilaku yang, terus terang, tidak pantas untuk sepotong furnitur taman.
+
+Kejadian pertama dilaporkan oleh seorang gadis kecil bernama Puspita, yang bersumpah bahwa bangku yang didudukinya bergeser maju sekitar lima sentimeter dengan sendirinya saat ia sedang mengikat tali sepatunya. Tentu saja, tidak ada yang percaya padanya. Anak-anak sering mengarang cerita, terutama jika itu bisa menunda mereka mengerjakan PR.
+
+Lalu, Bimo, seorang anak laki-laki bertubuh subur yang dikenal karena kemampuannya menghabiskan sekotak wafer cokelat dalam waktu kurang dari tiga puluh detik, mengeluh bahwa bangku favoritnya (yang paling dekat dengan gerobak Bu Laksmi) mengeluarkan suara "seperti kucing mendengkur tapi lebih dalam" setiap kali dia duduk di atasnya. Lagi-lagi, keluhannya diabaikan, dianggap sebagai efek samping dari konsumsi wafer cokelat yang berlebihan.
+
+Tetapi ketika bangku ketiga, yang dicat biru pucat dan selalu sedikit reyot, mulai terasa hangat saat disentuh meskipun hari sedang mendung dan berangin, orang-orang mulai saling berbisik. Bukan bisikan biasa tentang gosip guru atau kenaikan harga bawang, tapi bisikan yang mengandung nada kebingungan dan sedikit ketakutan.
+
+Orang yang paling tertarik dengan fenomena ini, selain Bu Laksmi yang sekarang mengamati bangku-bangku itu dengan kecurigaan seorang agen rahasia yang menyamar sebagai penjual gorengan, adalah Profesor Albatroz Zebediah. Profesor Zebediah (meskipun gelar "Profesor"-nya lebih merupakan julukan kehormatan yang diberikan oleh dirinya sendiri daripada kualifikasi akademis formal) adalah guru Sains di SD Harapan Semu. Dia adalah pria kurus dengan rambut acak-acakan yang tampak seperti baru saja bereksperimen dengan listrik statis (dan kemungkinan besar memang begitu), dan kacamata tebal yang selalu sedikit miring. Minat mengajarnya lebih condong pada "paradoks kembaran dalam konteks perjalanan waktu marmut" daripada siklus air atau bagian-bagian bunga.
+
+Mendengar laporan tentang bangku-bangku yang berperilaku aneh, mata Profesor Zebediah berbinar di balik lensanya yang tebal. "Fenomena anomali!" serunya kepada siapa saja yang mau mendengarkan (yang biasanya hanya seekor cicak di dinding laboratorium sainsnya yang merangkap sebagai gudang sapu). "Interferensi medan kuantum lokal? Atau mungkin... resonansi simpatik dengan frekuensi rambu lalu lintas baru itu?"
+
+Berbekal peralatan "ilmiah" yang terdiri dari termometer daging tua (untuk mengukur "fluktuasi energi termal furnitur"), kompas mainan yang jarumnya selalu menunjuk ke arah toko roti terdekat (dia curiga ada medan magnet kuat yang dipancarkan oleh oven mereka), dan sekantong keripik kentang rasa rumput laut (sebagai "umpan partikel subatomik," katanya, meskipun lebih sering berakhir dimakannya sendiri), Profesor Zebediah memulai penyelidikannya.
+
+Dia terlihat mondar-mandir di sekitar taman bermain, mengarahkan termometer daging ke bangku-bangku dengan ekspresi serius, sesekali mencatat sesuatu di buku catatannya yang sampulnya bergambar alien mengendarai sepeda. "Suhu bangku biru meningkat 0,7 derajat Celcius saat rambu menampilkan diagram alir kehilangan kunci," gumamnya. "Menarik... sangat menarik..."
+
+Bu Laksmi, dari seberang jalan, mengamatinya dengan cermat sambil membalik bakwan. "Orang aneh itu lagi," katanya kepada pelanggan setianya, Pak Bejo, seorang pensiunan petugas pos yang menghabiskan sore harinya dengan merenungkan makna perangko. "Kemarin saya lihat dia bicara sama bangku yang paling pojok. Terus bangkunya seperti... mendesah? Atau mungkin itu cuma suara angin. Tapi angin zaman sekarang memang aneh, ya kan?"
+
+Pak Bejo hanya mengangguk pelan, terlalu sibuk memikirkan apakah perangko edisi kupu-kupu langka tahun 1978 benar-benar bisa terbang jika dilepaskan di malam bulan purnama.
+
+Sementara itu, di kantor DPPSOVTT yang pengap, Argo Prabuwo mulai menerima laporan. Bukan laporan resmi, tentu saja—birokrasi bergerak dengan kecepatan glasier yang sedang mogok kerja—melainkan memo-memo tidak resmi yang diselipkan di bawah pintunya atau dikirim melalui sistem pesan internal antar-departemen yang menggunakan tabung pneumatik yang sering tersumbat oleh bungkus permen atau ambisi karir yang kandas.
+
+Memo-memo itu berbicara tentang "insiden furnitur minor", "perilaku bangku non-standar", dan "keluhan warga terkait properti kota yang terlalu ekspresif". Awalnya, Argo mengabaikannya. Pasti hanya ulah iseng. Atau mungkin efek samping dari cat baru. Tapi ketika atasannya, sosok misterius yang hanya dikenal sebagai "Kepala Bagian Omega" dan berkomunikasi secara eksklusif melalui faksimili beraroma lavender, mengirim pesan singkat yang berbunyi: "JELASKAN ANOMALI BANGKU. SEGERA. P.S. STOK LAVENDER MENIPIS," Argo mulai panik.
+
+Dia segera mengadakan konferensi pers dadakan lainnya (kali ini tanpa kopi, hanya dengan tatapan tajam dari Kepala Bagian Omega yang tampaknya terpancar dari mesin faks itu sendiri). "Tidak ada yang perlu dikhawatirkan!" seru Argo, suaranya lebih melengking dari biasanya. Keringat mulai membasahi kerah kemejanya yang sudah sesak. "Ini... ini hanyalah fenomena alam biasa! Mungkin... pergeseran lempeng tektonik mikro! Atau... aktivitas burung pelatuk yang tidak terdeteksi! Yang jelas, ini *tidak ada hubungannya* dengan rambu lalu lintas baru kami yang canggih dan sangat aman!"
+
+Untuk menekankan pernyataannya, dia mengacungkan stapler kuning kenarinya, hampir mengenai mata Mas Lensa Blur. "Rambu ini adalah masa depan! Dan masa depan... kadang sedikit bergeser!"
+
+Tidak ada yang tampak yakin. Bahkan stapler kuning kenari di tangannya tampak sedikit meragukan argumennya.
+
+## Eskalasi Absurditas dan Puisi Perabotan
+
+Hari-hari berikutnya, keanehan bangku-bangku di taman bermain SD Harapan Semu tidak mereda. Sebaliknya, mereka tampaknya memutuskan bahwa perilaku halus seperti bergeser atau mendengkur itu membosankan. Mereka mulai mengembangkan kepribadian yang lebih... flamboyan.
+
+Bangku kayu paling panjang, yang terletak di bawah pohon ketapang rindang, tiba-tiba mulai "berbisik". Awalnya hanya gumaman tidak jelas, seperti radio yang tidak menangkap sinyal. Namun, Profesor Albatroz Zebediah, dengan alat perekam suara yang dimodifikasi dari pemutar kaset lama dan mikrofon yang diselamatkan dari telepon umum rusak, berhasil menangkap beberapa fragmen. Setelah analisis mendalam (yang melibatkan memutar rekaman secara terbalik dengan kecepatan tiga kali lipat sambil minum teh kamomil), dia menyimpulkan bahwa bangku itu membacakan puisi. Puisi yang sangat buruk.
+
+"Birokrasi oh birokrasi," bisik bangku itu dengan suara serak dan berkayu, "Formulirmu berlapis-lapis, prosedurmu membelit. Mengapa oh mengapa, stapler kuning tak kunjung mengklik?"
+
+Profesor Zebediah tercengang. "Puisi! Tentang birokrasi! Dan... stapler kuning? Ini melampaui fisika kuantum! Ini... ini kritik sastra furnitur!"
+
+Sementara itu, bangku biru pucat yang sebelumnya hanya terasa hangat, mengembangkan preferensi estetika yang kuat. Bangku itu secara aktif menolak untuk diduduki oleh siapa pun yang tidak mengenakan setidaknya satu item pakaian berwarna biru. Jika seseorang berbaju merah atau hijau mencoba duduk, bangku itu akan bergetar hebat, mengeluarkan suara decitan bernada tinggi, dan dalam satu kasus ekstrem, berhasil melontarkan seorang anak laki-laki yang mengenakan kaus oranye terang sejauh setengah meter. Sekolah terpaksa mengeluarkan edaran darurat: "Demi keselamatan bersama, dimohon untuk mengenakan busana bernuansa biru saat berada di sekitar area bangku biru." Penjualan seragam sekolah berwarna biru melonjak drastis.
+
+Yang paling membingungkan adalah korelasi antara perilaku bangku dan simbol yang ditampilkan oleh Rambu Piktogram Dinamis. Profesor Zebediah, dengan ketekunan seorang ilmuwan gila yang kehabisan subjek penelitian lain, mulai memetakan pola tersebut.
+
+"Saat rambu menampilkan trenggiling bermain terompet," catatnya, "bangku paling panjang membacakan stanza baru puisinya. Saat menampilkan diagram alir kehilangan kunci, bangku biru menjadi lebih hangat dan lebih pemilih warna. Dan saat menampilkan tanda tanya ungu neon... semua bangku serempak mengeluarkan suara dengungan rendah, seperti paduan suara biksu Gregorian yang sedang masuk angin."
+
+Bu Laksmi, yang sekarang membawa teropong kecil di saku celemeknya, menambahkan observasinya sendiri. "Saya perhatikan, Profesor," katanya suatu sore sambil menyerahkan sepiring ote-ote panas kepada sang ilmuwan. "Kalau rambunya gambar gurita minum teh, bangku yang di pojok sana itu... goyang-goyang sedikit. Seperti mau joget tapi malu-malu."
+
+"Gurita minum teh?" Profesor Zebediah mengerutkan kening. "Saya belum melihat simbol itu. Apakah Anda yakin, Bu Laksmi?"
+
+"Yakin seyakin-yakinnya, Profesor. Seperti saya yakin kalau adonan bakwan kurang micin itu sebuah kejahatan terhadap kemanusiaan."
+
+Di tengah semua kebingungan ini, Argo Prabuwo semakin terpojok. Kepala Bagian Omega kini mengirim faksimili setiap jam, masing-masing dengan nada yang lebih mendesak dan aroma lavender yang semakin samar (menandakan krisis pasokan yang nyata). Tekanan semakin berat. Argo mencoba segalanya: menyewa dukun pengusir energi negatif furnitur (yang melarikan diri setelah bangku biru menolak sesajen pisang raja karena warnanya kuning), menyemprot bangku-bangku dengan air suci (yang hanya membuat kayunya sedikit lembap), dan bahkan mencoba bernegosiasi dengan bangku paling panjang (yang menanggapinya dengan membacakan puisi tentang absurditas formulir cuti tahunan).
+
+Kegagalannya semakin memperkuat fokus publik dan atasannya pada rambu lalu lintas. "Ini pasti gara-gara rambu itu!" teriak seorang ibu di rapat komite sekolah darurat. "Sejak benda aneh itu dipasang, semuanya jadi kacau!"
+
+"Benar!" sahut yang lain. "Cabut saja rambu itu!"
+
+Argo Prabuwo membela mati-matian. "Tidak bisa! Rambu itu adalah bagian integral dari sistem! Mencabutnya akan menyebabkan... eh... keruntuhan matriks keselamatan lalu lintas!" (Dia tidak tahu apa artinya itu, tapi kedengarannya penting). Dia semakin sering mengelap stapler kuning kenarinya, gerakannya hampir panik. Fokus semua orang tertuju pada rambu, pada simbol-simbolnya yang aneh, pada penjelasannya yang tidak masuk akal. Rambu itu menjadi kambing hitam yang sempurna. (Sebuah pengalihan fokus yang sangat efektif, meskipun tidak ada yang menyadarinya).
+
+Sementara itu, Profesor Zebediah menemukan sesuatu yang lain. Saat memeriksa bagian bawah salah satu bangku yang paling aktif (yang kadang-kadang mencoba meniru suara mesin pemotong rumput), dia menemukan residu aneh. Zat berkilauan tipis, hampir tak terlihat, yang berbau samar seperti ozon setelah badai petir dicampur dengan aroma tajam sabun cuci piring lemon. "Aneh," gumamnya. "Ini bukan getah pohon. Bukan pula sisa makanan. Ini... artifisial."
+
+Penemuan ini, ditambah kesaksian Bu Laksmi yang tiba-tiba teringat pernah melihat sosok berjubah abu-abu membawa "remote kontrol sebesar papan setrika" mondar-mandir di dekat taman bermain pada malam hari beberapa minggu *sebelum* rambu dipasang, mulai membentuk sebuah teori baru di benak Profesor Zebediah. Mungkinkah rambu itu bukan penyebabnya? Mungkinkah rambu itu... hanya pemicu? Atau bahkan pengalih perhatian? Dan siapa sosok berjubah abu-abu itu? Mungkinkah ada... dalang di balik semua ini? Seseorang yang menarik tali dari balik layar, memanipulasi furnitur taman untuk tujuan yang tidak diketahui? Pikiran itu begitu absurd sehingga Profesor Zebediah perlu menenangkan diri dengan sebungkus keripik kentang rasa rumput laut.
+
+## Grand Finale Furnitur: Cha-Cha Kayu di Persimpangan Kebingungan
+
+Puncak dari simfoni absurditas furnitur jalanan ini terjadi pada suatu Selasa sore yang cerah dan tidak menaruh curiga. Hari itu dimulai seperti biasa: anak-anak belajar tentang fotosintesis (atau setidaknya berpura-pura mendengarkan), Bu Laksmi bereksperimen dengan resep baru combro isi keju (sebuah inovasi yang kontroversial), dan Argo Prabuwo menerima faksimili dari Kepala Bagian Omega yang hanya berisi gambar emoji marah beraroma lavender yang sangat samar.
+
+Namun, sekitar pukul tiga sore, sesuatu yang luar biasa terjadi. Rambu Piktogram Dinamis, yang sepanjang pagi menampilkan variasi simbol yang relatif jinak (seekor tupai membaca koran, diagram Venn hubungan antara kaus kaki hilang dan monster lemari), tiba-tiba berkedip liar sebelum menampilkan simbol yang belum pernah terlihat sebelumnya: gambar detail seekor gurita yang sedang merajut sweter wol berwarna-warni untuk seekor penguin yang tampak kebingungan.
+
+Hampir seketika setelah simbol kompleks ini muncul, suasana di taman bermain berubah. Dengungan rendah yang biasa terdengar dari bangku-bangku meningkat volumenya menjadi raungan serempak. Kemudian, dengan suara retakan kayu yang memprotes, semua bangku di area taman—yang panjang, yang biru, yang suka mendengkur, bahkan beberapa tong sampah kayu yang tampaknya ikut terpengaruh—serempak mengangkat diri dari tanah sekitar sepuluh sentimeter.
+
+Selama beberapa detik, mereka melayang di udara, seolah-olah sedang menarik napas dalam-dalam. Lalu, musik imajiner dimulai. Diiringi oleh suara *kriet-krot* kayu yang beradu, bangku-bangku itu mulai bergerak. Bukan gerakan acak atau mengancam, melainkan... tarian. Sebuah tarian *cha-cha* yang kikuk, tidak sinkron, namun tak dapat disangkal adalah sebuah koreografi.
+
+Bangku panjang memimpin, bergerak maju mundur dengan gaya yang anehnya anggun untuk sepotong kayu berpernis. Bangku biru berputar-putar, hampir menabrak tong sampah yang mencoba melakukan gerakan putaran pinggul yang ambisius. Suara gesekan kayu di paving blok menciptakan irama perkusi yang ganjil.
+
+Kepanikan melanda. Anak-anak yang masih menunggu jemputan menjerit dan berlarian. Para orang tua menatap dengan mulut ternganga, tak yakin apakah harus merekamnya untuk media sosial atau mencari perlindungan di balik gerobak Bu Laksmi (yang dengan sigap menaikkan harga gorengannya sebesar 20% untuk "paket perlindungan darurat"). Profesor Albatroz Zebediah berdiri terpaku, buku catatannya terjatuh, matanya melebar di balik kacamata. "Luar biasa!" bisiknya. "Koreografi kinetik spontan pada perabotan urban! Ini... ini layak mendapat Nobel!"
+
+Di tengah kekacauan itulah Argo Prabuwo tiba, dipanggil oleh laporan panik melalui radio dinasnya. Melihat pemandangan bangku-bangku menari *cha-cha* di bawah tatapan rambu gurita merajut, wajah Argo memucat seperti adonan bakwan Bu Laksmi sebelum digoreng. Lututnya lemas. Visi karirnya yang hancur, faksimili marah dari Kepala Bagian Omega, dan kemungkinan harus mengisi formulir laporan insiden setebal kamus melintas di depan matanya.
+
+"Ti-tidak... ini tidak mungkin..." gagapnya, mundur selangkah. Tangannya secara refleks merogoh saku, mencari ketenangan dari stapler kuning kenarinya.
+
+Namun, dalam kepanikannya, genggamannya goyah. Stapler kuning kenari yang berkilauan itu terlepas dari tangannya, melayang sejenak di udara (seolah-olah ikut mempertimbangkan untuk bergabung menari), lalu jatuh dengan bunyi *PLUK* yang tidak mengesankan di atas paving blok, sebelum akhirnya memantul dan mengenai salah satu kaki bangku biru yang sedang melakukan gerakan *spin* yang agak goyah.
+
+Terdengar bunyi *KLIK* yang keras dan tegas. Jauh lebih keras dari yang seharusnya dihasilkan oleh benturan stapler dan kayu.
+
+Seketika itu juga, semuanya berhenti.
+
+Musik imajiner lenyap. Bangku-bangku yang sedang menari membeku di tengah gerakan, seperti patung-patung dalam permainan "Patung Polisi Tidur". Lalu, dengan desahan kolektif kayu tua, mereka semua jatuh kembali ke tanah dengan bunyi *BRAK* yang serempak, kembali ke posisi semula seolah tidak terjadi apa-apa. Beberapa sedikit miring, seolah pusing setelah berdansa.
+
+Di atas tiangnya, Rambu Piktogram Dinamis berkedip sekali lagi, lalu simbol gurita merajut lenyap, digantikan oleh gambar standar "Hati-hati Anak Menyeberang"—meskipun gambar anak kecil itu tampak sedikit membungkuk, seolah sedang mencoba mengatur napas setelah aktivitas yang tidak terduga, dan salah satu tangannya terangkat seperti sedang mengangkat bahu dengan pasrah.
+
+Keheningan turun menggantikan kekacauan. Semua mata tertuju pada Argo Prabuwo, yang masih berdiri terpaku, tangannya terulur kosong tempat staplernya tadi berada. Lalu, semua mata beralih ke stapler kuning kenari yang tergeletak tak berdosa di dekat kaki bangku biru.
+
+## Gema Absurditas dan Stapler Pahlawan
+
+Tidak pernah ada penjelasan resmi yang memuaskan tentang Insiden Tarian Bangku *Cha-Cha*. Birokrasi Kota Megalomania, dengan keahliannya yang terasah selama bertahun-tahun dalam mengubur ketidaknyamanan di bawah tumpukan formulir dan rapat komite yang tak berkesudahan, dengan cepat mengklasifikasikan kejadian tersebut sebagai "Fenomena Atmosfer Lokal yang Tidak Biasa dengan Manifestasi Kinetik Temporer pada Infrastruktur Taman". Laporan setebal 300 halaman ditulis, penuh dengan jargon teknis yang tidak berarti apa-apa, dan kemudian segera diarsipkan di gudang bawah tanah di samping rencana pembangunan monorel tahun 1982 dan sampel karpet kantor yang gagal.
+
+Anehnya, Argo Prabuwo tidak dipecat. Sebaliknya, dalam putaran logika birokrasi yang hanya bisa dipahami oleh mereka yang telah menghabiskan bertahun-tahun di bawah cahaya lampu neon kantor, dia dipromosikan menjadi Kepala Sub-Bagian Penanggulangan Krisis Furnitur Perkotaan Tak Terduga (KSBPKFP T2). Memo promosi dari Kepala Bagian Omega (yang aroma lavendernya kini lebih kuat, menandakan pasokan telah pulih) memuji "tindakan tegas dan intervensi alat tulis strategis" Argo dalam menyelesaikan krisis. Stapler kuning kenari itu sendiri menjadi artefak legendaris di kantor DPPSOVTT, dipajang dalam kotak kaca kecil di meja Argo (meskipun dia masih sesekali mengeluarkannya untuk dielap saat rapat yang membosankan). Tak seorang pun, termasuk Argo, yang benar-benar mengerti mengapa atau bagaimana stapler itu menghentikan tarian bangku. Mungkin itu kebetulan. Mungkin stapler itu secara tidak sengaja memutuskan sirkuit tersembunyi. Mungkin stapler itu adalah artefak kuno dengan kekuatan untuk menenangkan furnitur yang gelisah. Tidak ada yang tahu, dan terus terang, tidak ada yang berani bertanya lebih lanjut.
+
+Profesor Albatroz Zebediah, di sisi lain, mencoba menyebarkan kebenaran ilmiah (atau setidaknya versinya tentang kebenaran ilmiah). Dia menulis makalah panjang berjudul "Analisis Korelasi Medan Elektromagnetik Sub-Eterik Rambu Lalu Lintas Piktogram Dinamis terhadap Perilaku Koreografi Kinetik Spontan pada Spesimen *Lignum Sessilis* (Bangku Taman) di Lingkungan Urban". Makalah itu ditolak oleh setiap jurnal ilmiah terkemuka di dunia, dengan catatan penolakan berkisar dari "tidak memiliki dasar ilmiah yang jelas" hingga "apakah Anda bercanda?". Akhirnya, ringkasan makalahnya diterbitkan di halaman belakang majalah "Mancing Mania & Misteri Lokal", terjepit di antara artikel tentang umpan terbaik untuk ikan lele dumbo dan laporan penampakan makhluk mirip taplak meja terbang di atas waduk.
+
+Bu Laksmi, seperti biasa, mengambil keuntungan praktis dari situasi tersebut. Dia memperkenalkan menu baru: "Bakwan Anti-Gravitasi" (rasanya sama saja, tapi harganya lebih mahal 1000 rupiah) dan "Ote-Ote Penenang Furnitur" (yang diduga mengandung ekstrak kayu manis rahasia). Bisnisnya berkembang pesat. Dia juga menyimpan teropongnya, kalau-kalau bangku-bangku itu memutuskan untuk mencoba tarian *tango* lain kali.
+
+Rambu lalu lintas itu tetap di tempatnya, meskipun simbol-simbol anehnya muncul jauh lebih jarang sekarang. Sebagian besar waktu, ia menampilkan gambar anak menyeberang yang tampak lelah atau batas kecepatan standar. Namun, kadang-kadang, pada malam bulan purnama atau ketika truk pengangkut acar bawang bombay lewat, ia masih berkedip menampilkan trenggiling bermain terompet atau tanda tanya ungu neon, sekadar pengingat akan absurditas yang pernah terjadi. Warga sekitar sudah terbiasa; itu hanya bagian dari lanskap kota yang aneh.
+
+Dan dalangnya? Sosok berjubah abu-abu dengan remote kontrol sebesar papan setrika? Tidak pernah terlihat lagi. Tidak ada jejak, tidak ada petunjuk lebih lanjut. Mungkin dia adalah agen dari departemen pemerintah rahasia yang menguji teknologi pengendalian pikiran furnitur. Mungkin dia adalah alien iseng yang bosan menonton sinetron lokal. Mungkin dia hanyalah produk dari imajinasi Bu Laksmi yang terlalu banyak menghirup uap minyak goreng. Keberadaannya tetap menjadi misteri, bayangan di balik layar kekacauan yang lucu dan tidak dapat dijelaskan. Mungkin dia sudah pindah ke kota lain, mencari target baru. Mesin fotokopi di balai kota sebelah tiba-tiba mulai mengeluarkan suara dengungan aneh yang terdengar seperti lagu "Potong Bebek Angsa" versi *slow jazz*. Tapi itu, tentu saja, cerita untuk hari lain.
+
+---
+**Illustration:** "An absurdly complex traffic light showing a pixelated octopus knitting a sweater for a confused penguin, standing near a primary school playground. Several wooden park benches nearby are awkwardly performing the cha-cha dance, mid-step, lifting off the ground slightly. A panicked, pear-shaped bureaucrat in an ill-fitting suit (Argo Prabuwo) has just accidentally dropped a bright canary yellow stapler, which is hitting one of the dancing benches, causing a visible 'CLICK' spark effect. In the background, an eccentric science teacher (Professor Albatroz) stares in amazement, holding a meat thermometer, while a street food vendor (Bu Laksmi) peers through binoculars from her cart. The overall style is whimsical, slightly chaotic, and humorous."

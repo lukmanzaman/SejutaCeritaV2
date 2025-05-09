@@ -1,0 +1,110 @@
+# Riwayat Kenyal Pemoles Kenop Pintu
+
+Agapitus Poncokusumo, seorang pria paruh baya dengan dedikasi yang nyaris mistis terhadap kenop pintu antik, mendapati rutinitasnya yang tenang terganggu oleh kehadiran sebuah entitas visual raksasa. Entitas ini, sebuah papan iklan megah yang muncul entah dari mana, menjanjikan solusi elastis untuk segala permasalahan, sebuah konsep yang secara aneh mulai beresonansi dengan obsesi Agapitus terhadap kilau logam dingin gagang pintu. Di kota Glimmering Spires yang selalu mendung dan beraroma kayu manis samar, sebuah petualangan absurd yang melibatkan karet gelang dengan properti meragukan pun dimulai.
+
+## Kemunculan Tiba-tiba di Langit Kayu Manis
+
+Kota Glimmering Spires bukanlah tempat yang biasa-biasa saja. Menara-menara bangunannya meliuk dan berputar dengan cara yang menentang gravitasi dan selera arsitektur yang baik. Langitnya selalu tertutup lapisan awan kelabu tebal, yang secara permanen mengeluarkan aroma lembut namun menusuk hidung: kayu manis. Bukan aroma kue yang baru dipanggang, melainkan aroma kayu manis murni yang membuat orang bertanya-tanya apakah ada perkebunan kayu manis raksasa yang melayang tepat di atas lapisan ozon kota.
+
+Di tengah keanehan geografis dan olfaktori ini, hiduplah Agapitus Poncokusumo. Ia adalah seorang pensiunan kurator kenop pintu antik, sebuah profesi yang ia anggap sebagai panggilan jiwa tertinggi. Apartemennya, yang terletak di salah satu menara yang bentuknya menyerupai pembuka botol raksasa, dipenuhi rak-rak berisi kenop pintu dari berbagai era dan material. Ada kenop porselen Dinasti Qing palsu, kenop kuningan era Victoria asli (dengan sedikit penyok akibat insiden lempar bantal yang tidak disengaja), hingga kenop baja nirkarat minimalis dari masa depan alternatif yang gagal terwujud. Hari-harinya dihabiskan dengan memoles, mengkatalogisasi, dan sesekali berbicara lembut kepada koleksinya.
+
+Suatu Selasa pagi, rutinitas Agapitus terusik. Saat ia sedang mengagumi pantulan wajahnya yang sedikit terdistorsi pada kenop pintu perunggu berbentuk singa menganga, sesuatu di luar jendela menarik perhatiannya. Sesuatu yang besar. Sangat besar. Sebuah papan reklame raksasa telah muncul dalam semalam, menutupi sebagian besar pemandangan langit kayu manis yang biasanya hanya dihiasi oleh beberapa ekor burung dara dengan masalah navigasi.
+
+Papan reklame itu sederhana namun megah. Latar belakang berwarna biru elektrik yang menyilaukan, dan di tengahnya terpampang logo perusahaan "Elastikorp Universal" – sebuah lingkaran tak sempurna yang tampak seperti karet gelang yang sedang ditarik hingga batasnya. Di bawah logo, slogan besar berkedip-kedip: "Elastikorp: Solusi Karet Gelang Untuk Setiap Masalah Kehidupan™".
+
+Awalnya, Agapitus hanya merasa terganggu. Pemandangannya rusak. Aroma kayu manis sekarang harus bersaing dengan cahaya biru elektrik yang samar-samar berbau ozon. Namun, seiring berjalannya hari, papan reklame itu mulai menancapkan kait-kait kecil tak terlihat ke dalam benaknya. Solusi karet gelang untuk *setiap* masalah? Termasuk masalah bagaimana mencapai kilau sempurna pada kenop pintu perunggu yang sedikit kusam? Pikiran itu menggelitik, seperti karet gelang yang disentil pelan ke daun telinga.
+
+## Pesan-pesan Merpati dan Obsesi Kenop Pintu
+
+Keanehan papan reklame Elastikorp tidak berhenti pada kemunculannya yang tiba-tiba atau klaimnya yang berani. Agapitus segera menyadari bahwa slogan di bawah logo itu tidak statis. Slogan itu berubah-ubah, tampaknya tanpa pola yang jelas. Suatu hari tertulis, "Regangkan Potensimu!", hari berikutnya, "Fleksibilitas adalah Kunci!". Pernah suatu kali, selama tiga jam penuh, papan itu hanya menampilkan gambar seekor luwak yang sedang merenung, tanpa teks sama sekali.
+
+Setelah observasi selama seminggu penuh, dengan menggunakan teropong opera tua warisan bibinya yang gemar menonton semut berbaris, Agapitus menemukan korelasi yang aneh. Pesan di papan reklame tampaknya berubah sesuai dengan *mood* kolektif kawanan burung dara yang sering bertengger di atap gedung seberang. Jika burung-burung itu tampak ceria (berdasarkan frekuensi anggukan kepala mereka yang antusias), slogannya cenderung optimis seperti "Melenting Menuju Sukses!". Jika mereka tampak murung (ditandai dengan kecenderungan untuk menatap aspal dengan tatapan kosong), slogannya menjadi lebih filosofis, seperti "Setiap Tarikan Memiliki Akhir". Korelasi ini begitu konsisten sehingga Agapitus mulai membuat grafik suasana hati merpati versus slogan Elastikorp di buku catatan kenop pintunya.
+
+Hubungan antara merpati dan reklame ini, alih-alih dianggap sebagai kebetulan yang absurd, justru memperkuat keyakinan Agapitus yang baru tumbuh: papan reklame ini memegang semacam kebenaran universal. Dan entah bagaimana, kebenaran itu terkait erat dengan karet gelang dan, tentu saja, kenop pintu.
+
+Slogan "Fleksibilitas adalah Kunci!" membuatnya berpikir tentang teknik memolesnya. Mungkin ia terlalu kaku? Perlukah ia mencoba gerakan melingkar yang lebih 'elastis'? Slogan "Regangkan Potensimu!" membuatnya menatap tumpukan kain polesnya. Apakah kain katun biasa sudah cukup? Tidakkah potensi kilau kenop pintu ini bisa 'diregangkan' lebih jauh dengan material yang lebih... kenyal?
+
+Obsesinya berpindah fokus. Tumpukan kenop pintu yang belum dipoles mulai diabaikan. Sebagai gantinya, Agapitus mulai mengumpulkan karet gelang. Semua jenis karet gelang. Dari yang tipis merah untuk mengikat sayuran, yang tebal kuning untuk dokumen, hingga karet gelang hitam industri yang baunya seperti ban terbakar. Laci mejanya, yang dulu berisi katalog suku cadang kenop pintu langka, kini meluap dengan gulungan dan ikatan karet berbagai ukuran dan warna. Ia mengklasifikasikannya berdasarkan elastisitas, daya tahan, dan bahkan 'profil aromatik'.
+
+Suatu sore, saat sedang memilah-milah tumpukan karet gelang bekas dari kantor pos yang tutup, ia menemukan sebuah anomali. Sebuah karet gelang tunggal, tipis namun tampak kuat, dengan warna pelangi yang berkilauan seperti tumpahan oli di genangan air. Karet gelang itu terasa aneh di tangannya, sedikit hangat dan bergetar dengan frekuensi rendah. Ia menyimpannya di kotak beludru kecil, tempat ia dulu menyimpan sekrup kenop pintu berlapis emas. Benda ini terasa penting, meskipun ia belum tahu mengapa. Ini adalah Karet Gelang Irisdesennya, pusaka absurditasnya yang baru.
+
+## Tarian Interpretif Signora Esmeralda dan Kecurigaan yang Keliru
+
+Kehidupan di menara apartemen berbentuk pembuka botol tidak pernah membosankan, sebagian besar berkat Signora Esmeralda, tetangga sebelah Agapitus. Signora Esmeralda adalah seorang wanita berumur tak tentu dengan rambut seputih salju yang selalu disanggul menyerupai sarang burung kolibri. Keunikannya terletak pada metode komunikasinya: ia tidak pernah berbicara. Sebaliknya, ia berkomunikasi secara eksklusif melalui tarian interpretif yang rumit, yang menurut rumor setempat, didasarkan pada pola cuaca mikro di sekitar gedung mereka.
+
+Agapitus, selama bertahun-tahun, telah belajar menguraikan beberapa tarian dasar Signora. Gerakan melambai pelan dengan jari gemetar biasanya berarti "Selamat pagi, semoga kopimu tidak terlalu pahit." Putaran cepat diikuti dengan membungkuk dalam-dalam seringkali berarti "Aku akan meminjam sedikit gula, kalau boleh."
+
+Suatu pagi, saat Agapitus sedang merenungkan hubungan antara tegangan permukaan karet gelang dan pantulan cahaya pada kuningan, ia melihat Signora Esmeralda di balkonnya. Wanita itu sedang melakukan tarian yang tidak biasa. Gerakannya patah-patah, melibatkan banyak ayunan lengan yang kaku dan tatapan mata tajam ke arah pintu apartemen Agapitus, diselingi dengan gerakan menunjuk-nunjuk ke arah bawah, ke lobi gedung. Tarian itu diakhiri dengan pose dramatis meniru orang yang sedang mengaduk sesuatu dengan sangat kuat, lalu berpura-pura tersedak sedikit.
+
+Bagi orang normal, ini mungkin tampak seperti senam pagi yang eksentrik. Tapi bagi Agapitus, yang pikirannya sudah terdistorsi oleh obsesi karet gelang dan paranoia ringan, tarian ini adalah peringatan yang jelas. Gerakan kaku itu pasti melambangkan kekakuan pikirannya! Tatapan tajam itu jelas tuduhan! Menunjuk ke bawah? Pasti ada hubungannya dengan Barnabas Gloom, rivalnya sesama kolektor kenop pintu yang tinggal dua lantai di bawah! Dan gerakan mengaduk sambil tersedak? Itu pasti metafora untuk Barnabas yang mencoba 'mengaduk' masalah dan 'meracuni' reputasinya di komunitas kolektor kenop pintu (yang anggotanya hanya mereka berdua).
+
+Agapitus menjadi yakin bahwa Barnabas Gloom mengetahui tentang 'penelitian' karet gelangnya dan berniat mencuri idenya atau, lebih buruk lagi, melaporkannya ke Asosiasi Pelestari Benda Mati Tak Bernyawa (sebuah organisasi yang mungkin hanya ada di kepalanya). Ia mulai bekerja lebih sembunyi-sembunyi, menutupi jendela apartemennya dengan kertas timah (untuk memblokir 'sinyal spionase Barnabas') dan hanya keluar pada jam-jam ganjil untuk mencari pasokan karet gelang baru.
+
+Keesokan harinya, Barnabas Gloom mengetuk pintu Agapitus. Pria itu tampak sedikit bingung, memegang mangkuk kosong. "Eh, Agapitus," katanya ragu-ragu, "Maaf mengganggu, tapi apakah Anda punya... sedikit bubur gandum? Saya kehabisan, dan Signora Esmeralda tadi memberi isyarat aneh yang sepertinya berarti saya harus bertanya pada Anda."
+
+Agapitus menatapnya curiga, lalu membanting pintu. Tentu saja! 'Bubur gandum' adalah kode untuk 'formula rahasia karet gelang'! Barnabas jelas-jelas mata-mata! Ia tidak menyadari bahwa tarian Signora Esmeralda kemarin sebenarnya adalah prediksi akurat bahwa bubur sarapan Barnabas pagi itu akan sedikit menggumpal dan kurang manis. Kecurigaan Agapitus, seperti karet gelang yang terlalu ditarik, telah melenceng jauh dari sasaran.
+
+## Pasar Gelap Karet Gelang Kuantum
+
+Koleksi karet gelang Agapitus Poncokusumo terus bertambah, namun ia merasa ada yang kurang. Karet gelang biasa, bahkan yang industri sekalipun, terasa... terbatas. Mereka mematuhi hukum fisika yang membosankan. Mereka putus jika ditarik terlalu kencang. Elastisitas mereka bisa diprediksi. Untuk mencapai terobosan dalam Teori Kenop Pintu Universalnya (sebuah teori yang masih sangat kabur bahkan di benaknya sendiri), ia membutuhkan sesuatu yang lebih. Sesuatu yang melampaui batas-batas kenyal yang diketahui.
+
+Melalui bisik-bisik di forum daring para penggemar benda-benda elastis anonim (sebuah sudut internet yang anehnya ramai), Agapitus mendengar tentang Pasar Gelap Karet Gelang. Bukan pasar gelap biasa yang menjual barang curian atau ilegal, melainkan pasar yang berspesialisasi dalam karet gelang eksperimental, prototipe gagal dari laboratorium fisika, dan artefak elastis dari dimensi lain yang secara tidak sengaja tersangkut di mesin cuci.
+
+Pasar itu konon berpindah-pindah lokasi setiap malam, hanya diumumkan melalui serangkaian petunjuk samar yang ditinggalkan di tempat-tempat tak terduga, seperti di balik label peringatan pada mesin penjual otomatis atau di dalam ramalan cuaca di koran lokal edisi ketiga. Setelah seminggu memecahkan teka-teki yang melibatkan anagram nama-nama ilmuwan fisika abad ke-19 dan jadwal keberangkatan kereta komuter yang sudah tidak beroperasi, Agapitus berhasil menemukan lokasinya: sebuah gang buntu di belakang pabrik pengolahan acar bawang bombay tua di distrik industri Glimmering Spires.
+
+Udara di gang itu pekat dengan aroma cuka dan sesuatu yang tak terlukiskan, seperti ozon basi dan harapan yang pupus. Sosok-sosok berjubah gelap berkerumun di sudut-sudut remang, berbisik dalam nada rendah. Tidak ada teriakan atau tawar-menawar yang riuh. Transaksi dilakukan dengan anggukan kepala dan pertukaran kantong kertas kecil yang menggembung secara misterius.
+
+Agapitus mendekati seorang penjual bertubuh jangkung dengan mata yang tampak berputar ke arah yang berbeda. Di atas peti kayu reyot di depannya, tertata rapi beberapa sampel karet gelang yang tampak aneh. Ada yang tampak membeku di tengah-tengah peregangan, menentang hukum Hooke. Ada yang berpendar samar dengan cahaya hijau pucat. Ada pula yang tampak transparan sempurna, hanya terlihat jika dilihat dari sudut 37,5 derajat tepat.
+
+"Mencari sesuatu yang spesifik, Tuan?" bisik penjual itu, suaranya seperti kerikil yang digiling.
+"Saya... saya membutuhkan sesuatu dengan potensi regangan yang... signifikan," jawab Agapitus, mencoba terdengar santai padahal jantungnya berdebar seperti piston mesin uap mini. "Sesuatu yang bisa... menjembatani kesenjangan."
+Penjual itu menyeringai, memperlihatkan gigi yang terlalu banyak dan beberapa tampak terbuat dari bahan yang berbeda-beda. "Ah, Anda mencari 'Amplitudo Tak Terbatas'. Barang langka. Dibuat dari polimer kuantum yang dipanen dari singularitas mikro. Secara teori, bisa meregang melintasi galaksi. Secara praktik, cenderung menyebabkan paradoks temporal kecil jika digunakan untuk mengikat roti lapis."
+
+Harganya selangit, dibayar dengan kombinasi mata uang lokal, beberapa kenop pintu perak murni (Agapitus bergidik saat menyerahkannya), dan janji untuk tidak pernah menyebutkan nama penjual kepada siapa pun, terutama kepada entitas yang dikenal hanya sebagai 'Inspektorat Elastisitas'. Agapitus pulang dengan sebuah kotak timah kecil yang terasa dingin di tangannya, berisi tiga buah Karet Gelang Amplitudo Tak Terbatas berwarna abu-abu kusam. Mereka tampak biasa saja, tetapi Agapitus bisa merasakan potensi aneh yang berdenyut di dalamnya.
+
+## Proyek Katapel Agung dan Teori Kenop Pintu Universal
+
+Dengan Karet Gelang Amplitudo Tak Terbatas di tangannya, Agapitus Poncokusumo merasa siap untuk tahap berikutnya dari rencananya yang semakin absurd: membangun Katapel Agung. Tujuannya bukan untuk menghancurkan papan reklame Elastikorp, melainkan untuk *berkomunikasi* dengannya, atau lebih tepatnya, untuk mengirimkan 'pesan' spesifik pada momen yang tepat.
+
+Teori Kenop Pintu Universalnya telah berkembang menjadi sesuatu yang lebih konkret, meskipun masih sangat gila. Ia percaya bahwa papan reklame itu adalah semacam antena kosmik yang menyiarkan 'Kebenaran Elastis Dasar'. Jika ia bisa meluncurkan Karet Gelang Irisdesen (yang ia yakini sebagai 'kunci' atau 'resonator') tepat ke tengah logo Elastikorp pada saat papan reklame menampilkan pesan paling fundamental (yang ia duga akan muncul saat merpati-merpati mencapai tingkat pencerahan kolektif tertinggi), maka energi dari tumbukan itu akan menciptakan gelombang harmonik yang akan secara instan memoles *semua* kenop pintu di Glimmering Spires (dan mungkin di sekitarnya) hingga mencapai kilau sempurna yang abadi. Logikanya cacat di banyak tingkatan, tetapi dedikasinya tak tergoyahkan.
+
+Membangun katapel raksasa di apartemen lantai 17 yang tidak terlalu besar menghadirkan tantangan teknik yang unik. Ia menggunakan pipa ledeng bekas, rangka tempat tidur tua, beberapa perabot taman yang ia 'pinjam' dari lobi secara permanen, dan tentu saja, Karet Gelang Amplitudo Tak Terbatas sebagai tenaga penggeraknya. Proses konstruksi dipenuhi dengan insiden-insiden kecil: pipa yang salah potong menyebabkan semburan air beraroma kayu manis samar, Karet Gelang Amplitudo Tak Terbatas secara tidak sengaja meregang melintasi ruangan dan menempelkan koleksi sendok teh antiknya ke langit-langit, dan ia hampir meluncurkan dirinya sendiri ke luar jendela saat menguji mekanisme pelatuk yang terbuat dari tuas toilet bekas.
+
+Untuk menyamarkan aktivitasnya dari Signora Esmeralda (yang tariannya semakin hari semakin menunjukkan tema 'tetangga sebelah sedang melakukan sesuatu yang sangat aneh dengan pipa') dan Barnabas Gloom (yang masih ia curigai sebagai agen spionase bubur gandum), Agapitus bekerja hanya pada malam hari, dengan tirai tertutup rapat dan musik gamelan Bali yang diputar dengan volume cukup keras untuk menutupi suara dentuman dan gerinda.
+
+Humornya terletak pada detailnya. Agapitus membuat perhitungan balistik yang rumit di belakang tagihan listrik lama, memperhitungkan kecepatan angin (yang selalu beraroma kayu manis), kelembaban udara, dan 'faktor kebosanan merpati'. Ia merancang kantong peluncur khusus untuk Karet Gelang Irisdesen dari sarung tangan oven tua yang dihiasi dengan payet. Seluruh proyek itu adalah perpaduan antara ambisi gila, ketidakbecusan teknik, dan keyakinan mutlak pada hubungan antara karet gelang, kenop pintu, dan suasana hati burung dara.
+
+## Hari Peluncuran dan Pesan Merpati yang Tak Terduga
+
+Hari H tiba. Langit Glimmering Spires tampak lebih kelabu dari biasanya, aroma kayu manis terasa lebih pekat, seolah-olah alam semesta menahan napas. Agapitus Poncokusumo berdiri di depan jendela apartemennya yang terbuka, Katapel Agungnya yang reyot namun mengesankan mengarah tepat ke jantung papan reklame Elastikorp Universal di seberang jalan. Karet Gelang Irisdesen berkilauan di dalam kantong peluncur sarung tangan oven, bergetar samar seolah tak sabar.
+
+Di balkon sebelah, Signora Esmeralda sedang melakukan salah satu tarian paling panik yang pernah Agapitus saksikan. Ia berputar-putar liar, menepuk-nepuk kepalanya, dan melakukan gerakan menuang imajiner berulang kali. Agapitus, dalam konsentrasinya, hanya sekilas mengartikannya sebagai pertanda 'energi kosmik yang meluap'. Ia tidak tahu bahwa tarian itu sebenarnya adalah prediksi yang sangat spesifik tentang hujan teh hangat suam-suam kuku yang akan segera turun secara lokal di atas blok apartemen mereka (akibat kebocoran di tangki air panas gedung sebelah yang secara misterius terisi teh Earl Grey).
+
+Agapitus memantau kawanan merpati di atap seberang melalui teropong operanya. Mereka tampak gelisah, berputar-putar, sesekali mengangguk serempak. Ini dia! Momen pencerahan kolektif! Ia yakin pesan fundamental akan segera muncul di papan reklame. Tangannya gemetar saat ia mencengkeram tuas peluncur toilet.
+
+Matanya terpaku pada papan reklame biru elektrik. Lampu-lampu berkedip, piksel-piksel berubah... dan slogan baru muncul. Bukan "Kebenaran Elastis Ada Di Dalam Dirimu!" atau "Regangkan Jiwamu Hingga Tak Terbatas!" seperti yang ia harapkan. Sebaliknya, dengan huruf putih sederhana yang tampak hampir meminta maaf, papan reklame itu menampilkan:
+
+"Maaf, Kami Hanya Menjual Karet Gelang Biasa."
+
+Diikuti dengan sub-teks kecil: "Diskon 10% untuk pembelian di atas 100 buah. Tidak berlaku untuk karet gelang pengikat sayur."
+
+Seluruh ketegangan di udara lenyap seketika, digantikan oleh keheningan yang canggung, hanya dipecah oleh suara *coo* lembut dari seekor merpati yang tampak sama bingungnya dengan Agapitus. Ternyata, 'kegelisahan' merpati-merpati itu bukan pencerahan, melainkan hanya karena mereka kehabisan remah roti yang biasa dilemparkan oleh seorang pensiunan di lantai bawah. Mood kolektif mereka adalah kekecewaan ringan.
+
+Agapitus berdiri membeku, tuas toilet masih dalam genggamannya. Karet Gelang Irisdesen di katapel berhenti bergetar. Teori Kenop Pintu Universalnya runtuh berkeping-keping, seperti kenop porselen yang jatuh ke lantai keramik.
+
+## Epilog Karet dan Kenop
+
+Kekecewaan Agapitus Poncokusumo sebesar papan reklame itu sendiri, tetapi tidak berlangsung lama. Ada sesuatu yang anehnya membebaskan dalam keruntuhan teori agungnya. Setelah menatap papan reklame yang kini menampilkan iklan diskon karet gelang biasa selama sepuluh menit penuh, ia mengangkat bahu.
+
+Dengan energi yang sama seperti saat membangunnya, ia mulai membongkar Katapel Agung. Pipa-pipa dikembalikan (kurang lebih) ke tempatnya, rangka tempat tidur dirakit ulang (meskipun sedikit miring), dan Karet Gelang Amplitudo Tak Terbatas... yah, itu ternyata sangat berguna. Satu ia gunakan untuk mengikat tumpukan koran lama yang tingginya sudah mencapai langit-langit. Satu lagi ia gunakan sebagai pengganti tali jemuran darurat di kamar mandi. Yang ketiga ia simpan di laci, sesekali ia keluarkan untuk disentil iseng ke arah lalat buah yang berani mendekati koleksi kenop pintunya. Kekuatan kuantumnya, tampaknya, sangat cocok untuk tugas-tugas duniawi.
+
+Karet Gelang Irisdesen yang berharga itu tidak diluncurkan. Sebagai gantinya, Agapitus menggunakannya untuk mengikat koleksi katalog lelang kenop pintu antik paling berharga miliknya. Warnanya yang berkilauan tampak serasi dengan sampul kulit imitasi buku-buku itu.
+
+Ia kembali ke rutinitas lamanya: memoles kenop pintu. Tapi ada yang berbeda. Ia tidak lagi mencari kilau universal yang mustahil. Ia menemukan kepuasan baru dalam proses itu sendiri – kilau perlahan yang muncul pada satu kenop pintu perunggu, tekstur dingin porselen di bawah kain polesnya, kepuasan sederhana dari pekerjaan yang dilakukan dengan baik, satu kenop pada satu waktu.
+
+Papan reklame Elastikorp Universal tetap ada, meskipun beberapa bulan kemudian logonya diganti dengan iklan kaus kaki bekas dengan slogan yang kurang ambisius: "Lumayan Hangat, Jarang Berlubang." Langit Glimmering Spires tetap kelabu, aroma kayu manis tetap samar-samar memenuhi udara. Signora Esmeralda terus menari, prediksinya tetap akurat secara aneh tentang hal-hal kecil (seperti hari ketika lift akan berbau seperti keju panggang).
+
+Agapitus Poncokusumo, sang pemoles kenop pintu, mungkin tidak menemukan Kebenaran Elastis Universal, tetapi ia menemukan kedamaian dalam absurditas kecil kehidupannya sendiri. Dan sesekali, saat ia melihat kilauan Karet Gelang Irisdesen di rak bukunya, ia tersenyum tipis, mengenang petualangan singkatnya di dunia ambisius karet gelang kuantum dan merpati yang menentukan.
+
+---
+**Illustration:** "An elderly man, Agapitus Poncokusumo, wearing slightly mismatched clothes and goggles, nervously aims a huge, rickety catapult made of plumbing pipes, old bed frame parts, and wires from his apartment window. The catapult pouch, made from a sequined oven mitt, holds a single, shimmering iridescent rubber band. Outside, under a perpetually overcast sky smelling faintly of cinnamon, looms a giant, slightly fuzzy blue billboard displaying the anti-climactic message: 'Sorry, We Just Sell Regular Rubber Bands.' Several pigeons on a nearby roof look bored."

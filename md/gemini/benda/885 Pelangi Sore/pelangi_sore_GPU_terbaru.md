@@ -1,0 +1,84 @@
+# Balada Piksel Pembias Cahaya
+
+## Kedatangan Sang Raja Kromatik
+
+Eustakhius Gumble bukanlah tipe orang yang Anda perhatikan di keramaian, kecuali jika keramaian itu terdiri dari para kolektor langka sumbat botol limun rasa leci atau penggemar berat kompetisi makan pangsit tercepat tingkat kecamatan. Penampilannya biasa saja, cenderung ke arah "sedikit kusut", dengan rambut yang seolah menyerah pada gravitasi beberapa dekade lalu dan kacamata yang lebih sering bertengger di ujung hidung daripada di tempat seharusnya. Namun, di balik fasad ketidakpedulian itu, berdenyut jantung seorang *connoisseur* sejati, seorang maestro piksel, seorang ksatria *refresh rate* tinggi. Hari itu, jantungnya berdenyut lebih kencang dari biasanya, karena di tangannya tergenggam kotak keramat: Chronomaster 9000X Turbo Rainbow Edition, GPU terbaru, terkuat, dan, menurut brosurnya, "mampu merender kenyataan alternatif dengan akurasi fotorealistik yang mengkhawatirkan."
+
+Kota Megalitikum Pinggiran, tempat Eustakhius bermukim, adalah sebuah anomali geografis dan temporal. Namanya menjanjikan reruntuhan kuno dan misteri purbakala, namun kenyataannya adalah hamparan perumahan suburban yang monoton, diselingi pusat perbelanjaan berbentuk kubus dan taman kota yang desainnya seolah terinspirasi dari diagram alir birokrasi. Satu-satunya hal megalitikum di sana adalah kebosanan yang dirasakan warganya. Eustakhius, dalam kepompong kamarnya yang dipenuhi kabel dan bungkus makanan ringan, adalah salah satu dari sedikit penduduk yang berhasil menemukan pelarian – pelarian digital berkecepatan tinggi.
+
+Prosesi pemasangan Chronomaster 9000X berlangsung dengan khidmat yang biasanya hanya diperuntukkan bagi penobatan raja atau peluncuran varian baru keripik kentang edisi terbatas. Eustakhius, dengan dahi berkerut penuh konsentrasi, membongkar komputer kesayangannya yang diberi nama "Agamemnon". Sekrup-sekrup kecil berjatuhan, kabel-kabel menjuntai seperti spaghetti logam, dan debu beterbangan dalam cahaya redup monitor. Kotak GPU itu sendiri berkilauan dengan hologram dan janji *frame rate* tiga digit. Di dalamnya, terbaring sang Chronomaster, sepotong silikon dan logam yang lebih mirip artefak alien daripada komponen komputer. Bersamanya, ada sebuah manual setebal batu bata, dicetak dalam huruf mikroskopis dalam dua belas bahasa, termasuk Bahasa Isyarat Paus Biru (yang, terus terang, tidak terlalu membantu Eustakhius). Menganggapnya sebagai pemberat kertas yang terlalu ambisius, Eustakhius melempar manual itu ke sudut ruangan, di mana ia mendarat dengan bunyi gedebuk yang memuaskan di atas tumpukan majalah game usang. "Siapa yang butuh manual?" gumamnya. "Ini *plug and play*, kan?" Ia menyambungkan kabel daya baru yang berkilauan, sedikit longgar di soketnya, tapi Eustakhius terlalu bersemangat untuk peduli. Agamemnon pun bangkit dari kematian sementaranya, menyala dengan raungan kipas yang baru dan lebih bertenaga.
+
+## Spektrum yang Mencurigakan
+
+Sore itu, saat Eustakhius sedang tenggelam dalam simulasi ultra-realistis "Simulator Tukang Kebun Profesional 7: Pertempuran Melawan Gulma Mutan", sesuatu yang aneh terjadi di luar jendela. Nyonya Agripina Pomelo, tetangga sebelah Eustakhius yang menganggap merawat petunia sebagai bentuk seni pertunjukan, sedang menyeruput teh chamomile di beranda belakangnya. Nyonya Pomelo adalah wanita dengan prinsip estetika yang kaku dan kecintaan pada keteraturan alam. Hari-harinya dihabiskan untuk memastikan bahwa setiap helai rumput di halamannya berdiri tegak lurus dan bahwa warna bunganya selaras dengan siklus bulan (sesuatu yang ia klaim dapat ia rasakan "di tulang sumsumnya").
+
+Tiba-tiba, pandangannya terganggu. Di langit sore yang mulai jingga, tepat di atas atap rumah Eustakhius Gumble yang sedikit miring itu, sebuah pelangi muncul. Bukan pelangi biasa yang melengkung anggun seperti senyum malaikat setelah hujan. Pelangi ini… agak geometris. Bentuknya lebih mirip trapesium yang sedikit penyok, dan warnanya terlalu jenuh, hampir neon. Hijau-nya lebih mirip hijau stabilo daripada hijau daun, dan ungu-nya memiliki kedalaman yang biasanya hanya ditemukan di minuman bersoda rasa anggur yang dilarang edar.
+
+Awalnya, Nyonya Pomelo terpesona. "Oh, indahnya," bisiknya, merasakan getaran puitis di tulang sumsumnya. Namun, keindahan itu segera terusik oleh kejanggalan. Tidak ada hujan. Matahari masih bersinar cukup terik. Dan pelangi itu tidak bergerak, terpaku di atas rumah si pemuda aneh penyuka permainan elektronik itu. Kecurigaan mulai merayap di benak Nyonya Pomelo seperti ulat bulu di daun petunia kesayangannya.
+
+Malam itu, saat Eustakhius mencoba memecahkan rekor dunia dalam "Simulator Menyetrika Ekstrem: Edisi Pakaian Pesta", pelangi trapesium itu muncul lagi, kali ini berpendar redup di bawah cahaya bulan. Keesokan paginya, saat Nyonya Pomelo sedang melakukan yoga matahari (yang ironisnya menghadap rumah Eustakhius), sebuah pelangi berbentuk spiral melingkar-lingkar di atas cerobong asap rumah itu, memancarkan warna-warna yang belum pernah tercatat dalam spektrum optik standar.
+
+"Ini pasti ulahnya!" seru Nyonya Pomelo pada kucing siamnya, Pythagoras, yang hanya menguap sebagai tanggapan. "Pemuda Gumble itu! Dengan mesin perusak kenyataannya! Dia mengacaukan tatanan surgawi demi permainan bodohnya!"
+
+## Departemen Fenomena yang Sedikit Ganjil
+
+Berita tentang pelangi-pelangi aneh di atas kediaman Gumble menyebar lebih cepat dari diskon besar-besaran di toko perkakas lokal. Warga Kota Megalitikum Pinggiran, yang biasanya acuh tak acuh terhadap apa pun yang tidak melibatkan jadwal pengangkutan sampah atau kenaikan harga bahan bakar, mulai berbisik-bisik. Ada yang takut itu pertanda kiamat (versi hemat energi, mungkin?), ada yang mengira itu instalasi seni modern yang sangat buruk, dan beberapa anak mencoba melemparinya dengan batu, tanpa hasil.
+
+Keluhan resmi akhirnya sampai ke meja Departemen Fenomena Atmosfer Tak Lazim (DFATL), sebuah badan birokrasi yang keberadaannya sering dilupakan, bahkan oleh pegawainya sendiri. DFATL didirikan bertahun-tahun lalu setelah insiden "Hujan Bakso Misterius" yang ternyata disebabkan oleh kecelakaan di pabrik pengolahan daging lokal, tetapi dana anggarannya terus mengalir berkat kelihaian kepala departemen sebelumnya dalam menyusun laporan tahunan yang penuh jargon ilmiah tak berarti.
+
+Petugas lapangan yang ditugaskan untuk kasus Pelangi Gumble adalah Bapak Pangaribuan Gultom. Bapak Gultom adalah perwujudan birokrasi itu sendiri: kemeja lengan pendek yang sedikit kekecilan, dasi dengan motif geometris yang membingungkan, dan tatapan mata yang menyiratkan bahwa ia lebih memilih mengisi formulir rangkap tujuh daripada berinteraksi dengan sesama manusia. Ia tiba di lokasi dengan membawa koper berisi peralatan yang tampak mencurigakan: meteran jahit, beberapa toples kosong, sebuah buku panduan "Mengidentifikasi Awan untuk Pemula", dan formulir, banyak sekali formulir.
+
+"Selamat siang," kata Bapak Gultom dengan nada datar kepada Eustakhius yang membukakan pintu dengan enggan, remah keripik menempel di kausnya. "Saya dari DFATL. Kami menerima laporan mengenai emisi spektral non-standar yang berasal dari properti ini."
+
+"Emisi apa?" tanya Eustakhius, mencoba menyembunyikan Chronomaster 9000X di balik punggungnya (yang tentu saja tidak mungkin).
+
+"Pelangi, Nak," sela Nyonya Pomelo, muncul tiba-tiba dari balik pagar tanamannya seperti hantu opera yang dramatis. "Pelangi artifisial yang merusak ketenangan sore dan mengganggu siklus mekarnya bunga mawar saya!"
+
+Investigasi Bapak Gultom berlangsung dengan kecepatan glasial dan tingkat absurditas yang mengkhawatirkan. Ia mengukur sudut datang cahaya matahari dengan meteran jahit, mencoba menangkap "sampel udara pelangi" dengan toples kosong (yang tentu saja tetap kosong), dan mengajukan pertanyaan-pertanyaan seperti, "Apakah Anda atau anggota keluarga Anda baru-baru ini mengonsumsi makanan berwarna cerah dalam jumlah berlebihan?" atau "Pada skala satu sampai sepuluh, seberapa 'pelangi' perasaan Anda hari ini?"
+
+Eustakhius, di bawah tatapan tajam Gultom dan Nyonya Pomelo, dengan gugup mengakui keberadaan Chronomaster 9000X. "Tapi itu hanya kartu grafis!" protesnya. "Untuk main game! Tidak mungkin bisa membuat pelangi sungguhan!"
+
+"Ah," kata Gultom, matanya sedikit berbinar (atau mungkin hanya pantulan cahaya dari kacamatanya). "Sebuah 'kartu grafis', katamu? Menarik. Item B-7 pada Formulir Investigasi Fenomena Kromatik Anomali. Tolong jelaskan kapasitas pemrosesan teraflop-nya dan apakah ia memiliki fitur 'Turbo Rainbow'."
+
+Sementara Gultom sibuk mencatat spesifikasi teknis Chronomaster 9000X dengan tulisan tangan yang rapi namun tak terbaca, fokus investigasi jelas tertuju pada Eustakhius dan perangkat barunya. Nyonya Pomelo bahkan membentuk "Komite Warga Peduli Keaslian Spektrum Cahaya" (KWPKSC), yang rapat pertamanya diisi dengan perdebatan sengit tentang apakah warna nila benar-benar ada atau hanya konspirasi perusahaan cat. Semua orang yakin bahwa GPU Eustakhius adalah biang keladinya. Perhatian terpusat pada Agamemnon dan pemiliknya yang berkeringat dingin.
+
+## Pembiasan yang Membingungkan
+
+Hari-hari berlalu. Pelangi-pelangi terus bermunculan dengan bentuk yang semakin aneh: pelangi berbentuk donat, pelangi kotak-kotak seperti papan catur, bahkan suatu sore muncul pelangi monokromatik berwarna sepia yang membuat seluruh lingkungan tampak seperti foto lama. Eustakhius, di bawah tekanan, mencoba berbagai hal: memainkan game yang berbeda ("Mungkin 'Simulator Mengupas Kentang' lebih ramah lingkungan?"), menurunkan pengaturan grafis, bahkan mencoba mematikan komputer sepenuhnya selama beberapa jam. Namun, pelangi tetap muncul, kadang bahkan lebih intens saat komputer mati.
+
+Bapak Gultom semakin frustrasi. Data yang dikumpulkannya tidak sesuai dengan model prediksi pelangi standar maupun non-standar miliknya. Formulir-formulirnya mulai terasa mengejeknya. Nyonya Pomelo semakin vokal, menuntut penyitaan "mesin penghasil fatamorgana norak" itu.
+
+Puncaknya terjadi pada suatu sore yang sangat lembap. Eustakhius sedang tidak bermain game; ia sedang mencoba merakit kembali sebuah radio transistor tua peninggalan kakeknya. Agamemnon dalam keadaan *idle*, kipasnya berputar pelan. Tiba-tiba, langit di atas rumahnya meledak dalam kaleidoskop warna yang begitu dahsyat, begitu rumit, sehingga membuat pelangi-pelangi sebelumnya tampak seperti coretan krayon anak TK. Pelangi itu berdenyut, berubah bentuk dari segi delapan menjadi bintang laut, lalu menjadi potret Bapak Gultom yang sangat mirip (lengkap dengan dasi membingungkannya), sebelum akhirnya stabil menjadi bentuk tanda tanya raksasa berwarna magenta.
+
+"Cukup!" raung Bapak Gultom, yang kebetulan sedang melakukan "observasi lapangan" (baca: duduk di mobilnya sambil makan bekal roti lapis). Ia menyerbu masuk ke rumah Eustakhius, diikuti oleh Nyonya Pomelo dan beberapa anggota KWPKSC yang membawa spanduk bertuliskan "KEMBALIKAN WARNA ALAMI KAMI!".
+
+Dengan otoritas yang dipaksakan, Gultom menyatakan Chronomaster 9000X sebagai "Ancaman Spektral Tingkat Tiga" dan menyitanya atas nama DFATL. Eustakhius hanya bisa pasrah saat GPU kesayangannya dibungkus dalam kantong barang bukti anti-statis dan dibawa pergi. Nyonya Pomelo tersenyum penuh kemenangan. Akhirnya, ketertiban kosmik akan pulih.
+
+Namun, keesokan paginya, saat matahari terbit dengan warna oranye yang normal dan membosankan, sebuah pelangi baru muncul. Kali ini, bentuknya seperti kunci pas raksasa, melayang tepat di antara rumah Eustakhius dan rumah Nyonya Pomelo. Pelangi itu ada di sana, meskipun Chronomaster 9000X sudah berada di laboratorium DFATL (kemungkinan besar sedang digunakan untuk memainkan Solitaire dengan resolusi 8K oleh Gultom).
+
+Semua orang tercengang. Jika bukan GPU itu penyebabnya, lalu apa?
+
+Di tengah kebingungan itu, Eustakhius, yang sedang membereskan kamarnya yang kini terasa hampa tanpa Agamemnon yang bertenaga penuh, tanpa sengaja menyenggol tumpukan majalah game usang. Manual Chronomaster 9000X yang tebal itu jatuh terbuka di lantai. Iseng, Eustakhius memungutnya. Matanya terpaku pada sebuah paragraf kecil di halaman 742, di bawah sub-judul "Peringatan Interferensi Elektromagnetik Tingkat Lanjut (Baca Jika Anda Punya Waktu Luang Berlebih)":
+
+*"Dalam kondisi kelembaban atmosferik di atas 85% dan berdekatan (kurang dari 15 meter) dengan antena penerima gelombang pendek model Yagi-Uda pra-1975 yang tidak di-grounding dengan benar, mode 'idle' Chronomaster 9000X (khususnya saat menarik daya antara 45-55 Watt untuk pemeliharaan cache L3) secara teoritis dapat menghasilkan resonansi harmonik tak terduga dengan uap air terionisasi yang dilepaskan dari proses fermentasi kedelai skala industri. Efek samping visual yang mungkin terjadi termasuk, namun tidak terbatas pada, pembiasan cahaya anomali menyerupai pelangi dengan bentuk non-standar. Pabrikan tidak bertanggung jawab atas gangguan estetika lingkungan atau perdebatan filosofis mengenai sifat realitas yang mungkin timbul."*
+
+Eustakhius menatap keluar jendela. Antena TV tua Nyonya Pomelo, model Yagi-Uda yang jelas berasal dari zaman batu pertelevisian, berdiri angkuh di atap rumahnya, kurang dari sepuluh meter jauhnya. Dan beberapa blok dari sana, cerobong asap Pabrik Tahu "Sumber Rejeki" mengepulkan uap putih ke udara pagi yang lembap. Kabel daya Chronomaster yang sedikit longgar itu? Mungkin menyebabkan tarikan daya yang tidak stabil dalam rentang 45-55 Watt saat *idle*.
+
+Itu bukan GPU-nya secara langsung. Itu adalah kombinasi gila dari teknologi tinggi yang sedang *tidak melakukan apa-apa*, teknologi usang yang terabaikan, kondisi cuaca spesifik, dan… tahu.
+
+## Resolusi Berwarna dan Sedikit Berbau Kedelai
+
+Penjelasan Eustakhius, yang didukung oleh fotokopi halaman 742 manual (yang ia temukan setelah menggali lebih dalam di tumpukan sampah), disambut dengan campuran antara ketidakpercayaan dan kelegaan yang aneh. Bapak Gultom tampak paling bingung. "Tapi… tapi ini tidak ada di formulir mana pun!" keluhnya. "Tidak ada kolom untuk 'Interferensi Antena Tua dan Uap Tahu'!"
+
+Nyonya Pomelo, setelah beberapa saat terdiam (mungkin mencoba merasakan kebenaran di tulang sumsumnya), akhirnya mengangguk pelan. "Jadi… bukan karena permainan video berisik itu?"
+
+"Sepertinya tidak secara langsung, Nyonya Pomelo," kata Eustakhius. "Lebih karena… kombinasi faktor yang sangat, sangat spesifik."
+
+Chronomaster 9000X akhirnya dikembalikan kepada Eustakhius (setelah Bapak Gultom memastikan tidak ada lagi jejak Solitaire di dalamnya). Dengan sedikit penyesuaian pada kabel daya dan pemindahan Agamemnon ke sudut kamar yang lebih jauh dari antena Nyonya Pomelo, pelangi-pelangi aneh itu berhenti muncul secara acak.
+
+Namun, Kota Megalitikum Pinggiran tidak pernah benar-benar kembali normal. Berita tentang "Pelangi Tahu" menyebar, dan kota yang tadinya membosankan itu tiba-tiba menjadi tujuan wisata eksentrik. DFATL, di bawah arahan Bapak Gultom yang kini tercerahkan (dan dengan formulir baru yang dirancang khusus), mendirikan "Pusat Pengamatan Fenomena Pembiasan Kedelai", lengkap dengan jadwal kemunculan pelangi buatan (dicapai dengan menyalakan Agamemnon dalam mode *idle* pada waktu-waktu tertentu dan meminta Pabrik Tahu untuk melepaskan uap ekstra).
+
+Eustakhius Gumble kembali ke dunianya, sesekali melirik ke luar jendela saat pelangi terjadwal muncul, sebuah pengingat aneh akan kekuatan tak terduga dari teknologi tinggi yang bertemu dengan kebetulan yang absurd. Nyonya Pomelo, meskipun masih merindukan keteraturan alam yang murni, diam-diam merasa sedikit bangga bahwa petunia-nya kini tumbuh di bawah cahaya pelangi paling unik di dunia. Kota Megalitikum Pinggiran akhirnya memiliki sesuatu yang benar-benar megalitikum: sebuah misteri modern yang aneh, berwarna-warni, dan sedikit berbau kedelai. Dan manual tebal itu? Eustakhius menyimpannya baik-baik, kalau-kalau ada peringatan lain tentang interaksi tak terduga antara kartu grafis dan, katakanlah, keju cottage atau mesin pembuat wafel.
+
+---
+**Illustration:** "An overly bureaucratic man in a slightly small short-sleeved shirt and a confusing patterned tie (Mr. Gultom) attempting to measure a bizarrely shaped, neon-colored trapezoidal rainbow hanging over a suburban house using a tailor's tape measure, looking utterly perplexed. Next to him, an elegant elderly woman (Mrs. Pomelo) dramatically gestures towards the rainbow with horror, while a scruffy young man (Eustakhius) nervously tries to hide a massive, glowing GPU box behind his back. In the background, a quaint tofu factory chimney puffs steam. Absurdist, humorous, detailed digital art style."

@@ -1,0 +1,78 @@
+# Dekrit Oksigen Berbayar Yang Meresahkan
+
+Dunia, seperti yang sering terjadi, memutuskan untuk menjadi sedikit lebih aneh pada suatu Selasa pagi yang cerah dan berawan sebagian. Pengumuman itu datang bukan melalui ledakan klakson atau sirene meraung-raung, melainkan melalui selembar kertas berwarna krem pucat yang ditempel dengan selotip bening di papan pengumuman kelurahan, terjepit di antara iklan kursus merajut makrame untuk hamster dan pemberitahuan tentang kompetisi menatap tembok tingkat RT. Isinya, jika disederhanakan dari jargon birokrasi yang membengkak, cukup singkat: Mulai bulan depan, setiap hirupan udara di wilayah administratif kota akan dikenakan Pajak Udara Hirupan, atau PUH.
+
+Reaksi pertama sebagian besar warga adalah mengabaikannya sebagai lelucon yang sangat tidak lucu, mungkin ulah remaja iseng dengan akses ke mesin fotokopi kantor ayahnya. Namun, ketika surat edaran resmi—dicetak di atas kertas yang lebih tebal dengan logo pemerintah berkilauan hologram—mulai masuk ke kotak surat, disertai formulir PUH-01 Alpha yang meminta data seperti "Volume Paru-paru Estimasi (dalam mililiter kubik)" dan "Frekuensi Menghela Napas Rata-rata Saat Menonton Berita Malam", kepanikan mulai merayap seperti lumut di dinding kamar mandi yang lembap.
+
+Di garis depan implementasi kebijakan revolusioner ini berdiri Bambang Sentosa, Kepala Seksi Penyesuaian Tarif Pajak Udara Hirupan, sebuah posisi yang baru diciptakan minggu lalu dan belum memiliki papan nama di pintunya. Pak Bambang adalah tipe pria yang kemejanya selalu tampak lebih kaku dari karton dan dasinya diikat dengan presisi geometris yang membuat ahli bedah saraf minder. Ia mendekati tugas barunya dengan semangat seorang misionaris yang baru saja menemukan suku terpencil yang belum pernah mendengar tentang formulir pajak tiga rangkap. Baginya, PUH bukanlah beban, melainkan sebuah inovasi elegan dalam diversifikasi pendapatan negara, sebuah simfoni birokrasi yang merdu. Ia sering terlihat membawa sebuah map berwarna jingga terang yang mencolok, berisi apa yang ia sebut sebagai 'Panduan Interpretasi Lanjutan dan Studi Kasus Udara Terkompresi'. Tak seorang pun pernah melihat isinya, tapi keberadaannya saja sudah cukup mengintimidasi.
+
+## Keluhan di Toko Kelontong dan Kepanikan Oksigen
+
+Di sudut kota yang lain, di Toko Kelontong 'Barokah Jaya Abadi Selamanya Plus Ultra' (nama yang dipilih setelah sesi brainstorming panjang melibatkan tiga generasi keluarga dan satu peramal kartu tarot lokal), Ibu Retno Wigati sedang menatap surat edaran PUH dengan ekspresi wajah yang biasanya ia simpan untuk pelanggan yang mencoba membayar dengan uang monopoli.
+
+"Pajak napas?" gumamnya pada Pak Bejo, pelanggan tetapnya yang sedang memilih antara biskuit rasa durian atau rasa rendang. "Apa selanjutnya? Pajak kedipan mata? Pajak kentut? Kalau yang terakhir itu, suamiku bisa bikin negara ini kaya raya sendirian."
+
+Pak Bejo, seorang pria paruh baya yang menghabiskan sebagian besar waktunya merenungkan konspirasi tentang pola awan, mengangguk setuju. "Ini pasti ulah mereka, Bu Retno. Kaum elite global reptilian yang tinggal di perut bumi. Mereka butuh uang untuk membiayai proyek terowongan rahasia mereka ke bulan."
+
+"Reptil atau bukan, Bejo," sahut Ibu Retno sambil menepuk tumpukan formulir PUH-01 Alpha di mejanya, "Yang jelas dompetku yang bakal kempes kayak balon kemarin sore. Bagaimana cara mereka menghitungnya? Apa mereka akan memasang meteran di hidung kita?"
+
+Pertanyaan Ibu Retno ternyata tidak terlalu jauh dari kenyataan. Rumor mulai beredar tentang 'Pengukur Hirupan Pribadi' (PHP) yang akan dibagikan—atau lebih tepatnya, dijual dengan harga yang 'disubsidi sebagian kecil'—kepada setiap warga. Desas-desus lain menyebutkan adanya drone pengintai mini yang dilengkapi sensor CO2 canggih yang akan melayang-layang di luar jendela, mencatat setiap hembusan napas. Pasar gelap tabung oksigen bekas rumah sakit tiba-tiba booming, dan kursus yoga dengan spesialisasi 'Teknik Pernapasan Minimalis untuk Penghematan Pajak' mendadak penuh dipesan. Orang-orang mulai berjalan dengan langkah lebih cepat, berharap mengurangi jumlah hirupan per kilometer. Ada pula yang mencoba teknik menahan napas secara berkala, menyebabkan peningkatan insiden pingsan di halte bus dan antrean bank.
+
+Pak Bambang Sentosa, dalam sebuah konferensi pers yang disiarkan di saluran TV lokal (diapit oleh iklan salep panu dan acara memasak hidangan berbahan dasar jengkol), mencoba menenangkan massa. "Prosedur penghitungan akan didasarkan pada algoritma canggih yang mempertimbangkan berbagai faktor," jelasnya dengan nada datar yang menenangkan sekaligus meresahkan. "Termasuk Indeks Massa Tubuh, tingkat aktivitas harian rata-rata, ketinggian tempat tinggal di atas permukaan laut, dan preferensi pribadi terhadap musik dangdut koplo versus keroncong—yang terakhir ini masih dalam tahap uji coba korelasi statistik, tentu saja."
+
+Penjelasan ini, alih-alih menenangkan, justru membuat semua orang semakin bingung dan sedikit takut pada selera musik mereka sendiri.
+
+## Mesin Aneh dan Formulir Gamma Prime
+
+Kantor pajak, yang sebelumnya merupakan tempat yang relatif sepi kecuali menjelang tenggat waktu pelaporan tahunan, kini menyerupai pasar malam yang kacau balau. Antrean mengular keluar pintu, diisi oleh warga yang membawa bukti-bukti aneh untuk mengklaim pengurangan pajak udara—surat keterangan dokter tentang kapasitas paru-paru di bawah rata-rata, foto rontgen dada (beberapa tampak seperti hasil rontgen ayam), bahkan ada yang membawa sertifikat lomba meniup balon terlama.
+
+Di tengah kekacauan ini, Pak Bambang Sentosa tetap menjadi mercusuar ketenangan birokratis. Ia dengan sabar menjelaskan seluk-beluk formulir PUH-7B/X Gamma Prime, sebuah dokumen setebal buku telepon ukuran kecil yang membutuhkan dua belas lembar materai, sidik jari kelingking kiri yang dicelupkan ke dalam tinta nila khusus (dijual terpisah), dan pernyataan sumpah bahwa pemohon tidak pernah secara sengaja menghirup udara lebih banyak dari yang diperlukan untuk fungsi biologis dasar. Map jingga kesayangannya selalu berada dalam jangkauan, sesekali ia membukanya sedikit, melirik isinya dengan tatapan penuh arti, sebelum menutupnya kembali dengan bunyi 'klik' yang tegas.
+
+Di saat yang sama, muncul secercah harapan—atau mungkin hanya bentuk keanehan lain—dalam wujud Profesor Al Gorithm. Profesor Gorithm adalah seorang pria kurus dengan rambut menyerupai sarang burung yang baru saja diterpa badai dan kacamata setebal dasar botol soda. Ia dikenal di kalangan akademisi (dan beberapa teknisi reparasi elektronik lokal) karena penemuan-penemuannya yang brilian sekaligus tidak praktis, seperti pemanggang roti yang bisa memprediksi cuaca dan sisir yang bisa menerjemahkan pikiran kucing (hasilnya sejauh ini hanya berupa dengkuran ambigu).
+
+Profesor Al Gorithm tiba di kantor pajak dengan membawa sebuah alat yang tampak seperti persilangan antara helm penyelam kuno dan sangkar burung berlapis krom. "Ini!" serunya dengan suara melengking, membuat beberapa orang di antrean terlonjak kaget. "Solusi untuk masalah PUH anda! Perkenalkan... Alat Pengukur Respirasi Akurat Terkalibrasi Otomatis, atau disingkat A-PARATO!"
+
+Alat itu berdengung pelan dan mengeluarkan serangkaian lampu kelap-kelip berwarna pastel. "A-PARATO ini," lanjut Profesor, "Tidak hanya mengukur volume dan frekuensi hirupan dengan presisi nanometer, tapi juga dilengkapi fitur 'Optimalisasi Hirupan Ekonomis'. Dengan algoritma canggih, ia akan memberikan sinyal getar lembut di pelipis kanan Anda saat pola pernapasan Anda terdeteksi boros!"
+
+Beberapa warga tampak tertarik, sementara yang lain menatap alat itu dengan curiga, seolah-olah ia bisa membaca pikiran mereka tentang pajak. Pak Bambang, awalnya skeptis, menjadi sedikit tertarik ketika Profesor Al Gorithm menyebutkan bahwa A-PARATO dapat langsung terhubung ke sistem database pajak melalui koneksi nirkabel kuantum (yang kebetulan menggunakan protokol yang sama dengan sistem internal kantor pajak yang baru di-upgrade). "Hmm, efisiensi data..." gumam Pak Bambang, matanya sedikit berbinar.
+
+Namun, Profesor Gorithm juga menambahkan, hampir seperti bisikan, "Oh, dan ada fungsi sampingan kecil yang belum saya patenkan sepenuhnya. Ia juga bisa menangkap... yah, semacam 'resonansi emosional' dalam hembusan napas. Sangat berguna untuk riset psikologi pasar, mungkin?" Pak Bambang tampak tidak terlalu memperhatikan bagian ini, lebih fokus pada potensi efisiensi entri data.
+
+## Strategi Pernapasan dan Misteri Map Jingga
+
+Sementara Profesor Al Gorithm mendemonstrasikan A-PARATO-nya (yang sesekali mengeluarkan suara seperti bebek terjepit), warga terus mencari cara untuk mengakali sistem. Ada yang mengklaim tinggal di ruang vakum sebagian yang mereka bangun di garasi. Ada yang bersikeras bahwa mereka melakukan fotosintesis seperti tumbuhan. Ibu Retno Wigati bahkan mencoba berargumen bahwa sebagai pemilik toko kelontong, ia lebih banyak 'mengeluarkan' udara (saat mengomel pada pemasok) daripada 'menghirup', sehingga seharusnya ia mendapat kredit pajak.
+
+Pak Bambang, dengan map jingganya yang setia, menepis semua argumen itu dengan kutipan pasal dan ayat dari 'Panduan Interpretasi Lanjutan'. Map jingga itu sendiri menjadi objek spekulasi. Apa isinya? Peraturan yang lebih mengerikan? Daftar hitam pembangkang pajak udara? Resep rahasia bumbu ayam goreng favorit Pak Bambang? Misteri ini menambah lapisan absurditas pada situasi yang sudah sangat absurd.
+
+Di tengah upaya kerasnya menegakkan peraturan, Pak Bambang sesekali terlihat termenung, menatap keluar jendela kantornya yang menghadap tempat parkir. Apakah ia mulai meragukan kebijaksanaan PUH? Ataukah ia hanya memikirkan strategi terbaik untuk menerapkan Pajak Debu Rumah Tangga yang kabarnya sedang digodok di komite lain? Sulit dikatakan. Ekspresinya tetap sekaku kerah kemejanya.
+
+Ibu Retno, setelah gagal bernegosiasi dan ditolak klaim fotosintesisnya, mulai serius mempertimbangkan untuk pindah ke desa terpencil di pegunungan yang menurut sepupunya, udaranya masih 'gratis dan berlimpah'. Namun, harapan itu pupus ketika ia mendengar kabar burung bahwa di desa itu sedang diuji coba 'Pajak Gema Suara Lembah'—semakin keras Anda berteriak, semakin tinggi pajaknya. Tampaknya, tak ada tempat untuk lari dari inovasi fiskal yang kreatif.
+
+## Rapat Evaluasi dan Pengungkapan Mengejutkan
+
+Kekacauan mencapai puncaknya. Sistem komputer pajak mulai mengeluarkan tagihan acak—seorang bayi berumur tiga bulan ditagih pajak udara setara dengan seorang peniup trombon profesional. Protes kecil meletus di depan balai kota, kebanyakan berupa aksi diam sambil menahan napas secara kolektif (yang berakhir dengan beberapa orang lagi-lagi pingsan).
+
+Akhirnya, diputuskan untuk mengadakan Rapat Evaluasi Darurat PUH. Bertempat di ruang serbaguna kelurahan yang pengap (ironisnya, membuat semua orang bernapas lebih berat), rapat itu dihadiri oleh tokoh-tokoh kunci: Pak Bambang Sentosa sebagai perwakilan pemerintah, Ibu Retno Wigati sebagai suara warga yang paling gigih (dan paling keras), serta Profesor Al Gorithm sebagai konsultan teknis independen yang A-PARATO-nya kini diadopsi secara terbatas untuk 'studi kelayakan'.
+
+Rapat berjalan alot. Ibu Retno memaparkan keluhan warga dengan gaya pidato berapi-api yang biasanya ia gunakan saat menawar harga sayur di pasar induk. Profesor Al Gorithm menyajikan grafik-grafik rumit tentang korelasi antara fase bulan dan efisiensi pernapasan rata-rata, yang tampaknya tidak relevan bagi siapa pun kecuali dirinya sendiri.
+
+Pak Bambang, seperti biasa, berusaha mempertahankan kebijakan dengan mengutip pasal-pasal dari map jingganya. Namun, di tengah argumen sengit tentang apakah menghirup aroma masakan tetangga dihitung sebagai konsumsi udara sekunder, terjadi insiden kecil. Saat Pak Bambang menggebrak meja untuk menekankan suatu poin (sebuah tindakan yang sangat tidak biasa baginya), map jingganya terlepas dari genggamannya dan jatuh terbuka, menyebarkan isinya ke lantai.
+
+Semua mata tertuju pada kertas-kertas yang berserakan. Bukan formulir. Bukan peraturan. Bukan pula resep ayam goreng.
+
+Yang terlihat adalah diagram alir, catatan observasi perilaku, dan judul-judul seperti: "Studi Komparatif Tingkat Kepatuhan Terhadap Regulasi Absurd di Lingkungan Urban Padat Penduduk", "Analisis Respon Emosional Terhadap Ketidakpastian Birokrasi", dan sebuah memo internal bertanda 'SANGAT RAHASIA' dari 'Divisi Eksperimen Sosial Lintas Dimensi - Cabang Sektor 7G'.
+
+Keheningan melanda ruangan. Ibu Retno memungut selembar kertas. "Eksperimen... sosial?" bacanya perlahan.
+
+Profesor Al Gorithm tiba-tiba berseru, "Ah! Sekarang masuk akal! Resonansi emosional dalam hembusan napas! Itu datanya! A-PARATO saya ternyata tidak hanya mengukur udara, tapi juga tingkat kekesalan, kebingungan, dan kepasrahan warga! Brilian!"
+
+Pak Bambang mematung, wajahnya pucat pasi, kemejanya mendadak tampak sedikit lepek. Ia mencoba mengumpulkan kertas-kertas itu dengan panik. "Ini... ini hanya... draf proposal hipotetis... untuk studi banding... dengan negara lain... yang sangat, sangat jauh..." gagapnya.
+
+Tapi terlambat sudah. Kebenaran, atau setidaknya versi kebenaran yang sangat aneh, telah terungkap. Pajak Udara Hirupan bukanlah tentang mengisi kas negara. Itu adalah sebuah eksperimen raksasa untuk mengukur seberapa jauh warga bisa ditekan oleh peraturan yang tidak masuk akal sebelum mereka benar-benar patah semangat atau, lebih buruk lagi, mulai berpikir kritis. Tidak jelas siapa sebenarnya di balik 'Divisi Eksperimen Sosial Lintas Dimensi'—apakah itu cabang pemerintah yang sangat rahasia, lembaga riset swasta yang eksentrik, atau mungkin benar-benar sesuatu yang melibatkan alien magang bernama Zorp (seperti yang pernah diteorikan Pak Bejo, meskipun tanpa bagian reptil).
+
+Rapat berakhir dengan kebingungan yang lebih besar dari sebelumnya. Kebijakan PUH ditangguhkan 'untuk sementara waktu', menunggu 'kajian lebih lanjut'. Pak Bambang Sentosa, secara mengejutkan, dipindahkan ke departemen baru yang lebih tidak jelas—Departemen Analisis Potensi Kepatuhan Masa Depan—dengan kenaikan pangkat. Ibu Retno Wigati mendapatkan kompensasi berupa voucher belanja di tokonya sendiri senilai jumlah pajak udara estimasi yang seharusnya ia bayar, yang menurutnya adalah puncak ironi birokrasi. Profesor Al Gorithm mendapat kontrak besar untuk mengembangkan A-PARATO versi baru yang bisa mengukur tingkat kepuasan saat mengantre.
+
+Kota kembali ke ritme normalnya, meskipun sedikit lebih waspada. Orang-orang masih bernapas, tentu saja, tapi sekarang dengan kesadaran baru yang aneh. Setiap tarikan napas terasa sedikit kurang bebas, sedikit lebih... teramati. Dan setiap kali ada pengumuman kebijakan baru yang terdengar agak ganjil, orang-orang saling berpandangan, bertanya-tanya dalam hati: Apakah ini nyata, atau hanya bagian lain dari eksperimen? Map berwarna jingga menjadi semacam legenda urban, simbol dari absurditas yang bisa menyelinap ke dalam kehidupan sehari-hari tanpa permisi. Dan tak seorang pun tahu pasti, apakah eksperimen itu benar-benar sudah berakhir.
+
+---
+**Illustration:** "An absurdly chaotic tax office scene. Confused citizens are wearing bizarre contraptions on their heads (like birdcage helmets with blinking lights - the A-PARATO) trying to minimize breathing. In the center, a very stiff, bureaucratic man (Pak Bambang) in an overly starched shirt and precise tie is clutching a bright orange folder defensively, looking flustered amidst the chaos. Forms and random objects (like rubber chickens, maybe?) litter the floor. The style should be whimsical, slightly satirical, reminiscent of Terry Gilliam's animations but grounded in an office setting."

@@ -1,0 +1,86 @@
+# Proklamasi Personal Seekor Unggas Penantang Maut
+
+## Prolog: Antrean yang Lebih Panjang dari Lehernya Sendiri
+
+Di jantung Taman Hiburan Gembira Geodesik—sebuah tempat yang namanya terdengar jauh lebih megah daripada kenyataannya, yang lebih menyerupai kumpulan logam berputar dan kios jagung rebus yang dibangun di atas bekas pabrik jeli rasa leci yang bangkrut secara spektakuler—terbentang sebuah antrean. Antrean ini bukan sembarang antrean; ia mengular menuju wahana paling dibanggakan (dan paling sering membutuhkan perbaikan) taman tersebut: Roller Coaster "Kilat Kaki Seribu". Nama ini, tentu saja, adalah sebuah ironi yang disengaja oleh bagian pemasaran yang anggotanya kemungkinan besar tidak pernah benar-benar menghitung jumlah kaki penyangga wahana tersebut, apalagi mengendarainya setelah makan siang berat berupa sosis jumbo dan limun berwarna biru neon.
+
+Di tengah kerumunan manusia yang berkeringat, gelisah, dan sesekali memeriksa ponsel seolah-olah mengharapkan wahyu ilahi muncul di layarnya, berdiri sesosok makhluk yang, secara teknis, seharusnya tidak berada di sana. Bukan karena dia tidak membayar tiket—dia membayarnya, melalui proses birokrasi yang melibatkan formulir rangkap tiga, cap jari kaki, dan perdebatan sengit tentang apakah diskon pelajar berlaku untuk spesies *Struthio camelus*—tetapi lebih karena dia adalah seekor burung unta.
+
+Namanya Osmund. Osmund adalah burung unta yang dipenuhi kecemasan eksistensial ringan—meskipun kata itu sendiri terlalu berat untuk otak seukuran kenari miliknya, jadi mari kita sebut saja sebagai "kegelisahan umum terhadap arah angin dan kemungkinan predator tak terlihat". Tingginya sekitar dua setengah meter jika dia meregangkan lehernya dengan bangga, yang jarang dilakukannya. Hari ini, lehernya tampak lebih tertarik untuk meniru bentuk tanda tanya yang gemetar. Di kepalanya yang kecil bertengger sebuah helm sepeda anak-anak berwarna merah muda dengan stiker unicorn pudar, sebuah pemandangan yang begitu janggal sehingga kebanyakan orang di antrean secara mental mengkategorikannya sebagai "aksi publisitas aneh" atau "mahasiswa seni pertunjukan yang kehabisan ide" dan kembali fokus pada ponsel mereka.
+
+Osmund menggenggam tiketnya—sebuah kertas tipis yang kini lembap karena keringat gugup dari paruhnya (jika paruh bisa berkeringat, yang menurut buku biologi mana pun tidak bisa, tapi narator ini bersikeras bahwa Osmund adalah kasus khusus)—dengan cengkeraman yang bisa menghancurkan kaleng soda. Tujuannya hari ini sederhana namun monumental baginya: menaklukkan Kilat Kaki Seribu. Mengapa? Narator ini, dengan akses istimewa (dan mungkin sepenuhnya fiktif) ke dalam pikiran Osmund, dapat memastikan bahwa ini bukan tentang keberanian atau mencari sensasi. Ini adalah tentang membuktikan sesuatu kepada Brenda, burung unta betina paling populer di padang rumput komunal tempat Osmund tinggal, yang tempo hari mencemoohnya karena takut pada mesin pemotong rumput otomatis milik penjaga kebun binatang. "Seekor jantan sejati," cibir Brenda sambil mematuk biji bunga matahari dengan anggun, "tidak akan lari terbirit-birit dari sesuatu yang bahkan tidak memiliki gigi." Osmund bertekad untuk menunjukkan bahwa dia bisa menghadapi sesuatu yang jauh lebih mengerikan: gaya G buatan manusia.
+
+## Pertemuan di Pintu Neraka (Versi Taman Hiburan)
+
+Di ujung antrean, berdiri Pak Bronto Saurusman. Namanya adalah lelucon kejam dari orang tuanya yang memiliki selera humor setingkat lelucon bapak-bapak di grup WhatsApp keluarga. Pak Bronto sama sekali tidak mirip dinosaurus; dia lebih menyerupai kentang rebus yang dibiarkan terlalu lama di bawah sinar matahari, dengan ekspresi wajah yang menunjukkan bahwa puncak kegembiraan dalam hidupnya adalah menemukan kupon diskon untuk deterjen. Tugasnya adalah memeriksa tiket, memastikan tinggi badan penumpang (sebuah peraturan yang jelas-jelas tidak dirancang dengan mempertimbangkan unggas raksasa), dan menekan tombol hijau besar untuk memulai perjalanan menuju potensi mual dan penyesalan.
+
+Ketika Osmund akhirnya mencapai gilirannya, Pak Bronto hanya menatapnya sebentar, lalu ke helm merah mudanya, lalu kembali ke mata Osmund yang berkedip-kedip panik. Dia menghela napas panjang, suara yang terdengar seperti ban kempes perlahan. "Tiket," gumamnya, tanpa antusiasme sedikit pun.
+
+Osmund menyodorkan tiketnya yang lecek. Pak Bronto mengambilnya, memeriksanya di bawah cahaya redup pos jaganya. "Hmm, *Struthio camelus*," bacanya datar. "Tinggi... memenuhi syarat, kurasa? Tergantung apakah kau sedang membungkuk atau tidak. Helm... agak tidak standar, tapi setidaknya ada sesuatu di kepalamu." Dia mengangkat bahu. "Silakan masuk. Kursi depan kosong. Coba jangan muntah di jok. Susah dibersihkan."
+
+Di belakang Osmund, seorang wanita paruh baya berkacamata tebal bernama Esmeralda Kacamata mendengus tidak sabar. "Bisa cepat sedikit? Antreannya sudah seperti ular menelan gajah." Dia belum sepenuhnya menyadari bahwa penumpang di depannya bukanlah manusia berkostum. Esmeralda adalah seorang pustakawati yang diam-diam menulis novel roman sejarah tentang bajak laut Skotlandia yang jatuh cinta pada putri duyung penjual acar. Dia datang ke taman hiburan untuk "riset suasana", meskipun tidak jelas bagaimana roller coaster bisa membantunya menggambarkan badai di Laut Utara.
+
+Osmund, dengan langkah-langkah kaku yang aneh, masuk ke area pemuatan dan entah bagaimana berhasil melipat dirinya ke kursi depan. Sabuk pengaman jelas tidak dirancang untuk anatomi burung unta. Setelah beberapa kali mencoba, dia berhasil mengaitkannya di sekitar bagian tengah tubuhnya yang berbulu, membuatnya terlihat seperti sosis raksasa yang diikat dengan buruk. Helmnya melorot, menutupi sebagian besar pandangannya. Esmeralda duduk di sebelahnya, masih sibuk merapikan blusnya yang bermotif bunga-bunga kecil dan mengomel tentang efisiensi layanan pelanggan.
+
+## Pendakian Menuju Ketidakpastian Statistik
+
+Kereta mulai bergerak dengan sentakan lembut, lalu mulai mendaki tanjakan pertama yang curam. Suara rantai penarik yang berderak-derak memenuhi udara, sebuah simfoni mekanis yang bagi sebagian besar penumpang menandakan antisipasi, tetapi bagi Osmund terdengar seperti genderang kematian.
+
+Narator ini, yang kebetulan memiliki gelar PhD korespondensi dalam bidang Psikologi Unggas dari Universitas Antah Berantah (yang sertifikatnya dicetak di bagian belakang menu restoran cepat saji), dapat menjelaskan apa yang berkecamuk di benak Osmund. Dia tidak memikirkan Brenda. Dia tidak memikirkan keberanian. Dia sedang menghitung kemungkinan statistik sayapnya tiba-tiba berevolusi menjadi alat terbang fungsional dalam lima detik ke depan (kemungkinannya, menurut perhitungannya yang panik, adalah sekitar 1 banding 87 triliun, sedikit lebih baik dari minggu lalu). Dia juga bertanya-tanya apakah asuransi kesehatannya mencakup terapi pasca-trauma akibat roller coaster. Di suatu tempat di lapisan bawah sadarnya, ada juga kekhawatiran samar tentang sekrup longgar di rel tikungan ketiga yang dia dengar dikeluhkan oleh Pak Bronto saat dia menunggu di antrean tadi, tetapi pikirannya terlalu sibuk panik tentang ketinggian untuk memproses informasi itu sepenuhnya.
+
+Esmeralda, di sebelahnya, akhirnya menoleh. Matanya melebar di balik kacamata tebalnya. "Ya ampun!" pekiknya, lebih karena terkejut daripada takut. "Kau... kau benar-benar..."
+
+Sebelum dia bisa menyelesaikan kalimatnya, Osmund, dalam puncak kepanikannya saat kereta mendekati puncak, mengeluarkan suara. Bukan pekikan heroik. Bukan teriakan menantang. Itu adalah suara *squawk* melengking yang menyedihkan, seperti mainan bebek karet yang diinjak oleh gajah.
+
+"Seekor burung unta?" bisik Esmeralda, ketidakpercayaan mewarnai suaranya. Dia menyentuh lengan Osmund yang berbulu dengan ragu. "Ini... ini tidak higienis."
+
+Osmund, yang kini sepenuhnya dibutakan oleh helmnya yang melorot dan teror murni, secara naluriah mematuk sesuatu yang bergerak di dekatnya. Sesuatu itu adalah bros bunga kain besar yang disematkan Esmeralda di kerah blusnya. Bros itu kini tergantung di paruh Osmund.
+
+"Hei! Kembalikan bros nenekku!" seru Esmeralda, mencoba merebutnya kembali tepat saat kereta mencapai puncak tertinggi dan berhenti sejenak, memberikan pemandangan panorama taman hiburan yang meragukan dan pabrik jeli yang ditinggalkan di kejauhan.
+
+## Gravitasi Adalah Pelawak yang Kejam
+
+Apa yang terjadi selanjutnya adalah kaburnya sensasi, angin, teriakan (baik manusia maupun burung unta), dan hukum fisika yang diterapkan dengan cara yang tampaknya pribadi dan penuh dendam. Kereta meluncur menuruni turunan pertama dengan kecepatan yang, menurut perhitungan Osmund yang semakin tidak akurat, cukup untuk melontarkan bola mata keluar dari rongganya.
+
+Helm merah mudanya langsung terbang dari kepalanya, melayang sejenak seperti frisbee tragis sebelum menghilang di suatu tempat di bawah. Angin menerpa wajah Osmund, membuat bulu-bulunya berdiri seperti landak yang terkejut. Dia mencoba mengepakkan sayapnya yang vestigial, sebuah tindakan putus asa yang sama sekali tidak berguna tetapi entah bagaimana membuatnya merasa sedikit lebih baik, seperti mencoba mengipasi api unggun dengan selembar tisu.
+
+Esmeralda menjerit, tetapi kini sebagian besar karena campuran antara G-force dan fakta bahwa dia terjebak di sebelah unggas panik yang masih memegang bros berharganya di paruh. "Lepaskan! Dasar kau unggas perampok warisan!" teriaknya di tengah deru angin.
+
+Narator perlu menyela di sini untuk memberikan beberapa wawasan "ilmiah". Fisiologi burung unta sama sekali tidak dirancang untuk menahan gaya gravitasi lateral dan vertikal yang ekstrem seperti ini. Organ-organ dalam Osmund, yang biasanya terbiasa dengan getaran lembut saat berlari melintasi sabana (atau, dalam kasusnya, halaman rumput komunal), kini kemungkinan besar sedang melakukan tarian cha-cha yang sangat tidak terkoordinasi di dalam rongga tubuhnya. Otaknya yang kecil mungkin merasa seperti sebutir telur yang dikocok di dalam blender. Ini, tentu saja, adalah metafora. Mungkin.
+
+Kereta memasuki serangkaian tikungan tajam. Osmund merasa lehernya, yang biasanya merupakan kebanggaannya (secara teoretis), kini menjadi beban yang tidak praktis, terlempar ke kiri dan ke kanan seperti pendulum mabuk. Dia bisa merasakan koin-koin dari saku penumpang di belakang beterbangan dan mengenai kepalanya. Satu koin, yang tampak anehnya berwarna perunggu kehijauan dengan ukiran alpaka menari di atasnya, sempat bersarang sesaat di lubang hidungnya sebelum terlontar lagi.
+
+Saat kereta memasuki *looping* terbalik, dunia Osmund berubah menjadi kaleidoskop hijau (pohon), biru (langit), dan cokelat (tanah yang mendekat dengan kecepatan mengkhawatirkan). Dia menutup matanya rapat-rapat, berharap ini semua hanya mimpi buruk yang disebabkan oleh makan terlalu banyak serangga kemarin malam. Di sebelahnya, Esmeralda masih berusaha meraih brosnya, postur tubuhnya yang terbalik membuatnya terlihat seperti astronot yang sangat marah sedang mencoba menangkap kupu-kupu.
+
+Dan kemudian, mereka mencapai tikungan ketiga. Tikungan yang sama di mana Osmund samar-samar ingat mendengar Pak Bronto menggerutu tentang sekrup longgar kepada rekan kerjanya ("...sudah kubilang bagian perawatan, tapi mereka lebih sibuk memperbaiki mesin popcorn yang meledak kemarin. Prioritas!").
+
+## Konsekuensi Tak Terduga dari Pasir dan Sekrup
+
+Saat kereta menikung dengan kecepatan tinggi, terdengar suara *KREEEKKK* yang sangat tidak meyakinkan, diikuti oleh getaran hebat yang bukan bagian dari desain wahana. Salah satu roda kereta jelas telah bertemu dengan bagian rel yang tidak seharusnya begitu fleksibel. Sekrup itu, sang protagonis tersembunyi cerita ini, akhirnya menyerah pada tekanan dan memutuskan untuk pensiun dini dari tugasnya menahan struktur logam berkecepatan tinggi.
+
+Guncangan itu cukup untuk membuat Osmund, yang masih mencengkeram bros Esmeralda di paruhnya, tanpa sengaja menjatuhkan benda lain yang dibawanya: sebuah kantong kertas kecil berwarna cokelat. Kantong ini, yang dia sembunyikan di bawah sayapnya, berisi pasir halus dari kotak pasir favoritnya di padang rumput komunal. Dia membawanya sebagai semacam jimat penenang, berharap tekstur familiar pasir bisa meredakan kepanikannya jika keadaan menjadi terlalu buruk.
+
+Keadaan kini jelas *sudah* terlalu buruk. Kantong kertas itu sobek di udara, melepaskan awan pasir halus tepat saat kereta melaju di atas pos jaga Pak Bronto. Pak Bronto, yang pada saat itu *kebetulan* sedang mendongak—bukan karena firasat atau dedikasi pada pekerjaannya, tetapi karena dia mencoba melihat apakah burung camar tadi benar-benar mencuri sisa sandwich tuna-nya—menerima muatan penuh pasir gurun (atau setidaknya pasir kotak pasir) langsung ke wajahnya.
+
+"Argh! Mataku! Pasirnya masuk ke mataku! Dan sandwich-ku!" teriak Pak Bronto, menggosok matanya dengan panik dan secara tidak sengaja menekan satu-satunya tombol besar berwarna merah di panel kontrolnya: Tombol Berhenti Darurat Super Duper Mendesak (labelnya dicetak dengan font Comic Sans).
+
+Dengan rengekan protes logam yang mengerikan, sistem pengereman darurat Kilat Kaki Seribu—sistem yang mungkin belum pernah diuji sejak wahana itu dibeli bekas dari taman hiburan lain yang bangkrut di negara bagian tetangga—aktif dengan kekuatan penuh. Kereta berhenti mendadak, tidak di tempat yang aman dan datar, tetapi di tengah-tengah tanjakan curam kedua, menggantung pada sudut empat puluh lima derajat yang sangat tidak nyaman.
+
+## Akhir yang Menggantung (Secara Harfiah)
+
+Keheningan yang canggung menyelimuti kereta. Satu-satunya suara adalah embusan angin, tetesan minyak dari suatu tempat di bawah, dan isak tangis pelan dari seorang remaja di kursi belakang yang baru saja menyadari dia kehilangan ponselnya saat *looping*.
+
+Osmund membuka satu matanya dengan hati-hati. Dia masih hidup. Lehernya terasa kaku, tapi masih menempel di tubuhnya. Bros Esmeralda masih tergenggam erat di paruhnya. Dia melihat ke bawah, ke tanah yang masih terasa sangat jauh. Lalu dia melihat ke Esmeralda.
+
+Wajah Esmeralda pucat pasi, kacamatanya sedikit miring. Dia menatap Osmund, lalu ke bros di paruhnya, lalu kembali ke Osmund. Ada jeda yang panjang. Kemudian, dia mulai tertawa. Bukan tawa gembira, tapi tawa yang sedikit histeris, di ambang tangis. "Burung unta," katanya terengah-engah. "Aku hampir mati... di sebelah burung unta... yang mencuri bros nenekku."
+
+Osmund, tidak yakin bagaimana harus merespons, dengan hati-hati melepaskan bros itu dan menaruhnya di pangkuan Esmeralda. Dia kemudian mencoba tersenyum, yang pada burung unta lebih terlihat seperti paruhnya sedikit kejang.
+
+Di bawah, kekacauan terjadi. Tim penyelamat taman hiburan (terdiri dari dua remaja magang dengan tangga dan banyak kebingungan) sedang mencoba mencari cara mengevakuasi penumpang dari posisi yang canggung ini. Pak Bronto masih mengomel tentang pasir dan sandwich-nya.
+
+Di suatu tempat di kerumunan penonton yang mulai berkumpul, seorang pria kecil berkacamata tebal dengan jas lab putih yang sedikit bernoda saus tomat mencatat dengan antusias di buku catatannya. Di kerah jasnya, tersembunyi di balik lipatan, ada pin kecil bertuliskan "Dr. Quibble - Divisi Riset Reaksi Unggas Absurd". Stiker di helm Osmund yang hilang kini tampak jauh lebih signifikan. Dr. Quibble tersenyum lebar. "Data yang luar biasa!" gumamnya. "Respons stres *Struthio camelus* terhadap pengereman darurat di ketinggian ternyata menghasilkan peningkatan sementara dalam koordinasi motorik paruh! Hipotesisku benar!" Dia sama sekali tidak peduli pada potensi tuntutan hukum atau trauma psikologis yang dialami subjeknya (atau pustakawati di sebelahnya).
+
+Narator ini, yang sekarang merasa sedikit bersalah karena mungkin telah salah menafsirkan motivasi terdalam Osmund (mungkin ini bukan tentang Brenda sama sekali, tapi murni paksaan ilmiah?), hanya bisa menyimpulkan bahwa hari itu adalah hari yang aneh, bahkan untuk standar Taman Hiburan Gembira Geodesik. Osmund mungkin tidak membuktikan apa pun pada Brenda, tetapi dia secara tidak sengaja memberikan kontribusi berharga bagi bidang ilmu pengetahuan yang sangat, sangat spesifik dan mungkin tidak berguna. Dan Esmeralda? Dia mendapatkan kembali bros neneknya dan inspirasi yang sangat aneh untuk novel bajak lautnya—mungkin bab tentang pertemuan tak terduga dengan kraken yang mengenakan helm sepeda. Adapun sekrup longgar itu, ia mungkin masih tergeletak di suatu tempat di bawah rel, bermimpi tentang hari-hari ketika ia memiliki tujuan yang lebih mulia daripada menjadi penyebab utama insiden antarspesies di taman hiburan kelas menengah.
+
+---
+**Illustration:** "An absurdly large ostrich named Osmund, wearing a slightly-too-small pink children's bicycle helmet that's askew, sits rigidly in the front seat of a brightly colored roller coaster car mid-loop, upside down. Next to him, a middle-aged librarian type woman with thick glasses (Esmeralda) is frantically trying to grab a flower brooch back from the ostrich's beak while defying gravity. Loose feathers and a single green coin with a dancing alpaca float comically in the air around them against a backdrop of blue sky and distant, uninspiring theme park structures. The overall style should be cartoonish, chaotic, and humorous, capturing the panic and absurdity of the moment."

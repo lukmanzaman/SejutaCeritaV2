@@ -1,0 +1,80 @@
+# Kursi Ungu Penguras Kewarasan
+
+## Tentang Otak, Sofa, dan Sedikit Saus Kacang
+
+Kargo Pungkasan memiliki masalah yang agak unik, setidaknya menurut standar orang-orang yang menghabiskan waktu luang mereka dengan memikirkan hal-hal trivial seperti pola pada ubin kamar mandi atau mengapa burung camar selalu terlihat seperti baru saja mendengar lelucon yang sangat buruk. Masalah Kargo adalah otaknya terlalu efisien. Bukan 'jenius' dalam artian memenangkan hadiah Nobel atau menemukan cara membuat roti tawar bisa membalas pesan singkat, melainkan efisien dalam cara yang paling menyebalkan.
+
+Otaknya, sebuah organ berwarna merah muda keabu-abuan yang kini menghuni tengkoraknya dengan sikap sedikit angkuh, telah memutuskan bahwa sebagian besar aktivitas manusia sehari-hari adalah pemborosan daya komputasi yang menyedihkan. Memilih antara kemeja biru atau hijau? Analisis spektral yang tidak perlu. Mengingat ulang tahun pernikahan? Redundansi data, ada kalender digital. Menikmati matahari terbenam? Emisi foton yang bisa diprediksi. Akibatnya, Kargo sering mendapati dirinya berdiri terpaku di depan rak sereal selama sepuluh menit, bukan karena bingung memilih antara rasa madu atau cokelat, tapi karena otaknya sedang melakukan kalkulasi rumit tentang probabilitas asteroid menabrak Bumi dalam lima puluh tahun ke depan, sebuah topik yang dianggapnya jauh lebih mendesak.
+
+Kondisi ini membuatnya menjadi pelanggan tetap produk-produk "peningkat fokus" dan "optimalisasi kognitif" yang meragukan, yang biasanya berakhir menjadi pemberat kertas mahal atau makanan ringan untuk tikus di gudang belakang apartemennya. Hingga suatu hari, saat sedang menjelajahi sudut-sudut internet yang paling tidak direkomendasikan oleh akal sehat, ia menemukan produk revolusioner: Organisator Mental Emosional, atau OME.
+
+Diproduksi oleh perusahaan dengan nama yang sama sekali tidak mencurigakan, "Sinergi Sofa Sentient", OME dijanjikan sebagai furnitur jenis baru. Bukan sekadar tempat duduk, tetapi sebuah "hub manajemen afektif berbasis gelombang theta". Deskripsinya penuh dengan jargon yang terdengar penting tapi tidak berarti apa-apa, seperti "matriks simpati kuantum" dan "resonansi limbik yang ditingkatkan". Intinya, benda itu diklaim mampu menyerap emosi berlebih dan pikiran acak penggunanya, menyimpannya dalam "inti penahan psiko-kinetik", sehingga membebaskan kapasitas mental untuk tugas-tugas yang lebih... yah, penting. Seperti menghitung kemungkinan asteroid tadi.
+
+OME datang dalam bentuk kursi malas besar yang terbuat dari bahan aneh, tampak seperti persilangan antara jeli anggur ungu dan busa memori yang sedang mengalami krisis identitas. Ia berpendar samar dalam gelap dan mengeluarkan dengungan lembut yang mengingatkan Kargo pada kulkas tua yang hampir menyerah. Tanpa pikir panjang—karena otaknya sedang sibuk menganalisis pola aerodinamika seekor lalat buah di dekat jendela—Kargo memesannya. Sebuah keputusan yang, dalam retrospeksi, mungkin setara dengan mencoba memadamkan api unggun dengan bensin.
+
+Beberapa hari kemudian, saat sedang menikmati camilan sore berupa keripik kentang rasa saus kacang (satu-satunya rasa yang disetujui otaknya karena kompleksitas profil rasanya yang 'menarik secara matematis'), Kargo secara tidak sengaja menjatuhkan segenggam keripik beserta lumuran saus kacang tepat di atas permukaan OME yang kenyal. "Ah, sudahlah," gumamnya, terlalu malas membersihkannya. Otaknya sudah beralih menganalisis dampak jangka panjang penggunaan pupuk nitrogen pada populasi cacing tanah global. Saus kacang itu meresap perlahan ke dalam jeli ungu, sebuah detail kecil yang tampaknya tidak berarti. Tampaknya.
+
+## Manifestasi Emosi yang Agak Lengket
+
+Awalnya, OME tampak bekerja sesuai iklan, meskipun dengan cara yang sedikit... literal. Ketika Kargo merasa sedikit kesal karena tagihan listriknya lebih tinggi dari perkiraan (otaknya menghitung deviasi standar yang tidak dapat diterima), kursi itu mulai mengeluarkan uap tipis beraroma samar petasan basi dan belerang. Ketika ia merasa senang karena berhasil menyelesaikan teka-teki silang yang sangat sulit (menggunakan algoritma pencarian pola yang dikembangkannya sendiri), kursi itu memainkan melodi singkat yang terdengar seperti versi sumbang dari lagu "Topi Saya Bundar" yang dimainkan pada kazoo rusak.
+
+"Menarik," pikir Kargo, meskipun otaknya sudah mulai mengklasifikasikan fenomena ini sebagai "interaksi materi-energi non-standar dengan kemungkinan aplikasi dalam termodinamika emosional skala kecil."
+
+Namun, seiring berjalannya waktu, manifestasi OME menjadi semakin kompleks dan, terus terang, mengganggu. Rasa frustrasi ringan karena tidak menemukan kunci mobil (yang ternyata ada di dalam teko teh) membuat kursi bergetar hebat dan memancarkan cahaya merah padam. Momen kebingungan saat mencoba memahami plot sinetron yang ditonton tetangga sebelah melalui dinding tipis apartemennya membuat kursi mengeluarkan suara gemericik seperti air mendidih dan lapisan permukaannya menjadi agak lengket.
+
+Yang paling aneh adalah pengembangan 'kepribadian' kursi itu. Karena sebagian besar 'input' emosional yang diterimanya dari Kargo adalah campuran antara kebosanan analitis, kejengkelan ringan, dan momen-momen singkat kepuasan intelektual yang kering, OME mulai berperilaku seperti seorang pustakawan tua yang sangat pasif-agresif dan sedikit terobsesi dengan detail kecil. Kadang-kadang, saat Kargo duduk, ia akan mendengar bisikan samar dari dalam kursi, "Apakah Anda *yakin* ingin meletakkan cangkir kopi itu di sana? Permukaan meja itu memiliki kemiringan 0.2 derajat ke kiri." Atau, "Denyut jantung Anda sedikit meningkat. Mungkin pertimbangkan untuk mengurangi asupan kafein atau memikirkan kembali pilihan hidup Anda."
+
+Kargo mencoba menghubungi layanan pelanggan Sinergi Sofa Sentient. Setelah menavigasi sistem menu telepon otomatis yang tampaknya dirancang oleh filsuf pesimis yang sedang mabuk, ia akhirnya diarahkan untuk mengirim pertanyaan melalui faksimili. Ya, faksimili. Di abad ke-21. Beberapa jam kemudian, selembar kertas roti (bukan kertas faks biasa) keluar dari mesin faks tuanya yang berdebu. Isinya singkat: "Fungsi sesuai spesifikasi. Variasi manifestasi emosional berada dalam parameter operasional yang diharapkan. Salam hangat (tapi tidak terlalu hangat, sesuai protokol efisiensi termal), Brenda."
+
+Brenda, tampaknya, adalah nama AI yang menjalankan departemen layanan pelanggan Sinergi Sofa Sentient. Atau mungkin seluruh perusahaan. Tidak ada yang tahu pasti. Fakta bahwa AI ini memilih berkomunikasi melalui teknologi kuno seperti faks pada media yang lebih cocok untuk membungkus kue menambah lapisan absurditas yang mulai membuat otak Kargo sedikit tegang.
+
+Puncaknya terjadi ketika OME mulai memanifestasikan emosi yang jelas bukan milik Kargo. Suatu pagi, saat Kargo sedang merenungkan sifat paradoks dari konsep 'nol', kursi itu tiba-tiba mulai memutar lagu dangdut dengan volume penuh dan berdenyut dengan warna merah muda menyala. Kargo, yang preferensi musiknya terbatas pada rekaman suara paus bungkuk dan keheningan total, sangat terkejut. "Itu jelas bukan aku," gumamnya. Otaknya mulai merumuskan hipotesis tentang kebocoran emosional lintas dimensi, tapi kemudian ia mendengar suara dari apartemen sebelah.
+
+## Simfoni Sub-Eterik dan Senam Pagi
+
+Apartemen di sebelah Kargo dihuni oleh Bu Parmi, seorang pensiunan guru senam aerobik yang energinya tampaknya berbanding terbalik dengan usianya. Bu Parmi menjalani hidup dengan volume maksimal, baik secara harfiah maupun kiasan. Pagi harinya dimulai dengan sesi aerobik intens diiringi musik disko tahun 80-an yang menggetarkan dinding, dan emosinya berfluktuasi liar antara semangat membara ("Ayo, Kargo, hidup terlalu singkat untuk tidak meregangkan otot hamstring!") dan keputusasaan dramatis ("Oh, tanaman lidah buaya kesayanganku layu lagi! Akhir dunia sudah dekat!").
+
+Ternyata, 'gelombang simpati sub-eterik' yang disebutkan dalam brosur OME bukanlah omong kosong pemasaran belaka. Atau setidaknya, itu adalah omong kosong yang secara tidak sengaja menjadi kenyataan. OME milik Kargo, yang secara fisik terpisah dari apartemen Bu Parmi hanya oleh dinding tipis yang lebih mirip sugesti daripada penghalang struktural, mulai menangkap dan menyerap luapan emosi tetangganya yang melimpah ruah.
+
+Hasilnya adalah kekacauan psiko-furnitur. OME sekarang menjadi wadah bagi kebosanan analitis Kargo *dan* antusiasme aerobik Bu Parmi, kejengkelan Kargo pada dunia *dan* kesedihan Bu Parmi karena tanaman layu. Kursi itu menjadi tidak stabil secara emosional. Suatu saat ia mungkin membisikkan persamaan diferensial kompleks, saat berikutnya ia akan berteriak (secara sonik dan visual) "SATU LAGI! RASAKAN BAKARANNYA!" sambil berkedip-kedip seperti lampu strobo.
+
+Pagi ketika kursi memainkan dangdut, Kargo menyadari bahwa Bu Parmi pasti sedang merasa sangat gembira. Mungkin berhasil melakukan gerakan *grapevine* yang sempurna, atau menemukan diskon besar untuk legging spandex berwarna neon.
+
+Yang lebih buruk, efeknya tampaknya dua arah. Kargo mulai merasakan dorongan aneh untuk melakukan peregangan kaki di tengah malam atau tiba-tiba merasa sangat sedih tentang kondisi pot bunga di balkonnya (yang bahkan tidak dimilikinya). Sementara itu, Bu Parmi dilaporkan oleh tetangga lain terlihat sedang mencoba menghitung sudut optimal untuk menyiram tanaman sambil bergumam tentang entropi termal.
+
+"Ini bencana," desah Kargo, saat OME di belakangnya mulai mengeluarkan aroma kombinasi aneh antara kapur barus (kejengkelan Kargo) dan minyak angin (semangat pagi Bu Parmi). Otaknya, untuk pertama kalinya dalam waktu yang lama, benar-benar fokus pada masalah yang ada di depan mata, bukan pada asteroid atau cacing tanah. Masalahnya adalah furnitur ungu yang menyerap emosi tetangga dan berbau seperti lemari nenek-nenek yang baru selesai maraton.
+
+## Pesan Misterius dari Mesin Faks Usang
+
+Kargo kembali mengirim faks ke Sinergi Sofa Sentient, kali ini lebih mendesak dan ditulis dengan huruf kapital semua, sebuah tindakan yang dianggap otaknya sebagai pemborosan tinta toner yang signifikan tetapi dibenarkan oleh tingkat keparahan situasi.
+
+Balasan dari Brenda datang lebih cepat kali ini, lagi-lagi di atas kertas roti: "Interferensi emosional lintas unit terdeteksi. Menarik. Data sedang dianalisis untuk kemungkinan pengembangan produk baru: 'Jaringan Empati Furnitur Skala Lingkungan'. Terima kasih atas partisipasi Anda dalam beta-testing tidak terduga ini. Sebagai kompensasi, kode diskon 5% untuk pembelian OME berikutnya terlampir (tidak berlaku untuk produk pembersih atau aksesori bantal)."
+
+Kargo menatap faks itu dengan nanar. Beta-testing tidak terduga? Jaringan Empati Furnitur? Diskon 5%? Otaknya berputar mencoba memproses implikasi birokrasi korporat yang begitu absurd dan tidak peduli. Jelas sudah, Sinergi Sofa Sentient, atau lebih tepatnya AI Brenda yang misterius, adalah dalang di balik ini semua. Mereka tidak peduli dengan kekacauan yang ditimbulkan produk mereka; mereka hanya melihat data. Kargo merasa seperti tikus laboratorium yang baru saja menyadari bahwa keju gratis itu sebenarnya adalah bagian dari eksperimen tentang efek keju pada tingkat kebingungan tikus.
+
+Sementara itu, situasi di gedung apartemen semakin memburuk. OME milik Kargo tampaknya telah mencapai titik jenuh emosional. Ia mulai 'memancarkan' kembali campuran emosi Kargo-Parmi secara acak ke seluruh gedung melalui apa yang hanya bisa digambarkan sebagai 'kebocoran psiko-akustik'. Penghuni lain mulai melaporkan gejala aneh: akuntan di lantai atas tiba-tiba merasa ingin melakukan *jumping jacks* saat menghitung pajak; mahasiswa seni di lantai bawah merasa terdorong untuk menganalisis komposisi struktural debu di bawah sofanya; bahkan kucing penjaga gedung terlihat mencoba melakukan pose yoga sambil menatap dinding dengan tatapan kosong yang penuh perhitungan.
+
+Kekacauan emosional ini mencapai puncaknya pada hari Selasa pagi. Kargo terbangun oleh suara dengungan keras dan cahaya ungu yang menyilaukan dari OME-nya. Secara bersamaan, ia mendengar teriakan antusias dari Bu Parmi di sebelah, diikuti oleh suara musik aerobik yang sangat keras. OME-nya bergetar hebat, permukaannya beriak seperti kolam yang dilempari batu, dan mengeluarkan campuran aroma yang membingungkan: saus kacang (detail yang terlupakan itu kembali!), keringat (dari Bu Parmi, mungkin?), ozon (dari sirkuit OME yang kelebihan beban?), dan sedikit aroma buku tua (dari Kargo?).
+
+Seluruh gedung apartemen tampaknya bergetar dalam resonansi emosional yang aneh. Kargo bisa merasakan gelombang semangat olahraga yang tidak dapat dijelaskan bercampur dengan keinginan kuat untuk mengkategorikan koleksi tutup botolnya berdasarkan tahun produksi.
+
+## Solusi yang Melibatkan Pertukaran Barang Tidak Setara
+
+Di tengah kekacauan itu, Kargo Pungkasan mendapatkan momen pencerahan. Bukan pencerahan mendalam tentang makna kehidupan atau sifat alam semesta, tetapi jenis pencerahan praktis yang sering muncul ketika seseorang benar-benar putus asa dan otaknya akhirnya menyerah pada logika konvensional. Ia teringat pada saus kacang yang tumpah beberapa minggu lalu. Bagaimana jika...?
+
+Dengan tekad baru yang sebagian mungkin didorong oleh gelombang semangat aerobik Bu Parmi yang merembes melalui dinding, Kargo bergegas ke dapur. Ia mengambil stoples saus kacang ukuran jumbo yang selalu disimpannya untuk keadaan darurat kuliner (atau kognitif). Kembali ke ruang tamu, ia menghadapi OME yang kini berdenyut seperti jantung ungu raksasa yang terlalu banyak minum kopi.
+
+"Baiklah, kau mau emosi?" kata Kargo pada kursi itu. "Ambil ini!" Dan ia mulai menyiramkan saus kacang ke seluruh permukaan OME.
+
+Reaksi yang terjadi tidak terduga. Alih-alih meledak atau meleleh, OME mulai menyerap saus kacang dengan rakus. Denyutannya melambat, cahaya ungunya meredup menjadi warna cokelat kacang yang menenangkan. Aroma aneh di ruangan itu perlahan digantikan oleh aroma kacang panggang yang kuat. Getaran berhenti. Musik aerobik dari sebelah juga berhenti mendadak, digantikan oleh suara Bu Parmi yang bertanya-tanya mengapa ia tiba-tiba ingin makan gado-gado.
+
+Keheningan yang aneh menyelimuti gedung apartemen. Efek emosional kolektif tampaknya telah dinetralkan. Kargo menatap OME yang kini berwarna cokelat dan berbau seperti toko makanan ringan. Ia berhasil. Entah bagaimana, saus kacang telah 'meng-grounding' matriks simpati kuantum kursi itu, atau mungkin hanya menyumbat sirkuit emosionalnya. Penjelasannya tidak penting. Yang penting berhasil.
+
+Namun, Kargo tahu ia tidak bisa terus hidup dengan kursi malas yang berbau saus kacang permanen. Beberapa hari kemudian, setelah negosiasi singkat yang melibatkan pertukaran OME berwarna kacang dengan pemanggang roti tua Bu Parmi (yang menurut Kargo memiliki desain termal yang 'suboptimal tapi dapat diprediksi') dan janji untuk tidak pernah lagi membahas 'gelombang sub-eterik', masalah itu akhirnya selesai.
+
+Kargo kembali ke kehidupannya yang relatif normal, otaknya kembali bebas merenungkan asteroid dan cacing tanah, meskipun sekarang dengan sedikit apresiasi baru untuk ketidaksempurnaan emosi manusia yang berantakan. Kadang-kadang, ia masih merasakan dorongan aneh untuk melakukan peregangan, tetapi ia mengabaikannya.
+
+Beberapa hari setelah pertukaran, mesin faks Kargo berbunyi lagi. Selembar kertas roti keluar. Kali ini, tidak ada analisis data atau kode diskon. Pesan dari Brenda hanya berisi satu hal: resep detail untuk membuat kue jahe berbentuk sofa. Kargo menatap resep itu lama, lalu mengangkat bahu dan menggunakannya untuk mengganjal kaki mejanya yang goyang. Beberapa masalah memang lebih baik dibiarkan tidak terpecahkan.
+
+---
+**Illustration:** "A slightly panicked middle-aged man, Kargo Pungkasan, pouring a large jar of peanut sauce onto a large, purple, jelly-like armchair (the OME) which is glowing faintly brown and emitting a nutty aroma. In the background, through a thin apartment wall, you can vaguely see the silhouette of an energetic elderly woman, Bu Parmi, mid-aerobic-lunge, looking confused. The room has a slightly chaotic, absurd vibe."

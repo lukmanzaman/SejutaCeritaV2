@@ -1,0 +1,84 @@
+# Balada Insomnia Kolektif di Gang Melati Tujuh Warna
+
+## Episentrum Kegelisahan Beraroma Melati
+
+Gang Melati Tujuh Warna bukanlah tempat yang akan Anda temukan di brosur pariwisata kota. Bahkan, besar kemungkinan petugas pemetaan kota yang paling teliti sekalipun akan melewatkannya, mungkin karena terselip di antara gudang tekstil bangkrut dan pabrik kecap asin yang aromanya sering disalahartikan sebagai pertanda hujan asam. Gang ini lebih mirip cul-de-sac yang menyerah pada nasib, buntu secara geografis dan, belakangan ini, secara psikologis.
+
+Keunikannya yang paling mencolok bukanlah namanya yang puitis—yang konon diberikan oleh seorang penyair gagal yang pernah tersesat di sana saat mencari inspirasi (dan hanya menemukan seekor kucing belang tiga yang apatis)—melainkan koleksi patung taman bebeknya. Ya, bebek. Bukan sembarang bebek, tapi bebek-bebek keramik atau semen yang didandani oleh para penghuninya dengan selera mode yang, katakanlah, eklektik. Ada bebek berkostum astronot dengan helm retak, bebek bergaya detektif film noir lengkap dengan fedora miring dan kacamata hitam pecah sebelah, bebek penari balet dengan tutu kusam, bahkan satu bebek yang entah kenapa memakai replika mahkota kerajaan dari tutup botol limun. Patung-patung ini berjajar di sepanjang petak-petak taman kecil di depan tujuh rumah—jumlah yang sama persis dengan warna dalam nama gang tersebut, sebuah kebetulan yang oleh sebagian penduduk dianggap sebagai bukti adanya tatanan kosmik yang samar, sementara yang lain menganggapnya sekadar... kebetulan.
+
+Kehidupan di Gang Melati Tujuh Warna biasanya berjalan dengan ritme yang tenang dan bisa ditebak, diwarnai oleh suara gerobak siomay Pak Udin di kejauhan, debat sengit tentang strategi catur antara Pak Bronto dan Pak Juminten di pos ronda mini, serta aroma gorengan Bu Susi yang melayang di udara sore. Namun, ketenangan itu mulai retak, seperti glasir pada bebek astronot, ketika fenomena aneh mulai melanda: mimpi buruk kolektif.
+
+Bukan mimpi buruk biasa yang melibatkan monster bergigi atau jatuh dari ketinggian. Mimpi buruk di Gang Melati Tujuh Warna memiliki ciri khasnya sendiri: absurditas yang membingungkan dan rasa jengkel yang mendalam. Pak Juminten, pensiunan pustakawan yang menghabiskan masa tuanya mengkatalogkan koleksi perangko bergambar jamur langka miliknya, bermimpi dikejar oleh ensiklopedia raksasa berjilid kulit yang meneriakkan fakta-fakta keliru tentang klasifikasi jamur. Larasati, mahasiswi seni rupa tingkat akhir yang menyewa salah satu paviliun kecil, berulang kali bermimpi terjebak di dalam lukisan pemandangan surealis di mana awan terbuat dari kapas basi dan sungai mengalirkan saus tomat encer. Bu Susi, pemilik warung kelontong sekaligus sumber gosip utama gang, bermimpi dagangannya—tempe, tahu, terasi—tiba-tiba hidup dan membentuk komite protes menuntut kenaikan harga dan jam kerja yang lebih manusiawi. Bahkan Ipung dan Odoy, duo pemuda pengangguran yang biasanya hanya bermimpi memenangkan lotre atau menemukan dompet tebal di jalan, kini dihantui mimpi di mana mereka harus mengikuti kursus merajut syal tak berujung yang diajarkan oleh instruktur berwajah alpukat matang.
+
+Awalnya, mereka menganggapnya sebagai kebetulan, efek samping dari makan malam terlalu pedas atau menonton berita kriminal sebelum tidur. Tapi ketika mimpi-mimpi aneh itu terus berlanjut, malam demi malam, dan obrolan pagi di warung Bu Susi mulai didominasi oleh laporan mimpi buruk terbaru ("Semalam saya harus mengisi formulir pajak sepanjang Sungai Nil pakai tinta cumi!" keluh Pak Bronto), mereka sadar ada sesuatu yang tidak beres di Gang Melati Tujuh Warna. Sesuatu yang lebih aneh dari bebek berkostum bajak laut dengan penutup mata dari kancing baju.
+
+## Investigasi Amatir dan Teori Konspirasi Gorengan
+
+Pak Juminten, dengan naluri pustakawannya yang terasah selama puluhan tahun mengorganisir pengetahuan (dan menenangkan pengunjung yang berdebat soal letak buku resep masakan Padang), memutuskan untuk melakukan investigasi. Ia membuat buku catatan khusus, berjudul "Proyek Morpheus Melati: Analisis Fenomena Onirik Kolektif". Dengan tulisan tangannya yang rapi namun sedikit gemetar, ia mulai mencatat detail mimpi setiap penduduk, mencari pola, korelasi, atau anomali statistik.
+
+"Perhatikan ini," katanya pada suatu sore di pos ronda, menunjukkan grafiknya kepada Pak Bronto yang lebih tertarik membersihkan kukunya dengan tusuk gigi. "Frekuensi kemunculan objek berbentuk kubus dalam mimpi Larasati meningkat 17.4% setelah ia mengonsumsi pisang goreng Bu Susi. Sementara itu, mimpi Bu Susi tentang komite protes bahan pokok mencapai puncaknya setiap malam Rabu Kliwon. Ada pola di sini, Bronto, ada pola!"
+
+Pak Bronto, mantan pesulap panggung yang karirnya berakhir prematur setelah insiden 'kelinci yang menolak keluar dari topi dan malah menggigit jari walikota', punya teorinya sendiri. "Ini bukan soal statistik, Juminten," desahnya dramatis, mengibaskan tangannya seolah mengusir roh jahat (atau lalat). "Ini kutukan! Pasti gara-gara aku gagal melakukan trik Menghilangkan Bebek Karet di pesta ulang tahun keponakan Bu Susi tahun lalu. Bebek itu menatapku dengan tatapan penuh dendam. Mungkin arwahnya kini menghantui gang ini melalui alam mimpi!"
+
+Bu Susi, sambil menggoreng bakwan dengan semangat berapi-api, menawarkan perspektif yang lebih... kosmik. "Kalian ini naif," ujarnya, menunjuk ke langit dengan spatula berminyak. "Ini jelas ulah mereka! Makhluk dari konstelasi Kentang Rebus! Mereka mengirimkan gelombang mimpi buruk untuk melemahkan mental kita sebelum invasi besar-besaran. Tujuannya? Menguasai pasokan terasi berkualitas di planet ini! Sudah kubilang, jangan remehkan kekuatan terasi udang asli!" Teorinya didukung oleh beberapa pamflet fotokopian buram yang ia sebarkan, menampilkan gambar piring terbang berbentuk ulekan raksasa.
+
+Larasati, di sisi lain, melihat fenomena ini sebagai sumber inspirasi yang tak ternilai. Kamarnya kini dipenuhi sketsa-sketsa mimpi buruk: ensiklopedia menganga, awan kapas basi, komite tempe yang berorasi. Ia bahkan mulai membuat instalasi seni di halaman depan rumahnya menggunakan bantal-bantal bekas yang ia kumpulkan dari tetangga, menatanya menjadi bentuk spiral raksasa yang ia sebut "Lelap yang Terjebak". "Ini bukan kutukan atau invasi alien," jelasnya pada Pak Juminten yang sedang mencoba mengukur medan magnet di sekitar patung bebek detektif dengan kompas pramuka tua. "Ini adalah manifestasi kecemasan kolektif kita terhadap absurditas kehidupan modern yang merembes ke alam bawah sadar. Atau mungkin... mungkin cat di patung bebek itu mengandung timbal?"
+
+Sementara itu, Ipung dan Odoy melihat peluang bisnis. Dengan sigap mereka mendirikan lapak darurat di ujung gang, menjual "Penangkal Mimpi Buruk Ampuh 7 Warna". Produk andalan mereka adalah kalung yang terbuat dari karet gelang warna-warni yang dijalin dengan beberapa lembar daun salam kering. "Dijamin asli, Bang!" seru Ipung kepada Pak Bronto. "Dibuat dari bahan alami pilihan, diramu dengan doa khusus oleh ahli spiritual dari lereng Gunung Salak palsu! Cukup pakai ini saat tidur, mimpi buruk auto minggat!" Harganya bervariasi, tergantung tingkat kepanikan calon pembeli. Anehnya, beberapa penduduk yang putus asa mulai membelinya.
+
+## Fokus pada Sang Detektif Berparuh
+
+Di tengah hiruk-pikuk teori dan kepanikan ringan ini, perhatian Pak Juminten secara bertahap mulai terfokus pada satu objek: patung bebek detektif. Patung ini berdiri agak menyendiri di dekat gerbang masuk gang, fedoranya miring menutupi sebagian matanya yang dicat hitam, seolah sedang mengamati semua yang terjadi dengan tatapan skeptis. Ada sesuatu yang janggal tentang bebek itu, sesuatu yang lebih dari sekadar pilihan kostumnya yang aneh.
+
+Pak Juminten ingat pernah melihat Pak Bronto, beberapa bulan lalu sebelum mimpi buruk dimulai, mencoba 'memperbaiki' kacamata hitam bebek itu yang pecah sebelah. Pak Bronto, dengan keahlian sulapnya yang meragukan, menggunakan semacam lem super kuat dan sepotong mika bekas dari kotak kaset lama. Hasilnya tidak rapi, dan sejak saat itu, jika didengarkan baik-baik pada malam hari yang sunyi, terdengar suara dengungan samar dari arah patung itu. Sangat samar, seperti nyamuk yang sedang bermeditasi di kejauhan. Kebanyakan orang mengabaikannya, menganggapnya suara gardu listrik atau dengung kulkas Bu Susi. Tapi Pak Juminten, dengan pendengarannya yang mulai menajam akibat terlalu sering mendengarkan kesunyian di perpustakaan, mulai curiga.
+
+Ia mencoba mendekati patung itu pada suatu malam, membawa serta kompas pramuka tuanya. Jarum kompas itu berputar liar ketika didekatkan ke kepala sang bebek detektif, terutama di area kacamata yang diperbaiki. "Aneh," gumamnya. "Medan magnet abnormal. Atau mungkin kompas ini memang sudah rusak sejak zaman Jambore Nasional 1978."
+
+Ia juga memperhatikan detail lain yang ia catat di buku "Proyek Morpheus Melati"-nya. Beberapa penduduk melaporkan mendengar suara dengungan samar dalam mimpi buruk mereka. Larasati melukiskan dengungan itu sebagai garis-garis zig-zag berwarna ungu neon. Pak Bronto mengklaim dengungan itu terdengar seperti kelinci panggungnya yang sedang mendengkur (sesuatu yang menurut ahli biologi kelinci sangat tidak mungkin).
+
+Kecurigaan Pak Juminten semakin kuat. Mungkinkah lem super kuat Pak Bronto, dikombinasikan dengan mika bekas dan mungkin sedikit sisa energi 'magis' yang gagal dari sang mantan pesulap, telah menciptakan semacam resonator frekuensi rendah yang mengganggu gelombang otak saat tidur? Teori itu terdengar gila, bahkan untuk standar Gang Melati Tujuh Warna. Tapi dalam situasi di mana ensiklopedia bisa mengejar orang dan tempe bisa berdemo, teori gila adalah satu-satunya jenis teori yang relevan.
+
+## Rapat Darurat dan Resolusi Tak Terduga
+
+Kepanikan mencapai puncaknya ketika Bu Susi bermimpi bahwa warungnya diambil alih oleh koalisi alien Kentang Rebus dan komite protes bahan pokok, yang kemudian mendirikan kedutaan besar antar-galaksi di sana dan hanya menjual sambal terasi sintetis. Ia terbangun dengan teriakan nyaring yang membangunkan separuh gang.
+
+"Cukup sudah!" seru Pak RT Gofur, seorang pria tambun berkumis tebal yang biasanya lebih peduli pada jadwal ronda daripada kondisi psikologis warganya. "Kita harus adakan rapat darurat! Malam ini juga di pos ronda! Wajib hadir! Bawa kopi dan gorengan masing-masing!"
+
+Rapat darurat itu berlangsung persis seperti yang bisa dibayangkan: kacau, penuh interupsi, dan sama sekali tidak produktif pada awalnya. Pak Juminten mencoba mempresentasikan temuannya tentang bebek detektif dan medan magnet abnormal, namun terinterupsi oleh Pak Bronto yang bersikeras melakukan ritual pengusiran arwah bebek karet menggunakan kartu remi dan semprotan nyamuk. Bu Susi membagikan pamflet barunya yang kini menyertakan denah pendaratan piring terbang ulekan di atap rumah Pak RT. Larasati mengusulkan untuk mengadakan pameran seni kolektif bertema mimpi buruk sebagai bentuk terapi. Ipung dan Odoy mencoba menjual 'Paket Hemat Penangkal Mimpi Buruk Keluarga' dengan diskon khusus rapat darurat.
+
+Di tengah kekacauan itu, Larasati, yang sedari tadi mengamati dari sudut sambil membuat sketsa wajah-wajah tegang di buku catatannya, tiba-tiba angkat bicara. Nadanya tenang, namun ada kilatan aneh di matanya, mungkin karena kurang tidur atau terlalu banyak menghirup uap cat minyak.
+
+"Teman-teman," katanya, suaranya memotong keriuhan. "Saya sudah mengamati ini semua. Mimpi-mimpi kita, teori-teori kita, bahkan usaha Ipung dan Odoy. Semuanya terhubung. Tapi mungkin kita melihatnya dari sudut pandang yang salah."
+
+Semua mata tertuju padanya. Bahkan Pak Bronto berhenti mengipasi kartu remi ke arah patung bebek terdekat.
+
+"Mungkin," lanjut Larasati, matanya kini tertuju pada patung bebek detektif di kejauhan, "masalahnya bukanlah mimpi buruk itu sendiri. Masalahnya adalah... kita terlalu memperhatikannya."
+
+Hening sejenak. Hanya suara jangkrik dan dengungan samar dari arah bebek detektif yang terdengar.
+
+"Maksudmu?" tanya Pak Juminten, mengerutkan kening.
+
+"Kita semua jadi terobsesi," jelas Larasati. "Pak Juminten dengan catatannya, Pak Bronto dengan kutukannya, Bu Susi dengan aliennya, saya dengan seni saya, bahkan Ipung dan Odoy dengan bisnisnya. Kita memberi makan ketakutan ini, membuatnya semakin besar dalam pikiran kita. Bagaimana jika... bagaimana jika kita abaikan saja?"
+
+"Abaikan?!" seru Bu Susi. "Bagaimana saya bisa mengabaikan ancaman invasi alien terhadap monopoli terasi saya?!"
+
+"Bukan begitu," Larasati tersenyum tipis. "Maksud saya, mari kita fokus pada hal lain. Lakukan sesuatu yang sama sekali tidak berhubungan. Sesuatu yang... absurd." Ia menunjuk ke arah patung bebek detektif. "Bagaimana kalau kita... beri dia teman?"
+
+Usulan itu begitu aneh, begitu tidak relevan, sehingga entah bagaimana terasa masuk akal dalam konteks Gang Melati Tujuh Warna. Setelah perdebatan singkat (yang sebagian besar berkisar pada jenis teman apa yang cocok untuk bebek detektif—apakah bebek koboi? Bebek ilmuwan? Atau mungkin flamingo plastik?), mereka memutuskan untuk bertindak.
+
+Malam itu juga, di bawah cahaya bulan purnama yang tampak sama bingungnya dengan para penduduk, mereka bergotong-royong. Pak Bronto, menggunakan sisa-sisa keahlian panggungnya, berhasil 'menyulap' sebuah patung flamingo taman berwarna merah muda menyala dari halaman belakang rumahnya yang terbengkalai. Dengan susah payah, mereka memindahkan flamingo itu dan meletakkannya tepat di samping bebek detektif. Mereka bahkan menambahkan topi bowler kecil yang terbuat dari kaleng bekas cat ke kepala flamingo itu, sebagai tanda persahabatan antar-spesies patung.
+
+## Pagi Setelahnya dan Ambiguitas yang Tersisa
+
+Keesokan paginya, suasana di Gang Melati Tujuh Warna terasa berbeda. Lebih ringan. Obrolan di warung Bu Susi kembali normal, berkisar pada harga cabai yang naik dan episode terbaru sinetron favorit mereka. Pak Juminten melaporkan tidur nyenyak tanpa gangguan ensiklopedia. Larasati bermimpi melukis matahari terbit yang indah, bukan sungai saus tomat. Bahkan Bu Susi mengaku hanya bermimpi hal biasa, seperti kehabisan kembalian receh.
+
+Apakah memindahkan flamingo itu yang berhasil? Apakah kehadiran teman baru telah 'menenangkan' energi negatif bebek detektif? Ataukah itu sekadar efek plasebo massal, tindakan absurd bersama yang mengalihkan fokus kolektif mereka dari mimpi buruk? Atau mungkin, seperti yang kemudian disadari Pak Juminten saat memeriksa kembali kompasnya, baterai senter kecil di dalam kompas itu memang sudah habis total, menyebabkan jarumnya berputar tak menentu sebelumnya? Dan dengungan samar itu? Ternyata berasal dari charger ponsel murah milik Odoy yang sering dicolokkan di pos ronda dan sedikit korslet.
+
+Tidak ada yang tahu pasti. Larasati, dalam catatan akhirnya untuk proyek seninya (yang kini menyertakan patung flamingo merah muda sebagai bagian dari instalasi "Lelap yang Terjebak"), menulis: "Mungkin mimpi buruk itu tidak pernah benar-benar ada di luar kepala kami. Mungkin Gang Melati Tujuh Warna hanyalah sebuah panggung kecil di mana absurditas kehidupan sehari-hari memutuskan untuk naik pentas sejenak di alam bawah sadar kami. Atau mungkin... mungkin bebek itu memang sedikit berhantu, tapi ia hanya kesepian."
+
+Ipung dan Odoy menghentikan penjualan 'penangkal' mereka, meskipun mereka menyimpan beberapa karet gelang dan daun salam 'untuk kenang-kenangan'. Pak Bronto kembali berlatih trik sulap sederhana, kali ini dengan target penonton kucing-kucing gang yang tampak tidak terkesan. Bu Susi, meskipun lega invasi alien tidak terjadi, diam-diam masih menyimpan beberapa pamflet ulekan terbangnya, 'untuk jaga-jaga'.
+
+Dan bebek detektif itu? Ia tetap berdiri di sana, kini ditemani oleh flamingo merah muda bertopi bowler. Kacamata hitamnya yang pecah sebelah masih menatap gang dengan tatapan misterius. Apakah ia menyimpan rahasia mimpi buruk itu? Atau ia hanyalah seonggok semen yang kebetulan didandani dengan buruk? Gang Melati Tujuh Warna tidak pernah benar-benar mendapatkan jawabannya. Dan mungkin, itulah bagian terbaik dari keseluruhan cerita. Misteri kecil yang tersisa di pojok terpencil kota, seperti aroma samar melati di udara malam, atau dengungan halus yang mungkin ada, mungkin juga tidak.
+
+---
+**Illustration:** "An absurdly dressed garden gnome detective (fedora hat, broken sunglasses, trench coat) standing next to a bright pink plastic flamingo also wearing a small bowler hat, in a dingy, forgotten cul-de-sac alleyway at night. Other weirdly dressed garden gnomes (astronaut, ballerina) are visible in the background gardens. The overall mood is surreal, slightly grimy, yet humorous. Style: quirky, detailed illustration with a touch of noir lighting."

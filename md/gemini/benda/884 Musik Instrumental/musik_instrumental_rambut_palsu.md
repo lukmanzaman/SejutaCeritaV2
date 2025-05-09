@@ -1,0 +1,106 @@
+# Harmoni Helaian Artifisial
+
+Kota Grimsburg bukanlah tempat yang Anda kunjungi untuk mencari pencerahan spiritual atau diskon pajak yang masuk akal. Orang-orang datang ke Grimsburg – jika mereka datang sama sekali, yang seringkali merupakan hasil dari kesalahan navigasi parah atau kehilangan taruhan yang sangat disesali – karena kota itu adalah episentrum global untuk hal-hal yang tidak terlalu penting namun diperebutkan dengan semangat yang biasanya hanya ditemukan pada perebutan wilayah kaya minyak atau kursi terakhir di kereta komuter jam sibuk. Salah satu ajang paling bergengsi, setidaknya menurut brosur pariwisata kota yang dicetak dengan tinta yang sedikit luntur dan menampilkan gambar walikota yang tampak curiga mirip kentang tumbuk, adalah Kompetisi Musik Instrumental Alternatif Tahunan. Tahun ini adalah edisi ke-42, sebuah angka yang entah bagaimana terasa kurang mengesankan daripada 41 atau 43.
+
+Dan di jantung pusaran ambisi musikal medioker ini berdirilah Bartholomew "Barty" Pringle, seorang pria yang nasibnya terjalin erat dengan dua hal: gelombang eter tak terlihat dari thereminnya, dan segumpal serat sintetis berwarna ungu elektrik yang bertengger di kepalanya seperti pudel yang baru saja tersengat listrik dan memutuskan untuk memulai karir di disko.
+
+## Kegelisahan Pra-Pentas dan Misteri Folikel Ungu
+
+Barty mondar-mandir di ruang ganti belakang panggung Aula Simfoni Serbaguna Reginald Piffle. Nama aula itu sendiri adalah sebuah monumen untuk optimisme yang salah tempat; 'simfoni' jarang terdengar di sana, dan 'serbaguna' tampaknya lebih sering merujuk pada kemampuannya untuk menjadi tuan rumah mulai dari pameran kaktus hingga konvensi kolektor tutup botol soda langka. Akustiknya, menurut para ahli (yang biasanya adalah teknisi suara paruh waktu yang juga merangkap sebagai tukang ledeng), lebih cocok untuk merekam suara lemari es yang rusak daripada Sonata Cahaya Bulan.
+
+"Ini dia, Grizelda," bisik Barty pada rambut palsu ungu yang tergeletak khusyuk di atas dudukan styrofoam. "Malam ini adalah malamnya. Demi koleksi kancing antik Nenek Pringle."
+
+Sekarang, penting untuk dicatat bahwa saya, sebagai narator yang berdedikasi untuk menyajikan fakta-fakta (seperti yang saya ingat, setidaknya), tidak sepenuhnya yakin mengapa menyelamatkan koleksi kancing antik memerlukan kemenangan dalam kompetisi theremin. Ada rumor yang beredar melibatkan kesepakatan naas dengan pegadaian yang dikelola oleh kembar siam yang hanya berkomunikasi melalui semafor, tapi sejujurnya, itu terdengar terlalu dibuat-buat bahkan untuk Grimsburg. Mungkin Barty hanya sangat menyayangi kancing-kancing itu. Atau mungkin dia hanya butuh alasan.
+
+Yang jelas, Barty Pringle tanpa Grizelda – nama yang entah bagaimana dia putuskan cocok untuk rambut palsu itu – adalah musisi yang kompeten tapi tidak spektakuler. Tangannya akan gemetar, nada-nadanya goyah seperti jeli di atas mesin cuci, dan ekspresi wajahnya akan mirip seseorang yang baru saja menyadari telah meninggalkan keran bak mandi menyala di rumah. Tapi begitu Grizelda terpasang dengan aman (menggunakan selotip dua sisi industri yang biasanya dipakai untuk menempelkan karpet di pesawat ulang-alik), sesuatu berubah. Jari-jarinya menari di udara dengan keanggunan tak terduga, thereminnya mengeluarkan melodi yang meliuk-liuk, meratap, dan terkadang terdengar seperti paus beluga yang sedang jatuh cinta. Dia menjadi... yah, *bagus*. Setidaknya cukup bagus untuk mencapai final Kompetisi Musik Instrumental Alternatif Tahunan ke-42 Kota Grimsburg.
+
+Asal-usul Grizelda sendiri diselimuti misteri, atau setidaknya, diselimuti oleh cerita Barty yang terus berubah. Versi paling populer, yang sering dia ceritakan setelah menenggak terlalu banyak limun jahe, melibatkan penemuan dramatis di tempat sampah di belakang gedung opera setelah pertunjukan Wagner yang sangat panjang dan membosankan. Versi lain menyebutkan warisan dari bibi buyutnya yang eksentrik, seorang penjinak singa sirkus yang juga pemain harpa paruh waktu. Saya pribadi curiga dia membelinya dari toko kostum diskon saat obral Halloween, tapi itu kurang memiliki nuansa dramatis. Ada label kecil yang tersembunyi di lapisan dalamnya, sesuatu tentang "Serat Akrilik Hyper-Resonant - Model 7G - Dibuat di [Nama Tempat Dicoret Tinta Hitam Permanen]". Detail yang mungkin tidak penting, tapi otak saya cenderung mencatat hal-hal seperti itu.
+
+Kegelisahan Barty diperparah oleh kehadiran bayangan yang mengintai di koridor belakang panggung: Profesor Alistair Crumplehorn. Jika Barty adalah antitesis dari musisi klasik, Crumplehorn adalah perwujudan kaku dari tradisi itu sendiri, dibungkus setelan wol tebal meskipun suhu di belakang panggung mirip sauna. Dia adalah seorang virtuoso organ pipa, seorang pria yang percaya bahwa musik mencapai puncaknya dengan Bach dan sejak itu terus menurun, terutama sejak penemuan alat musik elektronik dan, lebih buruk lagi, rambut palsu berwarna cerah.
+
+"Pringle," suara Crumplehorn memecah keheningan ruang ganti seperti es yang retak. Dia berdiri di ambang pintu, kumis palsunya yang lebat dan disisir rapi (dia memiliki koleksi untuk setiap suasana hati dan kondisi cuaca) sedikit bergetar karena jijik. Yang ini berwarna kastanye gelap dengan sedikit uban di ujungnya, menandakan 'penghinaan akademis'. "Bersiaplah untuk menyaksikan kejayaan harmoni sejati malam ini. Bukan lengkingan elektronikmu yang memekakkan telinga itu."
+
+"Profesor," balas Barty, mencoba terdengar percaya diri sambil secara naluriah merapikan Grizelda di kepalanya. "Semoga pipa terbaik Anda tidak tersumbat debu malam ini."
+
+"Debu adalah elemen alami, Pringle," dengus Crumplehorn. "Tidak seperti... *itu*." Dia menunjuk dengan dagunya ke arah Grizelda. "Sebuah penghinaan terhadap folikel di mana-mana."
+
+Ada ketegangan di antara mereka yang lebih tebal dari saus bechamel yang dibiarkan terlalu lama di atas kompor. Persaingan mereka legendaris di sirkuit kompetisi Grimsburg. Beberapa mengatakan itu dimulai ketika Barty secara tidak sengaja memainkan nada pembuka "Baby Shark" saat Crumplehorn sedang mencoba menjelaskan seluk-beluk kontrapung fuga. Yang lain bersikeras itu ada hubungannya dengan insiden di Pameran Kaktus tahun lalu yang melibatkan pot tanah liat, akordion, dan kesalahpahaman tentang siapa pemilik topi bowler terakhir. Saya? Saya pikir Crumplehorn hanya tidak suka orang yang tampak bersenang-senang saat bermusik. Dia juga tampak sedikit pucat hari ini, dan ada noda kecil berwarna kehijauan di ujung salah satu sisi kumisnya. Mungkin sisa bayam dari makan siangnya, atau mungkin sesuatu yang lain. Sulit dikatakan di bawah pencahayaan belakang panggung yang suram.
+
+## Juri Eksentrik dan Sabotase Halus
+
+Figur kunci lainnya dalam drama malam ini adalah juri tunggal, Anastasia Wigglebottom. Memilih juri tunggal adalah salah satu dari banyak keanehan birokrasi kompetisi Grimsburg, konon untuk "menjamin visi artistik yang koheren," yang dalam praktiknya berarti "hanya satu orang yang mau melakukannya tahun ini." Anastasia adalah mantan penari interpretatif yang karirnya berakhir secara tiba-tiba setelah insiden yang melibatkan tutu yang terlalu kaku, lampu sorot yang terlalu rendah, dan interpretasi yang terlalu literal tentang "Penerbangan Burung Bangkai." Sekarang, dia menyalurkan energi artistiknya untuk menilai kompetisi seperti ini.
+
+Metodologinya, sejujurnya, membingungkan. Dia membawa serangkaian alat yang tampak seperti campuran antara peralatan paranormal dan perlengkapan berkebun: garpu tala raksasa, prisma kristal, pengukur kelembaban, dan sesuatu yang tampak mencurigakan seperti pengocok telur bertenaga baterai. Dia menilai berdasarkan kriteria seperti "keselarasan aura", "resonansi warna", dan "dampak emosional pada tanaman hias terdekat" (dia selalu membawa pakis kecil bernama Ferdinand ke setiap acara).
+
+Saat Barty dan Crumplehorn saling melotot di koridor, Anastasia melayang melewati mereka, bergumam pada dirinya sendiri sambil mengayunkan pendulum kristal di atas cetakan program. "Hmm, ya... aura kertas ini agak magenta hari ini. Pertanda baik untuk penampilan berbasis kuningan, tapi mungkin kurang kondusif untuk instrumen berbasis eter... Menarik..." Dia tidak memperhatikan kedua finalis itu sama sekali.
+
+Malam semakin larut, dan ketegangan semakin terasa. Teknisi suara, seorang pria bernama Gary yang tampaknya lebih tertarik pada teka-teki silang di korannya daripada level suara, tiba-tiba mengeluh bahwa salah satu kabel mikrofon untuk organ Crumplehorn mengeluarkan suara dengungan aneh yang tidak bisa dijelaskan. "Kedengarannya seperti lebah yang sangat marah terperangkap dalam stoples selai," gumamnya sambil memukul-mukul kabel itu tanpa hasil. Crumplehorn langsung menuduh Barty melakukan sabotase elektronik.
+
+Tak lama kemudian, Barty menemukan bahwa salah satu tabung vakum cadangan untuk amplifier thereminnya pecah secara misterius di dalam kotaknya. Pecahannya membentuk pola yang aneh, hampir seperti... wajah menyeringai? Barty, tentu saja, menyalahkan Crumplehorn dan taktik kasarnya.
+
+Tak satu pun dari mereka tampaknya mempertimbangkan kemungkinan adanya pihak ketiga. Mungkin Gary si teknisi suara yang bosan? Mungkin Anastasia yang ingin sedikit 'meningkatkan dinamika dramatis'? Atau mungkin hantu Reginald Piffle, pendiri aula yang konon meninggal karena syok setelah mendengar solo klarinet bass yang sangat buruk pada tahun 1958 dan sekarang menghantui tempat itu, mengungkapkan ketidaksukaannya pada musik modern? Saya cenderung menyukai teori hantu, itu lebih menarik, meskipun kurang mungkin dibandingkan Gary yang ceroboh. Tapi siapa yang tahu? Di Grimsburg, batas antara yang absurd dan yang mungkin terjadi seringkali kabur seperti kacamata setelah berjalan di tengah hujan.
+
+## Klimaks Kromatik dan Kumis yang Mencurigakan
+
+Akhirnya, tiba saatnya penampilan final. Aula Simfoni Serbaguna Reginald Piffle dipenuhi penonton yang... beragam. Ada beberapa penggemar musik instrumental alternatif sejati, beberapa kerabat kontestan yang tampak bosan, sekelompok turis yang jelas tersesat, dan beberapa individu yang tampaknya hadir hanya karena pemanas ruangan di aula itu berfungsi lebih baik daripada di rumah mereka.
+
+Profesor Crumplehorn tampil lebih dulu. Dengan kesombongan seorang pria yang yakin alam semesta berputar di sekitar kunci C mayor, dia duduk di depan organ pipa raksasa yang mendominasi panggung. Organ itu sendiri adalah makhluk yang mengesankan, pipa-pipanya menjulang seperti menara krom katedral, tombol-tombol dan pedalnya tampak cukup rumit untuk meluncurkan satelit. Kumis 'penampilan megah'-nya (hitam legam, sedikit melengkung ke atas) terpasang sempurna.
+
+Dia memulai dengan Toccata dan Fugue dalam D minor karya Bach. Nada-nada agung menggema di aula, meskipun akustik yang meragukan membuatnya terdengar sedikit seperti Bach dimainkan di dalam kaleng biskuit besar. Penampilannya secara teknis brilian, tidak diragukan lagi. Setiap nada tepat, setiap frasa dieksekusi dengan presisi matematis. Tapi ada sesuatu yang kurang... jiwa? Atau mungkin hanya karena ekspresi wajahnya sepanjang penampilan mirip seseorang yang sedang menghitung pajak penghasilannya.
+
+Di tengah-tengah bagian fuga yang paling rumit, tiba-tiba terdengar suara *'twang'* yang keras, diikuti oleh keheningan yang canggung. Salah satu pipa terkecil, pipa piccolo bernada tinggi, tiba-tiba mengeluarkan kepulan asap kecil dan berhenti bersuara. Crumplehorn membeku sesaat, wajahnya memerah karena marah. Dia melotot ke arah Barty di sayap panggung, seolah menuduhnya menembakkan kacang polong ke pipa organ dengan ketapel tak terlihat. Dia berhasil menyelesaikan penampilannya, tetapi momentumnya jelas terganggu. Saya perhatikan noda kehijauan di kumisnya tampak sedikit lebih jelas di bawah lampu panggung. Hampir... berpendar? Aneh.
+
+Kemudian, giliran Barty. Saat dia berjalan ke tengah panggung, Grizelda si rambut palsu ungu tampak bersinar di bawah lampu sorot. Dia mengambil posisi di depan thereminnya, sebuah instrumen yang tampak sederhana namun misterius, pada dasarnya hanya sebuah kotak dengan dua antena. Tidak ada senar untuk dipetik, tidak ada tombol untuk ditekan, hanya udara kosong yang akan dia bentuk menjadi musik.
+
+Dia menarik napas dalam-dalam, menutup matanya sejenak, lalu tangannya mulai bergerak. Awalnya ragu-ragu, nada-nada pertama terdengar sedikit tentatif, seperti alien yang mencoba memesan kopi untuk pertama kalinya. Penonton berbisik-bisik. Crumplehorn menyeringai penuh kemenangan dari kursinya di barisan depan.
+
+Tapi kemudian, sesuatu terjadi. Barty tampak lebih rileks, jari-jarinya mulai menari dengan percaya diri. Melodi mulai mengalir, suara theremin yang melengking dan dunia lain memenuhi aula. Itu adalah komposisi orisinal Barty, sebuah karya berjudul "Elegi untuk Kaus Kaki yang Hilang di Pengering". Kedengarannya persis seperti judulnya: sedih, sedikit membingungkan, tetapi anehnya mengharukan. Suara itu meliuk dan berputar, kadang-kadang terdengar seperti seruling hantu, kadang-kadang seperti kucing yang sangat melankolis. Penonton terdiam, terpukau oleh keanehan pertunjukan itu. Bahkan Ferdinand si pakis milik Anastasia tampak sedikit bergoyang mengikuti irama (atau mungkin hanya karena AC).
+
+Barty sedang dalam puncaknya, tangannya bergerak semakin cepat, musiknya membangun crescendo yang surealis. Lampu panggung tampak meredup dan berkedip seiring dengan nada-nada tinggi. Dan saat itulah Grizelda, rambut palsu ungu itu, mulai... bersenandung. Bukan senandung kiasan, tapi senandung *literal*. Sebuah nada rendah yang beresonansi, harmonis dengan theremin, namun jelas bukan berasal dari instrumen itu. Beberapa helai rambut palsu bahkan tampak bergetar dan berdiri tegak, seolah merespons musik.
+
+Penonton terkesiap. Barty, terlalu asyik dengan penampilannya, tampaknya tidak menyadari keanehan folikel sintetiknya. Saya, sebagai narator Anda yang waspada, segera teringat label kecil itu: "Serat Akrilik Hyper-Resonant". Mungkinkah?
+
+Klimaksnya semakin dekat. Barty memainkan serangkaian arpeggio yang menusuk stratosfer, Grizelda bersenandung semakin keras, dan tepat pada saat itu... *klik*. Listrik di seluruh aula padam. Panggung menjadi gelap gulita. Theremin terdiam. Satu-satunya suara adalah desahan kolektif penonton dan gumaman marah Crumplehorn.
+
+## Pengungkapan di Kegelapan dan Resonansi Tak Terduga
+
+Kegelapan berlangsung selama beberapa detik yang terasa seperti keabadian. Kemudian, lampu darurat berkedip-kedip hidup, memandikan aula dalam cahaya oranye yang menakutkan. Di tengah panggung, Barty berdiri membeku, tangannya masih terangkat di udara. Grizelda, anehnya, masih tampak sedikit bercahaya dalam cahaya redup.
+
+"Sabotase!" raung Crumplehorn dari kursinya, melompat berdiri. "Ini jelas ulah Pringle! Mencoba menutupi kekurangan bakatnya dengan trik murahan!"
+
+"Saya tidak melakukan apa-apa!" balas Barty, suaranya bergema di keheningan yang tegang.
+
+"Cukup!" Suara Anastasia Wigglebottom memotong pertengkaran mereka. Dia berdiri di dekat panggung, memegang pengocok telur bertenaga baterainya yang sekarang berputar dengan kecepatan mengkhawatirkan dan mengeluarkan percikan api kecil. "Energi di ruangan ini benar-benar kacau! Resonansi kromatiknya rusak total!"
+
+Saat itulah sesuatu yang aneh terjadi. Dalam cahaya lampu darurat, noda kehijauan di kumis Profesor Crumplehorn mulai bersinar lebih terang. Itu bukan bayam. Itu adalah semacam... lumut berpendar? Dan kumis itu sendiri tampak sedikit... melorot di satu sisi.
+
+Tiba-tiba, Gary si teknisi suara, yang muncul entah dari mana dengan kunci inggris besar, menunjuk ke arah Crumplehorn. "Hei! Kumis Anda! Sama seperti lumut aneh yang menyumbat kabel mikrofon organ tadi!"
+
+Semua mata tertuju pada Crumplehorn. Dia tampak panik, tangannya secara refleks meraih kumisnya. Dan saat itulah kumis itu lepas seluruhnya, jatuh ke lantai dengan bunyi 'plop' yang basah, mengungkapkan bibir atas yang benar-benar polos dan segumpal lumut hijau berpendar yang menempel di lem perekatnya.
+
+"Itu... itu bukan kumis standar kompetisi!" seru Anastasia, menjatuhkan pengocok telurnya karena kaget. "Itu... Lumut Orkestra Phosphorescent! Spesies invasif yang diketahui mengganggu frekuensi audio tertentu! Dilarang keras menurut peraturan kompetisi pasal 7, sub-bagian G, paragraf 3!"
+
+Ternyata, Profesor Crumplehorn, dalam upayanya yang putus asa untuk memastikan kemenangannya, telah mencoba menggunakan lumut langka itu (yang dia dapatkan dari pasar gelap jamur eksotis) untuk menciptakan medan interferensi frekuensi rendah yang akan mengganggu penampilan theremin Barty. Dia tidak menyadari bahwa lumut itu juga bereaksi negatif terhadap frekuensi tinggi pipa organ piccolo-nya sendiri, menyebabkan pipa itu korsleting. Dan noda di kumisnya adalah spora lumut yang bocor. Dia adalah 'Invisible Hand' di balik sabotase pipa organnya sendiri, sebuah ironi yang sangat Grimsburgian.
+
+Dan pemadaman listrik? Itu ternyata disebabkan oleh Gary yang secara tidak sengaja menyambungkan mesin pembuat kopi baru di ruang kontrol ke sirkuit utama panggung saat mencoba membuat secangkir kopi di tengah penampilan Barty. Bukan sabotase, hanya ketidakkompetenan biasa.
+
+Tapi bagaimana dengan Grizelda yang bersenandung dan bercahaya?
+
+Anastasia, sekarang benar-benar bersemangat, mendekati Barty dan mengarahkan prismanya ke rambut palsu ungu itu. Cahaya lampu darurat terpecah menjadi spektrum warna yang berputar-putar. "Luar biasa!" serunya. "Serat Akrilik Hyper-Resonant! Saya pernah membaca tentang ini dalam jurnal kripto-tekstil! Serat ini bereaksi terhadap gelombang otak tertentu dan medan elektro-magnetik frekuensi tinggi, menciptakan umpan balik harmonik! Rambut palsu ini... secara harfiah beresonansi dengan musik Anda, Tuan Pringle! Dan dengan theremin itu sendiri!"
+
+Jadi, 'keajaiban' Grizelda bukanlah sihir atau kekuatan alien. Itu adalah fenomena akustik-psiko-sintetis yang aneh. Rambut palsu itu benar-benar *membantu* Barty bermain, bukan hanya karena efek plasebo, tapi karena fisika seratnya yang unik berinteraksi dengan theremin dan konsentrasi Barty. Label kecil itu adalah kunci sebenarnya.
+
+## Harmoni Akhir yang Aneh
+
+Dengan terungkapnya kecurangan Crumplehorn (dia didiskualifikasi dan dihukum membersihkan semua lumut dari aula dengan sikat gigi bekas) dan penjelasan ilmiah (atau sejenisnya) untuk Grizelda, Anastasia Wigglebottom menghadapi dilema penjurian. Penampilan Barty terputus.
+
+"Secara teknis," katanya sambil mengetuk-ngetuk dagunya dengan garpu tala, "penampilan tidak selesai. Namun, resonansi antara pemain, instrumen, dan... hiasan kepala... mencapai tingkat keselarasan aura yang belum pernah saya saksikan sebelumnya. Ferdinand bahkan menumbuhkan daun baru!" Dia menunjuk pakisnya, yang memang tampak sedikit lebih hijau.
+
+Keputusannya? Kompetisi dinyatakan seri antara Barty Pringle dan... Grizelda si rambut palsu. Ya, rambut palsu itu sendiri diberikan penghargaan khusus untuk "Kontribusi Harmonik Inovatif". Barty mendapatkan juara kedua (yang entah bagaimana masih cukup untuk menebus kancing neneknya, rupanya persyaratan pegadaian itu lebih fleksibel dari yang dikira).
+
+Dan begitulah Kompetisi Musik Instrumental Alternatif Tahunan ke-42 Kota Grimsburg berakhir. Barty Pringle, meskipun tidak menjadi juara pertama secara teknis, menjadi pahlawan lokal. Dia dan Grizelda menjadi duo yang tak terpisahkan, penampilan mereka selanjutnya menarik perhatian para penggemar musik aneh dan fisikawan akustik kuantum. Profesor Crumplehorn menghilang dari peredaran, rumor mengatakan dia pindah ke biara terpencil untuk merenungkan dosa-dosanya dan mungkin menumbuhkan kumis asli.
+
+Saya, narator Anda, duduk di bar dekat aula, menyeruput limun jahe dan merenungkan kejadian malam itu. Apakah Grizelda benar-benar hanya serat akrilik canggih? Atau adakah sesuatu yang lebih? Mengapa nama pembuatnya dicoret? Dan mengapa saya merasa seperti ada sepasang mata tak terlihat yang mengawasi seluruh proses dari balkon gelap, seseorang yang tangannya tidak pernah terlihat namun tampaknya menarik beberapa tali? Mungkin hantu Reginald Piffle benar-benar ada. Atau mungkin itu hanya efek limun jahe. Di Grimsburg, Anda tidak pernah bisa benar-benar yakin. Yang pasti, hidup jauh lebih menarik dengan sedikit ketidakpastian... dan rambut palsu ungu yang bersenandung.
+
+---
+**Illustration:** "An eccentric man, Barty Pringle, playing a theremin on a dimly lit stage, wearing a ludicrously large, glowing electric purple afro wig (Grizelda). The wig is visibly humming, with some strands standing on end emitting faint sparks. Beside the stage, a pompous man in a thick wool suit (Professor Crumplehorn) stares in horror and disbelief, his own fancy fake mustache lying on the floor next to him revealing a patch of glowing green phosphorescent moss on his upper lip. In the foreground, an odd judge (Anastasia Wigglebottom) excitedly measures the 'aura' around the purple wig with a bizarre handheld device resembling a powered egg whisk with a crystal attached, while a small fern in a pot sits nearby looking unusually perky. The style should be whimsical, absurd, and slightly cartoonish, capturing the bizarre energy of the scene in the style of humorous sci-fi illustrations."

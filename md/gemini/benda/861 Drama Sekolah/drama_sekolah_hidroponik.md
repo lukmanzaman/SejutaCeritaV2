@@ -1,0 +1,58 @@
+# Balada Selada Melankolis dan Tomat Peramal
+
+## Proyek Ambisius dan Aroma Pupuk yang Meragukan
+
+SMA Unggul Gemilang Prestasi, sebuah nama yang lebih merupakan aspirasi ketimbang deskripsi akurat, belum lama ini meluncurkan inisiatif terbarunya: Laboratorium Hidroponik Ultra-Modern "Hijau Ceria". Inisiatif ini, yang didanai oleh kombinasi rumit antara anggaran OSIS yang dipangkas dari ekskul drama (menyebabkan protes teatrikal singkat yang melibatkan spanduk berbahan taplak meja dan properti pedang dari kardus), sumbangan alumni yang tidak jelas motifnya, dan kemungkinan besar, penjualan aset sekolah yang tidak tercatat seperti proyektor tua dan kerangka anatomi bernama Pak Tulang, bertujuan untuk melambungkan citra sekolah dari "cukup lumayan" menjadi "wow, mereka punya tanaman dalam tabung bercahaya!".
+
+Kepala sekolah, seorang pria bernama Pak Agung Wibawa yang senyumnya lebih kaku dari papan tulis baru, mengumumkan Kompetisi Hidroponik Antar Kelas Perdana. Tujuannya, katanya dalam pidato yang terlalu panjang dan penuh metafora pertanian yang dipaksakan, adalah untuk "menyemai benih inovasi" dan "menuai prestasi gemilang". Yang tidak dia sebutkan adalah bahwa pemenang akan mendapat kehormatan merawat tanaman di lobi sekolah selama setahun penuh, sebuah tugas yang setara dengan menjaga agar debu tidak berani hinggap di piala perunggu ketua yayasan.
+
+Namun, bagi sebagian siswa, kompetisi ini lebih dari sekadar tugas bersih-bersih glorifikasi. Ini adalah medan perang.
+
+## Galih, Renata, dan Pertarungan Klorofil
+
+Di sudut biru, mewakili kelas XII IPA 3 yang terkenal ambisius (dan sedikit neurotik), adalah Galih Prahara. Galih adalah tipe siswa yang jadwal hariannya di-laminating, yang menganggap nilai 98 sebagai kegagalan pribadi yang memalukan, dan yang berbicara kepada tanaman selada hidroponiknya seolah-olah sedang membacakan monolog Shakespeare. Tanaman seladanya, jenis *Lactuca sativa* var. *Capitata Elektrika* (nama varietas yang ia ciptakan sendiri), dirawat dalam tabung nutrisi individual dengan pencahayaan LED spektrum penuh yang bisa diatur via aplikasi ponsel buatannya sendiri (versi beta, sering crash). Baginya, kemenangan bukan pilihan, tapi takdir yang harus dipaksakan pada alam semesta, atau setidaknya pada juri kompetisi.
+
+Di sudut merah, mewakili kelas XII IPS 2 yang terkenal santai tapi berbahaya (seperti kucing yang tidur di atas tumpukan dokumen penting), adalah Renata Kelana. Renata memiliki pendekatan yang berbeda. Dia melihat kompetisi ini sebagai studi kasus sosiologi yang menarik tentang tekanan teman sebaya dan ambisi yang salah arah. Tanaman tomat ceri hidroponiknya, jenis *Solanum lycopersicum* var. *Ceri Ceria Cerdas* (nama yang ia berikan sambil lalu), tumbuh dalam sistem rakit apung komunal yang tampak lebih santai. Renata tidak terlalu peduli pada kemenangan, tapi dia sangat menikmati mengamati kepanikan Galih. Dan, belakangan ini, tomatnya mulai menunjukkan bakat terpendam yang aneh.
+
+## Gejala-Gejala Ganjil di Tabung dan Rakit Apung
+
+Semuanya dimulai sekitar seminggu setelah Pak Broto Wiryawan, guru Biologi yang tampak lelah secara permanen dan mengajar seolah-olah sedang membacakan daftar belanjaan yang hilang, melakukan "pembersihan dan pemupukan rutin" di lab hidroponik. Pak Broto adalah pria yang baik hati, namun koordinasi tangan-matanya seringkali kalah bersaing dengan pikirannya yang sudah melayang ke rencana pensiun di desa terpencil yang belum ada sinyal internetnya.
+
+**Perspektif Galih:**
+"Tidak mungkin!" seru Galih pada suatu pagi Senin, menatap seladanya dengan ngeri. Daun-daun bagian bawah tanamannya, yang kemarin masih hijau segar penuh vitalitas juara, kini tampak sedikit layu, terkulai seolah-olah baru mendengar berita buruk tentang pasar saham sayuran. "Ini pasti sabotase! Renata! Aku tahu ini perbuatanmu!"
+Ia segera mengirim pesan panjang penuh tuduhan ke grup kelas, menuntut pengakuan dan menyertakan foto daun layu sebagai 'bukti'. Respons Renata hanya sebuah emoji mengangkat bahu.
+Hari berikutnya, setelah Galih mendapat teguran dari guru Matematika karena salah menghitung integral lipat tiga (sebuah peristiwa traumatis yang ia ratapi selama jam istirahat), seladanya semakin layu. Anehnya, ketika ia berhasil menjawab pertanyaan sulit di kelas Fisika dan mendapat pujian singkat dari guru, beberapa daun tampak sedikit lebih tegak. Galih mulai curiga tanamannya memiliki tingkat empati yang tidak wajar, atau mungkin hanya sangat, sangat dramatis. Ia memutuskan untuk mencoba memotivasi seladanya dengan pidato penyemangat setiap pagi, lengkap dengan kutipan inspirasional dan musik klasik yang menenangkan. Hasilnya beragam.
+
+**Perspektif Renata:**
+Renata pertama kali menyadari keanehan tomatnya saat kuis dadakan Sejarah. Malam sebelumnya, ia iseng mengeluh pada tanamannya tentang kemungkinan kuis. Pagi harinya, salah satu tomat ceri yang biasanya berwarna merah cerah berubah menjadi agak oranye dengan bintik-bintik ungu samar. Renata tidak terlalu memikirkannya, sampai guru Sejarah mengumumkan kuis dadakan tentang Revolusi Prancis. Renata, yang hanya belajar sekilas, secara mengejutkan berhasil menjawab sebagian besar pertanyaan dengan benar.
+Kejadian serupa terulang. Sebelum ulangan Ekonomi, tomatnya berubah menjadi kuning kehijauan. Sebelum presentasi Sosiologi, warnanya merah muda pucat. Renata mulai membuat catatan. Oranye-ungu berarti kuis/tes. Kuning-hijau berarti ulangan terjadwal. Merah muda pucat berarti presentasi. Tomatnya tampaknya telah menjadi sistem peringatan dini akademis pribadi. Ini jauh lebih berguna daripada menang kompetisi hidroponik. Ia mulai 'berkonsultasi' dengan tomatnya setiap pagi, sebuah ritual yang membuat teman sekelasnya mengira ia sudah terlalu banyak menghirup uap pupuk. Ia juga mulai menyebarkan rumor bahwa Galih berbicara pada seladanya karena kesepian, sebuah taktik pengalihan perhatian yang klasik.
+
+**Perspektif Pak Broto:**
+Pak Broto duduk di mejanya di sudut lab, mencoba mengabaikan ketegangan yang semakin terasa antara kubu IPA 3 dan IPS 2. Yang ia inginkan hanyalah ketenangan. Namun, ia tidak bisa menahan perasaan aneh bahwa ada sesuatu yang salah sejak pembersihan terakhir. Ia ingat betul, saat itu ia sedang sedikit terburu-buru karena harus mengejar episode terbaru sinetron kesayangannya, "Cinta Bersemi di Kebun Singkong". Ia membersihkan tangki nutrisi utama dengan sedikit lebih energik dari biasanya, menggunakan pembersih alga standar. Tapi kemudian... ia melihat botol pupuk 'NutriSubur UltraMax Plus' hampir kosong. Dalam kepanikan ringan, ia mencari-cari di lemari penyimpanan yang berantakan.
+Ia menemukan sebuah botol berisi cairan biru berlabel "Eksperimen Pertumbuhan Cepat - JANGAN DIGUNAKAN". Di sebelahnya ada sisa minuman energi merek "Semangat Membara 5000" yang ia minum kemarin, dan sekotak deterjen bubuk "Bersih Kinclong Wangi Melati" yang entah bagaimana bisa ada di sana. Dalam momen kebingungan yang dipicu oleh kafein dan keinginan untuk segera pulang, ia mungkin... atau mungkin tidak... secara tidak sengaja mencampurkan sedikit dari ketiga bahan tersebut ke dalam larutan pupuk utama sebelum mendistribusikannya ke sistem Galih dan Renata. Ia tidak yakin. Ingatannya agak kabur. Tapi aroma larutan pupuk hari itu memang sedikit aneh, seperti campuran antara buah tropis, bunga melati, dan keputusasaan ringan. Ia memutuskan lebih baik tidak memikirkannya. Toh, tanaman-tanaman itu tampak tumbuh subur, kalau bukan sedikit... ekspresif.
+
+## Hari Penjurian dan Kebenaran yang Menggelikan
+
+Hari penjurian tiba. Suasana di lab hidroponik tegang seperti senar biola yang ditarik terlalu kencang. Galih berdiri tegak di samping seladanya, yang hari itu secara misterius tampak sangat segar dan bersemangat (Galih semalaman memutar rekaman suara tawa bayi dan pidato motivasi). Renata berdiri santai di dekat rakit apungnya, di mana tomat-tomatnya bersinar merah cerah, kecuali satu yang berwarna pelangi mencolok (Renata curiga ini pertanda akan ada inspeksi mendadak dari dinas pendidikan, atau mungkin hanya efek samping overdosis 'konsultasi').
+
+Juri, yang terdiri dari Pak Agung Wibawa (yang tampak bosan), seorang ahli botani lokal (yang tampak bingung dengan aroma melati samar di udara), dan ketua OSIS (yang masih kesal karena anggaran ekskul drama dipotong), mulai berkeliling.
+
+Di depan stan Galih, Pak Agung bertanya, "Apa keunggulan tanaman Anda, Nak Galih?"
+Galih menarik napas dalam-dalam. "Keunggulannya, Bapak, adalah ketahanan emosionalnya! Selada ini telah melalui tekanan psikologis yang luar biasa akibat tuduhan tak berdasar dan atmosfer kompetisi yang toksik, namun ia tetap tegar! Ia adalah simbol..."
+Tepat pada saat itu, ketua OSIS tanpa sengaja menyenggol mikrofon, menyebabkan suara decitan keras. Seketika, selada Galih layu secara dramatis, semua daunnya terkulai seperti habis maraton. Galih memekik.
+
+Juri beralih ke stan Renata. "Dan tanaman Anda, Nak Renata?" tanya ahli botani, sambil mengernyit melihat tomat pelangi.
+"Tomat saya praktis," kata Renata datar. "Produktivitas tinggi, perawatan minimal. Dan tomat yang itu," ia menunjuk tomat pelangi, "memberi tahu saya bahwa kemungkinan besar akan ada pemeriksaan tas mendadak sepulang sekolah nanti, jadi sebaiknya simpan catatan contekan Anda dengan baik."
+Para juri saling pandang. Pak Agung berdehem.
+
+Tiba-tiba, Wati Gumilang, siswi pendiam dari kelas XI IPA 1 yang sering membantu Pak Broto di lab, maju ke depan. Ia memegang sebuah tablet yang menampilkan grafik analisis kimia yang rumit.
+"Maaf, Bapak-bapak, Ibu," katanya pelan. "Saya rasa saya tahu apa yang terjadi. Saya iseng menganalisis sampel larutan nutrisi minggu lalu. Sepertinya ada kontaminasi silang antara pupuk standar dengan... um... kafein konsentrasi tinggi, surfaktan anionik dari deterjen, dan senyawa tak dikenal yang kemungkinan berasal dari formula eksperimental."
+
+Semua mata tertuju pada Pak Broto, yang tiba-tiba tampak sangat tertarik pada pola lantai keramik. Ia bergumam pelan, "Oh, jadi itu sebabnya tanaman Pak Agung di lobi sekarang daunnya keriting setiap kali ada rapat yayasan yang alot..."
+
+Kebenaran yang absurd terungkap sudah. Bukan sabotase, bukan keajaiban botanikal, hanya sebuah kecelakaan kecil di laboratorium yang melibatkan guru yang lelah, minuman energi, dan deterjen. Campuran aneh itu rupanya membuat tanaman menjadi hipersensitif terhadap fluktuasi biokimiawi minor di udara yang disebabkan oleh... emosi dan stres kolektif para siswa. Selada Galih menjadi barometer melodrama sekolah, sementara tomat Renata menjadi bola kristal organik untuk urusan akademis.
+
+Kompetisi berakhir dengan kebingungan total. Tidak ada pemenang yang jelas. Galih bersikeras seladanya layak mendapat penghargaan khusus untuk "Penampilan Drama Terbaik oleh Sayuran". Renata menawarkan layanan prediksi kuis tomatnya dengan tarif per jam yang wajar. Pak Broto mengajukan permohonan pensiun dini keesokan harinya. Dan SMA Unggul Gemilang Prestasi? Mereka memutuskan untuk kembali fokus pada ekskul drama. Setidaknya, drama di sana lebih bisa diprediksi.
+
+---
+**Illustration:** "A melodramatic high school student named Galih Prahara, wearing an overly formal school uniform, is dramatically gesturing and orating towards a hydroponic lettuce plant which is theatrically wilting inside a high-tech glowing tube. Around him, other students look confused or amused. The setting is a sterile, futuristic-looking school hydroponics lab with other hydroponic setups visible. Style: humorous cartoon, slightly exaggerated character expressions, vibrant colors."

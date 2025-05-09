@@ -1,0 +1,90 @@
+# Balada Bohlam dan Tanduk Basah
+
+## Epidemi Pendar di Ceker Ayam Gemulai
+
+Pasar Ternak Ceker Ayam Gemulai, sebuah nama yang dipilih oleh komite penamaan yang jelas-jelas sedang mengalami krisis identitas kolektif atau sekadar kelebihan minum kopi luwak oplosan, biasanya adalah tempat yang dipenuhi aroma khas kombinasi jerami basah, harapan peternak, dan penyesalan pembeli impulsif. Selama bertahun-tahun, satu-satunya sumber cahaya buatan yang menerangi transaksi jual beli sapi lesu dan ayam hiperaktif adalah serangkaian bohlam pijar kuning-oranye yang menggantung lunglai dari kabel-kabel semrawut, mengeluarkan dengungan samar seolah mereka juga lelah dengan hiruk-pikuk pasar.
+
+Namun, suatu Selasa pagi yang udaranya lebih kental dari sup buntut basi, segalanya berubah. Sebuah memo, dicetak di atas kertas berwarna lavender yang mencolok dan beraroma melati sintetis murahan, ditempelkan dengan selotip di setiap tiang penyangga pasar. Memo itu, yang ditandatangani oleh entitas misterius yang hanya menyebut dirinya "Manajemen Puncak Yang Peduli Pencahayaan Masa Depan (MPYPPMM)", mengumumkan sebuah revolusi. Mulai minggu depan, semua, dan memo itu menekankan kata *semua* dengan huruf miring, tebal, dan garis bawah ganda yang agresif, sumber pencahayaan di Pasar Ternak Ceker Ayam Gemulai wajib diganti dengan Lampu Hemat Energi jenis "Pendar Biru Keabadian".
+
+Narator ini, yang kebetulan menemukan salinan memo tersebut terselip di antara iklan obat kuat tradisional dan brosur pinjaman tanpa agunan (yang sama-sama mencurigakan), merasa perlu menambahkan bahwa tidak ada penjelasan logis yang menyertai pengumuman tersebut. Tidak ada alasan efisiensi energi, tidak ada klaim ramah lingkungan, apalagi pertimbangan estetika. Hanya perintah. Pendar Biru Keabadian. Titik. Seolah-olah warna biru keabadian adalah solusi universal untuk segala masalah, mulai dari sapi kurang nafsu makan hingga inflasi harga telur puyuh. Beberapa pedagang, yang otaknya belum sepenuhnya terendam air ketuban saat lahir, berspekulasi ini adalah bagian dari konspirasi produsen kacamata hitam, tapi teori itu segera tenggelam dalam lautan kebingungan kolektif.
+
+Di tengah pusaran absurditas ini, berdirilah Pak Sobirin, seorang pria paruh baya yang garis-garis di wajahnya bukan hanya peta perjalanan hidup, tapi juga representasi grafis dari setiap kenaikan harga pakan ternak dalam dua dekade terakhir. Pak Sobirin adalah pedagang sapi. Bukan sembarang sapi, tapi sapi-sapi jenis "Limosin Lokal Super" yang menurutnya memiliki tatapan filosofis dan kemampuan unik untuk memprediksi cuaca (meskipun akurasinya seringkali setara dengan ramalan dukun cabul). Baginya, memo lavender itu adalah serangan personal terhadap tradisi dan akal sehat.
+
+"Pendar Biru Keabadian?" gerutunya pada Jempol, sapi jantan kesayangannya yang saat itu sedang asyik mencoba mengunyah sudut lapak bambunya. "Biru itu warna kesedihan, Pol. Warna langit sebelum badai. Mana ada sapi mau dibeli kalau mukanya kayak habis diputusin pacar?"
+
+Jempol, sebagai tanggapan, hanya melenguh panjang, yang bisa diartikan sebagai persetujuan mendalam atau sekadar permintaan rumput segar. Sapi memang makhluk yang sulit ditebak. Satu hal yang pasti tentang Jempol, dan ini adalah detail yang sering diabaikan namun akan menjadi penting, adalah kecintaannya yang luar biasa pada mengunyah benda-benda berserat panjang dan bertegangan listrik. Kabel lampu pijar lama di kandang Sobirin sudah beberapa kali menjadi korban gigitan iseng Jempol, menghasilkan percikan api kecil yang untungnya selalu padam sebelum sempat membakar seluruh pasar. Kebiasaan ini, menurut Pak Sobirin, adalah bentuk kritik Jempol terhadap kualitas instalasi listrik pasar yang serampangan. Narator ini, bagaimanapun, mencurigai Jempol hanya menyukai sensasi kesemutan di lidahnya.
+
+## Sang Ratu Bohlam dan Profesor Misterius
+
+Jika Pak Sobirin adalah representasi resistensi pasif, maka Jeng Kelinci (bukan nama sebenarnya, tapi julukan yang melekat karena kegemarannya memakai bando telinga kelinci saat berjualan ayam potong) adalah perwujudan antusiasme fanatik. Jeng Kelinci, seorang wanita dengan energi setara lima ekor ayam jago yang baru disuntik kafein, menyambut era Pendar Biru Keabadian dengan tangan terbuka dan dompet tertutup rapat (karena dia berhasil mendapatkan pasokan bohlam pertama dengan harga diskon dari sumber yang dirahasiakan).
+
+"Ini bukan sekadar lampu, Pak Sobirin!" serunya suatu pagi, sambil memegang sebuah bohlam Pendar Biru Keabadian seolah itu adalah artefak suci. Cahayanya yang dingin dan agak steril memantul di kacamata tebalnya, memberikan kesan ilmuwan gila yang baru saja menemukan cara mengubah kotoran ayam menjadi emas batangan. "Ini adalah simbol kemajuan! Status! Kandang saya sekarang tampak seperti berasal dari masa depan. Ayam-ayam saya jadi lebih produktif, telurnya lebih bulat sempurna!"
+
+Pak Sobirin menatap kandang Jeng Kelinci. Memang benar, kandangnya bermandikan cahaya biru yang intens, membuat ayam-ayamnya terlihat seperti figuran dalam film fiksi ilmiah anggaran rendah. Produktif? Mungkin. Bulat sempurna? Pak Sobirin ragu telur bisa merasakan tekanan sosial untuk menyesuaikan bentuknya.
+
+"Lebih mirip kamar mayat, kalau menurutku," gumam Sobirin pelan, cukup pelan agar hanya Jempol yang mendengarnya. Jempol melenguh lagi, kali ini terdengar agak muram. Mungkin dia setuju.
+
+Ketegangan antara kubu skeptis Pak Sobirin dan kubu fanatik Jeng Kelinci semakin memanas ketika muncul sosok baru di pasar: Professor Arquimedes Lumeno. Professor Lumeno, seorang pria dengan janggut terpelihara rapi (terlalu rapi untuk seseorang yang mengaku sering 'bermeditasi di bawah cahaya bulan purnama'), jas laboratorium yang tampak terlalu bersih untuk lingkungan pasar ternak, dan aksen bicara yang merupakan campuran membingungkan antara logat Jawa medok dan aksen Skandinavia palsu, tiba-tiba mendirikan podium kecil di dekat gerbang masuk.
+
+Di atas podiumnya, dikelilingi oleh tumpukan kotak bohlam Pendar Biru Keabadian (yang kemasannya, jika diperhatikan seksama, memiliki logo kecil berbentuk tapal kuda terbalik di sudut kanan bawah – detail yang luput dari perhatian hampir semua orang kecuali narator ini yang memang punya banyak waktu luang untuk memperhatikan hal-hal remeh), Professor Lumeno memberikan ceramah harian tentang 'Keajaiban Spektrum Biru Dingin'.
+
+"Saudara-saudara peternak yang tercerahkan!" mulainya setiap pagi, suaranya menggema melalui pengeras suara bertenaga aki yang sering mengeluarkan bunyi *kresek-kresek*. "Cahaya biru ini bukan sekadar penerangan! Ia beresonansi dengan *chi* alami ternak Anda! Ia menenangkan sapi yang gelisah, meningkatkan libido kambing, dan bahkan membuat bulu domba lebih halus dan mudah dipintal menjadi sweter anti-alergi!"
+
+Klaim-klaimnya semakin hari semakin liar. Minggu berikutnya, ia mengklaim Pendar Biru Keabadian bisa menyembuhkan kembung pada kerbau dan mencegah ayam dari kebiasaan mematuk temannya sendiri. Tentu saja, semua ini bisa dicapai hanya jika Anda membeli bohlam *asli* darinya, yang ia jual dengan harga sedikit lebih mahal karena, menurutnya, "telah diberkati secara personal melalui ritual kuantum-fotonik."
+
+Pak Sobirin sangat curiga. "Ritual kuantum-fotonik itu apa? Bunyinya seperti alasan untuk menaikkan harga," katanya pada Waskito, petugas pasar yang malang.
+
+Waskito, seorang pria kurus dengan kumis tipis yang tampak selalu bergetar karena gugup atau kekurangan kafein, hanya bisa menggaruk kepalanya yang tidak gatal. "Saya tidak tahu, Pak. Aturannya bilang pakai Pendar Biru. Tidak bilang harus diberkati atau tidak. Tapi memo lavender itu datangnya dari 'Manajemen Puncak'. Siapa mereka saja saya tidak tahu. Saya hanya menjalankan tugas." Waskito tampak sama bingungnya dengan semua orang, mencoba menavigasi lautan birokrasi absurd ini dengan kompas yang jelas-jelas rusak.
+
+Narator ini, setelah melakukan investigasi mendalam (membaca gosip di warung kopi belakang pasar), mendengar desas-desus bahwa 'Manajemen Puncak' sebenarnya adalah Kepala Pasar sendiri, Pak Broto, seorang pria tambun penyendiri yang jarang menampakkan diri dan kabarnya membuat keputusan penting berdasarkan interpretasi mimpi atau saran dari kucing kesayangannya yang bernama Chairman Meow. Jika ini benar, maka seluruh kekacauan Pendar Biru ini mungkin dipicu oleh mimpi Pak Broto tentang alien biru yang menawar sapinya dengan harga tinggi. Tapi ini hanya spekulasi, tentu saja. Kebenaran di Pasar Ceker Ayam Gemulai seringkali lebih licin dari belut yang baru dimandikan oli.
+
+## Kompetisi Berkilau dan Sabotase Halus
+
+Seolah situasi belum cukup absurd, 'Manajemen Puncak' (atau Pak Broto dan Chairman Meow, tergantung siapa yang Anda percaya) mengeluarkan memo lavender kedua. Kali ini, mengumumkan diadakannya "Kompetisi Kandang Paling Hemat Energi & Berkilau Tingkat Pasar Ceker Ayam Gemulai". Hadiah utamanya? Sebuah piala berbentuk Sapi Emas (yang kemudian terungkap terbuat dari plastik disemprot cat emas murahan) dan hak eksklusif untuk menggunakan toilet petugas pasar selama sebulan penuh (sebuah privilese yang nilainya jauh melampaui piala emas imitasi tersebut).
+
+Kompetisi ini sontak menyulut api persaingan, terutama antara Jeng Kelinci dan beberapa pedagang ambisius lainnya. Kandang-kandang mulai dihias dengan instalasi lampu Pendar Biru yang semakin rumit dan boros energi (ironis, mengingat nama kompetisinya). Ada yang membuat formasi lampu berbentuk ayam raksasa, ada yang memasang lampu kelap-kelip seperti diskotek murahan era 80-an. Pasar ternak kini lebih mirip taman hiburan gagal daripada tempat transaksi hewan.
+
+Jeng Kelinci, tentu saja, menjadi yang paling bersemangat. Kandang ayamnya kini dilengkapi dengan bola disko mini yang memantulkan cahaya biru ke segala arah, ditambah sistem suara yang memutar lagu-lagu pop versi instrumental dengan tempo lambat, yang menurutnya "meningkatkan vibrasi positif telur".
+
+Pak Sobirin, di sisi lain, semakin tertekan. Dia hanya ingin menjual sapinya dan pulang. Tapi tekanan sosial dan tatapan mencemooh dari Jeng Kelinci memaksanya ikut serta. Dengan enggan, dia membeli beberapa bohlam Pendar Biru Keabadian dari Professor Lumeno (karena hanya itu yang tersedia dan dia malas mencari ke tempat lain). Dia memasangnya asal-asalan di kandang Jempol.
+
+Malam sebelum penjurian, terjadi serangkaian insiden 'kecelakaan' kecil. Kabel lampu di kandang saingan utama Jeng Kelinci tiba-tiba putus (terlihat seperti bekas gigitan rapi). Beberapa bohlam di kandang lain ditemukan pecah misterius. Kecurigaan mengarah ke mana-mana, tapi tidak ada bukti. Jeng Kelinci tersenyum penuh arti, sementara Professor Lumeno mengamati dari kejauhan dengan ekspresi yang sulit dibaca.
+
+Pak Sobirin, yang terlalu sibuk mengkhawatirkan Jempol yang tampak murung di bawah cahaya biru steril, tidak terlalu peduli dengan sabotase itu. Dia hanya ingin kompetisi ini cepat berakhir. Namun, saat memeriksa kemasan bohlam yang baru dibelinya dari Professor Lumeno, dia tanpa sengaja memperhatikan logo kecil tapal kuda terbalik itu. Entah kenapa, logo itu terasa familiar. Dia pernah melihatnya di suatu tempat... tapi di mana? Ingatannya terasa kabur, seperti layar televisi rusak yang menampilkan semut berjalan. Ah, mungkin hanya perasaannya saja. Narator ini, yang tahu lebih banyak, hanya bisa tersenyum simpul. Kebenaran seringkali tersembunyi di tempat paling jelas, tertutup oleh distraksi dan ketidakpedulian.
+
+## Klimaks Pendar Biru dan Kebenaran yang Licin
+
+Hari penjurian tiba. Udara dipenuhi ketegangan, aroma kompetisi, dan tentu saja, aroma khas pasar ternak yang tak terhindarkan. Juri, yang terdiri dari Waskito (yang tampak lebih gugup dari biasanya), seorang ibu-ibu PKK dari desa sebelah yang terkenal ahli dalam menilai kerapian (meskipun tidak jelas apa hubungannya dengan lampu hemat energi), dan seekor kambing bernama Profesor Janggut (dipilih karena dianggap memiliki 'selera estetika yang netral'), mulai berkeliling.
+
+Kandang Jeng Kelinci adalah pemberhentian pertama. Cahaya biru menyilaukan, bola disko berputar, musik instrumental mengalun. Ayam-ayamnya tampak sedikit pusing tapi berusaha tetap tenang. Jeng Kelinci mempresentasikan 'konsep' kandangnya dengan penuh semangat, menggunakan istilah-istilah seperti "sinergi foton" dan "harmonisasi bio-elektrik". Ibu PKK tampak terkesan (atau mungkin hanya silau), Waskito mencatat sesuatu dengan tangan gemetar, dan Profesor Janggut si kambing mulai mengunyah brosur Pendar Biru Keabadian milik Jeng Kelinci.
+
+Kemudian, tiba giliran kandang Pak Sobirin. Dibandingkan kemewahan kandang lain, kandangnya tampak... menyedihkan. Hanya beberapa bohlam biru tergantung asal-asalan. Jempol berdiri di sudut, mengunyah jerami dengan ekspresi bosan. Pak Sobirin hanya mengangkat bahu.
+
+"Ya beginilah," katanya singkat. "Yang penting sapinya sehat."
+
+Saat juri hendak berpindah, tiba-tiba terjadi sesuatu. Jempol, mungkin karena bosan dengan jerami atau terprovokasi oleh cahaya biru yang monoton, mendekati salah satu kabel lampu Pendar Biru yang menjuntai rendah. Sebelum Pak Sobirin sempat mencegah, Jempol mulai mengunyah kabel itu dengan penuh semangat.
+
+"Jempol, jangan!" teriak Sobirin panik.
+
+Terlambat. Percikan api biru menyambar, diikuti oleh bunyi *zzzzttt* yang keras. Tapi bukannya padam, semua lampu Pendar Biru Keabadian di seluruh pasar – di kandang Sobirin, Jeng Kelinci, dan semua pedagang lainnya – tiba-tiba mulai berkedip liar. Bukan kedipan biasa, tapi kedipan sinkron yang membentuk pola aneh, hampir seperti... kode morse? Cahaya biru berubah menjadi merah, lalu hijau, lalu kembali biru, dalam ritme disko yang hingar-bingar.
+
+Musik instrumental di kandang Jeng Kelinci tiba-tiba berganti menjadi lagu dangdut koplo dengan volume maksimal. Bola diskonya berputar semakin cepat. Ayam-ayam Jeng Kelinci mulai berkotek panik dan berlarian tak tentu arah. Sapi-sapi di kandang lain melenguh bingung, beberapa bahkan mulai menggerakkan kaki mereka seolah ingin berjoget. Kambing Profesor Janggut melompat ke atas meja juri dan mulai mengembik mengikuti irama dangdut.
+
+Kekacauan total.
+
+Di tengah hiruk-pikuk itu, Pak Sobirin melihat Professor Arquimedes Lumeno mencoba menyelinap pergi. Tapi perhatian Sobirin teralih pada kemasan bohlam yang tadi sempat diperhatikannya. Logo tapal kuda terbalik! Dia ingat sekarang! Logo itu sama persis dengan logo perusahaan pakan ternak pesaing yang terkenal licik dan sering menggunakan taktik kotor untuk menjatuhkan lawannya!
+
+"Professor!" teriak Sobirin, tapi suaranya tenggelam dalam kebisingan.
+
+Tiba-tiba, Waskito, yang entah bagaimana berhasil naik ke atas tumpukan karung pakan, berteriak melalui pengeras suara aki yang secara ajaib masih berfungsi: "Tenang! Tenang semua! Menurut... menurut memo susulan yang baru saya terima via pos kilat merpati... ini semua adalah bagian dari... eh... *fitur tersembunyi* Pendar Biru Keabadian! Fitur 'Pesta Ternak Kejutan' untuk merayakan... eh... Hari Apresiasi Lumbung Nasional!"
+
+Tidak ada yang percaya, tentu saja. Tapi karena tidak ada penjelasan yang lebih baik, dan musik dangdutnya cukup enak buat bergoyang, perlahan-lahan kepanikan mereda menjadi kebingungan yang meriah. Kompetisi dibatalkan (atau mungkin dimenangkan oleh Jempol secara default, tidak ada yang yakin).
+
+Professor Lumeno berhasil menghilang tanpa jejak, meninggalkan tumpukan kotak bohlamnya yang kini tampak sangat mencurigakan. Apakah dia agen sabotase dari perusahaan pakan ternak pesaing, menggunakan lampu disko untuk membuat ternak stres dan menurunkan reputasi pasar? Apakah 'Manajemen Puncak' alias Pak Broto benar-benar merencanakan 'Pesta Ternak Kejutan' ini karena mimpi anehnya? Atau apakah ini semua hanyalah serangkaian kebetulan absurd yang dipicu oleh seekor sapi pengunyah kabel?
+
+Narator ini, yang mencoba mengumpulkan kepingan cerita dari berbagai saksi mata yang saling bertentangan (termasuk seekor ayam yang mengklaim melihat Professor Lumeno berubah menjadi kelinci raksasa), tidak bisa memberikan jawaban pasti. Yang jelas, sejak hari itu, Pasar Ternak Ceker Ayam Gemulai tidak pernah sama lagi. Lampu Pendar Biru Keabadian tetap terpasang, tapi sesekali, tanpa peringatan, mereka akan mulai berkedip liar dan memutar musik dangdut selama beberapa menit sebelum kembali normal. Para pedagang akhirnya menerimanya sebagai bagian dari 'keunikan' pasar. Pak Sobirin bahkan mengklaim Jempol kini bisa memprediksi kapan 'Pesta Ternak Kejutan' akan dimulai. Jeng Kelinci, meskipun kecewa kompetisinya gagal, menemukan pasar baru untuk telur ayam 'disko' miliknya.
+
+Dan di suatu tempat, mungkin di kantor mewah berlogo tapal kuda terbalik, atau mungkin di rumahnya yang tenang bersama Chairman Meow, seseorang tersenyum puas. Atau mungkin juga tidak. Di dunia yang diterangi Pendar Biru Keabadian, kepastian adalah komoditas langka.
+
+---
+**Illustration:** "An absurdly chaotic scene at a traditional Indonesian livestock market at night. A large, philosophical-looking bull named Jempol is enthusiastically chewing on a sparking blue electrical wire connected to overly bright, sterile blue LED bulbs hanging haphazardly. All the blue LED bulbs in the market are flashing erratically like disco lights (red, green, blue patterns). Chickens are running frantically in a nearby coop adorned with a mini disco ball. Other cows look confused, some tapping their hooves rhythmically. A panicked middle-aged farmer (Pak Sobirin) is trying to pull the bull away. A competitive woman in a rabbit-ear headband (Jeng Kelinci) looks furious amidst her disco-lit chicken coop. In the background, a shady 'professor' in a too-clean lab coat (Professor Lumeno) is subtly trying to sneak away. A nervous market official (Waskito) is standing on sacks, shouting into a crackling megaphone. A goat wearing a judge's ribbon is standing on a table bleating along to imaginary music. The overall atmosphere is pure, colorful, technological absurdity clashing with the rustic market setting."

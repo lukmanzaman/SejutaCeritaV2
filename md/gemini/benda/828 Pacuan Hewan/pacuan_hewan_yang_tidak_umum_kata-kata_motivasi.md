@@ -1,0 +1,108 @@
+# Balada Kumbang Motivasi dan Spiral Kebingungan
+
+## Gembrong Gempita dan Ambisi Fauna Miniatur
+
+Gembrong Gempita bukanlah kota yang akan Anda temukan di peta pariwisata standar. Brosur-brosur wisata cenderung melewatkannya, mungkin karena editornya kehabisan sinonim untuk kata 'aneh' atau 'sedikit mengganggu'. Kota ini memiliki obsesi yang unik dan agak membingungkan terhadap kompetisi. Bukan kompetisi biasa seperti balap karung atau lomba makan kerupuk, meskipun mereka juga punya itu (dengan variasi menggunakan karung goni bekas pupuk kandang dan kerupuk rasa durian fermentasi). Tidak, Gembrong Gempita berspesialisasi dalam kompetisi yang melibatkan fauna—fauna yang biasanya lebih sering ditemukan di bawah batu atau di sudut gelap lemari dapur daripada di lintasan balap.
+
+Penduduk Gembrong Gempita percaya bahwa setiap makhluk, sekecil atau selendir apa pun, memiliki potensi terpendam untuk meraih kejayaan kompetitif. Keyakinan ini, yang didorong oleh campuran antara kebosanan kronis dan interpretasi yang sangat liberal terhadap teori evolusi, melahirkan acara tahunan yang paling dinanti: Pesta Prestasi Fauna Absurda. Dan puncak dari pesta ini adalah, tentu saja, Pacuan Akbar Hewan Tak Lazim.
+
+Tahun ini, sorotan utama jatuh pada kategori yang baru dan sangat dinanti: Pacuan Kumbang Badak Atlas Pembawa Beban Motivasi. Ide ini, yang lahir di benak Komite Perencanaan Kompetisi Absurd Gembrong Gempita (KPKAG) setelah sesi curah pendapat larut malam yang melibatkan terlalu banyak kopi luwak dan sedikit sekali tidur, dianggap sebagai puncak inovasi kompetitif. Tujuannya, menurut pamflet resmi yang dicetak miring pada kertas daur ulang berwarna ungu pucat, adalah "untuk menguji ketahanan fisik dan mental serangga dalam menghadapi tantangan metaforis kehidupan melalui beban literal kebijaksanaan". Atau, dalam bahasa awam, melihat kumbang mana yang bisa menyeret buku motivasi mini paling cepat melintasi garis finis.
+
+## Arena Prestasi Fauna Absurda: Sebuah Pengantar (yang Mungkin Tidak Akurat)
+
+Izinkan saya, Profesor Agapitus Linglung, ilmuwan terkemuka (setidaknya di tiga blok sekitar laboratorium saya) dan pencipta Serum Semangat Serangga™ yang revolusioner, untuk memberikan sedikit gambaran tentang arena megah ini. Arena Prestasi Fauna Absurda, atau APFA seperti yang kami sebut dengan penuh kasih sayang (dan untuk menghemat tinta), adalah sebuah mahakarya arsitektur… yah, semacam mahakarya. Dibangun dari kayu lapis bekas, beberapa terpal pinjaman, dan optimisme yang berlebihan, arena ini memiliki lintasan melingkar sepanjang—jika pengukuran saya benar setelah gelas ukur ketiga—sekitar lima belas meter.
+
+Lintasan ini, yang dibuat dengan hati-hati dari campuran tanah liat lokal dan serbuk gergaji (untuk cengkeraman optimal, tentu saja), memiliki lebar yang cukup untuk menampung sekitar sepuluh kumbang badak yang berjalan berdampingan, asumsi kumbang-kumbang tersebut bersedia bekerja sama, sebuah asumsi yang jarang terbukti benar dalam praktik. Tribun penonton, yang lebih mirip tumpukan bangku piknik yang tidak stabil, mengelilingi lintasan, dipenuhi oleh warga Gembrong Gempita yang antusias, bersenjatakan teropong opera murahan dan kantong-kantong berisi kuaci berbagai rasa eksotis (ras rendang pedas adalah favorit tahun ini).
+
+Atmosfer di APFA selalu meriah, dipicu oleh kombinasi unik antara antisipasi kompetitif dan kebingungan ringan tentang apa sebenarnya yang sedang terjadi. Komentator resmi, Pak Sentot Suara Serak, biasanya berusaha keras menjaga semangat penonton dengan deskripsi penuh semangat tentang aksi… atau ketiadaan aksi… di lintasan, seringkali harus mengisi waktu dengan anekdot panjang tentang masa mudanya sebagai penjual perangko keliling. Dan tentu saja, ada saya, Profesor Agapitus Linglung, yang biasanya hadir untuk mengamati efek luar biasa dari Serum Semangat Serangga™ saya pada para kontestan—sebuah serum yang dirancang untuk membangkitkan potensi tersembunyi… meskipun kadang-kadang potensinya sedikit terlalu tersembunyi atau muncul dalam bentuk yang agak tak terduga. Tapi, hei, itulah sains! Selalu penuh kejutan.
+
+## Memperkenalkan Para Gladiator Berkaki Enam (dan Pelatihnya)
+
+Di antara kerumunan kumbang yang berbaris gugup (atau mungkin hanya diam karena memang sifat kumbang begitu) di garis start, dua kontestan menarik perhatian khusus. Yang pertama adalah Atlas Perkasa, seekor Kumbang Badak Atlas jantan yang mengkilap dengan cula yang tampak mengesankan, meskipun sedikit miring ke kiri. Pelatihnya adalah Joko "Joki Jempol" Pangaribuan, seorang pria dengan kumis melintang dramatis dan keyakinan teguh pada kekuatan afirmasi positif. Joko menghabiskan sebagian besar waktunya membisikkan kutipan-kutipan dari buku-buku pengembangan diri ke antena Atlas Perkasa. Kumbangnya, sebagai beban motivasi, menyeret miniatur buku bersampul kulit imitasi berjudul "Meraih Puncak Sukses dalam 10.000 Langkah Lambat". Buku ini tampak mencurigakan berat untuk seekor kumbang.
+
+Saingan utamanya adalah Raksasa Ringkih, kumbang lain yang ukurannya sedikit lebih kecil tapi memiliki tatapan mata (jika kumbang bisa dibilang punya tatapan) yang tampak lebih… kosong. Pelatihnya adalah Bejo "Si Batu" Santoso, seorang pria pendiam yang berkomunikasi terutama melalui dengusan dan tatapan tajam. Metode pelatihannya melibatkan diet ketat berupa remah-remah roti basi pilihan dan keheningan yang mengintimidasi. Bejo percaya bahwa motivasi adalah konsep borjuis yang tidak relevan bagi dunia serangga. Beban Raksasa Ringkih adalah buku mini yang lebih tipis, berjudul "Cukup Jalan Saja, Nanti Juga Sampai (Mungkin)".
+
+Di pinggir lintasan, mengamati dengan mata setajam elang (atau mungkin burung gereja yang sangat fokus), adalah Ratmi "Ratu Taruhan" Wulandari. Dengan kalkulator antik bertenaga uap mini yang mengeluarkan kepulan asap tipis setiap kali tombolnya ditekan, Ratmi adalah pusat dari ekosistem perjudian mikro di APFA. Dia tidak peduli pada filosofi pelatihan Joko atau Bejo; yang dia pedulikan hanyalah peluang, margin, dan memastikan tidak ada yang mencoba menukar kumbang mereka dengan replika plastik di tengah balapan (itu pernah terjadi tahun lalu, melibatkan kategori lomba lari siput).
+
+## Serum Semangat Serangga dan Sebuah Poster Norak
+
+Ah, Serum Semangat Serangga™ saya! Sebuah mahakarya biokimia, jika boleh saya katakan sendiri. Dibuat dari ekstrak bunga pukul empat langka, sedikit kafein sintetis, dan sejumput bahan rahasia yang bahkan saya sendiri lupa komposisinya (saya seharusnya menuliskannya), serum ini dirancang untuk meningkatkan fokus, stamina, dan kemauan kompetitif pada subjek artropoda. Hasilnya, secara umum, positif. Kumbang-kumbang tampak… lebih waspada? Mungkin sedikit lebih gelisah? Sulit untuk memastikan tanpa peralatan EEG mini, yang sayangnya masih dalam tahap pengembangan (dan terus-menerus digerogoti oleh subjek uji coba laboratorium saya yang lain: rayap).
+
+Namun, ada satu efek samping kecil yang kadang muncul, terutama pada dosis yang sedikit lebih tinggi (seperti yang saya berikan hari ini untuk memastikan tontonan yang 'spektakuler'). Serum ini, dalam kasus yang jarang terjadi, dapat meningkatkan kepekaan subjek terhadap pola visual tertentu, terutama pola geometris yang berulang atau berwarna cerah. Ini biasanya tidak menjadi masalah, kecuali jika, katakanlah, seseorang memutuskan untuk memasang poster motivasi raksasa dengan desain spiral hipnotis berwarna pelangi norak tepat di tengah arena pacuan.
+
+Dan itulah yang dilakukan Joko Jempol. Dalam upayanya memberikan 'inspirasi visual' tambahan untuk Atlas Perkasa, Joko telah memasang sebuah poster berukuran cukup besar di area tengah arena, di luar lintasan pacu. Poster itu menampilkan serangkaian spiral konsentris berwarna kuning neon, hijau limau, dan magenta menyilaukan, dengan tulisan besar di tengahnya: "FOKUS PADA TUJUAN, ABAIKAN KEMUSTAHILAN SPIRAL!" Ironisnya, desain spiral itu sendiri tampak sangat sulit untuk diabaikan. Saya sempat berpikir untuk memperingatkan Joko tentang potensi interaksi antara serum saya dan estetika posternya yang… berani… tapi dia tampak begitu bangga, dan saya sedang sibuk mengkalibrasi alat penyemprot serum saya. Detail kecil, saya pikir saat itu. Betapa naifnya saya.
+
+## Kata-Kata Bijak untuk Kaki-Kaki Kecil
+
+Saat para kumbang dan pelatihnya bersiap di garis start, ritual pra-lomba dimulai. Joko Jempol berlutut di samping Atlas Perkasa, mendekatkan wajahnya ke antena kumbangnya. "Ingat, Atlas," bisiknya dengan sungguh-sungguh, suaranya bergetar karena emosi (atau mungkin karena posisi berlutut yang canggung). "Perjalanan seribu li dimulai dengan satu langkah kecil... atau dalam kasusmu, mungkin seratus ribu langkah sangat kecil. Tapi intinya sama! Visualisasikan garis finis! Rasakan kesuksesan! Jangan biarkan beban buku itu memberatkan jiwamu, biarkan ia mengangkat semangatmu!" Atlas Perkasa hanya menggerakkan antenanya sedikit, mungkin mencoba menangkap sinyal radio lokal atau hanya membersihkan debu.
+
+Di sisi lain, Bejo Si Batu hanya berdiri diam, menatap Raksasa Ringkih dengan intensitas seorang ahli hipnotis yang mencoba membengkokkan sendok dengan kekuatan pikiran. Tidak ada kata-kata yang terucap. Filosofi Bejo adalah bahwa kumbang, seperti batu, paling baik dibiarkan sendiri. Motivasi hanya akan mengganggu keseimbangan alamiah mereka. Dia sesekali hanya menjentikkan jarinya, mungkin untuk memastikan Raksasa Ringkih masih terjaga.
+
+Sementara itu, Ratmi Ratu Taruhan sibuk menerima taruhan terakhir. "Oke, peluang untuk Atlas Perkasa 3 banding 1! Raksasa Ringkih 4 banding 1! Kumbang nomor tujuh yang dari tadi muter-muter di tempat, Kepik Kebingungan, 50 banding 1! Ada yang berani? Jangan salahkan saya kalau dompet Anda jadi seringan kapas nanti!" Kalkulator uap mininya mendesis dan mengepulkan asap kecil saat ia menghitung potensi keuntungan. Penonton berdesak-desakan, meneriakkan nama kumbang favorit mereka atau sekadar bertaruh pada warna kumbang mana yang paling cocok dengan warna baju mereka hari itu.
+
+## Perlombaan Dimulai: Sebuah Studi dalam Kelembaman Antusias
+
+Dengan bunyi letusan pistol start yang lebih mirip suara tutup botol soda yang dibuka dengan kurang antusias, perlombaan pun dimulai. Atau lebih tepatnya, 'pergerakan minimal' dimulai. Kumbang-kumbang badak, yang dibebani buku-buku motivasi mini mereka (kecuali beberapa yang pelatihnya memilih pendekatan minimalis dengan hanya menempelkan catatan post-it berisi kutipan inspiratif), mulai bergerak maju dengan kecepatan yang membuat pertumbuhan lumut terlihat seperti adegan kejar-kejaran mobil di film laga.
+
+Atlas Perkasa, didorong oleh bisikan motivasi terakhir Joko ("Kamu bisa, Atlas! Kamu adalah kumbang takdir!"), mengambil beberapa langkah awal yang menjanjikan, menyeret buku "10.000 Langkah Lambat"-nya dengan susah payah. Raksasa Ringkih, tampaknya tidak terpengaruh oleh ketiadaan motivasi verbal, juga bergerak maju dengan kecepatan yang sama lambatnya, sesekali berhenti untuk mengamati sebutir pasir yang menarik perhatiannya.
+
+Pak Sentot Suara Serak, sang komentator, berusaha keras membuat acara ini terdengar menarik. "Ya, pemirsa! Mereka bergerak! Luar biasa! Lihatlah kecepatan Atlas Perkasa! Dia... dia baru saja melewati retakan kecil di tanah! Sungguh sebuah pencapaian! Sementara itu, Raksasa Ringkih menunjukkan strategi yang menarik... strategi diam di tempat! Brilian! Mungkin dia sedang menghemat energi untuk sprint terakhir! Atau mungkin dia tertidur. Sulit dikatakan dari sini."
+
+Penonton, yang sudah terbiasa dengan kecepatan pacuan fauna absurd Gembrong Gempita, mengisi waktu dengan mengobrol, makan kuaci, dan memasang taruhan sampingan – seperti kumbang mana yang akan pertama kali mencoba memakan lintasannya, atau pelatih mana yang akan kehilangan kesabaran dan mencoba mendorong kumbangnya dengan tusuk gigi (hal yang sangat dilarang oleh peraturan KPKAG).
+
+## Drama Remah Roti dan Taruhan yang Memanas
+
+Perlombaan berlangsung lambat namun penuh 'drama' mikro. Sekitar meter ketiga, Raksasa Ringkih tiba-tiba berhenti total. Bejo Si Batu menyipitkan matanya. Ternyata, sebuah remah roti basi—yang secara mencurigakan mirip dengan jenis yang biasa dibawa Bejo—telah jatuh dari saku celananya dan mendarat tepat di depan jalur Raksasa Ringkih. Kumbang itu kini tampak terpaku, mungkin mempertimbangkan dilema filosofis antara tugas kompetitif dan godaan karbohidrat basi.
+
+"Drama di lintasan!" seru Pak Sentot. "Raksasa Ringkih terhenti oleh rintangan tak terduga! Apakah ini sabotase? Atau hanya keteledoran kuliner dari pelatihnya? Atlas Perkasa memanfaatkan momen ini untuk... oh, tunggu, dia juga berhenti. Mungkin untuk merenungkan makna remah roti dalam skema besar kehidupan kumbang?"
+
+Joko Jempol mulai panik. "Atlas! Fokus! Ingat kutipannya! 'Rintangan adalah batu loncatan menuju...' yah, sesuatu yang bagus! Jangan terpengaruh energi negatif remah roti itu!" teriaknya, melambaikan salinan mini buku motivasi lain di udara.
+
+Sementara itu, Ratmi Ratu Taruhan melihat peluang. "Taruhan baru dibuka!" serunya, kalkulator uapnya mendesis lebih kencang. "Apakah Raksasa Ringkih akan memakan remah roti itu? Ya atau Tidak? Peluang Ya 2 banding 1! Peluang Tidak 1.5 banding 1! Cepat, cepat, sebelum dia memutuskan!"
+
+Bejo Si Batu, tanpa ekspresi, hanya menatap remah roti itu, lalu menatap Raksasa Ringkih. Setelah keheningan yang menegangkan, dia menghela napas panjang dan menendang remah roti itu keluar lintasan dengan ujung sepatunya yang usang. Raksasa Ringkih, seolah terbangun dari trance, kembali bergerak maju dengan lambat. Taruhan remah roti dibatalkan, menyebabkan gerutuan kecewa dari beberapa penjudi.
+
+## Daya Tarik Spiral yang Tak Terduga
+
+Saat para kumbang pelan-pelan mendekati tikungan pertama (yang diperkirakan akan mereka capai sekitar senja), sesuatu yang aneh mulai terjadi. Atlas Perkasa, yang tadinya bergerak relatif lurus, mulai sedikit menyimpang ke arah tengah arena. Awalnya hanya sedikit, lalu semakin jelas. Kemudian, Kepik Kebingungan (yang masih berputar di dekat garis start) tiba-tiba berhenti berputar dan mulai bergerak zig-zag ke arah yang sama. Disusul oleh kumbang nomor tiga, Si Kaki Berat, dan kumbang nomor lima, Bintik Berkilau.
+
+"Apa yang terjadi, pemirsa?" suara Pak Sentot meninggi, kali ini dengan kebingungan asli. "Para kontestan tampaknya... kehilangan fokus? Mereka semua bergerak menuju... menuju poster motivasi norak di tengah itu! Apakah ini strategi baru? Semacam pertemuan motivasi dadakan antar kumbang?"
+
+Saya, Profesor Agapitus Linglung, merasakan firasat buruk. Serum saya. Pola geometris. Poster spiral Joko yang menyilaukan itu. Oh, celaka. Efek samping yang saya anggap 'jarang' tampaknya memutuskan untuk muncul secara kolektif dan spektakuler hari ini. Semua kumbang yang telah menerima dosis Serum Semangat Serangga™ (yaitu, hampir semuanya, karena saya cukup bersemangat dengan alat penyemprot baru saya pagi ini) kini tampaknya tertarik secara tak tertahankan oleh desain spiral psikedelik di poster Joko.
+
+Joko Jempol tampak bingung pada awalnya, lalu wajahnya berseri-seri. "Lihat! Mereka terinspirasi oleh pesan di posterku!" serunya bangga. "Bahkan kumbang-kumbang lain pun merasakan kekuatannya!"
+
+Bejo Si Batu hanya mengerutkan kening, melihat Raksasa Ringkih—salah satu dari sedikit kumbang yang pelatihnya menolak serum saya—tetap bergerak lurus (meskipun lambat) di lintasan, tampaknya kebal terhadap daya tarik visual poster tersebut.
+
+## Kekacauan Terstruktur (atau Hanya Kekacauan Biasa)
+
+Dalam sekejap, pacuan yang tadinya merupakan studi kelembaman yang membosankan berubah menjadi kekacauan yang aneh dan terarah. Sebagian besar kumbang kini mengabaikan lintasan pacu dan berbaris pelan tapi pasti menuju poster spiral di tengah arena, seperti jamaah yang mendekati kuil yang sangat berwarna-warni dan mungkin sedikit memusingkan.
+
+Para pelatih panik. Mereka berlarian di pinggir lintasan, mencoba memanggil kembali kumbang mereka, meneriakkan perintah, atau dalam kasus Joko, meneriakkan lebih banyak kutipan motivasi yang tampaknya semakin tidak relevan. "Kembali ke jalur, Atlas! 'Kesuksesan sejati tidak terletak di tengah spiral norak!'"
+
+Ratmi Ratu Taruhan, selalu adaptif, segera menutup semua taruhan sebelumnya dan membuka pasar baru. "Taruhan baru! Kumbang mana yang akan mencapai poster lebih dulu? Atlas Perkasa 5 banding 1! Kepik Kebingungan 8 banding 1 karena dia mulai dari posisi yang aneh! Raksasa Ringkih... eh, dia tidak menuju poster, lupakan dia! Taruhan kumbang mana yang akan menyerah dan mencoba memanjat tiang poster? 10 banding 1!"
+
+Ironisnya, Atlas Perkasa, yang dibebani buku motivasi terberat, adalah salah satu yang paling lambat dalam 'ziarah' menuju poster ini. Langkahnya semakin berat, seolah beban literal kebijaksanaan itu kini benar-benar membebani jiwanya (atau setidaknya otot kakinya).
+
+Sementara itu, Raksasa Ringkih, satu-satunya kumbang yang masih setia pada lintasan asli, terus bergerak maju tanpa gangguan. Dia melewati tikungan pertama, lalu tikungan kedua, sendirian di lintasan yang kini ditinggalkan. Bejo Si Batu hanya berdiri diam, melipat tangan di dada, ekspresinya tak terbaca. Mungkin dia merasa benar, mungkin dia hanya bosan.
+
+Tepat ketika Kepik Kebingungan hampir mencapai dasar tiang poster, terjadi antiklimaks yang spektakuler. Raksasa Ringkih, dalam perjalanannya yang lurus dan membosankan, tanpa sengaja menyenggol salah satu tali penahan poster yang dipasang Joko dengan kurang hati-hati. Dengan suara robekan kain dan erangan kayu lapis, poster motivasi raksasa itu tumbang, jatuh rata ke tanah dengan bunyi 'gedebuk' yang pelan.
+
+Kumbang-kumbang yang tadinya bergerak menuju poster itu berhenti serentak. Sumber daya tarik visual mereka tiba-tiba menghilang. Kebingungan tampak jelas di antena mereka (jika kebingungan bisa terlihat di antena). Tanpa spiral untuk diikuti, mereka mulai bergerak tak menentu, beberapa berputar di tempat, yang lain berjalan mundur, beberapa mencoba memanjat buku motivasi kumbang di sebelahnya. Kekacauan total, tapi jenis kekacauan yang sangat lambat.
+
+## Sebuah Kesimpulan yang Sangat Ilmiah (Menurut Beberapa Pihak)
+
+Pacuan berakhir bukan dengan dentuman, tapi dengan gumaman kolektif kebingungan. Tidak ada kumbang yang mencapai garis finis. Tidak ada pemenang resmi. Raksasa Ringkih, satu-satunya yang tetap di jalur, berhenti beberapa meter sebelum garis akhir, tampaknya memutuskan bahwa tanpa kompetisi, tidak ada gunanya melanjutkan.
+
+Namun, dalam semangat Gembrong Gempita yang tak tergoyahkan, acara ini dinyatakan sukses besar. Saya, Profesor Agapitus Linglung, segera mengeluarkan siaran pers (yang saya tulis di belakang serbet kertas saat kekacauan terjadi), memuji acara tersebut sebagai "demonstrasi luar biasa tentang ketahanan mental serangga di bawah tekanan geometris visual" dan menyatakan bahwa efek serum saya "sepenuhnya sesuai dengan parameter tak terduga yang diharapkan dalam penelitian ilmiah perintis." Saya juga menambahkan catatan tentang perlunya penelitian lebih lanjut mengenai interaksi antara serum, spiral, dan remah roti basi.
+
+Ratmi Ratu Taruhan adalah satu-satunya pemenang yang jelas hari itu. Dia berhasil membayar beberapa taruhan kecil pada "Kumbang Paling Bingung" (yang dimenangkan secara telak oleh Kepik Kebingungan) dan "Tiang Poster Tumbang" (peluangnya 100 banding 1, hanya satu orang iseng yang bertaruh), sambil membatalkan sebagian besar taruhan lainnya karena 'force majeure' (atau 'kumbang majeure', seperti yang dia sebut). Kalkulator uap mininya mendesis puas.
+
+Joko Jempol tampak kecewa. "Ini pasti karena energi negatif dari desain spiral itu," gumamnya sambil mengemasi buku motivasi mini Atlas Perkasa yang lecet. "Tidak selaras dengan prinsip feng shui motivasional kumbang. Tahun depan, saya akan pakai desain mandala yang lebih menenangkan."
+
+Bejo Si Batu hanya mengangkat bahu, mengumpulkan Raksasa Ringkih yang tampak tidak peduli, dan berjalan pergi, mungkin mencari sumber remah roti basi yang lebih dapat diandalkan.
+
+Dan begitulah Pacuan Kumbang Badak Atlas Pembawa Beban Motivasi berakhir. Tidak ada kejayaan, tidak ada pemenang yang jelas, hanya sekumpulan kumbang yang bingung, beberapa pelatih yang frustrasi, seorang bandar taruhan yang senang, seorang ilmuwan yang terlalu optimis, dan sebuah poster motivasi yang kini tergeletak menyedihkan di tengah arena. Tapi hei, setidaknya itu tidak membosankan. Dan di Gembrong Gempita, itu sudah cukup untuk disebut sukses. Sampai jumpa tahun depan, mungkin dengan kategori baru: Lomba Lari Cacing Tanah Melalui Labirin Keju. Saya sudah punya ide untuk serum baru…
+
+---
+**Illustration:** "An absurdly slow race track made of dirt and sawdust inside a makeshift arena of plywood and tarps. Several large rhinoceros beetles, each dragging a tiny book with titles like '10,000 Slow Steps to Success', are chaotically wandering off the track towards the center. In the middle, a huge, gaudy poster with brightly colored hypnotic spirals (yellow, green, magenta) lies fallen on the ground. One beetle, 'Raksasa Ringkih', stands alone on the actual track looking blankly ahead, while its stoic trainer 'Bejo Si Batu' watches with crossed arms. Another trainer, 'Joko Jempol' with a dramatic mustache, gestures frantically at his beetle 'Atlas Perkasa' near the fallen poster. A cynical female bookie, 'Ratmi Ratu Taruhan', gleefully counts money next to a steaming miniature antique calculator. A scientist in a lab coat, 'Professor Agapitus Linglung', observes the chaos with a mixture of horror and scientific curiosity. The overall atmosphere is one of bizarre, slow-motion chaos and confusion under the bored gaze of a small crowd eating snacks."

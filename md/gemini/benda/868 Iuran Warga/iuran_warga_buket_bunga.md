@@ -1,0 +1,82 @@
+# Konspirasi Kelopak di Gang Buntu
+
+## Peraturan Floral yang Tak Terhindarkan
+
+Gang Buntu Bersinar, sebuah nama yang ironisnya lebih sering diasosiasikan dengan lampu jalanan yang berkedip genit daripada pencerahan kolektif warganya, sedang dilanda kegelisahan subtil. Bukan, ini bukan tentang ancaman meteor yang berbentuk seperti teko teh raksasa atau invasi alien yang alergi terhadap aroma petai. Masalahnya jauh lebih membumi, lebih domestik, dan oleh karena itu, jauh lebih menjengkelkan: iuran warga bulanan.
+
+Dan di pusat pusaran administratif mikro ini berdiri, atau lebih tepatnya, duduk dengan punggung kaku di kursi plastik pos ronda, adalah Pak Broto Wiryoleguminoso. Nama belakangnya, yang berarti sesuatu yang berhubungan dengan kacang-kacangan dalam bahasa Latin yang dibayangkan sendiri oleh kakek buyutnya setelah membaca label pupuk impor, sama sekali tidak relevan dengan tugasnya sebagai Bendahara RT 07/RW 03. Pak Broto adalah seorang pria paruh baya dengan kumis yang dipangkas presisi militer dan obsesi yang nyaris patologis terhadap kerapian pembukuan serta, anehnya, hortikultura.
+
+"Masalahnya bukan pada keengganan fundamental warga untuk berkontribusi," Pak Broto pernah menjelaskan dengan nada datar pada seekor cicak yang kebetulan lewat di dinding pos ronda, karena tidak ada manusia lain yang cukup sabar mendengarkannya saat itu. "Masalahnya adalah inefisiensi estetika dalam proses pembayaran. Uang kertas lecek, koin berkarat... itu merusak aura positif pembukuan saya."
+
+Solusinya, yang lahir dari malam-malam panjang perenungan ditemani secangkir teh melati basi dan katalog benih bunga tahun 1987, adalah sebuah sistem revolusioner yang diumumkannya dalam rapat RT terakhir dengan antusiasme seorang penemu obat masuk angin universal. Mulai bulan ini, iuran warga tidak hanya bisa dibayar tunai, tetapi juga—dan ini ditekankannya dengan ketukan jari di meja—dengan "Buket Apresiasi Warga".
+
+Tentu saja, bukan sembarang buket. Pak Broto telah menyusun daftar spesifikasi setebal buku telepon kota kecil: minimal lima jenis bunga berbeda, palet warna harus harmonis namun tidak monoton (dilarang keras menggunakan kombinasi oranye dan ungu terang secara bersamaan, kecuali pada hari Selasa ketiga setiap bulan ganjil), tinggi tangkai maksimal 30.7 sentimeter, dan wajib menyertakan setidaknya satu helai daun pakis jenis *Nephrolepis exaltata* varietas 'Bostoniensis Compacta'. Kegagalan memenuhi satu saja dari kriteria ini akan mengakibatkan buket ditolak dan warga dianggap menunggak, plus denda administratif berupa kewajiban menyiram tanaman lidah mertua di depan rumah Pak RT selama seminggu.
+
+"Ini bukan sekadar pembayaran, ini adalah ekspresi partisipasi sipil yang berbunga!" seru Pak Broto, matanya berkilat-kilat di balik kacamata bacanya yang sedikit miring. Para warga, sebagian besar, hanya bertukar pandang dengan ekspresi yang campur aduk antara kebingungan, pasrah, dan keinginan mendadak untuk pindah ke RT sebelah yang kabarnya hanya menerima pembayaran iuran via transfer antar-semesta melalui aplikasi dompet digital kuantum.
+
+## Narasi Seorang Bendahara yang (Mungkin) Terlalu Mencintai Bunga
+
+Izinkan saya, Broto Wiryoleguminoso, yang mengambil alih narasi ini sejenak (karena siapa lagi yang bisa menceritakan keindahan sistem ini dengan apresiasi yang layak?), menjelaskan betapa briliannya ide Buket Apresiasi Warga ini. Gang Buntu Bersinar akan menjadi gang terindah se-kecamatan, bahkan mungkin se-provinsi jika tingkat kepatuhan floral warga mencapai 80%. Bayangkan, setiap awal bulan, pos ronda kita akan semarak seperti taman bunga tropis mini. Pembukuan saya? Akan beraroma mawar dan anyelir, bukan bau debu dan keputusasaan finansial skala mikro.
+
+Tentu, ada beberapa penentang. Bu Menik Skeptika, misalnya. Wanita itu tampaknya memiliki alergi kronis terhadap segala bentuk inovasi yang tidak melibatkan diskon belanja online. "Pak Broto," katanya dengan nada menusuk saat rapat, "kalau saya bayar pakai buket bunga layu dari pemakaman kemarin, itu dihitung lunas atau dianggap menghina institusi RT?" Pertanyaan yang sungguh tidak berkelas. Jelas saja tidak bisa! Spesifikasi sudah jelas, layu adalah indikator kegagalan apresiasi.
+
+Lalu ada Pak Gondo Susahbayar. Pria itu bisa menemukan seribu satu alasan untuk menunda pembayaran, mulai dari serangan mendadak amnesia selektif terkait tanggal jatuh tempo hingga klaim bahwa dompetnya diculik oleh sindikat bajing terbang internasional. Saya curiga, dia akan mencoba menyetor buket yang dirangkai dari rumput liar dan bunga sepatu yang dipetik dari pagar tetangga. Sungguh menyedihkan melihat rendahnya dedikasi estetis sebagian warga.
+
+Namun, saya optimis. Bulan pertama penerapan sistem ini dimulai. Beberapa warga yang patuh (dan mungkin sedikit takut dengan ancaman menyiram lidah mertua) mulai menyetorkan buket mereka. Ada buket mawar merah jambu yang elegan dari Bu Ratmi Pemilin Benang, seorang perajut ulung yang menerapkan presisi tusuk jarumnya pada pemilihan kelopak. Ada juga buket bunga matahari ceria dari Pak Slamet Penggemar Fajar, yang selalu bangun sebelum ayam berkokok hanya untuk memastikan bunganya mendapat sinar matahari pertama.
+
+Dan kemudian... ada buket dari keluarga Pak Bejo Teknokratis. Buket itu... unik. Terdiri dari tiga kaktus mini dalam pot tanah liat kecil yang diikat dengan pita satin berwarna perak mengkilap. Secara teknis, itu bukan 'bunga' dalam pengertian konvensional. Tapi Pak Bejo berargumen bahwa kaktus *bisa* berbunga, dan spesifikasi tidak secara eksplisit melarang tanaman sukulen. Setelah perdebatan sengit selama 45 menit mengenai definisi 'bunga' versus 'tanaman hias berpotensi bunga', saya memutuskan untuk menerimanya demi menjaga perdamaian RT, meski dengan catatan tebal di buku besar saya.
+
+Hari-hari pertama berjalan lancar. Pojok Penerimaan Buket di pos ronda mulai semarak. Aromanya... ah, simfoni wewangian yang menenangkan jiwa seorang bendahara yang lelah. Saya bahkan mulai memberi peringkat pada buket-buket itu dalam buku catatan pribadi saya, lengkap dengan skor untuk komposisi, kesegaran, dan kepatuhan terhadap spesifikasi.
+
+Oh, hampir lupa. Ada satu detail kecil dalam spesifikasi yang mungkin terlewat oleh warga biasa. Untuk buket dengan nilai 'Sangat Memuaskan' (skor 9.5 ke atas), wajib menyertakan setidaknya satu kuntum *Petunia Pembisik Ungu*. Bunga ini agak langka, agak sulit dirawat, dan konon hanya bisa didapatkan dari Pak Kuncup Hortikultura, seorang pria pendiam yang kebunnya terletak di ujung gang, tersembunyi di balik pagar bambu yang lebih tinggi dari rata-rata tinggi badan pemain basket profesional. Mengapa *Petunia Pembisik Ungu*? Ah, itu... hanya preferensi estetika pribadi saya. Warnanya begitu dalam, begitu misterius. Ya, hanya itu. Preferensi estetika. Tentu saja.
+
+## Misteri Kelopak yang Menguap
+
+Seminggu setelah sistem baru berjalan, keanehan mulai terjadi. Awalnya saya pikir hanya imajinasi saya yang terlalu dirangsang oleh campuran aroma bunga dan lem kertas di buku kas. Suatu pagi, buket lili putih bersih dari keluarga dokter gigi di nomor 12, yang kemarin sore saya nilai 9.2 (hampir 'Sangat Memuaskan', sayang sekali tidak ada *Petunia Pembisik Ungu*), lenyap dari Pojok Penerimaan Buket. Tidak ada jejak, tidak ada kelopak yang rontok, hanya ruang kosong yang menganga di antara buket anyelir dan gerbera.
+
+"Mungkin kucing liar," gumam saya, mencoba menenangkan diri sambil memeriksa ulang pembukuan. Mungkin ada kucing dengan selera estetika tinggi di Gang Buntu Bersinar. Atau mungkin angin malam yang iseng. Ya, angin malam pasti pelakunya.
+
+Namun, keesokan harinya, buket mawar kuning cerah dari pensiunan guru sejarah di nomor 5 juga menghilang. Kali ini saya tidak bisa menyalahkan angin, karena jendela pos ronda tertutup rapat. Kecurigaan saya mulai tumbuh seperti jamur di musim hujan. Siapa yang berani mencuri properti RT? Buket-buket ini adalah representasi fisik dari kontribusi warga! Ini sabotase! Ini... ini penghinaan terhadap sistem!
+
+Fokus penyelidikan saya—karena sebagai bendahara, saya merasa bertanggung jawab atas keamanan aset floral RT—segera tertuju pada dua tersangka utama: Pak Gondo dan Bu Menik. Pak Gondo, dengan sejarah tunggakannya, mungkin mencuri buket untuk dijual kembali demi melunasi iurannya (meskipun nilai jual kembali buket bekas pakai sangat diragukan). Bu Menik, dengan skeptisismenya yang legendaris, mungkin melakukan ini sebagai bentuk protes diam-diam terhadap sistem yang dianggapnya merepotkan.
+
+Saya mulai melakukan pengintaian amatir. Bersembunyi di balik tumpukan koran bekas di pos ronda pada malam hari, mengamati pergerakan di gang dengan teropong mainan milik keponakan saya. Hasilnya nihil. Hanya beberapa kucing yang tampak mencurigakan sedang rapat koordinasi di bawah lampu jalan yang berkedip, dan Pak Slamet Penggemar Fajar yang keluar jam 3 pagi untuk melakukan yoga menghadap matahari terbit (yang bahkan belum terbit).
+
+Narasi saya mungkin sedikit bias di sini, tapi sungguh, siapa lagi yang bisa melakukannya? Pak Gondo terlihat berjalan mondar-mandir dengan gugup di depan rumahnya sambil menendang kerikil. Mencurigakan! Bu Menik terlihat menyiram tanamannya dengan ekspresi datar yang bisa menyembunyikan rencana paling licik sekalipun. Lebih mencurigakan! Bahkan Pak Kuncup Hortikultura, saat saya tanya apakah ada yang membeli *Petunia Pembisik Ungu* dalam jumlah banyak akhir-akhir ini, hanya tersenyum misterius dan menawarkan saya diskon untuk pupuk kompos cacing. Semua orang tampak bersalah di mata seorang bendahara yang buket-buketnya dicuri.
+
+Lalu, pada hari kelima, sebuah buket istimewa disetorkan. Buket dari keluarga Arsitek Lanskap di ujung gang. Spektakuler. Lima belas jenis bunga eksotis, palet warna gradasi dari biru langit ke nila pekat, tinggi tangkai presisi 30.68 sentimeter, dan ya... di tengahnya, terselip tiga kuntum *Petunia Pembisik Ungu* yang mekar sempurna. Skor 9.9! Nyaris sempurna! Saya menempatkannya di posisi paling terhormat di Pojok Penerimaan Buket.
+
+Malam itu, saya tidak bisa tidur. Keindahan buket itu menghantui saya. Dan tentu saja, kekhawatiran bahwa buket berharga itu akan lenyap seperti yang lain. Jadi, saya memutuskan untuk berjaga di dalam pos ronda semalaman.
+
+## Pengakuan di Bawah Cahaya Neon Pos Ronda
+
+Sekitar pukul dua dini hari, ketika keheningan gang hanya dipecah oleh dengkuran samar dari rumah Pak RT dan desahan angin yang membawa aroma melati dari kebun Bu Ratmi, saya mendekati Pojok Penerimaan Buket. Cahaya neon dari lampu pos ronda yang agak redup memberikan nuansa surealis pada kelopak-kelopak bunga.
+
+Saya berlutut di depan buket keluarga Arsitek Lanskap. Jantung saya berdebar sedikit lebih kencang. Ini bukan tentang pencurian. Bukan tentang Pak Gondo atau Bu Menik. Ini tentang... informasi.
+
+Dengan hati-hati, saya menempelkan telinga saya ke salah satu kuntum *Petunia Pembisik Ungu*. Awalnya hanya ada suara desiran halus, seperti statis radio antar dimensi. Lalu, pelan-pelan, suara itu mulai terbentuk. Bukan kata-kata yang jelas, lebih seperti... impresi. Bisikan samar tentang rencana renovasi garasi menjadi studio yoga mini, keluhan tentang harga pasir bangunan yang naik, dan—ini dia!—diskusi tentang bonus akhir tahun yang akan diterima sang arsitek bulan depan.
+
+Ya, Anda tidak salah dengar. *Petunia Pembisik Ungu*, bunga kesayangan saya, bunga yang saya jadikan syarat untuk nilai 'Sangat Memuaskan', ternyata memang benar-benar bisa berbisik. Bukan rahasia alam semesta atau nomor lotre yang menang, tapi gumaman finansial dan rencana domestik pemilik rumah tempat ia tumbuh atau yang merawatnya sebelum dipetik. Pak Kuncup tidak pernah mengatakannya secara eksplisit, tapi senyum misteriusnya saat saya pertama kali bertanya tentang bunga itu bertahun-tahun lalu seharusnya sudah menjadi petunjuk.
+
+Mengapa saya membutuhkan informasi ini? Bukan untuk memeras, tentu saja tidak! Saya seorang bendahara yang berdedikasi! Saya menggunakan informasi ini untuk 'kalibrasi ekspektasi pembayaran'. Jika saya tahu keluarga X akan mendapat rezeki nomplok, saya bisa lebih 'proaktif' dalam mengingatkan iuran bulan depan. Jika keluarga Y sedang merencanakan pengeluaran besar, mungkin saya bisa menawarkan opsi cicilan (dengan bunga pinjaman, tentu saja, tapi bunga pinjaman yang sangat wajar dan dihitung dengan rumus yang melibatkan fase bulan dan harga rata-rata sekuntum anyelir). Ini semua demi efisiensi! Demi kesehatan finansial RT kita!
+
+Buket-buket lain yang hilang? Saya yang mengambilnya. Bukan untuk dimiliki, tapi untuk 'proses ekstraksi data' singkat di keheningan malam. Saya menyimpannya sementara di bawah meja pos ronda, ditutupi terpal bekas spanduk pemilu, sebelum mengembalikannya diam-diam ke tempat sampah komunal di pagi hari (setelah memastikan tidak ada saksi mata, tentu saja). Saya tidak tega membuang bunga, tapi kerahasiaan operasi ini adalah prioritas utama.
+
+Sistem Buket Apresiasi Warga bukanlah sekadar tentang estetika. Itu adalah sistem pengumpulan data finansial mikro berbasis floral yang paling canggih di kelurahan ini. Dan saya, Broto Wiryoleguminoso, adalah arsiteknya. Jenius? Mungkin. Sedikit melanggar privasi? Ah, detail kecil.
+
+Tentu saja, saat saya sedang asyik 'mendengarkan' bisikan petunia tentang preferensi merek cat tembok sang arsitek, saya tidak menyadari ada sepasang mata yang mengintip dari celah jendela pos ronda. Sepasang mata milik Bu Menik Skeptika, yang kebetulan terbangun karena ingin minum dan melihat lampu pos ronda masih menyala terang.
+
+## Resolusi Floral yang Lebih Absurd
+
+Konfrontasi yang terjadi keesokan paginya tidak bisa dibilang dramatis. Lebih ke arah canggung yang menyakitkan. Bu Menik, dengan saksi Pak Gondo (yang dipanggilnya karena dianggap paling mungkin menikmati kejatuhan saya) dan Pak RT (yang dibangunkan dari tidurnya dan masih memakai piyama bergambar bebek karet), membeberkan temuannya.
+
+Saya mencoba membela diri. Menjelaskan tentang efisiensi, kalibrasi ekspektasi, dan keindahan data floral. Argumen saya disambut dengan keheningan panjang yang hanya dipecah oleh suara Pak Gondo yang bertanya apakah petunia itu juga bisa membisikkan skor pertandingan bola semalam.
+
+Anehnya, setelah syok awal mereda, reaksi warga tidak sekeras yang saya bayangkan. Mungkin Gang Buntu Bersinar memang sudah terlalu terbiasa dengan keanehan. Pak RT, setelah menguap lebar, justru bertanya apakah petunia itu bisa mendeteksi potensi kebocoran pipa PDAM sebelum terjadi. Bu Ratmi ingin tahu apakah bunga itu bisa memberi inspirasi pola rajutan baru. Pak Slamet penasaran apakah bunga itu tahu kapan persisnya matahari akan terbit besok.
+
+Pada akhirnya, sebuah kompromi absurd tercapai. Saya dipecat dari jabatan bendahara (meskipun tidak ada kandidat lain yang mau, jadi status pemecatan saya agak mengambang). Namun, sistem Buket Apresiasi Warga tetap dipertahankan, bahkan ditingkatkan. Sekarang ada formulir tambahan yang harus diisi saat menyetor buket, menanyakan 'Topik Bisikan yang Diinginkan' (opsi: Finansial, Domestik, Gosip Tetangga, Prediksi Cuaca Lokal). *Petunia Pembisik Ungu* menjadi komoditas panas, dan Pak Kuncup mendadak menjadi orang paling populer di gang, kebunnya kini dijaga oleh dua orang satpam bertampang bosan yang disewa secara kolektif oleh warga.
+
+Gang Buntu Bersinar mungkin tidak menjadi lebih 'bersinar' dalam arti konvensional. Tapi jelas menjadi lebih... menarik. Dan pembukuan RT? Entahlah siapa yang mengurusnya sekarang. Saya sendiri sedang sibuk mengembangkan varietas baru: *Anggrek Analis Anggaran*, yang konon bisa menyusun laporan laba rugi hanya dengan disinari cahaya bulan purnama. Potensinya tak terbatas.
+
+---
+**Illustration:** "A dimly lit, slightly shabby neighborhood watch post at night. In the center, a middle-aged man with a precise mustache (Pak Broto) is kneeling, pressing his ear intently against a vibrant purple petunia flower within a ridiculously elaborate bouquet. The bouquet sits on a worn wooden table cluttered with ledgers. Peeking suspiciously through the window from the outside darkness are the shadowy figures of a skeptical woman (Bu Menik) and a nervously fidgeting man (Pak Gondo). The overall style is quirky, slightly surreal, reminiscent of absurdist book illustrations."

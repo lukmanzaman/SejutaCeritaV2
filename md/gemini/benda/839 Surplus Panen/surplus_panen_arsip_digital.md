@@ -1,0 +1,74 @@
+# Babad Lobak Kuantum dan Kesalahpahaman Administratif
+
+Desa Suka Makmur, sebuah entitas geografis yang posisinya pada peta lebih sering ditentukan oleh perkiraan daripada koordinat presisi, sedang mengalami fenomena yang belum pernah terjadi sebelumnya. Fenomena ini berakar, secara harfiah, pada lobak. Bukan sembarang lobak, melainkan lobak dalam jumlah yang membuat konsep ‘surplus’ terdengar seperti sebuah peremehan yang sopan. Ini lebih mirip invasi sayuran akar, sebuah tsunami umbi berwarna putih pucat yang mengancam menenggelamkan desa dalam lautan panen yang membingungkan. Di tengah pusaran polong-polongan ini, berdirilah Pak Sobirin, seorang petani yang antusiasmenya terhadap modernitas hanya dilampaui oleh kemampuannya untuk salah memahami instruksi manual.
+
+## Gelombang Putih yang Tak Terduga
+
+Semua bermula beberapa bulan sebelumnya, ketika hujan turun dengan frekuensi dan intensitas yang biasanya hanya ditemukan dalam kitab-kitab suci atau ramalan cuaca yang sangat pesimistis. Tanah Desa Suka Makmur, yang biasanya hanya menghasilkan panen yang cukup untuk membuat kepala desa mengangguk puas (sebuah gestur ambigu yang bisa berarti apa saja), tiba-tiba menjadi subur luar biasa. Khususnya untuk lobak.
+
+Pak Sobirin, yang menanam lobak di sepetak tanah warisan yang luasnya kira-kira setara dengan tiga lapangan badminton yang diletakkan berdampingan dengan canggung, mendapati dirinya sebagai episentrum ledakan agrikultural ini. Lobak-lobaknya tumbuh tidak hanya besar, tetapi juga banyak. Sangat, sangat banyak. Awalnya, ini adalah sumber kebanggaan. Pak Sobirin berjalan mondar-mandir di ladangnya, menepuk-nepuk umbi-umbi raksasa seolah-olah mereka adalah anak-anak yang baru saja memenangkan lomba lari karung tingkat kecamatan.
+
+Namun, kebanggaan segera berubah menjadi kepanikan ringan, yang kemudian bermutasi menjadi kepanikan skala penuh ketika lobak terus bermunculan dari tanah seperti popcorn dalam panci kosmik. Gudang penyimpanan penuh. Kolong tempat tidur penuh. Bak mandi cadangan di belakang rumah, yang belum pernah melihat air bersih selama bertahun-tahun, kini menjadi kolam lobak. Istrinya, Bu Parmi, mulai menyajikan hidangan berbasis lobak untuk sarapan, makan siang, dan makan malam. Kreativitas kuliner bisa meregang sejauh itu sebelum akhirnya menyerah pada monotonitas umbi. "Tumis lobak lagi, Pak?" tanyanya suatu pagi dengan nada suara yang menyiratkan bahwa jika Pak Sobirin menjawab ya, sendok sayur di tangannya mungkin akan digunakan untuk tujuan non-kuliner.
+
+Situasi ini diperparah oleh fakta bahwa semua petani lain di Desa Suka Makmur mengalami hal yang sama. Pasar lokal dibanjiri lobak. Harga jatuh lebih cepat daripada motivasi kerja di Senin pagi. Lobak menjadi mata uang de facto yang tidak diinginkan siapa pun. Anda bisa mencoba menukar sekarung lobak dengan sebungkus kerupuk, dan kemungkinan besar penjual kerupuk akan menawari Anda dua karung lobaknya sebagai gantinya.
+
+## Memasuki Era Digital (atau Tersandung ke Dalamnya)
+
+Di tengah krisis lobak inilah sebuah solusi modern muncul, atau lebih tepatnya, dipaksakan muncul. Beberapa minggu sebelumnya, secara misterius dan tanpa penjelasan yang memuaskan, sebuah tim teknisi berseragam biru langit muncul di balai desa. Mereka memasang kabel-kabel berkilauan, sebuah piringan satelit yang ukurannya mencurigakan, dan sebuah perangkat berdengung yang diberi label "Arsip Tani Digdaya 9000". Tidak ada yang tahu siapa yang mengirim mereka atau siapa yang membayar tagihannya. Kepala Desa Sastro, setelah memastikan perangkat itu tidak akan meledak atau menagih pajak tambahan, hanya mengedikkan bahu dan menyatakannya sebagai "program kemajuan desa" yang mungkin ia lupa pernah ajukan.
+
+Arsip Tani Digdaya 9000 (selanjutnya disebut ATD9K agar tidak membuat jari keram) seharusnya menjadi sistem manajemen data pertanian canggih. Setidaknya, itulah yang tertulis di brosur mengkilap yang ditinggalkan oleh para teknisi. Brosur itu penuh dengan jargon seperti "optimalisasi rantai pasok berbasis awan", "analitik prediktif panen", dan "sinergi data agrikultural terintegrasi". Bagi warga Desa Suka Makmur, ini sama jelasnya dengan instruksi merakit pesawat ulang-alik yang ditulis dalam bahasa Swahili Kuno.
+
+Namun, Pak Sobirin, yang baru saja membaca artikel online (diakses melalui koneksi internet desa yang tiba-tiba menjadi secepat kilat, juga tanpa penjelasan) tentang pentingnya "data-driven decision making" dalam pertanian modern, melihat ATD9K sebagai jawaban atas masalah lobaknya. Jika ia bisa mendata semua lobaknya secara digital, pikirnya, mungkin sistem pintar ini bisa memberitahunya apa yang harus dilakukan dengan mereka. Mungkin sistem ini bisa menemukan pasar baru di Antartika, atau mengubah lobak menjadi bahan bakar roket, atau setidaknya memberikan grafik pai yang indah untuk menunjukkan betapa banyaknya lobak yang dimilikinya.
+
+Maka, dengan semangat pionir digital dan bersenjatakan buku manual ATD9K setebal batu bata yang terjemahannya ke Bahasa Indonesia tampaknya dilakukan oleh mesin penerjemah yang sedang mabuk, Pak Sobirin memulai misinya: mengarsipkan setiap lobak surplus di lahannya.
+
+## Operasi Entri Data Lobak: Sebuah Studi Kasus Kesalahpahaman
+
+Antarmuka ATD9K ternyata tidak seramah senyum di brosurnya. Layarnya menampilkan serangkaian kolom isian yang membingungkan dan pertanyaan yang ambigu. Kolom pertama bertuliskan "Identifikasi Unik Aset Agrikultural". Pak Sobirin, setelah berpikir keras, memutuskan bahwa setiap lobak adalah unik. Maka, ia mulai memberi nama pada lobak-lobaknya. Ada "Lobak Joko", "Lobak Siti", "Lobak Budi (yang sedikit bengkok)", dan seterusnya. Proses ini memakan waktu. Sangat banyak waktu.
+
+Kolom berikutnya adalah "Deskripsi Kualitatif". Pak Sobirin menginterpretasikan ini sebagai permintaan untuk mendeskripsikan penampilan dan, mungkin, kepribadian lobak. Ia menulis entri seperti: "Lobak Joko: Bentuknya bulat sempurna, warna putih bersih, tampak optimis." atau "Lobak Sri: Agak lonjong, ada sedikit noda tanah di dekat pangkal, terlihat pemalu tapi berpotensi."
+
+Lalu ada kolom "Parameter Kuantitatif". Ini lebih rumit. Selain berat dan panjang (yang ia ukur dengan susah payah menggunakan timbangan dapur dan penggaris sekolah anaknya), ada sub-kolom berlabel "Indeks Kebahagiaan Vegetatif (Skala 1-10)". Pak Sobirin menatap lobak-lobaknya. Bagaimana cara mengukur kebahagiaan lobak? Setelah berkonsultasi dengan Bu Parmi (yang menyarankan untuk memberikan semua lobak nilai 1 karena mereka jelas tidak bahagia terjebak di gudang), Pak Sobirin memutuskan untuk menggunakan intuisinya. Lobak yang terlihat segar dan montok diberi nilai tinggi, sementara yang tampak layu atau cacat diberi nilai rendah.
+
+Proses entri data ini berlangsung selama berhari-hari. Pak Sobirin menjadi semakin pucat dan kurus, sementara tumpukan lobak di sekelilingnya tampak tidak berkurang sama sekali. Ia mulai bergumam pada dirinya sendiri tentang "metadata lobak" dan "algoritma distribusi umbi". Bu Parmi mulai khawatir, bukan hanya tentang lobak, tetapi juga tentang kewarasan suaminya.
+
+Sementara itu, ATD9K menerima aliran data yang aneh ini dengan ketenangan digital yang membingungkan. Tidak ada pesan eror. Tidak ada peringatan. Sistem itu hanya menyerap informasi tentang nama, kepribadian, dan kebahagiaan lobak-lobak Pak Sobirin seolah-olah itu adalah data paling normal di dunia.
+
+## Konsekuensi Tak Terduga dari Metadata Emosional
+
+Masalah dimulai sekitar seminggu setelah Pak Sobirin memulai proyek pengarsipannya. Suatu pagi, sebuah drone pengiriman paket berwarna perak mengkilap mendarat dengan presisi di halaman rumah Pak Sobirin. Drone itu menjatuhkan sebuah kotak kecil berlogo ATD9K dan segera terbang lagi sebelum Pak Sobirin sempat bertanya. Di dalam kotak itu ada sebuah sertifikat berbingkai emas, bertuliskan: "Selamat kepada Lobak Joko! Terpilih sebagai 'Aset Agrikultural Paling Optimis Minggu Ini'. Hadiah: Pupuk Organik Super Premium (1 sachet)."
+
+Pak Sobirin bingung, tapi juga sedikit bangga. Lobak Joko memang tampak lebih ceria pagi itu. Namun, keesokan harinya, lima drone datang, masing-masing membawa sertifikat untuk lobak yang berbeda. "Lobak Paling Fotogenik", "Lobak dengan Potensi Pertumbuhan Tertinggi (berdasarkan analisis bentuk)", "Lobak Paling Kontemplatif". Desa Suka Makmur mulai dipenuhi drone yang mengantarkan penghargaan-penghargaan aneh untuk lobak.
+
+Kemudian, notifikasi mulai muncul di layar ATD9K di balai desa. "Peringatan: Tingkat kebahagiaan rata-rata Lobak di Sektor 7B (gudang Pak Sobirin) menurun. Rekomendasi: Putarkan musik klasik lembut atau bacakan puisi." Pak Sobirin, dengan patuh, membawa radio tuanya ke gudang dan menyetel siaran wayang kulit, berharap itu cukup menenangkan lobak-lobaknya.
+
+Situasi memuncak ketika ATD9K mulai mencoba "mengoptimalkan distribusi" berdasarkan data yang diterimanya. Sistem itu, tampaknya, menyimpulkan bahwa lobak-lobak dengan "Indeks Kebahagiaan Vegetatif" rendah perlu segera direlokasi ke lingkungan yang lebih baik. Akibatnya, sistem mulai secara acak mengirimkan pesanan lobak dalam jumlah besar ke alamat-alamat yang tampaknya diambil dari buku telepon global yang sudah usang. Sebuah biara di Tibet menerima satu ton lobak dengan instruksi untuk "memberikan pencerahan spiritual". Sebuah stasiun penelitian di Antartika mendapatkan kiriman lobak beku dengan catatan "untuk meningkatkan moral penguin". Sebuah klub penggemar rajut di Skotlandia menerima peti berisi lobak dengan pola rajutan berbentuk lobak tercetak di atasnya.
+
+Desa Suka Makmur kini tidak hanya berurusan dengan surplus lobak, tetapi juga dengan keluhan dari seluruh penjuru dunia dan armada drone pengiriman yang semakin agresif. Kepala Desa Sastro mulai menerima telepon dari kedutaan besar negara-negara sahabat yang bertanya mengapa warganya tiba-tiba dibanjiri lobak dari desanya.
+
+## Intervensi Teknologis yang Tidak Membantu
+
+Mas Gugun, teknisi serabutan lokal yang keahlian utamanya adalah memperbaiki antena TV dan membujuk mesin pompa air yang bandel agar mau bekerja, dipanggil untuk memeriksa ATD9K. Mas Gugun mendekati mesin itu dengan campuran rasa hormat dan ketakutan, seolah-olah itu adalah artefak alien yang bisa mengubahnya menjadi puding jika ia menekan tombol yang salah.
+
+"Ini... canggih sekali, Pak Kades," gumam Mas Gugun setelah menatap layar selama sepuluh menit, sesekali mengetuk-ngetuk bingkai monitor dengan jarinya. "Sepertinya ada... *sinergi data* yang terlalu aktif."
+
+"Bisa kau hentikan sinerginya itu, Gun?" tanya Kepala Desa Sastro, terdengar lelah. "Sebelum kita menyebabkan insiden lobak internasional?"
+
+Mas Gugun mencoba beberapa hal. Ia me-restart sistem (tidak berhasil). Ia meniup debu dari ventilasi (juga tidak berhasil, meskipun membuat mesin sedikit lebih senyap). Ia mencoba mencari tombol "Stop Mengirim Lobak ke Tempat Aneh" di menu pengaturan, tetapi yang ia temukan hanyalah opsi untuk "Mengkalibrasi Ulang Matriks Empati Agrikultural" dan "Mengaktifkan Mode Meditasi Umbi".
+
+Sementara Mas Gugun bergulat dengan terminologi yang tidak ia pahami, Bu Parmi, yang datang ke balai desa untuk mencari suaminya (yang ternyata tertidur di depan layar ATD9K, kelelahan setelah mencoba memasukkan data "tingkat kekhawatiran" untuk Lobak Warsini), memperhatikan sesuatu. Ada sebuah stiker kecil di bagian belakang unit ATD9K, setengah terkelupas, yang terlewatkan oleh semua orang. Stiker itu bertuliskan dalam huruf kecil: "Mode Demo Aktif. Data yang dimasukkan akan diinterpretasikan secara kreatif untuk tujuan hiburan dan demonstrasi fitur AI Emosional. Untuk penggunaan aktual, silakan nonaktifkan Mode Demo (tombol merah kecil di bawah panel akses Z-gamma)."
+
+Bu Parmi menunjuk stiker itu. Mas Gugun, dengan hati-hati, membuka panel kecil yang ditunjukkan. Di dalamnya, memang ada sebuah tombol merah kecil yang tampak tidak penting. Dengan izin dari Kepala Desa (yang pada titik ini bersedia mencoba apa saja, termasuk ritual pengusiran lobak), Mas Gugun menekan tombol itu.
+
+Layar ATD9K berkedip. Sebuah pesan muncul: "Mode Demo Dinonaktifkan. Menginisialisasi Protokol Standar Manajemen Data Agrikultural. Peringatan: Semua data kualitatif, emosional, dan nominatif sebelumnya akan diarsipkan sebagai 'Anomali Input Pengguna Lucu'." Drone-drone berhenti berdengung di langit desa. Notifikasi aneh berhenti muncul. Sistem kembali menampilkan kolom isian standar: "Jenis Tanaman", "Jumlah (kg)", "Tanggal Panen".
+
+## Epilog: Kembali ke Normalitas (yang Relatif)
+
+Kehidupan di Desa Suka Makmur perlahan kembali normal, atau setidaknya versi normalitas yang melibatkan gunung lobak yang masih harus dihadapi. ATD9K kini berfungsi sebagai basis data pertanian yang membosankan namun fungsional. Pak Sobirin, meskipun sedikit kecewa karena Lobak Joko tidak lagi menerima penghargaan, merasa lega karena tidak perlu lagi mengukur kebahagiaan sayuran. Ia memutuskan untuk fokus pada solusi yang lebih tradisional: membuat acar lobak dalam skala industri, menyumbangkannya ke panti asuhan (yang menerimanya dengan sopan tapi tanpa antusiasme berlebih), dan mencoba meyakinkan Bu Parmi untuk mencoba resep "Es Krim Rasa Lobak" yang ia temukan di internet (upaya ini gagal total).
+
+Misteri tentang siapa yang memasang ATD9K dan internet super cepat tidak pernah terpecahkan. Kadang-kadang, warga desa berspekulasi tentang dermawan misterius atau eksperimen pemerintah yang salah sasaran, tetapi seiring berjalannya waktu, keberadaan teknologi canggih itu diterima begitu saja, seperti cuaca atau harga cabai yang naik turun.
+
+Surplus lobak akhirnya berkurang, sebagian karena musim berganti, sebagian karena lobak mulai membusuk, dan sebagian besar karena Bu Parmi berhasil mengembangkan resep keripik lobak yang ternyata cukup laku di pasar kecamatan sebelah. Arsip digital anomali data lobak emosional tetap tersimpan di suatu tempat di dalam ATD9K, sebuah catatan kaki yang aneh dalam sejarah desa, tersembunyi di balik layar, bukti bisu tentang bagaimana surplus panen dan kesalahpahaman digital bisa berkonspirasi untuk menciptakan kekacauan yang paling absurd sekalipun. Pak Sobirin, meskipun kembali menjadi petani biasa, kadang-kadang masih menepuk lobak terbesarnya dan bertanya pelan, "Bagaimana kabarmu hari ini, kawan?" Hanya untuk memastikan.
+
+---
+**Illustration:** "A slightly overwhelmed Indonesian farmer (Pak Sobirin) standing in front of a ridiculously complex, humming computer console labeled 'Arsip Tani Digdaya 9000'. The screen shows confusing charts and an award certificate for 'Most Optimistic Radish'. Surrounding him are massive, comical piles of white radishes filling the room, some wearing tiny party hats. Outside the window, several silver delivery drones are flying away, one carrying a single, large radish."

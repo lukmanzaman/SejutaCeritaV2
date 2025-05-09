@@ -1,0 +1,68 @@
+# Kode Oranye di Orbit Kepler
+
+## Pekerjaan yang Membuat Gigi Berdenyut
+
+Namaku Zorp Glorbax, dan pekerjaanku, secara teknis, adalah "Spesialis Logistik Kesegaran Interstellar Tingkat Tiga" untuk perusahaan yang namanya terdengar jauh lebih megah daripada kenyataannya: Kranberi Kosmik Inc. Tugas utamaku, yang diterjemahkan dari jargon korporat yang membengkak itu, adalah mengantarkan buah. Ya, buah. Apel, pisang, sesekali manggis eksotis jika ada sultan dari nebula seberang yang sedang ingin bernostalgia rasa Bumi. Kedengarannya sederhana, kan? Salah besar. Mengirim sebiji pir melintasi beberapa tahun cahaya ternyata melibatkan lebih banyak formulir daripada membangun stasiun luar angkasa ukuran sedang. Dan percayalah, aku tahu, karena aku pernah tidak sengaja menabrak salah satunya saat mencoba menghindari patroli pajak asteroid.
+
+Hari ini adalah hari Selasa, atau setidaknya kalender kapalku, 'Si Pengangkut Plum Penyok', bersikeras begitu. Waktu menjadi konsep yang agak cair ketika kau melompat antar sistem bintang seperti kutu loncat kosmik yang kebanyakan minum kopi. Tugasku kali ini adalah mengirim satu peti – hanya *satu* peti – berisi jeruk jenis Navel Khusus Ultra-Premium ke Klaxon-7, sebuah planet yang terkenal karena dua hal: birokrasinya yang legendaris dan penduduknya yang secara kolektif memiliki antusiasme seekor siput yang dibius terhadap apa pun yang tidak melibatkan stempel karet.
+
+"Navel Khusus Ultra-Premium," aku bergumam sambil membaca manifes untuk kesekian kalinya. "Apa bedanya dengan jeruk biasa selain harganya yang bisa membeli bulan kecil di pinggiran galaksi?" Kapalku hanya mendengung sebagai jawaban, suara yang sama yang dibuatnya ketika sistem navigasinya mencoba menghitung rute melewati lubang hitam atau ketika aku lupa memberinya oli sintetis rasa vanila kesukaannya. Ah, ya, oli itu. Aku selalu membawa sekaleng ekstra, merek 'Pelumas Licin Lubrikasi', karena pernah sekali kehabisan di tengah Sabuk Kuiper dan harus menukar koleksi langka perangko edisi Ratu Victoria dengan alien berbentuk ubur-ubur hanya untuk sedikit pelumas darurat. Detail kecil yang kuanggap remeh waktu itu, tapi siapa sangka?
+
+## Selamat Datang di Klaxon-7, Tolong Antre Sesuai Warna Aura Anda
+
+Mendarat di Klaxon-7 selalu seperti mencoba memarkir truk gandeng di dalam kotak korek api sambil menyulap tiga landak laut. Menara kontrol memberiku izin mendarat hanya setelah aku berhasil mengisi Formulir Pendaratan Darurat Sementara 7B-Ganda-Omega (Revisi 4.2) secara lisan, dalam tiga dialek Klaxonian yang berbeda, termasuk satu yang hanya digunakan saat gerhana bulan kembar mereka.
+
+Di pelabuhan antariksa, aku disambut oleh pemandangan yang sudah kukenal: antrean panjang makhluk dari berbagai spesies, semuanya tampak sama-sama bosan dan putus asa, menunggu di depan loket-loket yang dijaga oleh birokrat Klaxonian. Birokrat Klaxonian, perlu dicatat, terlihat seperti persilangan antara lemari arsip dan seekor tapir yang sangat tidak puas dengan pilihan kariernya. Yang bertugas hari ini adalah Petugas Karantina Blorgon Frib. Wajahnya (atau setidaknya bagian datar di atas tubuh kubusnya yang berfungsi sebagai wajah) menunjukkan ekspresi seseorang yang baru saja menemukan bahwa teh paginya telah diganti dengan air bekas cuci piring.
+
+"Nama?" suara Blorgon Frib terdengar seperti kerikil digiling dalam kaleng biskuit.
+"Zorp Glorbax, Kranberi Kosmik. Mengirim satu peti jeruk Navel Khusus Ultra-Premium." Aku menyodorkan data padku.
+Blorgon Frib menatap data pad itu seolah-olah benda itu baru saja menghina leluhurnya. Dia mengetuk-ngetuk layarnya dengan salah satu dari tentakel pengarsipannya yang banyak. "Jeruk... Navel... Khusus... Ultra-Premium," dia mengeja perlahan, setiap suku kata terdengar seperti siksaan. "Formulir Deklarasi Asal Buah F-19-Jeruk-Manis sudah diisi?"
+"Tentu saja," kataku, mencoba menyembunyikan nada lelahku. "Terlampir secara digital, bersama dengan Sertifikat Keaslian Pusar Jeruk dan Analisis Spektral Tingkat Keasaman."
+Blorgon Frib mendengus. "Warna."
+"Apa?"
+"Warna jeruknya," desis Blorgon Frib. "Apakah sudah sesuai dengan Palet Warna Resmi Klaxon-7 untuk Buah Sitrus Impor, paragraf 12, sub-bagian C, revisi tahun fiskal kemarin lusa?"
+Aku mengerjap. "Warnanya... oranye?" Aku melirik peti transparan berisi jeruk-jeruk malang itu. Mereka tampak sangat, sangat oranye. Mungkin sedikit *terlalu* oranye, jika aku boleh jujur. Efek samping kecil dari lompatan warp terakhir yang sedikit goyah, mungkin.
+"Oranye yang mana?" tuntut Blorgon Frib. "Oranye Senja di Atas Rawa Lumpur G'lorg? Oranye Matahari Terbenam Setelah Hujan Asam? Atau Oranye Standar Kode 77-Gamma-Persik?"
+Aku menelan ludah. Ini akan jadi hari yang panjang. "Sepertinya... lebih ke arah Oranye Standar Kode 77-Gamma-Persik?" tebakku, berharap terdengar yakin. Sejujurnya, aku bahkan tidak tahu ada kode warna seperti itu.
+
+## Gangguan Ilmiah Tingkat Mangga
+
+Sementara aku terjebak dalam purgatorium birokrasi Klaxonian, di sisi lain galaksi, di laboratoriumnya yang berantakan di sebuah asteroid terpencil yang secara resmi bernama 'Batu Mengambang 734' tapi lebih dikenal sebagai 'Tempat Quibble Membuat Kekacauan', Profesor Quentin Quibble sedang mengalami semacam pencerahan ilmiah. Atau mungkin hanya gangguan pencernaan akibat sarapannya yang terdiri dari roti bakar dengan selai neutrino.
+
+"Eureka!" seru Profesor Quibble kepada satu-satunya teman kerjanya, sebuah robot pembersih model lama bernama Pelvy yang lebih sering menabrak dinding daripada membersihkan debu. "Aku berhasil, Pelvy! Aku berhasil menciptakan Jus Nebula Mangga!"
+Pelvy mengeluarkan bunyi 'bip-bop' yang bisa berarti apa saja, mulai dari "Selamat, Profesor!" hingga "Awas, Anda menginjak kabel listrik lagi."
+Profesor Quibble mengangkat sebuah gelas kimia berisi cairan berwarna ungu gelap yang berkilauan redup dan mengeluarkan aroma samar seperti mangga matang dan ozon. "Bayangkan potensinya, Pelvy! Minuman yang tidak hanya menyegarkan tetapi juga memberimu pemahaman sekilas tentang struktur fundamental kosmos! Dan rasanya... sedikit pedas."
+Dia menyesap sedikit, lalu wajahnya berkerut. "Mungkin terlalu pedas. Dan... oh, lihat itu."
+Di sudut laboratorium, sebuah anomali kecil mulai terbentuk. Udara tampak beriak seperti air panas, dan sendok teh yang tadi pagi dijatuhkan Profesor Quibble mulai melayang dan berputar pelan, seolah-olah sedang mempertimbangkan hukum gravitasi sebagai sebuah saran, bukan kewajiban.
+"Hmm," gumam Profesor Quibble. "Efek samping yang menarik. Mungkin perlu sedikit penyesuaian pada rasio antimateri dan ekstrak kulit manggis." Dia mencatat sesuatu di buku catatannya yang sudah penuh coretan rumus aneh dan gambar doodle monster luar angkasa. "Mungkin aku harus menelepon Zorp. Dia bilang dia sedang menuju ke arah Klaxon-7. Dekat sini, secara kosmik."
+
+## Jeruk yang Terlalu Antusias dan Oli Rasa Vanila
+
+Kembali di Klaxon-7, situasiku belum membaik. Blorgon Frib masih mempermasalahkan tingkat ke-oranye-an jerukku. Dia bahkan mengeluarkan alat aneh yang terlihat seperti pengering rambut yang disilangkan dengan kaleidoskop untuk mengukur "indeks reflektansi sitrus".
+"Tingkat kilapnya sedikit di bawah standar," gumam Frib. "Dan apakah saya mendeteksi sedikit... *kilauan* ungu?"
+Aku mencondongkan tubuh ke peti. Benar saja, beberapa jeruk di bagian atas tampak memiliki semacam aura ungu samar yang berdenyut lembut. Efek lompatan warp? Atau...
+Tiba-tiba, komunikator di pergelangan tanganku berbunyi nyaring. Itu Profesor Quibble. Aku menghela napas. Ini tidak mungkin pertanda baik.
+"Zorp, sahabatku!" suara Quibble terdengar terlalu ceria. "Tebak apa? Aku berhasil membuat Jus Nebula Mangga! Tapi ada sedikit... efek samping. Tidak ada yang perlu dikhawatirkan, sungguh, hanya sedikit distorsi ruang-waktu lokal. Apakah kau kebetulan melihat sesuatu yang aneh di ujungmu sana? Seperti, katakanlah, buah sitrus yang menunjukkan sifat kuantum?"
+Aku menatap jeruk-jeruk ungu yang berdenyut itu. "Profesor," kataku sepelan mungkin, sementara Blorgon Frib sibuk mencoba mencocokkan warna jeruk dengan bagan warna raksasa. "Apa yang sudah kau lakukan?"
+"Hanya eksperimen kecil! Aku mencoba menyempurnakan rasanya. Mungkin sedikit terlalu banyak ekstrak nebula kepiting..."
+Tiba-tiba, salah satu jeruk di peti mulai bergetar hebat, lalu melayang keluar dari peti yang entah bagaimana segelnya terbuka sendiri. Jeruk itu melayang di depan wajah Blorgon Frib, berputar perlahan, dan memancarkan cahaya ungu yang lebih terang.
+Blorgon Frib menjatuhkan alat pengukur warnanya. "Kode... Kode Oranye!" pekiknya panik. "Buah menunjukkan aktivitas non-Newtonian! Ini pelanggaran terhadap Regulasi Kestabilan Materi Bab 4, Ayat Zeta!"
+Alarm mulai meraung di seluruh pelabuhan antariksa. Pintu-pintu baja mulai turun. Birokrat lain mulai berlarian panik, menabrak satu sama lain seperti pin bowling yang kebingungan.
+"Profesor!" teriakku ke komunikator. "Jeruknya melayang! Apa yang harus kulakukan?"
+"Ah, ya, itu mungkin terjadi," kata Quibble tenang. "Energi sisa dari jusku mungkin beresonansi dengan... hmm... frekuensi spesifik dari kematangan jeruk Navel. Coba... coba kau lemparkan sesuatu dengan komposisi hidrokarbon kompleks padanya! Mungkin bisa menetralkannya!"
+Hidrokarbon kompleks? Aku melihat sekeliling dengan panik. Para birokrat Klaxonian sepertinya tidak membawa banyak selain formulir dan stempel. Lalu mataku tertuju pada tasku. Oli mesin. Oli mesin rasa vanila. Kaleng cadangan 'Pelumas Licin Lubrikasi' yang selalu kubawa. Itu *pasti* punya hidrokarbon kompleks, kan? Dan vanila! Mungkin vanila adalah kuncinya! (*Catatan narator: Mungkin ini bukan alasan ilmiah yang valid, tapi saat itu rasanya sangat masuk akal.*)
+Dengan sigap (atau setidaknya, sigap menurut standarku yang biasanya lamban), aku membuka kaleng oli itu dan melemparkan isinya ke arah jeruk yang melayang.
+
+## Resolusi yang Licin dan Sedikit Lengket
+
+Apa yang terjadi selanjutnya agak kabur, mungkin karena uap oli vanila atau kepanikan umum. Jeruk yang melayang itu tersiram oli, berhenti berputar, jatuh ke lantai dengan bunyi 'plop' yang basah, dan berhenti bersinar. Anomali itu lenyap secepat kemunculannya.
+Alarm berhenti meraung. Pintu-pintu baja berhenti turun. Para birokrat berhenti berlarian dan mulai saling menatap dengan bingung, seolah baru saja terbangun dari mimpi aneh tentang buah pemberontak.
+Blorgon Frib menatap jeruk yang tergeletak di lantai, kini tertutup lapisan oli vanila yang mengkilap. Lalu dia menatapku. Lalu kembali ke jeruk. Dia mengambil data padnya.
+"Hmm," gumamnya. "Menurut Regulasi Kontaminasi Tak Terduga 11-B, insiden ini secara otomatis membatalkan persyaratan warna pada Formulir F-19-Jeruk-Manis." Dia mengetik sesuatu dengan cepat. "Dan penggunaan pelumas hidrokarbon kompleks untuk menetralkan anomali buah tercatat sebagai prosedur darurat yang... inovatif." Dia menatapku lagi, ekspresinya sedikit berubah. Mungkin sedikit... kagum? Atau mungkin hanya bingung karena bau vanila.
+"Pengiriman diterima," katanya akhirnya, sambil menstempel data padku secara digital dengan bunyi 'klik' yang memuaskan. "Anda bebas pergi, Spesialis Glorbax. Dan... terima kasih atas... inisiatif pelumas Anda."
+Aku tidak menunggu lebih lama lagi. Aku menyambar peti jerukku (yang sekarang berbau samar seperti bengkel mobil tropis), mengangguk sekilas pada Blorgon Frib, dan bergegas kembali ke 'Si Pengangkut Plum Penyok' sebelum ada yang berubah pikiran atau menanyakan Formulir Laporan Insiden Pelumasan Buah.
+Saat aku lepas landas dari Klaxon-7, meninggalkan planet birokrasi itu di belakangku, aku menerima pesan baru di konsolku. Dari markas Kranberi Kosmik. Isinya: "Kerja bagus di Klaxon-7, Glorbax! Ada laporan tentang 'inisiatif pelumas' Anda. Efisien! Misi berikutnya: Kirim satu peti blewah ke gugus bintang Pleiades. Kabarnya mereka sedang mengalami kekurangan mineral penting yang hanya ditemukan dalam biji blewah matang. Oh, dan hati-hati, ada laporan tentang anomali ruang-waktu ringan di area itu. Mungkin hanya gangguan sensor."
+Aku menghela napas panjang, menatap hamparan bintang di depanku, dan meraih sekaleng oli rasa vanila lagi. Sepertinya aku akan membutuhkannya. Pekerjaan ini benar-benar membuat gigi berdenyut. Tapi setidaknya, tidak pernah membosankan. Meskipun aku curiga setengah dari 'laporan resmi' yang kuterima mungkin hanya versi yang disanitasi dari kekacauan yang sebenarnya aku (atau Profesor Quibble) sebabkan. Ah, sudahlah.
+
+---
+**Illustration:** "A slightly dented, comical-looking cargo spaceship named 'Si Pengangkut Plum Penyok' is parked awkwardly in a sterile, bureaucratic alien spaceport on planet Klaxon-7. In front of it, a cynical-looking alien courier (Zorp Glorbax, perhaps vaguely humanoid but with odd features like slightly elongated ears and green-tinged skin) is arguing with a cuboid, filing-cabinet-like alien bureaucrat (Blorgon Frib) who has multiple tentacles holding forms and stamps. The bureaucrat is pointing accusingly at a crate of oranges, one of which is floating mid-air, glowing with a faint purple aura. In the background, other bizarre aliens look on with bored expressions or mild panic. One corner of the scene shows a spilled can of engine oil labeled 'Pelumas Licin Lubrikasi - Rasa Vanila'. The overall style should be humorous, detailed, and slightly absurd, reminiscent of retro sci-fi book covers but with a Douglas Adams-esque comedic twist. Use vibrant colors for the aliens and the glowing orange, contrasting with the dull, grey environment of the spaceport."

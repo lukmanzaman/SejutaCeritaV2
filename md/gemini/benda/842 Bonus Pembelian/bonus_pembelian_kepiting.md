@@ -1,0 +1,62 @@
+# Hadiah Tak Terduga Dari Perempatan Lampu Merah Ketiga
+
+## Sebuah Pembelian yang Keliru Sejak Awal
+
+Guntur Kelambit memiliki satu tujuan mulia hari itu: membeli sebuah sisir kutu. Bukan sembarang sisir kutu, melainkan sisir kutu khusus untuk hamster peliharaannya, seekor makhluk berbulu gempal bernama Ferdinand yang belakangan ini tampak menggaruk-garuk dengan intensitas yang mengkhawatirkan. Toko hewan peliharaan langganannya, "Fauna Fantastis Fauna," sedang direnovasi menjadi sesuatu yang terdengar mencurigakan seperti "Pusat Meditasi Unggas Holistik," jadi Guntur terpaksa mencari alternatif. Satu-satunya pilihan dalam radius berjalan kaki yang masuk akal (jika 'masuk akal' berarti kurang dari satu jam perjalanan sambil menghindari tiga geng remaja bersepeda BMX yang terkenal agresif) adalah sebuah toko serba ada bernama "Serba Guna Bahagia Sentosa Cabang Perempatan Lampu Merah Ketiga Setelah Jembatan Ambruk." Nama itu sendiri sudah cukup membuat Guntur merasa sedikit mulas, seolah menyiratkan serangkaian keputusan buruk yang mengarah pada pendiriannya.
+
+Di dalam, toko itu berbau seperti campuran kapur barus, debu abadi, dan harapan yang pupus. Rak-raknya dipenuhi barang-barang yang tampaknya berasal dari dimensi lain di mana kepraktisan adalah konsep alien. Ada pembuka kaleng bertenaga uap, kaus kaki yang bisa menyala dalam gelap (tapi hanya warna magenta pucat), dan tumpukan majalah bekas tentang filateli tahun 1978. Setelah pencarian yang terasa seperti penggalian arkeologi, Guntur akhirnya menemukan lorong bertuliskan "Kebutuhan Makhluk Kecil dan/atau Berbulu Halus." Di sana, terselip di antara makanan ikan mas kadaluwarsa dan kandang burung beo yang tampak siap runtuh, ada satu sisir kutu hamster. Warnanya oranye menyala, sebuah pilihan desain yang Guntur anggap agak kurang ajar untuk alat penyiksa parasit.
+
+Kasirnya, seorang pria bernama Pak Djatmiko Pangaribuan yang memiliki kumis lebih lebat dari Ferdinand dan tatapan mata yang seolah menyimpan rahasia alam semesta (atau mungkin hanya belum minum kopi paginya), memindai sisir itu dengan kecepatan glasial.
+"Totalnya... tujuh belas ribu tiga ratus dua puluh lima rupiah," katanya, suaranya serak seperti pintu berkarat.
+Guntur menyerahkan selembar uang dua puluh ribuan. Sambil menunggu kembalian, Pak Djatmiko tiba-tiba membungkuk ke bawah meja kasir dan muncul kembali dengan sebuah kantong plastik bening berisi sedikit air keruh dan... sesuatu yang bergerak-gerak.
+"Dan ini bonus pembelian Anda hari ini," ujar Pak Djatmiko dengan senyum tipis yang tidak mencapai matanya. "Selamat."
+Guntur menatap kantong plastik itu. Di dalamnya, seekor kepiting kecil berwarna kecoklatan menatap balik dengan mata bertangkainya, mengacungkan capit seolah menantang Guntur duel.
+"Bonus... kepiting?" tanya Guntur, otaknya berusaha memproses informasi yang tidak masuk akal ini. Dia membeli sisir kutu hamster. Hubungan logis antara sisir kutu dan kepiting hidup tampaknya telah mengambil cuti panjang dari alam semesta.
+"Promo spesial minggu ini," jawab Pak Djatmiko, nadanya datar. "Setiap pembelian di atas lima belas ribu rupiah. Persediaan terbatas. Jangan tanya dari mana datangnya. Rahasia perusahaan." Dia mendorong kantong plastik itu ke arah Guntur. "Ambilah. Atau tinggalkan. Tapi kalau ditinggalkan, nasibnya mungkin... kurang menyenangkan." Ada jeda dramatis yang membuat bulu kuduk Guntur berdiri.
+
+Merasa terintimidasi secara halus dan terlalu bingung untuk berdebat, Guntur mengambil kantong plastik berisi kepiting itu dan uang kembaliannya. Dia berjalan keluar dari Serba Guna Bahagia Sentosa dengan perasaan campur aduk antara geli, bingung, dan sedikit takut. Dia sekarang adalah pemilik bangga sebuah sisir kutu hamster oranye menyala dan seekor kepiting hidup tanpa nama yang tampaknya memiliki masalah sikap.
+
+## Kehidupan Bersama Klemens Si Capit
+
+Guntur memutuskan untuk menamai kepiting itu Klemens. Nama itu terdengar cukup serius untuk makhluk yang mungkin menyimpan dendam karena dijadikan bonus pembelian sisir kutu. Setibanya di apartemennya yang sempit namun cukup rapi (jika Anda mengabaikan tumpukan buku resep masakan vegan yang belum pernah dibuka), Guntur menghadapi dilema baru: di mana menempatkan Klemens? Dia tidak punya akuarium. Pilihan yang tersedia adalah wastafel dapur (terlalu berisiko tercuci), bak mandi (terlalu besar dan licin), atau mangkuk salad kaca besar yang biasanya dia gunakan untuk menampung kunci dan koin receh. Mangkuk salad terpilih. Guntur menuangkan air dari kantong plastik (yang baunya samar-samar seperti laut dan sedikit seperti pemutih) ke dalam mangkuk, lalu dengan hati-hati melepaskan Klemens.
+
+Klemens segera bergerak ke sudut mangkuk, mengamati lingkungan barunya dengan apa yang Guntur anggap sebagai kecurigaan mendalam. Ferdinand si hamster, dari dalam kandangnya, menatap Klemens dengan penuh minat, hidungnya berkedut-kedut. Mungkin dia mengira Klemens adalah jenis kacang baru yang eksotis.
+
+Awalnya, Klemens tampak seperti kepiting biasa. Dia berjalan menyamping, menggerakkan capitnya sesekali, dan umumnya tidak melakukan apa pun yang menarik. Namun, keesokan paginya, Guntur menemukan sesuatu yang aneh. Koleksi perangko langka peninggalan kakeknya, yang biasanya tersimpan rapi dalam album di rak buku, kini berserakan di lantai dekat mangkuk Klemens. Beberapa perangko tampaknya telah disusun ulang membentuk pola yang samar-samar menyerupai peta konstelasi Orion, atau mungkin hanya tumpahan acak. Guntur menatap Klemens. Klemens menatap balik, capitnya terangkat sedikit.
+
+Keanehan berlanjut. Suatu sore, Guntur memergoki Klemens duduk di depan laptopnya yang terbuka, satu capitnya mengetuk-ngetuk tombol 'Caps Lock' berulang kali. Layar menampilkan dokumen kosong yang penuh dengan huruf 'A' kapital. Guntur tidak yakin apakah ini upaya komunikasi antarspesies atau hanya kepiting yang bosan. Yang lebih aneh lagi, di cangkang Klemens, Guntur memperhatikan ada goresan kecil yang hampir tak terlihat, menyerupai simbol aneh – semacam spiral dengan tiga titik di tengahnya. Dia ingat pernah melihat simbol serupa di sudut label harga sisir kutu oranye itu. Ini pasti hanya kebetulan, pikirnya, sambil mencoba mengabaikan rasa tidak nyaman yang mulai merayap di benaknya. Detail kecil itu, seperti gatal yang tak terjangkau.
+
+## Teori Liar Ratih dan Misi Pengembalian yang Gagal
+
+Merasa perlu berbagi beban keanehan ini, Guntur menelepon sahabatnya, Ratih Sesendok. Ratih adalah seorang seniman patung yang karyanya sebagian besar terbuat dari sendok bekas dan memiliki pandangan dunia yang unik, seringkali tidak sejalan dengan realitas konsensus.
+"Kepiting? Sebagai bonus sisir kutu?" Ratih tertawa di ujung telepon. "Guntur, kamu yakin tidak salah dengar? Mungkin itu udang kering?"
+"Aku cukup yakin bisa membedakan kepiting hidup bercapit dari udang kering, Ratih," balas Guntur datar. "Dia bahkan mencoba meretas laptopku."
+"Ah, jelas sekali!" seru Ratih. "Itu pasti Kepiting Siber! Spesies baru hasil eksperimen pemerintah yang kabur. Mereka melatihnya untuk menyusup ke sistem perbankan global! Simbol di cangkangnya itu pasti kode akses! Kamu harus hati-hati, Guntur. Mungkin Pak Djatmiko itu agen rahasia yang menyamar!"
+
+Guntur menghela napas. Teori Ratih, seperti biasa, lebih liar dari plot film fiksi ilmiah anggaran rendah. "Aku hanya ingin mengembalikannya, Ratih. Ini terlalu aneh."
+"Mengembalikan Kepiting Siber? Kamu gila? Dia bisa jadi kunci konspirasi terbesar abad ini!"
+"Dia hanya kepiting kecil yang menyusun ulang perangko, Ratih."
+"Itu baru awalnya! Besok dia bisa menyusun ulang rekening bankmu!"
+
+Meskipun Ratih (sebagai saksi, meskipun hanya melalui telepon, jelas tidak bisa diandalkan) bersikeras bahwa Klemens adalah aset intelijen yang berharga, Guntur memutuskan untuk mencoba mengembalikan kepiting itu ke Serba Guna Bahagia Sentosa. Bersama Ratih yang ikut serta demi "mengamati potensi aktivitas spionase," mereka kembali ke perempatan lampu merah ketiga setelah jembatan ambruk. Namun, toko itu tutup. Sebuah papan kayu kasar tertempel di pintu dengan tulisan tangan yang terburu-buru: "TUTUP SEMENTARA - INVENTARISASI KEPITING TAK TERDUGA."
+"Tuh, kan! Aku bilang apa!" seru Ratih penuh kemenangan. "Mereka tahu kita datang! Ini pasti ulah 'Organisasi'!"
+Guntur hanya bisa memijat pelipisnya. Ini mulai terasa seperti lelucon kosmik yang sangat tidak lucu.
+
+## Pelarian Klemens dan Pengungkapan yang Mengecewakan
+
+Kembali di apartemen, frustrasi Guntur memuncak. Dia meletakkan mangkuk Klemens di meja kopi dengan sedikit kasar. Saat dia berbalik untuk mengambil minum, dia mendengar suara 'klik' kecil diikuti oleh suara gesekan. Klemens sudah tidak ada di mangkuknya. Kepiting itu, dengan kelincahan yang mengejutkan, telah memanjat keluar dan sekarang bergegas melintasi karpet menuju bawah sofa.
+"Klemens! Kembali!" teriak Guntur, mencoba mengejarnya. Ratih, alih-alih membantu, malah sibuk membuat sketsa Klemens di buku catatannya, menggumamkan sesuatu tentang "dokumentasi aset."
+
+Pengejaran berlangsung beberapa menit yang kacau, melibatkan Guntur merangkak di bawah perabotan sementara Klemens dengan gesit menghindarinya. Akhirnya, Klemens terpojok di dekat rak buku. Saat Guntur hendak menangkapnya, kepiting itu mengulurkan capitnya dan menyenggol sebuah buku tipis yang terselip di antara ensiklopedia tebal. Buku itu jatuh terbuka di lantai. Judulnya: "Panduan Praktis Merawat Kepiting Hias: Edisi Kolektor dengan Bonus Tip Perilaku Aneh."
+
+Guntur mengambil buku itu. Di halaman acak yang terbuka, ada gambar kepiting yang mirip Klemens, lengkap dengan deskripsi tentang kecenderungan mereka untuk "berinteraksi dengan objek berkilau" (menjelaskan ketertarikannya pada tombol Caps Lock) dan "menyusun ulang benda-benda kecil sebagai bentuk penandaan teritori" (menjelaskan insiden perangko). Lalu, di bagian bawah halaman, ada catatan kaki kecil: *"Beberapa spesimen dari penangkaran tertentu mungkin memiliki tanda laser kecil di cangkang sebagai identifikasi batch."* Di sebelahnya ada gambar simbol: spiral dengan tiga titik di tengahnya. Simbol yang sama persis dengan yang ada di cangkang Klemens dan label harga sisir kutu.
+
+Tiba-tiba, semuanya menjadi... jauh lebih membosankan. Tidak ada konspirasi Kepiting Siber. Tidak ada agen rahasia. Hanya program bonus toko yang aneh dan kepiting peliharaan biasa dengan beberapa kebiasaan unik yang kebetulan cocok dengan imajinasi liar Ratih dan paranoia ringan Guntur. Simbol itu hanyalah tanda batch produksi kepiting hias.
+
+"Jadi," kata Ratih, mengintip dari balik bahu Guntur, "tidak ada Organisasi?" Kekecewaan jelas terdengar dalam suaranya.
+"Sepertinya tidak," jawab Guntur, merasa lega sekaligus sedikit antiklimaks. "Hanya... kepiting biasa yang kebetulan suka perangko dan tombol Caps Lock."
+
+Misi pengembalian dibatalkan. Pak Djatmiko mungkin benar-benar hanya melakukan inventarisasi kepiting tak terduga, mungkin karena terlalu banyak pelanggan yang menolak bonus aneh itu. Guntur memutuskan untuk menerima Klemens sebagai bagian dari kehidupannya yang sudah sedikit absurd. Dia bahkan membelikan Klemens mangkuk yang lebih besar dan beberapa kerikil berwarna-warni. Kadang-kadang, Guntur masih menemukan perangkonya tersusun aneh atau dokumen 'AAAAA' di laptopnya, tapi sekarang dia hanya tersenyum. Ternyata, keanehan sehari-hari bisa jauh lebih menghibur daripada konspirasi global. Ferdinand si hamster tampaknya setuju, karena dia sering terlihat mengamati Klemens dari kandangnya, seolah sedang bertukar catatan tentang pemilik mereka yang aneh. Bonus pembelian itu, meskipun awalnya membingungkan, akhirnya membawa sedikit kekacauan yang menyenangkan ke dalam hidup Guntur Kelambit. Sebuah kekacauan yang, anehnya, terasa pas.
+
+---
+**Illustration:** "A man named Guntur Kelambit, looking bewildered, stares at a small crab (Klemens) sitting proudly in front of an open laptop displaying a screen full of capital 'A's. The crab has one claw raised slightly as if pondering. In the background, a quirky woman (Ratih Sesendok) is sketching furiously in a notebook, while a hamster (Ferdinand) watches the scene intently from its cage. The room is slightly messy with scattered postage stamps on the floor near the crab's bowl. Absurdist, slightly surreal, humorous style."

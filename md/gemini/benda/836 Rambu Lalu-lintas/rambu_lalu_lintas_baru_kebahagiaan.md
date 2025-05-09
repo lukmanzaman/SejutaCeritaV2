@@ -1,0 +1,86 @@
+# Regulasi Riang Gembira Persimpangan Tulip Mekar
+
+## Kelahiran Sebuah Konsep Revolusioner (atau Setidaknya Sangat Aneh)
+
+Kota Pangkalan Bunyi bukanlah tempat yang terkenal karena inovasinya. Lebih tepatnya, ia terkenal karena tiga hal: koleksi lubang jalan terbesarnya di provinsi tersebut, patung perunggu Walikota pertama yang secara misterius selalu tertutup kotoran burung camar meskipun berada ratusan kilometer dari laut, dan tingkat kepuasan penduduk yang stabil di angka "cukup oke, lah". Sampai suatu hari, Departemen Pengembangan Kesejahteraan Emosional Perkotaan (disingkat DEPKEMPER), sebuah badan yang keberadaannya sering dilupakan bahkan oleh pegawainya sendiri, memutuskan untuk melakukan gebrakan.
+
+Gebrakan itu datang dalam bentuk memo setebal buku telepon yang ditulis dengan font Comic Sans ukuran 14, berjudul "Proyeksi Peningkatan Indeks Kebahagiaan Melalui Regulasi Lalu Lintas Berbasis Sentimen Positif". Otak di balik mahakarya birokrasi ini adalah Dr. Euforia Bahagiana, seorang pria dengan senyum permanen yang tampak terpaku di wajahnya dan kecintaan pada akronim yang berlebihan. Idenya sederhana, setidaknya dalam pikirannya: jika orang *dipaksa* bertindak bahagia di tempat umum yang paling membuat stres – persimpangan lalu lintas – maka kebahagiaan itu akan menular dan meresap ke seluruh kota. Logika yang kedap udara, pikirnya, seperti kapal selam yang terbuat dari spons.
+
+Maka, lahirlah "Indikator Ceria Wajib" (ICW), sebuah rambu lalu lintas baru yang dirancang untuk tidak hanya mengatur arus kendaraan, tetapi juga arus emosi. Prototipe pertama dipasang di persimpangan paling terkenal di Pangkalan Bunyi, yang sebelumnya hanya dikenal sebagai "Persimpangan Mampet Kronis", namun kini secara resmi dinamai ulang menjadi "Persimpangan Tulip Mekar" dalam upaya rebranding yang optimis.
+
+Rambu ICW bukanlah rambu biasa. Tingginya menjulang seperti tiang bendera yang kelebihan gizi, dimahkotai oleh struktur berbentuk bunga matahari raksasa. Di tengah bunga matahari itu terdapat layar LED canggih yang menampilkan berbagai macam emoji tersenyum dengan resolusi tinggi. Tapi bukan itu saja. Rambu ini dilengkapi dengan sensor audio-visual mutakhir (setidaknya begitulah brosurnya mengklaim) yang dirancang untuk mendeteksi tingkat keceriaan di sekitarnya. Dan, yang paling penting, ia memiliki kekuatan hukum.
+
+## Debut yang Membingungkan
+
+Pagi hari Senin setelah pemasangan ICW adalah pemandangan yang patut diabadikan, mungkin dalam bentuk lukisan surealis atau studi kasus psikiatri massal. Pengendara yang mendekati Persimpangan Tulip Mekar disambut oleh pemandangan bunga matahari digital raksasa yang tersenyum lebar ke arah mereka. Di bawahnya, sebuah papan instruksi elektronik menampilkan pesan bergulir: "Zona Ceria Wajib Dimulai. Mohon Aktifkan Mode Riang Anda. Pelanggaran Dapat Menyebabkan Denda dan/atau Ceramah Motivasi Wajib."
+
+Karman Penggerutu, seorang akuntan paruh baya yang mengendarai sedan abu-abu yang sama abu-abunya dengan suasana hatinya setiap Senin pagi, mengerem mendadak. "Mode Riang?" gumamnya pada dashboard mobilnya, yang tidak menjawab. "Apa itu semacam fitur baru yang tidak saya pesan?"
+
+Kebingungan Karman bergema di seluruh antrean mobil. Klakson mulai berbunyi, bukan karena marah, tapi karena kebingungan kolektif. Beberapa mencoba membunyikan klakson dengan nada bertanya, yang secara teknis sulit dilakukan. Yang lain hanya menatap rambu itu dengan mulut ternganga, bertanya-tanya apakah kopi pagi mereka telah dicampur dengan sesuatu yang lebih eksotis daripada krimer.
+
+Di trotoar, situasinya tidak kalah aneh. Muram Sentosa, seorang pensiunan guru yang namanya adalah contoh ironi kosmik yang kejam, sedang dalam perjalanan rutinnya membeli koran. Ia berhenti ketika melihat instruksi tambahan yang ditujukan untuk pejalan kaki: "Penyeberang Wajib Menunjukkan Senyum Minimal 80% Kapasitas Maksimal dan Melambaikan Tangan dengan Antusiasme Terukur (Skala 1-5, Wajib Minimal 4)."
+
+"Delapan puluh persen?" bisik Bu Muram pada tas belanjaannya. "Bagaimana cara mengukurnya? Apakah ada penggaris senyum?"
+
+Saat itulah Inspektur Gigih Tertawanto muncul, melangkah tegap dengan seragam biru langit barunya yang dilengkapi emblem smiley emas berkilauan. Di tangannya tergenggam sebuah alat yang tampak seperti persilangan antara pengering rambut dan termometer daging, dengan layar digital kecil dan antena yang berputar-putar. Ini adalah Senyumometer 5000, puncak teknologi deteksi kebahagiaan (atau setidaknya, puncak imajinasi Dr. Euforia).
+
+"Selamat pagi, warga Pangkalan Bunyi yang berbahagia!" seru Inspektur Gigih, suaranya menggelegar seperti penyiar radio yang terlalu banyak minum minuman energi. "Harap patuhi peraturan baru di Zona Ceria Wajib ini! Ingat, senyum Anda adalah kontribusi Anda untuk kota yang lebih cerah!"
+
+Seorang pengendara motor nekat mencoba menerobos persimpangan tanpa mengubah ekspresi datarnya. Inspektur Gigih meniup peluitnya, yang mengeluarkan suara tawa cekikikan yang direkam. "Berhenti! Anda, Tuan dengan jaket kulit dan aura muram! Kadar keceriaan Anda di bawah standar minimum!"
+
+Inspektur Gigih mengarahkan Senyumometer 5000 ke arah pengendara motor itu. Alat itu berbunyi bip sedih. "Hanya 12% keceriaan terdeteksi! Ini pelanggaran serius! Silakan menepi untuk menerima Formulir Pernyataan Niat Tersenyum dan kemungkinan jadwal sesi Terapi Tawa Wajib!"
+
+Pengendara motor itu tampak lebih bingung daripada bersalah. "Tapi... saya hanya ingin ke kantor."
+
+"Kantor bisa menunggu!" bentak Inspektur Gigih. "Kebahagiaan kota ini adalah prioritas utama! Sekarang, coba tersenyum. Dari hati!"
+
+## Implementasi dan Eskalasi Kekonyolan
+
+Hari-hari berikutnya di Persimpangan Tulip Mekar berubah menjadi pertunjukan sirkus birokrasi yang aneh. Pengendara mobil dengan panik mencoba menguasai seni membunyikan klakson dengan nada riang. DEPKEMPER bahkan merilis daftar "Nada Klakson Ceria yang Disetujui", yang mencakup variasi dari lagu "Selamat Ulang Tahun" hingga "Anak Kambing Saya" versi techno. Karman Penggerutu menghabiskan malamnya mencoba memodifikasi klakson sedannya, menghasilkan suara yang lebih mirip bebek sekarat daripada simfoni kebahagiaan.
+
+Pejalan kaki, di sisi lain, mengembangkan teknik senyum palsu yang rumit. Bu Muram Sentosa, setelah beberapa kali ditegur karena senyumnya "kurang meyakinkan", mulai berlatih di depan cermin setiap pagi. Ia menemukan bahwa menarik sudut bibir ke arah telinga sambil sedikit memiringkan kepala memberikan ilusi keceriaan yang cukup untuk memuaskan Senyumometer 5000, meskipun efek sampingnya adalah kram pipi yang menyakitkan dan tatapan ngeri dari kucing tetangga. Ia juga menjadi ahli lambaian tangan antusias, mengembangkan gaya unik yang melibatkan gerakan pergelangan tangan melingkar cepat yang membuatnya tampak seperti mencoba menghidupkan mesin pemotong rumput yang bandel.
+
+Inspektur Gigih Tertawanto menjadi figur yang ditakuti sekaligus dikasihani. Ia berpatroli di persimpangan dengan semangat seorang martir, menilang pengemudi yang klaksonnya terdengar "agak melankolis" dan pejalan kaki yang lambaian tangannya "kurang bertenaga". Ia membawa buku catatan tebal berisi kutipan motivasi yang ia bacakan dengan suara keras kepada para pelanggar. "Ingat," katanya pada seorang wanita yang menangis karena ban mobilnya kempes di tengah Zona Ceria, "setiap awan kelabu memiliki lapisan perak... dan mungkin juga denda jika Anda tidak segera ceria!"
+
+Namun, ada sesuatu yang aneh tentang rambu ICW itu sendiri. Selain menampilkan emoji, rambu itu terbuat dari logam baru yang dipatenkan oleh Dr. Euforia, disebut "Optimisium". Logam ini memiliki kilau ungu metalik yang khas dan, menurut Dr. Euforia, memiliki kemampuan unik untuk "menyerap dan memproses energi emosional positif di sekitarnya, mengubahnya menjadi getaran kebahagiaan yang harmonis." Sebagian besar orang menganggap ini omong kosong pemasaran, tetapi beberapa memperhatikan bahwa pada malam hari, atau ketika ada banyak orang berkumpul di dekatnya, kilau ungu itu tampak sedikit... berdenyut. Kadang-kadang, terdengar suara dengungan rendah dari dalam struktur bunga matahari itu, seperti suara lemari es yang sedang merenungkan makna hidup. Detail-detail ini, tentu saja, dianggap tidak penting di tengah kekacauan sehari-hari mencoba tampil bahagia sesuai standar pemerintah. Narator dari laporan resmi DEPKEMPER, yang entah bagaimana berhasil diterbitkan di koran lokal, terus memuji keberhasilan proyek ini: "Data awal menunjukkan peningkatan signifikan dalam ekspresi wajah positif dan frekuensi klakson bernada tinggi di area Persimpangan Tulip Mekar. Ini adalah kemenangan bagi ilmu pengetahuan emosi terapan dan masa depan Pangkalan Bunyi yang lebih cerah!" Laporan itu dengan mudahnya mengabaikan peningkatan penjualan obat sakit kepala dan kursus manajemen stres di apotek terdekat.
+
+## Medan Emosi yang Bergejolak
+
+Seminggu setelah implementasi ICW, sesuatu mulai terasa salah, bahkan lebih salah dari biasanya. Orang-orang tidak hanya *berpura-pura* bahagia; mereka mulai mengalami ledakan emosi yang aneh dan tidak terkendali di sekitar persimpangan. Seorang sopir taksi tiba-tiba tertawa terbahak-bahak tanpa henti selama lima menit setelah ditegur karena senyumnya "kurang lebar", sampai ia harus ditarik keluar dari mobilnya oleh petugas lain. Seorang wanita pejalan kaki, yang sebelumnya dikenal pendiam, tiba-tiba mulai menyanyikan lagu opera dengan volume penuh tentang kecintaannya pada lampu merah.
+
+Karman Penggerutu, dalam upayanya yang kesekian kali untuk membunyikan klakson "ceria", secara tidak sengaja memainkan nada yang sangat sumbang. Alih-alih ditegur, Inspektur Gigih yang berdiri di dekatnya malah mulai menangis tersedu-sedu tanpa alasan yang jelas, meratapi masa kecilnya yang hilang dan hamster peliharaannya yang telah lama mati.
+
+Kekacauan memuncak pada suatu sore yang panas. Kemacetan parah terjadi, bukan hanya karena volume kendaraan, tetapi karena perilaku pengemudi yang semakin tidak menentu. Di satu jalur, sekelompok pengendara motor mulai melakukan tarian sinkronisasi yang aneh. Di jalur lain, seorang pengemudi truk memutuskan untuk mendekorasi kabinnya dengan bunga-bunga plastik yang ia cabut dari taman kota terdekat. Bu Muram Sentosa, saat mencoba menyeberang dengan senyum terlebarnya, tiba-tiba merasa sangat marah pada warna aspal dan mulai memakinya dengan kosakata yang akan membuat pelaut paling kasar pun tersipu.
+
+Di tengah kekacauan ini, rambu ICW mulai bertingkah sangat aneh. Kilau ungu Optimisium berdenyut hebat, hampir menyilaukan. Layar emoji tidak lagi hanya menampilkan senyum; ia mulai berkedip-kedip menampilkan kombinasi ekspresi yang mustahil: wajah tertawa dengan air mata mengalir deras, wajah marah dengan lesung pipit, wajah terkejut dengan kedipan genit. Dengungan rendah dari dalam rambu berubah menjadi suara gemuruh yang dalam, seperti perut raksasa yang sedang mencerna emosi satu kota.
+
+Inspektur Gigih, yang baru saja pulih dari serangan melankolisnya, menatap rambu itu dengan campuran kebingungan dan kekaguman. "Luar biasa!" serunya. "Teknologinya beradaptasi! Ia merasakan luapan kebahagiaan kolektif kita!"
+
+Karman Penggerutu, terjebak di mobilnya di tengah kerumunan yang semakin histeris, punya firasat buruk. Ia teringat artikel samar yang pernah ia baca tentang Optimisium, menyebutkan sesuatu tentang sifatnya yang "sangat reaktif terhadap spektrum emosi yang luas" dan "potensi resonansi tak terduga". Saat itu ia mengabaikannya sebagai jargon ilmiah yang membosankan. Sekarang, jargon itu terasa jauh lebih mengancam.
+
+Optimisium, ternyata, bukanlah penyerap energi positif. Itu adalah cermin emosional raksasa yang tidak stabil. Ia tidak menyerap kebahagiaan; ia memantulkan dan memperkuat *semua* emosi di sekitarnya – kebahagiaan yang dipaksakan, frustrasi yang terpendam, kebingungan murni, kemarahan pada peraturan konyol – dan melemparkannya kembali ke kerumunan dalam campuran yang kacau balau dan diperkuat. Denyutan ungu itu adalah tanda peringatan bahwa sistemnya kelebihan beban.
+
+## Ledakan Ceria yang Membebaskan (Secara Absurd)
+
+Tepat ketika Inspektur Gigih hendak mengeluarkan Senyumometer 5000 untuk mengukur "tingkat euforia yang belum pernah terjadi sebelumnya", rambu ICW mencapai batasnya. Dengan suara ledakan yang terdengar seperti gabungan antara tawa bayi raksasa, seratus balon meletus bersamaan, dan simfoni klakson sumbang, bunga matahari digital itu meledak.
+
+Ledakan itu tidak menghasilkan api atau puing-puing berbahaya. Sebaliknya, ia melepaskan hujan confetti berwarna ungu metalik yang berkilauan dan gelombang energi emosional murni yang menyapu seluruh persimpangan. Selama beberapa menit berikutnya, Persimpangan Tulip Mekar berubah menjadi zona realitas alternatif.
+
+Orang-orang mengalami serbuan emosi acak yang intens dan seringkali bertentangan. Karman Penggerutu tiba-tiba merasa sangat filosofis tentang pola tapak ban mobil di depannya. Bu Muram Sentosa merasa yakin bahwa ia bisa berkomunikasi dengan burung merpati melalui telepati. Seorang polisi lalu lintas lain mulai mencoba memeluk tiang lampu terdekat dengan penuh kasih sayang. Beberapa orang tertawa tak terkendali, yang lain menangis karena keindahan warna langit yang tiba-tiba tampak luar biasa, dan sekelompok remaja di mobil konvertibel merasa terdorong untuk menyanyikan lagu tema acara TV anak-anak tahun 90-an dengan harmoni empat bagian yang sempurna.
+
+Anehnya, satu-satunya orang yang tampaknya tidak terpengaruh secara negatif adalah Inspektur Gigih Tertawanto. Ia berdiri di tengah hujan confetti ungu, lengannya terentang, wajahnya berseri-seri. "Berhasil!" teriaknya. "Puncaknya! Kebahagiaan absolut telah tercapai! Sedikit... eksplosif, tapi berhasil!" Ia kemudian mulai memunguti confetti dengan gembira, seolah itu adalah bukti nyata keberhasilan misinya.
+
+## Akibat dan Pelajaran yang Mungkin Tidak Dipelajari
+
+Setelah gelombang emosi mereda dan confetti mulai mengendap, kesadaran perlahan kembali ke Persimpangan Tulip Mekar. Rambu ICW yang tadinya megah kini tinggal tiang logam ungu yang berasap sedikit, mahkotanya hilang. Orang-orang saling pandang dengan ekspresi bingung, seperti baru bangun dari mimpi yang sangat aneh.
+
+Keesokan harinya, sisa-sisa rambu ICW dibongkar dengan tergesa-gesa oleh kru yang tampak malu-malu. Dr. Euforia Bahagiana dipindahkan ke posisi baru yang sangat penting: Kepala Divisi Pengarsipan Formulir Pajak Pendapatan Kadaluarsa Periode 1975-1985. Tidak ada pernyataan resmi yang dikeluarkan mengenai insiden tersebut, kecuali memo internal singkat dari DEPKEMPER yang menyatakan bahwa Proyek ICW telah "memasuki fase evaluasi pasca-implementasi" dan "memberikan data yang sangat berharga tentang dinamika emosional perkotaan dalam kondisi stimulasi terkontrol."
+
+Inspektur Gigih Tertawanto, secara mengejutkan, menerima penghargaan "Petugas Paling Konsisten dalam Menjalankan Tugas di Tengah Situasi Tak Terduga dan Penuh Warna". Ia membingkai penghargaan itu di samping toples berisi confetti ungu Optimisium.
+
+Kehidupan di Pangkalan Bunyi perlahan kembali normal, atau setidaknya versi normalitas baru yang sedikit terdistorsi oleh pengalaman tersebut. Karman Penggerutu berhenti mencoba memodifikasi klaksonnya, tetapi ia mengembangkan kedutan mata setiap kali melihat sesuatu berwarna ungu cerah. Bu Muram Sentosa, menemukan bakat terpendamnya, membuka kursus online yang sangat populer berjudul "Teknik Senyum Profesional: Mencapai Kebahagiaan Tampak Luar Tanpa Cedera Pipi Permanen".
+
+Persimpangan itu kembali disebut "Persimpangan Mampet Kronis" oleh penduduk setempat, meskipun nama "Tulip Mekar" tetap tertera di peta resmi, sebuah pengingat bisu akan eksperimen sosial yang ambisius dan spektakuler gagalnya. Confetti ungu Optimisium terbukti sangat sulit dibersihkan, dan serpihan-serpihan kecilnya kadang-kadang masih bisa ditemukan terselip di celah-celah trotoar atau menempel di ban mobil, suvenir aneh dari masa ketika Pangkalan Bunyi mencoba mengatur kebahagiaan dengan sebuah rambu lalu lintas raksasa berbentuk bunga matahari. Narator laporan DEPKEMPER, dalam catatan kakinya yang terakhir, menulis: "Meskipun ada tantangan tak terduga, potensi untuk regulasi emosi skala besar tetap merupakan bidang penelitian yang menjanjikan untuk masa depan yang lebih harmonis secara kolektif." Jelas, beberapa orang tidak pernah belajar. Atau mungkin, mereka hanya memilih untuk tidak belajar.
+
+---
+**Illustration:** "An absurdly cheerful, uniformed traffic inspector (Inspector Gigih Tertawanto) aims a ridiculous 'Smile-o-meter 5000' (looks like a hairdryer mixed with a meat thermometer, with a smiley sticker) at a grumpy middle-aged man (Karman Penggerutu) sitting in a dull grey sedan, wearing a crooked clown mask and honking a horn that emits musical notes. Behind them, a giant, partially exploded sunflower-shaped traffic sign (the ICW) flickers erratically with laughing-crying emojis, showering purple metallic confetti. On the sidewalk, an elderly lady (Muram Sentosa) is doing intense facial stretches. The overall scene is chaotic, bright, and nonsensical under a sunny sky in the city of Pangkalan Bunyi."

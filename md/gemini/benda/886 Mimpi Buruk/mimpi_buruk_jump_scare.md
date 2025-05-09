@@ -1,0 +1,112 @@
+# Episode Teror Lobak Tengah Malam
+
+Guntur Pangaribowo, seorang pria yang usianya berada di zona abu-abu antara 'masih agak muda' dan 'sudah mulai sering lupa menaruh kunci', mendapati rutinitasnya yang biasanya semonoton putaran mesin cuci rusak tiba-tiba dibumbui oleh teror nokturnal yang spesifik dan, sejujurnya, agak memalukan. Setiap malam, tanpa gagal, tepat setelah fase REM ke-dua yang menurut buku panduan tidur murahannya adalah saat paling krusial, Guntur akan terlempar ke dalam skenario yang sama: dikejar tanpa henti melintasi lanskap mimpi yang geometrinya menentang fisika dasar oleh sebongkah acar lobak raksasa.
+
+Ini bukan sembarang acar lobak. Oh, tidak. Alam bawah sadar Guntur, dalam kebijaksanaannya yang tak terduga, telah memilih untuk menyiksanya dengan acar lobak berwarna ungu neon yang menyilaukan, berukuran sebesar minibus, dan yang paling membingungkan, selalu mengenakan topi fedora cokelat yang miring dengan gaya flamboyan yang meresahkan. Lobak itu tidak berlari, ia berguling dengan kecepatan yang mustahil, mengeluarkan suara derak basah yang menghantui dan, sesekali, Guntur bersumpah ia bisa mendengar lobak itu menggumamkan lirik lagu dangdut lawas dengan nada sumbang.
+
+Awalnya, Guntur mencoba mengabaikannya. "Hanya mimpi," gumamnya pada pantulan dirinya yang tampak lelah di cermin kamar mandi setiap pagi. Tapi mimpi itu persisten. Mimpi itu detail. Mimpi itu, entah bagaimana, berhasil meninggalkan sensasi samar rasa cuka di bagian belakang tenggorokannya saat ia bangun. Setelah seminggu penuh dikejar oleh sayuran fermentasi berukuran besar, Guntur mulai merasa sedikit… terganggu. Paranoia mulai merayap seperti lumut di dinding kamar mandi yang lembap. Setiap kali dia melihat lobak di pasar, atau bahkan gambar lobak di buku resep, jantungnya berdebar sedikit lebih kencang. Dia mulai menghindari lorong acar di supermarket seolah-olah itu adalah portal ke dimensi neraka yang dipenuhi sayuran asam.
+
+## Diagnosa Mandiri yang Meragukan
+
+Merasa bahwa sistem kesehatan konvensional mungkin tidak memiliki kategori untuk 'Teror Lobak Ungu Berfedora Nokturnal', Guntur memutuskan untuk mengambil jalur diagnostik mandiri. Langkah pertamanya adalah membeli tumpukan buku psikologi mimpi bekas dari toko buku loak yang beraroma debu dan keputusasaan samar. Buku-buku itu penuh dengan interpretasi simbolis yang tampaknya bisa diterapkan pada apa saja. Lobak, menurut satu buku, bisa melambangkan 'pertumbuhan terpendam' atau 'akar masalah yang difermentasi'. Buku lain menyarankan itu adalah manifestasi dari 'ketakutan akan sayuran akar' atau, yang lebih mengkhawatirkan, 'keinginan bawah sadar untuk memakai fedora'. Tak satu pun dari penjelasan ini terasa memuaskan, terutama karena Guntur tidak memiliki perasaan khusus terhadap sayuran akar dan menganggap fedora sebagai aksesori yang paling cocok untuk detektif film noir atau pria yang sangat salah memahami cara berpakaian.
+
+Frustrasi, Guntur beralih ke sumber kebijaksanaan modern: internet. Dia menemukan sebuah forum bernama 'Ahli Tafsir Mimpi Abal-Abal Dot Com', sebuah komunitas daring di mana anonimitas mendorong tingkat kepercayaan diri yang berbanding terbalik dengan keahlian sebenarnya. Setelah memposting deskripsi detail tentang mimpinya (dengan sedikit melebih-lebihkan ukuran dan kecepatan lobak demi efek dramatis), Guntur menerima serangkaian tanggapan yang membingungkan. Satu pengguna menyarankan dia mungkin adalah reinkarnasi dari seorang petani lobak Korea abad ke-17 yang memiliki urusan yang belum selesai. Pengguna lain bersikeras itu adalah pesan dari alien vegetarian yang mencoba memperingatkannya tentang konspirasi industri daging. Saran yang paling populer, dari pengguna bernama 'RajaLobak69', hanyalah: "Coba makan lebih banyak serat."
+
+Merasa lebih bingung dari sebelumnya, Guntur memutuskan untuk mencoba pendekatan yang lebih proaktif, meskipun sangat tidak ilmiah. Dia mencoba tidur dengan helm sepeda motor full-face, berharap itu akan memberikan perlindungan fisik terhadap invasi lobak mimpi. Hasilnya adalah leher yang kaku dan mimpi di mana lobak itu sekarang mengendarai sepeda motor mini, mengejarnya dengan klakson yang berbunyi seperti tawa mengejek. Dia kemudian mencoba ramuan yang dia racik sendiri berdasarkan resep yang dia temukan di blog kesehatan yang meragukan: jus daun kelor dicampur dengan tiga sendok makan saus tomat dan sejumput lada hitam. Rasanya seperti penyesalan cair dan hanya memberinya mimpi di mana lobak itu sekarang memegang botol saus tomat raksasa dan mengancam akan 'membumbuinya'. Upaya terakhirnya melibatkan meditasi mendalam sambil mendengarkan rekaman suara mesin pemotong rumput selama delapan jam, dengan teori bahwa kebisingan putih akan menenggelamkan sinyal mimpi lobak. Ini hanya mengakibatkan mimpi di mana lobak berfedora itu sekarang mengoperasikan mesin pemotong rumput industri, memotong jalan melalui lanskap mimpi dengan presisi yang menakutkan. Setiap upaya hanya memperburuk keadaan, seolah-olah alam bawah sadarnya menikmati permainan kucing-dan-tikus (atau lebih tepatnya, Guntur-dan-lobak) ini. Narator ini, yang mungkin Guntur sendiri dalam retrospeksi yang sedikit terdistorsi, hanya bisa menekankan betapa mengerikannya pengalaman itu, betapa nyata ancaman lobak ungu itu, sebuah detail yang mungkin tampak menggelikan bagi pengamat luar, tetapi bagi Guntur saat itu, adalah puncak teror pribadi.
+
+## Munculnya Sindrom Kaget Tak Terduga
+
+Seolah-olah teror malam hari belum cukup, Guntur mulai mengembangkan gejala baru yang mengganggu di jam-jam bangunnya: kepekaan akut terhadap kejutan mendadak. Ini bukan sekadar kaget biasa; ini adalah reaksi berlebihan skala penuh terhadap rangsangan paling jinak sekalipun. Suatu pagi, suara *'pop!'* dari pemanggang rotinya yang setia membuatnya melompat begitu tinggi hingga kepalanya membentur kabinet dapur, meninggalkan benjolan kecil dan rasa malu yang besar. Dia sedang menyiram tanaman di teras ketika kucing tetangga yang gemuk dan malas, bernama Pus Maximus karena suatu alasan yang hanya diketahui pemiliknya, melompat ke atas pagar dengan kelincahan yang tak terduga. Guntur menjerit seperti karakter dalam film slasher murahan, menjatuhkan selang air dan secara tidak sengaja menyemprot seorang kurir paket yang kebetulan lewat. Kurir itu, yang jelas sudah terbiasa dengan keanehan pinggiran kota, hanya menghela napas, mengeringkan kacamatanya, dan meminta tanda tangan dengan kesabaran seorang santo.
+
+Bahkan bayangannya sendiri menjadi sumber teror potensial. Saat berjalan melewati jendela di malam hari, pantulan gerakannya yang tiba-tiba di kaca bisa membuatnya tersentak dan jantungnya berdebar kencang. Dia mulai berjalan berjinjit di rumahnya sendiri, bergerak dengan kehati-hatian seorang ahli penjinak bom yang mendekati perangkat yang mencurigakan. Rumahnya, yang dulu merupakan tempat perlindungan, kini terasa seperti ladang ranjau sensorik, setiap sudut berpotensi menyembunyikan 'jump scare' yang tak terduga.
+
+Di tengah kekacauan sensorik ini, sebuah detail visual yang konstan namun sebelumnya tidak diperhatikan mulai menarik perhatian Guntur secara tidak sadar. Di dinding dapurnya, tepat di atas tempat sampah daur ulang yang selalu penuh, tergantung sebuah poster iklan tua yang agak pudar dan sedikit berminyak. Poster itu menampilkan gambar kartun acar lobak yang menyeringai lebar, memegang tanda bertuliskan: "Lobak Nendang Mbah Karto - Rasanya Bikin Nagih, Pedasnya Bikin Kaget!". Poster itu sudah ada di sana sejak Guntur pindah, peninggalan dari penyewa sebelumnya yang seleranya dalam dekorasi dapur bisa digambarkan sebagai 'eksperimental'. Guntur sering mendapati pandangannya tanpa sadar tertuju pada poster itu setiap kali dia terkejut oleh suara bel pintu atau dering telepon. Dia tidak memikirkannya secara sadar; itu hanya bagian dari lanskap visual dapurnya yang agak suram. Sebuah detail kecil, tidak penting, seperti noda saus spageti permanen di taplak meja atau retakan halus di ubin lantai kamar mandi. Sama sekali tidak mencurigakan.
+
+## Investigasi Sumber Teror Acar
+
+Pada titik ini, Guntur sampai pada kesimpulan yang tak terhindarkan, didorong oleh logika putus asa dan kurang tidur: mimpi buruk lobak dan sindrom kagetnya yang baru pasti saling berhubungan. Dan tersangka utamanya adalah produk yang terpampang di poster dapurnya: Lobak Nendang Mbah Karto. Dipersenjatai dengan tekad baru dan tingkat kafein yang berbahaya, Guntur memutuskan untuk melakukan investigasi pribadi.
+
+Tujuan pertamanya adalah Toko Kelontong Pak Sobirin, sebuah institusi lokal yang tampaknya membeku dalam waktu sekitar tahun 1987, lengkap dengan mesin kasir yang berbunyi seperti alarm kebakaran dan pilihan permen karet yang mencurigakan. Di sinilah, beberapa minggu sebelumnya, Guntur samar-samar ingat pernah membeli sebotol acar lobak tersebut dalam sebuah momen impulsif belanja larut malam.
+
+Pak Sobirin sendiri adalah seorang pria dengan keengganan yang nyaris heroik untuk terlibat dalam percakapan apa pun yang tidak melibatkan teka-teki silang atau cuaca. Ketika Guntur mendekatinya, Pak Sobirin sedang membungkuk di atas konter, berkonsentrasi penuh pada kolom 'Menurun' di koran kemarin.
+
+"Pak Sobirin," Guntur memulai, mencoba terdengar biasa saja, "Saya mau tanya soal... acar lobak."
+
+Pak Sobirin mengangkat sebelah alisnya tanpa mengalihkan pandangan dari koran. "Habis?"
+
+"Bukan, bukan habis. Saya beli beberapa minggu lalu, merek 'Lobak Nendang Mbah Karto'."
+
+"Oh, yang itu," gumam Pak Sobirin, akhirnya menatap Guntur dengan ekspresi minat minimal. "Yang posternya norak itu?"
+
+"Iya, yang itu," Guntur mengangguk cepat. "Apakah... apakah ada yang aneh dengan acar itu? Maksud saya, apakah ada keluhan? Efek samping? Mungkin... menyebabkan mimpi buruk tentang sayuran ungu berukuran besar?"
+
+Pak Sobirin menatap Guntur sejenak, seolah-olah sedang mempertimbangkan apakah pertanyaan itu adalah bagian dari teka-teki silang yang sangat rumit. Lalu dia menggeleng pelan. "Aneh? Tidak juga. Laris manis, malah. Terutama sejak diskon besar-besaran bulan lalu. Setengah harga. Katanya sih, kelebihan produksi atau salah cetak label, entahlah." Dia kembali fokus pada korannya. "Lima huruf menurun, 'Perasaan tidak enak sebelum kejadian buruk'."
+
+"Firasat?" tebak Guntur, pikirannya masih terpaku pada diskon mencurigakan itu.
+
+"Cocok!" seru Pak Sobirin dengan antusiasme yang langka. Dia menuliskan kata itu dengan pensil tumpul. "Ada lagi yang bisa dibantu? Kalau tidak, saya sedang sibuk mencari 'Binatang pengerat penyebab wabah'."
+
+Guntur meninggalkan toko dengan lebih banyak pertanyaan daripada jawaban. Diskon besar-besaran? Kelebihan produksi? Atau mungkin... sesuatu yang lebih jahat? Kilas balik samar muncul di benaknya: malam ketika dia membeli acar itu. Dia ingat rak acar tampak lebih penuh dari biasanya, dan ada aroma samar ozon di udara dekat rak tersebut, yang saat itu dia anggap berasal dari pendingin udara yang rusak. Dia juga samar-samar ingat kasir muda yang melayaninya tampak sedikit gugup dan terus melirik ke arah tumpukan kotak sereal sarapan rasa kayu manis di dekat mesin kasir. Detail-detail itu tampak tidak penting saat itu, hilang dalam kabut kelelahan sepulang kerja. Tapi sekarang, dalam keadaan paranoia yang meningkat, detail-detail itu mulai terasa seperti potongan puzzle yang belum terpasang.
+
+## Pertemuan dengan Ahli Kegelisahan Amatir
+
+Merasa penyelidikannya menemui jalan buntu, Guntur memutuskan bahwa sudah waktunya mencari bantuan profesional. Namun, menghindari jalur medis konvensional yang mungkin akan memberinya resep obat penenang dan tatapan kasihan, dia mencari alternatif. Pencarian online membawanya ke sebuah iklan baris digital yang menjanjikan solusi untuk 'kegelisahan minor, ketakutan sub-optimal, dan fobia sehari-hari yang membingungkan'. Iklan itu milik 'Klinik Konsultasi Kegelisahan Dr. Parno Menggelegar'. Nama itu saja seharusnya sudah menjadi peringatan, tapi Guntur sedang putus asa.
+
+Klinik Dr. Parno ternyata adalah sebuah ruangan kecil di belakang toko reparasi jam antik, dihiasi dengan diagram anatomi otak yang tampak digambar dengan krayon, poster motivasi dengan kutipan yang salah atribusi ("Jadilah perubahan yang ingin kau lihat di dunia" - Ghandi, bukan Gandhi), dan bau samar kapur barus. Dr. Parno sendiri adalah seorang pria kurus dengan kacamata tebal yang bertengger di ujung hidungnya dan kecenderungan untuk berbicara dengan volume yang sesuai dengan nama belakangnya.
+
+"Ah, Tuan Pangaribowo!" sambut Dr. Parno, suaranya bergema di ruangan kecil itu. "Silakan duduk! Ceritakan pada saya tentang... lobak itu!"
+
+Guntur, sedikit terkejut karena Dr. Parno tampaknya sudah tahu detail masalahnya (dia hanya menyebut 'mimpi buruk berulang' di telepon), mulai menceritakan kisahnya. Dr. Parno mendengarkan dengan saksama, sesekali menyela dengan anggukan keras atau gumaman "Hmm, menarik!" atau "Klasik!".
+
+Setelah Guntur selesai, Dr. Parno bersandar di kursinya, ujung jarinya disatukan seperti penjahat super dalam film kartun. "Tuan Pangaribowo," dia menggelegar, "Kasus Anda ini... sangat menarik! Saya punya beberapa teori. Teori pertama: paparan berlebihan terhadap gelombang mikro frekuensi rendah! Apakah tetangga Anda baru memasang parabola baru? Atau mungkin microwave Anda bocor? Gelombang ini bisa mengganggu pola tidur dan memanifestasikan ketakutan bawah sadar dalam bentuk... yah, dalam kasus Anda, acar lobak."
+
+Guntur ragu. Tetangganya adalah seorang pensiunan yang hobi utamanya adalah merajut penutup teko.
+
+"Teori kedua," lanjut Dr. Parno, tidak terpengaruh oleh keraguan Guntur, "Keracunan MSG kronis! Monosodium glutamat! Musuh tersembunyi di makanan olahan kita! Itu bisa menyebabkan mimpi yang jelas dan, dalam beberapa kasus, obsesi sayuran! Apakah Anda sering makan mi instan?"
+
+Guntur memang sesekali makan mi instan, tapi dia ragu itu bisa menjelaskan fedora pada lobak mimpinya.
+
+"Tapi teori saya yang paling kuat," kata Dr. Parno, mencondongkan tubuh ke depan dengan tatapan penuh konspirasi, "Adalah *fenomena resonansi psikis objek*! Poster di dapur Anda! Lobak Nendang Mbah Karto! Objek itu mungkin memancarkan... energi! Energi negatif! Mungkin dari proses pembuatannya, atau mungkin... Mbah Karto sendiri adalah sosok yang penuh dendam!"
+
+Sesi itu berlangsung selama satu jam, lebih banyak diisi dengan teori konspirasi Dr. Parno tentang flu burung, chemtrails, dan dugaan pengaruh bulan terhadap harga saham daripada analisis mendalam tentang masalah Guntur. Akhirnya, Dr. Parno memberikan nasihatnya. "Anda harus menghadapi ketakutan Anda, Tuan Pangaribowo! Konfrontasi langsung! Tatap mata lobak itu... metaforis, tentu saja. Atau mungkin juga literal, jika Anda bisa menemukan lobak yang mau melakukan kontak mata. Tapi intinya, hadapi sumbernya! Berkomunikasilah dengan poster itu!"
+
+Guntur meninggalkan klinik dengan perasaan lebih bingung dan sedikit lebih miskin, memegang brosur tentang bahaya sinyal Wi-Fi dan resep untuk teh herbal yang bahan utamanya adalah 'akar dandelion yang dipetik saat bulan purnama'. Namun, satu saran Dr. Parno, betapapun absurdnya, tertanam di benaknya: konfrontasi.
+
+## Konfrontasi Absurd dan Wahyu Lobak
+
+Malam itu, didorong oleh campuran keputusasaan, saran eksentrik Dr. Parno, dan mungkin sisa-sisa kafein dari pagi hari, Guntur memutuskan untuk mengambil langkah drastis. Dia akan mengkonfrontasi poster Lobak Nendang Mbah Karto.
+
+Dia mempersiapkan diri seolah-olah akan melakukan negosiasi diplomatik yang penting. Dia mandi, memakai kemeja terbaiknya (yang ironisnya sedikit bernoda cuka dari insiden makan malam sebelumnya), dan bahkan memakai dasi kupu-kupu yang dia beli untuk pernikahan sepupunya lima tahun lalu dan tidak pernah dipakai lagi. Dengan secarik kertas berisi poin-poin argumennya di tangan ("Poin 1: Hentikan invasi mimpi. Poin 2: Fedora itu tidak cocok untukmu. Poin 3: Aku hanya ingin tidur nyenyak."), Guntur berdiri di depan poster di dapurnya yang remang-remang.
+
+"Baiklah, Lobak," Guntur memulai, suaranya sedikit bergetar. "Kita perlu bicara."
+
+Poster itu hanya menyeringai balik, kilatan plastik laminasinya menangkap cahaya redup dari lampu di atas kompor.
+
+"Aku tahu kau mendengarku!" lanjut Guntur, suaranya semakin keras. "Aku tahu kaulah penyebab semua ini! Mimpi buruk! Rasa kaget yang konstan! Aku tidak tahan lagi!" Dia mulai mondar-mandir di depan poster, mengomel tentang ketidakadilan dikejar oleh acar raksasa dan kesulitan tidur nyenyak. Dia mengutip buku psikologi mimpi yang salah, menyalahkan MSG seperti yang disarankan Dr. Parno, dan bahkan mengancam akan melaporkan poster itu ke asosiasi perlindungan konsumen imajiner.
+
+Dalam puncak frustrasinya, Guntur menggebrak meja dapur di dekat poster. "Aku menuntut jawaban!" teriaknya.
+
+Gebrakannya tidak hanya mengguncang meja, tetapi juga rak reyot di atasnya yang menampung berbagai macam barang dapur yang terlupakan: toples bumbu kadaluwarsa, beberapa cangkir retak, dan sebuah kotak sereal sarapan rasa kayu manis yang sudah lama kosong namun entah kenapa belum dibuang. Akibat getaran itu, kotak sereal yang ringan itu kehilangan keseimbangan dan jatuh, tidak dengan suara keras, tetapi dengan bunyi *'buk'* yang lembut saat mendarat tepat di atas kepala Guntur.
+
+Itu adalah *jump scare* terakhir yang ironis. Guntur tersentak kaget, bukan karena sakit, tetapi karena absurditas momen itu. Dia menggerutu, mengambil kotak sereal itu dari kepalanya untuk membuangnya, ketika sesuatu yang kecil dan keras berderak di dalamnya. Penasaran, dia membukanya.
+
+Di dalam kotak sereal kosong itu, terselip di antara remah-remah kayu manis terakhir, adalah sebuah benda aneh: remote control kecil berwarna oranye terang, terbuat dari plastik murah, dengan satu tombol merah besar di tengahnya yang bertuliskan 'KEJUT!'. Tidak ada merek, tidak ada instruksi, hanya tombol itu.
+
+Guntur menatap remote itu, lalu ke poster lobak, lalu kembali ke remote. Sebuah bola lampu metaforis (dan mungkin sedikit berkedip-kedip) menyala di atas kepalanya. Dia ingat kasir yang gugup di Toko Kelontong Pak Sobirin, yang terus melirik ke arah tumpukan kotak sereal di dekatnya. Dia ingat diskon besar-besaran acar lobak. Dia ingat aroma ozon samar di dekat rak.
+
+Kebenaran yang menyadarkan, dalam segala kekonyolannya, mulai terbentuk. Ini bukan konspirasi lobak jahat atau energi psikis negatif. Ini adalah produk dari kekacauan industri manufaktur mainan iseng murahan. Remote 'KEJUT!' ini pastilah prototipe gagal, mungkin dari lini produk 'Kejutkan Temanmu dengan Gelombang Subsonik Tak Terdeteksi (Hasil Tidak Dijamin)', yang secara tidak sengaja terjatuh ke dalam jalur produksi sereal di pabrik yang sama (atau mungkin pabrik sebelahan dengan kontrol kualitas yang buruk). Tombol merah besar itu ternyata sangat sensitif. Setiap kali kotak sereal itu tersenggol sedikit saja di rak dapurnya – oleh getaran lemari es, oleh langkah kaki Guntur, oleh kucing tetangga yang melompat ke jendela dapur – tombol itu tertekan, memancarkan gelombang subsonik frekuensi sangat rendah. Gelombang itu tidak terdengar, tetapi cukup untuk memicu respons kejut ringan di sistem saraf Guntur, perasaan gelisah tiba-tiba yang dia interpretasikan sebagai *jump scare*. Dan karena poster Lobak Nendang Mbah Karto adalah objek visual paling mencolok di dekat sumber gelombang (kotak sereal), alam bawah sadarnya yang kelelahan dan bingung menciptakan asosiasi aneh: gelombang kejut = lobak. Mimpi buruk lobak ungu berfedora adalah cara otaknya yang malang mencoba memproses sinyal aneh dan konstan yang diterimanya, menghubungkannya dengan gambar yang paling sering dia lihat saat mengalami sensasi 'kaget' itu.
+
+Guntur memegang remote kecil itu di telapak tangannya. Sumber terornya selama berminggu-minggu. Bukan acar lobak mistis, bukan konspirasi MSG, bukan gelombang mikro tetangga. Hanya sepotong plastik oranye murahan dengan tombol konyol. Dia tidak tahu harus tertawa atau menangis. Dia memilih yang pertama, tawa lega yang meledak di dapur sunyi itu, memecah ketegangan yang telah menumpuk selama berminggu-minggu.
+
+## Redanya Badai Acar
+
+Dengan khidmat yang dibuat-buat, Guntur membawa remote 'KEJUT!' itu ke tempat sampah di luar rumahnya dan menguburnya di bawah tumpukan kantong sampah lainnya, memastikan benda itu tidak akan pernah lagi mengganggu ketenangan siapa pun. Malam itu, untuk pertama kalinya dalam beberapa minggu, Guntur tidur tanpa dikejar oleh sayuran fermentasi raksasa beraksesori kepala. Dia tidur nyenyak, dalam, dan bebas lobak.
+
+Sindrom kagetnya tidak langsung hilang – dia masih sedikit melompat ketika bel pintu berbunyi atau ketika pemanggang roti menyelesaikan tugasnya dengan antusiasme yang berlebihan – tetapi intensitasnya jauh berkurang. Dia tidak lagi merasa seperti hidup di ambang serangan jantung setiap saat. Dia bahkan bisa melihat acar lobak di supermarket tanpa merasakan keinginan untuk lari menjerit.
+
+Kehidupan Guntur Pangaribowo perlahan kembali normal, atau setidaknya senormal kehidupan seseorang yang pernah berdebat sengit dengan poster acar lobak di tengah malam. Dia belajar beberapa hal dari pengalaman itu: bahwa diagnosis mandiri melalui internet adalah ide yang buruk, bahwa diskon besar-besaran terkadang memang terlalu bagus untuk menjadi kenyataan, dan bahwa sumber ketakutan terbesar kita seringkali jauh lebih konyol dan lebih sepele daripada yang kita bayangkan.
+
+Malam berikutnya, Guntur bermimpi. Kali ini, dia dikejar oleh kotak sereal kosong raksasa yang berguling melintasi lanskap geometris yang aneh. Tapi anehnya, kali ini dia tidak merasa takut. Dia hanya merasa sedikit lapar akan sereal rasa kayu manis.
+
+---
+**Illustration:** "An absurdly detailed scene in a dimly lit kitchen. A middle-aged man, Guntur Pangaribowo, wearing a slightly stained dress shirt and a crooked bow tie, stands animatedly arguing with a large, faded, slightly greasy poster on the wall. The poster depicts a grinning cartoon pickled radish wearing a fedora, holding a sign that reads 'Lobak Nendang Mbah Karto'. Guntur is gesturing emphatically with a piece of paper listing his arguments. On the counter nearby, an empty cinnamon-flavored cereal box lies tipped over, with a small, bright orange remote control with a single red button labeled 'KEJUT!' peeking out from inside it. The overall atmosphere is one of comedic desperation and bizarre confrontation."

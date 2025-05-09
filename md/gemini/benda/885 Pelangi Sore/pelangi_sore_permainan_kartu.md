@@ -1,0 +1,98 @@
+# Pertaruhan Prisma di Penghujung Hari
+
+## Kelurahan yang Warnanya Sedikit Bermasalah
+
+Kelurahan Spektrum Gagal bukanlah tempat yang akan Anda temukan di peta pariwisata standar, atau bahkan di peta non-standar yang dicetak di belakang bungkus sereal edisi terbatas bertema konspirasi alien. Nama itu sendiri sudah cukup memberi petunjuk. Bukan karena kelurahan itu gagal total dalam segala hal – meskipun tingkat keberhasilan program daur ulang tutup botol limun mereka memang patut dipertanyakan – melainkan karena masalahnya yang sangat spesifik: spektrum warnanya seringkali *ngadat*.
+
+Matahari terbenam di sini bisa menghasilkan warna jingga yang terlalu antusias hingga menyilaukan, atau ungu yang begitu muram sehingga membuat burung-burung pipit mempertimbangkan kembali pilihan karir mereka. Dan pelangi sore? Ah, pelangi sore di Kelurahan Spektrum Gagal adalah makhluk yang berbeda sama sekali. Ia bukan sekadar ilusi optik akibat pembiasan cahaya pada tetesan air hujan sisa gerimis pukul empat. Tidak, di sini, pelangi adalah... yah, sesuatu yang lebih *personal*. Sesuatu yang lebih *rewel*. Sesuatu yang, setahun sekali, menjadi objek pertaruhan paling sengit dalam Turnamen Kartu Remi Tertinggi Antar-Rukun Warna.
+
+Pemenang turnamen ini tidak mendapatkan piala emas murahan atau voucher belanja di toko kelontong Pak Sobirin (yang terkenal pelit memberi kembalian). Pemenangnya mendapatkan hak – atau mungkin lebih tepatnya, *beban* – untuk "memelihara" pelangi sore lokal, yang dikenal oleh segelintir orang dengan nama panggilan sayang (dan sedikit cemas) "Iris", selama setahun penuh. Memelihara Iris bukanlah tugas ringan. Ia diketahui memiliki preferensi terhadap jenis awan tertentu (kumulonimbus dianggap terlalu dramatis), alergi terhadap lagu dangdut koplo yang diputar terlalu keras, dan kecenderungan untuk memudarkan warna birunya jika merasa diabaikan.
+
+Tahun ini, seperti tahun-tahun sebelumnya, ketegangan di Balai Rukun Warna – sebuah bangunan dengan cat dinding yang mengelupas dalam pola-pola psikedelik yang tidak disengaja – terasa begitu pekat hingga Anda bisa mengirisnya dengan kartu bridge tumpul. Dua finalis utama bersiap untuk pertarungan terakhir: Agnesius "Agnes" Pluviophile, pensiunan petugas arsip cuaca dengan obsesi pada keteraturan spektral, melawan juara bertahan, Barnabas "Barney" Kromatikus, seorang wiraswasta cat tembok yang karirnya mandek tapi egonya terus mengembang.
+
+## Para Petarung Warna dan Wasit Berbuku Tebal
+
+Agnes Pluviophile bukanlah tipe orang yang Anda bayangkan akan berjibaku demi hak asuh fenomena atmosferik. Perawakannya kecil, kacamatanya tebal, dan dia selalu membawa tas jinjing berisi sampel lumut kering dan sebuah buku catatan cuaca tulisan tangan yang entah kenapa selalu berbau seperti ozon dan sedikit kekecewaan. Namun, di balik penampilannya yang biasa-biasa saja, bersemayam jiwa seorang kolektor fanatik. Dia tidak menginginkan perangko langka atau piringan hitam edisi pertama. Dia menginginkan Iris. Dia yakin, dengan jadwal perawatan yang tepat dan diet spektral yang seimbang, dia bisa melatih Iris untuk menampilkan warna magenta-ultraviolet yang menurut teorinya *seharusnya* ada di antara ungu dan tak kasat mata.
+
+Di mejanya, selain setumpuk kartu remi standar yang sedikit lembap, tergeletak sebuah kartu As Hati. Sudut kanan atasnya terlipat dengan rapi, sebuah kebiasaan gugup yang dilakukannya sejak kecil. Kartu itu tampak tidak istimewa, hanya selembar karton usang, namun Agnes memandangnya sesekali dengan tatapan penuh arti yang sulit ditebak. Jimat keberuntungan? Kenang-kenangan? Atau sekadar kartu yang apes karena sering dipegang jari berkeringat? Tak ada yang tahu pasti.
+
+Di seberang meja, Barnabas "Barney" Kromatikus menyeringai lebar, memperlihatkan gigi yang terlalu putih untuk seseorang yang bisnis catnya tidak laku. Barney adalah antitesis Agnes. Dia flamboyan, berisik, dan mengenakan kemeja sutra berwarna oranye-menyala yang secara visual bersaing dengan lampu neon di langit-langit balai. Baginya, Iris bukanlah subjek studi ilmiah, melainkan aksesori pamungkas. "Bayangkan," sering kali dia berkata kepada siapa saja yang mau (atau tidak mau) mendengar, "Pelangi pribadi yang bisa kusesuaikan warnanya dengan dasi kupu-kupuku! Itu *gaya*!" Strategi bermain kartunya didasarkan pada gertakan bombastis, tatapan mata yang menusuk (atau setidaknya mencoba), dan sesekali menumpahkan minuman ringan secara "tidak sengaja" ke dekat kartu lawan.
+
+Mengawasi jalannya pertandingan adalah Klompen Van Der Spek. Klompen adalah perwujudan birokrasi dalam bentuk manusia, dikirim langsung dari kantor pusat "Departemen Fenomena Atmosfer Sementara dan Permanen Sebagian" (DFASDPS). Dia mengenakan setelan abu-abu yang sepertinya menyerap semua cahaya dan kegembiraan di sekitarnya. Di depannya tergeletak sebuah buku peraturan setebal kamus dwibahasa Klingon-Jawa, berjilid kulit imitasi yang retak-retak. Klompen memiliki reputasi sebagai wasit yang sangat kaku pada aturan, namun juga sangat mudah bingung oleh aturan-aturan tersebut, terutama Bab 17, Sub-bagian IX, Paragraf 3a tentang "Prosedur Standar Menghadapi Intervensi Warna Sekunder Tak Terduga dari Sumber Non-Antropogenik".
+
+"Baiklah, para kontestan," suara Klompen terdengar kering seperti kerupuk yang dibiarkan semalaman. "Kita memasuki babak final. Permainannya adalah 'Poker Lima Warna Primer Plus Satu Kejutan Minor'. Ingat, warna nila *tidak* dihitung sebagai primer berdasarkan Amendemen Coriolis tahun '87, kecuali jika bertepatan dengan hari Selasa ketiga di bulan yang mengandung huruf 'R' dan suhu udara di atas 23.7 derajat Celcius." Dia berhenti sejenak, mengerutkan kening pada bukunya. "Atau mungkin itu aturan untuk turnamen catur antar-awan? Sebentar..."
+
+Agnes menghela napas panjang, jemarinya tanpa sadar menyentuh sudut terlipat kartu As Hatinya. Barney terkekeh, membetulkan kerah kemejanya yang sudah sempurna. Di luar jendela, matahari mulai condong ke barat, dan di kejauhan, samar-samar mulai terbentuk lengkungan cahaya tipis. Iris mulai menampakkan diri, seolah tahu pertaruhan akan segera dimulai.
+
+## Permainan Ganjil dan Ingatan yang Kabur
+
+Permainan "Poker Lima Warna Primer Plus Satu Kejutan Minor" adalah variasi poker yang hanya masuk akal di Kelurahan Spektrum Gagal. Tujuannya adalah mengumpulkan kombinasi kartu terbaik berdasarkan warna primer (merah, kuning, biru) dan satu "warna kejutan" yang ditentukan oleh Klompen sebelum setiap putaran dengan cara melempar dadu bersisi tujuh belas yang sisi-sisinya dilabeli nama-nama warna obskur seperti "Abu-abu Kecewa", "Hijau Lumut Iri Hati", dan "Ungu Penyesalan Pagi Hari".
+
+Putaran pertama dimulai. Warna kejutannya adalah "Merah Jambu Optimisme Berlebihan". Barney langsung menaikkan taruhan dengan tiga kancing baju cadangan dan hak eksklusif untuk mengeluh tentang cuaca selama seminggu penuh. Agnes, dengan hati-hati, hanya ikut dengan dua kerikil datar yang dipungutnya di taman pagi itu.
+
+Dialog di meja itu aneh, penuh logika melingkar dan sindiran halus.
+"Kau tampak pucat, Agnes," kata Barney sambil menyusun chip tumpukan kerikilnya. "Kurang sinar matahari? Atau mungkin kau sadar kombinasi 'Dua Biru Langit Cerah' milikmu tidak akan mengalahkan 'Tiga Merah Kemarahan Terpendam'-ku, terutama dengan Merah Jambu Optimisme di meja?"
+"Warna primerku solid, Barnabas," balas Agnes tenang, matanya tertuju pada kartunya. "Tidak seperti optimismemu yang jelas-jelas artifisial. Dan aku tidak pucat, ini hanya pencahayaan balai yang buruk. Mereka seharusnya menggunakan bohlam spektrum penuh, bukan lampu hemat energi murahan ini."
+"Pencahayaan? Atau mungkin kau gugup mengingat insiden tahun lalu?" goda Barney lagi.
+
+Insiden tahun lalu. Ah, itu adalah topik yang selalu memicu perdebatan dan versi cerita yang berbeda-beda. Beberapa saksi mata (yang keandalannya diragukan, mengingat sebagian besar adalah penonton yang bertaruh dengan koleksi tutup botol mereka) mengklaim bahwa pelangi tiba-tiba membelok tajam dan menabrak menara jam kelurahan tepat saat Barney mengeluarkan kartu Royal Flush berwarna Sepia Nostalgia. Yang lain bersikeras bahwa pelangi itu sebenarnya mencoba *mencuri* kartu As Sekop milik Agnes, sementara versi ketiga menyebutkan pelangi itu hanya sedang bersin akibat alergi serbuk sari pohon akasia di dekatnya.
+
+Agnes sendiri punya versinya. "Itu bukan insiden," katanya datar, tanpa mengalihkan pandangan dari kartunya. "Itu adalah *komunikasi*. Iris mencoba memberitahuku sesuatu tentang frekuensi resonansi warna hijau." Dia pernah mencoba menjelaskan teorinya ini kepada Klompen, yang kemudian menghabiskan tiga jam mencari pasal relevan dalam buku peraturannya sebelum akhirnya menyerah dan memutuskan untuk menganggapnya sebagai "anomali cuaca lokal yang tidak signifikan secara birokratis". Versi Agnes ini, tentu saja, tidak menyebutkan bahwa saat 'komunikasi' itu terjadi, kartu As Hatinya yang terlipat sempat bersinar redup selama sepersekian detik. Sebuah detail yang hanya dia yang perhatikan, atau mungkin hanya imajinasinya saja.
+
+Sementara mereka bermain, Iris di luar jendela mulai bertingkah. Lengkungan cahayanya tampak berdenyut pelan. Warna kuningnya tiba-tiba menjadi lebih dominan, hampir menyilaukan, tepat saat Barney berhasil menggertak Agnes untuk melipat kartunya. Lalu, warna birunya memudar menjadi pucat pasi ketika Agnes memenangkan putaran berikutnya dengan kombinasi "Sepasang Kuning Kecemburuan dan Satu Kejutan Minor Abu-abu Kecewa".
+
+"Lihat? Iris bereaksi!" seru Agnes, menunjuk ke luar jendela.
+"Omong kosong," balas Barney. "Itu hanya awan lewat. Fokus pada permainan, Pluviophile. Jangan salahkan atmosfer atas ketidakmampuanmu membaca gertakanku."
+Klompen berdehem. "Menurut Bab 4, Ayat 12, spekulasi mengenai motivasi fenomena atmosfer selama turnamen berlangsung dilarang keras, kecuali jika disertai formulir pengajuan interpretasi rangkap tiga yang disahkan oleh Sub-komite Analisis Niat Langit." Dia membalik halaman bukunya dengan susah payah. "Ah, ini dia... formulir FN-AL-003b. Apakah Anda ingin mengajukannya sekarang, Nona Pluviophile?"
+Agnes hanya mendengus.
+
+Permainan terus berjalan. Putaran demi putaran. Warna kejutan berganti dari "Jingga Keputusasaan Senja" menjadi "Biru Kobalt Ketenangan Palsu". Tumpukan kerikil, kancing, dan hak-hak aneh berpindah tangan. Ketegangan antara Agnes dan Barney semakin terasa, menjadi fokus utama seluruh ruangan. Penonton menahan napas. Semua orang terpaku pada duel kartu itu, pada gertakan dan strategi, pada siapa yang akan membuat kesalahan fatal. Mereka semua, tanpa sadar, mengabaikan pemain ketiga di meja itu – pemain tak terlihat yang melengkung anggun di langit sore, warnanya berkedip-kedip seperti sedang memikirkan langkah selanjutnya.
+
+## Intervensi Spektral dan Klausul Tak Terduga
+
+Matahari semakin rendah, memandikan Balai Rukun Warna dalam cahaya keemasan yang ironisnya cukup normal. Hanya tersisa Agnes dan Barney. Tumpukan taruhan di tengah meja kini mencakup, selain kerikil dan kancing, sebuah resep acar timun legendaris milik nenek buyut salah satu penonton, hak menamai tiga awan kumulus berikutnya, dan sebuah kupon diskon 10% untuk jasa pembersihan talang air. Taruhannya tinggi, setidaknya dalam skala Kelurahan Spektrum Gagal.
+
+Klompen mengumumkan putaran terakhir. Warna kejutannya adalah "Hijau Harapan Tipis". Udara terasa berat. Agnes memegang empat kartu: Raja Merah, Ratu Merah, Sepuluh Biru, dan Tiga Kuning. Kombinasi yang biasa saja. Dia membutuhkan satu kartu lagi untuk melengkapi kemungkinan *straight* atau *flush*, tapi kemungkinannya tipis. Barney, di sisi lain, menyeringai penuh percaya diri. Dari sudut matanya, Agnes bisa melihat kilatan warna merah dan biru di kartu Barney. Kemungkinan besar dia sudah punya *flush* atau setidaknya *three of a kind*.
+
+"Waktunya mengambil kartu terakhir," umum Klompen, suaranya sedikit bergetar – entah karena ketegangan atau karena dia baru saja membaca ulang pasal tentang konsekuensi salah mengumumkan warna kejutan.
+
+Agnes menarik napas dalam-dalam, jemarinya sekali lagi menyentuh sudut terlipat kartu As Hati yang selama ini hanya menjadi pemberat di kantongnya, bukan bagian dari permainannya. Dia ragu-ragu, lalu memutuskan untuk membuang Tiga Kuning dan mengambil satu kartu baru. Dia menutup matanya saat menarik kartu teratas dari tumpukan.
+
+Barney terkekeh. "Takut melihat kehancuranmu, Agnes? Biar kubantu." Dia dengan angkuh membuka kartunya: As Merah, Jack Merah, Delapan Merah, Lima Biru, Dua Biru. Bukan *flush*, tapi *two pair* yang cukup kuat. "Kalahkan itu," tantangnya.
+
+Agnes perlahan membuka matanya, lalu melihat kartu yang baru diambilnya. Jack Sekop Hitam. Tidak membantu sama sekali. Dia hanya punya sepasang Ratu Merah. Kekalahan sudah di depan mata. Kekecewaan mulai menjalari dirinya, dingin dan kelabu seperti warna "Abu-abu Kecewa" dari putaran sebelumnya. Hak asuh Iris akan tetap di tangan Barney yang sembrono selama setahun lagi.
+
+Namun, tepat saat Agnes hendak mengakui kekalahannya, sesuatu yang aneh terjadi. Sinar matahari sore yang masuk melalui jendela tiba-tiba terkonsentrasi menjadi satu berkas cahaya prismatik yang tipis namun intens. Berkas cahaya itu bergerak melintasi ruangan, mengabaikan Barney, mengabaikan Klompen yang ternganga, dan mendarat tepat... di atas kartu As Hati dengan sudut terlipat yang masih tergeletak di samping tumpukan kartu Agnes.
+
+Selama sepersekian detik, kartu itu bermandikan cahaya pelangi mini. Sudutnya yang terlipat tampak bersinar redup, dan entah bagaimana, gambar hati di tengah kartu itu seolah berdenyut dengan warna merah yang lebih hidup dari biasanya. Lalu, secepat datangnya, berkas cahaya itu menghilang. Iris di luar jendela tampak sedikit lebih cerah, seolah baru saja melakukan peregangan.
+
+Semua orang terdiam. Barney yang pertama kali bereaksi. "Apa-apaan itu?! Curang! Fenomena optik tidak bisa ikut campur!"
+Agnes sendiri sama bingungnya, menatap kartu As Hati yang kini tampak biasa saja lagi.
+Klompen, setelah beberapa detik membeku, langsung panik membuka buku peraturannya, halaman-halamannya berhamburan seperti daun kering ditiup angin. "Sebentar, sebentar... Intervensi atmosfer... Bab 17... Sub-bagian IX... ah! Paragraf 3a!" Matanya membelalak. "Ya Tuhan... ini dia!"
+
+Dia berdehem keras, berusaha mengembalikan wibawanya. "Menurut peraturan," katanya dengan nada gemetar namun tegas, "Jika terjadi 'Intervensi Warna Sekunder Tak Terduga dari Sumber Non-Antropogenik yang Secara Spesifik Menyorot atau Mengindikasikan Kartu Tertentu yang Tidak Berada dalam Permainan Aktif Namun Secara Historis Terhubung dengan Pemain', kartu tersebut... eh... 'dianggap sebagai Kartu Liar Universal dengan Nilai Tertinggi yang Relevan Secara Kontekstual'."
+
+Keheningan yang lebih pekat menyelimuti ruangan.
+"Apa?" tanya Barney tidak percaya.
+"Sederhananya," kata Klompen, menyeka keringat di dahinya, "Kartu As Hati Nona Pluviophile yang tadi disorot pelangi itu... sekarang dianggap kartu apa saja yang dia butuhkan untuk menang."
+"Tapi kartu itu tidak ada di tanganku!" protes Agnes, masih bingung.
+"Tidak masalah!" seru Klompen, tampak lega karena akhirnya menemukan interpretasi yang (menurutnya) masuk akal. "Peraturan tidak menyebutkan kartu itu harus *di tangan*. Hanya 'terhubung secara historis'. Apakah kartu itu milik Anda?"
+"Yah... ya, sudah lama," gumam Agnes, teringat bagaimana dia menemukan kartu itu di dekat lokasi 'komunikasi' pelangi tahun lalu, sudutnya sudah terlipat persis seperti itu.
+"Maka," Klompen membanting bukunya (yang segera memantul karena ketebalannya), "Dengan kekuatan As Hati Pelangi Liar Universal ini, Nona Pluviophile melengkapi kombinasinya menjadi... eh... mari kita anggap saja *Five Queens* Merah? Ya, itu terdengar mengesankan. Nona Agnesius Pluviophile adalah pemenangnya!"
+
+Barney melongo, kemeja oranyenya tampak sedikit memudar karena syok. Penonton bergumam tidak percaya, beberapa mulai memeriksa kembali taruhan tutup botol mereka. Agnes menatap kartu As Hati yang terlipat itu, lalu ke arah pelangi di luar jendela yang sekarang bersinar penuh kemenangan. Dia menang. Bukan karena keahliannya, bukan karena keberuntungan murni, tapi karena... intervensi spektral yang sangat spesifik dan aturan birokrasi yang absurd.
+
+## Memelihara Spektrum Rewel
+
+Agnes Pluviophile resmi menjadi pemelihara Iris untuk setahun ke depan. Barney Kromatikus mengajukan protes resmi sebanyak tujuh belas kali, mengutip segalanya mulai dari bias atmosferik hingga kemungkinan halusinasi massal akibat cat dinding Balai Rukun Warna yang berkualitas rendah, namun semua protesnya ditolak oleh Klompen dengan alasan "formulir pengajuan tidak menggunakan jenis kertas yang tepat (harus kertas daur ulang dengan serat bambu minimal 15%)".
+
+Memelihara Iris ternyata jauh lebih merepotkan daripada yang Agnes bayangkan dalam fantasi ilmiahnya. Pelangi itu ternyata punya permintaan yang sangat spesifik. Ia menolak bersinar penuh kecuali jika Agnes membacakan ramalan cuaca dari koran kemarin dengan intonasi yang dramatis setiap pukul 16:15. Ia akan memudarkan warna hijaunya jika Agnes lupa menyiram tanaman hias di dekat jendela. Dan yang paling aneh, ia tampaknya sangat menyukai jus jeruk segar – Agnes harus meletakkan segelas jus jeruk di ambang jendela setiap pagi, yang entah bagaimana selalu kosong saat sore hari, meninggalkan residu lengket berwarna oranye samar.
+
+Melatih Iris untuk menampilkan warna magenta-ultraviolet impiannya terbukti mustahil. Setiap kali Agnes mencoba memanipulasi spektrumnya dengan prisma dan filter warna buatannya, Iris akan merespons dengan menampilkan pola kotak-kotak hitam putih yang membosankan, atau lebih buruk lagi, menghilang sama sekali selama beberapa jam.
+
+Suatu sore, saat Agnes sedang frustrasi mencoba menjelaskan konsep difraksi kepada pelangi yang tampaknya lebih tertarik pada seekor kupu-kupu yang lewat, dia menemukan kartu As Hati dengan sudut terlipat itu lagi, terselip di buku catatannya. Dia memandangnya lama. Apakah pelangi itu benar-benar membantunya? Atau itu hanya kebetulan kosmik yang aneh, yang dieksploitasi oleh aturan birokrasi yang lebih aneh lagi? Mungkin tidak ada bedanya. Di Kelurahan Spektrum Gagal, logika seringkali hanya saran, dan warna bisa jadi punya agendanya sendiri.
+
+Dia meletakkan kartu itu di ambang jendela, di samping gelas kosong bekas jus jeruk. Saat dia berbalik, dia hampir bisa bersumpah melihat sudut kartu itu sedikit terangkat, seolah mengedipkan mata padanya, sebelum Iris di langit sore itu tiba-tiba berkilau dengan warna hijau zamrud yang paling cemerlang yang pernah Agnes lihat. Mungkin, pikir Agnes, memelihara pelangi bukanlah tentang mengendalikannya, tapi tentang belajar menari mengikuti irama cahayanya yang tak terduga. Atau setidaknya, memastikan persediaan jus jeruk tidak pernah habis.
+
+---
+**Illustration:** "An absurdly bureaucratic man in a grey suit (Klompen) frantically flipping through an enormous, thick rulebook with a panicked expression. In the foreground, a small, nerdy woman (Agnes) looks bewildered at a single playing card (Ace of Hearts with a folded corner) lying on the table, which is faintly glowing. Across the table, a flamboyant man in a bright orange shirt (Barney) stares in disbelief, mouth agape. Outside the window, a vibrant rainbow (Iris) arches in the late afternoon sky, seemingly shining a focused beam of light onto the Ace of Hearts on the table. The setting is a slightly dilapidated community hall (Balai Rukun Warna) with peeling paint. Style: Humorous, slightly surreal, reminiscent of quirky comic illustrations."

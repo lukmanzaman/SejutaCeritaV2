@@ -1,0 +1,124 @@
+# Benda Itu Hanya Ingin Tempat Parkir Mungkin
+
+Megalopolis Persatuan Sentosa (MPS) adalah tempat di mana efisiensi telah mencapai puncak absurditasnya. Semua diatur, semua terdata, semua memiliki formulir yang tepat – seringkali dalam rangkap tujuh dengan warna kertas karbon yang ditentukan secara ketat oleh Sub-Komite Regulasi Alat Tulis Kantor. Kehidupan berjalan dalam irama monoton formulir yang diisi, antrean yang tertib, dan pengumuman publik yang menenangkan namun samar-samar mengancam dari Otoritas Kesejahteraan Kolektif. Kebahagiaan diukur dalam persentase kepatuhan terhadap jadwal dan minimnya penyimpangan dari norma yang disetujui secara birokratis.
+
+Suparjo Pranoto, seorang Petugas Dokumentasi Tingkat Menengah III di Departemen Klasifikasi Fenomena Minor dan Insiden Sepele, memahami sistem ini lebih baik daripada kebanyakan orang. Pekerjaannya melibatkan peninjauan, pemilahan, dan pengarsipan laporan tentang hal-hal seperti "kucing liar yang menunjukkan preferensi warna mencolok" atau "genangan air yang bentuknya agak menyerupai wajah pejabat publik yang sudah pensiun." Itu adalah pekerjaan yang membutuhkan perhatian terhadap detail dan ketidakpedulian yang hampir heroik terhadap gambaran besar. Hobi rahasianya – mengoleksi rautan pensil berbentuk hewan ternak eksotis – adalah satu-satunya penyimpangan dari rutinitasnya yang terstruktur sempurna.
+
+Hari itu dimulai seperti hari-hari lainnya: dengan bunyi alarm standar MPS pukul 06:00, diikuti sarapan bubur nutrisi standar rasa "Beige Menenangkan", dan perjalanan komuter yang efisien menggunakan Kapsul Transportasi Publik Terpandu (yang terkenal karena selalu tiba tepat 37 detik lebih lambat dari jadwal yang diumumkan, sebuah inkonsistensi yang secara resmi tidak ada). Suparjo sedang duduk di mejanya, bersiap untuk meninjau laporan tentang "potensi pelanggaran kesopanan oleh tanaman merambat di Sektor 7G", ketika langit di luar jendela kantornya yang menghadap ke tembok beton lain… berubah.
+
+Perubahan itu tidak dramatis pada awalnya. Hanya semacam kedipan. Lalu, bagian signifikan dari langit yang biasanya berwarna abu-abu seragam khas MPS digantikan oleh sesuatu yang… besar. Sangat, sangat besar. Dan aneh. Bentuknya tidak seperti meteor, asteroid, atau pesawat ruang angkasa yang pernah digambarkan dalam pamflet pendidikan "Ancaman Hipotetis dari Luar". Benda itu lebih mirip… teko teh raksasa. Sebuah teko teh porselen kolosal berwarna biru langit dengan pola bunga aster kuning samar, lengkap dengan pegangan melengkung elegan dan moncong yang menunjuk ke arah Gedung Pusat Administrasi MPS. Ukurannya begitu masif sehingga menutupi hampir seperempat langit kota.
+
+Reaksi awal di kantor Suparjo adalah kebingungan yang terstruktur. Seseorang menjatuhkan stapler (pelanggaran minor Kode Etik Kebisingan Kantor). Seorang rekan kerja bertanya apakah ini bagian dari latihan evakuasi kejutan yang tidak diumumkan. Kepala Seksi Suparjo, Bapak Wibisono Nugroho – seorang pria yang wajahnya tampak seperti telah menyerah pada gravitasi bertahun-tahun lalu – hanya mengerutkan kening dan memeriksa memo internal terbaru, mencari pemberitahuan tentang "fenomena visual skala besar yang menyerupai peralatan minum teh." Tentu saja, tidak ada.
+
+Di seluruh Megalopolis Persatuan Sentosa, reaksi serupa terjadi. Kepanikan diredam oleh lapisan tebal kebiasaan birokrasi. Departemen Meteorologi dan Observasi Atmosfer mengeluarkan pernyataan resmi (setelah melalui tiga tingkat persetujuan) yang menyatakan adanya "anomali visual signifikan di kuadran langit atas, karakteristik presisi sedang diselidiki, warga diimbau untuk tetap tenang dan melanjutkan aktivitas terjadwal mereka."
+
+Namun, benda itu tidak pergi. Ia hanya menggantung di sana, diam, megah, dan sangat, sangat mirip teko.
+
+## Komite, Formulir, dan Teori Tapioka
+
+Otoritas Kesejahteraan Kolektif bereaksi dengan cara yang paling mereka kuasai: membentuk komite. Dalam waktu 24 jam, Komite Penilaian dan Respons Fenomena Atmosfer Tak Lazim (KPRFATL) telah dibentuk, lengkap dengan ketua, wakil ketua, sekretaris, sub-komite, kelompok kerja ad-hoc, dan anggaran awal yang cukup untuk membeli tiga juta penjepit kertas berkualitas sedang.
+
+Pertemuan pertama KPRFATL ditandai dengan perdebatan sengit tentang nomenklatur resmi untuk objek tersebut. Usulan berkisar dari "Entitas Atmosfer Skala Besar Non-Terestrial" hingga "Anomali Tekoform Raksasa." Akhirnya, disepakati nama kompromi yang memuaskan semua orang dan tidak berarti apa-apa: "Insiden Visual Elevasi Tinggi 7-Alfa" atau IVET-7A.
+
+Sementara itu, di Universitas Megalopolis Sentosa, Profesor Algebrius Zulkifli, Kepala Departemen Fisika Sangat Teoritis dan Kadang-kadang Praktis, mengemukakan teorinya. "Jelas sekali," katanya dalam sebuah konferensi pers yang dihadiri tiga jurnalis yang tampak bosan dan seekor robot pembersih lantai yang tersesat, "bahwa kita sedang menyaksikan manifestasi skala makrokosmik dari Prinsip Ketidakpastian Tapioka. Entitas ini kemungkinan besar adalah gumpalan energi kuantum sadar yang secara kebetulan mengadopsi bentuk yang familiar bagi bawah sadar kolektif kita – dalam hal ini, sebuah teko. Atau mungkin ia benar-benar teko raksasa yang tersesat dari dimensi di mana sarapan adalah konsep fundamental alam semesta." Teorinya disambut dengan kesunyian yang sopan.
+
+Komandan Agung Bronto Sudiro, Kepala Ketertiban Sipil dan Antrean yang Benar, memiliki pandangan yang lebih pragmatis. "Benda itu melanggar setidaknya empat belas peraturan zonasi udara," geramnya kepada ajudannya. "Dan saya yakin ia tidak memiliki izin parkir udara yang valid. Keluarkan surat tilang!" Ajudannya, seorang pemuda pucat bernama Dodo, menelan ludah. "Tapi, Komandan… bagaimana kita menempelkan surat tilangnya?" Komandan Bronto hanya melotot. "Itu masalah Departemen Penegakan Gravitasi Minor, bukan urusan saya!"
+
+Di tengah kekacauan birokrasi ini, Suparjo Pranoto menemukan dirinya secara tak terduga menjadi pusat perhatian. Karena deskripsi pekerjaannya secara teknis mencakup "fenomena minor," dan IVET-7A, meskipun masif, secara teknis masih merupakan "fenomena," departemennya ditugaskan untuk memproses laporan awal dari warga. Ini berarti Suparjo harus berurusan dengan Formulir Pengaduan Objek Tak Dikenal Melayang Skala Munisipal Hingga Intergalaktik (Revisi 7B, Lampiran Kertas Karbon Wajib Warna Magenta) – atau POMASMITIK/7B/M.
+
+Formulir ini adalah legenda di kalangan pegawai negeri MPS. Terdiri dari 87 halaman, 1.542 kolom isian, dan memerlukan tiga tanda tangan berbeda dari pejabat yang berbeda departemen hanya untuk dianggap sah diajukan. Lampiran kertas karbon warna magenta sangat sulit didapat dan terkenal mudah luntur jika terkena kelembaban sedikit saja, termasuk keringat gugup. Hampir tidak ada yang pernah berhasil mengisi formulir ini dengan benar. Sebagian besar hanya berakhir di tumpukan "Ditolak Karena Kesalahan Prosedural Minor." Suparjo sendiri hanya pernah melihat satu formulir POMASMITIK/7B/M yang hampir selesai dalam sepuluh tahun kariernya, dan itu pun akhirnya ditolak karena menggunakan pulpen warna biru tua alih-alih biru kerajaan yang disyaratkan.
+
+Namun, sekarang, mejanya dibanjiri oleh formulir-formulir ini, diisi dengan tulisan tangan yang panik, gambar-gambar kasar teko raksasa, dan keluhan-keluhan seperti "Menghalangi pemandangan saya ke Pabrik Pengolahan Nutrisi Blok C" atau "Menyebabkan burung beo peliharaan saya berbicara hanya dalam kalimat tanya." Suparjo, dengan dedikasi seorang martir birokrasi, mulai memilahnya satu per satu, memeriksa setiap detail, mencari kesalahan sekecil apa pun dalam penggunaan huruf kapital atau margin halaman. Ini mungkin akhir dunia seperti yang mereka tahu, tapi setidaknya dokumentasinya akan tertib.
+
+Narator cerita ini, yaitu saya, harus mengakui bahwa saya mungkin sedikit melebih-lebihkan kerumitan formulir POMASMITIK/7B/M. Mungkin hanya 86 halaman. Atau mungkin warna karbonnya lebih ke fuchsia daripada magenta. Ingatan saya agak kabur soal detail sepele seperti itu, terutama ketika ada teko raksasa yang menggantung di langit. Fokus pada gambaran besarnya, bukan?
+
+## Teh, Kebebasan, dan Efek Samping Aneh
+
+Di sudut kota yang kurang terstruktur, di sebuah gang sempit di antara Menara Apartemen Efisiensi Tinggi Zeta-9 dan Pusat Daur Ulang Protein Sekunder Omega-3, terdapat Warung Teh Melati Kembang Sepatu. Melati adalah seorang wanita paruh baya dengan rambut keriting tak beraturan dan kecenderungan untuk menyeduh teh yang memiliki rasa samar-samar seperti pemberontakan. Warungnya adalah surga kecil bagi mereka yang mencari istirahat dari keseragaman MPS, tempat di mana orang bisa menyesap "Teh Kebebasan Fajar" (rasanya seperti teh hitam biasa, tapi dengan sedikit aroma ozone yang aneh) atau "Infusi Mimpi Merdeka" (campuran kamomil dan sesuatu yang mungkin atau mungkin tidak legal).
+
+Melati adalah salah satu orang pertama yang melihat IVET-7A. Dia sedang menyiram tanaman gantungnya yang secara ilegal berwarna ungu cerah ketika teko kosmik itu muncul. Reaksi pertamanya bukanlah panik, melainkan kekaguman artistik. "Wah," gumamnya. "Itu baru namanya statement piece."
+
+Kehadiran IVET-7A membawa berkah tak terduga bagi bisnis Melati. Orang-orang, yang sedikit terguncang dari rutinitas mereka yang kaku, mulai mencari tempat untuk berkumpul dan berbisik tentang "benda itu." Warung teh Melati menjadi pusat gosip dan spekulasi tidak resmi.
+
+"Menurut sepupu ipar dari teman sekantor saya," kata seorang pelanggan sambil menyeruput Teh Kebebasan Fajar, "benda itu adalah ujian dari Leluhur Pendiri MPS untuk menguji kepatuhan kita."
+
+"Omong kosong," balas pelanggan lain. "Itu jelas iklan. Sebentar lagi akan muncul tulisan 'Minumlah Teh Merk X!' di sisinya."
+
+"Saya dengar," bisik pelanggan ketiga, seorang pria berkacamata tebal yang selalu tampak gugup, "itu adalah kapal induk alien vegetarian yang datang untuk mengevaluasi kualitas kedelai kita."
+
+Melati hanya tersenyum dan terus menuangkan teh. Namun, dia mulai memperhatikan hal-hal aneh. Gravitasi di sekitar warungnya tampak sedikit… aneh. Kadang-kadang, cangkir teh akan melayang sepersekian detik sebelum kembali ke meja. Gula batu kadang enggan larut. Dan yang paling aneh, semua benda yang dicat dengan warna standar pemerintah MPS "Beige Menenangkan" (yang mencakup hampir 80% permukaan di Megalopolis) tampak sedikit bergetar jika dilihat dari sudut mata.
+
+Efek samping aneh ini tidak terbatas pada warung Melati. Di seluruh kota, anomali kecil mulai bermunculan. Siaran sore wajib "Jam Apresiasi Kewarganegaraan" mulai mengalami gangguan statis yang parah tepat ketika gambar Pemimpin Agung Yang Tercerahkan muncul di layar. Mesin penjual otomatis Makanan Nutrisi Standar mulai mengeluarkan rasa yang salah – "Beige Menenangkan" malah terasa seperti "Petualangan Pepaya Liar." Yang paling meresahkan bagi Komandan Bronto Sudiro, formulir tilang parkir mulai melayang dari tangan petugasnya tepat sebelum ditempelkan ke kendaraan yang melanggar.
+
+MPS bereaksi dengan menyalahkan "elemen subversif tak terlihat" dan "kurangnya pengisian formulir yang tepat." Mereka mengeluarkan memo baru yang menginstruksikan warga untuk melaporkan setiap anomali fisika minor menggunakan Formulir Pelaporan Penyimpangan Gravitasi Lokal dan Fenomena Terkait (FPGLFT), sebuah dokumen yang bahkan lebih rumit dari POMASMITIK/7B/M, jika itu mungkin. Tentu saja, formulir ini membutuhkan kertas karbon warna nila, yang kebetulan sedang langka karena masalah rantai pasokan di Pabrik Alat Tulis Sentral.
+
+Suparjo Pranoto, tenggelam dalam lautan POMASMITIK/7B/M warna magenta, tidak menyadari sebagian besar kekacauan ini. Dia terlalu sibuk memastikan bahwa setiap titik dan koma berada di tempatnya. Dia menemukan kepuasan aneh dalam keteraturan tugasnya di tengah ketidakpastian kosmik. Di laci mejanya, rautan pensil berbentuk babinya yang berharga tampak sedikit bergetar. Dia mencatatnya dalam hati untuk dilaporkan nanti menggunakan formulir yang benar, tentu saja.
+
+## Petunjuk yang Tersembunyi di Tempat Terbuka
+
+Hari-hari berubah menjadi minggu. IVET-7A tetap menggantung di langit, sebuah monumen bisu untuk ketidakpedulian kosmik atau mungkin hanya selera humor alam semesta yang aneh. Masyarakat MPS, yang pada awalnya gelisah, secara bertahap mulai menerima kehadiran teko raksasa itu sebagai bagian dari latar belakang kehidupan mereka. Sama seperti polusi udara yang konstan atau pengawasan yang ada di mana-mana, itu hanyalah hal lain yang harus diabaikan untuk menjaga kewarasan.
+
+Komite KPRFATL terus bertemu, menghasilkan tumpukan risalah rapat yang mengesankan tetapi sedikit kemajuan. Teori Profesor Zulkifli tentang tapioka kuantum mendapat saingan dari teori Dr. Purnama Sari dari Departemen Sosiologi Antarspesies Hipotetis, yang menyatakan bahwa teko itu adalah bentuk komunikasi non-verbal yang kompleks, mungkin permintaan maaf atas insiden supernova yang tidak disengaja di galaksi tetangga beberapa milenium yang lalu.
+
+Sementara itu, Suparjo Pranoto hampir menyelesaikan tumpukan awal formulir POMASMITIK/7B/M. Matanya perih, jari-jarinya ternoda tinta magenta permanen, tetapi semangat birokrasinya tidak tergoyahkan. Saat itulah dia menyadari sesuatu yang aneh. Di antara ribuan formulir yang diisi dengan keluhan, ketakutan, dan spekulasi liar, ada satu formulir yang menonjol. Bukan karena isinya – yang sama tidak koherennya dengan yang lain – tetapi karena satu detail kecil di bagian lampiran.
+
+Formulir POMASMITIK/7B/M, di halaman 78, bagian IV, sub-bagian (c), paragraf 3, meminta pelapor untuk melampirkan "sampel material relevan jika ada (tidak lebih besar dari 5cm x 5cm, tidak mudah rusak, tidak berbau menyengat)." Kebanyakan orang mengabaikan bagian ini atau melampirkan gambar kasar IVET-7A. Tetapi formulir yang satu ini, yang diajukan oleh seseorang bernama "Melati Kembang Sepatu" dari alamat yang mencurigakan di Sektor 7G, memiliki lampiran yang aneh: sekantong kecil teh kering. Jenis teh yang berbau samar seperti ozone dan kebebasan.
+
+Suparjo mengerutkan kening. Ini jelas merupakan penyimpangan prosedur. Lampiran seharusnya tidak berbau. Dia hendak menandainya untuk penolakan ketika matanya tertuju pada catatan kecil yang ditulis tangan di margin formulir, di sebelah deskripsi tentang benda-benda berwarna beige yang bergetar: "Hanya terjadi saat menyeduh Teh Fajar. Mungkin ada hubungannya?"
+
+Ini konyol. Tidak masuk akal. Bagaimana mungkin jenis teh tertentu berinteraksi dengan anomali fisika yang disebabkan oleh teko luar angkasa raksasa? Namun, Suparjo adalah seorang pria yang hidup berdasarkan aturan dan prosedur. Dan prosedur menyatakan bahwa semua data yang relevan harus dicatat, sekecil apa pun. Dengan enggan, dia membuat catatan tentang teh dan getaran beige di formulir ringkasan laporannya, diapit di antara laporan tentang "peningkatan insiden gagak yang menatap tajam" dan "keluhan tentang bayangan IVET-7A yang jatuh tepat di taman bunga kesayangan."
+
+Di sisi lain kota, Melati Kembang Sepatu memperhatikan pola lain. Getaran pada objek berwarna beige tampak semakin kuat setiap kali dia menyeduh Teh Kebebasan Fajar dalam jumlah besar. Selain itu, gangguan pada siaran Jam Apresiasi Kewarganegaraan tampaknya bertepatan sempurna dengan waktu puncak penjualan tehnya. Dia mulai bertanya-tanya. Mungkinkah tehnya, yang diseduh dengan campuran herbal rahasia dan sedikit pembangkangan sipil, entah bagaimana mengganggu… sesuatu? Entah IVET-7A itu sendiri, atau mungkin sistem kontrol MPS yang ada di mana-mana?
+
+Informasi itu ada di sana, tersembunyi di depan mata. Di dalam formulir birokrasi yang paling dibenci dan di aroma teh yang paling dicurigai. Tapi siapa yang akan menyatukannya di tempat seperti Megalopolis Persatuan Sentosa, di mana menghubungkan titik-titik yang tidak disetujui secara resmi adalah tindakan subversif?
+
+Ah, tapi mungkin saya salah mengingat detailnya. Mungkin bukan teh, mungkin itu jenis kue tertentu? Atau mungkin getarannya hanya mempengaruhi warna krem, bukan beige? Detail-detail kecil ini mudah sekali tercampur aduk ketika narasi sebesar ini sedang berlangsung. Yang penting adalah ada sesuatu yang aneh terjadi, dan itu melibatkan formulir dan minuman hangat. Itu intinya, percayalah.
+
+## Klimaks Magenta dan Konsekuensi Kafein
+
+Keadaan mencapai puncaknya pada hari Festival Efisiensi Tahunan ke-57, sebuah perayaan yang ditandai dengan parade robot pembersih lantai, kompetisi mengisi formulir tercepat, dan pidato panjang dari Pemimpin Agung Yang Tercerahkan tentang keindahan kepatuhan. Seperti biasa, puncak acara adalah siaran langsung pidato Pemimpin Agung ke seluruh Megalopolis.
+
+Namun, tahun ini berbeda. Saat wajah Pemimpin Agung muncul di layar-layar raksasa di seluruh kota, tepat pada pukul 14:00 Waktu Standar MPS, gangguan statis terburuk yang pernah terjadi melanda. Layar berkedip-kedip liar, suara berubah menjadi dengungan bernada tinggi, dan gambar Pemimpin Agung terdistorsi menjadi seringai mengerikan sebelum menghilang sama sekali, digantikan oleh pola warna-warni yang tampak seperti uji coba siaran dari stasiun TV yang sudah tidak ada selama 50 tahun.
+
+Di Pusat Kontrol Siaran MPS, kepanikan melanda. Teknisi berlarian, tombol ditekan secara acak, dan manual prosedur dibolak-balik dengan putus asa. Tidak ada yang berhasil. Siaran tetap mati. Di seluruh kota, kerumunan yang berkumpul untuk menonton pidato mulai bergumam dan saling pandang dengan canggung. Keheningan yang tidak terjadwal ini terasa lebih mengganggu daripada kehadiran IVET-7A.
+
+Pada saat yang sama, di kantornya, Suparjo Pranoto sedang menyelesaikan ringkasan laporannya tentang formulir POMASMITIK/7B/M. Dia baru saja akan mengetik kesimpulan standarnya ("Data tidak meyakinkan, penyelidikan lebih lanjut oleh departemen yang lebih relevan direkomendasikan") ketika dia teringat catatan tentang teh Melati dan getaran beige. Sebuah ide gila, tidak logis, dan sangat tidak prosedural muncul di benaknya.
+
+Dia melihat tumpukan formulir POMASMITIK/7B/M yang ditolak – sebagian besar karena kesalahan pada lampiran karbon magenta. Kertas karbon magenta yang terkenal sulit didapat dan mudah luntur itu. Kertas yang warnanya, jika dipikir-pikir, agak mirip dengan warna ungu cerah tanaman ilegal Melati. Dan teh… teh menghasilkan uap saat diseduh. Kelembaban.
+
+Dengan tangan gemetar karena kegembiraan yang tidak biasa, Suparjo mengambil salah satu formulir yang ditolak dan selembar karbon magenta. Dia kemudian melakukan sesuatu yang benar-benar di luar karakternya: dia meninggalkan mejanya tanpa mengisi formulir izin keluar sementara. Dia berlari menyusuri koridor, mengabaikan tatapan heran rekan-rekannya, menuju mesin penjual minuman otomatis terdekat. Dia membeli secangkir "Stimulan Kafein Standar" (yang hari itu secara misterius terasa seperti air panas).
+
+Kembali ke mejanya, dia dengan hati-hati meneteskan sedikit air panas ke kertas karbon magenta. Seperti yang diduga, warnanya sedikit luntur, menciptakan noda ungu samar di formulir di bawahnya. Kemudian, dia melihat ke luar jendela, ke arah IVET-7A yang megah. Dia mengangkat formulir yang ternoda itu, mengarahkannya ke teko raksasa.
+
+Tidak ada yang terjadi. Tentu saja tidak, pikirnya. Itu ide bodoh.
+
+Tapi kemudian dia teringat detail lain dari formulir Melati: getaran beige. Hampir semua dinding di gedung MPS dicat warna Beige Menenangkan. Dia menempelkan formulir yang ternoda lembab itu ke dinding beige di sebelahnya.
+
+Saat itulah segalanya menjadi sangat aneh.
+
+Dinding beige mulai bergetar hebat. Bukan hanya dinding di sebelahnya, tapi seluruh gedung berguncang. Di luar, IVET-7A yang tadinya diam, mulai berdenyut dengan cahaya biru lembut. Dan dari arah Warung Teh Melati Kembang Sepatu, terdengar suara mendesis keras, seolah-olah ribuan teko teh sedang mendidih serentak.
+
+Di Pusat Kontrol Siaran, layar tiba-tiba hidup kembali. Tapi bukan wajah Pemimpin Agung yang muncul. Sebaliknya, layar menunjukkan gambar close-up yang sangat detail dari… sebiji kacang polong. Hanya itu. Sebiji kacang polong hijau sempurna, berputar perlahan.
+
+Kekacauan meletus. Komandan Bronto Sudiro memerintahkan penangkapan semua penjual teh ilegal dan penyitaan semua stok kertas karbon magenta. Profesor Zulkifli dengan tergesa-gesa merevisi teorinya untuk memasukkan peran fundamental kacang polong dalam struktur realitas kuantum. Melati Kembang Sepatu, menyadari bahwa tehnya mungkin memiliki kekuatan yang tidak terduga, dengan bijaksana memutuskan untuk menutup warungnya sementara waktu dan pergi berlibur ke "lokasi yang tidak ditentukan secara geografis."
+
+Dan Suparjo Pranoto? Dia hanya berdiri di sana, memegang formulir POMASMITIK/7B/M yang ternoda, menatap kacang polong raksasa di layar, dan bertanya-tanya apakah dia perlu mengisi formulir baru untuk melaporkan insiden ini. Mungkin Formulir Pelaporan Interaksi Tak Terduga Antara Alat Tulis Kantor, Minuman Panas, dan Fenomena Antar Dimensi (FPIATUSDMDPAD)? Dia harus memeriksa katalog formulir terbaru.
+
+## Epilog yang Tidak Memuaskan Secara Naratif
+
+Apa yang terjadi selanjutnya agak antiklimaks, terus terang. IVET-7A, setelah berdenyut selama beberapa jam dan menampilkan serangkaian gambar close-up sayuran lainnya (brokoli, wortel, lobak), perlahan-lahan memudar dan menghilang begitu saja, tanpa penjelasan atau permintaan maaf. Ia pergi secepat ia datang, meninggalkan langit Megalopolis Persatuan Sentosa kembali ke warna abu-abu seragamnya yang membosankan.
+
+Gangguan siaran berhenti. Benda-benda berwarna beige berhenti bergetar. Gravitasi kembali normal (atau senormal mungkin di MPS). Kacang polong menghilang dari layar, digantikan oleh permintaan maaf resmi yang samar tentang "gangguan teknis sementara yang disebabkan oleh fluktuasi atmosfer tak terduga."
+
+MPS dengan cepat berusaha mengembalikan keadaan seperti semula. Komite KPRFATL dibubarkan, laporannya diarsipkan di bawah kategori "Sangat Rahasia dan Mungkin Memalukan." Formulir POMASMITIK/7B/M ditarik dari peredaran dan digantikan oleh versi baru yang lebih sederhana (hanya 45 halaman) dan menggunakan kertas karbon warna abu-abu yang lebih mudah didapat. Komandan Bronto Sudiro tidak pernah berhasil mengeluarkan surat tilang untuk IVET-7A. Profesor Zulkifli menerbitkan makalah tentang "Implikasi Leguminosa terhadap Stabilitas Multiverse," yang sebagian besar diabaikan.
+
+Melati Kembang Sepatu akhirnya kembali dan membuka kembali warungnya, meskipun Teh Kebebasan Fajar sekarang terasa sedikit kurang beraroma ozone dan lebih seperti teh hitam biasa. Tidak ada yang pernah secara resmi menghubungkan tehnya dengan kejadian tersebut, meskipun beberapa pelanggan lama kadang-kadang berbisik tentang "Insiden Kacang Polong Besar."
+
+Dan Suparjo Pranoto? Dia kembali ke pekerjaannya memilah laporan insiden sepele. Dia menerima teguran tertulis karena meninggalkan mejanya tanpa izin dan menggunakan stimulan kafein standar untuk tujuan yang tidak disetujui. Dia tidak pernah lagi mencoba menodai kertas karbon magenta dengan air panas. Namun, kadang-kadang, ketika tidak ada yang melihat, dia mengeluarkan rautan pensil berbentuk babinya dan menempelkannya ke dinding beige. Hanya untuk memastikan. Tidak ada yang pernah terjadi, tentu saja. Atau mungkin getarannya terlalu halus untuk dirasakan oleh siapa pun kecuali seekor babi plastik kecil. Siapa yang tahu pasti?
+
+Kehidupan di Megalopolis Persatuan Sentosa kembali ke rutinitasnya yang teratur dan efisien. Kehadiran teko kosmik raksasa secara bertahap memudar menjadi legenda urban yang aneh, cerita yang diceritakan dengan setengah percaya di warung teh ilegal atau di antara jeda pengisian formulir. Mungkin itu semua hanya halusinasi massal yang disebabkan oleh kebocoran kecil di Pabrik Pengolahan Nutrisi. Atau mungkin, hanya mungkin, alam semesta memang memiliki selera humor yang sangat, sangat aneh.
+
+Setidaknya, begitulah yang saya ingat. Bisa jadi saya salah tentang bagian kacang polong itu. Mungkin itu sebenarnya buah bit? Detailnya kabur. Yang pasti, formulir magenta itu penting. Atau mungkin tidak. Sulit untuk memastikan hal-hal ini.
+
+---
+**Illustration:** "A massive, porcelain blue teapot with faint yellow daisy patterns hangs impossibly large in the smoggy grey sky above a drab, oppressively uniform cityscape. Below, tiny, identical figures in grey uniforms scurry about, some pointing upwards in confusion, others queuing neatly for automated nutrient dispensers. In the foreground, a mid-level bureaucrat (Suparjo) nervously holds up a complex government form stained with damp magenta carbon paper towards a vibrating beige office wall, while a tiny pig-shaped pencil sharpener on his desk wobbles precariously. Absurdist, bureaucratic dystopia, Douglas Adams-esque visual style."

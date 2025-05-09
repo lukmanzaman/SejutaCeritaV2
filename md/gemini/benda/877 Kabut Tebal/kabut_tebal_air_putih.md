@@ -1,0 +1,94 @@
+# Misteri Air Tawar Ultra Hambar
+
+## Kabut yang Terlalu Sopan
+
+Kota Basah Kuyup memang sudah terbiasa dengan kelembapan. Namanya saja sudah begitu. Warganya mengukur musim bukan dengan kalender, melainkan dengan tingkat kekentalan jamur di sudut kamar mandi dan jenis lumut yang sedang tren di talang air. Namun, kabut kali ini berbeda. Ini bukan kabut pagi biasa yang malu-malu menyapa sebelum kabur digertak matahari pukul sembilan. Ini kabut yang datang tanpa permisi, menetap seperti tamu tak diundang yang menghabiskan semua biskuit kaleng, dan menolak pergi meski sudah disindir halus berkali-kali.
+
+Kabut ini tebalnya bukan main. Bukan sekadar tebal visual, tapi tebal secara… eksistensial? Tidak, kata itu dilarang. Tebal secara *fundamental*. Jarak pandang menyusut hingga Anda bisa bersalaman dengan hidung sendiri tanpa perlu membungkuk. Suara-suara teredam, seolah dunia dibungkus selimut basah raksasa yang terbuat dari kapas dan kesunyian canggung. Orang-orang mulai berbicara dengan berbisik, bukan karena takut terdengar, tapi karena berteriak di dalam kabut ini terasa seperti meneriaki bantal – sia-sia dan sedikit memalukan. Kabut ini, menurut beberapa pengamat amatir (yaitu, semua orang), terasa terlalu *sopan*. Ia tidak berbau belerang, tidak dingin menusuk, hanya… ada. Menggantung. Menyelubungi. Dengan kesopanan yang mencekik.
+
+Profesor Alistair Aquaflux, satu-satunya hidrologis semi-profesional di kota itu (semi-profesional karena separuh waktunya dihabiskan untuk menyempurnakan teori bahwa bebek sebenarnya adalah agen rahasia dari dimensi lain), adalah orang pertama yang menyadari anomali kedua, yang jauh lebih mengerikan bagi standar Kota Basah Kuyup: airnya menjadi *hambar*.
+
+Bukan sekadar hambar biasa. Ini adalah kehambaran tingkat dewa. Air keran, yang biasanya memiliki buket rasa kompleks antara klorin, nostalgia pipa timah, dan sedikit endapan misterius yang oleh warga disebut "karakter", kini terasa... kosong. Seolah molekul H2O-nya telah melalui proses pencucian jiwa yang intensif dan keluar di sisi lain sebagai entitas tanpa kepribadian. Profesor Aquaflux, dalam jurnal penelitiannya yang ditulis dengan tinta cumi-cumi (karena lebih ramah lingkungan, klaimnya, meski agak amis), mendeskripsikannya sebagai "vakum cair" dan "antitesis dari segala rasa".
+
+Dia mencoba menyeduh teh. Hasilnya adalah air panas berwarna cokelat pucat dengan rasa tidak ada. Dia mencoba membuat kopi. Yang keluar adalah cairan hitam panas beraroma samar biji panggang yang setelah diteguk terasa seperti meneguk kekosongan hangat. Bahkan air mineral kemasan premium, yang biasanya dijual dengan harga setara ginjal di pasar gelap, kehilangan semua klaim mineralitasnya yang dibanggakan. Semuanya terasa sama: hambar, datar, membosankan secara agresif.
+
+"Ini bencana!" seru Profesor Aquaflux kepada kucingnya, Archimedes (yang tidak terlihat peduli, karena sedang sibuk merenungkan fisika kuantum dari sehelai benang). "Bagaimana mungkin air bisa sehambar ini? Ini melanggar hukum termodinamika rasa!" Dia mondar-mandir di laboratoriumnya yang penuh tabung reaksi berisi sampel air dari berbagai sumber (genangan air di depan rumah, air mata buaya palsu, embun di jaring laba-laba pagi), tampak lebih panik daripada saat dia secara tidak sengaja mengubah semua kaus kakinya menjadi agar-agar rasa durian minggu lalu. Dia sempat melirik sebuah perangkat aneh di sudut labnya, sebuah generator frekuensi sonik yang sedang mengumpulkan debu, proyek sampingannya untuk mencoba membuat air 'bernyanyi'. Dia mendengus, "Tidak mungkin alat itu," gumamnya, lalu kembali panik tentang kehambaran air.
+
+## Navigasi Buta dan Burung yang Hilang
+
+Sementara Profesor Aquaflux bergelut dengan krisis hidrologi, Zulkifli Zonk, yang menyandang gelar Navigator Kabut Profesional Bersertifikat (Sementara) – sertifikatnya dicetak di belakang kotak sereal dan status 'sementara'-nya sudah berlangsung selama lima belas tahun – sedang menghadapi tantangan terbesar dalam karirnya. Dia disewa oleh Balai Kota untuk memandu para pejabat penting melintasi kabut menuju rapat darurat tentang… kabut dan air hambar.
+
+Metode navigasi Zulkifli terbilang unik, kalau tidak mau dibilang gila. Dia tidak menggunakan kompas atau GPS (terlalu mainstream, katanya). Sebaliknya, dia mengandalkan interpretasi bentuk siluet merpati yang hinggap di kabel listrik atau atap gedung, yang terlihat samar menembus kabut. "Lihat!" serunya kepada rombongan pejabat yang menggigil di belakangnya, menunjuk ke arah gumpalan abu-abu tak berbentuk di atas. "Itu jelas formasi 'Merpati Bingung Menghadap Tenggara'! Artinya kita harus belok kiri di persimpangan berikutnya, lalu lurus sampai bertemu patung Walikota yang sedang memberi makan tupai khayalan!"
+
+Masalahnya, hari itu tidak ada merpati yang terlihat. Sama sekali. Langit-langit Kota Basah Kuyup yang biasanya ramai oleh kepakan sayap dan bunyi 'kur kur kur' yang merdu (atau mengganggu, tergantung suasana hati), kini sunyi senyap. Kabut tebal tampaknya telah menelan semua unggas kebanggaan kota. Zulkifli Zonk benar-benar buta arah.
+
+"Aneh," gumam Zulkifli, menyipitkan mata ke dalam sup kelabu di depannya. "Biasanya jam segini sudah ada formasi 'Merpati Sarapan Roti Basi' di dekat toko roti Pak Kumis. Kemana mereka semua?" Dia mencoba metode cadangannya: mendengarkan arah dengkuran anjing liar. Tapi kabut meredam suara begitu efektif sehingga yang terdengar hanyalah detak jantungnya sendiri yang mulai panik dan suara gemeretak gigi para pejabat yang kedinginan. Rombongan itu berakhir berputar-putar di alun-alun kota selama tiga jam, melewati patung Walikota yang sama sebanyak tujuh kali dari arah yang berbeda, sebelum akhirnya menyerah dan memutuskan rapat bisa dilakukan melalui telepati (yang tentu saja tidak berhasil).
+
+Di sudut lain kota, Inspektur Guntur Gemetar sedang menggaruk-garuk kepalanya yang mulai menipis. Kasus terbarunya adalah hilangnya seluruh populasi merpati kota. Awalnya dia mengira ini lelucon, mungkin ulah kelompok aktivis hak-hak binatang yang radikal, atau komplotan penjual sate merpati ilegal. Tapi skala kehilangannya terlalu besar. Ribuan merpati lenyap tanpa jejak.
+
+"Ini pasti ada hubungannya dengan kabut!" seru Inspektur Guntur kepada bawahannya yang setia, Sersan Poltak Planga-plongo. "Kabut ini mencurigakan. Terlalu… diam. Terlalu… bersih. Merpati tidak suka kebersihan! Mereka suka kekacauan! Tempat sampah meluap! Patung penuh kotoran!"
+"Jadi, Inspektur," Sersan Poltak bertanya dengan polos, "Anda curiga kabut ini menculik merpati-merpati itu?"
+Inspektur Guntur menatap tajam ke dalam kabut. "Atau kabut ini *adalah* merpati-merpati itu, Poltak! Mungkin mereka telah mencapai tingkat evolusi berikutnya dan berubah menjadi entitas gas kolektif!"
+Sersan Poltak hanya bisa mengangguk perlahan, mencoba memproses kemungkinan logis dari bosnya yang, sejujurnya, seringkali lebih berkabut daripada cuaca hari itu. Inspektur Guntur mulai mengumpulkan 'barang bukti': sampel kabut dalam toples selai kosong, sehelai bulu imajiner yang dia klaim tertinggal di tiang lampu, dan kesaksian dari seorang warga yang bersumpah melihat bentuk seperti 'merpati raksasa' di kabut sebelum pingsan karena terlalu banyak minum sirop obat batuk.
+
+## Emporium Air dalam Bahaya
+
+Madam Esmeralda Tirtawangsa, pemilik Emporium Air Langka "Sumber Kenikmatan", sedang berada di ambang kehancuran finansial dan emosional. Bisnisnya dibangun di atas premis bahwa air putih biasa itu membosankan dan orang kaya bersedia membayar mahal untuk air dengan 'cerita'. Koleksinya meliputi "Air Embun Pagi dari Puncak Gunung Himalaya yang Hanya Bisa Dipanen Saat Bulan Purnama oleh Biksu Gundul Bertangan Satu" (Rp 500.000 per botol kecil), "Air Cucuran Gletser Purba yang Mencair Akibat Tangisan Seekor Yeti Kesepian" (Rp 750.000, edisi terbatas), dan produk terlarisnya, "Air Sumur Keramat yang Dijaga oleh Ular Berjenggot di Pedalaman Kalimantan" (Rp 1.000.000, bonus jimat anti kesialan).
+
+Krisis air hambar ini menghancurkan segalanya. Pelanggan setianya mulai mengembalikan botol-botol mahal mereka, mengeluh bahwa airnya terasa "seperti air keran yang sudah menyerah pada kehidupan". Madam Esmeralda mencicipi sendiri stoknya. Benar saja. Air Himalaya terasa seperti air biasa. Air gletser Yeti terasa seperti air biasa. Bahkan air sumur ular berjenggot yang legendaris itu terasa… biasa. Hambar. Tidak keramat sama sekali.
+
+"Ini sabotase!" pekik Madam Esmeralda, mondar-mandir di depan rak-rak botolnya yang kini tampak seperti pajangan air mineral murah. "Pasti ulah si Bedul dari 'Warung Air Segar Sebelah'! Dia selalu iri dengan kesuksesanku menjual air dengan harga tidak masuk akal!" Dia meraih botol "Air Mata Duyung Tertawa" (Rp 300.000, diklaim bisa meningkatkan selera humor). Diteguknya. Hambar. Bahkan tidak ada sedikitpun rasa asin atau amis menggelitik yang diharapkan.
+
+Dalam keputusasaannya, Madam Esmeralda mencoba berinovasi. Dia keluar ke dalam kabut tebal dengan jaring penangkap kupu-kupu raksasa dan sebuah ember, mencoba 'memanen' kabut itu sendiri. "Ini dia!" pikirnya. "Air Kabut Misterius Kota Basah Kuyup! Pasti laku keras!" Setelah berjam-jam mengayunkan jaring dan mengumpulkan tetesan-tetesan air di embernya, dia kembali ke emporiumnya, menyaringnya dengan saringan kopi emas 24 karat miliknya, dan menuangkannya ke dalam botol kristal berukir. Dia menempelkan label baru: "Esensi Kabut Enigmatis – Ditangkap Saat Konjungsi Planet Merkurius dan Ketidakpedulian Publik". Dengan penuh harap, dia mencicipinya.
+
+Hambar. Sama hambarnya dengan air keran, air Himalaya, air Yeti, dan air ular berjenggot. Madam Esmeralda terduduk lemas di lantai marmer Italia emporiumnya, dikelilingi oleh botol-botol air yang kehilangan jiwa mereka. Mungkin memang sudah saatnya beralih menjual, entahlah, kerikil berkarakter?
+
+## Konvergensi di Pusat Kehambaran
+
+Profesor Aquaflux, setelah gagal menemukan jawaban dalam jurnalnya, buku-buku hidrologi kuno, atau dengan bertanya langsung pada Archimedes (yang hanya menguap), tiba-tiba teringat sesuatu. Eksperimen soniknya! Perangkat itu dirancang untuk memanipulasi struktur molekul air menggunakan frekuensi suara tertentu. Dia ingat pernah membawanya ke dekat Pabrik Pengolahan Air Kota (PPAK) yang baru beberapa minggu lalu untuk melakukan 'pengujian lapangan tidak resmi' – alias menyelinap masuk untuk melihat apakah frekuensinya bisa membuat air keran terasa sedikit seperti sampanye murahan. Dia ingat meninggalkannya di dekat pipa intake utama karena dikejar satpam galak yang alergi terhadap profesor yang membawa alat aneh.
+
+"Jangan-jangan..." gumamnya. Dia menyambar jas labnya (yang ternoda sesuatu yang tampak seperti saus tartar) dan berlari keluar menuju PPAK, mengabaikan kabut yang kini terasa seperti mencoba memeluknya dengan pelukan lembap dan posesif.
+
+Sementara itu, Zulkifli Zonk, setelah gagal menemukan merpati, anjing tidur, atau tanda-tanda kehidupan lainnya, memutuskan untuk mengikuti instingnya yang paling dasar: berjalan lurus saja sampai menabrak sesuatu yang besar. Secara kebetulan, 'sesuatu yang besar' itu adalah dinding beton PPAK. Dia meraba-raba dinding, mencoba menemukan pintu atau setidaknya jendela untuk bertanya arah pulang.
+
+Di saat yang hampir bersamaan, Inspektur Guntur Gemetar, mengikuti 'jejak' bulu imajiner dan teori gas merpatinya, juga tiba di PPAK. Logikanya (yang berjalan di jalur yang sangat pribadi dan berliku) mengatakan bahwa jika merpati berubah menjadi gas, mereka pasti akan tertarik ke tempat pengolahan air terbesar di kota. Mungkin mereka mencoba menyabotase pasokan air? Atau mungkin mereka hanya ingin mandi uap? Dia sedang sibuk mengambil sidik jari dari keran taman di depan gedung ketika Profesor Aquaflux tiba dengan terengah-engah.
+
+Dan seolah alam semesta memiliki selera humor yang aneh, Madam Esmeralda, yang memutuskan untuk melabrak manajemen PPAK karena dianggap sebagai sumber air hambar yang merusak bisnisnya, juga sampai di lokasi yang sama, tampak marah dan memegang botol kosong "Esensi Kabut Enigmatis" sebagai barang bukti.
+
+Keempat orang itu – Profesor yang panik, Navigator yang tersesat, Inspektur yang berhalusinasi, dan Pedagang Air yang murka – bertemu di depan gerbang PPAK yang tertutup kabut, menciptakan momen kebingungan massal yang bahkan kabut pun seolah berhenti sejenak untuk menyaksikannya.
+
+"Anda!" seru Madam Esmeralda, menunjuk Profesor Aquaflux. "Saya tahu ini pasti ada hubungannya dengan eksperimen aneh Anda! Anda membuat air saya jadi tidak berharga!"
+"Saya?" balas Profesor Aquaflux, terkejut. "Saya korban di sini! Air saya juga hambar! Dan saya rasa saya tahu kenapa!"
+"Hambar?" sela Inspektur Guntur, matanya menyipit. "Apakah kehambaran ini ada hubungannya dengan hilangnya merpati-merpati saya?" Dia menatap tajam ke arah Zulkifli. "Anda navigator kabut! Anda pasti melihat sesuatu!"
+Zulkifli hanya bisa mengangkat bahu. "Saya hanya melihat... kabut, Pak Inspektur. Banyak sekali kabut. Dan mungkin tiang lampu yang saya kira patung nenek saya."
+
+## Penjelasan yang Agak Basah
+
+Profesor Aquaflux, mengabaikan interupsi lainnya, berlari menuju tempat dia ingat meninggalkan perangkat soniknya. Benar saja, alat itu masih di sana, berdengung pelan di dekat pipa intake raksasa PPAK, sedikit berkarat tapi jelas masih berfungsi. Dan tepat di sebelahnya, terpasang pada sistem PPAK, adalah sebuah unit baru yang berkilauan dengan label: "Super-Purifier 5000 – Menjamin Air Paling Murni di Galaksi Ini (Klaim Belum Diverifikasi oleh Badan Antargalaksi Manapun)".
+
+"Ini dia!" seru Profesor Aquaflux. "Super-Purifier 5000 ini! Teknologi baru ini pasti dirancang untuk memurnikan air secara ekstrem. Mungkin terlalu ekstrem!" Dia memeriksa perangkat soniknya. "Dan frekuensi dari alat saya ini... sepertinya berinteraksi dengannya!"
+
+Teorinya mulai terbentuk dengan kecepatan yang mengkhawatirkan: Super-Purifier 5000, dalam usahanya mencapai kemurnian absolut, tidak hanya menyaring kotoran, tapi juga *semua* mineral, *semua* jejak rasa, bahkan mungkin 'esensi' air itu sendiri. Hasilnya adalah air ultra-hambar yang mengalir ke seluruh kota. Parahnya lagi, frekuensi sonik dari perangkat Profesor Aquaflux yang tertinggal secara tidak sengaja tampaknya mengatalisasi dan *memperkuat* proses ini, dan sebagai efek samping yang tidak terduga, menyebabkan molekul air di atmosfer sekitar PPAK juga mengalami 'pemurnian ekstrem' dan berubah menjadi partikel kabut ultra-halus, super-menyerap suara, dan sangat persisten. Kabut tebal itu adalah produk sampingan dari obsesi kota akan air murni yang kebablasan, diperparah oleh hobi sonik seorang profesor eksentrik.
+
+"Jadi... kabut ini bukan merpati gas?" tanya Inspektur Guntur, tampak kecewa.
+"Dan air saya tidak akan pernah kembali normal?" ratap Madam Esmeralda.
+"Jadi saya harus belok kanan atau kiri tadi?" tanya Zulkifli Zonk, masih terpaku pada masalah navigasinya.
+
+"Merpati-merpati itu?" Profesor Aquaflux tiba-tiba mendapat ilham. "Mereka mungkin tidak hilang! Kabut ini sangat tebal di permukaan tanah. Mungkin mereka hanya terbang *di atas* kabut, di mana udaranya bersih! Mereka tidak hilang, hanya... berada di lapisan atmosfer yang berbeda untuk sementara!"
+
+## Resolusi yang Sedikit Lembap
+
+Mematikan perangkat sonik ternyata lebih rumit dari sekadar menekan tombol off. Profesor Aquaflux khawatir menghentikannya secara tiba-tiba bisa menyebabkan 'gelombang balik sonik' yang akan mengubah semua air di PPAK menjadi, entah, jeli rasa statis TV atau semacamnya. Dia membutuhkan frekuensi penyeimbang yang tepat.
+
+Saat itulah Zulkifli Zonk, yang sedang menatap kosong ke dalam kabut sambil mencoba mengingat bentuk awan terakhir yang dilihatnya seminggu lalu, tiba-tiba menunjuk ke arah panel kontrol Super-Purifier 5000 yang sedikit terlihat. "Itu!" serunya. "Bentuknya seperti 'Formasi Merpati Mengantuk di Hari Selasa'! Artinya kita harus memutar kenop yang itu tiga kali ke kiri, lalu tekan tombol hijau dua kali!"
+
+Profesor Aquaflux dan Inspektur Guntur saling berpandangan, lalu mengangkat bahu. Tidak ada salahnya mencoba, pikir mereka. Dengan hati-hati, Profesor mengikuti instruksi 'navigasi merpati' Zulkifli pada panel kontrol perangkat soniknya yang kebetulan memiliki konfigurasi tombol serupa. Ajaibnya, dengungan perangkat itu perlahan mereda dan akhirnya mati tanpa ledakan sonik atau transformasi air menjadi pencuci mulut aneh.
+
+Perlahan, sangat perlahan, kabut mulai terasa sedikit menipis. Suara-suara dari kejauhan mulai terdengar lagi – klakson mobil yang tidak sabar, gonggongan anjing, teriakan penjual lotere. Di atas mereka, samar-samar terlihat titik-titik bergerak di langit. Merpati-merpati itu kembali!
+
+Inspektur Guntur menyatakan kasus ditutup ("Anomali atmosfer sementara yang menyebabkan disorientasi unggas massal"), Madam Esmeralda buru-buru mengumpulkan sisa-sisa air ultra-hambar terakhir sebagai "Edisi Kolektor Pra-Normalisasi" (dengan harga dua kali lipat), Zulkifli Zonk akhirnya berhasil menemukan jalan pulang (meski harus bertanya pada seekor kucing), dan Profesor Aquaflux memutuskan untuk fokus pada penelitian bebeknya saja untuk sementara waktu.
+
+Air di Kota Basah Kuyup perlahan kembali mendapatkan 'karakternya', meskipun beberapa warga bersumpah rasanya tidak pernah sama lagi – sedikit terlalu sopan, mungkin. Kabut tebal itu menjadi legenda urban, sebuah pengingat bahwa terkadang, upaya mengejar kemurnian bisa berakhir sangat, sangat aneh, dan solusi paling absurd bisa datang dari arah yang paling tidak terduga, seperti navigator kabut yang berbicara dengan merpati khayalan. Dan di suatu tempat di kota itu, narator cerita ini masih merenungkan apakah kabut itu benar-benar terasa seperti kekecewaan, atau mungkin lebih seperti kaus kaki basah yang ditinggalkan terlalu lama di mesin cuci. Detail kecil memang penting.
+
+---
+**Illustration:** "An absurdly dense fog blankets a slightly dilapidated city square. In the center, a flustered professor in a stained lab coat (Profesor Aquaflux) gestures wildly at a complex, slightly sparking sonic device near a large water pipe labeled 'Super-Purifier 5000'. Next to him, a comically lost-looking man in a navigator's cap (Zulkifli Zonk) points confidently at a random swirl in the fog. A stern-faced detective (Inspektur Guntur) dusts a lamppost for fingerprints, ignoring the chaos. An elegantly dressed but furious woman (Madam Esmeralda) holds up an empty, fancy water bottle accusatorily. Ghostly outlines of pigeons can be faintly seen flying *above* the thick fog layer high in the sky. The overall style is whimsical, slightly chaotic, and humorous, reminiscent of quirky British comedy illustrations."

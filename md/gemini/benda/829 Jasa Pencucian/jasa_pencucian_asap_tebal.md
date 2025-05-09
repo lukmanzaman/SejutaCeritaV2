@@ -1,0 +1,160 @@
+# Opera Sabun Di Gang Kapuk Berasap
+
+## Kedatangan Selimut Bermasalah
+
+Pak Gepeng memandang mahakarya terbarunya dengan binar di mata yang sedikit tertutup uap dari setrika industri di sudut ruangan. Bukan, bukan setrikaan mengepul yang menjadi objek kebanggaannya saat itu, meskipun setrikaan itu sendiri merupakan model Z-88 "Pelicin Dunia Akhirat" yang legendaris di kalangan penyedia jasa binatu rumahan. Fokus utamanya tertuju pada benda berkilauan yang mendominasi pusat Laundry "Noda Sirna Asap Purna" miliknya: sebuah Mesin Cuci 'Pembersih Kuantum 9000'. Bodinya terbuat dari logam perak metalik yang memantulkan cahaya lampu neon di langit-langit dengan cara yang agak membingungkan, dihiasi aksen garis-garis biru neon yang berkedip-kedip dalam ritme yang tak menentu, seolah sedang mencoba berkomunikasi dalam kode Morse dengan galaksi tetangga, atau mungkin sekadar mengalami korsleting kecil yang estetis. Manual instruksinya, sebuah tomografi setebal kamus besar Bahasa Sansekerta-Mandarin Kuno, tergeletak dengan angkuh—dan sama sekali tak tersentuh—di atas meja kasir yang penuh dengan nota-nota lama dan sebungkus permen jahe yang sudah mengeras. Pak Gepeng, seperti banyak inovator besar sebelum (dan sesudahnya), lebih mempercayai insting daripada instruksi tertulis, terutama jika instruksi itu melibatkan diagram yang lebih mirip peta sirkuit pikiran cumi-cumi daripada panduan pengoperasian.
+
+"Ah, engkau, monumen pemurnian tekstil!" gumam Pak Gepeng pada mesin cuci itu, mengelap setitik debu imajiner dari permukaannya yang licin dengan ujung lengan kemejanya. Ironisnya, lengan kemeja itu sendiri memiliki noda samar bekas saus kacang dari sarapan lontong sayur paginya. "Hari ini, kita akan menulis ulang sejarah kebersihan... atau paling tidak, menghasilkan beberapa kilogram cucian yang tingkat kebersihannya bisa membuat malaikat pencatat amal sedikit terkesan."
+
+Bel kecil di atas pintu berdenting nyaring, memecah keheningan yang hanya diisi oleh desisan halus setrika Z-88 dan dengungan samar medan kuantum (atau mungkin hanya trafo listrik yang sudah tua) dari mesin baru Pak Gepeng. Masuklah Ibu Ratmi, seorang wanita paruh baya yang memancarkan aura kesenduan yang begitu kental hingga hampir bisa dibotolkan dan dijual sebagai parfum alternatif bagi para penyair patah hati. Di dekapannya, tergenggam erat sebuah buntalan kain berukuran cukup besar, terbungkus dalam lapisan plastik transparan yang agak lecek. Buntalan itu tampak... berat. Bukan hanya dalam artian fisik, yang memang cukup signifikan, tetapi juga dalam artian metafisik. Terasa ada beban sejarah, kenangan, dan mungkin sedikit jamur yang terperangkap di dalamnya.
+
+"Selamat pagi menjelang siang yang agak mendung ini, Pak Gepeng," sapa Ibu Ratmi. Suaranya memiliki getaran halus, seperti senar biola yang dimainkan oleh musisi yang sedang memikirkan cicilan rumah.
+
+"Pagi juga, Ibu Ratmi yang terhormat!" balas Pak Gepeng dengan antusiasme yang mungkin sedikit berlebihan untuk ukuran sebuah laundry di gang sempit. "Ada noda kehidupan apa yang bisa saya bantu lenyapkan hari ini? Tumpahan kopi eksistensial di kemeja kerja? Jejak lumpur dari petualangan mencari makna hidup di kebun belakang? Atau mungkin residu saus spageti dari perdebatan sengit tentang akhir serial TV favorit?"
+
+Ibu Ratmi menggelengkan kepalanya perlahan, tatapannya melayang ke arah langit-langit yang dipenuhi sarang laba-laba artistik. "Bukan noda biasa, Pak Gepeng. Ini... ini jauh lebih personal. Lebih... rumit." Dengan gerakan yang penuh kehati-hatian, seolah sedang menangani artefak kuno yang rapuh (atau mungkin paket berisi ular berbisa), ia meletakkan buntalan itu di atas meja kasir. "Ini... ini adalah selimut kesayangan almarhum suami saya, Mas Karyo."
+
+Pak Gepeng memasang ekspresi simpatik terbaiknya, ekspresi yang telah ia latih di depan cermin setiap pagi setelah menyikat gigi. "Saya turut berbelasungkawa sedalam-dalamnya atas kepergian Mas Karyo, Bu. Pasti selimut ini menyimpan sejuta kenangan indah."
+
+"Kenangan memang banyak, Pak," desah Ibu Ratmi, menarik napas panjang yang terdengar seperti ban dalam sepeda yang bocor perlahan. "Tapi, jujur saja... sebagian besar kenangannya agak... problematik. Mas Karyo itu, semasa hidupnya, adalah pribadi yang sangat... eksperimental."
+
+Alis Pak Gepeng terangkat sebelah. "Eksperimental dalam bidang apa, jika boleh saya tahu, Bu? Apakah beliau seorang kolektor perangko langka yang berani? Atau mungkin perakit layang-layang dengan desain aerodinamis yang revolusioner?"
+
+"Lebih ke arah... mencoba mengubah tutup panci bekas menjadi emas murni di garasi belakang menggunakan resep dari manuskrip abad pertengahan yang ia beli secara online," bisik Ibu Ratmi, matanya melirik ke kiri dan kanan seolah khawatir agen rahasia alkimia internasional sedang menguping percakapan mereka melalui saluran pembuangan air laundry. "Selimut ini seringkali menjadi alas kerja beliau. Atau kadang-kadang jadi penutup darurat untuk ramuan yang... yah... reaksinya sedikit di luar dugaan. Akibatnya, banyak sekali 'noda kenangan' yang tertinggal di sini."
+
+Dengan rasa ingin tahu profesional yang mengalahkan rasa gentar, Pak Gepeng sedikit membungkuk, mencoba mengamati isi buntalan melalui lapisan plastik. Memang benar, permukaan selimut itu dihiasi konstelasi bercak-bercak berwarna ganjil. Ada bercak hijau lumut yang tampak berpendar samar di bawah cahaya lampu neon. Ada bercak ungu tua yang mengingatkan pada warna lebam akibat terantuk gagang pintu di tengah malam. Dan ada bercak kuning sulfur yang mengeluarkan aroma samar belerang dan penyesalan, bahkan menembus barikade plastik. Di salah satu sudut, tampak jelas bekas hangus kecil dengan bentuk yang anehnya menyerupai siluet bebek yang sedang sangat marah.
+
+"Wah, ini noda yang... memiliki karakter kuat, Bu," komentar Pak Gepeng, memilih kata-katanya dengan hati-hati agar tidak terdengar menghakimi pilihan hobi almarhum suami pelanggannya. "Tapi jangan khawatirkan hal itu barang sedetik pun! Dengan senjata pamungkas terbaru kami," ia menepuk sisi Pembersih Kuantum 9000 dengan kebanggaan seorang ayah yang baru saja menerima rapor anaknya dengan nilai sempurna, "semua jenis noda, bahkan yang mengandung residu transmutasi gagal atau aura kesialan tingkat tinggi sekalipun, dijamin akan sirna laksana embun pagi di padang pasir!"
+
+Ibu Ratmi tampak masih diselimuti keraguan. "Bapak benar-benar seyakin itu? Saya sudah mencoba membersihkannya sendiri di rumah. Pakai sabun colek kualitas super, ditambah rendaman cuka apel dan doa-doa khusus. Hasilnya? Nodanya malah terlihat semakin jelas dan warnanya jadi lebih... ngejreng."
+
+"Sabun colek? Cuka apel? Ibu Ratmi, dengan segala hormat, itu metode purbakala!" seru Pak Gepeng, merasa sedikit tersinggung atas nama seluruh komunitas laundry modern berteknologi tinggi (yang saat ini hanya beranggotakan dirinya sendiri di Gang Kapuk). "Mesin fenomenal ini bekerja menggunakan prinsip gelombang teta-resonansi yang dipadukan dengan deterjen berbasis neutrino positif! Menjamin kebersihan hingga ke tingkat partikel sub-atomik yang paling bandel sekalipun!" Tentu saja, istilah-istilah itu sebagian besar ia karang di tempat, terdengar cukup canggih untuk meyakinkan pelanggan awam. Pengetahuan teknisnya tentang mesin itu terbatas pada fakta bahwa mesin itu memiliki banyak tombol berwarna-warni yang mengundang untuk ditekan.
+
+Salah satu tombol tersebut, terletak agak terpisah dari tombol-tombol operasional standar lainnya, berwarna merah menyala yang provokatif. Di bawahnya, terdapat tulisan dalam huruf sangat kecil yang hampir tak terbaca: *'Mode Spesial: Pembersihan Jiwa Mendalam - PERINGATAN: Dapat Menyebabkan Distorsi Temporal Minor dan/atau Keinginan Mendadak untuk Berpantun. Gunakan dengan Kewaspadaan Ekstra dan Pemahaman Penuh Akan Konsekuensi Metafisik.'* Pak Gepeng ingat pernah membacanya sekilas saat mesin itu pertama kali datang dan langsung menganggapnya sebagai gimmick pemasaran yang absurd dari pabriknya di negara antah berantah. 'Pembersihan Jiwa Mendalam', betapa cocoknya untuk selimut yang sarat dengan 'noda kenangan buruk', pikirnya dengan antusiasme yang membutakan.
+
+"Baiklah, Pak Gepeng," kata Ibu Ratmi akhirnya, menyerah pada kombinasi keputusasaan dan jargon pseudo-ilmiah Pak Gepeng. "Saya titipkan pusaka keluarga yang problematik ini pada Anda dan mesin... neutrino Anda itu. Tolong, usahakan agar semua aura negatif Mas Karyo ikut larut bersama kotorannya."
+
+"Serahkan bulat-bulat pada maestro binatu ini, Bu!" Pak Gepeng menyambar buntalan selimut itu dengan semangat seorang ksatria yang menerima tugas suci. "Akan saya pastikan selimut ini kembali kepada Ibu dalam kondisi suci, seharum taman bunga di surga lapis ketujuh, dan sepenuhnya bebas dari segala bentuk energi negatif masa lalu, termasuk sisa-sisa kegagalan alkimia!"
+
+Tanpa sedikit pun menyadari potensi bencana yang bisa timbul dari kombinasi mematikan antara 'noda kenangan' hasil eksperimen alkimia amatir dan sebuah tombol bertuliskan 'Pembersihan Jiwa Mendalam' pada mesin cuci yang manualnya ia abaikan, Pak Gepeng dengan mantap memasukkan selimut keramat itu ke dalam tabung baja nirkarat Pembersih Kuantum 9000.
+
+## Dengung Kuantum dan Kepulan Perdana
+
+Dengan jari-jemari yang menari lincah di atas panel kontrol Pembersih Kuantum 9000, Pak Gepeng menekan serangkaian tombol yang urutannya ia tentukan berdasarkan intuisi dan pola warna yang menarik. Lampu-lampu neon biru di sekujur mesin mulai berkedip dengan frekuensi yang meningkat, dan mesin itu sendiri mulai mengeluarkan suara mendengung rendah yang memiliki kualitas sonik yang aneh. Bayangkan paduan suara biarawan Tibet yang sedang mencoba menirukan suara modem dial-up tua sambil berkumur dengan air berkarbonasi. Itulah kira-kira suaranya. Pandangannya kemudian tertuju pada tombol merah menyala yang menggoda itu. 'Pembersihan Jiwa Mendalam'. Ah, ini dia momen yang ditunggu-tunggu. Dengan keyakinan setara Columbus saat yakin sedang berlayar menuju India, ia menekannya dengan mantap.
+
+Terjadi jeda sesaat. Keheningan yang tegang dan penuh antisipasi menyelimuti ruang laundry. Hanya dengungan mesin yang memecahnya, dan kini nadanya perlahan bergeser menjadi lebih tinggi, lebih melengking, seperti suara ribuan nyamuk raksasa yang sedang melakukan latihan vokal bersama di dimensi lain. Ibu Ratmi, yang berdiri di dekat pintu, tampak menggigit bibir bawahnya, matanya terpaku pada mesin itu seolah sedang menyaksikan peluncuran roket ulang-alik yang bahan bakarnya terbuat dari harapan dan kecemasan.
+
+Lalu, pertunjukan dimulai.
+
+Dari sebuah lubang ventilasi kecil yang terletak di bagian belakang mesin, kepulan asap tipis berwarna lavender mulai merembes keluar. Awalnya hanya segumpal kecil, malu-malu, seperti napas seekor naga mini yang sedang menderita demam panggung. Aromanya sungguh membingungkan indra penciuman: perpaduan antara wangi bunga lavender yang seharusnya menenangkan jiwa dan... bau khas ban mobil bekas yang baru saja dibakar di tempat pembuangan sampah ilegal.
+
+"Nah, itu dia, Bu! Lihat!" seru Pak Gepeng, menunjuk asap tersebut dengan penuh kemenangan, seolah baru saja membuktikan teori relativitas umum menggunakan deterjen. "Itu adalah fitur bonus! Aromaterapi kuantum terintegrasi! Dirancang khusus untuk menghilangkan stres sekaligus melunturkan noda membandel hingga ke akarnya!"
+
+Ibu Ratmi mengernyitkan hidung, mengendus udara yang mulai terasa aneh. "Aromaterapi jenis baru ya, Pak? Kok aromanya lebih mirip bengkel tambal ban yang lagi ada promo beli parfum gratis ganti oli?"
+
+"Itu... itu adalah bagian tak terpisahkan dari proses pemurnian tingkat lanjut, Bu," jawab Pak Gepeng, meskipun nada suaranya kini mulai kehilangan sedikit keyakinan awalnya. "Begini, molekul-molekul lavender murni sedang melakukan proses fusi dingin dengan... eh... senyawa polimer karet residual yang mengambang di udara ambien untuk menetralisir ion-ion negatif yang jahat. Ini sains murni, Bu! Tingkat tinggi!"
+
+Namun, asap itu sama sekali tidak menunjukkan tanda-tanda akan berhenti atau menipis. Sebaliknya, kepulan tipis itu dengan cepat bertransformasi menjadi gumpalan-gumpalan tebal yang masif. Warnanya pun mengalami evolusi dramatis, berubah dari lavender lembut menjadi ungu pekat yang suram, seperti warna langit sebelum badai kosmik datang, atau warna terong yang sedang mengalami krisis paruh baya. Asap ungu itu mulai memenuhi ruangan laundry dengan kecepatan mengkhawatirkan, bergulung-gulung malas di langit-langit seperti ombak kabut, lalu perlahan tapi pasti turun ke bawah, mengaburkan pandangan dan membuat perabotan di dalam laundry tampak seperti siluet-siluet misterius di tengah badai ungu. Aroma campuran lavender dan ban bekas kini menjadi begitu menusuk hidung hingga terasa sampai ke pangkal tenggorokan.
+
+"Pak Gepeng," kata Ibu Ratmi, suaranya terdengar teredam dan agak jauh, terhalang oleh lapisan asap yang semakin tebal. "Saya kok tiba-tiba merasa agak... pusing ya? Dan entah kenapa, saya merasakan dorongan kuat untuk menulis sebuah puisi epik tentang kesepian sebuah velg mobil yang kehilangan mur rodanya?"
+
+Pak Gepeng akhirnya dilanda kepanikan. Ia mulai menggedor-gedor sisi mesin Kuantum 9000 yang dingin dan tidak responsif. "Woi! Mesin canggih sialan! Cukup sesi aromaterapinya! Sudah waktunya masuk siklus pembilasan sekarang!"
+
+Mesin itu, alih-alih menuruti perintah tuannya, malah merespons dengan meningkatkan volume dengungannya hingga ke tingkat yang memekakkan telinga. Dan kini, asap ungu pekat menyembur keluar dari lubang ventilasi dengan tekanan yang mirip semprotan selang pemadam kebakaran mini yang lepas kendali. Dalam hitungan detik, ruangan laundry Pak Gepeng berubah menjadi lautan kabut ungu pekat. Jarak pandang menyusut hingga hanya beberapa senti di depan mata. Pak Gepeng hanya bisa samar-samar melihat siluet Ibu Ratmi yang terbatuk-batuk hebat di dekat pintu keluar, mencoba mencari udara segar.
+
+"Bu Ratmi! Bertahan, Bu! Jangan hirup kabut itu terlalu banyak! Nanti Ibu malah terinspirasi membuat opera rock tentang kehidupan sebuah dongkrak mobil!" teriak Pak Gepeng, suaranya nyaris hilang ditelan kabut.
+
+"Sepertinya... sudah agak terlambat, Pak..." balas Ibu Ratmi dengan suara lirih yang anehnya terdengar puitis. "Oh, engkau baut roda yang terabaikan, berputar dan terus berputar kau dalam pusaran kehampaan eksistensi otomotif..."
+
+Namun, ambisi asap ungu itu ternyata tidak terbatas hanya pada menguasai teritori Laundry "Noda Sirna Asap Purna". Ia menemukan celah-celah mikroskopis di bawah pintu dan di sela-sela kusen jendela yang sudah agak lapuk, lalu dengan kelincahan seekor ular kabut, ia merayap keluar. Dalam waktu singkat, lorong Gang Kapuk yang biasanya damai dan hanya diramaikan oleh suara kucing kawin atau ibu-ibu bergosip, kini diselimuti dalam pelukan erat kabut ungu beraroma aneh dan membingungkan.
+
+## Investigasi Detektif Kompleks
+
+Gang Kapuk, sebuah lorong sempit yang biasanya menjadi oase ketenangan urban di mana puncak drama harian adalah perdebatan sengit mengenai siapa yang giliran menyapu halaman bersama, hari itu mendadak berubah menjadi panggung fenomena atmosferik yang membingungkan. Kabut ungu pekat, dengan aroma yang mustahil dideskripsikan secara akurat namun paling mendekati campuran antara pengharum ruangan lavender murahan dan ban vulkanisir yang terbakar, menyelimuti gang tersebut dari ujung ke ujung. Warga yang penasaran dan sedikit khawatir mulai berhamburan keluar dari rumah masing-masing. Mereka berdiri terpaku, mengernyitkan dahi dan hidung secara bersamaan, berbisik-bisik dalam nada cemas sambil menunjuk ke satu arah yang jelas: sumber bencana asap ini, Laundry "Noda Sirna Asap Purna".
+
+Di tengah kekacauan dan kebingungan yang mulai merebak itulah, muncullah sosok Pak Bronto. Mengenakan seragam petugas keamanan kompleks perumahan yang tampak satu ukuran terlalu besar untuk tubuhnya yang kurus, lengkap dengan topi pet yang sengaja dimiringkan dengan gaya detektif film noir (meskipun lebih terlihat seperti baru bangun tidur), dan tak lupa sebuah kaca pembesar antik yang selalu terselip di saku dadanya (konon untuk memeriksa keaslian uang receh atau mendeteksi keberadaan semut-semut subversif), Pak Bronto merasa bahwa inilah momen panggilannya. Inilah kasus besar yang akan melambungkan namanya di kancah keamanan swakarsa tingkat RT.
+
+"Tenang, tenang, Bapak-bapak, Ibu-ibu, Saudara-saudari sekalian!" seru Pak Bronto dengan suara yang ia usahakan terdengar berwibawa dan menenangkan, meskipun sedikit bergetar dan serak akibat tanpa sengaja menghirup segumpal besar asap ungu tadi. "Tidak perlu panik! Petugas Bronto telah tiba di lokasi kejadian untuk mengambil alih kendali situasi!"
+
+Ia segera mengeluarkan buku catatan kecil lusuh dari saku celananya dan sebatang pensil yang ujungnya sudah diraut hingga nyaris setajam jarum. "Catatan investigasi awal," gumamnya sambil menulis dengan gaya seorang agen rahasia yang sedang menyusun laporan intelijen krusial. "Fenomena: Asap tak dikenal. Warna: Ungu terong overmatang cenderung ke magenta. Aroma: Kombinasi kompleks antara flora sintetis, hidrokarbon terbakar, dan sedikit nuansa keputusasaan. Sumber emisi: Diduga kuat berasal dari Titik Kejadian Perkara (TKP) yaitu fasilitas binatu milik tersangka... eh, maksud saya, warga bernama Gepeng."
+
+Dengan langkah tegap seorang penegak hukum (versi kompleks perumahan), Pak Bronto mendekati pintu laundry Pak Gepeng yang tertutup rapat, sambil mengipasi asap tebal di depannya dengan gerakan tangan yang dramatis. "Gepeng! Buka pintu ini! Keluar kau sekarang juga! Berikan penjelasan rasional mengenai anomali meteorologis lokal yang sangat mengganggu ketertiban umum ini!"
+
+Pintu kayu itu berderit terbuka hanya beberapa senti, memperlihatkan sebagian wajah Pak Gepeng yang tampak pucat pasi dan dibasahi keringat dingin. Matanya sedikit memerah dan berair. "Eh, Pak Bronto? Ada keramaian apa ini di luar?" tanyanya dengan nada yang dibuat sesantai mungkin, sebuah usaha yang gagal total mengingat kondisinya yang jelas-jelas baru saja selamat dari pengalaman mendekati mati lemas di tengah kabut deterjen kuantum.
+
+"Ada apa?! ADA APA KAU BILANG?!" bentak Pak Bronto, urat lehernya menegang. Ia menunjuk dengan jari gemetar ke arah kepulan asap ungu yang kini sudah mulai menjilat atap rumah tetangga di seberang gang. "Lihat hasil perbuatanmu ini, Gepeng! Kau telah mengubah Gang Kapuk yang asri ini menjadi lokasi syuting film horor kelas B dengan anggaran terbatas! Apa sebenarnya yang kau lakukan di dalam sana, hah?! Melakukan ritual pemanggilan entitas antar-dimensi menggunakan pelembut pakaian?!"
+
+"Ini... ini hanya insiden kecil, Pak Bronto," dalih Pak Gepeng, berusaha memblokir pandangan Pak Bronto ke dalam laundry yang kini tampak seperti medan perang pasca ledakan pabrik cat ungu. "Hanya... efek samping minor dari pengujian teknologi baru. Sedang dalam proses kalibrasi ulang. Sebentar lagi pasti hilang kok asapnya."
+
+"Kalibrasi macam apa yang membutuhkan produksi kabut sepekat sup buntut basi ini?!" Pak Bronto mencoba mendorong pintu untuk menerobos masuk, namun Pak Gepeng dengan sigap menahan daun pintu dengan bahunya.
+
+"Tunggu sebentar, Pak! Di dalam kondisinya agak... sedikit tidak representatif saat ini."
+
+Tepat pada saat krusial perdebatan itu, sosok Ibu Ratmi tiba-tiba muncul dari balik punggung Pak Gepeng. Wajahnya masih tampak sedikit linglung, matanya berkaca-kaca dengan ekspresi melankolis yang semakin dalam. "Oh, Bapak Petugas Keamanan yang gagah berani," lirihnya dengan suara serak. "Asap ungu ini... entah kenapa mengingatkan saya pada malam-malam sunyi ketika almarhum Mas Karyo mencoba menyuling esensi kebahagiaan murni dari sepasang kaus kaki bekas yang sudah bolong..."
+
+Pak Bronto membelalakkan matanya. Ia menatap Ibu Ratmi, lalu menoleh ke Pak Gepeng, kemudian kembali menatap gumpalan asap ungu yang masih mengepul malas. Kaca pembesarnya terangkat secara otomatis, seolah memiliki pikirannya sendiri. "Aha! Aku tahu sekarang! Ini adalah sebuah konspirasi! Gepeng, kau pasti telah bersekongkol dengan janda misterius ini untuk memproduksi senjata kimia eksperimental berkedok jasa laundry! Mengaku sajalah kalian berdua!"
+
+"Senjata kimia?!" pekik Pak Gepeng dan Ibu Ratmi hampir bersamaan, wajah mereka pucat karena tuduhan yang begitu serius (dan absurd).
+
+"Bukan begitu, Pak Bronto! Demi semua hanger di laundry ini!" seru Pak Gepeng panik. "Ini semua gara-gara... selimut! Hanya sebuah selimut milik Ibu Ratmi yang saya cuci menggunakan mesin baru saya!"
+
+Pak Bronto menyipitkan matanya, menatap Pak Gepeng dengan penuh kecurigaan. "Selimut? Selimut macam apa yang memiliki kemampuan untuk menghasilkan polusi udara setara letusan gunung berapi skala kecil begini?" Ia mendekatkan kaca pembesarnya ke arah asap yang mulai menipis, seolah berharap bisa melihat molekul-molekul biang keladi di dalamnya. "Baunya... ya, lavender... ban bekas... dan... ada sedikit aroma samar kegagalan filosofis?" Ia mencatat lagi di buku kecilnya. "'Kegagalan filosofis'... Zat adiktif baru? Kode rahasia jaringan penyelundup? Gepeng! Jangan-jangan kau adalah bagian dari sindikat kejahatan transnasional!"
+
+"Ya ampun, Pak Bronto, bukan!" Pak Gepeng memijat pelipisnya yang mulai berdenyut hebat. Efek samping menghirup uap psiko-aktif residu memori mulai terasa. "Ini murni kecelakaan teknologi yang tidak disengaja! Salahkan saja mesinnya yang terlalu canggih untuk peradaban kita saat ini!"
+
+"Dan sudah saya katakan tadi, suami saya itu dulunya seorang alkemis amatir!" sambar Ibu Ratmi, mencoba membantu Pak Gepeng. "Mungkin saja ada sisa-sisa... *Philosopher's Stone* yang belum jadi atau ramuan awet muda gagal yang menempel kuat di serat selimutnya?"
+
+Pak Bronto menulis lagi dengan cepat di buku catatannya. "'Philosopher's Stone'... Batu filsuf... Pasti nama sandi untuk jenis narkotika baru yang sangat berbahaya! Gepeng! Kau benar-benar terlibat dalam jaringan peredaran gelap internasional!"
+
+"Bukan, Pak Bronto, aduh Gusti!" Pak Gepeng hampir putus asa.
+
+Di tengah perdebatan sengit yang semakin tidak jelas arahnya itu, Pembersih Kuantum 9000 di dalam laundry tiba-tiba mengeluarkan bunyi *'DIING!'* yang nyaring dan jernih, mirip suara bel penanda ronde berakhir dalam pertandingan tinju antar-robot. Hampir seketika, kepulan asap ungu pekat mulai memudar dengan cepat, seperti ditarik kembali oleh kekuatan tak terlihat ke dalam mesin.
+
+## Penjelasan Sub-Atomik dan Resolusi Beraroma
+
+Perlahan tapi pasti, seperti tirai teater yang ditarik kembali setelah pertunjukan drama absurd berakhir, kabut ungu di dalam dan di luar Laundry "Noda Sirna Asap Purna" mulai menghilang. Udara kembali menjadi jernih, meskipun menyisakan aroma samar yang membingungkan. Dengungan mesin Kuantum 9000 kembali ke nada rendah yang lebih normal dan menenangkan, seperti dengkuran kucing raksasa yang puas setelah makan. Lampu-lampu neon birunya kini berkedip dengan ritme yang lebih lambat dan teratur. Dengan desisan lembut seperti minuman bersoda yang baru dibuka, pintu tabung mesin terbuka secara otomatis, mengeluarkan segumpal uap putih tipis yang kini beraroma... segar. Bukan segar biasa, tapi segar dengan sentuhan unik: bayangkan aroma udara pegunungan setelah hujan badai lebat, jika pegunungan itu kebetulan terletak persis di sebelah pabrik daur ulang ban bekas.
+
+Pak Gepeng, Ibu Ratmi, dan Pak Bronto (yang meskipun asap sudah hilang, masih memegang kaca pembesarnya dengan sikap waspada) serentak mengintip ke dalam tabung mesin yang kini terbuka. Di sana, terbaring dengan tenang, adalah selimut almarhum Mas Karyo. Kondisinya sungguh mengejutkan. Warnanya kini menjadi putih bersih cemerlang, tanpa jejak sedikit pun dari bercak-bercak hijau berpendar, ungu lebam, kuning sulfur, apalagi bentuk bebek marah yang misterius. Kainnya tampak lembut, mengembang, dan mengundang untuk dipeluk.
+
+"Berhasil! Sukses total!" seru Pak Gepeng dengan nada lega yang luar biasa. Wajahnya berseri-seri. "Lihat, kan? Bersih sempurna tanpa cela! Sudah saya bilang, teknologi deterjen neutrino memang tiada tandingannya di alam semesta ini!"
+
+Pak Bronto, masih belum sepenuhnya yakin, mendekat ke mesin dan dengan hati-hati mengambil selimut itu. Ia mengendusnya dari dekat. "Hm. Tidak ada bau kimia berbahaya. Tidak ada bau konspirasi. Hanya... bersih. Malah mungkin terlalu bersih untuk ukuran selimut tua." Ia menoleh tajam ke arah Pak Gepeng. "Tapi jangan kira aku melupakan insiden asap ungu tadi, Gepeng! Jelaskan sekarang juga!"
+
+Dengan sigap, Pak Gepeng menyambar manual Pembersih Kuantum 9000 yang tebal dari atas meja kasir. Ia membukanya secara acak, membalik-balik halaman dengan cepat, berharap menemukan paragraf ajaib yang bisa menyelamatkannya dari interogasi Pak Bronto. Matanya terpaku pada sebuah bagian kecil di bawah sub-bab berjudul 'Penanganan Fenomena Interdimensional Ringan dan Efek Samping Psiko-Tekstil'.
+
+"Aha! Ketemu! Ini dia penjelasan ilmiahnya!" umum Pak Gepeng dengan suara lantang, membaca dari manual (sambil sedikit berimprovisasi di bagian-bagian yang terlalu teknis atau membingungkan). "Tertulis dengan jelas di sini: 'Dalam kasus pencucian material tekstil yang terdeteksi mengalami kontaminasi berat oleh residu alkimia non-standar atau partikel memori kuantum persisten dengan muatan negatif tinggi, terutama jika pengguna secara sengaja atau tidak sengaja mengaktifkan mode *Pembersihan Jiwa Mendalam*...'" Ia melirik sekilas ke arah Ibu Ratmi yang tampak antusias. "...mesin secara otomatis akan menginisiasi protokol darurat yang dikenal sebagai 'Proses Eksorsisme Tekstil Tingkat Sub-Atomik'."
+
+Pak Bronto dan Ibu Ratmi bertukar pandang, kening mereka berkerut dalam kebingungan.
+
+"Eksorsisme... Tekstil?" ulang Pak Bronto dengan nada skeptis yang kental. "Kau bercanda, Gepeng?"
+
+"Seratus persen serius, Pak!" lanjut Pak Gepeng dengan penuh semangat, merasa berada di atas angin. "Mesin super canggih ini, pada dasarnya, tidak hanya berfungsi membersihkan noda-noda fisik yang kasat mata, Pak Bronto. Tapi ia juga mampu membersihkan apa yang disebut sebagai 'noda' energi negatif, atau... yah... semacam 'sampah kenangan buruk' yang menempel erat pada serat kain hingga ke level partikel kuantum!" Ia menunjuk sebuah diagram rumit di halaman manual yang menampilkan gambar atom-atom dengan ekspresi tersenyum dan cemberut. "Nah, asap ungu beraroma lavender campur ban bekas yang tadi sempat bikin heboh itu adalah... bentuk manifestasi fisik dari akumulasi energi negatif dan residu alkimia gagal yang berhasil diuapkan dan dinetralisir dari dalam serat selimut ini!"
+
+"Jadi... asap tadi itu... semacam arwah gentayangan dari semua eksperimen gagal Mas Karyo?" tanya Ibu Ratmi pelan, matanya kembali berkaca-kaca, namun kali ini lebih karena terharu daripada sedih.
+
+"Secara metaforis dan puitis, mungkin bisa dibilang begitu, Bu!" jawab Pak Gepeng diplomatis. "Tapi jika kita bicara secara ilmiah," ia mengetuk-ngetuk halaman manual dengan jarinya, "itu adalah pelepasan terkontrol dari partikel chroniton bermuatan negatif yang sebelumnya terperangkap dan berikatan dengan molekul polisiklik aromatik hidrokarbon kompleks yang berasal dari... eh... sisa-sisa eksperimen almarhum suami Ibu."
+
+Pak Bronto tampak berpikir keras, mengelus-elus dagunya yang tidak berjenggot. "Chroniton-negatif... Polisiklik... Hidrokarbon... Jadi, kesimpulannya, ini bukan senjata kimia pemusnah massal?"
+
+"Sama sekali bukan, Pak Bronto! Saya jamin!" tegas Pak Gepeng. "Ini hanyalah... aplikasi sains tingkat tinggi yang mungkin sedikit terlalu bersemangat dalam menjalankan tugasnya!"
+
+"Lalu bagaimana dengan efek pusing dan keinginan mendadak untuk berpuisi tadi?" tanya Ibu Ratmi penasaran.
+
+"Oh, itu," Pak Gepeng dengan cepat membalik beberapa halaman manual lagi, "dijelaskan di sini sebagai 'efek samping sementara yang umum terjadi akibat paparan singkat terhadap uap psiko-aktif residu memori yang terlepas'. Sama sekali tidak berbahaya, Pak, Bu. Hanya secara temporer meningkatkan apresiasi individu terhadap seni sastra dan menyebabkan sedikit disorientasi temporal ringan. Efeknya akan hilang sepenuhnya dalam beberapa jam ke depan, paling lama besok pagi sudah normal lagi."
+
+Pak Bronto akhirnya menurunkan kaca pembesarnya. Ia tampak sedikit kecewa karena ternyata tidak ada konspirasi besar tingkat internasional atau ancaman teroris domestik yang berhasil ia ungkap. "Jadi... semua keributan ini hanya karena sebuah laundry yang mesinnya terlalu canggih dan sebuah selimut yang isinya terlalu aneh?"
+
+"Tepat sekali, Pak Bronto! Seratus persen benar!" sahut Pak Gepeng lega.
+
+Pak Bronto menghela napas panjang, tampak lelah. "Baiklah, Gepeng. Untuk kali ini, kau bebas dari kecurigaan. Tapi ingat, aku akan terus mengawasimu dan mesin... eksorsismu itu! Jangan sampai ada insiden asap berwarna lain lagi!" Ia menyimpan kembali buku catatan dan pensilnya ke dalam saku, lalu berjalan keluar dari laundry dengan langkah gontai, masih sesekali mengendus udara seolah mencari sisa-sisa bukti kejahatan yang tak pernah ada.
+
+Ibu Ratmi mengambil selimutnya yang kini bersih cemerlang dari tangan Pak Gepeng. Ia memegangnya, dan memang terasa jauh lebih ringan, seolah beban bertahun-tahun telah terangkat darinya. Seulas senyum tipis, senyum tulus pertama yang dilihat Pak Gepeng darinya sejak ia datang, tersungging di bibirnya.
+
+"Terima kasih banyak, Pak Gepeng," katanya lembut. "Rasanya... benar-benar lega sekarang. Meskipun harus diakui, tadi saya sempat mendapat inspirasi brilian untuk menulis sebuah haiku tentang keindahan abstrak dari baut knalpot yang berkarat."
+
+"Sama-sama kembali, Bu Ratmi! Senang bisa membantu!" balas Pak Gepeng, merasakan campuran antara kebanggaan profesional dan kelegaan luar biasa bahwa bencana asap ungu itu berakhir tanpa korban jiwa, kerusakan properti yang signifikan, atau tuntutan hukum dari asosiasi bengkel ban. "Lain kali kalau ada lagi barang peninggalan dengan 'muatan kenangan kuantum', jangan ragu bawa saja ke sini! Tapi mungkin untuk selanjutnya, kita hindari dulu pemakaian mode 'Pembersihan Jiwa Mendalam', ya? Cukup mode 'Cuci Bersih Biasa' saja."
+
+Ketika Ibu Ratmi telah pergi membawa selimutnya yang telah dimurnikan, Pak Gepeng menatap Pembersih Kuantum 9000 dengan perasaan campur aduk antara kagum dan gentar. Mesin itu hanya berkedip-kedip tenang, seolah tidak terjadi apa-apa. Pak Gepeng mengambil secarik kertas nota bekas dan spidol permanen, lalu menulis sebuah peringatan dengan huruf kapital besar dan menempelkannya tepat di atas tombol merah menyala itu. Tulisannya: *"AWAS!!! TOMBOL INI BISA BIKIN ANDA MENDADAK JADI PUITIS DAN SEKITAR JADI BAU BENGKEL BAN! TEKAN ATAS RESIKO SENDIRI! SAYA TIDAK TANGGUNG JAWAB ATAS EFEK SAMPING METAFISIK APAPUN!"*. Ia menyadari, mungkin membaca manual setebal kamus itu tidak sepenuhnya perlu, tapi membuat catatan peringatan berdasarkan pengalaman pahit sendiri terkadang jauh lebih efektif. Gang Kapuk perlahan kembali ke ketenangannya yang biasa, hanya menyisakan sedikit aroma lavender dan ban bekas yang samar-samar tertinggal di udara, sebagai pengingat bisu akan hari di mana jasa laundry bersinggungan dengan alkimia, fisika kuantum, dan puisi spontan.
+
+---
+**Illustration:** "An absurdly thick, swirling purple fog smelling faintly of lavender and burnt tires is billowing out of a retro-futuristic washing machine labeled 'Pembersih Kuantum 9000' inside a small, cluttered Indonesian neighborhood laundry shop. The shop owner, a flustered middle-aged man (Pak Gepeng), is trying to explain the situation to a comically serious neighborhood security guard (Pak Bronto) who is peering suspiciously at the fog through a magnifying glass, while a melancholic middle-aged woman (Ibu Ratmi) stands nearby looking dazed and poetically inspired by the purple haze. Style: humorous, slightly chaotic, Douglas Adams-esque absurdity."

@@ -1,0 +1,128 @@
+# Manual Perkara Kumbang Penyair dan Tinta Ungu Menyala
+
+## Prolog Departemen yang Lebih Membingungkan dari Labirin Semut Api
+
+Departemen Klasifikasi Fenomena Remeh-temeh (DKFR) bukanlah tempat yang Anda kunjungi untuk mencari pencerahan, kecuali jika pencerahan yang Anda maksud adalah lampu neon yang berkedip-kedip secara sporadis di atas tumpukan formulir berwarna krem pucat yang mengancam longsor kapan saja. Udara di dalamnya berbau debu arsip, keputusasaan tingkat rendah, dan samar-samar aroma semprotan serangga murah yang gagal total dalam tugasnya. Di sinilah Gondo Prakoso menghabiskan sebagian besar jam bangunnya, terjepit di antara lemari arsip reyot berlabel "Insiden Jamur Roti Tawar Mencurigakan (Kode J)" dan dispenser air yang mengeluarkan suara mirip paus terdampar setiap kali digunakan.
+
+Meja Gondo adalah sebuah ekosistem tersendiri. Sebuah monumen bagi entropi yang tak terhindarkan, di mana klip kertas membentuk koloni misterius, remah biskuit menjadi fondasi peradaban mikroba yang belum terpetakan, dan beberapa spesies lalat buah telah berevolusi menjadi kritikus seni yang berspesialisasi dalam noda kopi. Namun, di tengah kekacauan ini, terdapat satu pulau keteraturan yang dijaga Gondo dengan fanatisme seorang pustakawan yang mempertahankan manuskrip langka dari gerombolan rayap: Buku Catatan Induk Pengamatan Serangga Harian (BCIPSH) miliknya.
+
+BCIPSH bukanlah buku catatan biasa. Sampulnya terbuat dari bahan sintetis yang diklaim anti-noda dan anti-serangga (klaim yang secara ironis terus-menerus diuji oleh penghuni mejanya). Halamannya bergaris dengan presisi nanometer, dan setiap entri ditulis dengan tulisan tangan yang begitu rapi hingga tampak dicetak oleh mesin kaligrafi neurotik. Alat tulis pilihannya adalah Pulpen Tinta Abadi 3000, sebuah instrumen presisi berwarna krom kusam yang mengeluarkan tinta ungu neon yang menyilaukan. Gondo percaya tinta ini tidak hanya permanen tetapi juga memiliki frekuensi cahaya unik yang "menenangkan" subjek pengamatannya, sebuah teori yang belum terbukti secara ilmiah tetapi dipegangnya teguh seperti seekor kumbang badak memegang prinsip teritorialnya.
+
+Hari itu dimulai seperti biasa: dengan memo interkom dari Renata Kelabang, Kepala Divisi Pengarsipan Serangga Urban Tak Diundang. Suara Renata memiliki kualitas logam serak yang bisa membuat susu segar langsung basi dalam radius lima meter. "Prakoso," suara itu berderak, "Saya butuh laporan rangkap tujuh mengenai Insiden Lalat Buah Bernyanyi Fals di Pantry Lantai Tiga sebelum jam makan siang. Gunakan formulir FB-SF/009-rev.12b, lampirkan diagram lintasan terbang dalam skala 1:1, dan pastikan marginnya sesuai dengan Prosedur Operasi Standar pasal 4 ayat 7c sub-ayat ii. Jangan sampai terulang insiden cap jempol tak sengaja di laporan infestasi gegat minggu lalu. Mengerti?"
+
+Gondo bergumam mengiyakan, jemarinya sudah secara refleks meraih tumpukan formulir FB-SF/009-rev.12b yang selalu siap sedia. Diagram lintasan terbang? Skala 1:1? Untuk lalat buah? Logika telah lama meninggalkan gedung ini, mungkin kabur melalui ventilasi udara bersama seekor ngengat yang sangat kecewa.
+
+## Kedatangan Naskah Kecoa dan Skeptisisme Birokratis
+
+Di antara tumpukan surat masuk yang biasa (keluhan tentang semut yang berjalan tidak searah jarum jam, laporan penampakan laba-laba dengan delapan mata yang tampak menghakimi, permintaan klarifikasi apakah kutu busuk bisa mengajukan cuti sakit), terdapat sebuah paket yang aneh. Dibungkus kertas cokelat lusuh yang diikat dengan benang kasur, paket itu dialamatkan kepada "Divisi yang Mungkin Peduli (atau Tidak Sama Sekali), DKFR" dengan tulisan tangan yang bergetar dan eksentrik.
+
+Di dalamnya, Gondo menemukan sebuah buku catatan kecil bersampul kulit imitasi murahan. Halaman-halamannya dipenuhi dengan apa yang tampak seperti coretan-coretan acak, jejak tinta hitam tipis yang berkelok-kelok tanpa pola yang jelas. Menyertainya adalah sepucuk surat, ditulis di atas kertas surat berkop "Laboratorium Kutilang: Di Mana Serangga Lebih Menarik Daripada Manusia (Biasanya)."
+
+Surat itu berasal dari seorang Profesor Agripa Kutilang, Entomologis Independen (gelar yang dicetaknya sendiri, kemungkinan besar). Dengan antusiasme yang nyaris histeris dan penggunaan tanda seru yang berlebihan, Profesor Kutilang mengklaim bahwa coretan-coretan di buku catatan itu bukanlah coretan sama sekali. Itu adalah puisi haiku. Yang ditulis oleh spesies kecoa baru yang ditemukannya, *Periplaneta poetica*. Kecoa penyair.
+
+Gondo membaca ulang surat itu tiga kali. Kecoa. Penyair. Haiku. Kombinasi kata-kata itu terasa begitu salah di lidahnya, seperti mencoba mengucapkan "efisiensi birokrasi" tanpa ironi. Dia membolak-balik buku catatan itu lagi. Coretan. Jelas coretan. Mungkin jejak kaki kecoa yang kebetulan menginjak tumpahan tinta?
+
+Dia membawa penemuan aneh itu ke Renata Kelabang, berharap mendapat arahan (atau setidaknya ekspresi geli yang tertahan). Renata melirik buku catatan dan surat itu dengan tatapan yang biasa dia berikan pada formulir yang salah diisi.
+
+"Profesor Kutilang lagi," desisnya, bibirnya menipis. "Si eksentrik itu. Terakhir kali dia mengirim kita 'analisis' tentang preferensi musik koloni rayap tanah, lengkap dengan rekaman kaset berisi suara dengungan yang katanya simfoni." Dia mengambil buku catatan itu dengan dua jari, seolah takut tertular delusi. "Kecoa penyair? Omong kosong. Prakoso, arsipkan ini segera. Kategori: Khayalan Entomologis Tidak Berdasar – Kode Sampah 7-Gamma. Dan kembali kerjakan laporan lalat buah itu. Saya mau lihat diagramnya sebelum jarum jam menyentuh angka dua belas."
+
+Gondo kembali ke mejanya, paket dari Kutilang terasa berat di tangannya, bukan karena bobot fisiknya, tapi karena bobot absurditasnya. Kode Sampah 7-Gamma. Tempat peristirahatan terakhir bagi ide-ide yang terlalu aneh bahkan untuk DKFR. Namun, sesuatu dalam diri Gondo, bagian kecil yang belum sepenuhnya mati oleh rutinitas birokrasi, merasa terusik. Bagaimana jika...? Tidak, itu konyol. Tapi... bagaimana jika?
+
+## Investigasi Rahasia di Bawah Lampu Neon dan Apartemen Aneh
+
+Melawan perintah langsung Renata (sebuah tindakan pemberontakan kecil yang membuat jantung Gondo berdebar lebih kencang daripada saat dia hampir menumpahkan kopi ke server utama tahun lalu), Gondo tidak langsung membuang buku catatan Kutilang ke dalam keranjang Kode Sampah 7-Gamma. Sebaliknya, dia menyimpannya di laci paling bawah mejanya, di bawah tumpukan manual prosedur keselamatan kebakaran yang sudah kedaluwarsa.
+
+Malam itu, ketika kantor sudah sepi dan hanya suara dengungan samar komputer serta sesekali ketukan misterius dari dalam dinding yang terdengar, Gondo mengeluarkan buku catatan itu lagi. Di bawah cahaya lampu mejanya yang dingin, dia mengeluarkan kaca pembesar yang biasa dia gunakan untuk mengidentifikasi tungau debu pada sampel karpet kantor.
+
+Coretan-coretan itu memang aneh. Tidak sepenuhnya acak. Ada semacam... irama? Pengulangan? Gondo mengeluarkan BCIPSH kesayangannya dan Pulpen Tinta Abadi 3000 ungu neonnya. Dia mulai membuat catatan di buku catatannya sendiri, sebuah proyek rahasia yang dia beri judul bombastis: "Analisis Lanjutan Potensi Sastra Kecoa" (ALPSK). Dia membandingkan coretan-coretan itu dengan contoh tulisan tangan manusia, kaligrafi Jepang, bahkan pola sarang laba-laba dari arsip DKFR. Tidak ada yang cocok.
+
+Rasa penasarannya mengalahkan kehati-hatiannya. Keesokan harinya, dengan alasan perlu "melakukan survei lapangan mendadak mengenai populasi semut trotoar perkotaan," Gondo menyelinap keluar dari kantor dan menuju alamat Profesor Kutilang yang tertera di surat.
+
+Alamat itu membawanya ke sebuah gedung apartemen tua yang terjepit di antara toko reparasi mesin tik antik dan restoran Padang 24 jam yang aromanya cukup kuat untuk menyaingi laboratorium kimia. Pintu apartemen Kutilang dihiasi dengan gambar stensil seekor belalang sembah mengenakan topi fedora. Setelah menekan bel (yang berbunyi seperti serangkaian klik serangga yang diperkuat), pintu terbuka sedikit, memperlihatkan separuh wajah Profesor Kutilang.
+
+Dia adalah pria kurus dengan rambut putih acak-acakan yang menantang gravitasi, mata berbinar di balik kacamata tebal yang melorot di hidungnya, dan jas lab yang ternoda zat-zat tak teridentifikasi. "Ah! Anda pasti dari Departemen!" serunya riang, membuka pintu lebih lebar. "Masuk, masuk! Hati-hati langkah Anda, Frederick sedang berjemur."
+
+Gondo melangkah masuk dan segera disambut oleh pemandangan dan aroma yang menyerang indra. Apartemen itu lebih mirip persilangan antara laboratorium biologi yang berantakan, hutan hujan mini, dan toko barang antik yang baru saja meledak. Terarium berbagai ukuran memenuhi setiap permukaan datar, berisi berbagai macam makhluk berkaki enam, delapan, atau lebih. Tanaman merambat liar di dinding, dan udara terasa lembap dan berbau tanah basah serta sesuatu yang samar-samar mirip... fermentasi buah? Frederick, ternyata, adalah seekor iguana besar yang sedang bersantai di bawah lampu panas di tengah ruang tamu.
+
+"Jadi! Anda datang untuk melihat *Periplaneta poetica* saya, bukan?" Kutilang berseri-seri, mengabaikan kekacauan total di sekelilingnya. Dia menggiring Gondo ke sebuah terarium besar yang ditata dengan hati-hati di sudut ruangan. Di dalamnya, di antara miniatur pagoda dan batu-batu kecil, beberapa ekor kecoa berwarna cokelat kusam berkeliaran. "Inilah mereka! Para Maestro Mikroskopis! Penyair Eksoskeleton!"
+
+Gondo menatap kecoa-kecoa itu. Mereka terlihat... seperti kecoa biasa. Mungkin sedikit lebih gemuk. "Profesor," Gondo memulai dengan hati-hati, "Dengan segala hormat, bagaimana Anda tahu mereka yang menulis... uh... puisi itu?"
+
+"Ah! Pertanyaan bagus!" Kutilang bertepuk tangan. "Metodologi! Kuncinya ada pada metodologi! Saya menemukan bahwa mereka hanya menunjukkan bakat sastra mereka dalam kondisi tertentu. Pertama, stimulasi auditori yang tepat!" Dia menyalakan pemutar kaset tua, dan suara melengking penyanyi sopran yang menyanyikan aria opera memenuhi ruangan. "Puccini! Mereka sangat menyukai Puccini!"
+
+Kemudian, dia mengambil sejumput remah dari toples berlabel "Camilan Puitis (Artisanal)." "Dan tentu saja, diet yang tepat. Hanya remah roti gandum utuh organik, dipanggang oleh biarawan di pegunungan terpencil. Kecoa biasa takkan mengerti!"
+
+Kutilang kemudian mendemonstrasikan "proses kreatif" itu. Dia meletakkan selembar kertas kecil dan setetes tinta di dalam terarium. Kecoa-kecoa itu berkeliaran, beberapa menginjak tinta, beberapa berjalan di atas kertas, meninggalkan jejak-jejak acak. Bagi Gondo, itu terlihat persis seperti kecoa yang berjalan di atas tinta dan kertas. Bagi Kutilang, itu adalah momen penciptaan sastra yang mendalam.
+
+"Lihat! Lihat baris itu!" seru Kutilang menunjuk sebuah coretan. "Lima suku kata! 'Daun jatuh pelan sekali.' Haiku yang sempurna! Jenius!"
+
+Gondo tidak melihatnya. Sama sekali. Dia mulai curiga Profesor Kutilang mungkin telah menghabiskan terlalu banyak waktu menghirup insektisida eksperimentalnya sendiri. Saat Kutilang terus mengoceh tentang interpretasi puitis dari noda tinta terbaru, dia sambil lalu menyebut-nyebut persaingannya dengan "Dr. Nirmala Belalang dari Universitas Sebelah, si pencuri ide itu! Selalu mencoba mengklaim penemuan saya! Dia pasti iri dengan kecoa penyair saya!"
+
+Gondo meninggalkan apartemen Kutilang dengan kepala pusing, telinganya berdenging karena Puccini, dan keraguan yang semakin besar. Profesor itu tampak tulus, tetapi penjelasannya terdengar seperti omong kosong ilmiah tingkat tinggi. Apakah dia benar-benar menemukan kecoa penyair, atau dia hanya seorang ilmuwan eksentrik yang melihat pola di tempat yang tidak ada? Dan siapa Dr. Nirmala Belalang ini? Apakah dia relevan, atau hanya kambing hitam paranoia Kutilang?
+
+## Eskalasi Birokratis dan Eksperimen Kantor yang Gagal
+
+Kabar tentang kunjungan tidak sah Gondo ke Profesor Kutilang rupanya sampai ke telinga Renata Kelabang lebih cepat daripada seekor lalat rumah bisa menemukan sepotong roti basi. Sumbernya tidak jelas – mungkin petugas kebersihan yang suka bergosip, atau mungkin salah satu gegat di departemen arsip yang memiliki jaringan informan sendiri. Apapun itu, pembalasan Renata datang dalam bentuk longsoran birokrasi.
+
+Tiba-tiba, Gondo dibanjiri memo, permintaan klarifikasi, audit mendadak, dan tugas-tugas baru yang tampaknya dirancang khusus untuk menyiksanya. Dia diminta untuk menyusun laporan komparatif tentang pola dengungan nyamuk di musim hujan versus musim kemarau, membuat diagram alir tiga dimensi tentang siklus hidup kutu buku berdasarkan observasi pribadi, dan – puncak dari segalanya – melakukan inventarisasi ulang seluruh koleksi stapler di lantai tujuh, mengklasifikasikannya berdasarkan tingkat potensi macet. Renata jelas berusaha mengubur Gondo dalam tumpukan kertas, menjauhkannya dari "proyek kecoa" yang dianggapnya gangguan semata. Konflik antara Renata dan Kutilang, dengan Gondo sebagai pion yang malang di tengahnya, tampaknya menjadi inti permasalahan sebenarnya.
+
+Namun, tekanan birokrasi itu justru memicu sisi keras kepala Gondo. Semakin Renata mencoba menghentikannya, semakin Gondo yakin ada sesuatu yang lebih dari sekadar kecoa biasa di balik semua ini. Didorong oleh campuran antara rasa ingin tahu dan dendam kecil terhadap formulir rangkap tujuh, Gondo memutuskan untuk mencoba mereplikasi eksperimen Kutilang di kantor. Tentu saja, secara diam-diam.
+
+Menangkap beberapa ekor kecoa kantor yang sedang nongkrong di dekat dispenser air ternyata lebih sulit dari yang diperkirakan. Mereka gesit dan tampaknya memiliki indra keenam untuk mendeteksi niat buruk yang melibatkan toples kosong. Setelah pengejaran singkat yang melibatkan banyak gerakan merangkak di bawah meja dan satu insiden nyaris menjatuhkan tumpukan arsip "Keluhan Lalat Mengganggu Rapat (Volume III)," Gondo berhasil mengamankan tiga spesimen.
+
+Dia menempatkan mereka di dalam kotak sepatu bekas yang dia lapisi kertas grafik dari BCIPSH-nya. Dia meneteskan sedikit tinta dari pulpen cadangan (bukan Tinta Abadi 3000 ungu neonnya, tentu saja – itu terlalu berharga). Untuk stimulasi auditori, dia memutar rekaman opera dari ponselnya dengan volume rendah, berharap tidak ada yang mendengar "Nessun Dorma" samar-samar dari kubikelnya. Sebagai pengganti remah roti artisanal, dia menggunakan remah biskuit jahe sisa rapat kemarin.
+
+Hasilnya adalah bencana komedi. Kecoa-kecoa itu tidak menunjukkan minat sedikit pun pada Puccini atau biskuit jahe. Satu mencoba memakan kertas grafik. Yang lain berlari berputar-putar dalam kepanikan. Yang ketiga, dengan kelincahan yang mengejutkan, berhasil memanjat keluar dari kotak sepatu, berlari melintasi meja Gondo, dan menghilang ke dalam lubang ventilasi komputer di mejanya. Beberapa detik kemudian, layar Gondo berkedip-kedip liar sebelum mati total, diiringi bau samar komponen elektronik terbakar. Sistem IT kemudian melaporkan adanya "gangguan tak terduga akibat intrusi organisme biologis non-standar ke dalam infrastruktur kritis." Gondo menghabiskan sisa sore itu berpura-pura tidak tahu apa-apa sambil mengisi formulir permintaan perbaikan komputer (Formulir IT-KR/042-epsilon).
+
+Di tengah kekacauan itu, seorang petugas pengantar surat internal yang tampak bosan meletakkan tumpukan baru di meja Gondo. Terselip di antaranya adalah amplop lain dari Profesor Kutilang, yang entah bagaimana lolos dari filter Renata. Di dalamnya ada buku catatan lain, mirip dengan yang pertama, tetapi dengan coretan yang sedikit berbeda. Surat Kutilang kali ini mengklaim bahwa ini adalah karya dari *subspesies* kecoa penyair yang berbeda, yang menulis dalam "dialek regional" yang berbeda pula.
+
+Gondo menatap kedua buku catatan itu. Dialek kecoa? Ini semakin tidak masuk akal. Iseng, dia mengeluarkan Pulpen Tinta Abadi 3000 ungu neonnya dan mulai membuat anotasi perbandingan di pinggir halaman kedua buku catatan itu, mencatat perbedaan pola coretan. Saat cahaya ungu neon dari tintanya mengenai halaman di bawah lampu mejanya, sesuatu yang aneh terjadi. Gondo menyipitkan mata. Di balik coretan-coretan tinta hitam kecoa itu, tampak ada garis-garis samar yang nyaris tak terlihat. Garis-garis yang hanya tampak jelas di bawah cahaya ungu neon... Garis-garis yang membentuk pola yang rumit dan geometris.
+
+Jantung Gondo mulai berdebar lagi, kali ini bukan karena takut pada Renata, tapi karena firasat bahwa dia baru saja menemukan sesuatu yang jauh lebih aneh – dan mungkin lebih penting – daripada sekadar kecoa yang mencoba menulis haiku. Pulpen ungu neonnya, alat tulis kesayangannya yang dianggapnya hanya untuk kerapian catatan, ternyata memiliki fungsi yang sama sekali tidak terduga.
+
+## Klimaks di Departemen: Toaster, Skematik, dan Pelanggaran Prosedural
+
+Hari Inspeksi Mendadak Pemusnahan Arsip Tidak Relevan tiba seperti awan mendung birokrasi. Renata Kelabang memimpin pasukan kecil yang terdiri dari dua petugas berseragam abu-abu kusam membawa mesin penghancur kertas portabel berukuran mengerikan. Target mereka jelas: meja Gondo Prakoso dan, khususnya, segala sesuatu yang berbau Profesor Kutilang dan kecoa sastranya.
+
+Saat Renata mulai membacakan daftar pelanggaran Gondo terhadap berbagai pasal dan sub-ayat peraturan kearsipan dengan nada monoton yang mematikan, pintu kantor tiba-tiba didobrak terbuka. Profesor Agripa Kutilang menyerbu masuk, rambutnya lebih acak-acakan dari biasanya, matanya liar.
+
+"Mereka dicuri!" Kutilang berteriak, suaranya pecah. "Bard Bugs saya! Puisi mereka! Dan... dan Prototipe Penterjemah Bahasa Kecoa saya!" Dia mengangkat sebuah benda yang tampak mencurigakan seperti pemanggang roti yang telah dimodifikasi secara besar-besaran dengan antena dan kabel tambahan. "Ini pasti ulah Nirmala Belalang! Si licik itu! Dia tidak tahan melihat kejeniusan saya!"
+
+Di tengah kekacauan – Renata membentak Kutilang karena masuk tanpa izin dan melanggar protokol kebisingan, Kutilang mengoceh tentang konspirasi entomologis, petugas pemusnah arsip tampak bingung apakah harus menghancurkan kertas atau menenangkan profesor yang panik – Gondo meraih kedua buku catatan Kutilang dan pulpen ungu neonnya. Dia bergegas ke bawah lampu mejanya, mengabaikan ancaman Renata tentang tindakan disipliner.
+
+Di bawah cahaya ungu yang intens, pola-pola tersembunyi di balik coretan kecoa itu menjadi jelas. Sangat jelas. Itu bukan puisi. Itu bukan coretan acak. Itu adalah skematik. Rencana teknis yang sangat detail dan kompleks. Bukan untuk sistem ventilasi ant farm canggih seperti yang sempat Gondo pikirkan sekilas. Itu adalah cetak biru untuk sebuah perangkat sonik. Perangkat yang dirancang untuk memancarkan frekuensi subsonik yang secara spesifik meniru suara gemerisik halaman manuskrip abad ke-15 yang sangat langka dan rapuh. Dengan kata lain, alat pemikat gegat (silverfish) paling canggih di dunia.
+
+Potongan-potongan puzzle yang absurd itu mulai menyatu di benak Gondo. Coretan kecoa itu? Hanya jejak kaki acak yang dibuat *setelah* skematik digambar menggunakan semacam tinta simpatik atau tak terlihat, yang bereaksi terhadap senyawa organik tertentu – seperti kotoran kecoa, atau mungkin, remah roti gandum artisanal?
+
+Profesor Kutilang... dia tidak gila. Dia licik. Cerita kecoa penyair, Puccini, roti artisanal – semuanya adalah pengalihan perhatian yang rumit dan aneh. Dia yang menggambar skematik itu. Dia yang menciptakan seluruh sandiwara ini. Kenapa? Gondo teringat keluhan Kutilang tentang Dr. Nirmala Belalang *dan* keluhannya tentang gegat yang memakan jurnal entomologi langka miliknya. Dia juga menyebut butuh dana. Apakah dia mencoba menjebak Nirmala? Atau menjual desain alat pemikat gegat ini ke divisi lain di DKFR yang bersaing dengan Renata (Divisi Pemberantasan Hama Kertas)? Atau mungkin ke Perpustakaan Nasional yang terkenal diganggu oleh hama perusak kertas? "Pencurian" kecoa dan "penterjemah" toaster itu? Kemungkinan besar direkayasa sendiri untuk menambah drama dan mengalihkan kecurigaan.
+
+Pulpen Tinta Abadi 3000 ungu neonnya. Bukan sekadar alat tulis. Frekuensi cahayanya yang unik adalah kunci untuk mengungkap penipuan berlapis ini. Detail kecil yang ternyata sangat penting.
+
+"Ini bukan puisi!" Gondo berseru, melompat berdiri sambil memegang buku catatan itu. "Ini skematik! Alat pemikat gegat!"
+
+Renata berhenti di tengah kalimat tentang Formulir Pelaporan Gangguan Keamanan Internal. Kutilang membeku, ekspresi paniknya berubah menjadi sesuatu yang mirip rasa bersalah yang tertangkap basah.
+
+"Skematik?" Renata mendengus, mendekat untuk melihat. Dia mengamati cetak biru itu sejenak. Keheningan menyelimuti ruangan, hanya terganggu oleh dengungan mesin penghancur kertas dan suara klik-klik samar dari toaster "penterjemah."
+
+Kemudian, wajah Renata memerah karena marah. Tapi bukan karena penipuan Kutilang. "Skematik ini," katanya dengan suara bergetar karena amarah birokratis, "Tidak diajukan menggunakan Form 88-B/Revisi 6 tentang Pengajuan Inovasi Pengendalian Hama Kertas Non-Standar! Dan tidak ada lampiran analisis dampak lingkungan rangkap lima! Ini pelanggaran prosedur yang serius!"
+
+Kutilang, melihat kesempatannya untuk kabur menipis, mencoba menyelinap menuju pintu keluar. Namun, nasib punya selera humor yang aneh. Dia tersandung sebuah stapler besar berwarna merah terang yang tergeletak di lantai – stapler yang sama yang selalu membuat Renata bergidik – dan jatuh tersungkur dengan suara gedebuk.
+
+Saat dia jatuh, tangannya secara tidak sengaja menekan tombol besar pada "penterjemah" toaster-nya. Alih-alih menerjemahkan bahasa kecoa, alat itu mengeluarkan suara BEEP keras dan memekakkan telinga, diikuti semburan asap kecil berbau ozon dan roti panggang gosong.
+
+## Epilog: Paperclip, Memo, dan Misteri Tak Terpecahkan Lainnya
+
+Profesor Agripa Kutilang tidak ditangkap karena penipuan ilmiah atau percobaan spionase industri antar-divisi. Dia diseret oleh petugas keamanan DKFR atas tuduhan yang jauh lebih serius di mata Renata Kelabang: "Pelanggaran Berat Terhadap Prosedur Pengajuan Skematik Inovatif," "Penggunaan Peralatan Dapur untuk Tujuan Entomologis Non-Valid," dan "Menyebabkan Polusi Suara Melalui Alat Elektronik Tidak Bersertifikat di Lingkungan Kantor." Nasib Bard Bugs yang asli tidak diketahui; kemungkinan besar mereka dilepaskan kembali ke alam liar apartemen Kutilang yang kacau.
+
+Gondo Prakoso menerima memo resmi. Memo itu ditulis dengan tinta yang nyaris pudar di atas kertas berkualitas rendah, penuh dengan coretan dan revisi, dan ditandatangani dengan paraf Renata yang menyerupai seismograf gempa bumi. Memo itu secara bersamaan menegurnya karena "insubordinasi berulang dan kecenderungan melakukan investigasi di luar lingkup tugas yang ditentukan," tetapi juga memberinya "pujian bersyarat" karena "secara tidak sengaja dan melalui metode yang tidak ortodoks, berhasil mengungkap ketidaksesuaian prosedural yang signifikan terkait pengajuan inovasi pengendalian hama."
+
+Sebagai "penghargaan" atas kontribusinya yang ambigu, Gondo dibebaskan dari tugas laporan lalat buah, tetapi segera ditugaskan ke proyek baru yang mendesak: menginventarisasi dan mengkatalogkan seluruh variasi paperclip yang digunakan di DKFR sejak pendiriannya pada tahun 1978. Tugas ini diperkirakan akan memakan waktu enam bulan hingga satu tahun.
+
+Buku catatan "puisi" kecoa dan skematik gegat disita dan diarsipkan di brankas khusus di bawah kategori baru: "Potensi Pelanggaran Prosedural Melibatkan Fauna dan/atau Alat Rumah Tangga – Kode Rahasia Kentang." Tak seorang pun tampaknya tertarik untuk benar-benar membangun alat pemikat gegat itu; prosedurnya terlalu rumit.
+
+Dan Gondo? Dia kembali ke mejanya, ke ekosistem kekacauannya. Dia mengeluarkan buku catatan baru yang bersih, bergaris sempurna, dan membuka Pulpen Tinta Abadi 3000 ungu neonnya. Dengan ketelitian seorang biarawan yang menyalin kitab suci, dia mulai menulis entri pertama untuk katalog paperclip-nya: "Item 001: Paperclip, standar, baja galvanis, ukuran 3cm. Observasi: menunjukkan potensi untuk berkarat jika terkena tumpahan kopi..."
+
+Sesekali, dia berhenti menulis, pandangannya menerawang ke arah langit-langit kantor yang bernoda air. Seekor lalat berdengung malas di dekat lampu neon yang berkedip. Gondo mengamatinya sejenak, sebuah kilatan aneh di matanya. Dia bertanya-tanya, hanya sejenak, apakah dengungan lalat itu sebenarnya adalah syair epik yang belum ditemukan, menunggu pena ungu neon yang tepat untuk mengungkap rahasianya. Lalu dia menggelengkan kepala dan kembali ke paperclip-nya. Beberapa misteri mungkin lebih baik dibiarkan tak terpecahkan. Terutama jika memecahkannya melibatkan pengisian lebih banyak formulir.
+
+---
+**Illustration:** "An absurdist scene inside a chaotic, cluttered office cubicle at the 'Department of Trivial Phenomena Classification'. A nervous, meticulous office worker named Gondo Prakoso, wearing glasses, shines a glowing purple neon pen onto an old notebook filled with insect-like scrawls. The purple light reveals hidden, complex technical schematics underneath the scrawls. In the background, a half-crazed, wild-haired scientist (Professor Kutilang) is being apprehended by two bored-looking security guards, while a stern-faced female bureaucrat (Renata Kelabang) angrily points at a large stapler on the floor that the scientist tripped over. A modified toaster with antennas sits smoking nearby. Cockroaches and stray paperclips litter the scene. Style: Whimsical, slightly cartoonish, reminiscent of bureaucratic absurdity."

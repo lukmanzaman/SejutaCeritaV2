@@ -1,0 +1,128 @@
+# Sonata Steril yang Sumbang
+
+## Sebuah Kebisingan yang Tidak Tercantum dalam Prosedur
+
+Rumah Sakit Umum Daerah (RSUD) Kota Entahberantah adalah sebuah monumen arsitektur yang didedikasikan untuk efisiensi birokratis dan aroma antiseptik yang samar-samar mengingatkan pada bunga melati yang sudah menyerah pada kehidupan. Dindingnya berwarna krem pucat yang sepertinya dipilih oleh komite yang tidak bisa menyepakati warna apa pun yang lebih ceria. Lantainya mengkilap karena lapisan disinfektan yang cukup tebal untuk memfosilkan serangga kecil yang malang. Di sinilah Bintoro Sumpel, Kepala Bagian Administrasi dan Kepatuhan Prosedural (Kabag AKP), merasa paling hidup, yang ironisnya, adalah di tempat di mana orang seringkali berjuang melawan akhir kehidupan.
+
+Bintoro adalah pria yang hidupnya diatur oleh formulir, memo, dan peraturan internal yang tebalnya bisa menyaingi kamus bahasa obskur. Rambutnya disisir rapi ke samping dengan presisi geometris, dan kacamatanya selalu bertengger di ujung hidung, seolah-olah sedang menginspeksi dunia dari ketinggian yang aman. Kegembiraan terbesarnya adalah menemukan ketidaksesuaian dalam pengisian formulir cuti atau berhasil menerapkan sistem penomoran baru untuk inventaris kapas steril. Kegemarannya yang lain, meskipun ia tak pernah mengakuinya, adalah memelintir sebuah penjepit kertas berkarat yang selalu ada di sakunya. Penjepit kertas itu adalah warisan dari kepala bagian sebelumnya, yang pensiun dini setelah insiden membingungkan melibatkan mesin fotokopi dan jeli rasa jeruk.
+
+Kehidupan Bintoro yang teratur mulai terusik pada suatu Selasa malam yang lembap. Saat sedang memverifikasi ulang urutan abjad dalam daftar inventaris tabung oksigen (lagi), ia mendengar sesuatu. Bukan suara batuk pasien dari bangsal tiga, bukan derit troli makanan yang rodanya minta dipensiunkan, bukan pula dengung samar mesin penjual minuman otomatis yang sepertinya hanya menjual minuman rasa "biru misterius". Ini adalah suara yang berbeda. Semacam... dentingan ritmis, diselingi desisan panjang dan bunyi *plonk* yang aneh, seolah seseorang sedang mencoba memainkan xilofon menggunakan selang infus dan kantong urine bekas (semoga saja tidak).
+
+"Aneh," gumam Bintoro, alisnya berkerut. "Suara itu tidak ada dalam daftar suara rumah sakit yang diizinkan sesuai Memo Internal No. 47-B/RSUEB/IX/2023." Ia mengeluarkan buku catatan kecil dan pensil mekanik presisi tinggi. "Sumber: Tidak Diketahui. Deskripsi: Dentingan, desisan, *plonk*. Potensi Pelanggaran: Kebisingan di Luar Jam Tenang, Penggunaan Aset Rumah Sakit Secara Tidak Sah, Kemungkinan Aktivitas Seni Tanpa Izin."
+
+Ia mendengarkan lagi. Ritmenya semakin jelas, meskipun tidak mengikuti kaidah musik konvensional mana pun yang pernah ia dengar (yang terbatas pada lagu mars perusahaan tempat ia magang dulu dan jingle iklan obat batuk). Kedengarannya seperti kombinasi antara tukang ledeng yang sedang kesurupan roh komposer avant-garde dan seekor kucing yang terjebak di dalam mesin cuci berisi sendok garpu.
+
+Di ujung koridor lain, Suster Melodia Resonan, perawat senior dengan senyum penuh rahasia dan kecenderungan untuk menyusun ulang letak pot bunga kaktus di meja perawat, juga mendengarnya. Tidak seperti Bintoro, ia tidak meraih buku catatan. Ia malah menyandarkan punggungnya ke dinding, memejamkan mata sejenak, dan bergumam, "Akhirnya, sedikit variasi."
+
+Sementara itu, di Bangsal Teratai kelas tiga, Pak Kardi Pulmo, seorang pensiunan masinis kereta api uap yang kini lebih sering berdebat dengan bayangannya sendiri daripada dengan orang sungguhan, mencondongkan tubuhnya ke arah jendela. "Dengar itu, Nak?" tanyanya pada tiang infus di sebelahnya. "Itu... itu seperti suara lokomotif CC 201 sedang distel olinya, tapi pakai garpu tala! Indah sekali!" Tiang infus tidak menjawab, yang menurut Pak Kardi adalah tanda persetujuan yang sopan.
+
+Suara aneh itu terus berlanjut, datang dan pergi seperti sinyal radio dari galaksi yang bingung. Bintoro Sumpel, merasa integritas prosedural RSUD Kota Entahberantah terancam, memutuskan untuk bertindak. Keesokan paginya, ia membentuk Satuan Tugas Penyelidikan Kebisingan Non-Standar Medis (SPKNSM), yang anggotanya terdiri dari dirinya sendiri, seorang petugas keamanan yang lebih tertarik pada teka-teki silang di koran kemarin, dan seorang petugas kebersihan magang yang tampaknya takut pada bayangannya sendiri. Investigasi dimulai.
+
+## Investigasi Sonik dan Spekulasi Stetoskopik
+
+Penyelidikan SPKNSM dimulai dengan semangat birokrasi yang membara. Bintoro menyusun kuesioner investigasi setebal delapan halaman (bolak-balik, spasi tunggal) yang menanyakan hal-hal seperti "Pada skala 1 hingga 10, seberapa mengganggu suara non-prosedural tersebut bagi efisiensi kerja Anda?" dan "Apakah Anda memiliki riwayat keluarga dengan kecenderungan mengapresiasi musik atonal yang melibatkan perkusi logam?". Hasilnya, seperti yang bisa diduga, adalah kekacauan data yang indah.
+
+Petugas keamanan, Pak Jaga Malam (nama sebenarnya, ironisnya), melaporkan bahwa ia hanya mendengar suara dengkuran lembut dari pos jaganya, yang ia yakini berasal dari sistem ventilasi yang bekerja terlalu keras. Petugas kebersihan magang, Wawan Gagap, hanya berhasil mengeluarkan serangkaian bunyi "eh... anu... mungkin..." sebelum Bintoro menyerah dan mencatatnya sebagai "Responden tidak kooperatif karena kendala komunikasi verbal".
+
+Suster Melodia, ketika diwawancarai, memberikan jawaban yang penuh teka-teki. "Suara? Oh, suara *itu*," katanya sambil merapikan lipatan seprai di ranjang kosong dengan ketelitian seorang seniman origami. "Kedengarannya seperti harapan yang baru tumbuh di tengah keputusasaan steril. Atau mungkin hanya tikus di saluran pipa. Siapa yang tahu?" Bintoro mencatat: "Saksi memberikan kesaksian puitis yang tidak relevan secara faktual. Kemungkinan terpengaruh novel roman picisan."
+
+Pak Kardi Pulmo, di sisi lain, memberikan kesaksian yang sangat antusias. "Itu orkestra, Pak Kepala! Orkestra jarum suntik! Saya dengar konduktornya batuk sedikit di antara bagian *allegro* dan *adagio* semalam. Mungkin perlu obat batuk cap lokomotif!" Ia kemudian mencoba mendemonstrasikan suara "trombon kateter" menggunakan selang oksigennya, yang segera dihentikan oleh Suster Melodia dengan alasan "Keselamatan Pasien dan Integritas Peralatan Medis". Bintoro mencatat: "Saksi mengalami halusinasi auditori yang kompleks. Rekomendasikan konsultasi psikiatri (jika formulirnya tersedia)."
+
+Frustrasi mulai merayapi Bintoro. Sumber suara tetap menjadi misteri. Ia mulai mencurigai hal-hal yang lebih absurd: hantu mantan pasien yang tidak puas dengan layanan katering rumah sakit? Sekte rahasia pemuja alat bedah yang mengadakan ritual malam? Atau, yang paling mengerikan baginya, seseorang melakukan sesuatu yang *kreatif* tanpa mengisi Formulir Pengajuan Kegiatan Kreatif (FPKK) terlebih dahulu?
+
+Sementara Bintoro sibuk menenggelamkan diri dalam tumpukan laporan investigasi yang tidak berguna, seorang dokter residen muda bernama Dr. Aransemen Ganjil sedang mengalami momen pencerahan di ruang penyimpanan peralatan medis yang sudah lama terlupakan di basement. Ruangan itu berbau debu, alkohol gosok kadaluwarsa, dan ambisi medis yang menguap. Dr. Ganjil, yang nama aslinya adalah Budi Santoso tetapi merasa nama itu kurang memiliki *gravitas* artistik, sedang ditugaskan untuk menginventarisir peralatan EKG tua yang akan dihapus dari aset.
+
+Kebosanan adalah ibu dari penemuan (atau setidaknya, dari keisengan). Dr. Ganjil mulai mengetuk-ngetuk elektroda EKG yang terlepas ke tabung oksigen kosong. *Ting!* Bunyinya cukup menarik. Ia lalu mencoba meniup selang stetoskop yang bocor. *Sssshhh... pfft!* Tidak terlalu musikal, tapi potensial. Kemudian ia melihat sebuah defibrilator tua model "Paddles of Fury 2000". Ia memastikan alat itu tidak terhubung ke sumber listrik mana pun (keselamatan kerja, meskipun dalam konteks yang aneh, tetap penting) dan menekan tombol "Charge" bohongan. Alat itu mengeluarkan bunyi *beep* elektronik yang monoton. Tapi ketika ia menggesekkan *paddle* (yang tentu saja tidak bermuatan) ke rangka logam rak penyimpanan... *Zzrrrnnggg!*
+
+Sebuah ide gila mulai terbentuk di benaknya. Bagaimana jika alat-alat ini, simbol kepastian klinis dan prosedur steril, bisa menghasilkan sesuatu yang sama sekali berbeda? Sesuatu yang... musikal? Atau setidaknya, sesuatu yang lebih menarik daripada mengisi laporan status pasien?
+
+Malam itu, Dr. Ganjil kembali ke ruang penyimpanan. Ia membawa beberapa penjepit infus sebagai perkusi tambahan, sebuah pispot logam bersih (penting untuk dicatat: bersih) sebagai simbal darurat, dan sebuah jarum suntik besar (tanpa jarum, tentu saja) yang ia gunakan sebagai semacam suling dengan meniup udara melalui lubangnya. Lahirlah "Simfoni No. 1 untuk Stetoskop Bocor dan Defibrilator Tanpa Daya". Itulah suara yang didengar Bintoro, Suster Melodia, dan Pak Kardi.
+
+Tanpa sengaja, Dr. Aransemen Ganjil telah menciptakan genre musik baru: Musik Terapeutik Klinis Absurd. Dan ia sama sekali tidak menyadari bahwa penyelidikan besar-besaran sedang berlangsung dua lantai di atasnya. Satu-satunya petunjuk keberadaannya adalah penjepit kertas berkarat yang tidak sengaja terjatuh dari saku Bintoro saat ia melakukan inspeksi mendadak di koridor basement beberapa hari sebelumnya, yang kini tergeletak di dekat kaki Dr. Ganjil, berkilauan samar di bawah cahaya lampu neon yang berkedip.
+
+## Penemuan Sang Maestro Medis dan Perdebatan Prosedural
+
+Pencarian SPKNSM akhirnya membuahkan hasil, meskipun melalui serangkaian kebetulan yang melibatkan seorang petugas kebersihan lain (bukan Wawan Gagap) yang tersesat mencari ruang pel, seekor kucing liar yang menyelinap masuk melalui ventilasi, dan jejak samar serbuk antiseptik yang mengarah ke pintu ruang penyimpanan basement.
+
+Bintoro Sumpel, dengan Pak Jaga Malam dan Wawan Gagap mengekor di belakangnya (Wawan tampak siap pingsan kapan saja), mendorong pintu ruang penyimpanan yang berderit. Apa yang mereka lihat membuat Bintoro hampir menjatuhkan penjepit kertas berkaratnya (yang entah bagaimana sudah kembali ke sakunya).
+
+Di tengah ruangan, dikelilingi oleh tumpukan peralatan medis usang, berdirilah Dr. Aransemen Ganjil. Ia sedang meniup sebuah selang kateter yang dimodifikasi seperti terompet mainan, sementara kakinya mengetuk-ngetuk ritme pada monitor EKG mati. Di sebelahnya, sebuah stetoskop tergantung di leher manekin anatomi, dengan ujung diafragmanya ditempelkan pada pispot logam menggunakan plester bedah.
+
+"Dokter Ganjil!" seru Bintoro, suaranya bergetar karena campuran antara keterkejutan dan kemarahan birokratis. "Apa... apa yang Anda lakukan dengan aset rumah sakit ini? Apakah Anda sudah mengisi Formulir Peminjaman Peralatan Non-Aktif untuk Tujuan Non-Medis?"
+
+Dr. Ganjil terlonjak kaget, hampir tersedak selang kateternya. "Pak Bintoro! Saya... saya sedang... melakukan riset akustik terapeutik!" jawabnya, mencoba terdengar ilmiah. "Ini adalah eksplorasi potensi sonik dari instrumen diagnostik residual untuk meningkatkan *well-being* lingkungan rumah sakit!"
+
+"Riset akustik terapeutik?" Bintoro mengernyit. Istilah itu tidak ada dalam glosarium istilah medis resmi RSUD. "Apakah ada protokolnya? Apakah sudah disetujui Komite Etik Penelitian Bunyi-bunyian Aneh?"
+
+"Eh... protokolnya sedang dalam pengembangan konseptual," improvisasi Dr. Ganjil. "Ini pendekatan avant-garde, Pak. Musik Terapeutik Klinis. Bayangkan, simfoni yang bisa menurunkan tekanan darah! Sonata yang menyembuhkan insomnia! Mars yang mempercepat penyembuhan luka pasca-operasi!"
+
+Pak Jaga Malam tampak bingung, sementara Wawan Gagap hanya bisa melongo. Bintoro, bagaimanapun, mulai melihat secercah harapan di tengah pelanggaran prosedur ini. Bukan harapan kesembuhan pasien, tentu saja, tetapi harapan untuk publisitas positif bagi RSUD. Sesuatu yang bisa ditulis di buletin internal, atau bahkan mungkin diliput koran lokal (setelah semua formulir yang relevan diisi dan disetujui, tentu saja).
+
+Namun, sebelum Bintoro bisa memproses kemungkinan ini, berita tentang "musik ajaib" dari basement sudah menyebar seperti virus influenza di musim hujan. Entah bagaimana, Pak Kardi Pulmo berhasil meyakinkan beberapa pasien lain bahwa suara-suara aneh itu memiliki kekuatan penyembuhan. Nyonya Menik, yang menderita cegukan kronis selama tiga minggu, tiba-tiba berhenti cegukan setelah mendengar "konser mini" Dr. Ganjil dari lantai bawah. Pak Bejo, yang tidak bisa mengingat nama sayuran hijau sejak insiden lobak raksasa tahun lalu, tiba-tiba berteriak "Brokoli!" saat Dr. Ganjil secara tidak sengaja menjatuhkan penjepit infus ke lantai logam.
+
+Rumah sakit menjadi gempar. Pasien-pasien mulai meminta "sesi terapi musik stetoskop". Perawat-perawat berbisik-bisik tentang "dokter ajaib". Media lokal, Harian Entahberantah Pagi, mengirim seorang reporter magang yang lebih tertarik pada gosip selebriti daripada berita medis, tetapi tetap menulis artikel sensasional berjudul "Dokter Muda Ciptakan Musik Penyembuh dari Alat Bekas? Keajaiban di RSUD Kota Entahberantah!"
+
+Bintoro Sumpel panik. Ini semua terjadi terlalu cepat, terlalu tidak terstruktur, dan yang paling parah, tanpa formulir! Ia mencoba mengeluarkan memo internal yang melarang "aktivitas sonik non-standar yang tidak diverifikasi oleh Departemen Telinga, Hidung, dan Nada Sumbang (yang belum ada)". Memo itu diabaikan.
+
+Di tengah kekacauan itu, muncul Profesor Simfoni Disonan, seorang kritikus musik avant-garde dari universitas lokal yang terkenal karena ulasannya yang panjang, tidak dapat dipahami, dan seringkali memuji karya seni yang paling tidak disukai orang lain. Profesor Disonan, dengan janggut runcing dan syal sutra berwarna ungu mencolok, menyatakan Dr. Ganjil sebagai "visioner sonik post-klinis" dan "penerus sejati John Cage, jika Cage pernah magang di bagian radiologi".
+
+"Ini bukan sekadar kebisingan, Tuan Sumpel," Profesor Disonan menjelaskan kepada Bintoro dengan nada merendahkan. "Ini adalah dekonstruksi paradigma audio-medis! Sebuah dialog antara fungsi dan bentuk, antara steril dan sonik! Dentingan pispot itu... ah, itu adalah metafora keberanian eksis... maksud saya, keberanian berbunyi di hadapan kefanaan diagnostik!" (Untungnya Bintoro tidak terlalu memperhatikan kata 'eksis').
+
+Tekanan semakin besar. Di satu sisi, Bintoro ingin menghentikan kegilaan ini dan mengembalikan RSUD ke keteraturan proseduralnya. Di sisi lain, publisitas (meskipun aneh) mulai menarik perhatian dewan direksi rumah sakit, yang melihat potensi "inovasi" (dan mungkin subsidi tambahan dari departemen kebudayaan daerah). Suster Melodia, dengan senyum misteriusnya, diam-diam menyarankan agar Dr. Ganjil mengadakan konser resmi. "Untuk merayakan," katanya, "potensi penyembuhan yang tak terduga."
+
+Terjebak di antara palu birokrasi dan landasan avant-garde, Bintoro Sumpel membuat keputusan yang paling tidak prosedural dalam karirnya. Ia menyetujui diadakannya "Konser Gala Simfoni Stetoskopik Perdana". Tentu saja, dengan syarat Dr. Ganjil harus mengisi Formulir Pengajuan Acara Khusus (FPAK), Formulir Peminjaman Aset Bergerak dan Tidak Bergerak (FPABTB), Formulir Analisis Risiko Kebisingan (FARK), dan Formulir Pernyataan Tidak Akan Menuntut Rumah Sakit Jika Terjadi Cedera Akibat Pispot Jatuh (FPTAMRSJTCAPJ).
+
+Persiapan konser pun dimulai, menjanjikan sebuah malam yang akan dikenang (atau coba dilupakan) oleh RSUD Kota Entahberantah selamanya. Penjepit kertas berkarat di saku Bintoro seolah bergetar sedikit, merasakan aura kekacauan yang akan datang. Sementara itu, jauh di basement lain, di ruang radiologi, sebuah mesin MRI tua model "MagnetoResonance 3000" yang jarang digunakan, mulai berdengung pelan pada frekuensi yang aneh, seolah sedang melakukan pemanasan untuk pertunjukan yang tidak seorang pun tahu akan melibatkan dirinya.
+
+## Malam Orkestra Darurat dan Resonansi Tak Terduga
+
+Aula serbaguna RSUD Kota Entahberantah, yang biasanya digunakan untuk seminar kesehatan membosankan tentang bahaya kolesterol atau rapat evaluasi kinerja triwulanan, diubah menjadi ruang konser darurat. Beberapa spanduk bekas kampanye "Cuci Tangan Selamatkan Kehidupan" digantung terbalik untuk mencoba menciptakan suasana artistik (hasilnya lebih mirip dekorasi pesta ulang tahun yang salah tema). Kursi-kursi plastik disusun rapi menghadap panggung darurat yang terbuat dari beberapa meja pemeriksaan yang disatukan.
+
+Di belakang panggung (yang sebenarnya hanya area di belakang tirai infus bekas yang digantung), Dr. Aransemen Ganjil sedang mengalami demam panggung parah. "Instrumen" musiknya – koleksi aneh dari stetoskop bocor, defibrilator non-fungsional ("Defibrilofon"), tabung oksigen kosong ("Gendang Paru-Paru"), jarum suntik raksasa ("Suling Injeksi"), dan pispot logam mengkilap ("Simbal Sanitas") – tampak lebih mengintimidasi daripada saat ia mainkan sendirian di basement.
+
+"Tenang, Dokter," kata Suster Melodia, yang secara sukarela menjadi manajer panggung. Ia menyerahkan segelas air putih. "Anggap saja ini seperti operasi. Tapi alih-alih mengeluarkan usus buntu, Anda mengeluarkan nada." Analogi itu tidak terlalu membantu.
+
+Bintoro Sumpel mondar-mandir di depan pintu masuk aula, memegang tumpukan formulir persetujuan penonton dan memeriksa tiket (yang ia desain sendiri dengan nomor seri unik untuk mencegah pemalsuan). Ia berkeringat dingin, bukan hanya karena aula yang pengap, tetapi juga karena ketidakpastian acara ini. Apa kata auditor internal nanti? Apakah ada klausul asuransi untuk kerusakan gendang telinga akibat musik pispot? Penjepit kertas berkarat di sakunya terasa panas.
+
+Penonton mulai berdatangan. Campuran antara pasien yang penasaran (beberapa masih membawa tiang infus), staf rumah sakit yang bosan, beberapa warga lokal yang membaca berita di koran, dan tentu saja, Profesor Simfoni Disonan yang duduk di barisan depan dengan buku catatan dan ekspresi ekstasi palsu. Pak Kardi Pulmo melambai-lambaikan tangan dari kursi rodanya, berteriak, "Mainkan lagu 'Batuk Kering di Malam Hari', Dok!"
+
+Akhirnya, saatnya tiba. Lampu aula sedikit diredupkan (salah satu bohlam memang sudah lama mati). Suster Melodia mendorong Dr. Ganjil ke atas panggung. Sang dokter muda menarik napas panjang, membungkuk kaku, dan memulai "konser"-nya.
+
+Bunyi pertama adalah dentingan ragu-ragu dari Defibrilofon yang dipukul dengan spatula lidah. Disusul oleh desisan melankolis dari Suling Injeksi. Kemudian, Gendang Paru-Paru ditabuh dengan irama yang tidak stabil. Musiknya... aneh. Sangat aneh. Campuran antara suara konstruksi, siaran radio rusak, dan jeritan mesin fotokopi yang kehabisan tinta. Beberapa penonton saling pandang dengan bingung. Yang lain mencoba terlihat mengapresiasi, mengangguk-angguk dengan serius seperti sedang mendengarkan mahakarya klasik yang sulit. Profesor Disonan mencatat dengan antusias, "Disrupsi tonal yang berani! Negasi melodi yang provokatif!"
+
+Dr. Ganjil, semakin panik, mulai memainkan instrumennya dengan lebih energik, lebih *ngawur*. Ia meniup stetoskop, memukul pispot, menggesekkan paddle defibrilator ke tiang infus. Kekacauan sonik memenuhi aula.
+
+Dan kemudian, sesuatu yang lebih aneh terjadi.
+
+Dari lantai bawah, dari arah ruang radiologi, terdengar dengungan rendah yang semakin keras. Dengungan itu beresonansi dengan frekuensi aneh yang dihasilkan oleh "orkestra" Dr. Ganjil. Itu adalah mesin MRI MagnetoResonance 3000, yang entah kenapa aktif sendiri (mungkin karena fluktuasi daya listrik akibat penggunaan lampu sorot darurat di aula, atau mungkin karena ia merasa kesepian). Dengungan mesin MRI itu berpadu dengan musik Dr. Ganjil, menciptakan harmoni (atau disonansi) baru yang tak terduga. Suaranya menjadi lebih penuh, lebih... kosmik, dalam cara yang sangat membingungkan dan sedikit mengganggu.
+
+Penonton terdiam. Bahkan Profesor Disonan berhenti mencatat. Musik aneh itu, yang diperkuat oleh dengungan mesin MRI, tampaknya memiliki efek fisik. Beberapa pasien melaporkan rasa geli aneh di ujung jari kaki mereka. Yang lain merasa tiba-tiba ingin makan acar mentimun. Nyonya Menik, yang sudah sembuh dari cegukan, mulai bersenandung tanpa sadar mengikuti irama pispot.
+
+Di puncak kekacauan musikal itu, saat Dr. Ganjil sedang mengayunkan Simbal Sanitas dengan semangat membabi buta, Bintoro Sumpel, yang berdiri di dekat panggung sambil meremas-remas formulirnya, secara tidak sengaja menjatuhkan penjepit kertas berkarat kesayangannya. Penjepit kertas itu melayang sejenak di udara sebelum jatuh dengan bunyi *PLINK!* yang nyaring tepat ke dalam lubang Gendang Paru-Paru (tabung oksigen kosong).
+
+Bunyi *PLINK!* itu, diperkuat oleh akustik aneh aula dan resonansi mesin MRI, terdengar seperti lonceng gereja katedral yang dimainkan oleh alien mabuk. Itu adalah nada terakhir, nada penutup yang sempurna untuk simfoni absurd ini.
+
+Hening.
+
+Semua mata tertuju pada panggung. Dr. Ganjil berdiri membeku, pispot di tangannya. Mesin MRI di bawah tiba-tiba berhenti berdengung.
+
+Lalu, tepuk tangan meledak. Bukan tepuk tangan sopan, tapi tepuk tangan meriah yang tulus. Entah karena lega konser sudah berakhir, atau karena mereka benar-benar tersentuh oleh pengalaman sonik yang unik itu, atau mungkin hanya karena efek samping aneh dari resonansi MRI. Profesor Disonan berdiri, bertepuk tangan sambil menangis (atau mungkin matanya hanya kelilipan debu). "Jenius! Sebuah katarsis post-industrial! *Clanger* final yang sublim!"
+
+## Gema Steril dan Formulir Baru
+
+Setelah "Konser Gala Simfoni Stetoskopik Perdana", kehidupan di RSUD Kota Entahberantah tidak pernah benar-benar sama, meskipun berusaha keras untuk kembali normal.
+
+Beberapa hal aneh terjadi. Nyonya Menik tidak hanya sembuh dari cegukan, tetapi ia juga mengklaim bisa berkomunikasi dengan tanaman kaktus di meja perawat. Pak Bejo tidak hanya mengingat brokoli, tetapi ia juga mulai menulis puisi tentang sayuran akar. Beberapa pasien melaporkan mimpi aneh tentang menari dengan stetoskop. Tak satu pun dari efek ini bisa dijelaskan secara medis, dan Bintoro Sumpel memutuskan cara terbaik adalah dengan tidak mencoba menjelaskannya sama sekali (dan memastikan tidak ada formulir untuk melaporkannya).
+
+Mesin MRI MagnetoResonance 3000 di ruang radiologi menjadi sedikit temperamental setelah malam konser. Kadang-kadang ia mengeluarkan dengungan harmonis tanpa alasan yang jelas, terutama saat ada yang memutar lagu dangdut di radio kantin. Teknisi yang dipanggil tidak menemukan masalah apa pun, hanya mencatat "mesin mungkin memiliki preferensi musik pribadi" dalam laporannya, yang segera diarsipkan oleh Bintoro di bawah kategori "Laporan Teknis Absurd". Tidak ada yang pernah menghubungkan dengungan itu dengan konser, sumber suara aneh itu tetap menjadi misteri yang tersembunyi di depan mata.
+
+Dr. Aransemen Ganjil menjadi selebriti lokal sesaat. Ia diwawancarai oleh stasiun radio daerah dan diminta untuk tampil di festival seni kota (ia menolak, mengklaim sedang memasuki "periode biru klinis" dan membutuhkan "ruang sonik pribadi"). Akhirnya, kehebohan mereda, dan ia kembali menjadi dokter residen biasa, meskipun sesekali ia terlihat mengetuk-ngetuk botol infus kosong dengan pensil saat sedang melamun.
+
+Profesor Simfoni Disonan menerbitkan ulasan sepanjang 15 halaman tentang konser tersebut di jurnal akademik avant-garde yang hanya dibaca oleh tiga orang (termasuk dirinya sendiri). Ia memuji "penggunaan inovatif penjepit kertas berkarat sebagai *objet trouvé* perkusi" dan menyebutnya sebagai "momen penting dalam sejarah musik pasca-diagnostik". Penjepit kertas itu sendiri tidak pernah ditemukan kembali dari dalam tabung oksigen kosong, menjadi artefak legendaris di antara staf rumah sakit yang tahu ceritanya.
+
+Dan Bintoro Sumpel? Setelah melalui krisis eksistensial birokratis singkat, ia melakukan apa yang paling ia kuasai: ia membuat formulir baru. Namanya "Formulir Pengajuan Pertunjukan Musik Berbasis Peralatan Medis Non-Invansif (Revisi 1.0)". Formulir itu sangat rinci, mencakup bagian-bagian seperti "Daftar Alat Medis yang Digunakan Beserta Potensi Desibel Maksimal" dan "Analisis Risiko Emosional Tak Terduga pada Audiens". Dengan adanya formulir itu, Bintoro merasa ketertiban telah pulih, meskipun dalam bentuk yang sedikit lebih aneh dari sebelumnya.
+
+RSUD Kota Entahberantah kembali ke rutinitasnya yang steril dan teratur. Namun, sesekali, jika Anda berjalan di koridor pada malam hari dan mendengarkan dengan saksama, Anda mungkin masih bisa mendengar dentingan samar atau desisan aneh dari ruang penyimpanan basement, atau mungkin dengungan harmonis dari mesin MRI tua. Itu adalah gema dari sonata steril yang sumbang, pengingat bahwa bahkan di tempat yang paling kaku dan prosedural sekalipun, absurditas (dan mungkin sedikit musik aneh) selalu bisa menemukan jalannya.
+
+---
+**Illustration:** "An eccentric young doctor in a slightly messy doctor's coat, looking panicked but determined, conducting a bizarre orchestra on a makeshift stage in a hospital hall. The instruments are repurposed medical equipment: a stethoscope connected to a metal bedpan like a cymbal, an empty oxygen tank used as a drum ('Gendang Paru-Paru'), an old non-functional defibrillator ('Defibrilofon'), and large plastic syringes played like flutes ('Suling Injeksi'). In the audience, patients (some with IV drips), nurses, and a stuffy-looking administrator (Bintoro Sumpel) holding a stack of forms watch with mixed expressions of confusion, amusement, and shock. In the foreground, a single rusty paperclip lies conspicuously on the stage floor near the oxygen tank drum. Beneath the stage floor, subtly hinted, an old MRI machine glows faintly. The overall style is humorous, slightly chaotic, and absurdly detailed."

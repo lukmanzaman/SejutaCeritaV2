@@ -1,0 +1,63 @@
+# Tragedi Tekstil di Rak Barang Diskon
+
+Kliwonius Pangsit menatap daftar belanjaannya dengan intensitas seorang ahli bedah syaraf yang sedang mempertimbangkan jalur mana yang paling tidak mungkin mengenai pusat pengendali rasa humor pasien. Daftar itu ditulis di belakang struk pembelian pupuk kompos bulan lalu, sebuah keputusan ekonomis yang kini terasa seperti pertanda buruk. Di bawah coretan "Telur (JANGAN PECAH LAGI!)" dan "Keju (Bukan yang Berbau Seperti Kaus Kaki Atletik)", tertera item terakhir: "Serbet Meja - cari yang tidak mengingatkan pada taplak rumah sakit jiwa".
+
+Gerbang Swarga Mart menyambutnya dengan aroma ambigu antara pemutih lantai dan roti yang sedikit terlalu lama dipanggang. Supermarket ini, seperti banyak hal dalam hidup Kliwonius, adalah entitas yang berfungsi nyaris sempurna tapi selalu terasa sedikit... miring. Lampu neonnya berkedip dengan ritme yang sepertinya mencoba mengirim pesan Morse tentang diskon deterjen, rak-raknya disusun dengan logika yang hanya bisa dipahami oleh perencana tata ruang yang mungkin juga mendesain labirin Minotaur sebagai proyek sampingan.
+
+Ritual belanja bulanan Kliwonius biasanya melibatkan tiga fase utama: Optimisme Naif (saat memasuki toko), Keputusasaan Troli (saat menyadari lorong saus tomat dan lorong kertas toilet dipisahkan oleh lima belas lorong lain berisi barang-barang yang tidak pernah ingin dibelinya), dan Penebusan Kasir (saat akhirnya bisa membayar dan melarikan diri, seringkali dengan satu atau dua barang yang tidak ada dalam daftar tapi entah bagaimana melompat ke trolinya).
+
+Hari ini, fase Keputusasaan Troli diperparah oleh penemuan di ujung lorong tiga belas (angka sial yang sengaja dipilih manajemen untuk menempatkan barang-barang diskon yang meragukan). Di sana, di sebuah keranjang kawat bertuliskan "BARANG CUCI GUDANG: Nasib di Tangan Anda!", tergeletak tumpukan paket serbet meja. Bukan serbet biasa. Ini adalah serbet dengan motif yang membuat Kliwonius mengerutkan dahi begitu keras hingga hampir menyatu dengan garis rambutnya. Polanya menyerupai campuran antara diagram sirkuit yang digambar oleh anak TK dan peta bintang galaksi yang belum ditemukan, semuanya dalam palet warna oranye terbakar, ungu terong, dan hijau lumut. Harganya? Sangat murah. Mencurigakan murah.
+
+"Serbet Meja 'Kosmik Kuddle'," Kliwonius membaca mereknya dengan suara pelan. Nama yang terdengar seperti produk gagal dari perusahaan mainan era 80-an. Tapi, label harga itu... oh, label harga itu menyanyikan lagu sirene yang merdu ke dompetnya yang sedang berdiet ketat. Melanggar prinsipnya sendiri tentang estetika serbet, Kliwonius meraih satu paket. Detail kecil ini, keputusan impulsif yang didorong oleh rabat harga, adalah kerikil pertama yang memulai longsoran absurditas.
+
+## Perspektif Sang Manajer yang Berkeringat
+
+Broto Wiguno, Manajer Gerbang Swarga Mart, adalah pria yang percaya pada dua hal: efisiensi absolut dan kebersihan lantai yang bisa dipakai untuk makan sushi (meskipun dia secara pribadi tidak akan pernah melakukannya). Hari itu dimulai seperti biasa: menegur petugas kebersihan karena ada jejak sepatu ukuran 38 di dekat rak kacang-kacangan, memastikan piramida kaleng buah disusun dengan sudut kemiringan 45 derajat yang presisi, dan menjawab pertanyaan pelanggan tentang apakah alpukat organik benar-benar bisa menyembuhkan kebotakan (jawabannya, setelah konsultasi singkat dengan brosur internal yang membingungkan, adalah "mungkin, jika Anda percaya cukup kuat dan memakannya sambil berdiri dengan satu kaki menghadap utara").
+
+Namun, menjelang sore, ketenangan relatif itu mulai retak. Telepon di kantornya berdering lebih sering dari biasanya. Keluhan pertama datang dari seorang wanita bernama Ibu Puspita Ratri, yang melaporkan bahwa serbet meja 'Kosmik Kuddle' yang baru dibelinya "bertingkah aneh".
+
+"Aneh bagaimana, Bu?" tanya Broto, sambil mencoba menandatangani formulir pengembalian dana untuk sebungkus biskuit yang diklaim "terlalu renyah".
+"Ya... aneh," suara Ibu Puspita terdengar tegang. "Tadi saya pakai untuk mengelap tumpahan kopi. Bukannya menyerap, serbetnya malah... berdengung. Lalu warnanya berubah jadi biru neon."
+Broto menghela napas. Pelanggan. "Mungkin ada reaksi kimia dengan kopi jenis tertentu, Bu?"
+"Kopi saya normal! Yang tidak normal itu serbet yang sekarang melayang sekitar dua senti di atas meja makan saya!"
+
+Broto menutup telepon dengan sopan, mencatat keluhan itu di bawah kategori "Halusinasi Pelanggan Akibat Diskon Berlebih". Namun, telepon kedua datang tak lama kemudian. Kali ini dari seorang pria yang suaranya bergetar, melaporkan bahwa serbet 'Kosmik Kuddle'-nya mencoba melipat dirinya sendiri menjadi bentuk origami angsa yang rumit, dan melakukannya dengan agresif saat dia mencoba menghentikannya. Telepon ketiga, keempat, dan kelima menyusul, masing-masing dengan variasi cerita yang semakin aneh: serbet yang hanya mau dibersihkan dengan jus bit, serbet yang menyusun remah roti menjadi potret wajah selebriti lokal, serbet yang mengeluarkan bau ozon samar saat didekati.
+
+Broto mulai berkeringat. Ini bukan sekadar keluhan biasa. Ini adalah pola. Dia memeriksa catatan inventaris. Serbet 'Kosmik Kuddle' itu datang dari pemasok baru yang namanya, "Tekstil Transendental Tjahaja Abadi", terdengar lebih seperti nama sekte daripada perusahaan manufaktur. Mereka menawarkan harga yang sangat murah untuk mengambil alih stok lama mereka. Mungkin 'stok lama' adalah cara halus untuk mengatakan 'eksperimen tekstil yang sedikit di luar kendali'. Dia harus menarik produk itu dari rak. Segera. Tapi di mana dia meletakkan formulir penarikan produk darurat formulir F-7B/Ungu? Ah, pasti terselip di antara manual instruksi mesin pembuat label harga dan katalog promo popok bayi edisi terbatas. Birokrasi supermarket, pikir Broto getir, adalah bentuk kekacauan tersendiri.
+
+## Kekacauan Katun di Kediaman Pangsit
+
+Sementara Broto berjibaku dengan formulir, Kliwonius Pangsit sedang mengalami krisis domestik skala kecil di dapurnya. Setelah berhasil membongkar belanjaan (hanya memecahkan satu telur, sebuah rekor pribadi), dia memutuskan untuk menguji serbet barunya. Dia menumpahkan sedikit air di meja – sengaja, demi sains – dan dengan hati-hati menyekanya dengan salah satu serbet 'Kosmik Kuddle'.
+
+Awalnya, tidak ada yang aneh. Serbet itu menyerap air seperti... yah, seperti serbet. Kliwonius merasa lega. Mungkin kekhawatirannya berlebihan. Dia meletakkan serbet lembab itu di sudut meja. Lalu, dia pergi ke ruang tamu untuk memeriksa apakah kucingnya, Si Meong (nama yang dipilih karena Kliwonius kehabisan ide kreatif setelah menamai tiga ikan masnya), sudah berhasil menjatuhkan pot kaktus kesayangannya lagi.
+
+Ketika dia kembali ke dapur sepuluh menit kemudian, sesuatu telah berubah. Serbet itu tidak lagi teronggok lembab di sudut. Ia berdiri tegak. Kaku. Seolah-olah disetrika oleh hantu yang sangat peduli pada kerapian. Dan bukan hanya itu. Serbet itu perlahan-lahan... bergeser. Sangat pelan, nyaris tak terlihat, tapi jelas bergerak melintasi permukaan meja menuju tempat gula.
+
+Kliwonius membeku. Otaknya mencoba memproses data ini melalui filter logika standar, dan gagal total. Dia mendekat perlahan, mengamati. Serbet itu berhenti di depan tempat gula, lalu dengan gerakan yang halus dan nyaris anggun, ia mulai membungkus dirinya di sekitar wadah porselen itu.
+
+"Tidak, tidak, tidak," gumam Kliwonius. "Ini pasti efek kurang tidur. Atau keju bau kaus kaki atletik itu ternyata punya efek samping psikoaktif."
+
+Dia mencoba menarik serbet itu. Serbet itu melawan. Tidak dengan kekuatan kasar, tapi dengan kekakuan yang keras kepala, seperti kain yang tiba-tiba memutuskan memiliki tulang punggung. Pertarungan singkat dan absurd pun terjadi: seorang pria paruh baya berdebat sengit dengan selembar kain katun bermotif aneh tentang kepemilikan tempat gula.
+
+Saat itulah Kliwonius memperhatikan sesuatu yang terlewatkan di supermarket: di sudut serbet, tersembunyi di antara pola sirkuit kosmik itu, ada serangkaian titik dan garis kecil yang tampak seperti... kode Morse? Atau mungkin instruksi perakitan dalam bahasa Swahili Kuno? Dia ingat pernah melihat pola serupa di diagram instruksi merakit rak buku Swedia yang hampir membuatnya gila minggu lalu.
+
+Sebuah ide gila melintas di benaknya. Mungkin ini bukan sekadar motif. Mungkin ini... manual? Dia mengambil paket serbet itu lagi, mencari label atau petunjuk tersembunyi. Tidak ada. Hanya peringatan standar: "Cuci dengan warna sejenis. Jangan gunakan pemutih. Mungkin akan mencoba mengatur ulang takdir Anda jika basah." Tunggu, apa? Dia pasti salah baca bagian terakhir itu. Dia membacanya lagi. Ya, memang tertulis begitu, dalam cetakan super kecil di bawah logo perusahaan.
+
+## Penjinakan Tekstil dan Epifani Supermarket
+
+Di Gerbang Swarga Mart, Broto akhirnya menemukan formulir F-7B/Ungu, terjepit di bawah tumpukan kupon diskon kedaluwarsa untuk sereal rasa durian. Dia berlari ke lorong tiga belas, hanya untuk menemukan keranjang 'Kosmik Kuddle' sudah kosong melompong. Terjual habis. Bencana. Dia bisa membayangkan gelombang keluhan yang akan datang, potensi tuntutan hukum dari orang-orang yang tempat gulanya kini disandera oleh linen pemberontak.
+
+Sementara itu, di rumahnya, Kliwonius sedang melakukan eksperimen putus asa. Dia mencoba berbagai hal pada serbet yang membungkus tempat gulanya: menyiramnya dengan cuka (serbet itu hanya berubah warna menjadi magenta), membacakan puisi buruk karyanya sendiri (tidak ada reaksi), bahkan mencoba berkomunikasi dengannya menggunakan peluit anjing (Si Meong tampak tertarik, serbetnya tidak).
+
+Lalu, dia teringat pada pola titik dan garis itu. Dia bukan ahli kode, tapi pola itu tampak familiar. Mirip dengan... ketukan drum lagu dangdut favoritnya yang sering diputar di radio saat macet. Dalam keputusasaan murni, Kliwonius mulai mengetuk-ngetukkan jarinya di meja mengikuti irama lagu itu. Satu ketukan panjang, dua pendek, jeda, tiga pendek...
+
+Ajaibnya, serbet itu bereaksi. Kekakuannya melunak. Ia perlahan melepaskan cengkeramannya pada tempat gula dan kembali menjadi selembar kain lembab yang tampak normal (meskipun masih dengan motif yang sangat aneh). Kliwonius menatapnya, ternganga. Apakah serbet ini... penggemar dangdut? Atau apakah pola itu secara kebetulan sesuai dengan semacam kode deaktivasi sonik? Dia mungkin tidak akan pernah tahu.
+
+Dia mencoba mengetuk irama yang sama pada serbet kering lainnya dari paket itu. Tidak ada reaksi. Mungkin hanya bekerja saat basah? Atau mungkin hanya serbet pertama yang punya "kepribadian"? Misteri itu terlalu rumit untuk dipecahkan sebelum makan malam. Yang penting, tempat gulanya aman.
+
+Keesokan harinya, Kliwonius kembali ke Gerbang Swarga Mart, bukan untuk mengembalikan serbet (dia terlalu takut untuk memancing amarah mereka lagi), tapi untuk membeli lebih banyak telur (insiden serbet membuatnya lupa diri dan menjatuhkan karton telur yang baru dibelinya). Dia melihat pengumuman kecil yang ditempel di pintu masuk, ditulis tangan dengan spidol merah oleh Broto: "PEMBERITAHUAN: Pelanggan yang terhormat, jika Anda baru-baru ini membeli Serbet Meja 'Kosmik Kuddle' dan mengalami fenomena tekstil yang tidak dapat dijelaskan, harap tetap tenang. Kami menyarankan untuk tidak membasahinya atau memutarkan musik dengan ritme kompleks di dekatnya. Manajemen sedang menyelidiki. Terima kasih atas pengertian Anda (dan maaf atas potensi pengaturan ulang furnitur)."
+
+Kliwonius tersenyum tipis. Dia sekarang tahu rahasianya. Dia mungkin satu-satunya orang di kota yang bisa mengendalikan serbet semi-sadar dengan kekuatan irama dangdut. Belanja bulanan berikutnya mungkin akan lebih menarik. Dia memutuskan untuk menyimpan serbet 'Kosmik Kuddle' itu. Mungkin bisa berguna. Setidaknya, itu akan menjadi cerita yang bagus untuk diceritakan pada Si Meong, yang tampaknya satu-satunya makhluk di rumah yang menghargai absurditas situasi tanpa banyak bertanya. Dan Kliwonius bersumpah, mulai sekarang, dia akan selalu membaca cetakan kecil pada label produk. Selalu.
+
+---
+**Illustration:** "A middle-aged man, Kliwonius Pangsit, looking panicked in his slightly chaotic kitchen. A single, brightly colored napkin with bizarre circuit-like patterns is standing rigidly upright on the kitchen table, slowly sliding towards a sugar bowl. Another similar napkin is wrapped tightly around the sugar bowl. A fluffy cat sits on a nearby chair, watching the scene with detached curiosity. The overall style should be humorous, slightly absurd, and cartoonish realism."

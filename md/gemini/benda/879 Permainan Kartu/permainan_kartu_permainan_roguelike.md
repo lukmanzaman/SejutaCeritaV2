@@ -1,0 +1,88 @@
+# Balada Meja Tujuh dan Kaus Kaki Ungu yang Hilang
+
+Di sudut alam semesta yang sering terlewatkan oleh para pembuat peta yang lebih waras, terletaklah Glorthax Minor, sebuah planetoid yang terkenal karena dua hal: keju buatannya yang secara konsisten memenangkan penghargaan "Paling Mungkin Disalahartikan Sebagai Bahan Bangunan", dan Kejuaraan Kwartet Kematian Kosmik Tahunan. Ini adalah acara yang ditunggu-tunggu dengan campuran antara antusiasme fanatik dan ketakutan samar akan kemungkinan harus menghabiskan sisa tahun sebagai penguji tekstur lumut profesional.
+
+## Selamat Datang di Arena Keju
+
+Arena Agung Glorthax, tempat Kejuaraan dilangsungkan, adalah sebuah keajaiban arsitektur yang dibangun menyerupai parutan keju raksasa, sebuah keputusan desain yang konon datang langsung dari Walikota Glorthax pertama, seorang visioner yang juga percaya bahwa gravitasi hanyalah opini. Dindingnya dilapisi dengan apa yang tampak seperti logam mulia, tetapi sebenarnya adalah paduan rumit dari keju tua dan penyesalan yang dipadatkan. Tribun penonton dipenuhi oleh kerumunan yang beragam: mulai dari bangsawan lokal yang sirip punggungnya berkilauan karena perhiasan, hingga delegasi robot pemanggang roti dari Pabrik Roti Otomatis Sektor 7G yang terkenal suka bertaruh mur dan baut pada hasil pertandingan.
+
+Di tengah hiruk pikuk inilah kita menemukan Zorp Glorbax. Zorp bukanlah pahlawan dalam arti tradisional. Dia tidak gagah berani, tidak tampan secara konvensional (memiliki tiga mata yang cenderung melihat ke arah berbeda secara bersamaan seringkali dianggap tidak konvensional di sebagian besar galaksi), dan strategi permainannya seringkali melibatkan lebih banyak keberuntungan daripada keahlian. Namun, Zorp memiliki satu hal: obsesi yang hampir patologis terhadap Kwartet Kematian Kosmik. Dia telah menghabiskan sebagian besar hidupnya mempelajari seluk-beluk permainan kartu yang membingungkan ini, sebuah permainan yang menggabungkan strategi mendalam ala catur tiga dimensi dengan aturan acak yang tampaknya dibuat oleh komite birokrat yang sangat bosan dan sedikit mabuk jus fermentasi umbi Flargon.
+
+Kwartet Kematian Kosmik, pada intinya, adalah permainan membangun set empat kartu yang serasi. Terdengar sederhana, bukan? Salah besar. Kesederhanaan itu hanyalah fasad licik yang menyembunyikan lapisan kompleksitas yang bisa membuat superkomputer menangis. Ada ratusan jenis kartu, masing-masing dengan efeknya sendiri yang berkisar dari "Tukar Tangan dengan Lawan" yang biasa hingga "Memaksa Lawan untuk Berbicara Hanya dalam Bentuk Haiku Selama Tiga Giliran Berikutnya" atau "Secara Sementara Mengubah Warna Kaus Kaki Lawan Menjadi Ungu yang Menyilaukan". Dan kemudian ada Aturan Acak Rumah Jagal, yang dapat diaktifkan kapan saja oleh Generator Probabilitas Acak arena – sebuah mesin reyot di sudut arena yang mendengung tidak menyenangkan dan sesekali mengeluarkan percikan api berwarna lavender. Aturan ini bisa berupa apa saja, mulai dari "Semua Kartu Hewan Peliharaan Sekarang Dianggap Sebagai Perabotan Dapur" hingga "Pemain dengan Jumlah Jari Kaki Ganjil Harus Melewatkan Giliran Berikutnya untuk Merenungkan Sifat Sementara Keberadaan Topi".
+
+Yang terpenting, Kwartet Kematian Kosmik adalah permainan dengan taruhan tinggi. Kalah dalam pertandingan penting tidak hanya berarti kehilangan harga diri; itu berarti "reset". Istilah "reset" di Glorthax Minor bisa berarti banyak hal yang tidak menyenangkan. Bisa jadi penurunan pangkat sosial yang drastis, seperti yang disebutkan sebelumnya, menjadi Penguji Kelayakan Bantal di Pabrik Bantal Empuk Maksimal Glorbax (pekerjaan yang secara mengejutkan lebih berbahaya daripada kedengarannya). Atau bisa jadi transformasi fisik sementara yang memalukan, seperti menumbuhkan sepasang antena siput sensitif yang hanya bisa mendeteksi aroma keju basi selama seminggu penuh. Zorp sendiri pernah mengalami nasib terakhir setelah kekalahan telak tahun lalu, sebuah pengalaman yang membuatnya sangat berhati-hati saat melewati bagian keju di supermarket.
+
+## Sang Juara Bertahan dan Kartu Keluhannya
+
+Tahun ini, bagaimanapun, Zorp merasa berbeda. Mungkin karena sarapan paginya berupa sereal yang secara tidak sengaja tercampur dengan bubuk keberuntungan instan (atau mungkin hanya serbuk gergaji, labelnya agak kabur). Dia melangkah ke arena, melewati kerumunan robot pemanggang roti yang berdenting-denting menawarkan taruhan ("Lima banding satu Zorp tersandung tali sepatunya sendiri sebelum mencapai meja!"), menuju Meja Tujuh, meja legendaris tempat final selalu diadakan.
+
+Di seberang meja duduklah Glaria Von Schplatt. Jika Zorp adalah perwujudan kekacauan yang beruntung, Glaria adalah antitesisnya. Dingin, tenang, dan sangat efisien, dia adalah juara bertahan lima kali. Tatapannya setajam pecahan kaca interdimensional, dan strategi permainannya begitu presisi sehingga dikabarkan para ahli teori permainan dari Universitas Xylos menggunakannya sebagai studi kasus dalam modul "Cara Menghancurkan Semangat Lawan Secara Elegan". Glaria terkenal karena kartu andalannya, "Fragmen Singularitas Saku", sebuah kartu legendaris yang efeknya, sejauh yang diketahui Zorp, adalah "Melakukan Sesuatu yang Sangat Tidak Menyenangkan dan Tidak Dapat Diprediksi pada Lawan".
+
+Pertandingan dimulai. Komentator arena, duo Blim dan Blam yang antusiasmenya jauh melebihi pemahaman mereka tentang permainan, mulai mengoceh.
+"Dan mereka mulai, hadirin sekalian!" seru Blim, mikrofonnya mengeluarkan suara statis yang aneh. "Zorp memulai dengan memainkan... oh, apa itu? 'Kartu Pengaduk Teh Otomatis'?"
+"Sebuah pilihan yang berani, Blim!" balas Blam. "Mungkin dia berencana membuat lawannya terlalu nyaman dengan minuman hangat sebelum menghantamnya dengan strategi mengejutkan!"
+Di meja, Glaria hanya mengangkat satu alisnya yang berwarna perak tipis saat pengaduk teh mini muncul entah dari mana dan mulai mengaduk udara kosong di depannya dengan semangat mekanis.
+
+Zorp, sementara itu, berkeringat dingin (atau cairan serupa yang dikeluarkan oleh spesiesnya saat stres). Tangannya gemetar saat menarik kartu berikutnya. Dia meliriknya sekilas. *Oh, bagus,* pikirnya getir. *Ini lagi.* Itu adalah kartu yang selalu dia dapatkan, kartu yang dianggap sebagai kartu paling tidak berguna di seluruh Kwartet Kematian Kosmik: "Kartu Keluhan Birokrasi Minor". Efeknya, menurut teks kartu yang ditulis dengan font kecil dan sulit dibaca, adalah "Secara Otomatis Menghasilkan dan Mengajukan Formulir Keluhan Tiga Salinan Mengenai Ketidaknyamanan Minor yang Dirasakan Pemain dalam 5 Menit Terakhir ke Departemen Keluhan Antardimensi yang Mungkin Tidak Ada". Kartu ini praktis tidak berguna. Zorp biasanya menggunakannya sebagai tatakan gelas darurat.
+
+Namun, sesuatu tentang tatapan Glaria yang penuh percaya diri membuatnya ragu untuk membuangnya kali ini. Dia menyelipkannya di bagian belakang tangannya, hampir tersembunyi. Mungkin, pikirnya dengan optimisme yang tidak berdasar, formulir keluhan itu bisa digunakan untuk mengeluhkan betapa bagusnya Glaria bermain.
+
+## Babak Penuh Kejutan dan Alergi Tersembunyi
+
+Pertandingan berjalan alot. Glaria dengan metodis membangun set kartunya, sesekali melepaskan efek kartu yang membuat Zorp harus menyeimbangkan sendok di hidungnya selama satu giliran atau mengganti semua kata benda dalam kalimatnya dengan nama buah-buahan tropis. Zorp, di sisi lain, bertahan hidup dengan campuran kartu pertahanan yang aneh ("Perisai Ketidakpedulian Sementara", "Dinding Keheningan yang Canggung") dan keberuntungan murni saat Generator Probabilitas Acak memutuskan bahwa "Semua Pemain yang Mengenakan Kaus Kaki dengan Warna Tidak Serasi Mendapatkan Kartu Tambahan". Zorp, yang selalu kesulitan mencocokkan tiga pasang kaus kakinya di pagi hari, tiba-tiba mendapatkan keuntungan.
+
+Di tengah pertandingan, salah satu robot pemanggang roti di barisan depan, yang tampaknya bernama ToastyBot 7000, berteriak terlalu keras, "Ayo Glaria! Gunakan Fragmen Singularitas itu! Buat Zorp melipat cuciannya sendiri dengan pikirannya!"
+Glaria melirik ke arah ToastyBot 7000 dengan ekspresi yang bisa membekukan nitrogen cair. "Kesabaran, unit pemanggang. Seni kehancuran membutuhkan waktu."
+
+Saat itulah Zorp memperhatikan sesuatu. Setiap kali salah satu robot pemanggang roti bersorak terlalu dekat, atau ketika komentator Blam secara tidak sengaja menjatuhkan syalnya yang terbuat dari bulu kucing angora sintetis imitasi murahan ke dekat meja, Glaria tampak sedikit mengernyit. Hidungnya berkedut hampir tak terlihat. Sebuah ide gila, sebuah kemungkinan yang sangat tidak mungkin, mulai terbentuk di benak Zorp yang biasanya dipenuhi pikiran tentang resep sup jamur yang enak. Mungkinkah sang juara bertahan yang dingin dan tak tergoyahkan... memiliki alergi? Terhadap sesuatu yang konyol seperti bulu kucing angora sintetis imitasi murahan?
+
+Ini adalah detail kecil, sesuatu yang mungkin tidak akan diperhatikan oleh siapa pun. Tapi Zorp, yang kehidupannya seringkali bergantung pada memperhatikan hal-hal kecil yang aneh (seperti tanggal kedaluwarsa pada susu biru atau kecenderungan lift di gedungnya untuk hanya mau naik jika dinyanyikan lagu pelaut), menyimpannya dalam benaknya. Detail ini terasa seperti... sesuatu. Sesuatu yang mungkin penting nanti, atau mungkin juga tidak sama sekali. Seperti kunci pas yang hilang di dasar lautan, mungkin tidak berguna, tapi tetap saja ada di sana.
+
+Sementara itu, Generator Probabilitas Acak mulai mengeluarkan asap ungu yang berbau seperti kembang kol terbakar. Lampu peringatan kecil mulai berkedip di panel kontrolnya.
+"Hadirin sekalian," umumkan Blim dengan nada sedikit panik, "tampaknya Generator Probabilitas Acak kita sedikit... terlalu bersemangat! Menurut teknisi kepala kami, kita punya waktu sekitar... dua puluh menit sebelum ia mencapai 'Kondisi Ketidakstabilan Kritis Tingkat Keju Cheddar Meleleh'!"
+"Dan apa artinya itu, Blim?" tanya Blam, sambil merapikan syal bulu kucing angora sintetisnya.
+"Itu berarti," kata Blim, suaranya bergetar, "jika pertandingan tidak selesai dalam dua puluh menit, seluruh arena, termasuk kita semua, berisiko tinggi diubah menjadi replika miniatur patung keju Pendiri Agung Glorbax Pertama!"
+Kerumunan tersentak kolektif. Menjadi patung keju permanen umumnya dianggap sebagai hasil yang kurang diinginkan dalam sebagian besar skenario kehidupan. Hitungan mundur telah dimulai.
+
+## Klimaks Keju dan Birokrasi
+
+Ketegangan di arena menjadi begitu kental sehingga Anda bisa mengoleskannya di atas roti panggang (sesuatu yang beberapa robot pemanggang roti mulai coba lakukan). Zorp dan Glaria kini saling berhadapan, masing-masing hanya membutuhkan satu kartu lagi untuk melengkapi Kwartet Kematian mereka. Generator Probabilitas Acak bergetar semakin hebat, sesekali melontarkan percikan api ke arah Blorf, petugas kebersihan arena yang malang, yang sedang berusaha mengepel tumpahan minuman soda berwarna hijau neon di dekat Meja Tujuh dengan ekspresi pasrah.
+
+Glaria tersenyum tipis, senyum yang tidak mencapai matanya yang dingin. "Waktunya mengakhiri ini, Glorbax." Dia mengangkat kartu andalannya. "Aku mainkan... Fragmen Singularitas Saku!"
+
+Kartu itu bersinar dengan cahaya gelap yang tidak menyenangkan. Udara di sekitar meja berderak dengan energi aneh. Zorp bisa merasakan kaus kakinya mulai mencoba merangkak naik ke pergelangan kakinya dengan sendirinya. Ini dia. Akhir dari segalanya. Dia akan diubah menjadi origami angsa, atau mungkin dipaksa untuk mendengarkan puisi Vogon terburuk di alam semesta secara berulang-ulang. Dia menutup matanya, bersiap untuk yang terburuk.
+
+Tapi kemudian, sebuah pikiran melintas. Alergi. Bulu kucing angora sintetis. Dan kartu tidak berguna di tangannya. Sebuah rencana yang sangat, sangat bodoh, jenis rencana yang hanya bisa terpikirkan oleh seseorang yang sarapannya mungkin terkontaminasi serbuk gergaji, terbentuk di benaknya.
+
+Tepat saat energi dari kartu Glaria mulai menguar, Zorp membanting kartunya ke meja. "Tidak secepat itu, Von Schplatt! Aku mainkan... Kartu Keluhan Birokrasi Minor!"
+
+Keheningan total menyelimuti arena. Bahkan robot pemanggang roti berhenti berdenting. Komentator terdiam. Glaria menatap Zorp seolah dia baru saja menyatakan bahwa langit berwarna hijau polkadot oranye.
+"Kartu... Keluhan?" ulang Glaria, tidak percaya. "Apa yang kau harapkan dari itu? Mengirim keluhan tentang betapa tidak nyamannya akan dihancurkan oleh singularitas saku?"
+
+"Bukan sembarang keluhan!" seru Zorp, suaranya bergetar karena adrenalin (dan mungkin sedikit ketakutan). "Aku mengajukan keluhan resmi tiga salinan... tentang keberadaan bulu kucing angora sintetis imitasi murahan di dekat area permainan yang memicu reaksi alergi pada pemain tertentu!" Dia melirik penuh arti ke arah syal Blam yang tergeletak di lantai dekat kaki Glaria.
+
+Untuk sepersekian detik, tidak terjadi apa-apa. Kemudian, sesuatu yang luar biasa terjadi. Kartu Keluhan Birokrasi Minor mulai bersinar lembut. Sebuah formulir tiga dimensi yang sangat rumit muncul di atasnya, lengkap dengan kolom-kolom kecil yang mustahil diisi dan stempel birokrasi holografik. Formulir itu melayang sejenak, lalu melesat lurus ke arah Kartu Fragmen Singularitas Saku Glaria.
+
+Terjadi ledakan kecil cahaya birokratis. Ketika cahaya mereda, formulir keluhan itu menempel dengan rapi di permukaan kartu Glaria, dengan stempel merah besar bertuliskan: "DITOLAK - TIDAK SESUAI PASAL 7, SUB-BAGIAN KAPPA-OMEGA-9 TENTANG PARTIKEL UDARA YANG MENGGANGGU DI ZONA PERMAINAN STERIL". Namun, entah bagaimana, proses birokrasi yang absurd ini telah mengganggu matriks energi halus dari kartu legendaris Glaria. Fragmen Singularitas Saku berkedip-kedip menyedihkan, lalu padam sama sekali, efeknya dibatalkan oleh kekuatan birokrasi kosmik yang tak terduga.
+
+Glaria Von Schplatt ternganga. Rahangnya jatuh. Ekspresinya adalah campuran antara syok, tidak percaya, dan kemungkinan sedikit bersin yang tertahan.
+
+Sebelum Glaria bisa pulih, Zorp memainkan kartu terakhirnya – "Kaus Kaki Ungu Keberuntungan yang Hilang" (dia menemukannya terselip di tumpukan cucian pagi itu) – melengkapi Kwartet Kematiannya.
+
+Lonceng kemenangan berbunyi. Robot pemanggang roti bersorak liar, mengeluarkan roti panggang ke udara seperti konfeti. Komentator Blim dan Blam saling berpelukan lega. Generator Probabilitas Acak, seolah merasakan bahwa krisis telah berlalu (atau mungkin hanya kehabisan tenaga), perlahan-lahan berhenti bergetar dan kembali mendengung normal.
+
+## Akibat yang Aneh dan Pekerjaan Baru
+
+Zorp Glorbax, sang underdog abadi, telah memenangkan Kejuaraan Kwartet Kematian Kosmik Tahunan. Dia telah mengalahkan Glaria Von Schplatt yang tak terkalahkan dengan menggunakan kartu paling tidak berguna di alam semesta dan pengetahuan tentang alergi bulu kucing angora sintetis.
+
+Hadiahnya? Piala Keju Raksasa (yang segera mulai menarik perhatian lalat buah lokal) dan jabatan seumur hidup yang didambakan sebagai... Kepala Penguji Kelayakan Bantal di Pabrik Bantal Empuk Maksimal Glorbax. Ternyata, kemenangan dalam turnamen secara otomatis memberimu posisi manajerial di industri yang paling terkait dengan kekalahanmu sebelumnya. Logika Glorthax memang misterius.
+
+Glaria Von Schplatt menerima kekalahannya dengan keanggunan yang mengejutkan, meskipun dia terlihat sedikit pucat dan hidungnya terus berkedut. Sebagai hukuman "reset" ringannya karena kalah di final, dia diharuskan memakai sepasang antena siput bercahaya selama seminggu. Dia memakainya dengan gaya yang sama dinginnya seperti biasanya, yang entah bagaimana membuatnya terlihat lebih mengintimidasi.
+
+Dan Blorf, si petugas kebersihan? Dalam kekacauan momen kemenangan Zorp, dia secara tidak sengaja terpeleset tumpahan soda hijau neonnya sendiri dan menabrak panel kontrol Generator Probabilitas Acak. Tidak ada yang meledak, tetapi sebuah tombol bertanda "Jangan Pernah Ditekan Kecuali Hari Selasa Ketiga Bulan Ganjil Jika Bulan Purnama Terlihat Melalui Teleskop yang Terbuat dari Makaroni" secara tidak sengaja tertekan. Akibatnya, semua robot pemanggang roti di arena tiba-tiba mengembangkan kemampuan untuk menyanyikan opera Italia, meskipun repertoar mereka terbatas pada aria tentang berbagai jenis roti gandum.
+
+Zorp meninggalkan arena dengan Piala Keju di satu tangan dan kontrak kerja barunya di tangan lain, sementara simfoni robot pemanggang roti menyanyikan "La Donna è Mobile" dengan nada metalik yang aneh. Dia mungkin sekarang adalah seorang Penguji Kelayakan Bantal, tapi setidaknya dia bukan patung keju. Dan di Glorthax Minor, itu sudah dianggap sebagai kemenangan besar. Dia bahkan berhasil menemukan kaus kaki ungunya yang hilang, tersangkut di salah satu antena siput Glaria saat mereka bersalaman. Sungguh hari yang aneh.
+
+---
+
+**Illustration:** "Absurdist sci-fi scene: In a bizarre, brightly lit arena resembling a giant cheese grater, Zorp Glorbax, a lanky alien with three eyes and mismatched socks (one purple), triumphantly slams down a mundane-looking card labeled 'Minor Bureaucratic Complaint Form'. Opposite him, the stoic Glaria Von Schplatt, now sporting glowing snail antennae, recoils in shock as her legendary card fizzles out, covered by a holographic complaint form stamped 'REJECTED'. In the background, rows of anthropomorphic toasters wearing tiny bow ties sing opera loudly, ejecting perfectly browned toast like confetti, while a large, now quiet 'Probability Generator' machine sits benignly. Whimsical, detailed, brightly colored, slightly chaotic."

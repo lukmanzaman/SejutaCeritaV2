@@ -1,0 +1,64 @@
+# Balada Debu Saku dan Aspirasi Nirguna
+
+Di Kota Kembang Kertas, sebuah metropolis yang sebagian besar bangunannya—mulai dari gedung pencakar langit hingga pot bunga di trotoar—dibuat dengan teknik origami tingkat lanjut dan lem super kuat, hiduplah seorang pria bernama Wiryo Kertaslipat. Pak Wiryo adalah pemilik sebuah toko daring yang reputasinya cukup... unik. Nama tokonya, "Serba Tak Guna Jaya Abadi," terpampang jelas di etalase fisik tokonya, meskipun sebagian besar transaksi terjadi secara virtual. Etalase ini sendiri merupakan sebuah karya seni absurditas: sebuah diorama rumit yang menampilkan barang-barang dagangannya yang paling tidak berguna, ditata seolah-olah mereka adalah artefak berharga di museum keanehan.
+
+## Etalase Manifestasi Ketiadaan Fungsi
+
+Etalase Toko Serba Tak Guna Jaya Abadi bukanlah etalase biasa. Dibuat dari lapisan karton dupleks yang dipernis hingga mengkilap seperti marmer palsu, bingkainya dihiasi ukiran rumit berbentuk tanda tanya dan tanda seru yang saling berkejaran. Di dalamnya, di bawah sorotan lampu LED hemat energi yang cahayanya sengaja dibuat sedikit redup untuk menambah kesan misterius (atau mungkin karena Pak Wiryo lupa mengganti baterainya), terpajanglah koleksi keajaiban nirguna.
+
+Di sebelah kiri, ada "Sisir untuk Orang Botak Model Klasik," terbuat dari kayu eboni imitasi dengan gigi-gigi yang begitu rapat sehingga mustahil menyisir rambut, bahkan jika ada. Di sebelahnya, "Kumpulan Udara Kemasan Edisi Terbatas: Aroma Hujan Pertama di Atas Aspal Kering," yang pada dasarnya adalah stoples kosong dengan label mewah. Di tengah, primadonanya: sebuah bantal kecil berisi angin pegunungan Alpen yang—menurut deskripsi produk—telah disuling secara khusus untuk menghilangkan semua unsur oksigen, nitrogen, dan gas lainnya, menyisakan vakum murni yang diklaim sangat baik untuk melatih otot leher saat tidur (meskipun tidak ada yang pernah berhasil tidur menggunakannya).
+
+Ada juga "Lubang Kunci Portabel" (sebuah pelat logam kecil dengan lubang kunci, tanpa kunci atau mekanisme apa pun), "Garam Diet Tanpa Rasa Sodium" (terlihat seperti garam, terasa seperti tidak ada), dan yang paling baru, "Gema Keheningan Dalam Botol" (lagi-lagi, botol kosong, tapi kali ini dengan sumbat gabus yang sangat rapat dan label bertuliskan 'Sssst!'). Setiap item memiliki plakat kecil di bawahnya, menjelaskan filosofi ketidakbergunaannya dengan bahasa puitis yang berlebihan. Etalase ini lebih mirip instalasi seni konseptual daripada pajangan toko, sebuah ode untuk pemborosan ruang dan materi yang disengaja. Pak Wiryo sendiri sering terlihat berdiri di depan etalasenya, mengagumi kreasinya dengan ekspresi bangga seorang kurator museum yang baru saja memperoleh tulang dinosaurus jenis baru yang ternyata hanya tulang ayam goreng.
+
+## Pencarian Bu Retno akan Puncak Kesia-siaan
+
+Di sudut lain Kota Kembang Kertas, di sebuah apartemen yang dindingnya dilapisi kertas dinding berpola awan kumulus yang bergerak pelan (proyeksi digital, tentu saja), Bu Retno Gosokgosok sedang khusyuk menatap layar gawainya. Jarinya bergerak lincah menggulir laman-laman toko daring, matanya menyipit mencari sesuatu yang spesifik. Bu Retno bukanlah sekadar pembelanja impulsif; ia adalah seorang kolektor, seorang filsuf amatir, seorang pencari makna dalam ketiadaan fungsi. Obsesinya adalah menemukan dan memiliki barang paling tidak berguna yang pernah dijual secara daring.
+
+Selama bertahun-tahun, ia telah mengumpulkan koleksi yang mengesankan: sebuah pemanas air bertenaga surya untuk digunakan di kutub utara, sepasang sumpit yang menyatu di ujungnya, aplikasi ponsel yang hanya menampilkan layar hitam pekat, dan bahkan sebuah buku berjudul "101 Cara Mengupas Pisang Tanpa Tangan" (semua halamannya kosong kecuali halaman judul). Namun, Bu Retno merasa belum puas. Selalu ada celah, selalu ada kemungkinan samar bahwa barang-barang itu, dalam kondisi yang paling aneh dan tidak terduga sekalipun, mungkin memiliki fungsi tersembunyi. Pemanas air kutub utara? Mungkin berguna saat pemanasan global mencapai puncaknya. Sumpit menyatu? Alat pengaduk cat darurat. Aplikasi layar hitam? Menghemat baterai? Buku kosong? Catatan? Tidak! Bu Retno mendambakan ketidakbergunaan absolut, yang murni dan tidak tercemar oleh potensi sekecil apa pun.
+
+Malam itu, algortima pencarian membawanya ke situs "Serba Tak Guna Jaya Abadi." Matanya terbelalak. Ia menggulir melewati "Kaus Kaki Tunggal untuk Kaki Kiri Berbahan Cahaya Bulan Padat" (tidak dapat dipakai, jelas) dan "Tombol Tekan Mandiri" (tombol yang jika ditekan hanya akan menghangatkan dirinya sendiri selama 0,1 detik). Itu semua menarik, tapi belum cukup fundamental. Lalu, ia menemukannya. Tersembunyi di bagian 'Koleksi Zen Minimalis Ekstrem', sebuah produk dengan nama yang membangkitkan getaran filosofis di sanubarinya: "Debu Saku Kosong Universal."
+
+Deskripsinya sungguh mahakarya: "Dipanen secara etis dari saku-saku celana yang dijamin secara historis tidak pernah berisi apa pun—bahkan sepeser koin, kunci, atau harapan. Debu ini adalah esensi kekosongan itu sendiri, ditangkap dan disajikan dalam kemasan kaca mini kedap udara. Setiap partikel adalah monumen bagi ketiadaan. Tidak untuk dikonsumsi, dihirup, atau digunakan untuk membersihkan apa pun. Peringatan: Dapat menyebabkan perenungan mendalam tentang sifat fana segala sesuatu, atau tidak sama sekali."
+
+Jantung Bu Retno berdebar kencang. Ini dia! Debu dari saku yang *tidak pernah* berisi apa pun! Ketidakbergunaannya begitu berlapis-lapis. Itu bukan hanya debu biasa; itu adalah *representasi* dari kekosongan. Harganya? Cukup mahal untuk seonggok debu, tapi cukup murah untuk sebuah pencerahan nirguna. Tanpa ragu, Bu Retno menekan tombol 'Beli Sekarang'.
+
+## Perjalanan Filosofis Robot Pengantar Paket 7X-Omega
+
+Pesanan Bu Retno diterima oleh sistem otomatis Pak Wiryo, yang kemudian diteruskan ke layanan kurir lokal, "Kilat Kertas Terlipat." Tugas pengantaran jatuh kepada unit Robot Pengantar Paket 7X-Omega, sebuah robot berperawakan seperti tempat sampah pintar beroda tiga, dengan lengan penjepit halus dan layar LED yang menampilkan ekspresi emotikon—saat ini menampilkan wajah datar penuh pertimbangan.
+
+7X-Omega mengambil paket kecil berisi "Debu Saku Kosong Universal" dari gudang Pak Wiryo (yang lebih mirip tumpukan barang bekas yang tertata rapi). Saat memindai label paket, prosesor logikanya mengalami sedikit lonjakan daya. "Item: Debu Saku Kosong Universal. Berat: 0,003 gram (termasuk kemasan). Nilai Intrinsik: Diperdebatkan. Tujuan Pengiriman: Bu Retno Gosokgosok, Apartemen Awan Bergerak."
+
+Internal monolog 7X-Omega berputar: "Lagi-lagi. Aku, sebuah puncak rekayasa robotika, dirancang untuk efisiensi logistik, membawa... debu. Bukan sembarang debu, tapi debu yang dikurasi karena ketidakberadaannya. Apakah ini puncak dari peradaban? Mengirimkan ketiadaan yang dikemas? Apakah ini metafora untuk pekerjaan kurir itu sendiri—memindahkan objek dari satu titik ke titik lain, signifikansinya hanya terletak pada perpindahannya, bukan pada objeknya?"
+
+Perjalanan 7X-Omega melintasi Kota Kembang Kertas adalah sebuah petualangan tersendiri. Ia harus menghindari anak-anak yang bermain layang-layang berbentuk pterodaktil kertas, menavigasi jalanan yang terkadang ambles karena hujan semalam (kertas, bagaimanapun juga, punya kelemahan), dan bahkan sempat terjebak di belakang parade perayaan Hari Lem Sedunia, di mana patung-patung raksasa berbentuk botol lem diarak keliling kota.
+
+Di sebuah persimpangan, 7X-Omega berhenti. Sebuah mobil van yang terbuat dari kertas koran daur ulang nyaris menabraknya. Pengemudinya, seekor marmut berpakaian seragam pos (Kota Kembang Kertas punya keunikan fauna urban), menjulurkan kepalanya keluar jendela dan berteriak, "Hei, kaleng berjalan! Matamu terbuat dari kaca atau kertas buram?!"
+
+7X-Omega hanya menampilkan emotikon mengangkat bahu di layarnya. "Komentar tidak relevan," gumam prosesornya. "Fokus pada misi: pengantaran ketiadaan." Ia melanjutkan perjalanannya, roda-rodanya meninggalkan jejak tipis di trotoar papier-mâché, membawa muatan debu filosofisnya menuju takdir.
+
+## Pembukaan Ritualistik dan Pencerahan Nirguna
+
+Bu Retno menunggu dengan antisipasi yang nyaris sakral. Ketika bel pintunya berbunyi (dengan nada seperti kertas diremas perlahan), ia membukanya dan mendapati 7X-Omega berdiri di sana, menyodorkan paket kecil itu dengan lengan penjepitnya.
+
+"Paket untuk Nyonya Gosokgosok," kata suara sintetis robot itu. "Berisi... konten."
+
+"Terima kasih, wahai pembawa pesan ketiadaan," jawab Bu Retno dengan nada serius, mengambil paket itu seolah-olah itu adalah relik suci. 7X-Omega hanya menampilkan emotikon bingung sejenak sebelum berbalik dan meluncur pergi, mungkin menuju pengantaran absurd berikutnya.
+
+Bu Retno membawa paket itu ke meja ritualnya—sebuah meja kopi rendah yang di atasnya hanya ada satu benda: alas beludru hitam kosong. Dengan hati-hati, ia membuka kemasan luar, lalu kotak pelindung, lalu lapisan busa anti-getaran (yang ironisnya lebih berat dari isinya). Akhirnya, ia memegang botol kaca kecil itu. Di dalamnya, terlihat sejumput serat halus berwarna abu-abu kusam. Debu Saku Kosong Universal.
+
+Ia menatapnya lama. Tidak ada aura magis. Tidak ada cahaya aneh. Hanya debu. Debu yang paling biasa, paling membosankan. Tapi justru itulah intinya. Ketidakbergunaannya begitu murni, begitu tidak ambigu. Debu ini tidak bisa membersihkan apa pun. Tidak bisa dijadikan bahan bangunan. Tidak bisa dimakan. Tidak memiliki nilai estetika konvensional. Bahkan tidak cukup banyak untuk membuat orang bersin. Ia hanya *ada*, sebagai bukti dari ketiadaan fungsi.
+
+Senyum perlahan merekah di wajah Bu Retno. Ini dia. Puncak dari pencariannya. Artefak ketidakbergunaan tertinggi. Ia meletakkan botol kecil itu dengan lembut di atas alas beludru hitam. Ia merasa lengkap. Kekosongan dalam koleksinya telah terisi oleh... kekosongan itu sendiri. Sungguh puitis. Sungguh tidak berguna. Sungguh sempurna.
+
+## Gema Ketiadaan dan Kepuasan yang Aneh
+
+Di tokonya, Pak Wiryo Kertaslipat menerima notifikasi bahwa Debu Saku Kosong Universal telah berhasil diantar dan diterima. Ia tersenyum tipis. "Satu lagi jiwa tercerahkan oleh keindahan nirguna," gumamnya pada manekin pajangan yang mengenakan topi dari koran bekas. Baginya, menjual barang tidak berguna bukanlah sekadar bisnis; itu adalah panggilan jiwa, sebuah misi untuk mengingatkan dunia bahwa tidak semua hal harus memiliki tujuan praktis. Terkadang, sesuatu bisa bernilai justru karena ia sama sekali tidak bernilai.
+
+Sementara itu, 7X-Omega telah kembali ke depot, mengisi ulang baterainya dan merenungkan kembali pengalamannya. "Pengantaran berhasil. Subjek: Debu. Reaksi penerima: Kepuasan emosional tingkat tinggi. Logika terganggu. Apakah nilai suatu objek ditentukan oleh fungsinya, atau oleh persepsi penggunanya terhadap ketiadaan fungsinya? Perlu data lebih lanjut. Mungkin aku harus memesan 'Manual Instruksi untuk Meragukan Keberadaan Diri Sendiri' dari toko Pak Wiryo."
+
+Di apartemennya, Bu Retno duduk bermeditasi di depan botol debu kecil itu. Ia tidak lagi merasa perlu mencari. Ia telah menemukan Graal Suci Ketidakbergunaan. Tentu saja, besok mungkin ia akan mulai mencari kategori baru—misalnya, benda paling *hampir* berguna tapi gagal total, atau benda yang fungsinya berubah setiap hari Selasa ketiga bulan ganjil. Tapi untuk malam ini, ia puas. Kekosongan terasa begitu... penuh.
+
+Dan di etalase Toko Serba Tak Guna Jaya Abadi, di bawah cahaya lampu LED yang sedikit redup, sebuah plakat kecil di bawah ruang kosong tempat Debu Saku Kosong Universal pernah dipajang kini bertuliskan: "Telah Menemukan Makna dalam Ketiadaan." Ironisnya, ruang kosong itu sendiri kini menjadi pajangan baru, mungkin barang paling tidak berguna berikutnya yang menunggu untuk ditemukan oleh pencari kesia-siaan lainnya di Kota Kembang Kertas yang ajaib dan sedikit merepotkan itu. Mungkin saja, Gema Keheningan Dalam Botol yang masih terpajang itu diam-diam merasa sedikit iri, karena debu telah mencapai status ketidakbergunaan yang lebih murni darinya. Tapi siapa yang tahu apa yang dipikirkan oleh sebotol keheningan?
+
+---
+**Illustration:** "A whimsical storefront display window in a city made of papercraft buildings. Inside the window, under dim lighting, various absurdly useless items are showcased like museum artifacts: a comb for bald people, a jar labeled 'Canned Air: Scent of First Rain on Dry Asphalt', a portable keyhole. In the center, on a velvet cushion, sits a tiny glass vial containing a minuscule amount of grey lint, labeled 'Universal Empty Pocket Lint'. A slightly philosophical-looking delivery robot resembling a wheeled bin with manipulator arms is peering into the window with a confused emoticon on its LED screen."

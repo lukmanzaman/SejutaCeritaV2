@@ -1,0 +1,66 @@
+# Elevasi Tak Terduga Agripinus Tumblefoot
+
+## Protokol Pewarnaan Kaki yang Aneh
+
+Agripinus Tumblefoot menatap sepasang sepatu itu dengan campuran antara ketidakpercayaan dan mual ringan. Benda itu berwarna magenta. Bukan sekadar merah muda atau ungu, tapi *magenta*—warna yang biasanya diasosiasikan dengan flamingo yang terlalu banyak makan udang atau minuman koktail yang kemungkinan besar ilegal di tiga sistem tata surya. Dan haknya. Oh, demi arsip cuaca kemarin yang paling membosankan, haknya! Menjulang seperti menara pengawas miniatur yang dirancang oleh seseorang yang membenci pergelangan kaki.
+
+"Sepuluh sentimeter," kata Blandina Fussbudget, suaranya setajam lipatan celana yang baru disetrika. Dia adalah Koordinator Utama Konferensi Internasional tentang Standardisasi Lubang Kancing (KISSLK), sebuah posisi yang tampaknya memberinya wewenang untuk mendikte alas kaki seluruh umat manusia yang cukup sial untuk berada dalam radius organisasinya. "Protokol Estetika Kode 3B-Paragraf 7, sub-bagian Rona Kaki menyatakan dengan jelas: semua pembicara sesi pleno pagi wajib mengenakan alas kaki dengan elevasi tumit minimal sepuluh sentimeter dan rona dalam spektrum visual antara kode Pantone 219 C hingga 235 C. Sepatu ini, Stiletto Staccato Magenta, memenuhi kedua kriteria dengan margin toleransi 0.01 milimeter dan 2 nanometer."
+
+Agripinus, seorang pegawai tingkat menengah dari Departemen Pengarsipan Data Cuaca Bulan Lalu (Divisi Kabut Tipis dan Gerimis Tak Terduga), merasa karirnya telah mengambil jalan memutar yang sangat aneh. Seumur hidupnya, pencapaian tertingginya dalam hal alas kaki adalah berhasil memakai dua kaus kaki dengan warna yang serasi. Sekarang dia diharapkan untuk memberikan pidato—pidato yang bahkan dia tidak mengerti sepenuhnya, berjudul "Menuju Harmonisasi Diameter Apertur Kancing Global: Sebuah Diskursus Preliminer"—sambil menjaga keseimbangan di atas dua tiang magenta yang tampak aktif memusuhinya.
+
+"Tapi... saya pria," Agripinus mencoba memprotes, sebuah argumen yang terasa lemah bahkan saat keluar dari mulutnya.
+
+Blandina mendengus, suara yang bisa membekukan hidrogen cair. "Protokol tidak membedakan gender, Tuan Tumblefoot. Ia hanya membedakan antara kepatuhan estetika dan kekacauan visual anarkis. Pilihan ada di tangan Anda, tentu saja. Kecuali jika Anda lebih suka digantikan oleh hologram Profesor Quibble yang membacakan puisi tentang tegangan permukaan benang katun?"
+
+Mengingat reputasi Profesor Quibble dan kecenderungannya untuk menyelinap referensi tentang teori konspirasi alien kadal ke dalam metafora puitisnya, Agripinus memutuskan bahwa penyiksaan pergelangan kaki mungkin merupakan pilihan yang lebih baik. Dengan desahan yang bisa menggerakkan kincir angin kecil, dia mulai mencoba memasukkan kakinya ke dalam Stiletto Staccato Magenta. Rasanya seperti mencoba memarkir kapal tanker di garasi sepeda. Salah satu haknya terasa sedikit... goyah. Seperti baut terakhirnya dikencangkan oleh seseorang yang sedang terburu-buru mengejar episode terakhir sinetron favoritnya. Agripinus memutuskan untuk tidak menyebutkannya. Blandina Fussbudget tidak tampak seperti tipe orang yang menerima keluhan tentang kualitas manufaktur sepatu protokol.
+
+## Pendakian Menuju Mimbar
+
+Gedung Konferensi Megah nan Membosankan "Harmoni Sentosa" di kota Pinggirawan adalah monumen arsitektur untuk birokrasi. Dindingnya berwarna krem yang menenangkan—atau mematikan, tergantung tingkat kafein Anda. Karpetnya tebal dan berpola geometris yang bisa membuat ahli matematika mempertanyakan kewarasannya. Udaranya berbau campuran pembersih lantai beraroma pinus palsu dan keputusasaan akademis yang samar.
+
+Agripinus, kini terhuyung-huyung di atas menara magentanya, merasa setiap langkah adalah pertaruhan melawan gravitasi dan martabatnya sendiri. Perjalanan dari belakang panggung ke mimbar terasa lebih berbahaya daripada mendaki gunung es sambil membawa nampan berisi telur puyuh mentah. Dia bisa merasakan tatapan ratusan delegasi KISSLK—orang-orang yang mendedikasikan hidup mereka untuk seluk-beluk lubang kancing—tertuju padanya. Atau mungkin hanya pada sepatunya. Sulit dibedakan.
+
+Saat menaiki dua anak tangga terakhir menuju mimbar, bencana nyaris terjadi. Keseimbangannya goyah. Lengannya mengepak liar seperti burung dodo yang mencoba terbang untuk terakhir kalinya. Dia berhasil meraih sisi mimbar tepat pada waktunya, tetapi dalam prosesnya menyenggol pot tanaman hias berisi pakis yang tampak sama antusiasnya berada di sana seperti dirinya. Pot itu jatuh dengan bunyi gedebuk yang menyedihkan, menyebarkan tanah dan daun pakis ke atas panggung.
+
+"Selamat datang," Agripinus memulai pidatonya, suaranya sedikit bergetar, mencoba mengabaikan tanah yang kini menempel di ujung celananya. Dia membuka map berisi naskah pidatonya, sebuah dokumen tebal yang tampaknya ditulis oleh sebuah komite yang terdiri dari orang-orang yang tidak pernah bertemu dan berkomunikasi hanya melalui catatan samar yang ditinggalkan di mesin faks yang rusak.
+
+"Saudara-saudara, para pegiat apertur kancing yang terhormat," bacanya dengan nada monoton yang dipelajari dari bertahun-tahun mengumumkan prakiraan cuaca yang tidak menarik. "Kita berkumpul hari ini di persimpangan krusial... persimpangan antara benang dan kain... antara lubang dan... kancingnya. Pentingnya diameter yang seragam tidak dapat terlalu... ditekankan. Atau mungkin bisa, tergantung pada elastisitas bahan dan vektor tegangan yang diterapkan." Kalimat itu terasa salah. Dia melirik ke bawah naskah. Ya, memang begitu tertulis. Komite itu pasti mengalami hari yang buruk.
+
+Dia mencoba melanjutkan, membahas sejarah singkat pengukuran lubang kancing dari zaman batu ("ketika lubang hanyalah lubang, dan kancing mungkin adalah batu kecil atau tulang ikan") hingga era digital ("di mana kita dapat mengukur diameter hingga tingkat femtometer, meskipun tidak ada yang tahu mengapa kita perlu melakukannya"). Penonton tampak terpaku, mungkin oleh absurditas pidatonya, atau mungkin mereka hanya tertidur dengan mata terbuka.
+
+Kemudian, Agripinus merasakan hidungnya gatal. Sensasi gatal yang paling menyiksa, tepat di ujungnya. Secara naluriah, dia mengangkat tangan untuk menggaruk. Namun, gerakan mendadak itu, dikombinasikan dengan ketidakstabilan inheren dari Stiletto Staccato Magenta dan hak yang sedikit goyah itu, adalah resep bencana. Atau, lebih tepatnya, resep untuk sesuatu yang jauh lebih aneh.
+
+## Ketika Hak Patah Memulai Pesta
+
+Bukan bunyi gedebuk yang terdengar. Bukan pula jeritan Agripinus yang (untungnya) berhasil menjaga keseimbangannya dengan mencengkeram mimbar seperti orang yang tenggelam. Yang terdengar adalah bunyi *CRACK* yang tajam dan jelas, diikuti oleh suara *whizzz* bernada tinggi. Hak sepatu kiri Agripinus telah menyerah pada tekanan eksistensial menjadi hak sepatu. Patah bersih di pangkalnya.
+
+Tetapi alih-alih membuat Agripinus terjatuh seperti yang diharapkan oleh hukum fisika dan akal sehat, patahan hak magenta itu—yang berkilauan aneh di bawah lampu sorot, seolah terbuat dari sesuatu yang tidak sepenuhnya berasal dari bumi (mungkin keju parmesan berumur seribu tahun atau fragmen satelit cuaca yang jatuh)—meluncur melintasi ruangan dengan kecepatan dan akurasi yang mengejutkan.
+
+Benda itu terbang melewati barisan depan delegasi yang terhormat, nyaris mengenai kepala Profesor Quentin Quibble (yang kemudian mengklaim dalam catatannya bahwa itu adalah "demonstrasi brilian dari prinsip Bernoulli yang diterapkan pada alas kaki asimetris"), dan menghantam dinding jauh dengan bunyi *klik* yang memuaskan.
+
+Tepat di mana ia menghantam, ada sebuah tombol. Tombol merah besar yang tersembunyi di balik panel dinding yang sedikit longgar, yang tidak pernah diperhatikan siapa pun karena terlalu sibuk memikirkan lubang kancing. Itu bukan tombol alarm kebakaran. Itu bukan tombol pemanggil bantuan teknis. Itu, seperti yang akan segera diketahui semua orang, adalah tombol aktivasi "Mode Disko Kejutan" Gedung Konferensi Harmoni Sentosa.
+
+Fitur ini adalah warisan dari arsitek asli gedung itu, seorang pria bernama Waldo Wobblebottom, yang dipecat di tengah proyek karena bersikeras bahwa setiap gedung publik harus memiliki mekanisme darurat untuk mengubah suasana membosankan menjadi pesta dansa spontan. Rupanya, tombol itu tidak pernah dinonaktifkan.
+
+Detik berikutnya, lampu utama padam. Kegelapan menyelimuti aula, hanya untuk segera digantikan oleh kilatan cahaya warna-warni dari bola disko raksasa yang turun dari langit-langit dengan kecepatan yang mengkhawatirkan. Speaker yang tersembunyi di dinding mulai menggelegarkan lagu funk klasik yang begitu keras hingga bisa membangunkan mumi.
+
+Pidato tentang lubang kancing terlupakan seketika. Para delegasi yang tadinya mengantuk kini berdiri kebingungan, beberapa berteriak, beberapa mulai bergoyang canggung mengikuti irama.
+
+Blandina Fussbudget muncul dari belakang panggung, wajahnya memucat seperti kertas arsip. "Matikan! Matikan!" teriaknya, mencoba mengatasi dentuman bass. Dia berlari ke panel kontrol darurat di sisi panggung dan mulai menekan tombol secara acak. Kesalahan besar. Alih-alih mematikan musik, dia secara tidak sengaja mengaktifkan mesin kabut (yang menyemburkan kabut beraroma lavender palsu) dan serangkaian laser hijau yang mulai menari-nari di seluruh ruangan seperti kunang-kunang hiperaktif.
+
+## Saksi Mata yang Meragukan dan Karier Baru
+
+Di tengah kekacauan yang meriah ini, Agripinus Tumblefoot berdiri di mimbar, kini dengan satu kaki bertumpu pada Stiletto Staccato Magenta yang tersisa, dan kaki lainnya telanjang kecuali kaus kaki abu-abu kusam yang—memalukannya—memiliki lubang di bagian jempol. Dia seharusnya merasa malu, panik, atau setidaknya sangat bingung. Anehnya, dia tidak merasakan semua itu. Dentuman irama funk itu... entah bagaimana... membebaskan.
+
+Seorang jurnalis dari majalah mingguan obskur, "Gosip Birokrasi," segera mencatat versinya tentang peristiwa itu. Artikelnya nanti akan mengklaim bahwa Agripinus Tumblefoot, seorang pegawai rendahan yang muak dengan tirani standardisasi, sengaja mematahkan sepatunya dan mengaktifkan mode disko sebagai bentuk protes artistik yang berani. Judulnya: "Revolusi Magenta: Ketika Pegawai Negeri Menari Melawan Norma Lubang Kancing."
+
+Profesor Quibble, di sisi lain, mencatat di buku hariannya bahwa seluruh kejadian itu adalah eksperimen yang diatur sebelumnya untuk menguji "resonansi frekuensi rendah pada struktur mikro serat nilon kaus kaki di bawah tekanan tarian asimetris yang disebabkan oleh alas kaki," sebuah teori yang bahkan dia sendiri tidak begitu mengerti tetapi terdengar cukup ilmiah.
+
+Agripinus, tidak menyadari narasi yang saling bertentangan yang sedang dibangun di sekelilingnya, mulai bergerak. Bukan gerakan panik, tapi semacam tarian. Tarian yang canggung, tidak terkoordinasi, melibatkan banyak goyangan pinggul yang kaku dan gerakan tangan yang ragu-ragu. Dia melangkah turun dari mimbar, satu sepatu hak tinggi, satu kaus kaki berlubang, dan mulai menari di tengah lantai dansa dadakan yang kini mulai dipenuhi oleh para delegasi yang memutuskan bahwa jika Anda tidak bisa mengalahkan disko kejutan, bergabunglah dengannya.
+
+Dia menemukan bahwa menari dengan satu sepatu hak tinggi memberinya semacam putaran yang unik dan tidak terduga. Dia berputar, terhuyung sedikit, tetapi entah bagaimana berhasil mengubahnya menjadi gerakan baru yang aneh. Orang-orang mulai bersorak. Mungkin karena keanehannya, mungkin karena mereka hanya senang sesuatu yang menarik akhirnya terjadi di konferensi lubang kancing.
+
+Sementara Blandina Fussbudget masih berjuang dengan panel kontrol, kini secara tidak sengaja mengaktifkan sistem penyiram otomatis di bagian belakang aula, Agripinus Tumblefoot, pria yang paginya hanya khawatir tentang arsip cuaca bulan lalu, menemukan dirinya sebagai raja lantai dansa yang tidak disengaja. Dia mungkin tidak pernah mengerti sepenuhnya tentang harmonisasi diameter apertur kancing global, tetapi dia baru saja menemukan bakat terpendamnya: menari dengan gaya yang sangat, sangat tidak seimbang. Mungkin sudah waktunya untuk pindah departemen. Departemen Irama Tak Terduga, mungkin?
+
+---
+**Illustration:** `"An absurdly chaotic scene inside a formerly dull conference hall. In the center, a flustered, middle-aged man named Agripinus Tumblefoot wearing a formal but slightly ill-fitting suit is awkwardly dancing with surprising enthusiasm. He wears only one ridiculously high, bright magenta stiletto heel; his other foot is bare except for a grey sock with a visible hole in the toe. A giant disco ball hangs above, casting flashing colored lights across the room filled with thick lavender-scented fog and crisscrossing green laser beams. Panicked and confused conference attendees in business attire are scattered, some starting to dance awkwardly, others looking horrified. In the background, a stern-looking woman (Blandina Fussbudget) frantically pushes random buttons on a control panel near the stage, her expression one of pure panic. A broken magenta shoe heel lies conspicuously on the floor near a previously hidden, large red button on the wall. Style: Whimsical, detailed cartoonish chaos, vibrant colors contrasting with dull conference attire."`

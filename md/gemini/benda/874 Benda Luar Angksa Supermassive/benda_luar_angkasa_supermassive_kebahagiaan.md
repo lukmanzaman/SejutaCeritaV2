@@ -1,0 +1,86 @@
+# Benda Langit Yang Terlalu Gembira Itu
+
+Klatenburg, sebelum insiden yang kemudian dikenal sebagai "Euforia Geologis Tak Diundang", adalah tempat yang definisinya paling pas mungkin "cukup". Tidak luar biasa menarik, tidak juga luar biasa membosankan. Cukup ada. Bangunannya cukup kokoh, jalannya cukup beraspal (di beberapa bagian penting), dan warganya cukup sibuk dengan urusan mereka yang, yah, cukup biasa. Mereka bangun, minum kopi atau teh yang cukup hangat, pergi bekerja di pabrik kerupuk udang atau kantor kecamatan yang cukup efisien, makan siang dengan menu yang cukup bisa ditebak, pulang, menonton sinetron yang cukup dramatis, lalu tidur dengan mimpi yang cukup hambar. Klatenburg adalah monumen agung bagi kecukupan.
+
+Agnes Pudjiastuti adalah perwujudan semangat Klatenburg itu sendiri, namun dengan tambahan dosis sarkasme yang cukup untuk mengasinkan Laut Jawa. Baginya, hidup adalah serangkaian tugas yang harus diselesaikan dengan efisiensi maksimal dan keluhan minimal (meskipun bagian keluhan ini seringkali bocor dalam bentuk dengusan atau tatapan mata tajam). Hobinya yang paling menarik adalah mengumpulkan tutup botol limun soda merek "Gleguk Segar" produksi terbatas tahun 1987-1989, yang menurut legenda urban Klatenburg, dicetak dengan gambar hewan mitologi Jawa yang berbeda-beda di setiap tutupnya. Koleksinya disimpan rapi dalam sebuah kotak sepatu bekas berlabel "Potensi Sakit Kepala Masa Depan".
+
+Kehidupan yang cukup stabil ini mulai goyah pada suatu Selasa pagi yang cerah, ketika sesuatu yang sangat tidak cukup biasa memutuskan untuk mampir. Bukan mendarat dengan ledakan dahsyat atau kilatan cahaya membutakan seperti yang sering digambarkan film-film murahan. Benda itu turun perlahan, anggun seperti balon sabun raksasa yang kehilangan semangat, dan bersarang dengan lembut di tengah Alun-Alun Klatenburg, tepat di atas petak bunga anyelir kebanggaan Pak Lurah Gumilar.
+
+Benda itu sulit dideskripsikan. Bentuknya seperti geode amethyst raksasa yang baru saja memenangkan lotre dan memutuskan merayakannya dengan mandi cat pelangi psikedelik. Permukaannya berdenyut lembut dengan cahaya internal yang hangat, dan mengeluarkan aroma aneh yang merupakan campuran membingungkan antara roti bakar mentega, melati segar, dan sedikit bau kaus kaki bersih yang baru dijemur. Warga yang pertama kali melihatnya tidak tahu harus berbuat apa. Beberapa mencoba menusuknya dengan ranting (rantingnya langsung layu dan berubah warna jadi jingga ceria), yang lain mencoba berfoto selfie (hasil fotonya menunjukkan mereka tertawa histeris tanpa alasan jelas). Pak Lurah Gumilar, yang datang tergopoh-gopoh sambil membetulkan letak pecinya, hanya bisa berdiri mematung, mulutnya ternganga membentuk huruf 'O' yang cukup sempurna.
+
+## Gelombang Tawa Yang Meresahkan
+
+Awalnya, efek benda itu halus. Orang-orang hanya merasa sedikit lebih ringan, sedikit lebih optimis. Senyum lebih mudah merekah. Tukang sayur memberi diskon tanpa diminta, sopir angkot menyetel lagu-lagu ceria era disko, bahkan kucing-kucing liar tampak berjalan dengan ekor lebih tegak dari biasanya. Pak Lurah Gumilar, setelah shock awalnya reda, mulai melihat sisi positif. "Ini bagus untuk citra Klatenburg!" serunya dalam rapat darurat di kantor kecamatan. "Bayangkan, Kota Paling Bahagia se-Jawa Tengah! Mungkin se-Indonesia! Kita bisa pasang spanduk!"
+
+Namun, 'sedikit lebih bahagia' dengan cepat berubah menjadi 'bahagia yang mengkhawatirkan'. Dalam waktu dua hari, Klatenburg berubah menjadi zona euforia massal. Petugas sensus penduduk tertawa terbahak-bahak saat menanyakan jumlah anak, lupa mencatat jawabannya. Guru-guru di sekolah dasar mengganti pelajaran matematika dengan lomba lompat karung diiringi musik dangdut koplo. Rapat evaluasi kinerja di pabrik kerupuk udang berakhir dengan semua karyawan berpelukan erat sambil menangis haru karena merasa sangat dihargai (meskipun tidak ada evaluasi yang benar-benar dilakukan).
+
+Agnes Pudjiastuti merasakan efeknya secara berbeda. Dia tidak menjadi bahagia. Sebaliknya, semua kegembiraan tak berdasar di sekelilingnya membuatnya semakin jengkel. Setiap tawa riang terdengar seperti paku digoreskan di papan tulis jiwanya. Setiap senyum lebar tampak seperti seringai orang bodoh. Dia merasa seperti satu-satunya penonton waras di sebuah pertunjukan komedi yang sangat, sangat buruk.
+
+"Ini tidak benar," gerutunya pada suatu pagi sambil menyeruput teh pahitnya. Di luar jendela, dia bisa melihat Pak Pos menari Tango dengan tiang listrik sambil menyenandungkan lagu tema serial ksatria baja hitam. "Orang-orang ini perlu ditenangkan. Atau setidaknya, disadarkan bahwa tagihan listrik tetap harus dibayar."
+
+Dia memutuskan untuk menemui Pak Lurah. Perjalanan ke kantor kecamatan adalah sebuah ujian kesabaran. Dia harus melewati sekelompok ibu-ibu PKK yang sedang melakukan senam aerobik dengan gerakan yang terinspirasi dari tarian kecak Bali di tengah jalan raya, seorang polisi lalu lintas yang mengatur lalu lintas dengan meniup terompet mainan sambil terkikik, dan seorang pedagang kaki lima yang menawarkan es cendol gratis kepada semua orang karena "merasa sangat diberkati hari ini".
+
+Kantor kecamatan sendiri menyerupai pusat rehabilitasi tawa. Para staf berjalan mondar-mandir dengan senyum permanen, sesekali berhenti untuk bertepuk tangan tanpa alasan atau saling melempar bunga kertas. Pak Lurah Gumilar duduk di mejanya, dikelilingi tumpukan dokumen yang belum tersentuh, wajahnya berusaha keras mempertahankan ekspresi bahagia, meskipun matanya berkedut karena stres.
+
+"Agnes! Senang sekali melihatmu!" sapa Pak Lurah dengan nada yang terlalu ceria. "Bagaimana harimu? Indah, bukan? Seperti pelangi setelah hujan! Atau roti bakar dengan selai nanas!"
+"Pak Lurah," kata Agnes datar, mengabaikan metafora kuliner itu. "Ini sudah keterlaluan. Benda di alun-alun itu... itu membuat semua orang jadi aneh."
+"Aneh? Tidak, Agnes! Mereka bahagia! Lihatlah Indeks Kebahagiaan Klatenburg! Melonjak! Melewati Pluto!" Pak Lurah menunjuk sebuah grafik yang digambar asal-asalan di papan tulis dengan spidol warna-warni. Garisnya memang menanjak tajam hingga menembus batas atas papan.
+"Bahagia sampai lupa bekerja? Bahagia sampai lupa kalau menyeberang jalan harus lihat kiri-kanan? Kemarin ada yang mencoba memeluk gardu listrik karena merasa 'terhubung secara spiritual'," balas Agnes.
+Senyum Pak Lurah sedikit goyah. "Ah, itu... insiden kecil. Semangat kebersamaan yang sedikit... berlebihan."
+"Kita butuh solusi, Pak. Sebelum ada yang mencoba terbang dari atap balai desa karena merasa seringan kapas."
+Pak Lurah menghela napas, senyumnya akhirnya luntur digantikan ekspresi lelah. "Aku tahu, Agnes. Aku tahu. Tapi apa yang bisa kita lakukan? Benda itu... aneh. Aku sudah menghubungi Profesor Panji."
+
+## Teori Konspirasi Dan Sekop Taman Lipat
+
+Profesor Raden Mas Panji Purnomo Adiningrat VII, atau Profesor Panji sebagaimana beliau lebih suka dipanggil (karena nama lengkapnya memakan waktu terlalu lama untuk diucapkan dan seringkali membuat lawan bicara tertidur), adalah ilmuwan paling eksentrik di Klatenburg, atau mungkin di seluruh provinsi. Laboratoriumnya berada di ruang bawah tanah rumah peninggalan eyangnya, dipenuhi tabung reaksi berisi cairan berwarna aneh, tumpukan buku fisika kuantum yang bersanding dengan komik silat lawas, dan sebuah robot asisten bernama KrupukBot yang dirakit dari kaleng kerupuk bekas, dua buah sendok sayur, dan sebuah radio transistor tua yang hanya bisa menangkap siaran berbahasa Swahili. Profesor Panji sendiri memiliki penampilan yang khas: rambut acak-acakan seperti baru saja tersengat listrik statis dosis tinggi, kacamata tebal yang selalu melorot, dan kebiasaan membawa sekop taman lipat berwarna oranye terang kemana pun ia pergi. "Untuk keadaan darurat hortikultura," begitu alasannya jika ditanya.
+
+Ketika Agnes dan Pak Lurah tiba di laboratoriumnya, Profesor Panji sedang bersemangat menjelaskan teorinya tentang "Pembawa Senyum Supermasif" (PSS), nama yang ia berikan untuk benda di alun-alun.
+
+"...jadi, berdasarkan pembacaan awal menggunakan detektor neutrino berbasis singkong rebus saya," Profesor Panji menjelaskan dengan antusias, menunjuk sebuah alat rumit yang tampak seperti persilangan antara mesin jahit dan pemanggang roti, "benda itu memancarkan gelombang Theta-Omega yang termodulasi secara positif. Gelombang ini beresonansi langsung dengan korteks prefrontal manusia, memicu pelepasan endorfin, serotonin, dan dopamin dalam jumlah masif! Ini seperti... seperti dipaksa menonton kompilasi video anak kucing lucu selama 24 jam non-stop, tapi di level molekuler!"
+
+"Jadi, bagaimana cara menghentikannya?" tanya Agnes tidak sabar.
+Profesor Panji mengelus dagunya. "Hmm, itu bagian yang rumit. Gelombang Theta-Omega sangat stabil. Menetralkannya secara langsung bisa berbahaya. Mungkin menyebabkan efek sebaliknya? Depresi massal? Atau keinginan tak terkendali untuk makan acar lobak?"
+"Kita tidak mau depresi massal atau krisis acar lobak," kata Pak Lurah cemas.
+"Tepat!" seru Profesor Panji. "Teori saya saat ini... PSS ini mungkin bukan sekadar benda. Mungkin ini semacam... terminal. Ya! Terminal transmisi kebahagiaan dari dimensi lain! Mungkin dari peradaban yang berevolusi melampaui kebutuhan emosi negatif!"
+Agnes memutar bola matanya. "Dimensi lain? Profesor, bisakah kita fokus pada solusi yang lebih... membumi?"
+"Membumi?" Profesor Panji tampak tersinggung. "Agnes, ini fisika sub-kuantum interdimensional! Apa yang lebih membumi dari itu? Tapi baiklah, jika kau ingin pendekatan konvensional... kita bisa coba memblokir transmisinya. Mungkin dengan sangkar Faraday raksasa? Atau... KrupukBot, mana cetak biru Perisai Anti-Euforia Berbasis Daun Pisang yang kemarin kita rancang?"
+KrupukBot mengeluarkan suara statik dan mendesis sebelum menjawab dengan suara monoton mirip penyiar radio AM: "Cetak... biru... digunakan... sebagai... alas... makan... pecel... tadi... siang... Profesor."
+Profesor Panji menepuk dahinya. "Ah, benar juga. Pecelnya enak sekali."
+
+Mereka mencoba berbagai pendekatan 'membumi' lainnya selama beberapa hari berikutnya. Menyiram PSS dengan air dari tujuh sumber mata air yang berbeda (atas saran dukun lokal saingan Profesor Panji, Ki Jatmiko – hasilnya PSS malah berkilau lebih terang). Membacakan undang-undang perpajakan terbaru di depannya dengan pengeras suara (pembacanya, seorang staf kecamatan, malah tertawa geli di tengah pasal tentang denda keterlambatan). Mencoba membungkusnya dengan kain batik motif parang rusak sepanjang 50 meter (kainnya berubah pola menjadi motif smiley face raksasa). Semua gagal total. Klatenburg semakin tenggelam dalam lautan tawa dan keceriaan yang absurd. Produktivitas anjlok ke titik nol. Satu-satunya industri yang berkembang pesat adalah penjualan balon dan topi pesta.
+
+## Petunjuk Tersembunyi Di Balik Tawa
+
+Di tengah keputusasaan, Profesor Panji mendapatkan ide baru. "Mungkin kita salah fokus!" serunya pada suatu sore, hampir menumpahkan teh jahenya ke KrupukBot. "Mungkin PSS ini bukan sumbernya, tapi hanya... amplifier! Seperti pengeras suara untuk sinyal yang sudah ada!"
+"Sinyal apa?" tanya Agnes skeptis, sibuk menyusun koleksi tutup botol limunnya di atas meja untuk menenangkan sarafnya. Dia baru saja menemukan tutup bergambar Kuda Sembrani langka.
+"Entahlah! Sinyal radio liar? Radiasi kosmik anomali? Atau... mungkin sesuatu yang lebih dekat?" Mata Profesor Panji menyapu laboratoriumnya, lalu berhenti pada sebuah peta Klatenburg yang tertempel di dinding. Jarinya menunjuk ke sebuah titik di pinggir kota. "Menara BTS baru! Mereka baru memasangnya minggu lalu, kan? Sebelum PSS ini datang!"
+Pak Lurah mengerutkan dahi. "Menara telepon seluler? Apa hubungannya?"
+"Frekuensi! Mungkin frekuensi dari menara BTS itu berinteraksi secara tak terduga dengan medan energi PSS! Menciptakan resonansi harmonik keempat yang secara kebetulan meniru efek gelombang Theta-Omega!" Profesor Panji berteori dengan penuh semangat. "Kita harus mematikannya!"
+
+Rencana ini terdengar jauh lebih masuk akal (setidaknya dalam skala absurditas Klatenburg) daripada teori dimensi lain. Mendapatkan izin untuk mematikan menara BTS satu-satunya di kota itu ternyata lebih mudah dari yang diperkirakan. Petugas teknis dari perusahaan telekomunikasi, ketika dihubungi, sedang terlalu sibuk tertawa cekikikan melihat video burung beo menari salsa di ponselnya untuk mempermasalahkan permintaan aneh itu.
+
+Dengan berbekal izin darurat dari Pak Lurah (yang ditandatangani dengan spidol warna pelangi) dan didampingi Agnes yang membawa sekotak penuh tutup botol limunnya (lebih sebagai jimat keberuntungan daripada alasan logis), Profesor Panji menuju menara BTS. KrupukBot ditinggal di laboratorium dengan tugas "memonitor fluktuasi kebahagiaan kuantum".
+
+Pemadaman dilakukan dengan memutar sebuah saklar besar berwarna merah yang diberi label "JANGAN DIPUTAR KECUALI ANDA BENAR-BENAR YAKIN ATAU DUNIA AKAN KIAMAT (MUNGKIN)". Setelah saklar diputar, keheningan aneh menyelimuti Klatenburg. Bukan keheningan total, tapi hilangnya dengungan frekuensi tinggi yang tak kentara namun konstan dari menara itu.
+
+## Keseimbangan Yang Aneh
+
+Efeknya tidak langsung terasa. Selama beberapa menit, tidak ada yang berubah. Orang-orang masih tersenyum lebar, tawa masih terdengar di kejauhan. Agnes mulai merasa pesimis. Profesor Panji menggigit bibirnya, sekop tamannya tergenggam erat.
+
+Lalu, perlahan tapi pasti, sesuatu mulai bergeser. Senyum-senyum mulai sedikit memudar. Tawa menjadi kurang spontan, lebih seperti cekikikan gugup. Di alun-alun, cahaya PSS tampak sedikit meredup, denyutannya melambat. Aroma roti bakar dan melati mulai digantikan bau tanah basah dan knalpot angkot yang samar.
+
+Seorang pria yang tadinya sedang mencoba mengajari tupai menari poco-poco tiba-tiba berhenti, menatap tupai itu dengan bingung, lalu bergumam, "Apa yang sedang kulakukan?" Ibu-ibu PKK yang sedang senam mulai merasakan pegal di pinggang mereka dan memutuskan untuk istirahat. Pak Pos berhenti menari Tango dengan tiang listrik dan menyadari sepatunya kotor.
+
+Kebahagiaan supermasif itu tidak hilang sama sekali, tapi intensitasnya berkurang drastis. Seperti volume radio yang dikecilkan dari level 11 ke level 3. Orang-orang tidak lagi euforia, tapi mereka juga tidak murung. Mereka... cukup normal? Dengan sedikit sisa rasa geli yang membingungkan.
+
+"Berhasil!" bisik Pak Lurah lega, menyeka keringat di dahinya (yang anehnya beraroma vanila).
+Profesor Panji mengangguk puas. "Resonansi harmoniknya terputus! Ternyata bukan dimensi lain, hanya interferensi frekuensi biasa. Sedikit antiklimaks, sebenarnya."
+
+Agnes menghela napas panjang. Udara terasa lebih... nyata. Kurang manis, tapi lebih bisa dihirup. Dia melihat ke arah kotak tutup botol limunnya. Entah kenapa, dia merasa tutup bergambar Kuda Sembrani itu tampak sedikit lebih berkilau dari sebelumnya. Mungkin hanya imajinasinya. Atau mungkin, di alam semesta yang cukup aneh ini, bahkan tutup botol limun pun bisa merasakan kelegaan.
+
+Klatenburg tidak langsung kembali seperti semula. Butuh waktu bagi warga untuk menyesuaikan diri dengan ketiadaan dorongan kebahagiaan konstan. Ada beberapa kasus "gejala putus tawa" ringan, di mana orang tiba-tiba merasa ingin terkikik saat rapat serius atau memeluk orang asing di jalan. PSS masih berdiri megah di alun-alun, kini lebih seperti monumen aneh daripada sumber kekacauan. Beberapa warga bahkan mulai menganggapnya sebagai daya tarik wisata unik. "Datanglah ke Klatenburg," begitu bunyi slogan tidak resmi yang beredar, "Kota yang Pernah Terlalu Bahagia (dan Sekarang Cukup Normal, Terima Kasih Sudah Bertanya)".
+
+Agnes kembali ke rutinitasnya, meskipun dia mendapati dirinya sesekali tersenyum tanpa alasan jelas saat memoles koleksi tutup botol limunnya. Pak Lurah kembali disibukkan dengan masalah birokrasi yang membosankan, yang entah bagaimana terasa lebih melegakan daripada euforia paksa. Profesor Panji sudah sibuk mengembangkan teori baru tentang potensi hubungan antara PSS, pola migrasi burung gereja, dan resep rahasia soto Klatenburg. Dia tetap membawa sekop taman lipat oranyenya, karena kau tidak pernah tahu kapan keadaan darurat hortikultura (atau interferensi frekuensi antar-dimensi) bisa terjadi lagi. Klatenburg telah menemukan keseimbangan barunya, sebuah keseimbangan yang cukup aneh, cukup membingungkan, tapi setidaknya, cukup milik mereka sendiri.
+
+---
+**Illustration:** "An eccentric, wild-haired professor (Professor Panji) wearing thick glasses and carrying a bright orange foldable garden shovel, nervously flipping a giant red switch labeled 'DO NOT FLIP UNLESS ABSOLUTELY SURE OR THE WORLD ENDS (PROBABLY)' on a tall, modern cell tower. Beside him, a cynical-looking woman (Agnes Pudjiastuti) clutches a shoebox overflowing with vintage soda bottle caps. In the background, the town square of Klatenburg is visible, where a giant, rainbow-colored, pulsing geode-like object (the PSS) sits amidst flowerbeds, its glow slightly dimmed. Some townspeople in the distance are looking around in mild confusion, their excessively wide smiles slowly fading. The overall style is whimsical, slightly absurd, reminiscent of quirky science fiction comedy illustrations."

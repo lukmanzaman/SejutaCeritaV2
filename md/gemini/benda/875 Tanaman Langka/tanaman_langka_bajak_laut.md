@@ -1,0 +1,93 @@
+# Balada Bunga Bau Kaus Kaki dan Bajak Laut Salah Alamat
+
+Profesor Agastya Bumblefoot adalah pria yang hidupnya didedikasikan untuk hal-hal yang oleh kebanyakan orang dianggap sebagai lelucon kosmik yang buruk, atau paling banter, bahan gosip di kalangan jamur lumut yang bosan. Spesialisasinya adalah botani absurd, sebuah cabang ilmu yang lebih sering menghasilkan kerutan dahi daripada penemuan ilmiah. Namun, Agastya, dengan kacamata setebal dasar botol acar dan antusiasme yang biasanya hanya ditemukan pada tupai yang baru saja menemukan timbunan kacang seumur hidup, tidak pernah goyah. Obsesi terbesarnya saat ini adalah *Flos Ignoramus Nox Noctua*, atau yang lebih dikenal dalam lingkaran terbatasnya (yang terdiri dari dirinya sendiri dan seekor kaktus peliharaannya bernama Spike) sebagai Bunga Kebodohan Malam Hari.
+
+Tanaman legendaris ini, menurut manuskrip kuno yang ditulis di atas daun pisang kering oleh seorang filsuf yang diduga tersandung kabelnya sendiri terlalu sering, memiliki kebiasaan mekar yang sangat spesifik. Ia hanya akan menunjukkan kemegahannya (yang menurut rumor, berbau seperti campuran kaus kaki basah dan melati layu) ketika seseorang melakukan tindakan paling murni dan tidak disengaja dari kebodohan absolut, tepat di bawah cahaya pucat bulan purnama ketiga yang mengorbit planet Jupiter setiap siklus planet tersebut yang membingungkan. Mengapa Jupiter? Mengapa bulan ketiga? Mengapa kebodohan? Manuskrip tidak menjelaskannya, mungkin karena penulisnya lupa menuliskannya atau sedang sibuk mencari sandalnya yang hilang di dalam kulkas.
+
+Agastya, bagaimanapun, meyakini keberadaan bunga ini dengan semangat seorang misionaris yang mencoba menjual ensiklopedia dari pintu ke pintu di tengah badai salju. Untuk membiayai ekspedisinya, ia menjual koleksi perangko langka bergambar politisi tidur siang dan menguras tabungan pensiunnya yang seharusnya digunakan untuk membeli kursi goyang bertenaga surya. Kini, ia terapung di tengah lautan luas yang membosankan di atas "Daun Layu", sebuah kapal penelitian yang lebih mirip tumpukan kayu lapuk yang disatukan oleh harapan dan doa, ditambah sedikit selotip industri. Satu-satunya aksesori yang menonjol pada penampilan Agastya yang umumnya berantakan adalah sebuah bros berbentuk belut laut berwarna jingga neon yang aneh, tersemat miring di kerah jaket tweed-nya yang usang. Bros itu adalah hadiah dari bibinya yang eksentrik, yang mengklaim menemukannya di dalam perut ikan kod yang bisa bersiul.
+
+## Serangan yang Mengejutkan (Terutama bagi Penyerangnya)
+
+Keheningan pagi yang membosankan dipecahkan oleh suara gaduh yang tidak harmonis. Bukan nyanyian lumba-lumba atau teriakan burung camar, melainkan serangkaian bunyi gedebuk, percikan air, dan umpatan yang kreatif namun tidak efektif. Sesosok kapal reyot lainnya, yang mengibarkan bendera bergambar tengkorak yang sedang menguap bosan, mendekat dengan kecepatan yang mengkhawatirkan—mengkhawatirkan karena tampak jelas pengemudinya sedang kesulitan memilih antara maju, mundur, atau sekadar berputar-putar tanpa tujuan.
+
+"Serbuuuu!" sebuah suara melengking terdengar, diikuti bunyi 'gedebuk' yang lebih keras dan 'plung' yang basah. Rupanya, sang pemberi komando terlalu bersemangat dan lupa kalau gravitasi masih berlaku di bagian lautan ini.
+
+Inilah Kapten Clueless Klembak dan krunya, sekelompok individu yang menyebut diri mereka bajak laut paling ditakuti di Tujuh Setengah Samudra (mereka masih memperdebatkan status samudra yang setengah itu). Kenyataannya, mereka lebih sering menakuti diri sendiri daripada korbannya. Serangan mereka ke "Daun Layu" dimulai dengan Klembak salah melompat dan mendarat di sekoci penyelamatnya sendiri, Gonta sang juru mudi buta arah berhasil menabrakkan kapal mereka ke sisi "Daun Layu" dengan sudut yang aneh sehingga membuat separuh kru terjungkal ke laut, dan Cecep Gosong, koki kapal yang spesialisasinya adalah telur rebus gosong tingkat lanjut, lupa membawa senjata dan malah mengacungkan sendok sayur raksasa.
+
+Klembak, setelah berhasil memancing dirinya kembali ke atas geladak "Daun Layu" (dengan bantuan jaring ikan yang kebetulan tersangkut di topinya), menatap Agastya dengan pandangan bingung. "Menyerah, wahai pemilik kapal reyot! Serahkan hartamu!" teriaknya, sambil mencoba menyembunyikan fakta bahwa celananya basah kuyup.
+
+Agastya, yang sedang asyik mengamati pola jamur di pegangan tangga, hanya mendongak sedikit. "Harta? Harta saya adalah pengetahuan, Tuan... uh... Bajak Laut yang Tampak Lembab. Dan mungkin koleksi serbet makan malam saya yang cukup mengesankan."
+
+Mata Klembak berbinar mendengar kata 'serbet'. "Serbet? Jenis apa? Apakah Anda punya yang bermotif bunga lili air atau geometris art deco?" Rupanya, di balik penampilan garangnya (yang lebih mirip paman yang baru bangun tidur), Klembak adalah seorang kolektor serbet yang fanatik.
+
+Pembajakan itu dengan cepat berubah menjadi diskusi panjang tentang kelebihan dan kekurangan linen Mesir versus katun Pima untuk keperluan menyeka mulut setelah makan malam. Kru Klembak yang tersisa, yang berhasil memanjat naik dengan susah payah, hanya bisa berdiri canggung, tidak yakin apakah mereka harus menjarah atau meminta teh.
+
+## Ekspedisi Kebodohan yang Dipaksakan
+
+Ketika Klembak akhirnya mengetahui tentang obsesi Agastya terhadap *Flos Ignoramus Nox Noctua*, sebuah bola lampu imajiner (yang mungkin sedikit redup) menyala di atas kepalanya. "Bunga Kebodohan? Kedengarannya... bodoh! Dan barang bodoh seringkali sangat berharga di pasar gelap barang-barang aneh!" logikanya berjalan liar. "Profesor, Anda akan memandu kami menemukan bunga ini! Anggap saja ini... pajak serbet!"
+
+Agastya awalnya ragu. Diculik oleh bajak laut yang lebih tertarik pada serbet daripada emas adalah puncak baru dalam karirnya yang sudah penuh dengan keanehan. Namun, di sisi lain, ini adalah kesempatan untuk melanjutkan ekspedisinya, meskipun dengan kru tambahan yang kompetensinya meragukan. Ditambah lagi, Cecep Gosong mulai mengacungkan sendok sayurnya lagi dengan tatapan mengancam (atau mungkin hanya lapar).
+
+"Baiklah," desah Agastya. "Tapi saya yang menentukan rute. Dan tolong jangan sentuh koleksi serbet edisi terbatas saya."
+
+Maka dimulailah perjalanan paling absurd dalam sejarah pelayaran (yang kemungkinan besar tidak akan tercatat dalam buku sejarah manapun). Gonta, sang juru mudi, mencoba menavigasi menggunakan peta menu restoran pizza Italia yang ia temukan di saku Klembak. "Menurut peta ini, kita seharusnya belok kiri setelah menemukan menara pepperoni raksasa," gumamnya serius. Mereka nyaris menabrak sebuah pulau terapung aneh yang terbuat dari keju Gouda basi yang memancarkan aroma yang membuat bahkan Cecep Gosong mual. Perdebatan sengit terjadi mengenai warna ideal untuk layar kapal "Daun Layu" (yang sekarang secara de facto menjadi kapal bajak laut). Klembak bersikeras pada ungu beludru ("Warna bangsawan bajak laut!"), sementara Agastya lebih menyukai hijau lumut dengan motif polka-dot ("Menyatu dengan alam... dan sedikit menyenangkan").
+
+Dialog antara Agastya dan Klembak menjadi hiburan utama di kapal. Mereka berdebat tentang definisi filosofis 'kebodohan murni', apakah serbet kotak-kotak lebih unggul dari serbet garis-garis, dan apakah nama "Daun Layu" bisa dimodifikasi menjadi "Daun Layu yang Sangat Mengancam" agar lebih sesuai dengan status baru mereka. Klembak mencoba memahami konsep fotosintesis ("Jadi, tanaman makan cahaya matahari? Apakah rasanya enak?"), sementara Agastya berusaha keras memahami mengapa bajak laut perlu rapat tiga jam untuk memutuskan siapa yang bertugas mencuci piring.
+
+Bros belut jingga Agastya sesekali menarik perhatian Klembak. "Itu permen belut?" tanyanya suatu hari, matanya berbinar penuh harap.
+"Bukan, Kapten. Ini... artefak keluarga," jawab Agastya, tidak yakin bagaimana menjelaskan asal-usulnya yang aneh.
+
+Sementara itu, Cecep Gosong terus bereksperimen di dapur darurat. Setelah persediaan telur menipis, ia mencoba merebus apa saja yang bisa ditemukan: sepatu bot bekas, teropong Gonta (yang membuat Gonta semakin buta arah), bahkan beberapa halaman dari manuskrip daun pisang Agastya (yang menghasilkan aroma seperti perpustakaan terbakar). Semuanya, tentu saja, berakhir gosong.
+
+## Pulau Kebingungan dan Teh Tapir
+
+Setelah berminggu-minggu berlayar zig-zag tanpa tujuan yang jelas (berkat navigasi Gonta yang terinspirasi pizza), mereka secara ajaib—atau mungkin karena alam semesta memiliki selera humor yang kejam—tiba di sebuah pulau yang tidak ada di peta manapun, kecuali mungkin di peta yang digambar oleh seseorang yang sedang bersin sambil memegang krayon. Pulau itu diselimuti kabut tipis berwarna lavender dan memancarkan aura kebingungan yang pekat.
+
+"Menurut perhitungan saya yang didasarkan pada posisi rasi bintang Sumpit Bengkok dan arah angin yang berbau seperti roti panggang kemarin," kata Agastya sambil menyesuaikan kacamatanya, "Ini pasti Pulau Kebingungan Kronis. Tempat yang paling mungkin untuk menemukan *Flos Ignoramus*."
+
+Pulau itu sesuai dengan namanya. Gravitasi tampaknya bekerja paruh waktu; sesekali, kerikil kecil akan melayang sebentar sebelum jatuh kembali dengan enggan. Pohon-pohon palem bergumam pelan dengan aksen Skotlandia yang kental ("Aye, lovely weather for a wee bit o' photosynthesizing, isn't it?"). Dan satu-satunya tanda peradaban adalah sebuah kedai teh kecil yang reyot, dikelola oleh seekor tapir yang mengenakan celemek dan topi koki mini.
+
+Tapir itu, yang memperkenalkan dirinya sebagai Reginald, adalah makhluk yang sangat cerewet dan terobsesi dengan etiket minum teh. "Selamat datang di 'Secangkir Kebingungan'," sapanya riang. "Teh Earl Grey hari ini sedikit murung, tapi Chamomile kami sedang dalam suasana hati yang sangat menenangkan. Hindari Mint, dia agak sarkastik pagi ini."
+
+Interaksi dengan Reginald adalah pengalaman tersendiri. Klembak mencoba memesan "teh bajak laut" (yang menurut Reginald tidak ada) dan berakhir dengan secangkir air hangat dengan hiasan daun seledri. Gonta bertanya apakah Reginald melihat "menara pepperoni raksasa" di sekitar pulau. Cecep Gosong, melihat potensi sumber air panas, mencoba merebus telur di teko teh Reginald, yang menghasilkan semburan uap beraroma belerang dan omelan panjang dari sang tapir tentang penyalahgunaan peralatan teh.
+
+Agastya, sementara itu, mencoba menggali informasi tentang *Flos Ignoramus* dari Reginald. "Bunga Kebodohan?" tanya tapir itu sambil mengelap cangkir dengan kain lap bermotif flamingo. "Oh, benda merepotkan itu. Muncul sesekali kalau ada yang melakukan hal bodoh luar biasa. Cenderung menarik perhatian yang salah, kalau Anda mengerti maksud saya. Lebih suka teh Darjeeling?"
+
+## Puncak Kebodohan dan Mekarnya Kejutan
+
+Malam itu, langit cerah memperlihatkan bulan purnama ketiga Jupiter yang bersinar pucat, tepat seperti yang diramalkan manuskrip daun pisang (yang beberapa halamannya kini menjadi abu di dapur Cecep). Kelompok aneh itu berkumpul di tempat terbuka di hutan yang diterangi cahaya bulan yang menakutkan. Saatnya memancing Bunga Kebodohan.
+
+Upaya dimulai. Klembak, dengan keyakinan penuh, mencoba melakukan jungkir balik sambil menyanyikan lagu anak-anak tentang itik yang hilang secara terbalik. Hasilnya adalah bunyi gedebuk dan erangan kesakitan. Gonta, mengingat instruksi terakhirnya adalah "kemudikan lurus", mencoba 'mengemudikan' pohon besar seolah-olah itu adalah kapalnya, sambil mengeluarkan suara 'brum brum' pelan. Cecep Gosong, kehabisan ide dan telur, memutuskan untuk mencoba merebus air laut menggunakan tatapan matanya yang tajam, sebuah usaha yang hanya menghasilkan mata kering dan rasa frustrasi.
+
+Agastya menghela napas panjang. "Tidak, tidak, tidak! Ini terlalu disengaja! Kebodohan itu harus murni! Tidak dibuat-buat! Spontan!" teriaknya, hampir putus asa. "Harus datang dari lubuk jiwa yang paling... paling tidak kompeten!"
+
+Dan seolah menjawab doanya (atau mungkin hanya karena alam semesta menyukai komedi slapstick), momen itu datang secara tak terduga. Gonta, saat mencoba menggaruk kakinya yang gatal, tersandung akar pohon yang menonjol—akar yang sama sekali tidak terlihat berbahaya. Namun, karena ia sedang memakai sandal jepit dan keseimbangannya sudah meragukan sejak lahir, ia jatuh dengan gaya yang spektakuler, menabrak Klembak. Klembak, yang kebetulan sedang mengupas pisang (dari mana pisang itu berasal adalah misteri lain), terpeleset kulitnya sendiri yang baru saja dibuang sembarangan. Ia meluncur tak terkendali dan menabrak Cecep Gosong, yang sedang membawa panci besar berisi... tanaman hias dari dapur "Daun Layu". Cecep, yang mengira tanaman itu bisa menjadi bahan eksperimen rebusan berikutnya, kehilangan keseimbangan.
+
+Panci itu terbang di udara dalam gerakan lambat yang dramatis, isinya tumpah, dan tanaman hias yang tampak biasa itu mendarat dengan lembut—PLUK!—tepat di pangkuan Profesor Agastya Bumblefoot yang sedang terduduk lesu.
+
+Hening sejenak. Semua orang menatap tanaman itu. Lalu, sesuatu yang aneh terjadi. Bros belut jingga neon di kerah jaket Agastya mulai berdenyut dengan cahaya oranye redup. Cahaya itu seolah merambat ke tanaman di pangkuannya. Perlahan, sangat perlahan, kuncup hijau yang selama ini tidak menarik perhatian itu mulai membuka kelopaknya. Bukan ledakan warna-warni yang spektakuler, melainkan sebuah pembukaan yang malu-malu, memperlihatkan bagian dalam bunga yang berwarna abu-abu kusam dan memancarkan cahaya redup seperti lampu bohlam 5 watt yang sekarat. Dan baunya... oh, baunya persis seperti yang dirumorkan: campuran kuat antara kaus kaki yang belum dicuci selama seminggu dan bunga melati yang menyerah pada kehidupan.
+
+Itu dia. *Flos Ignoramus Nox Noctua*. Bunga Kebodohan Malam Hari. Ternyata, ia telah berlayar bersama mereka sepanjang waktu, disamarkan sebagai dekorasi dapur yang tidak penting di atas "Daun Layu". Dan bros belut Agastya? Itu bukan sekadar aksesori aneh. Rupanya, itu adalah semacam katalis biologis langka, mungkin terbuat dari bahan yang hanya ditemukan di perut ikan kod bersiul, yang bereaksi terhadap gelombang energi unik yang dipancarkan oleh tindakan kebodohan murni dan tidak disengaja dalam skala besar. Kombinasi kebodohan berantai yang baru saja terjadi adalah pemicu sempurna.
+
+## Patroli Flora Antar-Galaksi dan Akhir yang Menggantung
+
+Tepat saat Agastya menatap bunga bau itu dengan campuran rasa jijik dan kemenangan ilmiah, sesosok figur muncul dari balik pepohonan. Itu adalah Reginald si tapir, tetapi kini ia tidak mengenakan celemek. Sebaliknya, ia memakai seragam perak mengkilap dengan emblem aneh di lengannya—emblem yang menampilkan bunga Dandelion mengenakan helm luar angkasa.
+
+"Berhenti di tempat!" perintah Reginald dengan suara yang kini tidak lagi ramah, melainkan tegas dan birokratis. "Unit Patroli Flora Langka Antar-Galaksi, Divisi Spesies Berbahaya Secara Konseptual. Kalian semua ditahan atas tuduhan... yah, atas tuduhan berada di sini, sebenarnya."
+
+Agastya, Klembak, dan kru yang tersisa hanya bisa melongo. "Bajak laut?" Reginald terkekeh, suara tapirnya kini terdengar seperti rekaman instruksi keselamatan penerbangan. "Mereka ini bukan bajak laut. Mereka adalah peserta Grup Terapi Suportif Sesi Lapangan untuk Individu dengan Ketidakmampuan Spasial Akut dan Kecenderungan Membuat Keputusan Buruk Skala Besar. 'Pembajakan' itu seharusnya menjadi latihan membangun kepercayaan diri, tapi sepertinya Gonta salah membaca memo lagi."
+
+Klembak tampak tersinggung. "Kami ini bajak laut yang sangat kompeten... dalam hal koleksi serbet!"
+
+Reginald mengabaikannya. "Dan Anda, Profesor Bumblefoot," katanya sambil menunjuk Agastya, "Secara teknis, Anda tidak diculik. Anda secara tidak sengaja 'direkrut' ke dalam sesi terapi lapangan ini ketika kapal Anda berada di jalur yang salah. Selamat."
+
+Agastya hanya bisa menganga.
+
+"*Flos Ignoramus Nox Noctua*," lanjut Reginald sambil dengan hati-hati mengambil bunga berbau itu dari pangkuan Agastya, "Bukan berharga karena kebodohannya. Justru sebaliknya. Bunga ini memiliki kemampuan unik untuk menyerap dan menetralisir emisi 'partikel kebodohan' tingkat tinggi di atmosfer. Tanpanya, sektor galaksi ini bisa runtuh ke dalam pusaran kekonyolan massal. Ini adalah aset vital untuk menjaga kewarasan kolektif." Ia juga mengambil bros belut Agastya. "Dan ini akan kami sita sebagai barang bukti... dan karena warnanya cocok dengan seragam baru kami."
+
+Dengan bunga dan bros di tangannya (atau lebih tepatnya, di belalainya), Reginald memberi hormat singkat. "Terima kasih atas kerja sama Anda yang tidak disengaja. Transportasi penjemputan untuk grup terapi akan tiba... mungkin minggu depan? Atau bulan depan? Jadwal kami agak kacau sejak insiden lubang cacing di dekat konstelasi Teko Teh. Selamat menikmati Pulau Kebingungan Kronis!" Dan dengan itu, sang tapir berbalik dan menghilang kembali ke dalam hutan, meninggalkan Agastya, Klembak, Gonta, dan Cecep Gosong berdiri dalam keheningan yang tercengang di bawah sinar bulan Jupiter yang pucat.
+
+Apakah mereka akan pernah meninggalkan pulau itu? Apakah Klembak akan memanfaatkan kesempatan ini untuk memulai cabang baru terapi serbet di pulau terpencil? Apakah Cecep Gosong akhirnya akan menemukan cara merebus telur tanpa mengubahnya menjadi bongkahan arang? Pertanyaan-pertanyaan itu menggantung di udara malam yang beraroma kaus kaki basah dan ketidakpastian. Agastya Bumblefoot hanya bisa menatap nanar ke arah laut yang gelap, memeluk erat serbet bermotif geometris art deco favoritnya—satu-satunya harta yang tersisa dari petualangan absurdnya. Di belakangnya, Kapten Clueless Klembak mulai memberikan ceramah panjang kepada Gonta tentang pentingnya koordinasi antara kaki dan alas kaki, sebuah konsep yang tampaknya sama asingnya bagi Gonta seperti peta yang tidak berbau pepperoni. Perjalanan mungkin telah berakhir, tetapi kebingungan tampaknya baru saja dimulai.
+
+---
+**Illustration:** "An eccentric, disheveled professor (Agastya Bumblefoot) sitting dumbfounded on a whimsical, slightly surreal island (Pulau Kebingungan Kronis) under a pale Jupiter moonlight. In his lap sits a dull grey flower emitting a faint glow and a smell represented by green stink lines. Standing around him are incompetent-looking 'pirates': a clueless captain (Klembak) slipping on a banana peel, a spatially-challenged helmsman (Gonta) trying to steer a tree, and a cook (Cecep Gosong) looking defeated next to a steaming pot. In the background, a tapir wearing a shiny silver space patrol uniform is walking away into the forest, holding the glowing flower and a bright orange eel-shaped brooch. The overall style should be whimsical, absurd, and slightly chaotic, capturing the essence of Douglas Adams' humor."

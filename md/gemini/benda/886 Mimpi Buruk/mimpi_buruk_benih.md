@@ -1,0 +1,106 @@
+# Kegelisahan Klorofil Profesor Agaton
+
+Profesor Agaton Sumpeno terbangun dengan sentakan yang nyaris membuatnya terguling dari sofa laboratoriumnya yang sudah lapuk, sofa yang lebih berfungsi sebagai tempat tidur darurat daripada perabot yang mengundang duduk santai. Keringat dingin membasahi piyamanya yang bermotif tabel periodik (hadiah ulang tahun ke-40 dari dirinya sendiri, karena siapa lagi?). Mimpi itu lagi. Mimpi buruk yang sama, yang menghantuinya selama tiga malam berturut-turut dengan kegigihan seorang penagih pajak intergalaksi.
+
+Dalam mimpinya, ia berada di lorong supermarket yang tak berujung, diterangi lampu neon yang berkedip-kedip dengan ritme yang mengganggu, seperti kode morse yang mencoba menyampaikan berita buruk tentang diskon deterjen. Yang lebih buruk, ia dikejar. Bukan oleh monster bertaring atau hantu nenek buyutnya yang selalu mengkritik pilihan dasi kupu-kupunya, melainkan oleh sesuatu yang jauh lebih mengerikan secara botani: sebongkah brokoli raksasa. Brokoli ini bukan sekadar besar; ukurannya sebanding dengan minibus tingkat, lengkap dengan kuntum-kuntum hijau gelap yang berdenyut-denyut sinis dan batang tebal yang mengeluarkan suara derap berat di lantai linoleum. Setiap kali Agaton menoleh, brokoli itu semakin dekat, aroma khasnya yang agak bersahaja berubah menjadi ancaman olfaktori yang mencekik. Mimpi itu selalu berakhir tepat ketika salah satu kuntum raksasa itu nyaris menelannya utuh, meninggalkan Agaton dengan detak jantung pembalap Formula Satu dan rasa sayuran mentah yang samar di pangkal tenggorokannya.
+
+"Ini pasti pertanda," gumam Agaton pada dirinya sendiri, atau mungkin pada tumpukan jurnal botani usang yang menatapnya tanpa minat dari sudut ruangan. "Mimpi yang berulang dengan intensitas seperti ini tidak mungkin hanya gangguan pencernaan akibat makan malam kemarin." Makan malam kemarin adalah mi instan rasa rendang eksperimental yang ia coba 'tingkatkan' dengan menambahkan ekstrak alga biru-hijau. Mungkin ada benarnya juga soal pencernaan.
+
+Namun, Agaton Sumpeno bukan tipe orang yang mudah menyerah pada penjelasan rasional yang membosankan. Sebagai satu-satunya (sejauh yang ia tahu) Ahli Botani Onirik di belahan bumi selatan – sebuah gelar yang ia ciptakan sendiri setelah universitas menolak proposal risetnya tentang "Pengaruh Musik Dangdut Terhadap Pola Pertumbuhan Kaktus Saguaro" – ia percaya bahwa mimpi adalah jendela menuju... yah, sesuatu. Mungkin bukan jiwa, tapi setidaknya ke bagian pikiran yang bertanggung jawab atas pemilihan wallpaper yang buruk atau keinginan tiba-tiba untuk membeli mesin pembuat yoghurt di tengah malam.
+
+Mimpi brokoli ini, menurutnya, adalah pesan. Sebuah teka-teki yang dibungkus kuntum hijau. Dan benih brokoli... ah, benih! Tentu saja! Benih adalah awal dari segalanya dalam dunia botani. Mungkin mimpi itu menyuruhnya untuk fokus pada potensi, pada awal mula kehidupan tanaman. Atau mungkin ia hanya perlu makan lebih banyak serat. Sulit untuk memastikannya.
+
+Dengan semangat seorang penemu yang baru saja menemukan bahwa kaus kakinya tidak hilang tetapi hanya terbalik di dalam sepatu, Agaton bergegas ke lemari penyimpanannya. Lemari itu lebih mirip portal menuju dimensi lain yang dipenuhi kantong plastik berisi tanah kompos beraneka ragam, pot terakota retak, dan label tanaman yang tulisannya sudah pudar menjadi misteri arkeologis. Setelah perjuangan singkat melawan gulungan selang taman yang tampaknya memiliki dendam pribadi padanya, ia menemukan apa yang dicarinya: sebungkus kecil benih brokoli varietas 'Calabrese Agung', peninggalan dari proyek sampingan yang gagal tentang menciptakan brokoli berpendar dalam gelap.
+
+"Ini dia," bisik Agaton, memegang bungkus benih itu seolah-olah itu adalah artefak suci. "Awal dari jawaban. Atau setidaknya, awal dari sesuatu yang akan membuatku sibuk dan melupakan suara derap kuntum raksasa itu."
+
+Di atas meja laboratoriumnya yang penuh noda misterius dan cincin kopi purba, tergeletak sebuah pemberat kertas yang aneh. Benda itu berupa batu kehitaman seukuran kepalan tangan bayi, permukaannya tidak rata dan sedikit berkilauan jika terkena cahaya dari sudut tertentu. Agaton menemukannya bertahun-tahun lalu di antara barang-barang peninggalan kakeknya, seorang penjual pupuk keliling legendaris yang metode penjualannya melibatkan demonstrasi ledakan kecil dan janji-janji pertumbuhan tanaman yang spektakuler (yang jarang terpenuhi). Agaton menyukai bentuknya yang ganjil dan beratnya yang pas, sempurna untuk menahan tumpukan kertas agar tidak terbang setiap kali ia membuka jendela untuk mengusir bau eksperimen yang gagal. Ia tidak pernah benar-benar memikirkan asal-usul batu itu.
+
+## Simfoni untuk Sayuran
+
+Agaton menyiapkan pot kecil dengan khidmat, mengisiinya dengan campuran tanah kompos premium dan sedikit pasir sungai yang ia kumpulkan (secara teknis meminjam tanpa batas waktu) dari proyek pembangunan trotoar di ujung jalan. Ia menanam beberapa benih 'Calabrese Agung' dengan hati-hati, menepuk-nepuk tanah di atasnya seolah sedang menidurkan bayi yang rewel.
+
+Tapi menyiramnya dengan air biasa? Itu terlalu... biasa. Profesor Agaton Sumpeno tidak melakukan hal biasa. Ia memiliki metode. Metode yang ia sebut 'Penyiraman Sonik'. Teorinya, yang belum terbukti secara ilmiah namun ia yakini dengan sepenuh hati, adalah bahwa frekuensi suara tertentu dapat merangsang perkecambahan dan pertumbuhan tanaman. Dan frekuensi favoritnya adalah yang dihasilkan oleh musik polka Bavaria.
+
+Ia mengeluarkan pemutar kaset portabel model lama, sebuah artefak teknologi berwarna krem pudar dengan tombol-tombol besar yang memuaskan saat ditekan. Kaset pilihannya hari ini: "Helmut und die Fröhlichen Alpenhörner Spielen die Hits" (Helmut dan Terompet Alpen Ceria Memainkan Lagu-Lagu Hits). Dengan volume disetel ke tingkat 'sedang-mengganggu-tetangga', Agaton mengarahkan speaker kecil itu ke pot benih brokoli. Suara tuba yang riang dan akordeon yang energik memenuhi laboratorium sempit itu, memantul dari dinding-dinding yang dilapisi poster anatomi tumbuhan dan diagram siklus nitrogen yang rumit.
+
+Agaton menyenandungkan nada polka sambil menyiram benih dengan air suling menggunakan pipet laboratorium. "Tumbuhlah, kecilku," gumamnya di sela-sela suara 'oom-pah-pah'. "Tunjukkan padaku arti mimpi itu. Jadilah brokoli termegah, terindah, dan paling tidak mengancam yang pernah ada."
+
+Sementara itu, di apartemen sebelah, Bu Retno sedang mencoba berkonsentrasi pada hobinya yang terbaru: mengamati burung walet imajiner. Ia duduk di dekat jendela ruang tamunya, memegang teropong opera tua peninggalan almarhum suaminya (seorang akuntan yang hobinya mengumpulkan perangko bergambar jamur). Tidak ada burung walet sungguhan di lingkungan apartemen mereka yang padat beton, tentu saja. Tapi Bu Retno menemukan bahwa membayangkan mereka terbang meliuk-liuk di antara gedung-gedung jauh lebih memuaskan daripada menonton sinetron sore.
+
+Namun, konsentrasinya buyar. Suara musik aneh itu lagi. Musik yang terdengar seperti sirkus keliling yang terjebak di dalam mesin cuci, datang dari apartemen sebelah, kediaman Profesor Agaton yang eksentrik itu. Bu Retno, seorang pensiunan petugas sensus yang menghabiskan tiga dekade menghitung dan mengkategorikan populasi manusia dengan ketelitian seorang ahli bedah saraf, memiliki rasa ingin tahu yang tak terpuaskan dan kecurigaan alami terhadap segala sesuatu yang menyimpang dari norma statistik.
+
+"Polka?" gumam Bu Retno pada Schrödinger, kucingnya yang berbulu oranye dan memiliki kebiasaan menghilang secara misterius selama berjam-jam, hanya untuk muncul kembali di tempat yang paling tidak terduga, seperti di dalam keranjang cucian atau di atas lemari es. Schrödinger, yang saat ini sedang berada dalam fase 'ada' dan tidur pulas di pangkuan Bu Retno, hanya mengedipkan sebelah matanya sebagai tanggapan.
+
+"Musik itu terlalu ceria untuk pagi hari Senin," lanjut Bu Retno, menyipitkan matanya ke arah dinding yang memisahkan apartemennya dengan laboratorium Agaton. "Dan terlalu keras. Apa yang sedang dilakukan profesor aneh itu sekarang? Terakhir kali ia membuat suara bising seperti ini, ternyata dia sedang mencoba mengajari tanaman kaktusnya cara bermain terompet saku." Bu Retno menghela napas. Ia mengambil buku catatan kecil bersampul motif rajutan sweter – buku yang dulunya berisi instruksi pola rajut syal rumit, kini dialihfungsikan menjadi jurnal investigasi tetangga. Ia menulis: *Senin, 09:15. Subjek A (Prof. Agaton) memutar musik polka dengan volume mencurigakan. Potensi: Ritual pemujaan sayuran? Eksperimen sonik ilegal? Latihan dansa rahasia? Perlu investigasi lebih lanjut.*
+
+## Pertumbuhan yang Meresahkan
+
+Hari-hari berlalu. Musik polka terus mengalun dari apartemen Agaton pada jam-jam yang tidak terduga, kadang diselingi oleh suara dengungan rendah atau bunyi 'bip' elektronik yang aneh. Agaton sendiri tampak semakin bersemangat sekaligus cemas. Benih brokolinya telah berkecambah, itu pasti. Tapi pertumbuhannya... sungguh di luar dugaan.
+
+Tanaman itu tumbuh dengan kecepatan yang membuat bambu terlihat seperti pemalas kronis. Dalam tiga hari, tingginya sudah mencapai lutut Agaton. Tapi bentuknya sama sekali tidak menyerupai brokoli. Batangnya meliuk-liuk seperti pipa ledeng yang dipasang oleh tukang mabuk, daun-daunnya berbentuk seperti sarung tangan oven berwarna hijau kebiruan, dan alih-alih kuntum brokoli, di puncaknya mulai terbentuk struktur aneh yang menyerupai... sangkakala perunggu yang penyok?
+
+"Ini tidak benar," gumam Agaton, mengamati tanaman itu dengan campuran kekaguman dan ketakutan. Ia mencoba membandingkannya dengan semua buku referensi botani miliknya, bahkan yang paling esoteris sekalipun (termasuk "Tanaman Karnivora Antardimensi: Panduan Lapangan"). Tidak ada yang cocok. Tanaman ini adalah anomali biologis yang dibalut misteri sonik.
+
+Yang lebih aneh lagi, tanaman itu tampaknya bereaksi terhadap musik. Ketika musik polka diputar, 'daun' sarung tangan ovennya bergetar lembut, dan struktur mirip sangkakala di puncaknya mengeluarkan dengungan rendah yang harmonis (atau setidaknya, tidak terlalu sumbang). Ketika Agaton mencoba mengganti kaset dengan musik klasik (Mozart), tanaman itu tampak 'cemberut', daun-daunnya terkulai lesu. Ketika ia mencoba heavy metal, tanaman itu bergetar hebat seolah-olah akan meledak. Polka, tampaknya, adalah pilihan yang tepat.
+
+Kegembiraan awal Agaton mulai digantikan oleh kepanikan ringan. Tanaman itu terus tumbuh. Sekarang tingginya sudah mencapai pinggangnya, dan struktur sangkakalanya semakin besar dan rumit, menyerupai bagian dari mesin uap kuno yang dirancang oleh seniman surealis. Apartemen laboratoriumnya yang sudah sempit terasa semakin sesak. Ia harus memindahkan beberapa tumpukan jurnal hanya agar tanaman itu punya ruang untuk 'bernapas' (atau apa pun yang dilakukannya). Dan baunya... tanaman itu mengeluarkan aroma samar yang mengingatkan Agaton pada kombinasi kaus kaki basah, debu loteng, dan sedikit aroma vanila.
+
+Sementara itu, investigasi Bu Retno semakin intens. Ia berhasil mengintip melalui lubang kunci apartemen Agaton (setelah insiden 'tidak sengaja' menjatuhkan bros rajutnya tepat di depan pintu Agaton). Apa yang dilihatnya hanya menambah kecurigaannya. Ia melihat siluet tanaman raksasa yang aneh, diterangi oleh cahaya ungu lembut (lampu tumbuh khusus milik Agaton), sementara musik polka menghentak-hentak.
+
+"Sudah kuduga!" bisik Bu Retno pada Schrödinger (yang kali ini memilih untuk 'tidak ada', mungkin sedang melakukan perjalanan astral ke pabrik makanan kucing). "Itu bukan tanaman biasa. Itu pasti... semacam portal! Atau mungkin kepompong alien! Profesor itu dalam bahaya!"
+
+Ia kembali ke apartemennya, tekadnya bulat. Ia harus menyelamatkan Profesor Agaton dari cengkeraman entitas botani misterius ini. Persenjataannya? Sebuah payung golf tua bermotif tartan yang gagangnya terbuat dari baja solid (warisan lain dari almarhum suaminya, seorang pegolf yang sangat buruk tapi sangat menyukai perlengkapan mahal) dan sebotol semprotan anti-serangga ukuran jumbo dengan label "Pembasmi Super Kuat – Dijamin Membasmi Apapun Yang Bergerak (dan Mungkin Beberapa Yang Tidak)". Semprotan ini mengandung formula rahasia yang dikembangkan oleh keponakannya yang bekerja di industri pestisida, kabarnya mengandung ekstrak mint langka dari pegunungan Andes yang sangat ampuh mengusir bahkan kecoa paling nekat sekalipun. Bu Retno menyimpannya untuk keadaan darurat ekstrem, seperti serangan semut api atau, tampaknya, invasi alien berbasis tumbuhan.
+
+## Buku Catatan Kakek dan Batu Pemberat Kertas
+
+Di tengah kepanikannya yang semakin menjadi tentang tanaman yang kini sudah hampir menyentuh langit-langit apartemennya, Agaton melakukan apa yang selalu ia lakukan saat stres: bersih-bersih secara kompulsif. Atau lebih tepatnya, memindahkan tumpukan barang dari satu tempat ke tempat lain dalam upaya menciptakan ilusi keteraturan. Saat memindahkan setumpuk buku catatan tua milik kakeknya (yang ia simpan lebih karena nilai sentimental daripada isi ilmiahnya), salah satu buku terjatuh dan terbuka di halaman yang sudah menguning.
+
+Tulisan tangan kakeknya yang miring dan penuh coretan menarik perhatian Agaton. Judul di bagian atas halaman itu: "Resep Pupuk Pertumbuhan Super Cepat nan Meragukan (Versi 3.7b - Mungkin Berhasil Kali Ini?)". Agaton membacanya dengan alis terangkat. Resep itu melibatkan bahan-bahan yang sangat tidak lazim: kotoran kelelawar albino, air rendaman kaus kaki pemain sepak bola (kiri saja), tiga tetes embun pagi dari daun talas ungu, dan... "sejumput serbuk Batu Ajaib dari Belakang Warung Soto Pak Kumis".
+
+Agaton terdiam. Batu Ajaib? Ia melirik ke meja laboratoriumnya. Ke pemberat kertas hitam aneh itu. Mungkinkah? Kakeknya memang dikenal suka mengumpulkan benda-benda aneh dalam perjalanannya menjual pupuk. Mungkinkah batu itu adalah... meteorit? Dan mungkinkah... tanpa sadar... sedikit serbuk dari batu itu tercampur ke dalam tanah kompos yang ia gunakan untuk menanam benih brokoli sialan itu?
+
+Sebuah sensasi dingin merayapi tulang punggung Agaton. Ia ingat pernah secara tidak sengaja menjatuhkan batu itu beberapa minggu lalu, dan ada sedikit serpihan hitam yang terlepas. Ia menyapunya begitu saja, mungkin tercampur dengan persediaan tanahnya. Batu yang selama ini tergeletak di depan matanya, dianggap sebagai pemberat kertas biasa, ternyata adalah komponen kunci dari eksperimen tak disengaja yang kini memenuhi apartemennya.
+
+Informasi baru ini mengubah segalanya. Ini bukan campur tangan mistis dari mimpi brokoli. Ini bukan invasi alien botani. Ini adalah hasil dari resep pupuk gila dari kakeknya yang eksentrik, yang secara tidak sengaja ia aktifkan dengan kombinasi tanah yang terkontaminasi serbuk meteorit dan stimulasi sonik dari musik polka Bavaria. Logika absurd ini, anehnya, terasa sangat menenangkan bagi Agaton. Masih aneh, tentu saja, tapi setidaknya ada penjelasan ilmiah (atau pseudo-ilmiah) yang bisa dipegang.
+
+Tanaman itu bukan brokoli mimpi buruk. Itu adalah... sesuatu yang lain. Sesuatu yang lahir dari kebetulan kosmik dan selera musik yang buruk.
+
+## Operasi Penyelamatan dan Gelembung Beraroma Petai
+
+Tepat ketika Agaton sedang merenungkan implikasi penemuannya, terdengar suara gebrakan keras di pintu apartemennya. Lalu suara dobrakan yang lebih keras, diikuti oleh pekikan perang yang anehnya bernada tinggi.
+
+"Profesor! Bertahanlah! Bantuan datang!" Suara itu tak salah lagi milik Bu Retno.
+
+Pintu apartemen Agaton, yang lebih terbiasa menahan getaran musik polka daripada serangan fisik, menyerah dengan bunyi retakan kayu yang menyedihkan. Bu Retno menyerbu masuk, payung golf teracung seperti pedang, mata menyala dengan semangat kepahlawanan yang salah arah. Di belakangnya, ia memegang kaleng semprotan anti-serangga raksasa.
+
+"Jangan takut, Profesor!" seru Bu Retno, matanya melebar melihat tanaman raksasa mirip sangkakala yang kini mendominasi ruangan. "Aku akan mengusir monster kubis ini!"
+
+"Bu Retno! Tunggu! Ini tidak seperti yang Ibu pikirkan!" Agaton mencoba mencegah, tetapi terlambat.
+
+Dengan teriakan "Basmi kau, alien hijau!", Bu Retno menyemprotkan cairan anti-serangga langsung ke arah 'batang' tanaman aneh itu. Udara seketika dipenuhi aroma mint yang sangat kuat, begitu menusuk hidung hingga Agaton terbatuk-batuk.
+
+Reaksi tanaman itu seketika dan sama sekali tidak terduga. Bukannya layu atau menjerit kesakitan (seperti yang mungkin diharapkan dari 'monster kubis'), tanaman itu mulai bergetar hebat. Struktur mirip sangkakala di puncaknya berdenyut dengan cahaya hijau lembut, dan kemudian, dengan suara 'plop' yang lembut, tanaman itu mulai mengeluarkan... gelembung sabun.
+
+Bukan gelembung sabun biasa. Gelembung-gelembung ini berwarna-warni seperti pelangi, berkilauan indah di bawah cahaya lampu tumbuh, dan melayang-layang memenuhi ruangan. Dan aromanya... oh, aromanya. Bukan aroma mint dari semprotan Bu Retno. Bukan juga aroma kaus kaki basah dari tanaman itu sendiri. Gelembung-gelembung itu mengeluarkan aroma yang sangat kuat, sangat khas, dan sangat... Indonesia. Aroma petai.
+
+"Apa... apa yang terjadi?" Bu Retno tergagap, menurunkan payung golfnya, wajahnya menunjukkan kebingungan total. Semprotan anti-serangganya terlepas dari genggamannya.
+
+Agaton, setelah pulih dari kejutan awal, mulai menghubungkan titik-titik terakhir. Ekstrak mint langka dari Andes dalam semprotan Bu Retno! Itu pasti pemicu terakhir! Kombinasi serbuk meteorit, stimulasi polka, dan kini, ekstrak mint eksotis itu telah mengubah tanaman hasil rekayasa tak sengaja ini menjadi... mesin pembuat gelembung sabun beraroma petai.
+
+Gelembung-gelembung itu terus mengalir keluar dari tanaman, memenuhi apartemen Agaton, lalu meluap ke koridor. Dalam hitungan menit, seluruh lantai apartemen dipenuhi gelembung pelangi beraroma petai yang melayang-layang dengan riang. Beberapa penghuni lain membuka pintu mereka dengan penasaran, lalu mundur lagi dengan ekspresi campuran antara geli dan mual.
+
+## Kesimpulan yang Bersih (dan Berbau)
+
+Kekacauan gelembung petai itu akhirnya menarik perhatian pihak yang berwenang, dan juga, secara kebetulan, seorang eksekutif dari perusahaan pembersih multinasional "Kinclong Jaya GlobalCorp" yang kebetulan sedang mengunjungi kerabatnya di gedung apartemen yang sama. Eksekutif ini, seorang pria bernama Pak Santoso yang memiliki hidung bisnis setajam silet dan kepekaan terhadap aroma pasar yang unik, langsung mengenali potensi dalam bencana aneh ini.
+
+Setelah gelembung-gelembung itu secara ajaib membersihkan noda kopi purba di karpet koridor dan membuat ubin kamar mandi berkilau seperti baru (meskipun meninggalkan aroma petai yang samar), Pak Santoso melihat peluang emas. Ia mendekati Agaton (yang saat itu sedang mencoba menjelaskan teori meteorit-polka-mint kepada petugas keamanan gedung yang tampak sangat skeptis) dan menawarkan kontrak yang sangat fantastis untuk hak eksklusif atas 'formula pembersih gelembung petai' tersebut.
+
+Agaton, yang tidak pernah membayangkan mimpi buruk brokolinya akan berakhir dengan kesepakatan bisnis bernilai jutaan, menerima tawaran itu dengan linglung. Tanaman aneh itu (yang kini dijuluki 'Si Petai Pop') dengan hati-hati dipindahkan ke fasilitas riset Kinclong Jaya, di mana ia terus menghasilkan gelembung pembersih super efektif diiringi alunan polka nonstop.
+
+Dan Bu Retno? Setelah menyadari kesalahannya (dan sedikit malu karena hampir membasmi sumber kekayaan baru tetangganya dengan semprotan serangga), ia menemukan panggilan baru. Dengan pengalamannya dalam berurusan dengan publik (meskipun biasanya dalam konteks sensus) dan imajinasinya yang tak terbatas, ia ditawari posisi sebagai Manajer Humas untuk produk baru tersebut. Tugas utamanya: meyakinkan dunia bahwa sabun pembersih terbaik adalah yang membuat rumah Anda berbau seperti baru saja ada pesta lalapan besar-besaran. Anehnya, ia sangat pandai dalam pekerjaan itu.
+
+Profesor Agaton Sumpeno tidak pernah lagi bermimpi buruk tentang brokoli raksasa. Mimpi buruknya sekarang lebih tentang rapat dewan direksi, laporan kuartalan, dan mencoba menjelaskan kepada departemen pemasaran mengapa nama ilmiah 'Petaius Bubblificans Sonicus' kurang menarik dibandingkan 'Kinclong Petai Pop'. Ia menyadari bahwa mimpi buruk sesungguhnya bukanlah dikejar sayuran, melainkan realitas absurd dari kesuksesan yang datang dengan cara paling aneh, lahir dari benih ketakutan irasional, pupuk meteorit, dan simfoni polka Bavaria. Setidaknya, apartemennya sekarang sangat bersih. Sangat, sangat bersih. Dan sedikit berbau petai.
+
+---
+**Illustration:** "A cramped, messy laboratory apartment overflowing with giant, iridescent, petai-smelling soap bubbles floating everywhere. In the center, a bizarre, giant plant resembling a twisted, green-blue brass instrument with oven-mitt-shaped leaves is emitting the bubbles. Professor Agaton Sumpeno, a nerdy man in periodic table pajamas, looks bewildered amidst the bubbles. Bu Retno, an elderly woman, stands frozen in the doorway holding a golf club and a giant can of bug spray, her face a mask of comical shock and confusion as bubbles pop gently around her. A small black meteorite sits innocuously as a paperweight on a nearby cluttered desk."

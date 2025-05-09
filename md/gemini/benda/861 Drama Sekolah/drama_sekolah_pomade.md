@@ -1,0 +1,64 @@
+# Kegemilangan Minyak Rambut di Koridor Berdecit
+
+## Tradisi Luhur (atau Mungkin Hanya Kebiasaan Aneh) di SMA Negeri 13 Pararel
+
+SMA Negeri 13 Pararel, sebuah institusi pendidikan yang namanya saja sudah menyiratkan kemungkinan adanya versi lain yang lebih waras di dimensi sebelah, punya satu tradisi yang lebih penting daripada upacara bendera, ujian nasional, atau bahkan kantin Bu Tumini yang legendaris dengan misteri bakwan isi bautnya. Tradisi itu adalah perebutan Piala Jambul Juwita Adi Busana Rambut Se-Alam Koridor, sebuah ajang tahunan yang tingkat keseriusannya mendekati negosiasi perjanjian nuklir antarnegara, hanya saja melibatkan lebih banyak gel rambut dan sedikit sekali uranium.
+
+Saya, Guntur Halilintar Saputra—nama yang diberikan orang tua saya dengan optimisme berlebihan akan masa depan meteorologis saya, padahal kenyataannya saya lebih sering menghasilkan gerimis ide daripada badai prestasi—adalah salah satu pengamat setia, kalau bukan korban tidak langsung, dari kegilaan tahunan ini. Bukan, saya tidak ikut serta. Terakhir kali saya mencoba menata rambut, hasilnya lebih mirip sarang burung dara pasca-tawuran daripada gaya rambut manusia beradab. Tapi obsesi sekolah pada jambul yang sempurna, klimis mengkilap, dan menentang gravitasi dengan keangkuhan arsitektural, adalah sesuatu yang, yah, menular. Seperti flu, tapi lebih lengket dan beraroma kelapa sintetis.
+
+Pusat dari seluruh kosmos per-jambul-an ini, tentu saja, adalah benda keramat bernama pomade. Bukan sembarang pomade. Di lorong-lorong SMA 13 Pararel yang temboknya mengelupas menampilkan lapisan cat warna absurd dari era-era sebelumnya (termasuk fase 'hijau lumut depresi' tahun 80-an), beredar bisik-bisik tentang merek-merek pomade dengan kekuatan mistis. Ada yang katanya bisa membuat rambut sekeras baja ringan, ada yang menjanjikan kilau yang mampu memantulkan masa depan cerah (atau setidaknya sinar lampu neon koridor), dan ada pula yang dirumorkan mengandung feromon musang langka untuk memikat hati juri (yang kebetulan salah satunya memelihara tiga ekor musang albino).
+
+## Kegilaan Pra-Kompetisi dan Aroma Misterius
+
+Tahun ini, tensinya terasa berbeda. Lebih pekat. Mungkin karena Raden Mas Klimis Sentosa III, juara bertahan tiga tahun berturut-turut yang gaya rambutnya selalu terlihat seperti baru keluar dari mesin cetak 3D berpresisi tinggi, mendapat penantang serius. Namanya Agni Membara. Seorang siswi pindahan dari sekolah antah-berantah (rumornya dari sekolah khusus anak diplomat yang bosan dengan politik global dan beralih ke politik rambut) yang jambulnya, oh, jambulnya! Bukan sekadar jambul, itu adalah sebuah pernyataan eksistensial dalam bentuk keratin. Menjulang, melengkung dengan sudut mustahil, dan kadang-kadang, kalau cahaya sedang pas, tampak mengeluarkan percikan api kecil. Setidaknya, begitulah yang saya lihat, walau teman sebangku saya, Parto Kleptomania (nama panggilan, bukan diagnosis resmi, setidaknya belum), bersikeras itu hanya pantulan dari kawat giginya yang baru dipasang.
+
+Suasana sekolah jadi mirip pasar saham menjelang krisis. Para kontestan berlatih di sudut-sudut tersembunyi, kamar mandi jadi studio dadakan, dan aroma berbagai macam pomade bercampur di udara menciptakan koktail olfaktori yang membingungkan hidung dan, kemungkinan besar, merusak lapisan ozon lokal. Ada yang bau vanila campur bensin, ada yang seperti hutan pinus setelah hujan deterjen, dan ada yang… aneh. Bau yang samar-samar, agak tengik, tapi familiar. Bau yang sering tercium di dekat ruang petugas kebersihan.
+
+Ah, Pak Bejo Santoso. Petugas kebersihan kami yang legendaris. Legendaris bukan karena prestasinya membersihkan, tapi karena kemampuannya untuk muncul di tempat yang paling tidak terduga dengan ekspresi wajah datar yang sama, entah saat menemukan grafiti filosofis di toilet pria ("Cogito ergo sum… uk wastafel mampet") atau saat melerai perkelahian antar-geng pecinta K-Pop vs J-Rock di lapangan basket. Pak Bejo selalu membawa kaleng kecil penyok berwarna hijau pudar. Isinya, sejauh yang saya tahu, adalah semacam minyak atau pelumas untuk engsel pintu atau mungkin untuk mengusir tikus-tikus berfilsafat yang sering nongkrong di gudang. Baunya? Ya, bau aneh itulah. Saya pernah hampir menginjak kaleng itu sekali, dan baunya menempel di sol sepatu saya selama tiga hari, membuat kucing-kucing liar menatap saya dengan penuh curiga. Saya yakin sekali itu cuma pelumas murahan, Cap Kecoak Terbang atau semacamnya. Tidak mungkin benda itu ada hubungannya dengan Piala Jambul Juwita. Tentu saja tidak.
+
+## Intrik di Ruang Ganti yang Lengket
+
+Hari-H. Udara terasa berat, bukan hanya karena kelembaban tropis tapi juga karena lapisan hairspray kolektif yang menyelimuti sekolah seperti kubah tak terlihat. Ruang ganti di belakang panggung aula—yang biasanya berfungsi sebagai gudang alat musik rusak dan arsip surat cinta yang gagal terkirim—disulap menjadi arena gladiator pra-pertandingan. Cermin-cermin retak dipasang seadanya, lampu neon berkedip-kedip dramatis, dan lantai lengket oleh tumpahan berbagai produk penata rambut.
+
+Saya berhasil menyelinap masuk, berbekal kartu pers palsu dari klub majalah dinding sekolah (yang oplahnya hanya tiga eksemplar, dua di antaranya dibeli oleh ibu saya). Suasananya tegang. Raden Mas Klimis Sentosa III sedang bermeditasi di sudut, dua asisten pribadinya (yang juga anggota tim debat sekolah, mungkin untuk argumen gaya rambut) memijat pelipisnya. Di sudut lain, Agni Membara sedang menatap cermin dengan intensitas seorang ilmuwan nuklir yang akan membelah atom, tangannya bergerak cepat mengaplikasikan sesuatu dari wadah hitam polos tanpa merek.
+
+Tiba-tiba, terdengar jeritan. Bukan jeritan kesakitan, lebih seperti jeritan frustrasi eksistensial yang hanya bisa dipahami oleh mereka yang pernah mengalami bencana rambut parah. Salah satu kontestan, Budi Prakoso (yang tahun lalu mencoba gaya "Ombak Tsunami" tapi hasilnya lebih mirip "Mie Instan Gagal Tiris"), menemukan wadah pomade favoritnya kosong melompong. Padahal tadi masih penuh. Lalu, kontestan lain mengeluh pomadenya berubah warna jadi ungu neon. Kekacauan merebak. Tuduhan sabotase beterbangan liar seperti konfeti basi.
+
+Saya, dengan insting jurnalisme investigatif (atau mungkin hanya hidung yang terlalu ingin tahu), mulai mengamati sekitar. Anehnya, di tengah kekacauan itu, saya melihat Pak Bejo sedang mengepel lantai di sudut ruangan, tampak tak terganggu. Dia hanya bersenandung pelan sebuah lagu dangdut lawas sambil sesekali mengangguk pada kaleng hijau pudar kesayangannya yang tergeletak di samping ember. Fokus saya terpecah. Di satu sisi, drama pomade yang hilang dan berubah warna. Di sisi lain, Pak Bejo dan kaleng hijaunya. Mana yang lebih penting? Tentu saja drama pomade! Siapa peduli petugas kebersihan dan pelumas kecoaknya?
+
+## Puncak Jambul dan Fisika Terapan
+
+Kompetisi dimulai. Juri sudah duduk di meja kehormatan: Kepala Sekolah, Bapak Drs. Bambang Gumbira M.Pd (yang senyumnya lebih kaku dari rambut disasak), Ibu Susi Susanti S.Si (guru Fisika yang membawa busur derajat dan anemometer untuk mengukur hambatan angin jambul), dan Bintang Tamu Kejutan: Mantan artis cilik tahun 90-an yang kini jadi motivator bisnis MLM produk pelangsing perut berbasis getah pohon karet. Sungguh panel yang kompeten.
+
+Satu per satu kontestan maju. Ada gaya "Borobudur Miniatur", "Pusaran Angin Kiri", bahkan "Simulasi Big Bang dalam Skala Kepala". Penonton bersorak, lampu sorot menyilaukan, dan aroma hairspray semakin menyesakkan. Raden Mas Klimis Sentosa III tampil memukau dengan gaya terbarunya, "Konstruksi Jembatan Suramadu di Atas Dahi", sebuah mahakarya teknik sipil rambut yang presisi dan berkilau.
+
+Lalu, giliran Agni Membara. Dia berjalan tenang ke tengah panggung. Rambutnya… masih biasa saja. Penonton berbisik. Apakah dia menyerah? Tapi kemudian, dengan gerakan teatrikal, dia mengeluarkan sebuah sisir antik dan sebuah… kaleng hijau pudar penyok? Mirip sekali dengan milik Pak Bejo! Dia membuka kaleng itu, mengambil sedikit isinya yang tampak seperti gel bening kehijauan, dan dalam sekejap, dengan beberapa gerakan cepat dan presisi nan mustahil, rambutnya bertransformasi. Menjulang tinggi, membentuk spiral ganda yang kompleks, berkilauan dengan cahaya aneh, dan di puncaknya, tampak seperti ada aurora borealis mini yang menari-nari. Ibu Susi sampai menjatuhkan anemometernya. Bapak Kepala Sekolah lupa cara tersenyum kaku. Motivator MLM itu langsung mencoba merekrut Agni untuk jadi duta produk barunya: "Serum Rambut Anti-Gravitasi Berbasis Karet".
+
+Penonton terpana. Saya pun. Itu… itu Minyak Kinyis-Kinyis Cap Kecoak Terbang! Saya yakin! Bau samar tengik itu sampai ke hidung saya di barisan penonton. Bagaimana mungkin?!
+
+## Pengungkapan Tak Terduga di Bawah Kilau Jambul
+
+Saat juri sedang berdebat sengit (Ibu Susi mencoba menghitung persamaan Navier-Stokes untuk aliran udara di sekitar jambul Agni), tiba-tiba terdengar suara dari pengeras suara. Bukan suara MC. Tapi suara yang dalam, tenang, dan sedikit serak. Suara Pak Bejo.
+
+"Ehem. Tes. Satu dua tiga. Pel lantai sudah, sekarang waktunya klarifikasi."
+
+Semua mata tertuju pada Pak Bejo yang kini berdiri di samping meja juri, masih memegang gagang pelnya. Dia menunjuk ke arah Agni dan kaleng hijaunya.
+
+"Itu," katanya dengan nada datar. "Adalah Minyak Kinyis-Kinyis Cap Kecoak Terbang Asli. Formula rahasia keluarga, diwariskan turun-temurun."
+
+Aula hening. Kepala Sekolah mencoba mengatakan sesuatu tapi hanya bunyi 'ngok' yang keluar.
+
+Pak Bejo melanjutkan, "Nama asli saya bukan Bejo Santoso. Itu nama samaran untuk menghindari kejaran fans dan paparazzi pomade. Nama asli saya adalah Raden Mas Aryo Jambulingga VII, juara bertahan Piala Jambul Juwita selama 15 tahun di era 70-an dan 80-an, sebelum saya memalsukan… eh, maksud saya, memutuskan pensiun dini untuk mencari makna hidup yang lebih… bersih."
+
+Dia menatap Agni dengan bangga. "Dan Agni Membara ini… adalah cucu murid dari rival abadi saya, Maestro Sanggul Kilat dari Cikini. Saya memberinya sedikit 'bantuan teknis' berupa pasokan terbatas formula rahasia saya, hanya untuk melihat apakah darah seni rambut masih mengalir deras di generasi sekarang."
+
+Jadi… Pak Bejo adalah legenda yang hilang? Dan pomade Cap Kecoak Terbang itu adalah artefak suci dunia perjambulan? Dan sabotase tadi? "Oh, itu?" kata Pak Bejo santai, seolah membaca pikiran saya. "Saya hanya sedikit 'mengkalibrasi ulang' beberapa produk pesaing. Anggap saja uji kelayakan produk. Ternyata banyak yang tidak tahan banting, ya?" Dia mengangkat bahu.
+
+Saya tercengang. Selama ini saya mengira Pak Bejo hanya petugas kebersihan biasa. Ternyata dia adalah dalang di balik tirai, sang Maestro Jambul yang menyamar! Semua detail kecil—kaleng hijau, kehadirannya yang tiba-tiba, bau aneh itu—semua adalah petunjuk yang saya abaikan karena terbutakan oleh asumsi saya sendiri. Narator macam apa saya ini? Lebih buruk dari majalah dinding sekolah.
+
+Agni Membara akhirnya dinyatakan sebagai juara, bukan hanya karena jambulnya yang spektakuler, tapi juga karena Ibu Susi berhasil membuktikan bahwa jambulnya menciptakan zona bertekanan rendah yang secara teoritis bisa membantu efisiensi pendinginan otak sebesar 0.05%. Raden Mas Klimis Sentosa III menerima kekalahannya dengan sedikit kurang anggun, menuduh Pak Bejo melakukan "intervensi supranatural berbasis kecoak".
+
+Dan saya? Saya pulang dengan kepala penuh pertanyaan dan aroma samar Minyak Kinyis-Kinyis yang sepertinya akan menghantui penciuman saya selamanya. Tradisi Piala Jambul Juwita di SMA Negeri 13 Pararel ternyata jauh lebih rumit, dan jauh lebih lengket, daripada yang pernah saya bayangkan. Mungkin tahun depan saya akan mencoba ikut. Siapa tahu, bakat terpendam saya bukan di meteorologi, tapi di seni menantang gravitasi dengan bantuan minyak beraroma serangga terbang. Atau mungkin tidak. Mungkin saya akan tetap jadi pengamat yang tidak bisa diandalkan ini saja.
+
+---
+**Illustration:** "A surreal high school hair competition stage. Center stage, a girl named Agni Membara has an impossibly tall, spiraling, glowing green pompadour hairstyle that seems to defy gravity, with miniature aurora borealis effects at the peak. Next to the judges' table (a stern-looking principal, a physics teacher holding complex measuring tools, a cheesy motivational speaker), stands a humble school janitor, Pak Bejo, holding a mop and pointing proudly at Agni. He's revealing his secret identity as a legendary hair maestro. In the background, other students display bizarre hairstyles like miniature temples and whirlpools. The floor is slightly sticky-looking. The overall mood is absurd, chaotic, and brightly lit under stage lights, capturing the ridiculousness of the event. Style: slightly cartoonish, vibrant colors, Douglas Adams-esque visual humor."

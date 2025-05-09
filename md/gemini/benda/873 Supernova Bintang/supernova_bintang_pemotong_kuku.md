@@ -1,0 +1,74 @@
+# Tragedi Kutikula Kosmik
+
+## Sebuah Kehilangan yang Biasa Saja
+
+Semua ini, menurut catatan arsip galaksi nomor 7-Gamma-Klopstock-Primus yang agak berdebu dan berbau samar seperti keju tua yang ditinggalkan terlalu lama di bawah sinar matahari ungu, dimulai dengan sebuah insiden yang sangat, sangat biasa. Di Stasiun Antariksa Orbita-Zetta, sebuah konstruksi megah yang mengorbit planet biru kehijauan yang mayoritas penduduknya masih percaya bahwa topi digital adalah ide bagus, seorang petugas pemeliharaan tingkat rendah bernama Glar kehilangan sesuatu.
+
+Glar bukanlah sosok heroik. Dia cenderung membungkuk, memiliki koleksi noda saus misterius di seragamnya, dan antusiasmenya terhadap pekerjaan—yang sebagian besar melibatkan penggantian bohlam neutrino dan membersihkan lumut sintetis dari ventilasi—bisa digambarkan paling baik sebagai 'minimal'. Namun, hari itu, Glar kehilangan sesuatu yang sangat pribadi, sesuatu yang telah menemaninya melewati tiga siklus rotasi stasiun dan setidaknya dua reorganisasi departemen yang membingungkan: pemotong kuku kesayangannya.
+
+Ini bukan sembarang pemotong kuku. Oh, tidak. Menurut keterangan Glar yang sedikit tidak koheren kepada Komite Penyelidik Benda Hilang Sektor Gamma (KPBBHSG) beberapa waktu kemudian, pemotong kuku itu adalah model 'Kliptastik 3000', edisi terbatas dengan pegangan berbahan *griptonium* palsu dan bilah yang dilapisi *kromium-kuasi* yang konon bisa memotong kuku jempol kaki spesies G'narthian (sebuah prestasi yang belum pernah diuji Glar, karena G'narthian terakhir yang terlihat di sektor ini telah pergi setelah insiden memalukan yang melibatkan mesin penjual otomatis dan selai kacang). Pemotong kuku itu memiliki goresan kecil di dekat engselnya, kenang-kenangan dari suatu sore ketika Glar mencoba membuka paket biskuit keras kepala dengannya. Itu adalah bagian dari dirinya, atau setidaknya, bagian dari rutinitas kebersihan pribadinya yang jarang namun penting.
+
+Kehilangannya terjadi di Sektor Pembuangan Limbah 7B, sebuah area yang terkenal karena aromanya yang menantang dan kecenderungannya untuk 'memakan' barang-barang kecil yang tidak dijaga. Glar sedang mencoba memperbaiki panel kontrol yang berkedip-kedip dengan pesan samar "ERROR: KELEBIHAN ENTROPI TEH" ketika pemotong kuku itu, yang diletakkannya dengan ceroboh di atas konsol, entah bagaimana berhasil meluncur, memantul dari robot pembersih Zorp-Unit 7 yang kebetulan lewat sambil bersenandung lagu mars droidik yang sumbang, dan menghilang ke dalam saluran pembuangan vakum darurat yang—tentu saja—seharusnya tidak aktif.
+
+Glar menghela napas panjang, jenis helaan napas yang hanya bisa dihasilkan oleh seseorang yang baru saja kehilangan alat manikur favoritnya ke dalam kehampaan ruang angkasa yang dingin dan tidak peduli. "Oh, merepotkan," gumamnya, sebelum kembali fokus pada pesan error teh yang membingungkan itu. Dia akan membeli yang baru nanti. Mungkin. Jika dia ingat.
+
+## Fisika yang Agak Memalukan
+
+Sejarah alam semesta dipenuhi dengan kebetulan-kebetulan aneh. Sebutir pasir yang salah tempat bisa memulai longsoran salju, kepakan sayap kupu-kupu bisa memicu badai (meskipun ahli meteorologi kuantum masih memperdebatkan detailnya, terutama jika kupu-kupunya memakai sepatu bot kecil), dan, seperti yang akan segera terungkap, sebuah pemotong kuku Kliptastik 3000 yang meluncur dengan kecepatan tinggi melalui ruang hampa bisa... yah, melakukan sesuatu yang agak dramatis.
+
+Pemotong kuku malang itu, setelah perjalanan singkat namun penuh gejolak melalui sistem pembuangan Orbita-Zetta (yang, menurut beberapa insinyur, dirancang oleh seseorang yang jelas-jelas memiliki dendam terhadap pipa lurus), terlontar ke luar angkasa dengan kecepatan yang cukup untuk membuatnya menjadi proyektil antarplanet minor.
+
+Di sinilah fisika mulai menjadi sedikit... memalukan. Sebagian besar objek kecil yang terlontar ke luar angkasa hanya akan melayang tanpa tujuan, mungkin menabrak satelit komunikasi yang tidak beruntung atau berakhir sebagai debu kosmik. Namun, pemotong kuku Glar memiliki nasib yang berbeda. Entah bagaimana, mungkin karena lapisan *kromium-kuasi* yang unik atau bentuk aerodinamisnya yang tidak disengaja, ia memasuki jalur yang sangat tidak mungkin menuju bintang raksasa merah terdekat, Betelgeuse VII.
+
+Betelgeuse VII sudah agak rewel belakangan ini. Seperti bintang tua pada umumnya, ia mengalami fluktuasi kecerahan, semburan gas sesekali, dan kecenderungan umum untuk menggerutu secara gravitasional. Para astrofisikawan galaksi telah memantaunya, mencatat perilakunya dalam jurnal-jurnal ilmiah yang sangat membosankan, dan memperkirakan bahwa ia mungkin akan—suatu hari nanti dalam beberapa juta tahun ke depan—mengakhiri hidupnya dalam ledakan supernova yang spektakuler.
+
+Namun, tidak ada model standar fisika bintang yang memperhitungkan dampak kinetik dari alat pedikur seberat 30 gram yang bergerak dengan kecepatan relativistik rendah. Ketika pemotong kuku Kliptastik 3000 itu, setelah perjalanan yang entah bagaimana menghindari tabrakan dengan asteroid, komet, dan setidaknya satu kapal pesiar mewah antarplanet yang hilang, akhirnya menghantam lapisan luar atmosfer Betelgeuse VII yang sudah tidak stabil, ia bertindak seperti... yah, seperti pemotong kuku yang menghantam bintang super raksasa.
+
+Efeknya, secara teknis, hampir tidak ada. Seperti setitik debu di samudra api. Namun, dalam tarian kosmik ketidakstabilan yang rumit, setitik debu itu mendarat di tempat yang *sangat* salah pada waktu yang *sangat* salah. Pikirkan seperti menjatuhkan sebutir beras ke dalam tumpukan kartu yang sudah goyah, atau membisikkan kata "pajak" kepada seorang akuntan yang terlalu banyak bekerja. Hantaman kecil itu memicu reaksi berantai yang tidak proporsional. Gelombang kejut mikro merambat melalui plasma bintang, mengganggu keseimbangan tekanan radiasi dan gravitasi yang rapuh.
+
+Beberapa jam kemudian, Betelgeuse VII melakukan sesuatu yang seharusnya baru dilakukannya jutaan tahun lagi. Ia meledak. Spektakuler. Cahayanya menyilaukan melintasi beberapa sektor galaksi, mengirimkan gelombang neutrino dan radiasi gamma yang membuat sensor di Orbita-Zetta berbunyi seperti orkestra alarm kebakaran yang panik.
+
+Di ruang kontrol Orbita-Zetta, para ilmuwan menatap layar dengan mulut ternganga. Supernova! Lebih awal dari jadwal! Betapa menarik! Betapa mengerikan! Betapa... tidak terduga!
+
+Sementara itu, di Sektor Pembuangan Limbah 7B, Glar akhirnya berhasil mengatasi pesan error teh (ternyata hanya perlu mematikan dan menyalakannya lagi) dan sedang mempertimbangkan apakah dia lebih suka makan siang dengan rasa ayam sintetis atau sapi sintetis. Berita tentang supernova Betelgeuse VII hanya terdengar sebagai dengungan latar yang tidak penting di interkom stasiun. Fokusnya masih pada kehilangan yang lebih mendesak: bagaimana dia akan merapikan kuku jempol kirinya yang sedikit mengganggu itu sekarang?
+
+## Investigasi Intergalaksi Tingkat Rendah
+
+Ledakan supernova yang tidak terjadwal adalah hal yang serius. Setidaknya, bagi beberapa departemen birokrasi galaksi yang tugasnya adalah mencatat hal-hal semacam itu dan mengisi formulir dalam rangkap tiga (atau terkadang empat, tergantung pada fase bulan terdekat). Komite Penyelidik Insiden Kosmik Tak Terduga (KPIKTU), sebuah badan yang terkenal karena rapatnya yang panjang dan kopinya yang encer, segera dibentuk.
+
+Dipimpin oleh Inspektur Zorp, seorang Blorgonian berkaki enam dengan kecintaan pada prosedur standar dan ketidaksukaan yang mendalam pada kejutan, KPIKTU memulai penyelidikan mereka. Mereka memeriksa data sensor, menganalisis spektrum cahaya supernova, mewawancarai saksi mata (yang sebagian besar adalah teleskop otomatis dan beberapa pilot kargo yang mengantuk), dan menghabiskan banyak waktu untuk memperdebatkan jenis huruf yang paling tepat untuk laporan awal mereka.
+
+Awalnya, tidak ada yang aneh. Supernova seperti supernova pada umumnya, hanya saja terlalu cepat. Mungkin model bintang mereka salah? Mungkin ada fluktuasi kuantum yang langka? Mungkin alam semesta hanya sedang ingin iseng? Semua hipotesis ini dianggap masuk akal, meskipun sedikit mengecewakan dari sudut pandang birokrasi (karena tidak ada yang bisa disalahkan).
+
+Namun, di sinilah narator cerita ini (yang, harus diakui, memiliki akses ke beberapa arsip yang agak kabur dan mungkin sedikit bias terhadap narasi yang lebih menarik) merasa perlu menunjukkan peran Komite Penyelidik Benda Hilang Sektor Gamma (KPBBHSG) yang disebutkan sebelumnya. Secara kebetulan yang murni (atau mungkin tidak murni sama sekali, tergantung pada seberapa skeptis Anda terhadap kebetulan kosmik), laporan kehilangan pemotong kuku Glar masuk ke sistem pada hari yang sama dengan ledakan supernova.
+
+Sebuah algoritma pencocokan data tingkat rendah, yang dirancang untuk mencari korelasi aneh antara laporan kehilangan barang kantor dan anomali kosmik (karena, rupanya, ini pernah terjadi sebelumnya dengan sebuah stapler dan lubang cacing minor), menandai kedua peristiwa tersebut. Laporan ini kemudian berakhir di meja virtual seorang analis junior di KPIKTU bernama Fleep, yang sedang bosan dan mencari pengalih perhatian dari tugas utamanya menghitung jumlah atom hidrogen yang terlantar di nebula kepiting.
+
+Fleep, yang memiliki imajinasi yang terlalu aktif dan terlalu banyak menonton drama holo-kriminal, melihat hubungan itu. Pemotong kuku hilang -> Supernova terjadi. Tentu saja! Jelas sekali! Dia segera menulis memo bersemangat (menggunakan jenis huruf Comic Sans Intergalaksi, yang segera membuatnya ditegur oleh Inspektur Zorp) yang mengusulkan teori paling absurd: bahwa pemotong kuku rendahan adalah penyebab ledakan bintang raksasa.
+
+Inspektur Zorp awalnya mengabaikan memo itu sebagai omong kosong. Tapi kemudian, saat tidak ada penjelasan lain yang memuaskan muncul, dan tekanan dari atas untuk 'menemukan sesuatu' meningkat, dia dengan enggan memerintahkan penyelidikan lebih lanjut. Dia menugaskan dua penyelidik paling... tersedia... untuk mewawancarai Glar: Agen Splutch dan Agen Grok.
+
+Splutch adalah makhluk amorf yang berkomunikasi melalui perubahan warna dan aroma samar ozon. Grok adalah robot tua model B-7 yang logikanya sering terganggu oleh pembaruan perangkat lunak yang gagal dan kecenderungan untuk mengutip puisi Vogon yang buruk pada saat-saat yang tidak tepat. Mereka adalah tim yang sempurna untuk tugas yang tidak masuk akal ini.
+
+Wawancara dengan Glar adalah sebuah mahakarya kebingungan lintas budaya dan teknologi. Splutch terus berubah warna dari hijau kebingungan menjadi ungu frustrasi, sementara Grok berulang kali bertanya pada Glar tentang "matriks vektor kutikula" dan "implikasi eksponensial dari kehilangan alat higienis pribadi".
+
+Glar, yang sama sekali tidak menyadari hubungan antara pemotong kukunya dan bencana kosmik, hanya terus mengeluh tentang betapa bagusnya Kliptastik 3000 itu dan betapa sulitnya sekarang untuk menjaga kukunya tetap rapi. Dia bahkan menawarkan untuk menunjukkan kuku jempol kirinya yang bermasalah sebagai bukti.
+
+Splutch mengeluarkan aroma yang sangat mirip belerang terbakar. Grok mulai membacakan bait tentang "lendir hijau kecil yang mengalir". Investigasi tampaknya menemui jalan buntu yang sangat aneh.
+
+## Kesimpulan yang Rapi
+
+Pada akhirnya, seperti banyak hal dalam birokrasi galaksi, masalah ini diselesaikan bukan dengan penemuan kebenaran yang mengejutkan, tetapi dengan solusi yang paling nyaman secara administratif.
+
+Inspektur Zorp, setelah menerima laporan yang membingungkan dari Splutch dan Grok (yang sebagian besar terdiri dari deskripsi perubahan warna Splutch dan kutipan puisi Grok), memutuskan bahwa teori pemotong kuku itu terlalu absurd bahkan untuk standar KPIKTU. Namun, dia perlu menutup kasus ini.
+
+Secara kebetulan (lagi-lagi, kata itu muncul), seorang ilmuwan eksentrik dari Universitas Phloston VII menerbitkan sebuah makalah teoretis tentang bagaimana partikel debu sub-mikroskopis yang dipercepat oleh "medan torsi higienis tak terduga" secara teoritis *dapat* memicu ketidakstabilan bintang dalam kondisi yang sangat spesifik. Makalah itu sebagian besar diabaikan oleh komunitas ilmiah sebagai spekulasi liar, tetapi bagi Inspektur Zorp, itu adalah jawaban yang sempurna.
+
+Laporan akhir KPIKTU menyimpulkan bahwa supernova Betelgeuse VII disebabkan oleh "anomali partikel debu medan torsi higienis tak terduga", sebuah frasa yang terdengar cukup ilmiah untuk memuaskan atasan, cukup kabur untuk menghindari pertanyaan lebih lanjut, dan sama sekali tidak menyebutkan pemotong kuku. Kasus ditutup. Formulir diarsipkan (dalam rangkap empat, karena fase bulan ternyata sedang tepat).
+
+Glar tidak pernah diadili karena secara tidak sengaja menghancurkan sebuah bintang. Dia bahkan tidak pernah tahu bahwa dia dicurigai. Dia hanya menerima teguran tertulis dari KPBBHSG karena kehilangan properti stasiun (pemotong kuku Kliptastik 3000 secara teknis adalah milik departemen pemeliharaan) dan pemotongan kecil dari gaji berikutnya untuk menggantinya. Dia membeli pemotong kuku baru, model 'Snip-Snop 1500' yang lebih murah dan kurang memuaskan, dan terus mengeluh tentang betapa tidak enaknya memotong kuku jempol kirinya.
+
+Dan pemotong kuku Kliptastik 3000 itu sendiri? Yah, sebagian besar hancur lebur dalam ledakan supernova. Namun, sebuah fragmen kecil dari lapisan *kromium-kuasi* yang tangguh, menurut beberapa catatan kaki yang sangat tidak dapat diandalkan dalam arsip galaksi, selamat dari ledakan dan sekarang melayang di nebula sisa Betelgeuse VII. Beberapa pengamat bintang amatir yang aneh mengklaim kadang-kadang melihat kilatan kecil yang tidak biasa di nebula itu, kilatan yang, jika Anda benar-benar menyipitkan mata dan memiliki imajinasi yang sangat aktif, mungkin terlihat sedikit seperti... pantulan cahaya dari alat manikur yang hilang. Tapi itu mungkin hanya gas nebula. Atau mungkin tidak. Alam semesta, bagaimanapun juga, adalah tempat yang sangat, sangat aneh. Dan terkadang, tragedi kosmik terbesar dimulai dengan masalah kutikula yang paling sepele.
+
+---
+**Illustration:** "A slightly disheveled, slump-shouldered humanoid alien maintenance worker (Glar) wearing a stained uniform, nervously presenting his problematic left thumbnail to two bizarre investigators inside a sterile, bureaucratic office. One investigator (Splutch) is a colorful, amorphous blob shifting between confused green and frustrated purple hues, emitting faint ozone smells. The other investigator (Grok) is a clunky, old-fashioned robot reciting bad poetry. Through the office window behind them, a breathtakingly beautiful and colorful nebula (the remnants of the Betelgeuse VII supernova) glows ominously. The focus is on the absurdly mundane interrogation contrasted with the cosmic backdrop. Style: humorous sci-fi cartoon."

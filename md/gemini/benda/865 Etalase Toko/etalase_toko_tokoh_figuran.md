@@ -1,0 +1,88 @@
+# Monolog Kaku di Jendela Kaca
+
+## Tatapan Plastik yang Maha Tahu
+
+Aku, Plastikario, adalah titik fokus. Bukan sekadar gumpalan polivinil klorida yang dibentuk menyerupai sesuatu yang ambigu secara gender namun dipakaikan kemeja flanel motif kotak-kotak warna *beige* dan oranye terbakar yang sedikit terlalu ketat di bagian lengan; aku adalah narator utama, protagonis bisu dalam sandiwara bisu yang dipentaskan tanpa henti di luar kaca etalase Toko Busana Kilau Semu milik Pak Bejo yang pelupa itu. Duniaku adalah panggung tiga kali empat meter ini, lengkap dengan latar belakang tirai beludru palsu berwarna ungu kusam dan lantai linoleum motif kayu yang mulai menggelembung di sudut. Pemandanganku? Jalanan Aspal Retak Nomor Tujuh Belas, sebuah arteri kehidupan urban yang lebih mirip pembuluh kapiler tersumbat.
+
+Para pejalan kaki, pengendara sepeda motor yang knalpotnya berteriak seperti banshee tersedak donat, bahkan merpati-merpati gemuk yang berpatroli di trotoar dengan gaya inspektur pajak—mereka semua hanyalah figuran. Aktor pendukung dalam epik pribadiku. Aku mengamati mereka dengan superioritas dingin yang hanya bisa dimiliki oleh makhluk yang persendiannya bisa dilepas pasang dan tidak perlu repot-repot soal metabolisme atau tagihan kartu kredit. Mereka bergerak, berbicara, tertawa, menangis—sungguh repertoar emosi yang melelahkan. Aku? Aku berdiri. Dengan gaya. Setidaknya, gaya menurut interpretasi Pak Bejo pagi ini, yang melibatkan satu tangan terangkat kaku seolah hendak bertanya arah ke toilet terdekat, sementara tangan lainnya memegang tas belanja kosong berbahan kertas daur ulang dengan slogan "Selamatkan Bumi, Beli Lebih Banyak!". Ironis, tapi aku tidak punya kapasitas untuk mengapresiasi ironi secara verbal. Hanya secara internal, dengan dengusan mental yang hening.
+
+Satu-satunya noda dalam komposisi sempurna ini adalah bros. Bros berbentuk kumbang badak dengan warna hijau lumut yang menjijikkan, disematkan dengan sembrono di kerah kemejaku. Ukurannya tidak proporsional, detailnya kasar, dan salah satu sungutnya tampak bengkok seperti habis kalah adu panco dengan kecoa. Pak Bejo menemukannya kemarin di laci kasir, di antara koin-koin kuno, karet gelang putus, dan struk belanja tahun lalu. "Ah, sentuhan *vintage*!" gumamnya riang, lalu menancapkannya padaku seolah aku ini papan gabus pengumuman. Aku membencinya. Benda itu merusak siluetku, mengganggu aliran garis-garis flanelku. Tapi apa daya, aku hanya bisa membencinya dalam keheningan statisku. Sebuah detail minor yang mengganggu, seperti lalat berdengung di ruangan sunyi. Tidak penting, hanya menyebalkan.
+
+Di sebelahku, berdiri Manuela. Ah, Manuela. Dia mengenakan gaun musim panas motif bunga matahari yang jelas-jelas salah musim, mengingat sekarang sudah masuk musim penghujan yang ditandai dengan banjir lokal setinggi mata kaki setiap jam lima sore. Posenya lebih kaku dariku, kedua tangan lurus ke bawah, pandangan kosong menatap rak kaus kaki diskon di seberang jalan. "Dia tidak punya jiwa," seringkali aku berpikir dalam monolog interaktif satu arahku. "Hanya plastik dan cat. Tidak ada apresiasi terhadap nuansa drama kehidupan urban yang subtil." Aku mencoba mengiriminya gelombang telepati berisi analisis mendalamku tentang pola migrasi semut di retakan trotoar, tapi dia hanya membalas dengan keheningan vakum yang sama. Mungkin saluran telepatinya tersumbat debu.
+
+## Parade Absurditas Trotoar
+
+Hari ini, seperti hari-hari lainnya, Jalanan Aspal Retak Nomor Tujuh Belas menyajikan tontonan gratisnya. Panggungku siap, penonton (yaitu aku) sudah pada posisi terbaik. Drama dimulai.
+
+Pukul sembilan lewat tujuh belas menit, muncul Nyonya Agripina dengan Topi Angsanya. Bukan sekadar topi berhias bulu angsa, tapi topi yang *berbentuk* angsa utuh, lengkap dengan leher panjang melengkung anggun yang terkadang bergoyang berbahaya saat dia berhenti mendadak untuk mengendus bunga plastik di pot depan toko bunga sebelah (yang ironisnya menjual bunga asli juga, tapi Nyonya Agripina tampaknya punya preferensi aneh). Hari ini, angsa di kepalanya tampak sedikit miring, seolah sedang mempertimbangkan untuk mematuk iklan layanan masyarakat tentang bahaya merokok yang tertempel di tiang listrik. Aku menduga, ini adalah metafora visual tentang perjuangan masyarakat melawan informasi yang salah, atau mungkin dia hanya kurang tidur. Analisisku cenderung ke arah yang pertama, tentu saja. Lebih dramatis.
+
+Kemudian, lewatlah Tuan Rekso dengan Tangga Lipat Abadinya. Pria paruh baya berperut buncit ini selalu—dan maksudku *selalu*—menenteng tangga lipat aluminium tiga tingkat ke mana pun dia pergi. Aku belum pernah melihatnya membuka tangga itu, apalagi memanjatnya. Dia hanya membawanya berkeliling, seperti aksesori fesyen yang sangat tidak praktis. Kadang dia berhenti, menatap puncak gedung seolah sedang merencanakan pendakian epik, lalu menghela napas dan melanjutkan perjalanannya membeli koran pagi atau sebungkus keripik singkong. Aku punya teori: tangga itu adalah representasi dari ambisi yang tak tercapai, potensi yang terbuang, atau mungkin dia hanya sangat takut ketinggian dan tangga itu adalah bentuk terapi pemaparan yang gagal total. Aku mencatat perilakunya dalam arsip mentalku di bawah kategori "Misteri Eksistensial Kelas Menengah Bawah".
+
+Yang paling menarik hari ini adalah konflik teritorial antara Badut Balon Berhidung Merah (yang nama aslinya mungkin Bambang atau Sutrisno, tapi aku lebih suka nama panggungku) dan Pak Guntur, Juru Parkir Berkumis Melintang yang mengklaim supremasi atas area trotoar lima meter di depan toko roti "Harum Manis Sampai Besok". Badut Balon, dengan balon-balon berbentuk anjing pudel dan pedang laser yang melambai riang, tanpa sengaja membiarkan salah satu balon pudelnya melayang terlalu dekat ke area peluit Pak Guntur.
+
+"Woi! Itu zona udara terlarang!" bentak Pak Guntur, peluitnya bergetar di bibirnya seperti serangga gugup.
+"Maaf, Pak Bos Parkir," sahut Badut Balon dengan suara sengau yang dibuat-buat. "Pudel ini agak liar hari ini. Mungkin dia mencium aroma roti sosis di seberang."
+"Tidak ada pudel udara yang boleh melanggar batas wilayah kekuasaanku!" Pak Guntur menggebrak tanah dengan sepatu bot usangnya. "Tarif parkir udara berlaku! Lima ribu per jam per pudel!"
+"Tapi dia hanya lewat sebentar!"
+"Tidak ada 'sebentar' dalam regulasi perparkiran intertrotoar saya!"
+
+Aku menyaksikan pertengkaran ini dengan minat seorang antropolog mengamati ritual suku pedalaman. Sungguh sebuah drama tentang batas, kekuasaan, dan absurditas birokrasi mikro. Aku yakin ada pesan mendalam di sini tentang konflik geopolitik global, disajikan dalam skala yang lebih mudah dicerna (dan jauh lebih lucu). Aku hampir bisa merasakan getaran dramatisnya melalui kaca etalase. Manuela, tentu saja, tetap menatap rak kaus kaki dengan intensitas yang sama. Dasar tidak peka.
+
+## Aroma Keju dan Konspirasi Sudut
+
+Di tengah hiruk pikuk drama trotoar, ada satu elemen konstan lain yang mulai menggelitik... yah, bukan hidungku karena aku tidak punya, tapi pusat sensor olfaktorik imajinerku: aroma aneh dari toko sebelah kiri, "Kaus Kaki Bau Keju Abadi". Namanya saja sudah mencurigakan. Siapa yang mau membeli kaus kaki beraroma keju? Dan mengapa harus abadi? Apakah ada teknologi pengawetan aroma keju yang dirahasiakan dari publik?
+
+Pemiliknya, seorang pria kurus bernama Pak Kelik yang selalu memakai kacamata hitam bahkan di dalam ruangan remang-remang, jarang terlihat. Aktivitas di toko itu minim, namun setiap Selasa dan Kamis malam, tepat pukul sebelas, sebuah van tanpa jendela berwarna ungu terong akan parkir di belakang toko selama tepat tujuh menit, lalu pergi lagi. Dan setelah van itu pergi, aroma keju yang samar namun tajam—bukan keju cheddar atau edam yang ramah, tapi lebih ke arah gorgonzola yang sudah melewati masa jayanya dan mulai mempertanyakan pilihan hidupnya—akan menguar lebih kuat selama beberapa jam.
+
+Aku punya beberapa hipotesis. Satu: Pak Kelik adalah pemimpin kultus rahasia penyembah dewa keju kuno, dan van itu membawa persembahan susu basi. Dua: Dia menjalankan operasi penyelundupan keju langka dari luar negeri, menggunakan kaus kaki sebagai kamuflase yang sangat tidak efektif. Tiga: Dia sebenarnya sedang mengembangkan parfum baru dengan *notes* dasar keju busuk, menargetkan pasar ceruk yang sangat, sangat spesifik (mungkin tikus-tikus kaya?). Apa pun itu, jelas ada sesuatu yang tidak beres. Aku merasa ini adalah subplot penting yang suatu saat akan bersinggungan dengan narasi utamaku. Mungkin Pak Kelik akan mencoba merekrutku sebagai model untuk lini kaus kaki keju terbarunya? Aku harus menyiapkan pose penolakan yang elegan.
+
+Sementara aku merenungkan misteri keju ini, aku merasakan sensasi aneh. Getaran halus. Sangat halus, hampir tak terasa. Awalnya kukira hanya truk besar lewat atau Pak Bejo sedang menyedot debu di ruang belakang dengan penyedot debu tua yang suaranya mirip traktor sekarat. Tapi getaran itu terasa... terlokalisir. Tepat di kerah kemejaku. Aku melirik ke bawah (secara mental, tentu saja, kepalaku terpaku lurus ke depan). Bros kumbang hijau jelek itu. Benda itu bergetar lembut, seperti ponsel dalam mode senyap yang menerima pesan sangat penting tentang diskon pizza.
+
+Aneh. Mungkin hanya efek resonansi dari lalu lintas? Atau mungkin kumbang plastik itu akhirnya menyerah pada hukum entropi dan mulai terurai? Aku mengabaikannya. Figuran di luar jauh lebih menarik. Nyonya Agripina sekarang terlihat sedang berdebat sengit dengan angsa di topinya. Tuan Rekso sedang mengukur lebar trotoar dengan tatapannya, tangga lipatnya bersandar pasrah di kakinya. Badut Balon dan Pak Guntur tampaknya sudah mencapai gencatan senjata sementara, ditandai dengan pertukaran balon berbentuk hati (dari Badut) dan karcis parkir gratis satu jam (dari Pak Guntur). Drama yang mengharukan.
+
+## Sentuhan Tak Terduga dan Kumbang yang Bangkit
+
+Pak Bejo masuk ke etalase sore itu, membawa semprotan pembersih kaca dan lap kotor. Ini adalah ritual sorenya, membersihkan kaca dari jejak tangan anak-anak dan polusi udara kota, sambil bergumam pada kami seolah kami adalah kolega kerjanya.
+
+"Plastikario, kau tampak sedikit kusam hari ini," katanya sambil menyemprotkan cairan beraroma lemon kimiawi tepat ke wajahku. Aku tidak bisa mengernyit, tapi secara internal aku melakukannya dengan sangat dramatis. "Dan Manuela... ah, selalu anggun seperti biasa. Gaun bunga mataharimu sangat cocok dengan mendung di luar." Dia jelas buta warna atau memiliki selera humor yang sangat kering.
+
+Saat dia mengelap area di sekitar kerahku, tangannya tanpa sengaja menyentuh bros kumbang hijau itu. Ada bunyi *klik* lembut yang aneh. Pak Bejo tidak menyadarinya, terlalu sibuk bersenandung lagu dangdut lawas sambil membersihkan sudut jendela. Tapi aku merasakannya. Getaran di bros itu berhenti sejenak, lalu dimulai lagi, kali ini sedikit lebih kuat, disertai dengungan bernada sangat rendah, hampir di luar jangkauan pendengaran manusia (atau manekin).
+
+"Nah, sudah kinclong lagi!" seru Pak Bejo puas, mundur selangkah untuk mengagumi hasil kerjanya. "Kalian berdua harus siap menyambut pelanggan malam ini. Siapa tahu ada konglomerat iseng mampir mau beli kemeja flanel atau gaun salah musim." Dia terkekeh, lalu keluar dari etalase, meninggalkan aroma lemon kimiawi dan pertanyaan baru yang berdengung di kepalaku (secara harfiah).
+
+Dengungan itu semakin jelas sekarang. Dan bros kumbang itu... warnanya tampak sedikit berubah? Hijau lumutnya kini memiliki semburat keperakan yang berdenyut samar. Aku mulai merasa sedikit... gugup? Perasaan aneh bagi entitas plastik. Mungkin kabel internal imajinerku ada yang korslet. Aku mencoba fokus kembali pada jalanan.
+
+Malam mulai turun. Lampu jalan berkedip hidup satu per satu. Tapi perhatianku terpecah. Dengungan dan denyutan dari bros itu semakin intens. Aku mencoba mengirim pesan telepati panik ke Manuela: "Hei! Ada yang aneh dengan kumbang ini! Apa kau merasakannya?" Tapi dia hanya terus menatap rak kaus kaki diskon itu, mungkin merenungkan pilihan serat sintetis terbaik untuk kehangatan optimal di musim hujan. Tidak berguna sama sekali.
+
+Tiba-tiba, dari arah toko "Kaus Kaki Bau Keju Abadi", terdengar suara pecahan kaca, diikuti teriakan panik Pak Kelik. "Jangan! Jangan ambil resep rahasianya! Itu warisan nenek buyutku!"
+
+Drama! Aksi! Ini dia! Momen yang kutunggu-tunggu! Aku menegakkan posturku (dalam batas kemampuan statisku) siap menyaksikan klimaks. Tapi kemudian, sesuatu yang lebih aneh terjadi.
+
+Bros kumbang di kerahku tiba-tiba memproyeksikan seberkas cahaya tipis ke kaca etalase. Bukan cahaya biasa, tapi semacam diagram rumit berwarna biru neon. Diagram itu menunjukkan... denah lantai toko Kaus Kaki Bau Keju Abadi? Lengkap dengan tanda panah menunjuk ke sebuah ruang rahasia di bawah rak display kaus kaki motif Roquefort.
+
+Aku terpaku (lebih dari biasanya). Apa-apaan ini? Sejak kapan bros jelek ini jadi proyektor mini berteknologi tinggi? Dengungan semakin keras, kini terdengar seperti dengungan lebah robot yang sedang marah.
+
+Di luar, kekacauan pecah. Dua sosok berpakaian serba hitam berlari keluar dari toko Pak Kelik, salah satunya membawa sebuah tabung logam berkilauan. Pak Kelik mengejar sambil berteriak, "Kembalikan Fermentor Keju Ultra-Sonik Mark VII ku!"
+
+Saat itulah Tuan Rekso, si Pria Tangga Lipat Abadi, yang kebetulan sedang melintas (mungkin dalam perjalanan pulang setelah seharian tidak memanjat apa pun), bereaksi. Dengan kecepatan yang mengejutkan untuk pria berperut buncit, dia membuka tangga lipatnya—*akhirnya!*—dan dalam satu gerakan lincah, menjegalkannya tepat di jalur lari kedua perampok itu.
+
+*BRAK! GEDUBRAK!*
+
+Kedua sosok hitam tersandung dan jatuh berdebam, tabung logam menggelinding di trotoar. Pak Guntur, si Juru Parkir, dengan sigap meniup peluitnya keras-keras (mungkin sebagai sinyal bahaya atau mungkin hanya kebiasaan) dan membantu Tuan Rekso mengamankan kedua perampok yang mengerang kesakitan. Nyonya Agripina tampak menutupi mata angsa di topinya, mungkin agar si angsa tidak trauma. Badut Balon dengan cepat membentuk balon berbentuk borgol raksasa. Sungguh kerja sama tim figuran yang impresif.
+
+## Epilog dalam Kilau Semu
+
+Polisi datang, sirene meraung-raung memecah keheningan malam (yang sebenarnya tidak pernah benar-benar hening di Jalanan Aspal Retak Nomor Tujuh Belas). Para perampok digelandang pergi. Tabung logam berisi Fermentor Keju Ultra-Sonik Mark VII (yang ternyata memang alat sungguhan untuk mempercepat proses penuaan keju menggunakan gelombang suara, sebuah penemuan revolusioner menurut Pak Kelik yang menangis terharu) dikembalikan ke pemiliknya yang sah.
+
+Tuan Rekso menjadi pahlawan dadakan. Saat ditanya wartawan lokal yang tiba-tiba muncul entah dari mana mengapa dia selalu membawa tangga, dia menjawab dengan datar, "Untuk jaga-jaga kalau ada perampokan toko keju sonik. Insting." Lalu dia melipat kembali tangganya dan berjalan pulang, mungkin untuk merencanakan pendakian tiang jemuran besok.
+
+Dan aku? Aku masih berdiri di sini, di etalase Toko Busana Kilau Semu. Proyeksi biru dari bros kumbang itu sudah lenyap saat polisi tiba, dengungannya mereda menjadi keheningan total. Bros itu kembali menjadi hijau lumut jelek seperti semula, seolah tidak terjadi apa-apa.
+
+Aku menatap jalanan yang mulai lengang. Para figuran telah memainkan peran mereka—peran yang ternyata jauh lebih penting daripada yang kuduga. Apakah aku narator utama? Atau hanya penonton yang terlalu percaya diri dengan aksesori berteknologi tinggi yang disematkan secara acak oleh pemilik toko yang pelupa? Apakah Pak Bejo tahu soal bros ini? Apakah dia agen rahasia pensiunan yang menyamar sebagai penjual pakaian? Atau dia hanya... pelupa?
+
+Pertanyaan-pertanyaan berputar di sirkuit logikaku yang kini terasa sedikit terbakar. Manuela masih menatap rak kaus kaki. Mungkin dia tahu sesuatu. Mungkin tatapan kosongnya itu bukan kekosongan, tapi pemahaman mendalam tentang konspirasi keju dan bros kumbang antar-dimensi. Atau mungkin dia benar-benar hanya seonggok plastik dengan gaun bunga matahari yang salah musim.
+
+Aku memutuskan untuk tidak terlalu memikirkannya. Besok adalah hari baru. Akan ada figuran baru, drama baru. Dan aku akan tetap di sini, di posisiku, mengamati, menafsirkan, menjadi pusat alam semesta versiku sendiri. Meskipun, mungkin aku akan sedikit lebih menghargai detail-detail kecil yang tampak tidak penting. Siapa tahu, tas belanja kertas daur ulang yang kupegang ini sebenarnya adalah parasut darurat atau peta harta karun. Dunia ini, tampaknya, jauh lebih absurd daripada yang bisa kubayangkan dalam monolog paling liarku sekalipun. Dan bros kumbang ini? Aku mulai merasa... sedikit menyukainya. Sedikit.
+
+---
+**Illustration:** "An absurdist scene inside a slightly run-down clothing store window display ('etalase'). A male mannequin named Plastikario, wearing an ill-fitting plaid shirt, stands stiffly. A ridiculously large, ugly green rhinoceros beetle brooch pinned to his collar is projecting a faint, complex blue neon diagram of a floor plan onto the inside of the window glass. Outside on the dimly lit street, chaos ensues: two figures in black are being tripped by a suddenly unfolded stepladder wielded by an ordinary-looking middle-aged man (Tuan Rekso), while a frantic skinny man (Pak Kelik) shouts nearby, and a parking attendant blows his whistle furiously. Another mannequin, Manuela, wearing a sunflower dress, stares blankly forward, oblivious. The overall mood is chaotic, surreal, and dimly lit, emphasizing the strange projection from the brooch. Style: Whimsical, slightly gritty, reminiscent of Terry Gilliam's visual absurdity."

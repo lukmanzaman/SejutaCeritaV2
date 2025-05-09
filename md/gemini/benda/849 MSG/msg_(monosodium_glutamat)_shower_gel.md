@@ -1,0 +1,89 @@
+# Odise Mandi Rasa Kaldu Ayam Purnomo Gembul
+
+## Di Mana Sabun Bertemu Bumbu
+
+Purnomo Gembul adalah pria yang percaya pada kemajuan, terutama jika kemajuan itu datang dalam botol plastik mengkilap dengan janji-janji muluk tercetak di etiketnya. Rumahnya di Kompleks Perumahan Harmoni Semu—sebuah nama yang ironisnya lebih akurat daripada yang disadari para pengembangnya—dipenuhi dengan bukti keyakinan ini. Pembersih toilet yang mengklaim bisa melarutkan masalah rumah tangga (belum terbukti), semir sepatu yang menjanjikan langkah lebih ringan menuju kesuksesan (masih menunggu), dan kini, produk terbaru yang menarik perhatiannya di lorong supermarket yang terlalu terang: Shower Gel "GlowriMAX Umami Splash".
+
+Kemasan GlowriMAX sungguh revolusioner. Botolnya besar, berwarna oranye menyala dengan aksen hijau limau, dan bentuknya ergonomis, seolah-olah dirancang oleh seseorang yang sangat peduli pada cengkeraman tangan saat basah, atau mungkin hanya kelebihan stok cetakan botol saus sambal ukuran jumbo. Di etiketnya, tergambar ilustrasi abstrak yang bisa jadi merupakan percikan air, ledakan rasa, atau diagram molekul kebahagiaan yang disederhanakan. Taglinenya berbunyi: "Rasakan Sensasi Gurihnya Kebersihan!"
+
+Purnomo, yang menganggap dirinya sebagai penikmat hal-hal baik dalam hidup (termasuk diskon ganda dan acara kuis televisi), merasa terpanggil. Gurih? Kebersihan? Dua konsep yang biasanya berjalan di jalur paralel yang sopan, kini disatukan dalam satu produk. Ini pasti puncak peradaban modern. Dia membelinya tanpa ragu, mengabaikan fakta bahwa botol itu diletakkan agak aneh di antara rak bumbu masak dan pembersih lantai, sebuah anomali penempatan produk yang seharusnya bisa menjadi peringatan bagi jiwa yang kurang antusias. Dia juga mengabaikan sedikit aroma kaldu ayam yang samar-samar tercium saat dia mengangkat botol itu. "Aroma terapi inovatif," gumamnya pada diri sendiri, sudah membayangkan sensasi mandi yang akan mengubah hidupnya.
+
+Kompleks Harmoni Semu sendiri adalah tempat yang aneh, dihuni oleh orang-orang yang menjalani kehidupan dengan tingkat kebingungan yang sedikit di atas rata-rata nasional. Ada Pak Bronto yang memelihara kaktus bernama Sudirman dan sering mengajaknya jalan-jalan di taman. Ada Bu Laksmi yang yakin bahwa sinyal Wi-Fi tetangga menyebabkan pola tidurnya sinkron dengan bursa saham Tokyo. Dan tentu saja, ada Ibu Retno Puspitasari, tetangga sebelah Purnomo, seorang wanita dengan rasa ingin tahu sebesar lubang hitam mini dan kemampuan menyebarkan informasi (yang seringkali hasil rekaannya sendiri) dengan kecepatan cahaya. Kehidupan di Harmoni Semu berjalan dengan ritme yang ganjil, seperti orkestra yang setiap pemainnya membaca partitur yang berbeda, namun entah bagaimana menghasilkan sesuatu yang samar-samar mirip musik.
+
+## Upacara Penyucian Beraroma Bakso
+
+Malam itu, Purnomo Gembul bersiap untuk ritual mandinya dengan antisipasi seorang anak kecil di pagi hari raya. Kamar mandinya, sebuah kuil kebersihan pribadi yang dilapisi keramik warna krem pucat (warna yang dipilih karena dianggap "menenangkan" oleh brosur pengembang, meskipun efeknya lebih mirip "membosankan"), telah disiapkan. Handuk bersih tergantung rapi, sikat gigi berdiri tegak di tempatnya, dan di singgasana rak sabun, botol oranye menyala GlowriMAX Umami Splash menunggu debutnya.
+
+Purnomo membuka keran shower, membiarkan air hangat mengalir. Dia mengambil botol GlowriMAX, merasakan beratnya yang meyakinkan. Dia membuka tutup flip-topnya dengan bunyi 'klik' yang memuaskan dan menuangkan isinya ke telapak tangan. Cairan yang keluar berwarna kuning keemasan, sedikit kental, dan mengeluarkan aroma yang… tak terduga. Bukan aroma lavender atau citrus yang biasa diharapkan dari produk pembersih tubuh. Ini lebih kompleks. Ada sedikit aroma bawang putih, sedikit jahe, dan yang paling dominan, aroma gurih yang kaya, seperti kaldu ayam yang dimasak semalaman oleh nenek yang sangat berbakat.
+
+"Hmm, berani," gumam Purnomo, masih berusaha meyakinkan dirinya bahwa ini adalah bagian dari pengalaman "inovatif". Dia mulai menggosokkan cairan itu ke tubuhnya. Busa yang dihasilkan sungguh spektakuler. Bukan busa lembut biasa, tapi busa tebal, padat, dan sangat melimpah, seperti awan kumulonimbus rasa mi instan. Busa itu menyelimuti tubuhnya, dan Purnomo merasakan sensasi aneh. Geli-geli, tapi bukan geli biasa. Ini seperti… geli yang *bercita rasa*. Kulitnya terasa seperti sedang dicicipi oleh ribuan lidah tak kasat mata yang sangat sopan.
+
+"Luar biasa!" seru Purnomo, meskipun ada sedikit nada keraguan dalam suaranya. "Ini pasti teknologi partikel nano yang bereaksi dengan pH kulit!" Dia terus menggosok, menikmati (atau setidaknya mencoba menikmati) pengalaman unik ini. Aroma kaldu ayam memenuhi seluruh kamar mandi, begitu pekat hingga Purnomo mulai merasa lapar. Dia bahkan bersumpah bisa merasakan sedikit rasa asin di ujung lidahnya, meskipun dia sangat yakin tidak ada sabun yang masuk ke mulutnya.
+
+Setelah membilas diri, Purnomo merasa… berbeda. Kulitnya memang terasa bersih, tapi juga sedikit lengket, seperti baru saja dilapisi lapisan tipis glasir madu. Ketika dia mengeringkan diri dengan handuk, handuk itu tampak menyerap aroma gurih tersebut. Dan kulitnya… kulitnya berkilau dengan cara yang tidak biasa. Bukan kilau sehat alami, tapi lebih seperti kilau basah permanen, seolah-olah dia baru saja diolesi minyak samin tipis-tipis. Dia juga memperhatikan sekawanan semut kecil berbaris rapi menuju keranjang cucian tempat handuk bekasnya diletakkan. Semut-semut itu tampak sangat bersemangat.
+
+"Efek samping kecil dari kehebatan," Purnomo mencoba menenangkan dirinya sambil memakai piyama. "Mungkin ini efek 'glow' yang dijanjikan. Dan semut… yah, mungkin mereka hanya tertarik pada kebersihan." Dia tidur malam itu dengan mimpi aneh tentang berenang di lautan kuah soto raksasa sambil dikejar oleh pangsit terbang.
+
+## Konsekuensi Gurih yang Tak Terduga
+
+Keesokan paginya, keanehan berlanjut dan meningkat. Saat Purnomo bercermin sambil menyikat gigi, dia memperhatikan kulit wajahnya tampak lebih… *kenyal*. Dan kilauannya semakin intens. Ketika dia keluar rumah untuk mengambil koran, matahari pagi memantul dari dahinya dengan intensitas yang cukup untuk menyilaukan seekor kucing yang sedang tidur di pagar tetangga. Kucing itu mendesis kesal.
+
+Lalu, Ibu Retno Puspitasari muncul dari balik tanaman bugenvilnya yang rimbun, matanya menyipit seperti detektif yang baru saja menemukan petunjuk krusial.
+"Purnomo! Astaga! Kamu tampak… bersinar!" seru Ibu Retno, nadanya campuran antara kekaguman dan kecurigaan. "Dan aroma apa ini? Seperti… seperti warung bakso Pak Kumis yang legendaris itu?"
+Purnomo menggaruk tengkuknya yang terasa sedikit gatal dan lengket. "Oh, ini? Mungkin efek shower gel baru saya, Bu Retno. Namanya GlowriMAX Umami Splash. Katanya bikin kulit bercahaya."
+Mata Ibu Retno melebar. "Umami? Splash? Ya ampun, Purnomo! Kamu tidak tahu bahayanya produk-produk aneh zaman sekarang? Saya baca di grup WhatsApp 'Anti Konspirasi Global', katanya produk dengan nama 'eksotis' begitu seringkali mengandung ekstrak lumut bulan atau feromon alien untuk mengendalikan pikiran kita!"
+Purnomo mencoba tersenyum sopan, meskipun dia mulai merasa tidak nyaman. "Saya rasa tidak se-ekstrem itu, Bu. Ini produk dari perusahaan terkemuka kok."
+"Terkenal karena apa? Membuat orang jadi berjalan sambil mengigau resep masakan?" balas Ibu Retno tajam. "Lihat! Bahkan merpati-merpati itu tertarik padamu!" Dia menunjuk ke atas, di mana memang ada tiga ekor merpati berputar-putar di atas kepala Purnomo dengan tatapan penuh minat.
+
+Purnomo menepisnya sebagai kebetulan, tapi sepanjang hari, dia merasa semakin aneh. Makanan terasa sedikit hambar, seolah indra perasanya sudah terlalu jenuh oleh aroma gurih yang terus menempel di kulitnya. Rekan-rekan kerjanya di kantor—sebuah firma akuntansi yang tingkat kegembiraannya setara dengan menunggu giliran di kantor pajak—terus meliriknya dengan curiga. Salah satu dari mereka bahkan bertanya apakah Purnomo baru saja makan siang di pabrik kerupuk udang.
+
+Yang paling mengganggu adalah perhatian dari dunia hewan. Semut-semut di rumahnya kini tidak hanya tertarik pada handuknya, tapi juga pada bajunya, sepatunya, bahkan kursi kerjanya. Kucing-kucing liar di kompleks mulai mengikutinya pulang, mengeong penuh harap. Seekor anjing pudel milik Bu Laksmi bahkan mencoba menjilat lengannya saat dia lewat. Purnomo mulai merasa seperti hidangan berjalan.
+
+Malam itu, dia memutuskan untuk melakukan investigasi. Dia mengambil botol GlowriMAX Umami Splash dan membacanya di bawah cahaya lampu terang. Komposisi: Aqua, Sodium Laureth Sulfate (ini standar), Cocamidopropyl Betaine (juga standar), Glycerin (okelah), Sodium Chloride (garam? Agak aneh, tapi mungkin untuk kekentalan), Parfum (parfum kaldu?), dan kemudian… "Aqua Maris Umami Complex (Proprietary Blend)". Di bawahnya, ada peringatan kecil dalam huruf cetak yang hampir tak terbaca: "Untuk pemakaian luar saja. Jangan sampai tertelan, kecuali jika Anda benar-benar lapar dan tidak ada pilihan lain."
+
+"Kecuali lapar?!" Purnomo merasa darahnya mulai dingin. Dia mencoba mencari "Aqua Maris Umami Complex" di internet. Hasilnya nihil, kecuali beberapa forum konspirasi yang mengaitkannya dengan eksperimen pemerintah untuk membuat tentara super yang bisa bertahan hidup hanya dengan menjilati kulit mereka sendiri. Situs web resmi GlowriMAX penuh dengan testimoni video dari orang-orang dengan senyum kaku dan mata berbinar aneh, memuji bagaimana sabun itu membuat mereka merasa "lebih hidup dan berkaldu".
+
+Purnomo mencoba menelepon nomor layanan pelanggan yang tertera di botol. Setelah melewati labirin menu otomatis yang membingungkan ("Tekan 1 untuk sensasi gurih klasik, tekan 2 untuk pedas manis, tekan 3 jika Anda merasa seperti sup Tom Yum"), dia akhirnya terhubung dengan suara robotik yang ceria.
+"Selamat datang di Layanan Pelanggan Rasa Prima! Untuk pertanyaan tentang produk GlowriMAX, sebutkan tingkat kegurihan yang Anda alami, skala 1 sampai 10, di mana 1 adalah hambar dan 10 adalah ledakan rasa di sekujur tubuh."
+"Saya tidak tahu! Saya hanya ingin tahu apa isi sabun ini!" teriak Purnomo frustrasi.
+"Mohon maaf, saya tidak menangkap tingkat kegurihan Anda. Apakah Anda ingin mencoba aroma baru kami, 'Sentuhan Rendang Ramadan'?"
+Purnomo membanting telepon.
+
+## Misteri Saluran Air Beraroma dan Wahyu di Dapur
+
+Sementara Purnomo bergulat dengan krisis identitas gurihnya, masalah lain mulai muncul di Kompleks Harmoni Semu. Beberapa warga mengeluhkan saluran air kamar mandi mereka yang tersumbat secara misterius. Yang lebih aneh, sumbatan itu mengeluarkan aroma samar-samar… kaldu ayam. Pak Bronto bahkan bersumpah melihat jamur kecil berwarna kecoklatan tumbuh di sekitar lubang pembuangan shower-nya, dan jamur itu, ketika disentuh, terasa sedikit kenyal dan berbau seperti… ya, Anda bisa menebaknya.
+
+Ibu Retno, tentu saja, punya teori. "Ini pasti ulah GlowriMAX itu!" katanya pada Purnomo keesokan harinya, sambil menunjuk pipa pembuangan di depan rumah Purnomo yang kini dikerumuni oleh lalat buah yang tampak bingung. "Sabun alien itu tidak hanya mengubahmu jadi magnet hewan, tapi juga menyumbat pipa kita dengan zat gurih misterius! Ini konspirasi perusahaan pipa ledeng untuk meningkatkan penjualan!"
+
+Purnomo sudah terlalu lelah untuk berdebat. Dia hanya ingin kembali normal. Dia memutuskan untuk memasak mi instan, makanan pelipur lara andalannya. Dia membuka lemari dapur, mencari sebungkus mi favoritnya, dan tangannya meraih sebotol besar bumbu penyedap rasa—MSG—yang baru dibelinya beberapa hari lalu bersamaan dengan shower gel terkutuk itu.
+
+Saat itulah Purnomo membeku. Dia melihat botol MSG di tangannya. Botol plastik besar, berwarna oranye menyala dengan aksen hijau limau. Bentuknya ergonomis. Dan di etiketnya, ada logo perusahaan yang sama persis dengan yang ada di botol GlowriMAX Umami Splash. Nama produknya: "MAXXI RASA: Konsentrat Umami Cair Super". Taglinenya: "Satu Tetes untuk Ledakan Rasa!"
+
+Purnomo terhuyung mundur, matanya melotot bergantian antara botol MSG di tangannya dan botol yang dia yakini sebagai shower gel di kamar mandi. Dia berlari ke kamar mandi, meraih botol "GlowriMAX", lalu kembali ke dapur. Dia meletakkan kedua botol itu berdampingan.
+
+Identik. Hampir identik.
+
+Kecuali satu hal krusial: tulisan kecil di bawah nama produk. Yang satu bertuliskan "Shower Gel", yang satu lagi "Konsentrat Umami Cair". Dia ingat sekarang. Di supermarket itu, kedua produk diletakkan bersebelahan karena promosi "Bundling Kebersihan & Kelezatan". Dan dia, dalam antusiasmenya, telah salah mengambil botol. Dia tidak mandi dengan sabun beraroma kaldu. Dia mandi dengan MSG cair konsentrat super.
+
+Selama dua hari terakhir, dia telah melapisi dirinya dengan zat penambah rasa paling poten yang dikenal manusia. Kilau aneh di kulitnya? Itu lapisan tipis monosodium glutamat. Ketertarikan hewan-hewan? Mereka mencium aroma umami murni yang memancar darinya. Rasa hambar di lidahnya? Indera perasanya kewalahan oleh overdosis gurih eksternal. Sumbatan pipa beraroma kaldu? Tentu saja, konsentrat MSG itu mungkin menggumpal di pipa ketika bertemu dengan sisa sabun dan kotoran lainnya.
+
+Purnomo merasa campuran antara lega dan ngeri. Lega karena dia tidak dikutuk oleh sabun alien. Ngeri karena dia secara sukarela mengubah dirinya menjadi manusia berlapis micin. Dia menatap botol Shower Gel GlowriMAX Umami Splash yang asli, yang masih tersegel rapi. Penasaran, dia membukanya. Aroma yang keluar… melati. Dicampur dengan… terasi? Ya, Tuhan. Perusahaan ini benar-benar gila.
+
+## Operasi Pembersihan dan Epilog yang Lengket
+
+Purnomo tahu apa yang harus dia lakukan. Dia harus membersihkan lapisan MSG ini dari tubuhnya. Dia membawa botol shower gel asli (yang beraroma melati-terasi) ke kamar mandi. Dengan tekad baja, dia masuk ke bawah shower dan mulai menyabuni dirinya dengan sabun aneh itu.
+
+Reaksi yang terjadi sungguh di luar dugaan. Ketika sabun melati-terasi bertemu dengan lapisan MSG di kulit Purnomo, terjadi semacam reaksi kimia absurd. Busa yang dihasilkan tidak berwarna putih, melainkan berwarna pelangi psikedelik yang berputar-putar. Aroma di kamar mandi berubah menjadi campuran kompleks antara melati, terasi, kaldu ayam, dan sesuatu yang samar-samar seperti ban terbakar.
+
+Dan kulit Purnomo… menjadi licin. Sangat, sangat licin. Lebih licin dari belut yang dilumuri oli. Dia mencoba berpegangan pada dinding keramik, tapi tangannya langsung tergelincir. Dia mencoba berdiri tegak, tapi kakinya meluncur di lantai kamar mandi. Dengan teriakan panik yang teredam oleh busa pelangi, Purnomo Gembul meluncur tak terkendali keluar dari bak mandi, menabrak pintu kamar mandi hingga terbuka, meluncur melintasi lorong, menuruni tangga (untungnya rumahnya hanya satu lantai, tapi dia berhasil meluncur memutari ruang tamu dua kali), dan akhirnya melesat keluar dari pintu depan rumahnya yang kebetulan sedang terbuka.
+
+Dia mendarat dengan bunyi 'plop' lembut di halaman rumput depan rumahnya, masih tertutup busa pelangi dan aroma aneh. Kawanan kucing liar yang sudah menunggu segera mengerumuninya, menjilati busa dengan penuh semangat. Merpati-merpati berputar di atas kepalanya, tampak bingung antara ingin mendekat atau kabur.
+
+Ibu Retno, yang sedang menyiram tanaman bugenvilnya, menyaksikan seluruh adegan itu dengan mulut ternganga. Setelah beberapa detik terdiam, dia menjatuhkan selang airnya dan berlari masuk ke rumahnya, kemungkinan besar untuk segera mengupdate status di grup WhatsApp 'Anti Konspirasi Global' tentang tetangganya yang baru saja melakukan ritual pembersihan alien dengan busa pelangi dan dikerumuni oleh pasukan hewan pemuja rasa.
+
+Purnomo Gembul akhirnya berhasil bangkit, tubuhnya masih licin tapi setidaknya lapisan MSG tebal itu sudah hilang. Dia kembali ke rumah dengan susah payah, meninggalkan jejak licin di jalan setapak. Dia menghabiskan sisa hari itu dengan membilas diri menggunakan air biasa berkali-kali, membuang botol MSG cair dan shower gel melati-terasi itu ke tempat sampah yang berbeda (dan sangat jauh satu sama lain), serta mencoba menjelaskan kepada petugas pengendali hewan yang dipanggil oleh Bu Laksmi bahwa dia bukanlah sumber makanan komunal bagi fauna lokal.
+
+Kehidupan di Kompleks Harmoni Semu perlahan kembali ke tingkat keanehan normalnya. Sumbatan pipa beraroma kaldu akhirnya berhasil diatasi oleh tukang ledeng yang mengenakan masker gas dan menagih biaya ekstra untuk "bahaya aroma tak terklasifikasi". Purnomo Gembul kini mandi hanya menggunakan sabun batangan tanpa merek dengan aroma paling netral yang bisa dia temukan. Dia juga mengembangkan sedikit fobia terhadap makanan dengan rasa gurih yang kuat dan botol plastik berwarna oranye. Kadang-kadang, dia masih merasa kulitnya sedikit lengket, atau melihat seekor semut menatapnya dengan penuh harap, pengingat abadi akan odise mandi rasa kaldu ayamnya yang absurd. Dan di suatu tempat, di divisi riset dan pengembangan sebuah perusahaan makanan/pembersih yang terlalu ambisius, seseorang mungkin sedang mencatat: "Prototipe Manusia Umami: Hasil Menjanjikan, Perlu Pengurangan Tingkat Kelicinan."
+
+---
+**Illustration:** "A middle-aged man, Purnomo Gembul, covered head-to-toe in swirling, psychedelic rainbow-colored foam, sliding uncontrollably on his front lawn. He looks panicked. Around him, a crowd of stray cats are eagerly licking the foam off him, while pigeons circle confusedly overhead. His neighbor, Ibu Retno, peeks from behind a large bougainvillea plant with a shocked and conspiratorial expression. The scene is absurdly chaotic yet brightly lit under a suburban morning sun. The style should be humorous and slightly surreal, reminiscent of quirky comic illustrations."
