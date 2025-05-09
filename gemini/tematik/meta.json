@@ -1,0 +1,3638 @@
+{
+  "name": "tematik",
+  "path": "gemini/tematik",
+  "files": [],
+  "folders": [
+    {
+      "name": "001 Kehidupan Prasejarah",
+      "path": "gemini/tematik/001 Kehidupan Prasejarah",
+      "metadataPath": "gemini/tematik/001 Kehidupan Prasejarah/meta.json",
+      "totalFileCount": 785,
+      "totalReadingTimeMinutes": 4059
+    },
+    {
+      "name": "002 Penyesalan Kuliah S3",
+      "path": "gemini/tematik/002 Penyesalan Kuliah S3",
+      "metadataPath": "gemini/tematik/002 Penyesalan Kuliah S3/meta.json",
+      "totalFileCount": 1622,
+      "totalReadingTimeMinutes": 8624
+    },
+    {
+      "name": "003 Saat Pemerintah Mewajibkan Ini",
+      "path": "gemini/tematik/003 Saat Pemerintah Mewajibkan Ini",
+      "metadataPath": "gemini/tematik/003 Saat Pemerintah Mewajibkan Ini/meta.json",
+      "totalFileCount": 1609,
+      "totalReadingTimeMinutes": 9061
+    },
+    {
+      "name": "004 Versi Daring",
+      "path": "gemini/tematik/004 Versi Daring",
+      "metadataPath": "gemini/tematik/004 Versi Daring/meta.json",
+      "totalFileCount": 1172,
+      "totalReadingTimeMinutes": 7377
+    },
+    {
+      "name": "005 Pengalaman Pesan Online",
+      "path": "gemini/tematik/005 Pengalaman Pesan Online",
+      "metadataPath": "gemini/tematik/005 Pengalaman Pesan Online/meta.json",
+      "totalFileCount": 1223,
+      "totalReadingTimeMinutes": 7386
+    },
+    {
+      "name": "006 Pertunjukan yang Hanya Menampilkan Ini",
+      "path": "gemini/tematik/006 Pertunjukan yang Hanya Menampilkan Ini",
+      "metadataPath": "gemini/tematik/006 Pertunjukan yang Hanya Menampilkan Ini/meta.json",
+      "totalFileCount": 908,
+      "totalReadingTimeMinutes": 4381
+    },
+    {
+      "name": "007 Hal yang Sebenarnya Tidak Berhubungan",
+      "path": "gemini/tematik/007 Hal yang Sebenarnya Tidak Berhubungan",
+      "metadataPath": "gemini/tematik/007 Hal yang Sebenarnya Tidak Berhubungan/meta.json",
+      "totalFileCount": 854,
+      "totalReadingTimeMinutes": 4456
+    },
+    {
+      "name": "008 Masalah dan Solusi Limbah",
+      "path": "gemini/tematik/008 Masalah dan Solusi Limbah",
+      "metadataPath": "gemini/tematik/008 Masalah dan Solusi Limbah/meta.json",
+      "totalFileCount": 1167,
+      "totalReadingTimeMinutes": 7476
+    },
+    {
+      "name": "009 Cara Paling Ekonomis untuk Mendapatkan Sesuatu",
+      "path": "gemini/tematik/009 Cara Paling Ekonomis untuk Mendapatkan Sesuatu",
+      "metadataPath": "gemini/tematik/009 Cara Paling Ekonomis untuk Mendapatkan Sesuatu/meta.json",
+      "totalFileCount": 1207,
+      "totalReadingTimeMinutes": 7409
+    },
+    {
+      "name": "010 Mie Instan Rasa Baru",
+      "path": "gemini/tematik/010 Mie Instan Rasa Baru",
+      "metadataPath": "gemini/tematik/010 Mie Instan Rasa Baru/meta.json",
+      "totalFileCount": 1159,
+      "totalReadingTimeMinutes": 7319
+    },
+    {
+      "name": "011 Filosofi Mendalam",
+      "path": "gemini/tematik/011 Filosofi Mendalam",
+      "metadataPath": "gemini/tematik/011 Filosofi Mendalam/meta.json",
+      "totalFileCount": 1221,
+      "totalReadingTimeMinutes": 7389
+    },
+    {
+      "name": "012 Masalah-masalah yang Terselesaikan",
+      "path": "gemini/tematik/012 Masalah-masalah yang Terselesaikan",
+      "metadataPath": "gemini/tematik/012 Masalah-masalah yang Terselesaikan/meta.json",
+      "totalFileCount": 1219,
+      "totalReadingTimeMinutes": 7476
+    },
+    {
+      "name": "013 Petunjuk Pemanfaatan Praktis",
+      "path": "gemini/tematik/013 Petunjuk Pemanfaatan Praktis",
+      "metadataPath": "gemini/tematik/013 Petunjuk Pemanfaatan Praktis/meta.json",
+      "totalFileCount": 1219,
+      "totalReadingTimeMinutes": 7391
+    },
+    {
+      "name": "014 Berbagai Dasar Negara",
+      "path": "gemini/tematik/014 Berbagai Dasar Negara",
+      "metadataPath": "gemini/tematik/014 Berbagai Dasar Negara/meta.json",
+      "totalFileCount": 1156,
+      "totalReadingTimeMinutes": 7830
+    },
+    {
+      "name": "015 Belajar Musik",
+      "path": "gemini/tematik/015 Belajar Musik",
+      "metadataPath": "gemini/tematik/015 Belajar Musik/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 5766
+    },
+    {
+      "name": "016 Review Jujur",
+      "path": "gemini/tematik/016 Review Jujur",
+      "metadataPath": "gemini/tematik/016 Review Jujur/meta.json",
+      "totalFileCount": 1244,
+      "totalReadingTimeMinutes": 7597
+    },
+    {
+      "name": "017 Akibat Ini Gratis",
+      "path": "gemini/tematik/017 Akibat Ini Gratis",
+      "metadataPath": "gemini/tematik/017 Akibat Ini Gratis/meta.json",
+      "totalFileCount": 1118,
+      "totalReadingTimeMinutes": 6881
+    },
+    {
+      "name": "018 Cerita yang Sangat Membosankan",
+      "path": "gemini/tematik/018 Cerita yang Sangat Membosankan",
+      "metadataPath": "gemini/tematik/018 Cerita yang Sangat Membosankan/meta.json",
+      "totalFileCount": 1245,
+      "totalReadingTimeMinutes": 7086
+    },
+    {
+      "name": "019 Kebijakan Baru PBB",
+      "path": "gemini/tematik/019 Kebijakan Baru PBB",
+      "metadataPath": "gemini/tematik/019 Kebijakan Baru PBB/meta.json",
+      "totalFileCount": 1145,
+      "totalReadingTimeMinutes": 7181
+    },
+    {
+      "name": "020 Studi Tur Murid-murid SD",
+      "path": "gemini/tematik/020 Studi Tur Murid-murid SD",
+      "metadataPath": "gemini/tematik/020 Studi Tur Murid-murid SD/meta.json",
+      "totalFileCount": 1202,
+      "totalReadingTimeMinutes": 7732
+    },
+    {
+      "name": "021 Walau Gratis namun Tak Ada yang Suka",
+      "path": "gemini/tematik/021 Walau Gratis namun Tak Ada yang Suka",
+      "metadataPath": "gemini/tematik/021 Walau Gratis namun Tak Ada yang Suka/meta.json",
+      "totalFileCount": 1203,
+      "totalReadingTimeMinutes": 7576
+    },
+    {
+      "name": "022 Kekacauan Saat Pemerintah Melarang Ini",
+      "path": "gemini/tematik/022 Kekacauan Saat Pemerintah Melarang Ini",
+      "metadataPath": "gemini/tematik/022 Kekacauan Saat Pemerintah Melarang Ini/meta.json",
+      "totalFileCount": 1155,
+      "totalReadingTimeMinutes": 7405
+    },
+    {
+      "name": "023 Kemunduran Ekstrem Peradaban",
+      "path": "gemini/tematik/023 Kemunduran Ekstrem Peradaban",
+      "metadataPath": "gemini/tematik/023 Kemunduran Ekstrem Peradaban/meta.json",
+      "totalFileCount": 1189,
+      "totalReadingTimeMinutes": 7067
+    },
+    {
+      "name": "024 Negara dan Kebergantungan Ekonominya",
+      "path": "gemini/tematik/024 Negara dan Kebergantungan Ekonominya",
+      "metadataPath": "gemini/tematik/024 Negara dan Kebergantungan Ekonominya/meta.json",
+      "totalFileCount": 1121,
+      "totalReadingTimeMinutes": 7381
+    },
+    {
+      "name": "025 Buku Self Help",
+      "path": "gemini/tematik/025 Buku Self Help",
+      "metadataPath": "gemini/tematik/025 Buku Self Help/meta.json",
+      "totalFileCount": 1203,
+      "totalReadingTimeMinutes": 7470
+    },
+    {
+      "name": "026 Cara Memasak Hanya Menggunakan Ini",
+      "path": "gemini/tematik/026 Cara Memasak Hanya Menggunakan Ini",
+      "metadataPath": "gemini/tematik/026 Cara Memasak Hanya Menggunakan Ini/meta.json",
+      "totalFileCount": 1184,
+      "totalReadingTimeMinutes": 7040
+    },
+    {
+      "name": "027 Bentuk Seni Tertinggi",
+      "path": "gemini/tematik/027 Bentuk Seni Tertinggi",
+      "metadataPath": "gemini/tematik/027 Bentuk Seni Tertinggi/meta.json",
+      "totalFileCount": 1160,
+      "totalReadingTimeMinutes": 7111
+    },
+    {
+      "name": "028 Mengapa Semua Orang Salah Tentang Ini",
+      "path": "gemini/tematik/028 Mengapa Semua Orang Salah Tentang Ini",
+      "metadataPath": "gemini/tematik/028 Mengapa Semua Orang Salah Tentang Ini/meta.json",
+      "totalFileCount": 1213,
+      "totalReadingTimeMinutes": 7392
+    },
+    {
+      "name": "029 Ketika Ini Dianggap Makanan Pokok",
+      "path": "gemini/tematik/029 Ketika Ini Dianggap Makanan Pokok",
+      "metadataPath": "gemini/tematik/029 Ketika Ini Dianggap Makanan Pokok/meta.json",
+      "totalFileCount": 1160,
+      "totalReadingTimeMinutes": 7704
+    },
+    {
+      "name": "030 Panduan Lengkap Menjadi Ahli",
+      "path": "gemini/tematik/030 Panduan Lengkap Menjadi Ahli",
+      "metadataPath": "gemini/tematik/030 Panduan Lengkap Menjadi Ahli/meta.json",
+      "totalFileCount": 1208,
+      "totalReadingTimeMinutes": 7943
+    },
+    {
+      "name": "031 Mengapa Ini Sebenarnya Berbahaya",
+      "path": "gemini/tematik/031 Mengapa Ini Sebenarnya Berbahaya",
+      "metadataPath": "gemini/tematik/031 Mengapa Ini Sebenarnya Berbahaya/meta.json",
+      "totalFileCount": 1219,
+      "totalReadingTimeMinutes": 7623
+    },
+    {
+      "name": "032 Selama Ini di Halaman Belakang Rumah Ada Ini",
+      "path": "gemini/tematik/032 Selama Ini di Halaman Belakang Rumah Ada Ini",
+      "metadataPath": "gemini/tematik/032 Selama Ini di Halaman Belakang Rumah Ada Ini/meta.json",
+      "totalFileCount": 1205,
+      "totalReadingTimeMinutes": 7659
+    },
+    {
+      "name": "033 Kedatangan Sales",
+      "path": "gemini/tematik/033 Kedatangan Sales",
+      "metadataPath": "gemini/tematik/033 Kedatangan Sales/meta.json",
+      "totalFileCount": 1010,
+      "totalReadingTimeMinutes": 5585
+    },
+    {
+      "name": "034 Iklan Mengatasi Masalah",
+      "path": "gemini/tematik/034 Iklan Mengatasi Masalah",
+      "metadataPath": "gemini/tematik/034 Iklan Mengatasi Masalah/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 5513
+    },
+    {
+      "name": "035 Hal-hal yang Tidak Mungkin Dilakukan",
+      "path": "gemini/tematik/035 Hal-hal yang Tidak Mungkin Dilakukan",
+      "metadataPath": "gemini/tematik/035 Hal-hal yang Tidak Mungkin Dilakukan/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 5692
+    },
+    {
+      "name": "036 Lowongan Pekerjaan",
+      "path": "gemini/tematik/036 Lowongan Pekerjaan",
+      "metadataPath": "gemini/tematik/036 Lowongan Pekerjaan/meta.json",
+      "totalFileCount": 898,
+      "totalReadingTimeMinutes": 4651
+    },
+    {
+      "name": "037 Satu Pasal Tersembunyi di UU",
+      "path": "gemini/tematik/037 Satu Pasal Tersembunyi di UU",
+      "metadataPath": "gemini/tematik/037 Satu Pasal Tersembunyi di UU/meta.json",
+      "totalFileCount": 791,
+      "totalReadingTimeMinutes": 4240
+    },
+    {
+      "name": "038 Tulisan Disclaimer Kecil",
+      "path": "gemini/tematik/038 Tulisan Disclaimer Kecil",
+      "metadataPath": "gemini/tematik/038 Tulisan Disclaimer Kecil/meta.json",
+      "totalFileCount": 867,
+      "totalReadingTimeMinutes": 4320
+    },
+    {
+      "name": "039 Universe yang Dikuasai Ini",
+      "path": "gemini/tematik/039 Universe yang Dikuasai Ini",
+      "metadataPath": "gemini/tematik/039 Universe yang Dikuasai Ini/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 6593
+    },
+    {
+      "name": "040 Investasi Menguntungkan",
+      "path": "gemini/tematik/040 Investasi Menguntungkan",
+      "metadataPath": "gemini/tematik/040 Investasi Menguntungkan/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 5283
+    },
+    {
+      "name": "041 Investasi Merugikan",
+      "path": "gemini/tematik/041 Investasi Merugikan",
+      "metadataPath": "gemini/tematik/041 Investasi Merugikan/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 5181
+    },
+    {
+      "name": "042 Warisan Keluarga Jauh",
+      "path": "gemini/tematik/042 Warisan Keluarga Jauh",
+      "metadataPath": "gemini/tematik/042 Warisan Keluarga Jauh/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 6009
+    },
+    {
+      "name": "043 Menurunkan Berat Badan",
+      "path": "gemini/tematik/043 Menurunkan Berat Badan",
+      "metadataPath": "gemini/tematik/043 Menurunkan Berat Badan/meta.json",
+      "totalFileCount": 1006,
+      "totalReadingTimeMinutes": 5634
+    },
+    {
+      "name": "044 Menaikkan Berat Badan",
+      "path": "gemini/tematik/044 Menaikkan Berat Badan",
+      "metadataPath": "gemini/tematik/044 Menaikkan Berat Badan/meta.json",
+      "totalFileCount": 1006,
+      "totalReadingTimeMinutes": 5846
+    },
+    {
+      "name": "045 Insiden Diplomatik",
+      "path": "gemini/tematik/045 Insiden Diplomatik",
+      "metadataPath": "gemini/tematik/045 Insiden Diplomatik/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 5995
+    },
+    {
+      "name": "046 Lotere Resmi Pemerintah",
+      "path": "gemini/tematik/046 Lotere Resmi Pemerintah",
+      "metadataPath": "gemini/tematik/046 Lotere Resmi Pemerintah/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 6144
+    },
+    {
+      "name": "047 Masalah Sekolah SD",
+      "path": "gemini/tematik/047 Masalah Sekolah SD",
+      "metadataPath": "gemini/tematik/047 Masalah Sekolah SD/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 6144
+    },
+    {
+      "name": "048 Cerita Horor",
+      "path": "gemini/tematik/048 Cerita Horor",
+      "metadataPath": "gemini/tematik/048 Cerita Horor/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 5900
+    },
+    {
+      "name": "049 Cerita Aksi",
+      "path": "gemini/tematik/049 Cerita Aksi",
+      "metadataPath": "gemini/tematik/049 Cerita Aksi/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 6280
+    },
+    {
+      "name": "050 Cerita Roman",
+      "path": "gemini/tematik/050 Cerita Roman",
+      "metadataPath": "gemini/tematik/050 Cerita Roman/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 6648
+    },
+    {
+      "name": "051 Fabel",
+      "path": "gemini/tematik/051 Fabel",
+      "metadataPath": "gemini/tematik/051 Fabel/meta.json",
+      "totalFileCount": 1141,
+      "totalReadingTimeMinutes": 6524
+    },
+    {
+      "name": "052 Dongeng",
+      "path": "gemini/tematik/052 Dongeng",
+      "metadataPath": "gemini/tematik/052 Dongeng/meta.json",
+      "totalFileCount": 1159,
+      "totalReadingTimeMinutes": 7453
+    },
+    {
+      "name": "053 Invasi Alien",
+      "path": "gemini/tematik/053 Invasi Alien",
+      "metadataPath": "gemini/tematik/053 Invasi Alien/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 5590
+    },
+    {
+      "name": "054 Kerepotan Ortu Murid",
+      "path": "gemini/tematik/054 Kerepotan Ortu Murid",
+      "metadataPath": "gemini/tematik/054 Kerepotan Ortu Murid/meta.json",
+      "totalFileCount": 995,
+      "totalReadingTimeMinutes": 5211
+    },
+    {
+      "name": "055 Panduan Survive Bila Boss Anda Ternyata Ini",
+      "path": "gemini/tematik/055 Panduan Survive Bila Boss Anda Ternyata Ini",
+      "metadataPath": "gemini/tematik/055 Panduan Survive Bila Boss Anda Ternyata Ini/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 5940
+    },
+    {
+      "name": "056 Panduan Survive Bila Anda Ternyata Adalah",
+      "path": "gemini/tematik/056 Panduan Survive Bila Anda Ternyata Adalah",
+      "metadataPath": "gemini/tematik/056 Panduan Survive Bila Anda Ternyata Adalah/meta.json",
+      "totalFileCount": 989,
+      "totalReadingTimeMinutes": 5460
+    },
+    {
+      "name": "057 Pemerintah Tidak Sengaja Membocorkan Ini",
+      "path": "gemini/tematik/057 Pemerintah Tidak Sengaja Membocorkan Ini",
+      "metadataPath": "gemini/tematik/057 Pemerintah Tidak Sengaja Membocorkan Ini/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 5696
+    },
+    {
+      "name": "058 Akibat Mengabaikan Hal Sepele",
+      "path": "gemini/tematik/058 Akibat Mengabaikan Hal Sepele",
+      "metadataPath": "gemini/tematik/058 Akibat Mengabaikan Hal Sepele/meta.json",
+      "totalFileCount": 1225,
+      "totalReadingTimeMinutes": 7712
+    },
+    {
+      "name": "059 Bagaimana Berdamai dengan Sesuatu",
+      "path": "gemini/tematik/059 Bagaimana Berdamai dengan Sesuatu",
+      "metadataPath": "gemini/tematik/059 Bagaimana Berdamai dengan Sesuatu/meta.json",
+      "totalFileCount": 878,
+      "totalReadingTimeMinutes": 4372
+    },
+    {
+      "name": "060 Penjelasan Apakah Ini Nyata",
+      "path": "gemini/tematik/060 Penjelasan Apakah Ini Nyata",
+      "metadataPath": "gemini/tematik/060 Penjelasan Apakah Ini Nyata/meta.json",
+      "totalFileCount": 807,
+      "totalReadingTimeMinutes": 5483
+    },
+    {
+      "name": "061 Efek Perbedaan Ukuran",
+      "path": "gemini/tematik/061 Efek Perbedaan Ukuran",
+      "metadataPath": "gemini/tematik/061 Efek Perbedaan Ukuran/meta.json",
+      "totalFileCount": 812,
+      "totalReadingTimeMinutes": 4119
+    },
+    {
+      "name": "062 Cara Mengabaikan Sesuatu Sepenuhnya",
+      "path": "gemini/tematik/062 Cara Mengabaikan Sesuatu Sepenuhnya",
+      "metadataPath": "gemini/tematik/062 Cara Mengabaikan Sesuatu Sepenuhnya/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 5646
+    },
+    {
+      "name": "063 Semua Akan Menyesali dan Kehilangan",
+      "path": "gemini/tematik/063 Semua Akan Menyesali dan Kehilangan",
+      "metadataPath": "gemini/tematik/063 Semua Akan Menyesali dan Kehilangan/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 5970
+    },
+    {
+      "name": "064 Pemerintah Meningkatkan Nasionalisme",
+      "path": "gemini/tematik/064 Pemerintah Meningkatkan Nasionalisme",
+      "metadataPath": "gemini/tematik/064 Pemerintah Meningkatkan Nasionalisme/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 5784
+    },
+    {
+      "name": "065 Panduan Bertahan Hidup dari Zombie",
+      "path": "gemini/tematik/065 Panduan Bertahan Hidup dari Zombie",
+      "metadataPath": "gemini/tematik/065 Panduan Bertahan Hidup dari Zombie/meta.json",
+      "totalFileCount": 1154,
+      "totalReadingTimeMinutes": 7435
+    },
+    {
+      "name": "066 Tutorial DIY Terhebat",
+      "path": "gemini/tematik/066 Tutorial DIY Terhebat",
+      "metadataPath": "gemini/tematik/066 Tutorial DIY Terhebat/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 5539
+    },
+    {
+      "name": "067 Aturan Baru Pemerintah",
+      "path": "gemini/tematik/067 Aturan Baru Pemerintah",
+      "metadataPath": "gemini/tematik/067 Aturan Baru Pemerintah/meta.json",
+      "totalFileCount": 1153,
+      "totalReadingTimeMinutes": 7287
+    },
+    {
+      "name": "068 Rahasia Kesuksesan",
+      "path": "gemini/tematik/068 Rahasia Kesuksesan",
+      "metadataPath": "gemini/tematik/068 Rahasia Kesuksesan/meta.json",
+      "totalFileCount": 1181,
+      "totalReadingTimeMinutes": 7439
+    },
+    {
+      "name": "069 Versi Ekstrem",
+      "path": "gemini/tematik/069 Versi Ekstrem",
+      "metadataPath": "gemini/tematik/069 Versi Ekstrem/meta.json",
+      "totalFileCount": 1155,
+      "totalReadingTimeMinutes": 7231
+    },
+    {
+      "name": "070 Makanan Cepat Saji",
+      "path": "gemini/tematik/070 Makanan Cepat Saji",
+      "metadataPath": "gemini/tematik/070 Makanan Cepat Saji/meta.json",
+      "totalFileCount": 1116,
+      "totalReadingTimeMinutes": 6817
+    },
+    {
+      "name": "071 Alasan Gagalnya Pendidikan",
+      "path": "gemini/tematik/071 Alasan Gagalnya Pendidikan",
+      "metadataPath": "gemini/tematik/071 Alasan Gagalnya Pendidikan/meta.json",
+      "totalFileCount": 1153,
+      "totalReadingTimeMinutes": 6921
+    },
+    {
+      "name": "072 Makanan Wajib di Restoran",
+      "path": "gemini/tematik/072 Makanan Wajib di Restoran",
+      "metadataPath": "gemini/tematik/072 Makanan Wajib di Restoran/meta.json",
+      "totalFileCount": 1153,
+      "totalReadingTimeMinutes": 7023
+    },
+    {
+      "name": "073 Cara Menciptakan Kekacauan",
+      "path": "gemini/tematik/073 Cara Menciptakan Kekacauan",
+      "metadataPath": "gemini/tematik/073 Cara Menciptakan Kekacauan/meta.json",
+      "totalFileCount": 1174,
+      "totalReadingTimeMinutes": 7629
+    },
+    {
+      "name": "074 Kehidupan Afterlife yang Dipenuhi Ini",
+      "path": "gemini/tematik/074 Kehidupan Afterlife yang Dipenuhi Ini",
+      "metadataPath": "gemini/tematik/074 Kehidupan Afterlife yang Dipenuhi Ini/meta.json",
+      "totalFileCount": 1191,
+      "totalReadingTimeMinutes": 7275
+    },
+    {
+      "name": "075 Panduan Memulai Bisnis",
+      "path": "gemini/tematik/075 Panduan Memulai Bisnis",
+      "metadataPath": "gemini/tematik/075 Panduan Memulai Bisnis/meta.json",
+      "totalFileCount": 1172,
+      "totalReadingTimeMinutes": 7456
+    },
+    {
+      "name": "076 Keterampilan Wajib",
+      "path": "gemini/tematik/076 Keterampilan Wajib",
+      "metadataPath": "gemini/tematik/076 Keterampilan Wajib/meta.json",
+      "totalFileCount": 1150,
+      "totalReadingTimeMinutes": 7093
+    },
+    {
+      "name": "077 Resep Dokter",
+      "path": "gemini/tematik/077 Resep Dokter",
+      "metadataPath": "gemini/tematik/077 Resep Dokter/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 5595
+    },
+    {
+      "name": "078 Mengubah Hidup dengan Filosofi",
+      "path": "gemini/tematik/078 Mengubah Hidup dengan Filosofi",
+      "metadataPath": "gemini/tematik/078 Mengubah Hidup dengan Filosofi/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 5590
+    },
+    {
+      "name": "079 Masalah di Pertandingan Profesional",
+      "path": "gemini/tematik/079 Masalah di Pertandingan Profesional",
+      "metadataPath": "gemini/tematik/079 Masalah di Pertandingan Profesional/meta.json",
+      "totalFileCount": 811,
+      "totalReadingTimeMinutes": 4050
+    },
+    {
+      "name": "080 Versi 2.0",
+      "path": "gemini/tematik/080 Versi 2.0",
+      "metadataPath": "gemini/tematik/080 Versi 2.0/meta.json",
+      "totalFileCount": 810,
+      "totalReadingTimeMinutes": 4159
+    },
+    {
+      "name": "081 Bahan Bakar Kendaraan",
+      "path": "gemini/tematik/081 Bahan Bakar Kendaraan",
+      "metadataPath": "gemini/tematik/081 Bahan Bakar Kendaraan/meta.json",
+      "totalFileCount": 735,
+      "totalReadingTimeMinutes": 3658
+    },
+    {
+      "name": "081 Jika Ini Jadi Bahan Bakar Kendaraan",
+      "path": "gemini/tematik/081 Jika Ini Jadi Bahan Bakar Kendaraan",
+      "metadataPath": "gemini/tematik/081 Jika Ini Jadi Bahan Bakar Kendaraan/meta.json",
+      "totalFileCount": 736,
+      "totalReadingTimeMinutes": 3663
+    },
+    {
+      "name": "082 Kekacauan Obsesi Kecerdasan Buatan",
+      "path": "gemini/tematik/082 Kekacauan Obsesi Kecerdasan Buatan",
+      "metadataPath": "gemini/tematik/082 Kekacauan Obsesi Kecerdasan Buatan/meta.json",
+      "totalFileCount": 723,
+      "totalReadingTimeMinutes": 3907
+    },
+    {
+      "name": "083 Ini Wajib dalam Pernikahan",
+      "path": "gemini/tematik/083 Ini Wajib dalam Pernikahan",
+      "metadataPath": "gemini/tematik/083 Ini Wajib dalam Pernikahan/meta.json",
+      "totalFileCount": 827,
+      "totalReadingTimeMinutes": 4388
+    },
+    {
+      "name": "084 Perjalanan Spiritual",
+      "path": "gemini/tematik/084 Perjalanan Spiritual",
+      "metadataPath": "gemini/tematik/084 Perjalanan Spiritual/meta.json",
+      "totalFileCount": 884,
+      "totalReadingTimeMinutes": 4621
+    },
+    {
+      "name": "085 Terapi Alternatif",
+      "path": "gemini/tematik/085 Terapi Alternatif",
+      "metadataPath": "gemini/tematik/085 Terapi Alternatif/meta.json",
+      "totalFileCount": 842,
+      "totalReadingTimeMinutes": 4479
+    },
+    {
+      "name": "086 Versi Cyberpunk",
+      "path": "gemini/tematik/086 Versi Cyberpunk",
+      "metadataPath": "gemini/tematik/086 Versi Cyberpunk/meta.json",
+      "totalFileCount": 745,
+      "totalReadingTimeMinutes": 3863
+    },
+    {
+      "name": "087 Saat Ini Jadi Agama Baru",
+      "path": "gemini/tematik/087 Saat Ini Jadi Agama Baru",
+      "metadataPath": "gemini/tematik/087 Saat Ini Jadi Agama Baru/meta.json",
+      "totalFileCount": 748,
+      "totalReadingTimeMinutes": 3705
+    },
+    {
+      "name": "088 Versi Steampunk",
+      "path": "gemini/tematik/088 Versi Steampunk",
+      "metadataPath": "gemini/tematik/088 Versi Steampunk/meta.json",
+      "totalFileCount": 779,
+      "totalReadingTimeMinutes": 4021
+    },
+    {
+      "name": "089 Mitos Aneh Namun Ternyata Benar",
+      "path": "gemini/tematik/089 Mitos Aneh Namun Ternyata Benar",
+      "metadataPath": "gemini/tematik/089 Mitos Aneh Namun Ternyata Benar/meta.json",
+      "totalFileCount": 759,
+      "totalReadingTimeMinutes": 3861
+    },
+    {
+      "name": "091 Rumah yang Terbuat dari Ini",
+      "path": "gemini/tematik/091 Rumah yang Terbuat dari Ini",
+      "metadataPath": "gemini/tematik/091 Rumah yang Terbuat dari Ini/meta.json",
+      "totalFileCount": 778,
+      "totalReadingTimeMinutes": 3875
+    },
+    {
+      "name": "092 Versi Edisi Terbatas",
+      "path": "gemini/tematik/092 Versi Edisi Terbatas",
+      "metadataPath": "gemini/tematik/092 Versi Edisi Terbatas/meta.json",
+      "totalFileCount": 803,
+      "totalReadingTimeMinutes": 4068
+    },
+    {
+      "name": "093 Ketika Ini Menggantikan Televisi",
+      "path": "gemini/tematik/093 Ketika Ini Menggantikan Televisi",
+      "metadataPath": "gemini/tematik/093 Ketika Ini Menggantikan Televisi/meta.json",
+      "totalFileCount": 788,
+      "totalReadingTimeMinutes": 3861
+    },
+    {
+      "name": "094 Pencurian Terbesar",
+      "path": "gemini/tematik/094 Pencurian Terbesar",
+      "metadataPath": "gemini/tematik/094 Pencurian Terbesar/meta.json",
+      "totalFileCount": 688,
+      "totalReadingTimeMinutes": 3569
+    },
+    {
+      "name": "095 Ini Jadi Alat Komunikasi",
+      "path": "gemini/tematik/095 Ini Jadi Alat Komunikasi",
+      "metadataPath": "gemini/tematik/095 Ini Jadi Alat Komunikasi/meta.json",
+      "totalFileCount": 798,
+      "totalReadingTimeMinutes": 4002
+    },
+    {
+      "name": "096 Panduan Berbicara dengan Alien",
+      "path": "gemini/tematik/096 Panduan Berbicara dengan Alien",
+      "metadataPath": "gemini/tematik/096 Panduan Berbicara dengan Alien/meta.json",
+      "totalFileCount": 905,
+      "totalReadingTimeMinutes": 4508
+    },
+    {
+      "name": "097 Instruksi Pengoperasian Rahasia",
+      "path": "gemini/tematik/097 Instruksi Pengoperasian Rahasia",
+      "metadataPath": "gemini/tematik/097 Instruksi Pengoperasian Rahasia/meta.json",
+      "totalFileCount": 889,
+      "totalReadingTimeMinutes": 4566
+    },
+    {
+      "name": "098 Ketika Ini Jadi Obat Terlarang",
+      "path": "gemini/tematik/098 Ketika Ini Jadi Obat Terlarang",
+      "metadataPath": "gemini/tematik/098 Ketika Ini Jadi Obat Terlarang/meta.json",
+      "totalFileCount": 1078,
+      "totalReadingTimeMinutes": 7366
+    },
+    {
+      "name": "099 Panduan Penyelundupan",
+      "path": "gemini/tematik/099 Panduan Penyelundupan",
+      "metadataPath": "gemini/tematik/099 Panduan Penyelundupan/meta.json",
+      "totalFileCount": 1112,
+      "totalReadingTimeMinutes": 6811
+    },
+    {
+      "name": "100 Ukuran Kecerdasan",
+      "path": "gemini/tematik/100 Ukuran Kecerdasan",
+      "metadataPath": "gemini/tematik/100 Ukuran Kecerdasan/meta.json",
+      "totalFileCount": 1125,
+      "totalReadingTimeMinutes": 7087
+    },
+    {
+      "name": "101 Trending Topik Selamanya",
+      "path": "gemini/tematik/101 Trending Topik Selamanya",
+      "metadataPath": "gemini/tematik/101 Trending Topik Selamanya/meta.json",
+      "totalFileCount": 1133,
+      "totalReadingTimeMinutes": 6759
+    },
+    {
+      "name": "102 Ketika Semua Buku Membahas Ini",
+      "path": "gemini/tematik/102 Ketika Semua Buku Membahas Ini",
+      "metadataPath": "gemini/tematik/102 Ketika Semua Buku Membahas Ini/meta.json",
+      "totalFileCount": 816,
+      "totalReadingTimeMinutes": 4153
+    },
+    {
+      "name": "103 Bahasa Universal",
+      "path": "gemini/tematik/103 Bahasa Universal",
+      "metadataPath": "gemini/tematik/103 Bahasa Universal/meta.json",
+      "totalFileCount": 820,
+      "totalReadingTimeMinutes": 4403
+    },
+    {
+      "name": "104 Panduan Menyimpan Koleksi",
+      "path": "gemini/tematik/104 Panduan Menyimpan Koleksi",
+      "metadataPath": "gemini/tematik/104 Panduan Menyimpan Koleksi/meta.json",
+      "totalFileCount": 851,
+      "totalReadingTimeMinutes": 4205
+    },
+    {
+      "name": "105 Cara Mengakali Orang",
+      "path": "gemini/tematik/105 Cara Mengakali Orang",
+      "metadataPath": "gemini/tematik/105 Cara Mengakali Orang/meta.json",
+      "totalFileCount": 781,
+      "totalReadingTimeMinutes": 3996
+    },
+    {
+      "name": "106 Ketika Ini jadi Tren Olahraga Ekstrem",
+      "path": "gemini/tematik/106 Ketika Ini jadi Tren Olahraga Ekstrem",
+      "metadataPath": "gemini/tematik/106 Ketika Ini jadi Tren Olahraga Ekstrem/meta.json",
+      "totalFileCount": 714,
+      "totalReadingTimeMinutes": 3916
+    },
+    {
+      "name": "107 Kejahatan Terorganisir",
+      "path": "gemini/tematik/107 Kejahatan Terorganisir",
+      "metadataPath": "gemini/tematik/107 Kejahatan Terorganisir/meta.json",
+      "totalFileCount": 709,
+      "totalReadingTimeMinutes": 3779
+    },
+    {
+      "name": "108 Versi Vintage",
+      "path": "gemini/tematik/108 Versi Vintage",
+      "metadataPath": "gemini/tematik/108 Versi Vintage/meta.json",
+      "totalFileCount": 808,
+      "totalReadingTimeMinutes": 4083
+    },
+    {
+      "name": "109 Pasar Gelap",
+      "path": "gemini/tematik/109 Pasar Gelap",
+      "metadataPath": "gemini/tematik/109 Pasar Gelap/meta.json",
+      "totalFileCount": 1171,
+      "totalReadingTimeMinutes": 10348
+    },
+    {
+      "name": "110 Ketika Ini Jadi Lebih Berharga daripada Emas",
+      "path": "gemini/tematik/110 Ketika Ini Jadi Lebih Berharga daripada Emas",
+      "metadataPath": "gemini/tematik/110 Ketika Ini Jadi Lebih Berharga daripada Emas/meta.json",
+      "totalFileCount": 738,
+      "totalReadingTimeMinutes": 3919
+    },
+    {
+      "name": "111 Rahasia Terkelam",
+      "path": "gemini/tematik/111 Rahasia Terkelam",
+      "metadataPath": "gemini/tematik/111 Rahasia Terkelam/meta.json",
+      "totalFileCount": 791,
+      "totalReadingTimeMinutes": 4037
+    },
+    {
+      "name": "112 Kursus bagi Orang Dewasa",
+      "path": "gemini/tematik/112 Kursus bagi Orang Dewasa",
+      "metadataPath": "gemini/tematik/112 Kursus bagi Orang Dewasa/meta.json",
+      "totalFileCount": 793,
+      "totalReadingTimeMinutes": 3967
+    },
+    {
+      "name": "113 Alasan Perang",
+      "path": "gemini/tematik/113 Alasan Perang",
+      "metadataPath": "gemini/tematik/113 Alasan Perang/meta.json",
+      "totalFileCount": 739,
+      "totalReadingTimeMinutes": 3875
+    },
+    {
+      "name": "114 Meditasi",
+      "path": "gemini/tematik/114 Meditasi",
+      "metadataPath": "gemini/tematik/114 Meditasi/meta.json",
+      "totalFileCount": 892,
+      "totalReadingTimeMinutes": 4373
+    },
+    {
+      "name": "115 Nama Populer Bayi",
+      "path": "gemini/tematik/115 Nama Populer Bayi",
+      "metadataPath": "gemini/tematik/115 Nama Populer Bayi/meta.json",
+      "totalFileCount": 826,
+      "totalReadingTimeMinutes": 4060
+    },
+    {
+      "name": "116 Asosiasi Profesional Pecinta Sesuatu",
+      "path": "gemini/tematik/116 Asosiasi Profesional Pecinta Sesuatu",
+      "metadataPath": "gemini/tematik/116 Asosiasi Profesional Pecinta Sesuatu/meta.json",
+      "totalFileCount": 796,
+      "totalReadingTimeMinutes": 3981
+    },
+    {
+      "name": "117 Ketika Superhero Hanya Menggunakan Ini",
+      "path": "gemini/tematik/117 Ketika Superhero Hanya Menggunakan Ini",
+      "metadataPath": "gemini/tematik/117 Ketika Superhero Hanya Menggunakan Ini/meta.json",
+      "totalFileCount": 768,
+      "totalReadingTimeMinutes": 4050
+    },
+    {
+      "name": "118 Cara Mencapai Pencerahan Spiritual",
+      "path": "gemini/tematik/118 Cara Mencapai Pencerahan Spiritual",
+      "metadataPath": "gemini/tematik/118 Cara Mencapai Pencerahan Spiritual/meta.json",
+      "totalFileCount": 1112,
+      "totalReadingTimeMinutes": 6739
+    },
+    {
+      "name": "119 Acara Realitas TV",
+      "path": "gemini/tematik/119 Acara Realitas TV",
+      "metadataPath": "gemini/tematik/119 Acara Realitas TV/meta.json",
+      "totalFileCount": 955,
+      "totalReadingTimeMinutes": 5953
+    },
+    {
+      "name": "120 Versi Bajakan",
+      "path": "gemini/tematik/120 Versi Bajakan",
+      "metadataPath": "gemini/tematik/120 Versi Bajakan/meta.json",
+      "totalFileCount": 1043,
+      "totalReadingTimeMinutes": 6567
+    },
+    {
+      "name": "121 Museum yang Hanya Memamerkan Ini",
+      "path": "gemini/tematik/121 Museum yang Hanya Memamerkan Ini",
+      "metadataPath": "gemini/tematik/121 Museum yang Hanya Memamerkan Ini/meta.json",
+      "totalFileCount": 1090,
+      "totalReadingTimeMinutes": 6695
+    },
+    {
+      "name": "122 Terapi Kontroversial",
+      "path": "gemini/tematik/122 Terapi Kontroversial",
+      "metadataPath": "gemini/tematik/122 Terapi Kontroversial/meta.json",
+      "totalFileCount": 825,
+      "totalReadingTimeMinutes": 4418
+    },
+    {
+      "name": "123 Mengapa Alien Takut",
+      "path": "gemini/tematik/123 Mengapa Alien Takut",
+      "metadataPath": "gemini/tematik/123 Mengapa Alien Takut/meta.json",
+      "totalFileCount": 865,
+      "totalReadingTimeMinutes": 4464
+    },
+    {
+      "name": "124 Versi Pubakala",
+      "path": "gemini/tematik/124 Versi Pubakala",
+      "metadataPath": "gemini/tematik/124 Versi Pubakala/meta.json",
+      "totalFileCount": 754,
+      "totalReadingTimeMinutes": 3866
+    },
+    {
+      "name": "125 Bagaimana Ini Hampir Menghancurkan Peradaban",
+      "path": "gemini/tematik/125 Bagaimana Ini Hampir Menghancurkan Peradaban",
+      "metadataPath": "gemini/tematik/125 Bagaimana Ini Hampir Menghancurkan Peradaban/meta.json",
+      "totalFileCount": 1613,
+      "totalReadingTimeMinutes": 12032
+    },
+    {
+      "name": "126 Pahlawan Super yang Sumber Kekuatannya dari Ini",
+      "path": "gemini/tematik/126 Pahlawan Super yang Sumber Kekuatannya dari Ini",
+      "metadataPath": "gemini/tematik/126 Pahlawan Super yang Sumber Kekuatannya dari Ini/meta.json",
+      "totalFileCount": 1102,
+      "totalReadingTimeMinutes": 7497
+    },
+    {
+      "name": "127 Hal yang Paling Dibenci Penduduk",
+      "path": "gemini/tematik/127 Hal yang Paling Dibenci Penduduk",
+      "metadataPath": "gemini/tematik/127 Hal yang Paling Dibenci Penduduk/meta.json",
+      "totalFileCount": 1111,
+      "totalReadingTimeMinutes": 7613
+    },
+    {
+      "name": "128 Situs Arkeologi yang Penuh dengan Ini",
+      "path": "gemini/tematik/128 Situs Arkeologi yang Penuh dengan Ini",
+      "metadataPath": "gemini/tematik/128 Situs Arkeologi yang Penuh dengan Ini/meta.json",
+      "totalFileCount": 1143,
+      "totalReadingTimeMinutes": 7137
+    },
+    {
+      "name": "129 Versi Horor",
+      "path": "gemini/tematik/129 Versi Horor",
+      "metadataPath": "gemini/tematik/129 Versi Horor/meta.json",
+      "totalFileCount": 1093,
+      "totalReadingTimeMinutes": 6687
+    },
+    {
+      "name": "130 Panduan Jujur",
+      "path": "gemini/tematik/130 Panduan Jujur",
+      "metadataPath": "gemini/tematik/130 Panduan Jujur/meta.json",
+      "totalFileCount": 1091,
+      "totalReadingTimeMinutes": 6618
+    },
+    {
+      "name": "131 Versi Miniatur",
+      "path": "gemini/tematik/131 Versi Miniatur",
+      "metadataPath": "gemini/tematik/131 Versi Miniatur/meta.json",
+      "totalFileCount": 1021,
+      "totalReadingTimeMinutes": 6388
+    },
+    {
+      "name": "132 Akibat Eceran Murah",
+      "path": "gemini/tematik/132 Akibat Eceran Murah",
+      "metadataPath": "gemini/tematik/132 Akibat Eceran Murah/meta.json",
+      "totalFileCount": 944,
+      "totalReadingTimeMinutes": 5970
+    },
+    {
+      "name": "133 Versi Trial",
+      "path": "gemini/tematik/133 Versi Trial",
+      "metadataPath": "gemini/tematik/133 Versi Trial/meta.json",
+      "totalFileCount": 1151,
+      "totalReadingTimeMinutes": 7274
+    },
+    {
+      "name": "134 Akibat Hilangnya Apresiasi",
+      "path": "gemini/tematik/134 Akibat Hilangnya Apresiasi",
+      "metadataPath": "gemini/tematik/134 Akibat Hilangnya Apresiasi/meta.json",
+      "totalFileCount": 1102,
+      "totalReadingTimeMinutes": 7398
+    },
+    {
+      "name": "135 Andai Manusia Tidak Mampu Memahami Ini",
+      "path": "gemini/tematik/135 Andai Manusia Tidak Mampu Memahami Ini",
+      "metadataPath": "gemini/tematik/135 Andai Manusia Tidak Mampu Memahami Ini/meta.json",
+      "totalFileCount": 1117,
+      "totalReadingTimeMinutes": 6879
+    },
+    {
+      "name": "136 Konspirasi",
+      "path": "gemini/tematik/136 Konspirasi",
+      "metadataPath": "gemini/tematik/136 Konspirasi/meta.json",
+      "totalFileCount": 1117,
+      "totalReadingTimeMinutes": 7333
+    },
+    {
+      "name": "137 Sisi Gelap",
+      "path": "gemini/tematik/137 Sisi Gelap",
+      "metadataPath": "gemini/tematik/137 Sisi Gelap/meta.json",
+      "totalFileCount": 1119,
+      "totalReadingTimeMinutes": 6956
+    },
+    {
+      "name": "138 Parodi Tidak Resmi",
+      "path": "gemini/tematik/138 Parodi Tidak Resmi",
+      "metadataPath": "gemini/tematik/138 Parodi Tidak Resmi/meta.json",
+      "totalFileCount": 1104,
+      "totalReadingTimeMinutes": 7315
+    },
+    {
+      "name": "139 Versi Kuno vs Versi Modern",
+      "path": "gemini/tematik/139 Versi Kuno vs Versi Modern",
+      "metadataPath": "gemini/tematik/139 Versi Kuno vs Versi Modern/meta.json",
+      "totalFileCount": 1135,
+      "totalReadingTimeMinutes": 6952
+    },
+    {
+      "name": "140 Drama Epik",
+      "path": "gemini/tematik/140 Drama Epik",
+      "metadataPath": "gemini/tematik/140 Drama Epik/meta.json",
+      "totalFileCount": 1116,
+      "totalReadingTimeMinutes": 7383
+    },
+    {
+      "name": "141 Film Dokumenter",
+      "path": "gemini/tematik/141 Film Dokumenter",
+      "metadataPath": "gemini/tematik/141 Film Dokumenter/meta.json",
+      "totalFileCount": 1098,
+      "totalReadingTimeMinutes": 6480
+    },
+    {
+      "name": "142 Eksperimen Sosial",
+      "path": "gemini/tematik/142 Eksperimen Sosial",
+      "metadataPath": "gemini/tematik/142 Eksperimen Sosial/meta.json",
+      "totalFileCount": 1106,
+      "totalReadingTimeMinutes": 7096
+    },
+    {
+      "name": "143 Versi Elit",
+      "path": "gemini/tematik/143 Versi Elit",
+      "metadataPath": "gemini/tematik/143 Versi Elit/meta.json",
+      "totalFileCount": 1120,
+      "totalReadingTimeMinutes": 7325
+    },
+    {
+      "name": "144 Mimpi Buruk Setiap Orang",
+      "path": "gemini/tematik/144 Mimpi Buruk Setiap Orang",
+      "metadataPath": "gemini/tematik/144 Mimpi Buruk Setiap Orang/meta.json",
+      "totalFileCount": 1136,
+      "totalReadingTimeMinutes": 7153
+    },
+    {
+      "name": "145 Solusi Instan",
+      "path": "gemini/tematik/145 Solusi Instan",
+      "metadataPath": "gemini/tematik/145 Solusi Instan/meta.json",
+      "totalFileCount": 1134,
+      "totalReadingTimeMinutes": 7003
+    },
+    {
+      "name": "146 Kesalahan Fatal",
+      "path": "gemini/tematik/146 Kesalahan Fatal",
+      "metadataPath": "gemini/tematik/146 Kesalahan Fatal/meta.json",
+      "totalFileCount": 1141,
+      "totalReadingTimeMinutes": 7321
+    },
+    {
+      "name": "147 Cara Ilegal Namun Efektif",
+      "path": "gemini/tematik/147 Cara Ilegal Namun Efektif",
+      "metadataPath": "gemini/tematik/147 Cara Ilegal Namun Efektif/meta.json",
+      "totalFileCount": 1120,
+      "totalReadingTimeMinutes": 6780
+    },
+    {
+      "name": "148 Inovasi yang Terlalu Berlebihan",
+      "path": "gemini/tematik/148 Inovasi yang Terlalu Berlebihan",
+      "metadataPath": "gemini/tematik/148 Inovasi yang Terlalu Berlebihan/meta.json",
+      "totalFileCount": 1114,
+      "totalReadingTimeMinutes": 6959
+    },
+    {
+      "name": "149 Versi Kampung",
+      "path": "gemini/tematik/149 Versi Kampung",
+      "metadataPath": "gemini/tematik/149 Versi Kampung/meta.json",
+      "totalFileCount": 1204,
+      "totalReadingTimeMinutes": 8704
+    },
+    {
+      "name": "150 Versi High-End",
+      "path": "gemini/tematik/150 Versi High-End",
+      "metadataPath": "gemini/tematik/150 Versi High-End/meta.json",
+      "totalFileCount": 1214,
+      "totalReadingTimeMinutes": 8600
+    },
+    {
+      "name": "151 Pembagian Sampel Gratis",
+      "path": "gemini/tematik/151 Pembagian Sampel Gratis",
+      "metadataPath": "gemini/tematik/151 Pembagian Sampel Gratis/meta.json",
+      "totalFileCount": 1193,
+      "totalReadingTimeMinutes": 10700
+    },
+    {
+      "name": "152 Bagaimana Dunia Berakhir",
+      "path": "gemini/tematik/152 Bagaimana Dunia Berakhir",
+      "metadataPath": "gemini/tematik/152 Bagaimana Dunia Berakhir/meta.json",
+      "totalFileCount": 1283,
+      "totalReadingTimeMinutes": 8711
+    },
+    {
+      "name": "153 Iklan Palsu",
+      "path": "gemini/tematik/153 Iklan Palsu",
+      "metadataPath": "gemini/tematik/153 Iklan Palsu/meta.json",
+      "totalFileCount": 1114,
+      "totalReadingTimeMinutes": 7588
+    },
+    {
+      "name": "154 Pelajaran dari Tren Konyol",
+      "path": "gemini/tematik/154 Pelajaran dari Tren Konyol",
+      "metadataPath": "gemini/tematik/154 Pelajaran dari Tren Konyol/meta.json",
+      "totalFileCount": 1100,
+      "totalReadingTimeMinutes": 6822
+    },
+    {
+      "name": "155 Upaya Gagal Penciptaan",
+      "path": "gemini/tematik/155 Upaya Gagal Penciptaan",
+      "metadataPath": "gemini/tematik/155 Upaya Gagal Penciptaan/meta.json",
+      "totalFileCount": 1133,
+      "totalReadingTimeMinutes": 6964
+    },
+    {
+      "name": "156 Mitos yang Menghantui Dunia",
+      "path": "gemini/tematik/156 Mitos yang Menghantui Dunia",
+      "metadataPath": "gemini/tematik/156 Mitos yang Menghantui Dunia/meta.json",
+      "totalFileCount": 1116,
+      "totalReadingTimeMinutes": 7394
+    },
+    {
+      "name": "157 Ramalan Teknologi Masa Depan",
+      "path": "gemini/tematik/157 Ramalan Teknologi Masa Depan",
+      "metadataPath": "gemini/tematik/157 Ramalan Teknologi Masa Depan/meta.json",
+      "totalFileCount": 1239,
+      "totalReadingTimeMinutes": 10009
+    },
+    {
+      "name": "158 Alat yang Salah",
+      "path": "gemini/tematik/158 Alat yang Salah",
+      "metadataPath": "gemini/tematik/158 Alat yang Salah/meta.json",
+      "totalFileCount": 1229,
+      "totalReadingTimeMinutes": 9616
+    },
+    {
+      "name": "159 Kisah Heroik Seorang Pahlawan",
+      "path": "gemini/tematik/159 Kisah Heroik Seorang Pahlawan",
+      "metadataPath": "gemini/tematik/159 Kisah Heroik Seorang Pahlawan/meta.json",
+      "totalFileCount": 1214,
+      "totalReadingTimeMinutes": 9848
+    },
+    {
+      "name": "160 Perjuangan Seorang Manusia",
+      "path": "gemini/tematik/160 Perjuangan Seorang Manusia",
+      "metadataPath": "gemini/tematik/160 Perjuangan Seorang Manusia/meta.json",
+      "totalFileCount": 1226,
+      "totalReadingTimeMinutes": 9650
+    },
+    {
+      "name": "161 Dampak Mengerikan",
+      "path": "gemini/tematik/161 Dampak Mengerikan",
+      "metadataPath": "gemini/tematik/161 Dampak Mengerikan/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 7971
+    },
+    {
+      "name": "161 Dampak Mengerikan Penggunaan",
+      "path": "gemini/tematik/161 Dampak Mengerikan Penggunaan",
+      "metadataPath": "gemini/tematik/161 Dampak Mengerikan Penggunaan/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 7971
+    },
+    {
+      "name": "162 Versi Beta",
+      "path": "gemini/tematik/162 Versi Beta",
+      "metadataPath": "gemini/tematik/162 Versi Beta/meta.json",
+      "totalFileCount": 1221,
+      "totalReadingTimeMinutes": 9710
+    },
+    {
+      "name": "163 Kesalahan Desain Terbesar",
+      "path": "gemini/tematik/163 Kesalahan Desain Terbesar",
+      "metadataPath": "gemini/tematik/163 Kesalahan Desain Terbesar/meta.json",
+      "totalFileCount": 1202,
+      "totalReadingTimeMinutes": 9553
+    },
+    {
+      "name": "164 Revolusi Industri",
+      "path": "gemini/tematik/164 Revolusi Industri",
+      "metadataPath": "gemini/tematik/164 Revolusi Industri/meta.json",
+      "totalFileCount": 1194,
+      "totalReadingTimeMinutes": 9637
+    },
+    {
+      "name": "165 Ramalan Kuno",
+      "path": "gemini/tematik/165 Ramalan Kuno",
+      "metadataPath": "gemini/tematik/165 Ramalan Kuno/meta.json",
+      "totalFileCount": 1219,
+      "totalReadingTimeMinutes": 9882
+    },
+    {
+      "name": "166 Teknologi Alien Tersembunyi",
+      "path": "gemini/tematik/166 Teknologi Alien Tersembunyi",
+      "metadataPath": "gemini/tematik/166 Teknologi Alien Tersembunyi/meta.json",
+      "totalFileCount": 1220,
+      "totalReadingTimeMinutes": 10225
+    },
+    {
+      "name": "167 Produk Gagal yang Justru Sukses",
+      "path": "gemini/tematik/167 Produk Gagal yang Justru Sukses",
+      "metadataPath": "gemini/tematik/167 Produk Gagal yang Justru Sukses/meta.json",
+      "totalFileCount": 1150,
+      "totalReadingTimeMinutes": 9525
+    },
+    {
+      "name": "168 Penemuan Tak Disengaja",
+      "path": "gemini/tematik/168 Penemuan Tak Disengaja",
+      "metadataPath": "gemini/tematik/168 Penemuan Tak Disengaja/meta.json",
+      "totalFileCount": 1171,
+      "totalReadingTimeMinutes": 10299
+    },
+    {
+      "name": "169 Bagaimana Cara Melawan Invasi",
+      "path": "gemini/tematik/169 Bagaimana Cara Melawan Invasi",
+      "metadataPath": "gemini/tematik/169 Bagaimana Cara Melawan Invasi/meta.json",
+      "totalFileCount": 1216,
+      "totalReadingTimeMinutes": 10449
+    },
+    {
+      "name": "170 Sebuah Grup Rahasia yang Mengendalikan",
+      "path": "gemini/tematik/170 Sebuah Grup Rahasia yang Mengendalikan",
+      "metadataPath": "gemini/tematik/170 Sebuah Grup Rahasia yang Mengendalikan/meta.json",
+      "totalFileCount": 1198,
+      "totalReadingTimeMinutes": 10444
+    },
+    {
+      "name": "171 Versi Mewah",
+      "path": "gemini/tematik/171 Versi Mewah",
+      "metadataPath": "gemini/tematik/171 Versi Mewah/meta.json",
+      "totalFileCount": 1209,
+      "totalReadingTimeMinutes": 10145
+    },
+    {
+      "name": "172 Alat Canggih yang Diciptakan Hanya untuk Ini",
+      "path": "gemini/tematik/172 Alat Canggih yang Diciptakan Hanya untuk Ini",
+      "metadataPath": "gemini/tematik/172 Alat Canggih yang Diciptakan Hanya untuk Ini/meta.json",
+      "totalFileCount": 1230,
+      "totalReadingTimeMinutes": 10722
+    },
+    {
+      "name": "173 Pertarungan Epik Diriku",
+      "path": "gemini/tematik/173 Pertarungan Epik Diriku",
+      "metadataPath": "gemini/tematik/173 Pertarungan Epik Diriku/meta.json",
+      "totalFileCount": 1260,
+      "totalReadingTimeMinutes": 9818
+    },
+    {
+      "name": "174 Kisah Evolusi Aneh",
+      "path": "gemini/tematik/174 Kisah Evolusi Aneh",
+      "metadataPath": "gemini/tematik/174 Kisah Evolusi Aneh/meta.json",
+      "totalFileCount": 1223,
+      "totalReadingTimeMinutes": 9929
+    },
+    {
+      "name": "175 Cara Paling Konyol Menggunakan Sesuatu",
+      "path": "gemini/tematik/175 Cara Paling Konyol Menggunakan Sesuatu",
+      "metadataPath": "gemini/tematik/175 Cara Paling Konyol Menggunakan Sesuatu/meta.json",
+      "totalFileCount": 1232,
+      "totalReadingTimeMinutes": 10018
+    },
+    {
+      "name": "176 Apa yang Terjadi bila Manusia Tidak Pernah Menemukan",
+      "path": "gemini/tematik/176 Apa yang Terjadi bila Manusia Tidak Pernah Menemukan",
+      "metadataPath": "gemini/tematik/176 Apa yang Terjadi bila Manusia Tidak Pernah Menemukan/meta.json",
+      "totalFileCount": 1198,
+      "totalReadingTimeMinutes": 9944
+    },
+    {
+      "name": "177 Sebuah Eksperimen yang Salah",
+      "path": "gemini/tematik/177 Sebuah Eksperimen yang Salah",
+      "metadataPath": "gemini/tematik/177 Sebuah Eksperimen yang Salah/meta.json",
+      "totalFileCount": 1247,
+      "totalReadingTimeMinutes": 11550
+    },
+    {
+      "name": "178 Versi Distopia",
+      "path": "gemini/tematik/178 Versi Distopia",
+      "metadataPath": "gemini/tematik/178 Versi Distopia/meta.json",
+      "totalFileCount": 1197,
+      "totalReadingTimeMinutes": 12187
+    },
+    {
+      "name": "179 Versi Utopia",
+      "path": "gemini/tematik/179 Versi Utopia",
+      "metadataPath": "gemini/tematik/179 Versi Utopia/meta.json",
+      "totalFileCount": 1179,
+      "totalReadingTimeMinutes": 10843
+    },
+    {
+      "name": "180 Akibat Kecanduan Berlebihan",
+      "path": "gemini/tematik/180 Akibat Kecanduan Berlebihan",
+      "metadataPath": "gemini/tematik/180 Akibat Kecanduan Berlebihan/meta.json",
+      "totalFileCount": 1242,
+      "totalReadingTimeMinutes": 11117
+    },
+    {
+      "name": "181 Produk yang Seharusnya Tidak Ada",
+      "path": "gemini/tematik/181 Produk yang Seharusnya Tidak Ada",
+      "metadataPath": "gemini/tematik/181 Produk yang Seharusnya Tidak Ada/meta.json",
+      "totalFileCount": 1211,
+      "totalReadingTimeMinutes": 11549
+    },
+    {
+      "name": "182 Kesalahan Sejarah Terbesar",
+      "path": "gemini/tematik/182 Kesalahan Sejarah Terbesar",
+      "metadataPath": "gemini/tematik/182 Kesalahan Sejarah Terbesar/meta.json",
+      "totalFileCount": 1208,
+      "totalReadingTimeMinutes": 10549
+    },
+    {
+      "name": "183 Fenomena Aneh",
+      "path": "gemini/tematik/183 Fenomena Aneh",
+      "metadataPath": "gemini/tematik/183 Fenomena Aneh/meta.json",
+      "totalFileCount": 1180,
+      "totalReadingTimeMinutes": 10870
+    },
+    {
+      "name": "184 Ketika Urusan Penting Dunia DIgantikan Ini",
+      "path": "gemini/tematik/184 Ketika Urusan Penting Dunia DIgantikan Ini",
+      "metadataPath": "gemini/tematik/184 Ketika Urusan Penting Dunia DIgantikan Ini/meta.json",
+      "totalFileCount": 1230,
+      "totalReadingTimeMinutes": 10800
+    },
+    {
+      "name": "185 Konsep yang Terlalu Rumit",
+      "path": "gemini/tematik/185 Konsep yang Terlalu Rumit",
+      "metadataPath": "gemini/tematik/185 Konsep yang Terlalu Rumit/meta.json",
+      "totalFileCount": 1193,
+      "totalReadingTimeMinutes": 10117
+    },
+    {
+      "name": "186 Jalan Pintas Menuju Kesuksesan",
+      "path": "gemini/tematik/186 Jalan Pintas Menuju Kesuksesan",
+      "metadataPath": "gemini/tematik/186 Jalan Pintas Menuju Kesuksesan/meta.json",
+      "totalFileCount": 1151,
+      "totalReadingTimeMinutes": 10440
+    },
+    {
+      "name": "187 Produk yang Hanya Bisa Digunakan oleh Ini",
+      "path": "gemini/tematik/187 Produk yang Hanya Bisa Digunakan oleh Ini",
+      "metadataPath": "gemini/tematik/187 Produk yang Hanya Bisa Digunakan oleh Ini/meta.json",
+      "totalFileCount": 1170,
+      "totalReadingTimeMinutes": 10564
+    },
+    {
+      "name": "188 Efek Samping Aneh",
+      "path": "gemini/tematik/188 Efek Samping Aneh",
+      "metadataPath": "gemini/tematik/188 Efek Samping Aneh/meta.json",
+      "totalFileCount": 1148,
+      "totalReadingTimeMinutes": 10393
+    },
+    {
+      "name": "189 Ketika Ilmuwan Mencoba Menciptakan Sesuatu",
+      "path": "gemini/tematik/189 Ketika Ilmuwan Mencoba Menciptakan Sesuatu",
+      "metadataPath": "gemini/tematik/189 Ketika Ilmuwan Mencoba Menciptakan Sesuatu/meta.json",
+      "totalFileCount": 1200,
+      "totalReadingTimeMinutes": 10879
+    },
+    {
+      "name": "190 Dunia Alternatif Ketika Semua Dikendalikan",
+      "path": "gemini/tematik/190 Dunia Alternatif Ketika Semua Dikendalikan",
+      "metadataPath": "gemini/tematik/190 Dunia Alternatif Ketika Semua Dikendalikan/meta.json",
+      "totalFileCount": 1448,
+      "totalReadingTimeMinutes": 14914
+    },
+    {
+      "name": "191 Bagaimana Cara Bertahan di Dunia yang Penuh Ini",
+      "path": "gemini/tematik/191 Bagaimana Cara Bertahan di Dunia yang Penuh Ini",
+      "metadataPath": "gemini/tematik/191 Bagaimana Cara Bertahan di Dunia yang Penuh Ini/meta.json",
+      "totalFileCount": 1162,
+      "totalReadingTimeMinutes": 11298
+    },
+    {
+      "name": "192 Ketika Manusia Bergantung Sepenuhnya Pada Ini",
+      "path": "gemini/tematik/192 Ketika Manusia Bergantung Sepenuhnya Pada Ini",
+      "metadataPath": "gemini/tematik/192 Ketika Manusia Bergantung Sepenuhnya Pada Ini/meta.json",
+      "totalFileCount": 1162,
+      "totalReadingTimeMinutes": 10871
+    },
+    {
+      "name": "193 Bagaimana Cara Mendapatkan Uang",
+      "path": "gemini/tematik/193 Bagaimana Cara Mendapatkan Uang",
+      "metadataPath": "gemini/tematik/193 Bagaimana Cara Mendapatkan Uang/meta.json",
+      "totalFileCount": 1170,
+      "totalReadingTimeMinutes": 10696
+    },
+    {
+      "name": "194 Penjelasan Tidak Masuk Akal",
+      "path": "gemini/tematik/194 Penjelasan Tidak Masuk Akal",
+      "metadataPath": "gemini/tematik/194 Penjelasan Tidak Masuk Akal/meta.json",
+      "totalFileCount": 1187,
+      "totalReadingTimeMinutes": 10219
+    },
+    {
+      "name": "195 Ketika Tiba-tiba Semua Orang Menjadi Sesuatu",
+      "path": "gemini/tematik/195 Ketika Tiba-tiba Semua Orang Menjadi Sesuatu",
+      "metadataPath": "gemini/tematik/195 Ketika Tiba-tiba Semua Orang Menjadi Sesuatu/meta.json",
+      "totalFileCount": 1134,
+      "totalReadingTimeMinutes": 10214
+    },
+    {
+      "name": "196 Sebuah Tantangan Ekstrem yang Melibatkan Ini",
+      "path": "gemini/tematik/196 Sebuah Tantangan Ekstrem yang Melibatkan Ini",
+      "metadataPath": "gemini/tematik/196 Sebuah Tantangan Ekstrem yang Melibatkan Ini/meta.json",
+      "totalFileCount": 1159,
+      "totalReadingTimeMinutes": 10163
+    },
+    {
+      "name": "197 Mengapa Tidak Ada yang Peduli",
+      "path": "gemini/tematik/197 Mengapa Tidak Ada yang Peduli",
+      "metadataPath": "gemini/tematik/197 Mengapa Tidak Ada yang Peduli/meta.json",
+      "totalFileCount": 1144,
+      "totalReadingTimeMinutes": 10425
+    },
+    {
+      "name": "198 Ketika Sesuatu yang Seharusnya Biasa, Berubah Jadi Ini",
+      "path": "gemini/tematik/198 Ketika Sesuatu yang Seharusnya Biasa, Berubah Jadi Ini",
+      "metadataPath": "gemini/tematik/198 Ketika Sesuatu yang Seharusnya Biasa, Berubah Jadi Ini/meta.json",
+      "totalFileCount": 1198,
+      "totalReadingTimeMinutes": 10849
+    },
+    {
+      "name": "199 Jika Semua Orang Dipaksa Menggunakan Ini",
+      "path": "gemini/tematik/199 Jika Semua Orang Dipaksa Menggunakan Ini",
+      "metadataPath": "gemini/tematik/199 Jika Semua Orang Dipaksa Menggunakan Ini/meta.json",
+      "totalFileCount": 1157,
+      "totalReadingTimeMinutes": 10804
+    },
+    {
+      "name": "200 Ketika Setiap Keputusan Manusia Dipengaruhi",
+      "path": "gemini/tematik/200 Ketika Setiap Keputusan Manusia Dipengaruhi",
+      "metadataPath": "gemini/tematik/200 Ketika Setiap Keputusan Manusia Dipengaruhi/meta.json",
+      "totalFileCount": 1182,
+      "totalReadingTimeMinutes": 11054
+    },
+    {
+      "name": "201 Konsekuensi Tak Terduga",
+      "path": "gemini/tematik/201 Konsekuensi Tak Terduga",
+      "metadataPath": "gemini/tematik/201 Konsekuensi Tak Terduga/meta.json",
+      "totalFileCount": 1167,
+      "totalReadingTimeMinutes": 10753
+    },
+    {
+      "name": "202 Bagaimana Cara Menipu Sistem",
+      "path": "gemini/tematik/202 Bagaimana Cara Menipu Sistem",
+      "metadataPath": "gemini/tematik/202 Bagaimana Cara Menipu Sistem/meta.json",
+      "totalFileCount": 1190,
+      "totalReadingTimeMinutes": 10088
+    },
+    {
+      "name": "203 Bagaimana Dunia Akan Hancur",
+      "path": "gemini/tematik/203 Bagaimana Dunia Akan Hancur",
+      "metadataPath": "gemini/tematik/203 Bagaimana Dunia Akan Hancur/meta.json",
+      "totalFileCount": 1127,
+      "totalReadingTimeMinutes": 10222
+    },
+    {
+      "name": "204 Misi Rahasia Pemerintah",
+      "path": "gemini/tematik/204 Misi Rahasia Pemerintah",
+      "metadataPath": "gemini/tematik/204 Misi Rahasia Pemerintah/meta.json",
+      "totalFileCount": 1144,
+      "totalReadingTimeMinutes": 11467
+    },
+    {
+      "name": "205 Jika Alien Pertama Kali Menemukan Ini",
+      "path": "gemini/tematik/205 Jika Alien Pertama Kali Menemukan Ini",
+      "metadataPath": "gemini/tematik/205 Jika Alien Pertama Kali Menemukan Ini/meta.json",
+      "totalFileCount": 1200,
+      "totalReadingTimeMinutes": 10568
+    },
+    {
+      "name": "206 Bagaimana Cara Menyelamatkan Dunia",
+      "path": "gemini/tematik/206 Bagaimana Cara Menyelamatkan Dunia",
+      "metadataPath": "gemini/tematik/206 Bagaimana Cara Menyelamatkan Dunia/meta.json",
+      "totalFileCount": 1202,
+      "totalReadingTimeMinutes": 11316
+    },
+    {
+      "name": "207 Bagaimana Cara Bertahan Hidup dari Serangan Ini",
+      "path": "gemini/tematik/207 Bagaimana Cara Bertahan Hidup dari Serangan Ini",
+      "metadataPath": "gemini/tematik/207 Bagaimana Cara Bertahan Hidup dari Serangan Ini/meta.json",
+      "totalFileCount": 1225,
+      "totalReadingTimeMinutes": 11268
+    },
+    {
+      "name": "208 Kementrian Baru",
+      "path": "gemini/tematik/208 Kementrian Baru",
+      "metadataPath": "gemini/tematik/208 Kementrian Baru/meta.json",
+      "totalFileCount": 1196,
+      "totalReadingTimeMinutes": 11007
+    },
+    {
+      "name": "209 Ketika Semua Benda di Dunia Berubah Menjadi Ini",
+      "path": "gemini/tematik/209 Ketika Semua Benda di Dunia Berubah Menjadi Ini",
+      "metadataPath": "gemini/tematik/209 Ketika Semua Benda di Dunia Berubah Menjadi Ini/meta.json",
+      "totalFileCount": 1222,
+      "totalReadingTimeMinutes": 11892
+    },
+    {
+      "name": "210 Bagaimana Cara Mengubah Dunia Menggunakan Ini",
+      "path": "gemini/tematik/210 Bagaimana Cara Mengubah Dunia Menggunakan Ini",
+      "metadataPath": "gemini/tematik/210 Bagaimana Cara Mengubah Dunia Menggunakan Ini/meta.json",
+      "totalFileCount": 1206,
+      "totalReadingTimeMinutes": 11289
+    },
+    {
+      "name": "211 Sebuah Realitas Dimana Segalanya Bergantung pada Ini",
+      "path": "gemini/tematik/211 Sebuah Realitas Dimana Segalanya Bergantung pada Ini",
+      "metadataPath": "gemini/tematik/211 Sebuah Realitas Dimana Segalanya Bergantung pada Ini/meta.json",
+      "totalFileCount": 1184,
+      "totalReadingTimeMinutes": 11613
+    },
+    {
+      "name": "212 Ketika Sesuatu yang Kecil Menjadi Sangat Berbahaya",
+      "path": "gemini/tematik/212 Ketika Sesuatu yang Kecil Menjadi Sangat Berbahaya",
+      "metadataPath": "gemini/tematik/212 Ketika Sesuatu yang Kecil Menjadi Sangat Berbahaya/meta.json",
+      "totalFileCount": 987,
+      "totalReadingTimeMinutes": 9295
+    },
+    {
+      "name": "213 Ketika Sejarah Manusia Direkayasa",
+      "path": "gemini/tematik/213 Ketika Sejarah Manusia Direkayasa",
+      "metadataPath": "gemini/tematik/213 Ketika Sejarah Manusia Direkayasa/meta.json",
+      "totalFileCount": 1177,
+      "totalReadingTimeMinutes": 11165
+    },
+    {
+      "name": "214 Ketika Masa Depan Bergantung pada Ini",
+      "path": "gemini/tematik/214 Ketika Masa Depan Bergantung pada Ini",
+      "metadataPath": "gemini/tematik/214 Ketika Masa Depan Bergantung pada Ini/meta.json",
+      "totalFileCount": 1596,
+      "totalReadingTimeMinutes": 14889
+    },
+    {
+      "name": "215 Ketika Satu-satunya Sumber Energi Berasal dari Ini",
+      "path": "gemini/tematik/215 Ketika Satu-satunya Sumber Energi Berasal dari Ini",
+      "metadataPath": "gemini/tematik/215 Ketika Satu-satunya Sumber Energi Berasal dari Ini/meta.json",
+      "totalFileCount": 1190,
+      "totalReadingTimeMinutes": 11454
+    },
+    {
+      "name": "216 Ketika Kita Semua Diam-diam Dikendalikan",
+      "path": "gemini/tematik/216 Ketika Kita Semua Diam-diam Dikendalikan",
+      "metadataPath": "gemini/tematik/216 Ketika Kita Semua Diam-diam Dikendalikan/meta.json",
+      "totalFileCount": 1186,
+      "totalReadingTimeMinutes": 11575
+    },
+    {
+      "name": "217 Apakah Mungkin Hidup Tanpa Ini",
+      "path": "gemini/tematik/217 Apakah Mungkin Hidup Tanpa Ini",
+      "metadataPath": "gemini/tematik/217 Apakah Mungkin Hidup Tanpa Ini/meta.json",
+      "totalFileCount": 1195,
+      "totalReadingTimeMinutes": 11101
+    },
+    {
+      "name": "218 Ketika Seluruh Dunia Mulai Memuja",
+      "path": "gemini/tematik/218 Ketika Seluruh Dunia Mulai Memuja",
+      "metadataPath": "gemini/tematik/218 Ketika Seluruh Dunia Mulai Memuja/meta.json",
+      "totalFileCount": 1181,
+      "totalReadingTimeMinutes": 10622
+    },
+    {
+      "name": "219 Ketika Penjahat Terbesar dalam Sejarah Ternyata Ini",
+      "path": "gemini/tematik/219 Ketika Penjahat Terbesar dalam Sejarah Ternyata Ini",
+      "metadataPath": "gemini/tematik/219 Ketika Penjahat Terbesar dalam Sejarah Ternyata Ini/meta.json",
+      "totalFileCount": 1143,
+      "totalReadingTimeMinutes": 10747
+    },
+    {
+      "name": "220 Tutorial Sesat",
+      "path": "gemini/tematik/220 Tutorial Sesat",
+      "metadataPath": "gemini/tematik/220 Tutorial Sesat/meta.json",
+      "totalFileCount": 1251,
+      "totalReadingTimeMinutes": 10976
+    },
+    {
+      "name": "221 Ketika Semua Hukum Digantikan Ini",
+      "path": "gemini/tematik/221 Ketika Semua Hukum Digantikan Ini",
+      "metadataPath": "gemini/tematik/221 Ketika Semua Hukum Digantikan Ini/meta.json",
+      "totalFileCount": 1179,
+      "totalReadingTimeMinutes": 10664
+    },
+    {
+      "name": "222 Ketika Dunia Diatur Algoritma yang Hanya Peduli pada Ini",
+      "path": "gemini/tematik/222 Ketika Dunia Diatur Algoritma yang Hanya Peduli pada Ini",
+      "metadataPath": "gemini/tematik/222 Ketika Dunia Diatur Algoritma yang Hanya Peduli pada Ini/meta.json",
+      "totalFileCount": 1212,
+      "totalReadingTimeMinutes": 11645
+    },
+    {
+      "name": "223 Ketika Satu-satunya Alat yang Tersisa adalah Ini",
+      "path": "gemini/tematik/223 Ketika Satu-satunya Alat yang Tersisa adalah Ini",
+      "metadataPath": "gemini/tematik/223 Ketika Satu-satunya Alat yang Tersisa adalah Ini/meta.json",
+      "totalFileCount": 1224,
+      "totalReadingTimeMinutes": 11030
+    },
+    {
+      "name": "224 Ketika Semua Mahluk Hidup Berubah Menjadi Ini",
+      "path": "gemini/tematik/224 Ketika Semua Mahluk Hidup Berubah Menjadi Ini",
+      "metadataPath": "gemini/tematik/224 Ketika Semua Mahluk Hidup Berubah Menjadi Ini/meta.json",
+      "totalFileCount": 1211,
+      "totalReadingTimeMinutes": 11215
+    },
+    {
+      "name": "225 Ketika Semua Peradaban Hancur dan Tersisa Hanya Ini",
+      "path": "gemini/tematik/225 Ketika Semua Peradaban Hancur dan Tersisa Hanya Ini",
+      "metadataPath": "gemini/tematik/225 Ketika Semua Peradaban Hancur dan Tersisa Hanya Ini/meta.json",
+      "totalFileCount": 1219,
+      "totalReadingTimeMinutes": 10631
+    },
+    {
+      "name": "226 Ketika Satu-satunya Pekerjaan yang Tersedia adalah Ini",
+      "path": "gemini/tematik/226 Ketika Satu-satunya Pekerjaan yang Tersedia adalah Ini",
+      "metadataPath": "gemini/tematik/226 Ketika Satu-satunya Pekerjaan yang Tersedia adalah Ini/meta.json",
+      "totalFileCount": 1204,
+      "totalReadingTimeMinutes": 11588
+    },
+    {
+      "name": "227 Ketika Pahlawan Terbesar di Dunia adalah Ini",
+      "path": "gemini/tematik/227 Ketika Pahlawan Terbesar di Dunia adalah Ini",
+      "metadataPath": "gemini/tematik/227 Ketika Pahlawan Terbesar di Dunia adalah Ini/meta.json",
+      "totalFileCount": 1184,
+      "totalReadingTimeMinutes": 10551
+    },
+    {
+      "name": "228 Ketika Satu-satunya Mata Uang di Dunia adalah Ini",
+      "path": "gemini/tematik/228 Ketika Satu-satunya Mata Uang di Dunia adalah Ini",
+      "metadataPath": "gemini/tematik/228 Ketika Satu-satunya Mata Uang di Dunia adalah Ini/meta.json",
+      "totalFileCount": 1170,
+      "totalReadingTimeMinutes": 11353
+    },
+    {
+      "name": "229 Ketika Semua Orang Mulai Bicara Bahasa Ini",
+      "path": "gemini/tematik/229 Ketika Semua Orang Mulai Bicara Bahasa Ini",
+      "metadataPath": "gemini/tematik/229 Ketika Semua Orang Mulai Bicara Bahasa Ini/meta.json",
+      "totalFileCount": 1181,
+      "totalReadingTimeMinutes": 10803
+    },
+    {
+      "name": "230 Hal yang Paling Tidak Berguna",
+      "path": "gemini/tematik/230 Hal yang Paling Tidak Berguna",
+      "metadataPath": "gemini/tematik/230 Hal yang Paling Tidak Berguna/meta.json",
+      "totalFileCount": 1227,
+      "totalReadingTimeMinutes": 10861
+    },
+    {
+      "name": "231 Manual yang Tidak Berguna",
+      "path": "gemini/tematik/231 Manual yang Tidak Berguna",
+      "metadataPath": "gemini/tematik/231 Manual yang Tidak Berguna/meta.json",
+      "totalFileCount": 1220,
+      "totalReadingTimeMinutes": 10877
+    },
+    {
+      "name": "232 Festival Tahunan Pemujaan",
+      "path": "gemini/tematik/232 Festival Tahunan Pemujaan",
+      "metadataPath": "gemini/tematik/232 Festival Tahunan Pemujaan/meta.json",
+      "totalFileCount": 1229,
+      "totalReadingTimeMinutes": 11013
+    },
+    {
+      "name": "233 Aplikasi Smartphone yang Hanya Bisa Ini",
+      "path": "gemini/tematik/233 Aplikasi Smartphone yang Hanya Bisa Ini",
+      "metadataPath": "gemini/tematik/233 Aplikasi Smartphone yang Hanya Bisa Ini/meta.json",
+      "totalFileCount": 1202,
+      "totalReadingTimeMinutes": 10700
+    },
+    {
+      "name": "234 Laporan tentang Kompetisi Internasional",
+      "path": "gemini/tematik/234 Laporan tentang Kompetisi Internasional",
+      "metadataPath": "gemini/tematik/234 Laporan tentang Kompetisi Internasional/meta.json",
+      "totalFileCount": 1227,
+      "totalReadingTimeMinutes": 10409
+    },
+    {
+      "name": "235 Kegilaan Massal",
+      "path": "gemini/tematik/235 Kegilaan Massal",
+      "metadataPath": "gemini/tematik/235 Kegilaan Massal/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10618
+    },
+    {
+      "name": "236 Diary Rahasia Pecinta Sesuatu",
+      "path": "gemini/tematik/236 Diary Rahasia Pecinta Sesuatu",
+      "metadataPath": "gemini/tematik/236 Diary Rahasia Pecinta Sesuatu/meta.json",
+      "totalFileCount": 1246,
+      "totalReadingTimeMinutes": 11095
+    },
+    {
+      "name": "237 Manfaat Tersembunyi",
+      "path": "gemini/tematik/237 Manfaat Tersembunyi",
+      "metadataPath": "gemini/tematik/237 Manfaat Tersembunyi/meta.json",
+      "totalFileCount": 1209,
+      "totalReadingTimeMinutes": 11178
+    },
+    {
+      "name": "238 Ketika Internet Hanya Berisi",
+      "path": "gemini/tematik/238 Ketika Internet Hanya Berisi",
+      "metadataPath": "gemini/tematik/238 Ketika Internet Hanya Berisi/meta.json",
+      "totalFileCount": 1194,
+      "totalReadingTimeMinutes": 11232
+    },
+    {
+      "name": "239 Panduan Lengkap Menghindar",
+      "path": "gemini/tematik/239 Panduan Lengkap Menghindar",
+      "metadataPath": "gemini/tematik/239 Panduan Lengkap Menghindar/meta.json",
+      "totalFileCount": 1219,
+      "totalReadingTimeMinutes": 11122
+    },
+    {
+      "name": "240 Ketika Ini Jadi Presiden",
+      "path": "gemini/tematik/240 Ketika Ini Jadi Presiden",
+      "metadataPath": "gemini/tematik/240 Ketika Ini Jadi Presiden/meta.json",
+      "totalFileCount": 1170,
+      "totalReadingTimeMinutes": 10078
+    },
+    {
+      "name": "241 Restoran yang Hanya Menyajikan Ini",
+      "path": "gemini/tematik/241 Restoran yang Hanya Menyajikan Ini",
+      "metadataPath": "gemini/tematik/241 Restoran yang Hanya Menyajikan Ini/meta.json",
+      "totalFileCount": 1189,
+      "totalReadingTimeMinutes": 10629
+    },
+    {
+      "name": "242 Tantangan Viral",
+      "path": "gemini/tematik/242 Tantangan Viral",
+      "metadataPath": "gemini/tematik/242 Tantangan Viral/meta.json",
+      "totalFileCount": 1202,
+      "totalReadingTimeMinutes": 10483
+    },
+    {
+      "name": "243 Ketika Ini Dianggap sebagai Mata Uang",
+      "path": "gemini/tematik/243 Ketika Ini Dianggap sebagai Mata Uang",
+      "metadataPath": "gemini/tematik/243 Ketika Ini Dianggap sebagai Mata Uang/meta.json",
+      "totalFileCount": 1166,
+      "totalReadingTimeMinutes": 11476
+    },
+    {
+      "name": "244 Teori Konspirasi yang Mengubah Pandangan",
+      "path": "gemini/tematik/244 Teori Konspirasi yang Mengubah Pandangan",
+      "metadataPath": "gemini/tematik/244 Teori Konspirasi yang Mengubah Pandangan/meta.json",
+      "totalFileCount": 1195,
+      "totalReadingTimeMinutes": 11202
+    },
+    {
+      "name": "245 Ketika Ini Menjadi Tren Fashion",
+      "path": "gemini/tematik/245 Ketika Ini Menjadi Tren Fashion",
+      "metadataPath": "gemini/tematik/245 Ketika Ini Menjadi Tren Fashion/meta.json",
+      "totalFileCount": 1172,
+      "totalReadingTimeMinutes": 10426
+    },
+    {
+      "name": "246 Olimpiade Resmi",
+      "path": "gemini/tematik/246 Olimpiade Resmi",
+      "metadataPath": "gemini/tematik/246 Olimpiade Resmi/meta.json",
+      "totalFileCount": 1195,
+      "totalReadingTimeMinutes": 10461
+    },
+    {
+      "name": "247a Ketika Ini Jadi Ilegal",
+      "path": "gemini/tematik/247a Ketika Ini Jadi Ilegal",
+      "metadataPath": "gemini/tematik/247a Ketika Ini Jadi Ilegal/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 8871
+    },
+    {
+      "name": "247b Ketika Ini Jadi Ilegal",
+      "path": "gemini/tematik/247b Ketika Ini Jadi Ilegal",
+      "metadataPath": "gemini/tematik/247b Ketika Ini Jadi Ilegal/meta.json",
+      "totalFileCount": 1475,
+      "totalReadingTimeMinutes": 13811
+    },
+    {
+      "name": "248a Panduan untuk Beternak",
+      "path": "gemini/tematik/248a Panduan untuk Beternak",
+      "metadataPath": "gemini/tematik/248a Panduan untuk Beternak/meta.json",
+      "totalFileCount": 1029,
+      "totalReadingTimeMinutes": 9204
+    },
+    {
+      "name": "248b Panduan untuk Beternak",
+      "path": "gemini/tematik/248b Panduan untuk Beternak",
+      "metadataPath": "gemini/tematik/248b Panduan untuk Beternak/meta.json",
+      "totalFileCount": 1412,
+      "totalReadingTimeMinutes": 12796
+    },
+    {
+      "name": "249 Klinik Rehabilitasi untuk Pecandu",
+      "path": "gemini/tematik/249 Klinik Rehabilitasi untuk Pecandu",
+      "metadataPath": "gemini/tematik/249 Klinik Rehabilitasi untuk Pecandu/meta.json",
+      "totalFileCount": 1180,
+      "totalReadingTimeMinutes": 11143
+    },
+    {
+      "name": "250 Ensiklopedia Lengkap",
+      "path": "gemini/tematik/250 Ensiklopedia Lengkap",
+      "metadataPath": "gemini/tematik/250 Ensiklopedia Lengkap/meta.json",
+      "totalFileCount": 1202,
+      "totalReadingTimeMinutes": 11480
+    },
+    {
+      "name": "251 Aplikasi Kencan Khusus Pecinta Sesuatu",
+      "path": "gemini/tematik/251 Aplikasi Kencan Khusus Pecinta Sesuatu",
+      "metadataPath": "gemini/tematik/251 Aplikasi Kencan Khusus Pecinta Sesuatu/meta.json",
+      "totalFileCount": 1182,
+      "totalReadingTimeMinutes": 10813
+    },
+    {
+      "name": "252 Versi DIY",
+      "path": "gemini/tematik/252 Versi DIY",
+      "metadataPath": "gemini/tematik/252 Versi DIY/meta.json",
+      "totalFileCount": 1193,
+      "totalReadingTimeMinutes": 10277
+    },
+    {
+      "name": "253 Komunitas Rahasia Penggemar Sesuatu",
+      "path": "gemini/tematik/253 Komunitas Rahasia Penggemar Sesuatu",
+      "metadataPath": "gemini/tematik/253 Komunitas Rahasia Penggemar Sesuatu/meta.json",
+      "totalFileCount": 1198,
+      "totalReadingTimeMinutes": 10911
+    },
+    {
+      "name": "254 Ketika Ini Jadi Langka",
+      "path": "gemini/tematik/254 Ketika Ini Jadi Langka",
+      "metadataPath": "gemini/tematik/254 Ketika Ini Jadi Langka/meta.json",
+      "totalFileCount": 1181,
+      "totalReadingTimeMinutes": 11133
+    },
+    {
+      "name": "255 Pameran Seni Kontemporer",
+      "path": "gemini/tematik/255 Pameran Seni Kontemporer",
+      "metadataPath": "gemini/tematik/255 Pameran Seni Kontemporer/meta.json",
+      "totalFileCount": 1197,
+      "totalReadingTimeMinutes": 10215
+    },
+    {
+      "name": "256 Panduan Bertahan Hidup Saat Kiamat",
+      "path": "gemini/tematik/256 Panduan Bertahan Hidup Saat Kiamat",
+      "metadataPath": "gemini/tematik/256 Panduan Bertahan Hidup Saat Kiamat/meta.json",
+      "totalFileCount": 1195,
+      "totalReadingTimeMinutes": 11069
+    },
+    {
+      "name": "257 Versi KW",
+      "path": "gemini/tematik/257 Versi KW",
+      "metadataPath": "gemini/tematik/257 Versi KW/meta.json",
+      "totalFileCount": 1195,
+      "totalReadingTimeMinutes": 11096
+    },
+    {
+      "name": "258 Ketika Selebriti Terkenal Terobsesi Sesuatu",
+      "path": "gemini/tematik/258 Ketika Selebriti Terkenal Terobsesi Sesuatu",
+      "metadataPath": "gemini/tematik/258 Ketika Selebriti Terkenal Terobsesi Sesuatu/meta.json",
+      "totalFileCount": 1173,
+      "totalReadingTimeMinutes": 10524
+    },
+    {
+      "name": "259 Toko Khusus yang Hanya Menjual Ini",
+      "path": "gemini/tematik/259 Toko Khusus yang Hanya Menjual Ini",
+      "metadataPath": "gemini/tematik/259 Toko Khusus yang Hanya Menjual Ini/meta.json",
+      "totalFileCount": 1232,
+      "totalReadingTimeMinutes": 11157
+    },
+    {
+      "name": "260 Penelitian Bahan Pangan Alternatif",
+      "path": "gemini/tematik/260 Penelitian Bahan Pangan Alternatif",
+      "metadataPath": "gemini/tematik/260 Penelitian Bahan Pangan Alternatif/meta.json",
+      "totalFileCount": 1183,
+      "totalReadingTimeMinutes": 10863
+    },
+    {
+      "name": "261 Terapi Eksperimental",
+      "path": "gemini/tematik/261 Terapi Eksperimental",
+      "metadataPath": "gemini/tematik/261 Terapi Eksperimental/meta.json",
+      "totalFileCount": 1232,
+      "totalReadingTimeMinutes": 11453
+    },
+    {
+      "name": "262 Cara Kreatif Daur Ulang",
+      "path": "gemini/tematik/262 Cara Kreatif Daur Ulang",
+      "metadataPath": "gemini/tematik/262 Cara Kreatif Daur Ulang/meta.json",
+      "totalFileCount": 1207,
+      "totalReadingTimeMinutes": 11016
+    },
+    {
+      "name": "263 Ketika Ini Menjadi Wajib Dimiliki Setiap Rumah",
+      "path": "gemini/tematik/263 Ketika Ini Menjadi Wajib Dimiliki Setiap Rumah",
+      "metadataPath": "gemini/tematik/263 Ketika Ini Menjadi Wajib Dimiliki Setiap Rumah/meta.json",
+      "totalFileCount": 1199,
+      "totalReadingTimeMinutes": 10977
+    },
+    {
+      "name": "264 Ketika Ini Menjadi Simbol Status",
+      "path": "gemini/tematik/264 Ketika Ini Menjadi Simbol Status",
+      "metadataPath": "gemini/tematik/264 Ketika Ini Menjadi Simbol Status/meta.json",
+      "totalFileCount": 1172,
+      "totalReadingTimeMinutes": 11030
+    },
+    {
+      "name": "265 Ketika Ini Menjadi Hewan Peliharaan",
+      "path": "gemini/tematik/265 Ketika Ini Menjadi Hewan Peliharaan",
+      "metadataPath": "gemini/tematik/265 Ketika Ini Menjadi Hewan Peliharaan/meta.json",
+      "totalFileCount": 1185,
+      "totalReadingTimeMinutes": 10612
+    },
+    {
+      "name": "266 Perang Dunia yang Dipicu Ini",
+      "path": "gemini/tematik/266 Perang Dunia yang Dipicu Ini",
+      "metadataPath": "gemini/tematik/266 Perang Dunia yang Dipicu Ini/meta.json",
+      "totalFileCount": 1142,
+      "totalReadingTimeMinutes": 10221
+    },
+    {
+      "name": "267 Gerakan Sosial",
+      "path": "gemini/tematik/267 Gerakan Sosial",
+      "metadataPath": "gemini/tematik/267 Gerakan Sosial/meta.json",
+      "totalFileCount": 1133,
+      "totalReadingTimeMinutes": 10746
+    },
+    {
+      "name": "268 Cara Membesarkan Anak dengan Filosofi",
+      "path": "gemini/tematik/268 Cara Membesarkan Anak dengan Filosofi",
+      "metadataPath": "gemini/tematik/268 Cara Membesarkan Anak dengan Filosofi/meta.json",
+      "totalFileCount": 1159,
+      "totalReadingTimeMinutes": 10175
+    },
+    {
+      "name": "269 Versi Organik",
+      "path": "gemini/tematik/269 Versi Organik",
+      "metadataPath": "gemini/tematik/269 Versi Organik/meta.json",
+      "totalFileCount": 1122,
+      "totalReadingTimeMinutes": 10113
+    },
+    {
+      "name": "270 Sesuatu yang Lebih Buruk",
+      "path": "gemini/tematik/270 Sesuatu yang Lebih Buruk",
+      "metadataPath": "gemini/tematik/270 Sesuatu yang Lebih Buruk/meta.json",
+      "totalFileCount": 882,
+      "totalReadingTimeMinutes": 9323
+    },
+    {
+      "name": "271 Ketika Semua Makanan Berubah",
+      "path": "gemini/tematik/271 Ketika Semua Makanan Berubah",
+      "metadataPath": "gemini/tematik/271 Ketika Semua Makanan Berubah/meta.json",
+      "totalFileCount": 1152,
+      "totalReadingTimeMinutes": 10641
+    },
+    {
+      "name": "272 Antrian Terpanjang",
+      "path": "gemini/tematik/272 Antrian Terpanjang",
+      "metadataPath": "gemini/tematik/272 Antrian Terpanjang/meta.json",
+      "totalFileCount": 1189,
+      "totalReadingTimeMinutes": 9777
+    },
+    {
+      "name": "273 Drama Sekolah Kacau",
+      "path": "gemini/tematik/273 Drama Sekolah Kacau",
+      "metadataPath": "gemini/tematik/273 Drama Sekolah Kacau/meta.json",
+      "totalFileCount": 1140,
+      "totalReadingTimeMinutes": 10275
+    },
+    {
+      "name": "274 Masalah dengan Sisa Peninggalan",
+      "path": "gemini/tematik/274 Masalah dengan Sisa Peninggalan",
+      "metadataPath": "gemini/tematik/274 Masalah dengan Sisa Peninggalan/meta.json",
+      "totalFileCount": 1153,
+      "totalReadingTimeMinutes": 10548
+    },
+    {
+      "name": "275 Usaha Gagal Menyembunyikan Sesuatu",
+      "path": "gemini/tematik/275 Usaha Gagal Menyembunyikan Sesuatu",
+      "metadataPath": "gemini/tematik/275 Usaha Gagal Menyembunyikan Sesuatu/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 8203
+    },
+    {
+      "name": "276 Siaran Khusus di TV",
+      "path": "gemini/tematik/276 Siaran Khusus di TV",
+      "metadataPath": "gemini/tematik/276 Siaran Khusus di TV/meta.json",
+      "totalFileCount": 1165,
+      "totalReadingTimeMinutes": 9808
+    },
+    {
+      "name": "277 Breaking News",
+      "path": "gemini/tematik/277 Breaking News",
+      "metadataPath": "gemini/tematik/277 Breaking News/meta.json",
+      "totalFileCount": 1168,
+      "totalReadingTimeMinutes": 9943
+    },
+    {
+      "name": "278 Tema Film Laga",
+      "path": "gemini/tematik/278 Tema Film Laga",
+      "metadataPath": "gemini/tematik/278 Tema Film Laga/meta.json",
+      "totalFileCount": 984,
+      "totalReadingTimeMinutes": 8960
+    },
+    {
+      "name": "279 Tema Film Drama",
+      "path": "gemini/tematik/279 Tema Film Drama",
+      "metadataPath": "gemini/tematik/279 Tema Film Drama/meta.json",
+      "totalFileCount": 991,
+      "totalReadingTimeMinutes": 8607
+    },
+    {
+      "name": "280 Film Eksperimental",
+      "path": "gemini/tematik/280 Film Eksperimental",
+      "metadataPath": "gemini/tematik/280 Film Eksperimental/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 8182
+    },
+    {
+      "name": "281 Petualangan Kami Mencari Sesuatu",
+      "path": "gemini/tematik/281 Petualangan Kami Mencari Sesuatu",
+      "metadataPath": "gemini/tematik/281 Petualangan Kami Mencari Sesuatu/meta.json",
+      "totalFileCount": 959,
+      "totalReadingTimeMinutes": 8909
+    },
+    {
+      "name": "282 Tips Menjadi Profesional",
+      "path": "gemini/tematik/282 Tips Menjadi Profesional",
+      "metadataPath": "gemini/tematik/282 Tips Menjadi Profesional/meta.json",
+      "totalFileCount": 996,
+      "totalReadingTimeMinutes": 8844
+    },
+    {
+      "name": "283 Kesulitan Guru Saat Menjelaskan Itu",
+      "path": "gemini/tematik/283 Kesulitan Guru Saat Menjelaskan Itu",
+      "metadataPath": "gemini/tematik/283 Kesulitan Guru Saat Menjelaskan Itu/meta.json",
+      "totalFileCount": 993,
+      "totalReadingTimeMinutes": 7777
+    },
+    {
+      "name": "284 Bagaimana Saya Tidak Sengaja Menjadi",
+      "path": "gemini/tematik/284 Bagaimana Saya Tidak Sengaja Menjadi",
+      "metadataPath": "gemini/tematik/284 Bagaimana Saya Tidak Sengaja Menjadi/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 9010
+    },
+    {
+      "name": "285 Alasan Aneh Mengapa Saya Terlambat Kerja",
+      "path": "gemini/tematik/285 Alasan Aneh Mengapa Saya Terlambat Kerja",
+      "metadataPath": "gemini/tematik/285 Alasan Aneh Mengapa Saya Terlambat Kerja/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 7924
+    },
+    {
+      "name": "286 Ketika Toko Kelontong Kehabisan Ini",
+      "path": "gemini/tematik/286 Ketika Toko Kelontong Kehabisan Ini",
+      "metadataPath": "gemini/tematik/286 Ketika Toko Kelontong Kehabisan Ini/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 8508
+    },
+    {
+      "name": "287 Malam Itu Semua Orang di Kota Tiba-tiba Mulai Begini",
+      "path": "gemini/tematik/287 Malam Itu Semua Orang di Kota Tiba-tiba Mulai Begini",
+      "metadataPath": "gemini/tematik/287 Malam Itu Semua Orang di Kota Tiba-tiba Mulai Begini/meta.json",
+      "totalFileCount": 1144,
+      "totalReadingTimeMinutes": 10426
+    },
+    {
+      "name": "288 Tanda-tanda Tetangga Anda Sebenarnya",
+      "path": "gemini/tematik/288 Tanda-tanda Tetangga Anda Sebenarnya",
+      "metadataPath": "gemini/tematik/288 Tanda-tanda Tetangga Anda Sebenarnya/meta.json",
+      "totalFileCount": 971,
+      "totalReadingTimeMinutes": 7940
+    },
+    {
+      "name": "289 Alasan Mengapa Tak Boleh Membawa Ini",
+      "path": "gemini/tematik/289 Alasan Mengapa Tak Boleh Membawa Ini",
+      "metadataPath": "gemini/tematik/289 Alasan Mengapa Tak Boleh Membawa Ini/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 8296
+    },
+    {
+      "name": "290 Saat Peliharaan Saya Memutuskan untuk Ini",
+      "path": "gemini/tematik/290 Saat Peliharaan Saya Memutuskan untuk Ini",
+      "metadataPath": "gemini/tematik/290 Saat Peliharaan Saya Memutuskan untuk Ini/meta.json",
+      "totalFileCount": 961,
+      "totalReadingTimeMinutes": 8041
+    },
+    {
+      "name": "291 Efek Samping Mengkonsumsi Sesuatu",
+      "path": "gemini/tematik/291 Efek Samping Mengkonsumsi Sesuatu",
+      "metadataPath": "gemini/tematik/291 Efek Samping Mengkonsumsi Sesuatu/meta.json",
+      "totalFileCount": 950,
+      "totalReadingTimeMinutes": 8197
+    },
+    {
+      "name": "292 Ketika Tiba-tiba Semua Orang Bisa Mendengar",
+      "path": "gemini/tematik/292 Ketika Tiba-tiba Semua Orang Bisa Mendengar",
+      "metadataPath": "gemini/tematik/292 Ketika Tiba-tiba Semua Orang Bisa Mendengar/meta.json",
+      "totalFileCount": 965,
+      "totalReadingTimeMinutes": 8373
+    },
+    {
+      "name": "293 Penemuan Aneh yang Terbuat dari Ini",
+      "path": "gemini/tematik/293 Penemuan Aneh yang Terbuat dari Ini",
+      "metadataPath": "gemini/tematik/293 Penemuan Aneh yang Terbuat dari Ini/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 9552
+    },
+    {
+      "name": "294 Cara Membuat Keluarga Anda Terkejut",
+      "path": "gemini/tematik/294 Cara Membuat Keluarga Anda Terkejut",
+      "metadataPath": "gemini/tematik/294 Cara Membuat Keluarga Anda Terkejut/meta.json",
+      "totalFileCount": 985,
+      "totalReadingTimeMinutes": 8591
+    },
+    {
+      "name": "295 Bagaiman Saya Menyelesaikan Rapat Kantor",
+      "path": "gemini/tematik/295 Bagaiman Saya Menyelesaikan Rapat Kantor",
+      "metadataPath": "gemini/tematik/295 Bagaiman Saya Menyelesaikan Rapat Kantor/meta.json",
+      "totalFileCount": 996,
+      "totalReadingTimeMinutes": 8008
+    },
+    {
+      "name": "296 Pesta Ulang Tahun yang Berubah Kacau",
+      "path": "gemini/tematik/296 Pesta Ulang Tahun yang Berubah Kacau",
+      "metadataPath": "gemini/tematik/296 Pesta Ulang Tahun yang Berubah Kacau/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 8641
+    },
+    {
+      "name": "297 Ketika Saya Mencoba Pertama Kali",
+      "path": "gemini/tematik/297 Ketika Saya Mencoba Pertama Kali",
+      "metadataPath": "gemini/tematik/297 Ketika Saya Mencoba Pertama Kali/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 8831
+    },
+    {
+      "name": "303 Ketika Hukum Fisika Tidak Berlaku",
+      "path": "gemini/tematik/303 Ketika Hukum Fisika Tidak Berlaku",
+      "metadataPath": "gemini/tematik/303 Ketika Hukum Fisika Tidak Berlaku/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 9893
+    },
+    {
+      "name": "304 Benda Sehari-hari Yang Sebenarnya Adalah Sesuatu",
+      "path": "gemini/tematik/304 Benda Sehari-hari Yang Sebenarnya Adalah Sesuatu",
+      "metadataPath": "gemini/tematik/304 Benda Sehari-hari Yang Sebenarnya Adalah Sesuatu/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 10052
+    },
+    {
+      "name": "305 Cara Memenangkan Argumen",
+      "path": "gemini/tematik/305 Cara Memenangkan Argumen",
+      "metadataPath": "gemini/tematik/305 Cara Memenangkan Argumen/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 8789
+    },
+    {
+      "name": "306 Strategi Bisnis Inovatif",
+      "path": "gemini/tematik/306 Strategi Bisnis Inovatif",
+      "metadataPath": "gemini/tematik/306 Strategi Bisnis Inovatif/meta.json",
+      "totalFileCount": 970,
+      "totalReadingTimeMinutes": 9654
+    },
+    {
+      "name": "307 Cara Tercepat Membuat Orang Lari",
+      "path": "gemini/tematik/307 Cara Tercepat Membuat Orang Lari",
+      "metadataPath": "gemini/tematik/307 Cara Tercepat Membuat Orang Lari/meta.json",
+      "totalFileCount": 980,
+      "totalReadingTimeMinutes": 9354
+    },
+    {
+      "name": "308 Ketika Supermarket Hanya Menjual Varian dari Ini",
+      "path": "gemini/tematik/308 Ketika Supermarket Hanya Menjual Varian dari Ini",
+      "metadataPath": "gemini/tematik/308 Ketika Supermarket Hanya Menjual Varian dari Ini/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 8819
+    },
+    {
+      "name": "309 Jenis Pakaian Masa Depan",
+      "path": "gemini/tematik/309 Jenis Pakaian Masa Depan",
+      "metadataPath": "gemini/tematik/309 Jenis Pakaian Masa Depan/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 9681
+    },
+    {
+      "name": "310 Bagaiman Saya Tidak Sengaja Menciptakan Itu",
+      "path": "gemini/tematik/310 Bagaiman Saya Tidak Sengaja Menciptakan Itu",
+      "metadataPath": "gemini/tematik/310 Bagaiman Saya Tidak Sengaja Menciptakan Itu/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 9074
+    },
+    {
+      "name": "311 Pertemuan Pertama dengan Mertua",
+      "path": "gemini/tematik/311 Pertemuan Pertama dengan Mertua",
+      "metadataPath": "gemini/tematik/311 Pertemuan Pertama dengan Mertua/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9214
+    },
+    {
+      "name": "312 Hal yang Paling Tidak Ingin Anda Temukan",
+      "path": "gemini/tematik/312 Hal yang Paling Tidak Ingin Anda Temukan",
+      "metadataPath": "gemini/tematik/312 Hal yang Paling Tidak Ingin Anda Temukan/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 9759
+    },
+    {
+      "name": "313 Ketika Hobi Sederhana Berubah Menjadi Sesuatu",
+      "path": "gemini/tematik/313 Ketika Hobi Sederhana Berubah Menjadi Sesuatu",
+      "metadataPath": "gemini/tematik/313 Ketika Hobi Sederhana Berubah Menjadi Sesuatu/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 9575
+    },
+    {
+      "name": "314 Cara Menghadapi Situasi Canggung",
+      "path": "gemini/tematik/314 Cara Menghadapi Situasi Canggung",
+      "metadataPath": "gemini/tematik/314 Cara Menghadapi Situasi Canggung/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 9268
+    },
+    {
+      "name": "315 Petualangan Malam Hari Mencari Sesuatu",
+      "path": "gemini/tematik/315 Petualangan Malam Hari Mencari Sesuatu",
+      "metadataPath": "gemini/tematik/315 Petualangan Malam Hari Mencari Sesuatu/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10160
+    },
+    {
+      "name": "316 Saat Transportasi Umum DIganti dengan Ini",
+      "path": "gemini/tematik/316 Saat Transportasi Umum DIganti dengan Ini",
+      "metadataPath": "gemini/tematik/316 Saat Transportasi Umum DIganti dengan Ini/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 9718
+    },
+    {
+      "name": "317 Ketika Acara TV Tiba-tiba Menampilkan Ini",
+      "path": "gemini/tematik/317 Ketika Acara TV Tiba-tiba Menampilkan Ini",
+      "metadataPath": "gemini/tematik/317 Ketika Acara TV Tiba-tiba Menampilkan Ini/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 9452
+    },
+    {
+      "name": "318 Bagaimana Saya Menjadi Terkenal",
+      "path": "gemini/tematik/318 Bagaimana Saya Menjadi Terkenal",
+      "metadataPath": "gemini/tematik/318 Bagaimana Saya Menjadi Terkenal/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9369
+    },
+    {
+      "name": "319 Ketika Teknologi Masa Depan Mengharuskan Ini",
+      "path": "gemini/tematik/319 Ketika Teknologi Masa Depan Mengharuskan Ini",
+      "metadataPath": "gemini/tematik/319 Ketika Teknologi Masa Depan Mengharuskan Ini/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10079
+    },
+    {
+      "name": "320 Saat Pelayan Restoran Mengganti Pesanan",
+      "path": "gemini/tematik/320 Saat Pelayan Restoran Mengganti Pesanan",
+      "metadataPath": "gemini/tematik/320 Saat Pelayan Restoran Mengganti Pesanan/meta.json",
+      "totalFileCount": 996,
+      "totalReadingTimeMinutes": 9236
+    },
+    {
+      "name": "321 Pekerjaan Inovatif",
+      "path": "gemini/tematik/321 Pekerjaan Inovatif",
+      "metadataPath": "gemini/tematik/321 Pekerjaan Inovatif/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9519
+    },
+    {
+      "name": "322 Ketika Perjalanan Bisnis Berubah Jadi Begini",
+      "path": "gemini/tematik/322 Ketika Perjalanan Bisnis Berubah Jadi Begini",
+      "metadataPath": "gemini/tematik/322 Ketika Perjalanan Bisnis Berubah Jadi Begini/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10824
+    },
+    {
+      "name": "323 Bagaimana Menjelaskan kepada Anak-anak",
+      "path": "gemini/tematik/323 Bagaimana Menjelaskan kepada Anak-anak",
+      "metadataPath": "gemini/tematik/323 Bagaimana Menjelaskan kepada Anak-anak/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 10325
+    },
+    {
+      "name": "324 Ketika Saya Mencoba Menirukan Sesuatu",
+      "path": "gemini/tematik/324 Ketika Saya Mencoba Menirukan Sesuatu",
+      "metadataPath": "gemini/tematik/324 Ketika Saya Mencoba Menirukan Sesuatu/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 10440
+    },
+    {
+      "name": "325 Alasan Mengapa Saya Diusir",
+      "path": "gemini/tematik/325 Alasan Mengapa Saya Diusir",
+      "metadataPath": "gemini/tematik/325 Alasan Mengapa Saya Diusir/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 9436
+    },
+    {
+      "name": "326 Ketika Keluarga Besar Berkumpul dan Mulai Membicarakan Ini",
+      "path": "gemini/tematik/326 Ketika Keluarga Besar Berkumpul dan Mulai Membicarakan Ini",
+      "metadataPath": "gemini/tematik/326 Ketika Keluarga Besar Berkumpul dan Mulai Membicarakan Ini/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 9118
+    },
+    {
+      "name": "327 Jasa Antar yang Hanya Mengantar Ini",
+      "path": "gemini/tematik/327 Jasa Antar yang Hanya Mengantar Ini",
+      "metadataPath": "gemini/tematik/327 Jasa Antar yang Hanya Mengantar Ini/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 11140
+    },
+    {
+      "name": "328 Ketika Cuaca Berubah Menjadi Ini",
+      "path": "gemini/tematik/328 Ketika Cuaca Berubah Menjadi Ini",
+      "metadataPath": "gemini/tematik/328 Ketika Cuaca Berubah Menjadi Ini/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 10856
+    },
+    {
+      "name": "329 Ketika Binatang Peliharaan Membentuk Komunitas",
+      "path": "gemini/tematik/329 Ketika Binatang Peliharaan Membentuk Komunitas",
+      "metadataPath": "gemini/tematik/329 Ketika Binatang Peliharaan Membentuk Komunitas/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10140
+    },
+    {
+      "name": "330 Cara Menimpakan Kesalahan",
+      "path": "gemini/tematik/330 Cara Menimpakan Kesalahan",
+      "metadataPath": "gemini/tematik/330 Cara Menimpakan Kesalahan/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10521
+    },
+    {
+      "name": "331 Saat Semua Buku di Dunia Hanya Membahas Ini",
+      "path": "gemini/tematik/331 Saat Semua Buku di Dunia Hanya Membahas Ini",
+      "metadataPath": "gemini/tematik/331 Saat Semua Buku di Dunia Hanya Membahas Ini/meta.json",
+      "totalFileCount": 979,
+      "totalReadingTimeMinutes": 11611
+    },
+    {
+      "name": "332 Kisah Inspiratif tentang Seseorang",
+      "path": "gemini/tematik/332 Kisah Inspiratif tentang Seseorang",
+      "metadataPath": "gemini/tematik/332 Kisah Inspiratif tentang Seseorang/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10022
+    },
+    {
+      "name": "333 Ketika Seluruh Kota Memutuskan untuk Beralih ke Ini",
+      "path": "gemini/tematik/333 Ketika Seluruh Kota Memutuskan untuk Beralih ke Ini",
+      "metadataPath": "gemini/tematik/333 Ketika Seluruh Kota Memutuskan untuk Beralih ke Ini/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10564
+    },
+    {
+      "name": "334 Cara Kreatif Mendaur Ulang",
+      "path": "gemini/tematik/334 Cara Kreatif Mendaur Ulang",
+      "metadataPath": "gemini/tematik/334 Cara Kreatif Mendaur Ulang/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10987
+    },
+    {
+      "name": "335 Alasan Mengapa KIta Harus Takut",
+      "path": "gemini/tematik/335 Alasan Mengapa KIta Harus Takut",
+      "metadataPath": "gemini/tematik/335 Alasan Mengapa KIta Harus Takut/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10927
+    },
+    {
+      "name": "336 Teori Konspirasi Konyol",
+      "path": "gemini/tematik/336 Teori Konspirasi Konyol",
+      "metadataPath": "gemini/tematik/336 Teori Konspirasi Konyol/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10812
+    },
+    {
+      "name": "337 Cara Lulus Kuliah",
+      "path": "gemini/tematik/337 Cara Lulus Kuliah",
+      "metadataPath": "gemini/tematik/337 Cara Lulus Kuliah/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10793
+    },
+    {
+      "name": "338 Saat Medsos Hanya Berisi Ini",
+      "path": "gemini/tematik/338 Saat Medsos Hanya Berisi Ini",
+      "metadataPath": "gemini/tematik/338 Saat Medsos Hanya Berisi Ini/meta.json",
+      "totalFileCount": 983,
+      "totalReadingTimeMinutes": 10576
+    },
+    {
+      "name": "339 Tradisi Turun Temurun Keluarga",
+      "path": "gemini/tematik/339 Tradisi Turun Temurun Keluarga",
+      "metadataPath": "gemini/tematik/339 Tradisi Turun Temurun Keluarga/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10217
+    },
+    {
+      "name": "340 Prakarya Tugas Sekolah",
+      "path": "gemini/tematik/340 Prakarya Tugas Sekolah",
+      "metadataPath": "gemini/tematik/340 Prakarya Tugas Sekolah/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10620
+    },
+    {
+      "name": "341 Tatkala Kantor Kami Mengadakan Roleplay",
+      "path": "gemini/tematik/341 Tatkala Kantor Kami Mengadakan Roleplay",
+      "metadataPath": "gemini/tematik/341 Tatkala Kantor Kami Mengadakan Roleplay/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 10102
+    },
+    {
+      "name": "342 Fabel si Kancil",
+      "path": "gemini/tematik/342 Fabel si Kancil",
+      "metadataPath": "gemini/tematik/342 Fabel si Kancil/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10256
+    },
+    {
+      "name": "343 Keadaan Subjektif",
+      "path": "gemini/tematik/343 Keadaan Subjektif",
+      "metadataPath": "gemini/tematik/343 Keadaan Subjektif/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10352
+    },
+    {
+      "name": "344 Rasa Baru yang Belum Pernah Ada",
+      "path": "gemini/tematik/344 Rasa Baru yang Belum Pernah Ada",
+      "metadataPath": "gemini/tematik/344 Rasa Baru yang Belum Pernah Ada/meta.json",
+      "totalFileCount": 983,
+      "totalReadingTimeMinutes": 10878
+    },
+    {
+      "name": "345 Wewangian Inovasi",
+      "path": "gemini/tematik/345 Wewangian Inovasi",
+      "metadataPath": "gemini/tematik/345 Wewangian Inovasi/meta.json",
+      "totalFileCount": 980,
+      "totalReadingTimeMinutes": 10940
+    },
+    {
+      "name": "346 Proses Pembuatan di Rumah",
+      "path": "gemini/tematik/346 Proses Pembuatan di Rumah",
+      "metadataPath": "gemini/tematik/346 Proses Pembuatan di Rumah/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10221
+    },
+    {
+      "name": "347 Beda Pandangan Generasi Tua dan Muda",
+      "path": "gemini/tematik/347 Beda Pandangan Generasi Tua dan Muda",
+      "metadataPath": "gemini/tematik/347 Beda Pandangan Generasi Tua dan Muda/meta.json",
+      "totalFileCount": 995,
+      "totalReadingTimeMinutes": 10483
+    },
+    {
+      "name": "348 Niat atau Tujuan Utama",
+      "path": "gemini/tematik/348 Niat atau Tujuan Utama",
+      "metadataPath": "gemini/tematik/348 Niat atau Tujuan Utama/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10945
+    },
+    {
+      "name": "349 Propaganda Membela",
+      "path": "gemini/tematik/349 Propaganda Membela",
+      "metadataPath": "gemini/tematik/349 Propaganda Membela/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 11049
+    },
+    {
+      "name": "350 Peringatan Pemerintah tentang Bahaya",
+      "path": "gemini/tematik/350 Peringatan Pemerintah tentang Bahaya",
+      "metadataPath": "gemini/tematik/350 Peringatan Pemerintah tentang Bahaya/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 10830
+    },
+    {
+      "name": "351 Usaha Ilmuwan Berbicara ke Sesuatu",
+      "path": "gemini/tematik/351 Usaha Ilmuwan Berbicara ke Sesuatu",
+      "metadataPath": "gemini/tematik/351 Usaha Ilmuwan Berbicara ke Sesuatu/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10199
+    },
+    {
+      "name": "352 Media Seni Baru",
+      "path": "gemini/tematik/352 Media Seni Baru",
+      "metadataPath": "gemini/tematik/352 Media Seni Baru/meta.json",
+      "totalFileCount": 1079,
+      "totalReadingTimeMinutes": 11399
+    },
+    {
+      "name": "353 Hobi Unik",
+      "path": "gemini/tematik/353 Hobi Unik",
+      "metadataPath": "gemini/tematik/353 Hobi Unik/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10457
+    },
+    {
+      "name": "354 Bisnis di Akhirat",
+      "path": "gemini/tematik/354 Bisnis di Akhirat",
+      "metadataPath": "gemini/tematik/354 Bisnis di Akhirat/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 11045
+    },
+    {
+      "name": "355 Cara Menghindari Ketergantungan",
+      "path": "gemini/tematik/355 Cara Menghindari Ketergantungan",
+      "metadataPath": "gemini/tematik/355 Cara Menghindari Ketergantungan/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10973
+    },
+    {
+      "name": "356 Bagaimana Kota Kecilku Hampir Bubar",
+      "path": "gemini/tematik/356 Bagaimana Kota Kecilku Hampir Bubar",
+      "metadataPath": "gemini/tematik/356 Bagaimana Kota Kecilku Hampir Bubar/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10168
+    },
+    {
+      "name": "357 Sejarah yang Hilang",
+      "path": "gemini/tematik/357 Sejarah yang Hilang",
+      "metadataPath": "gemini/tematik/357 Sejarah yang Hilang/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10246
+    },
+    {
+      "name": "358 Kursus Mencurigakan",
+      "path": "gemini/tematik/358 Kursus Mencurigakan",
+      "metadataPath": "gemini/tematik/358 Kursus Mencurigakan/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 11009
+    },
+    {
+      "name": "359 Cara Mendeteksi Boss",
+      "path": "gemini/tematik/359 Cara Mendeteksi Boss",
+      "metadataPath": "gemini/tematik/359 Cara Mendeteksi Boss/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10378
+    },
+    {
+      "name": "360 Teknik Marketing",
+      "path": "gemini/tematik/360 Teknik Marketing",
+      "metadataPath": "gemini/tematik/360 Teknik Marketing/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10772
+    },
+    {
+      "name": "361 Bagaimana Ini Hampir mengubah Sejarah",
+      "path": "gemini/tematik/361 Bagaimana Ini Hampir mengubah Sejarah",
+      "metadataPath": "gemini/tematik/361 Bagaimana Ini Hampir mengubah Sejarah/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 10398
+    },
+    {
+      "name": "362 Semua Suratkabar Memuat Iklan Ini",
+      "path": "gemini/tematik/362 Semua Suratkabar Memuat Iklan Ini",
+      "metadataPath": "gemini/tematik/362 Semua Suratkabar Memuat Iklan Ini/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 11411
+    },
+    {
+      "name": "363 Tolok Ukur Ideal",
+      "path": "gemini/tematik/363 Tolok Ukur Ideal",
+      "metadataPath": "gemini/tematik/363 Tolok Ukur Ideal/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10943
+    },
+    {
+      "name": "364 Buku yang Tidak Pernah Selesai",
+      "path": "gemini/tematik/364 Buku yang Tidak Pernah Selesai",
+      "metadataPath": "gemini/tematik/364 Buku yang Tidak Pernah Selesai/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10429
+    },
+    {
+      "name": "365 Pentas Sandiwara Murid-murid",
+      "path": "gemini/tematik/365 Pentas Sandiwara Murid-murid",
+      "metadataPath": "gemini/tematik/365 Pentas Sandiwara Murid-murid/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10303
+    },
+    {
+      "name": "366 Cerita Alternatif the Avengers",
+      "path": "gemini/tematik/366 Cerita Alternatif the Avengers",
+      "metadataPath": "gemini/tematik/366 Cerita Alternatif the Avengers/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10645
+    },
+    {
+      "name": "367 Panduan For Dummies",
+      "path": "gemini/tematik/367 Panduan For Dummies",
+      "metadataPath": "gemini/tematik/367 Panduan For Dummies/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 11105
+    },
+    {
+      "name": "368 Versi 50 Persen",
+      "path": "gemini/tematik/368 Versi 50 Persen",
+      "metadataPath": "gemini/tematik/368 Versi 50 Persen/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10072
+    },
+    {
+      "name": "369 Promosi Setengah Hati",
+      "path": "gemini/tematik/369 Promosi Setengah Hati",
+      "metadataPath": "gemini/tematik/369 Promosi Setengah Hati/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10817
+    },
+    {
+      "name": "370 Ide yang Serampangan untuk Kegiatan",
+      "path": "gemini/tematik/370 Ide yang Serampangan untuk Kegiatan",
+      "metadataPath": "gemini/tematik/370 Ide yang Serampangan untuk Kegiatan/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10958
+    },
+    {
+      "name": "371 Pengakuan Jujur",
+      "path": "gemini/tematik/371 Pengakuan Jujur",
+      "metadataPath": "gemini/tematik/371 Pengakuan Jujur/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 9936
+    },
+    {
+      "name": "372 Mengapa Semua Bertobat dan Meninggalkan",
+      "path": "gemini/tematik/372 Mengapa Semua Bertobat dan Meninggalkan",
+      "metadataPath": "gemini/tematik/372 Mengapa Semua Bertobat dan Meninggalkan/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10358
+    },
+    {
+      "name": "373 Cara Baru untuk Hemat Energi",
+      "path": "gemini/tematik/373 Cara Baru untuk Hemat Energi",
+      "metadataPath": "gemini/tematik/373 Cara Baru untuk Hemat Energi/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10840
+    },
+    {
+      "name": "374 Ini Sangat Tidak Berguna untuk Senjata Perang",
+      "path": "gemini/tematik/374 Ini Sangat Tidak Berguna untuk Senjata Perang",
+      "metadataPath": "gemini/tematik/374 Ini Sangat Tidak Berguna untuk Senjata Perang/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 10942
+    },
+    {
+      "name": "375 Challenge yang Viral",
+      "path": "gemini/tematik/375 Challenge yang Viral",
+      "metadataPath": "gemini/tematik/375 Challenge yang Viral/meta.json",
+      "totalFileCount": 986,
+      "totalReadingTimeMinutes": 10470
+    },
+    {
+      "name": "376 Konten Edukatif",
+      "path": "gemini/tematik/376 Konten Edukatif",
+      "metadataPath": "gemini/tematik/376 Konten Edukatif/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10802
+    },
+    {
+      "name": "377 Ketika Ramalan Cuaca Memprediksi Ini",
+      "path": "gemini/tematik/377 Ketika Ramalan Cuaca Memprediksi Ini",
+      "metadataPath": "gemini/tematik/377 Ketika Ramalan Cuaca Memprediksi Ini/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 10869
+    },
+    {
+      "name": "378 Program Pertukaran Pelajar Antar-spesies",
+      "path": "gemini/tematik/378 Program Pertukaran Pelajar Antar-spesies",
+      "metadataPath": "gemini/tematik/378 Program Pertukaran Pelajar Antar-spesies/meta.json",
+      "totalFileCount": 995,
+      "totalReadingTimeMinutes": 11167
+    },
+    {
+      "name": "379 Resep Rahasia Keluarga",
+      "path": "gemini/tematik/379 Resep Rahasia Keluarga",
+      "metadataPath": "gemini/tematik/379 Resep Rahasia Keluarga/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10490
+    },
+    {
+      "name": "380 Manual Perbaikan",
+      "path": "gemini/tematik/380 Manual Perbaikan",
+      "metadataPath": "gemini/tematik/380 Manual Perbaikan/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10736
+    },
+    {
+      "name": "381 Akibat Nasihat Keuangan",
+      "path": "gemini/tematik/381 Akibat Nasihat Keuangan",
+      "metadataPath": "gemini/tematik/381 Akibat Nasihat Keuangan/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10632
+    },
+    {
+      "name": "382 Kesalahan Penerjemahan Paling Fatal",
+      "path": "gemini/tematik/382 Kesalahan Penerjemahan Paling Fatal",
+      "metadataPath": "gemini/tematik/382 Kesalahan Penerjemahan Paling Fatal/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10617
+    },
+    {
+      "name": "383 Kelas Yoga",
+      "path": "gemini/tematik/383 Kelas Yoga",
+      "metadataPath": "gemini/tematik/383 Kelas Yoga/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9863
+    },
+    {
+      "name": "384 Penemuan Arkeologi, Peta Menuju Ini",
+      "path": "gemini/tematik/384 Penemuan Arkeologi, Peta Menuju Ini",
+      "metadataPath": "gemini/tematik/384 Penemuan Arkeologi, Peta Menuju Ini/meta.json",
+      "totalFileCount": 996,
+      "totalReadingTimeMinutes": 11071
+    },
+    {
+      "name": "385 Gerakan Anti-vaxin",
+      "path": "gemini/tematik/385 Gerakan Anti-vaxin",
+      "metadataPath": "gemini/tematik/385 Gerakan Anti-vaxin/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10500
+    },
+    {
+      "name": "386 Arahan Sistem GPS",
+      "path": "gemini/tematik/386 Arahan Sistem GPS",
+      "metadataPath": "gemini/tematik/386 Arahan Sistem GPS/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9780
+    },
+    {
+      "name": "387 Acara Pencarian Bakat Khusus",
+      "path": "gemini/tematik/387 Acara Pencarian Bakat Khusus",
+      "metadataPath": "gemini/tematik/387 Acara Pencarian Bakat Khusus/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10164
+    },
+    {
+      "name": "388 Bahasa Pemrograman Baru Khusus",
+      "path": "gemini/tematik/388 Bahasa Pemrograman Baru Khusus",
+      "metadataPath": "gemini/tematik/388 Bahasa Pemrograman Baru Khusus/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10298
+    },
+    {
+      "name": "389 Bahasa Pemrograman untuk Pengendalian",
+      "path": "gemini/tematik/389 Bahasa Pemrograman untuk Pengendalian",
+      "metadataPath": "gemini/tematik/389 Bahasa Pemrograman untuk Pengendalian/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10328
+    },
+    {
+      "name": "390 Protes Damai Menuntut Legalisasi",
+      "path": "gemini/tematik/390 Protes Damai Menuntut Legalisasi",
+      "metadataPath": "gemini/tematik/390 Protes Damai Menuntut Legalisasi/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10150
+    },
+    {
+      "name": "391 Rahasia Gelap di Balik Industri",
+      "path": "gemini/tematik/391 Rahasia Gelap di Balik Industri",
+      "metadataPath": "gemini/tematik/391 Rahasia Gelap di Balik Industri/meta.json",
+      "totalFileCount": 991,
+      "totalReadingTimeMinutes": 10976
+    },
+    {
+      "name": "392 Departemen Baru Pemerintah",
+      "path": "gemini/tematik/392 Departemen Baru Pemerintah",
+      "metadataPath": "gemini/tematik/392 Departemen Baru Pemerintah/meta.json",
+      "totalFileCount": 881,
+      "totalReadingTimeMinutes": 9657
+    },
+    {
+      "name": "393 Eksperimen Psikologi Sosial",
+      "path": "gemini/tematik/393 Eksperimen Psikologi Sosial",
+      "metadataPath": "gemini/tematik/393 Eksperimen Psikologi Sosial/meta.json",
+      "totalFileCount": 904,
+      "totalReadingTimeMinutes": 9720
+    },
+    {
+      "name": "394 Mimpi Berulang yang Aneh",
+      "path": "gemini/tematik/394 Mimpi Berulang yang Aneh",
+      "metadataPath": "gemini/tematik/394 Mimpi Berulang yang Aneh/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 9986
+    },
+    {
+      "name": "395 Filter Medsos yang Menambahkan",
+      "path": "gemini/tematik/395 Filter Medsos yang Menambahkan",
+      "metadataPath": "gemini/tematik/395 Filter Medsos yang Menambahkan/meta.json",
+      "totalFileCount": 866,
+      "totalReadingTimeMinutes": 9326
+    },
+    {
+      "name": "396 Buku Panduan Etiket Makan",
+      "path": "gemini/tematik/396 Buku Panduan Etiket Makan",
+      "metadataPath": "gemini/tematik/396 Buku Panduan Etiket Makan/meta.json",
+      "totalFileCount": 863,
+      "totalReadingTimeMinutes": 9270
+    },
+    {
+      "name": "397 Fenomena Alam Aneh",
+      "path": "gemini/tematik/397 Fenomena Alam Aneh",
+      "metadataPath": "gemini/tematik/397 Fenomena Alam Aneh/meta.json",
+      "totalFileCount": 905,
+      "totalReadingTimeMinutes": 10103
+    },
+    {
+      "name": "398 Grup Dukungan Anonim",
+      "path": "gemini/tematik/398 Grup Dukungan Anonim",
+      "metadataPath": "gemini/tematik/398 Grup Dukungan Anonim/meta.json",
+      "totalFileCount": 881,
+      "totalReadingTimeMinutes": 9046
+    },
+    {
+      "name": "399 Startup Teknologi yang Gagal Total",
+      "path": "gemini/tematik/399 Startup Teknologi yang Gagal Total",
+      "metadataPath": "gemini/tematik/399 Startup Teknologi yang Gagal Total/meta.json",
+      "totalFileCount": 857,
+      "totalReadingTimeMinutes": 8755
+    },
+    {
+      "name": "400 Olahraga Olimpiade Baru, Sinkronisasi Ini",
+      "path": "gemini/tematik/400 Olahraga Olimpiade Baru, Sinkronisasi Ini",
+      "metadataPath": "gemini/tematik/400 Olahraga Olimpiade Baru, Sinkronisasi Ini/meta.json",
+      "totalFileCount": 894,
+      "totalReadingTimeMinutes": 8977
+    },
+    {
+      "name": "401 Teori Konspirasi Bulan Terbuat dari Apa",
+      "path": "gemini/tematik/401 Teori Konspirasi Bulan Terbuat dari Apa",
+      "metadataPath": "gemini/tematik/401 Teori Konspirasi Bulan Terbuat dari Apa/meta.json",
+      "totalFileCount": 853,
+      "totalReadingTimeMinutes": 9742
+    },
+    {
+      "name": "402 Kultus Sesat Pemujaan",
+      "path": "gemini/tematik/402 Kultus Sesat Pemujaan",
+      "metadataPath": "gemini/tematik/402 Kultus Sesat Pemujaan/meta.json",
+      "totalFileCount": 881,
+      "totalReadingTimeMinutes": 9673
+    },
+    {
+      "name": "403 Kesalahan Cetak pada Uang Baru",
+      "path": "gemini/tematik/403 Kesalahan Cetak pada Uang Baru",
+      "metadataPath": "gemini/tematik/403 Kesalahan Cetak pada Uang Baru/meta.json",
+      "totalFileCount": 822,
+      "totalReadingTimeMinutes": 9042
+    },
+    {
+      "name": "404 Kampanye Pariwisata Global",
+      "path": "gemini/tematik/404 Kampanye Pariwisata Global",
+      "metadataPath": "gemini/tematik/404 Kampanye Pariwisata Global/meta.json",
+      "totalFileCount": 847,
+      "totalReadingTimeMinutes": 9740
+    },
+    {
+      "name": "405 Ketika Robot Rmah Tangga Memberontak",
+      "path": "gemini/tematik/405 Ketika Robot Rmah Tangga Memberontak",
+      "metadataPath": "gemini/tematik/405 Ketika Robot Rmah Tangga Memberontak/meta.json",
+      "totalFileCount": 905,
+      "totalReadingTimeMinutes": 9483
+    },
+    {
+      "name": "406 Mata Pelajaran Wajib Baru",
+      "path": "gemini/tematik/406 Mata Pelajaran Wajib Baru",
+      "metadataPath": "gemini/tematik/406 Mata Pelajaran Wajib Baru/meta.json",
+      "totalFileCount": 861,
+      "totalReadingTimeMinutes": 9725
+    },
+    {
+      "name": "407 Prgram Reality Show Renovasi Rumah",
+      "path": "gemini/tematik/407 Prgram Reality Show Renovasi Rumah",
+      "metadataPath": "gemini/tematik/407 Prgram Reality Show Renovasi Rumah/meta.json",
+      "totalFileCount": 996,
+      "totalReadingTimeMinutes": 10008
+    },
+    {
+      "name": "408 Penyakit Menular Baru dengan Gejala Obsesif",
+      "path": "gemini/tematik/408 Penyakit Menular Baru dengan Gejala Obsesif",
+      "metadataPath": "gemini/tematik/408 Penyakit Menular Baru dengan Gejala Obsesif/meta.json",
+      "totalFileCount": 955,
+      "totalReadingTimeMinutes": 10272
+    },
+    {
+      "name": "409 Hukum Fisika yang Baru Ditemukan",
+      "path": "gemini/tematik/409 Hukum Fisika yang Baru Ditemukan",
+      "metadataPath": "gemini/tematik/409 Hukum Fisika yang Baru Ditemukan/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 11216
+    },
+    {
+      "name": "410 Alien Mendarat dan Meminta Ini",
+      "path": "gemini/tematik/410 Alien Mendarat dan Meminta Ini",
+      "metadataPath": "gemini/tematik/410 Alien Mendarat dan Meminta Ini/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 10762
+    },
+    {
+      "name": "411 Aplikasi Kencan Berdasar Kecintaan pada Sesuatu",
+      "path": "gemini/tematik/411 Aplikasi Kencan Berdasar Kecintaan pada Sesuatu",
+      "metadataPath": "gemini/tematik/411 Aplikasi Kencan Berdasar Kecintaan pada Sesuatu/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 11176
+    },
+    {
+      "name": "412 Standar Kecantikan Baru",
+      "path": "gemini/tematik/412 Standar Kecantikan Baru",
+      "metadataPath": "gemini/tematik/412 Standar Kecantikan Baru/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10321
+    },
+    {
+      "name": "413 Rencana Evakuasi bila Terjadi Invasi",
+      "path": "gemini/tematik/413 Rencana Evakuasi bila Terjadi Invasi",
+      "metadataPath": "gemini/tematik/413 Rencana Evakuasi bila Terjadi Invasi/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10216
+    },
+    {
+      "name": "414 Museum Nasional untuk Sejarah",
+      "path": "gemini/tematik/414 Museum Nasional untuk Sejarah",
+      "metadataPath": "gemini/tematik/414 Museum Nasional untuk Sejarah/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10570
+    },
+    {
+      "name": "419 Hadiah Nobel Perdamaian",
+      "path": "gemini/tematik/419 Hadiah Nobel Perdamaian",
+      "metadataPath": "gemini/tematik/419 Hadiah Nobel Perdamaian/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 9851
+    },
+    {
+      "name": "420 Tren Fashion Terbaru",
+      "path": "gemini/tematik/420 Tren Fashion Terbaru",
+      "metadataPath": "gemini/tematik/420 Tren Fashion Terbaru/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 10224
+    },
+    {
+      "name": "421 Ensiklopedia Britanica Edisi Revisi",
+      "path": "gemini/tematik/421 Ensiklopedia Britanica Edisi Revisi",
+      "metadataPath": "gemini/tematik/421 Ensiklopedia Britanica Edisi Revisi/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 11019
+    },
+    {
+      "name": "422 Tim SWAT yang Dilatih Khusus",
+      "path": "gemini/tematik/422 Tim SWAT yang Dilatih Khusus",
+      "metadataPath": "gemini/tematik/422 Tim SWAT yang Dilatih Khusus/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10283
+    },
+    {
+      "name": "423 Resor Liburan Mewah",
+      "path": "gemini/tematik/423 Resor Liburan Mewah",
+      "metadataPath": "gemini/tematik/423 Resor Liburan Mewah/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 11292
+    },
+    {
+      "name": "424 Penemuan Obat Awet Muda dengan Efek Samping",
+      "path": "gemini/tematik/424 Penemuan Obat Awet Muda dengan Efek Samping",
+      "metadataPath": "gemini/tematik/424 Penemuan Obat Awet Muda dengan Efek Samping/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 10837
+    },
+    {
+      "name": "425 Filosofi Hidup Baru",
+      "path": "gemini/tematik/425 Filosofi Hidup Baru",
+      "metadataPath": "gemini/tematik/425 Filosofi Hidup Baru/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10877
+    },
+    {
+      "name": "426 Ketika Internet Runtuh",
+      "path": "gemini/tematik/426 Ketika Internet Runtuh",
+      "metadataPath": "gemini/tematik/426 Ketika Internet Runtuh/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10552
+    },
+    {
+      "name": "431 Ketika Gravitasi Hanya Mempengaruhi Itu",
+      "path": "gemini/tematik/431 Ketika Gravitasi Hanya Mempengaruhi Itu",
+      "metadataPath": "gemini/tematik/431 Ketika Gravitasi Hanya Mempengaruhi Itu/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 11248
+    },
+    {
+      "name": "432 Tradisi Pernikahan Baru",
+      "path": "gemini/tematik/432 Tradisi Pernikahan Baru",
+      "metadataPath": "gemini/tematik/432 Tradisi Pernikahan Baru/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10447
+    },
+    {
+      "name": "433 Badan Intelijen Rahasia dengan Spesialisasi",
+      "path": "gemini/tematik/433 Badan Intelijen Rahasia dengan Spesialisasi",
+      "metadataPath": "gemini/tematik/433 Badan Intelijen Rahasia dengan Spesialisasi/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 11119
+    },
+    {
+      "name": "434 Ketika PBB Meresmikan Bahasa Internasional Ke-6",
+      "path": "gemini/tematik/434 Ketika PBB Meresmikan Bahasa Internasional Ke-6",
+      "metadataPath": "gemini/tematik/434 Ketika PBB Meresmikan Bahasa Internasional Ke-6/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 10065
+    },
+    {
+      "name": "435 Taman Hiburan Interaktif",
+      "path": "gemini/tematik/435 Taman Hiburan Interaktif",
+      "metadataPath": "gemini/tematik/435 Taman Hiburan Interaktif/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 11272
+    },
+    {
+      "name": "436 Terapi Genetik untuk Menyembuhkan Fobia",
+      "path": "gemini/tematik/436 Terapi Genetik untuk Menyembuhkan Fobia",
+      "metadataPath": "gemini/tematik/436 Terapi Genetik untuk Menyembuhkan Fobia/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 11318
+    },
+    {
+      "name": "437 Perusahaan Multinasional Raksasa",
+      "path": "gemini/tematik/437 Perusahaan Multinasional Raksasa",
+      "metadataPath": "gemini/tematik/437 Perusahaan Multinasional Raksasa/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 11104
+    },
+    {
+      "name": "438 Ketika Semua Musik di Dunia Berubah",
+      "path": "gemini/tematik/438 Ketika Semua Musik di Dunia Berubah",
+      "metadataPath": "gemini/tematik/438 Ketika Semua Musik di Dunia Berubah/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10603
+    },
+    {
+      "name": "439 Satuan Ukuran Standar Internasinal Baru",
+      "path": "gemini/tematik/439 Satuan Ukuran Standar Internasinal Baru",
+      "metadataPath": "gemini/tematik/439 Satuan Ukuran Standar Internasinal Baru/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10231
+    },
+    {
+      "name": "440 Penemuan Spesies Baru",
+      "path": "gemini/tematik/440 Penemuan Spesies Baru",
+      "metadataPath": "gemini/tematik/440 Penemuan Spesies Baru/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 11476
+    },
+    {
+      "name": "441 Lomba Lari Maraton",
+      "path": "gemini/tematik/441 Lomba Lari Maraton",
+      "metadataPath": "gemini/tematik/441 Lomba Lari Maraton/meta.json",
+      "totalFileCount": 1008,
+      "totalReadingTimeMinutes": 10584
+    },
+    {
+      "name": "442 Algoritma Rekomendasi Youtube",
+      "path": "gemini/tematik/442 Algoritma Rekomendasi Youtube",
+      "metadataPath": "gemini/tematik/442 Algoritma Rekomendasi Youtube/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9928
+    },
+    {
+      "name": "443 Upacara Kelulusan Universitas dengan Ritual",
+      "path": "gemini/tematik/443 Upacara Kelulusan Universitas dengan Ritual",
+      "metadataPath": "gemini/tematik/443 Upacara Kelulusan Universitas dengan Ritual/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 9981
+    },
+    {
+      "name": "444 Program Luar Angksa Baru untuk Menambang Sesuatu",
+      "path": "gemini/tematik/444 Program Luar Angksa Baru untuk Menambang Sesuatu",
+      "metadataPath": "gemini/tematik/444 Program Luar Angksa Baru untuk Menambang Sesuatu/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 11272
+    },
+    {
+      "name": "445 Bencana Alam Tsunami Paling Aneh",
+      "path": "gemini/tematik/445 Bencana Alam Tsunami Paling Aneh",
+      "metadataPath": "gemini/tematik/445 Bencana Alam Tsunami Paling Aneh/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10955
+    },
+    {
+      "name": "446 Gerakan Hak-hak Sipil",
+      "path": "gemini/tematik/446 Gerakan Hak-hak Sipil",
+      "metadataPath": "gemini/tematik/446 Gerakan Hak-hak Sipil/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10961
+    },
+    {
+      "name": "447 Mimpi Semua Orang Terhubung",
+      "path": "gemini/tematik/447 Mimpi Semua Orang Terhubung",
+      "metadataPath": "gemini/tematik/447 Mimpi Semua Orang Terhubung/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 10377
+    },
+    {
+      "name": "448 Mata Uang Kripto Baru",
+      "path": "gemini/tematik/448 Mata Uang Kripto Baru",
+      "metadataPath": "gemini/tematik/448 Mata Uang Kripto Baru/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10392
+    },
+    {
+      "name": "449 Kontroversi Etika dalam Penggunaan AI",
+      "path": "gemini/tematik/449 Kontroversi Etika dalam Penggunaan AI",
+      "metadataPath": "gemini/tematik/449 Kontroversi Etika dalam Penggunaan AI/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 10090
+    },
+    {
+      "name": "450 Rekor Dunia Guiness Koleksi Terbesar",
+      "path": "gemini/tematik/450 Rekor Dunia Guiness Koleksi Terbesar",
+      "metadataPath": "gemini/tematik/450 Rekor Dunia Guiness Koleksi Terbesar/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10074
+    },
+    {
+      "name": "451 Membangkitkan Dinosaurus",
+      "path": "gemini/tematik/451 Membangkitkan Dinosaurus",
+      "metadataPath": "gemini/tematik/451 Membangkitkan Dinosaurus/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10763
+    },
+    {
+      "name": "452 Perjanjian Internasional Mengatur Perdagangan",
+      "path": "gemini/tematik/452 Perjanjian Internasional Mengatur Perdagangan",
+      "metadataPath": "gemini/tematik/452 Perjanjian Internasional Mengatur Perdagangan/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10055
+    },
+    {
+      "name": "453 Konferensi Ilmiah Tahunan",
+      "path": "gemini/tematik/453 Konferensi Ilmiah Tahunan",
+      "metadataPath": "gemini/tematik/453 Konferensi Ilmiah Tahunan/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10498
+    },
+    {
+      "name": "454 Ketika Sihir Kembali ke Dunia",
+      "path": "gemini/tematik/454 Ketika Sihir Kembali ke Dunia",
+      "metadataPath": "gemini/tematik/454 Ketika Sihir Kembali ke Dunia/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 11258
+    },
+    {
+      "name": "455 Partai Politik Baru",
+      "path": "gemini/tematik/455 Partai Politik Baru",
+      "metadataPath": "gemini/tematik/455 Partai Politik Baru/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10213
+    },
+    {
+      "name": "456 Upaya PBB Memerangi Perubahan Iklim",
+      "path": "gemini/tematik/456 Upaya PBB Memerangi Perubahan Iklim",
+      "metadataPath": "gemini/tematik/456 Upaya PBB Memerangi Perubahan Iklim/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10587
+    },
+    {
+      "name": "457 Kualifikasi Wajib untuk Jadi Presiden",
+      "path": "gemini/tematik/457 Kualifikasi Wajib untuk Jadi Presiden",
+      "metadataPath": "gemini/tematik/457 Kualifikasi Wajib untuk Jadi Presiden/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10047
+    },
+    {
+      "name": "458 Rekor MURI Ketahanan Menahan Diri",
+      "path": "gemini/tematik/458 Rekor MURI Ketahanan Menahan Diri",
+      "metadataPath": "gemini/tematik/458 Rekor MURI Ketahanan Menahan Diri/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10053
+    },
+    {
+      "name": "459 Panduan Bertahan Hidup di Kantor",
+      "path": "gemini/tematik/459 Panduan Bertahan Hidup di Kantor",
+      "metadataPath": "gemini/tematik/459 Panduan Bertahan Hidup di Kantor/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10847
+    },
+    {
+      "name": "460 Pelajaran Baru di Sekolah Sihir",
+      "path": "gemini/tematik/460 Pelajaran Baru di Sekolah Sihir",
+      "metadataPath": "gemini/tematik/460 Pelajaran Baru di Sekolah Sihir/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 11350
+    },
+    {
+      "name": "461 Manual Pelatihan Karyawan Baru di Resto Cepat Saji",
+      "path": "gemini/tematik/461 Manual Pelatihan Karyawan Baru di Resto Cepat Saji",
+      "metadataPath": "gemini/tematik/461 Manual Pelatihan Karyawan Baru di Resto Cepat Saji/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 10334
+    },
+    {
+      "name": "462 Bisikan Misterius yang Didengar Semua Orang",
+      "path": "gemini/tematik/462 Bisikan Misterius yang Didengar Semua Orang",
+      "metadataPath": "gemini/tematik/462 Bisikan Misterius yang Didengar Semua Orang/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10214
+    },
+    {
+      "name": "463 Investigasi FBI terhadap Penyelundupan",
+      "path": "gemini/tematik/463 Investigasi FBI terhadap Penyelundupan",
+      "metadataPath": "gemini/tematik/463 Investigasi FBI terhadap Penyelundupan/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 11643
+    },
+    {
+      "name": "464 Upgrade Terbaru untuk Sistem Operasi Komputer",
+      "path": "gemini/tematik/464 Upgrade Terbaru untuk Sistem Operasi Komputer",
+      "metadataPath": "gemini/tematik/464 Upgrade Terbaru untuk Sistem Operasi Komputer/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10347
+    },
+    {
+      "name": "465 Majalah Mode Edisi Khusus",
+      "path": "gemini/tematik/465 Majalah Mode Edisi Khusus",
+      "metadataPath": "gemini/tematik/465 Majalah Mode Edisi Khusus/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10771
+    },
+    {
+      "name": "466 Ketika Kucing Menguasai Dunia",
+      "path": "gemini/tematik/466 Ketika Kucing Menguasai Dunia",
+      "metadataPath": "gemini/tematik/466 Ketika Kucing Menguasai Dunia/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10435
+    },
+    {
+      "name": "467 Larangan dan Sensor Pemerintah",
+      "path": "gemini/tematik/467 Larangan dan Sensor Pemerintah",
+      "metadataPath": "gemini/tematik/467 Larangan dan Sensor Pemerintah/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10797
+    },
+    {
+      "name": "468 Olimpiade Sains Internasional",
+      "path": "gemini/tematik/468 Olimpiade Sains Internasional",
+      "metadataPath": "gemini/tematik/468 Olimpiade Sains Internasional/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10356
+    },
+    {
+      "name": "469 Teknologi Teleportasi Terbatas",
+      "path": "gemini/tematik/469 Teknologi Teleportasi Terbatas",
+      "metadataPath": "gemini/tematik/469 Teknologi Teleportasi Terbatas/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 11514
+    },
+    {
+      "name": "470 Ritual Pemanggilan Arwah",
+      "path": "gemini/tematik/470 Ritual Pemanggilan Arwah",
+      "metadataPath": "gemini/tematik/470 Ritual Pemanggilan Arwah/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10882
+    },
+    {
+      "name": "471 Naskah Resep Kuno",
+      "path": "gemini/tematik/471 Naskah Resep Kuno",
+      "metadataPath": "gemini/tematik/471 Naskah Resep Kuno/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 11367
+    },
+    {
+      "name": "472 Pelatihan Astronot NASA",
+      "path": "gemini/tematik/472 Pelatihan Astronot NASA",
+      "metadataPath": "gemini/tematik/472 Pelatihan Astronot NASA/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10645
+    },
+    {
+      "name": "473 Monopoli Edisi Bencana",
+      "path": "gemini/tematik/473 Monopoli Edisi Bencana",
+      "metadataPath": "gemini/tematik/473 Monopoli Edisi Bencana/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10360
+    },
+    {
+      "name": "474 Vaksin Universal dengan Efek Alergi",
+      "path": "gemini/tematik/474 Vaksin Universal dengan Efek Alergi",
+      "metadataPath": "gemini/tematik/474 Vaksin Universal dengan Efek Alergi/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10205
+    },
+    {
+      "name": "475 Struktur Sosial Koloni Manusia di Mars",
+      "path": "gemini/tematik/475 Struktur Sosial Koloni Manusia di Mars",
+      "metadataPath": "gemini/tematik/475 Struktur Sosial Koloni Manusia di Mars/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 11483
+    },
+    {
+      "name": "476 Teori Fisika Baru",
+      "path": "gemini/tematik/476 Teori Fisika Baru",
+      "metadataPath": "gemini/tematik/476 Teori Fisika Baru/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 11082
+    },
+    {
+      "name": "477 Kepanikan Massal karena Berita Hoaks tentang Kelangkaan",
+      "path": "gemini/tematik/477 Kepanikan Massal karena Berita Hoaks tentang Kelangkaan",
+      "metadataPath": "gemini/tematik/477 Kepanikan Massal karena Berita Hoaks tentang Kelangkaan/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10022
+    },
+    {
+      "name": "478 Pemungutan Suara Elektronik yang Rentan Diretas",
+      "path": "gemini/tematik/478 Pemungutan Suara Elektronik yang Rentan Diretas",
+      "metadataPath": "gemini/tematik/478 Pemungutan Suara Elektronik yang Rentan Diretas/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10001
+    },
+    {
+      "name": "479 Festival Film Tema Tertentu",
+      "path": "gemini/tematik/479 Festival Film Tema Tertentu",
+      "metadataPath": "gemini/tematik/479 Festival Film Tema Tertentu/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 10059
+    },
+    {
+      "name": "480 Gelar Doktor Filsafat",
+      "path": "gemini/tematik/480 Gelar Doktor Filsafat",
+      "metadataPath": "gemini/tematik/480 Gelar Doktor Filsafat/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 10483
+    },
+    {
+      "name": "481 Pensiun Dini dengan Investasi",
+      "path": "gemini/tematik/481 Pensiun Dini dengan Investasi",
+      "metadataPath": "gemini/tematik/481 Pensiun Dini dengan Investasi/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10819
+    },
+    {
+      "name": "482 Kejuaraan Catur Dunia dengan Bidak yang Diganti",
+      "path": "gemini/tematik/482 Kejuaraan Catur Dunia dengan Bidak yang Diganti",
+      "metadataPath": "gemini/tematik/482 Kejuaraan Catur Dunia dengan Bidak yang Diganti/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 9832
+    },
+    {
+      "name": "483 Ramalan Kiamat Terbaru",
+      "path": "gemini/tematik/483 Ramalan Kiamat Terbaru",
+      "metadataPath": "gemini/tematik/483 Ramalan Kiamat Terbaru/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 10701
+    },
+    {
+      "name": "484 Acara Selebriti Chef",
+      "path": "gemini/tematik/484 Acara Selebriti Chef",
+      "metadataPath": "gemini/tematik/484 Acara Selebriti Chef/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9966
+    },
+    {
+      "name": "485 Audit Pajak Tahunan",
+      "path": "gemini/tematik/485 Audit Pajak Tahunan",
+      "metadataPath": "gemini/tematik/485 Audit Pajak Tahunan/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 10155
+    },
+    {
+      "name": "486 Krisis Nasional Akibat Hilangnya Sesuatu",
+      "path": "gemini/tematik/486 Krisis Nasional Akibat Hilangnya Sesuatu",
+      "metadataPath": "gemini/tematik/486 Krisis Nasional Akibat Hilangnya Sesuatu/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 10616
+    },
+    {
+      "name": "487 Promosi Diskon Besar-besaran yang Merugikan",
+      "path": "gemini/tematik/487 Promosi Diskon Besar-besaran yang Merugikan",
+      "metadataPath": "gemini/tematik/487 Promosi Diskon Besar-besaran yang Merugikan/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10273
+    },
+    {
+      "name": "488 Perkumpulan Arisan Sosialita dengan Iuran",
+      "path": "gemini/tematik/488 Perkumpulan Arisan Sosialita dengan Iuran",
+      "metadataPath": "gemini/tematik/488 Perkumpulan Arisan Sosialita dengan Iuran/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9793
+    },
+    {
+      "name": "489 Revisi Sejarah Peristiwa Terkenal",
+      "path": "gemini/tematik/489 Revisi Sejarah Peristiwa Terkenal",
+      "metadataPath": "gemini/tematik/489 Revisi Sejarah Peristiwa Terkenal/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9838
+    },
+    {
+      "name": "490 Penemuan Hukum Fisika ke-5",
+      "path": "gemini/tematik/490 Penemuan Hukum Fisika ke-5",
+      "metadataPath": "gemini/tematik/490 Penemuan Hukum Fisika ke-5/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 11000
+    },
+    {
+      "name": "491Misteri Novel Best-seller dan Penulisnya",
+      "path": "gemini/tematik/491Misteri Novel Best-seller dan Penulisnya",
+      "metadataPath": "gemini/tematik/491Misteri Novel Best-seller dan Penulisnya/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10104
+    },
+    {
+      "name": "492 Eskalasi Konflik ANtar Departemen Kantor",
+      "path": "gemini/tematik/492 Eskalasi Konflik ANtar Departemen Kantor",
+      "metadataPath": "gemini/tematik/492 Eskalasi Konflik ANtar Departemen Kantor/meta.json",
+      "totalFileCount": 989,
+      "totalReadingTimeMinutes": 10023
+    },
+    {
+      "name": "493 Petualangan Epik Keluarga Mencari Item Terakhir",
+      "path": "gemini/tematik/493 Petualangan Epik Keluarga Mencari Item Terakhir",
+      "metadataPath": "gemini/tematik/493 Petualangan Epik Keluarga Mencari Item Terakhir/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 11470
+    },
+    {
+      "name": "494 Pertanyaan Paling Aneh dalam Wawancara Kerja",
+      "path": "gemini/tematik/494 Pertanyaan Paling Aneh dalam Wawancara Kerja",
+      "metadataPath": "gemini/tematik/494 Pertanyaan Paling Aneh dalam Wawancara Kerja/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 9785
+    },
+    {
+      "name": "495 Metode Sensus Terbaru",
+      "path": "gemini/tematik/495 Metode Sensus Terbaru",
+      "metadataPath": "gemini/tematik/495 Metode Sensus Terbaru/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 10831
+    },
+    {
+      "name": "496 Upacara Pemakaman yang Terganggu",
+      "path": "gemini/tematik/496 Upacara Pemakaman yang Terganggu",
+      "metadataPath": "gemini/tematik/496 Upacara Pemakaman yang Terganggu/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 9696
+    },
+    {
+      "name": "497 Acara Reuni SMA",
+      "path": "gemini/tematik/497 Acara Reuni SMA",
+      "metadataPath": "gemini/tematik/497 Acara Reuni SMA/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10179
+    },
+    {
+      "name": "498 Bahasa Tubuh Baru",
+      "path": "gemini/tematik/498 Bahasa Tubuh Baru",
+      "metadataPath": "gemini/tematik/498 Bahasa Tubuh Baru/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10463
+    },
+    {
+      "name": "499 Kontes Debat Antar Balita",
+      "path": "gemini/tematik/499 Kontes Debat Antar Balita",
+      "metadataPath": "gemini/tematik/499 Kontes Debat Antar Balita/meta.json",
+      "totalFileCount": 996,
+      "totalReadingTimeMinutes": 9788
+    },
+    {
+      "name": "500 Manual Bertahan Hidup Saat Terjebak",
+      "path": "gemini/tematik/500 Manual Bertahan Hidup Saat Terjebak",
+      "metadataPath": "gemini/tematik/500 Manual Bertahan Hidup Saat Terjebak/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10720
+    },
+    {
+      "name": "501 Jasa Kurir Spesialis",
+      "path": "gemini/tematik/501 Jasa Kurir Spesialis",
+      "metadataPath": "gemini/tematik/501 Jasa Kurir Spesialis/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 11254
+    },
+    {
+      "name": "502 Tren Desain Interior Minimalis",
+      "path": "gemini/tematik/502 Tren Desain Interior Minimalis",
+      "metadataPath": "gemini/tematik/502 Tren Desain Interior Minimalis/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10653
+    },
+    {
+      "name": "503 Reality Show HIdup Sebulan Hanya dengan Ini",
+      "path": "gemini/tematik/503 Reality Show HIdup Sebulan Hanya dengan Ini",
+      "metadataPath": "gemini/tematik/503 Reality Show HIdup Sebulan Hanya dengan Ini/meta.json",
+      "totalFileCount": 985,
+      "totalReadingTimeMinutes": 10845
+    },
+    {
+      "name": "504 Penemuan Efek Plasebo dari Keyakinan",
+      "path": "gemini/tematik/504 Penemuan Efek Plasebo dari Keyakinan",
+      "metadataPath": "gemini/tematik/504 Penemuan Efek Plasebo dari Keyakinan/meta.json",
+      "totalFileCount": 989,
+      "totalReadingTimeMinutes": 10678
+    },
+    {
+      "name": "505 Buku Terlarang",
+      "path": "gemini/tematik/505 Buku Terlarang",
+      "metadataPath": "gemini/tematik/505 Buku Terlarang/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 11740
+    },
+    {
+      "name": "506 Ketika Suara Hati Nurani Diganti",
+      "path": "gemini/tematik/506 Ketika Suara Hati Nurani Diganti",
+      "metadataPath": "gemini/tematik/506 Ketika Suara Hati Nurani Diganti/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 11144
+    },
+    {
+      "name": "507 Upaya PBB Menetapkan Standar Global",
+      "path": "gemini/tematik/507 Upaya PBB Menetapkan Standar Global",
+      "metadataPath": "gemini/tematik/507 Upaya PBB Menetapkan Standar Global/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 9637
+    },
+    {
+      "name": "508 Operasi Intelijen Paling Gagal",
+      "path": "gemini/tematik/508 Operasi Intelijen Paling Gagal",
+      "metadataPath": "gemini/tematik/508 Operasi Intelijen Paling Gagal/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 11480
+    },
+    {
+      "name": "509 Mata Kuliah Apresiasi",
+      "path": "gemini/tematik/509 Mata Kuliah Apresiasi",
+      "metadataPath": "gemini/tematik/509 Mata Kuliah Apresiasi/meta.json",
+      "totalFileCount": 980,
+      "totalReadingTimeMinutes": 10886
+    },
+    {
+      "name": "510 Lomba Masak RT dengan Juri Khusus",
+      "path": "gemini/tematik/510 Lomba Masak RT dengan Juri Khusus",
+      "metadataPath": "gemini/tematik/510 Lomba Masak RT dengan Juri Khusus/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 9772
+    },
+    {
+      "name": "511 Amnesia Kolektif",
+      "path": "gemini/tematik/511 Amnesia Kolektif",
+      "metadataPath": "gemini/tematik/511 Amnesia Kolektif/meta.json",
+      "totalFileCount": 978,
+      "totalReadingTimeMinutes": 10473
+    },
+    {
+      "name": "534 Jika Hewan Bisa Memilih Pekerjaan",
+      "path": "gemini/tematik/534 Jika Hewan Bisa Memilih Pekerjaan",
+      "metadataPath": "gemini/tematik/534 Jika Hewan Bisa Memilih Pekerjaan/meta.json",
+      "totalFileCount": 1006,
+      "totalReadingTimeMinutes": 10491
+    },
+    {
+      "name": "535 Perubahan Iklim",
+      "path": "gemini/tematik/535 Perubahan Iklim",
+      "metadataPath": "gemini/tematik/535 Perubahan Iklim/meta.json",
+      "totalFileCount": 1005,
+      "totalReadingTimeMinutes": 10927
+    },
+    {
+      "name": "536 Plot Twist Film Horor",
+      "path": "gemini/tematik/536 Plot Twist Film Horor",
+      "metadataPath": "gemini/tematik/536 Plot Twist Film Horor/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10722
+    },
+    {
+      "name": "537 Kelas Memasak Eksklusif",
+      "path": "gemini/tematik/537 Kelas Memasak Eksklusif",
+      "metadataPath": "gemini/tematik/537 Kelas Memasak Eksklusif/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10513
+    },
+    {
+      "name": "538 Panduan Memilih Karier Masa Depan",
+      "path": "gemini/tematik/538 Panduan Memilih Karier Masa Depan",
+      "metadataPath": "gemini/tematik/538 Panduan Memilih Karier Masa Depan/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10867
+    },
+    {
+      "name": "539 Skema Investasi Bodong",
+      "path": "gemini/tematik/539 Skema Investasi Bodong",
+      "metadataPath": "gemini/tematik/539 Skema Investasi Bodong/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 10882
+    },
+    {
+      "name": "540 Rahasia Tersembunyi Panjang Umur",
+      "path": "gemini/tematik/540 Rahasia Tersembunyi Panjang Umur",
+      "metadataPath": "gemini/tematik/540 Rahasia Tersembunyi Panjang Umur/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 11054
+    },
+    {
+      "name": "541 Teori Konspirasi Pemerintah Menyembunyikan Ini",
+      "path": "gemini/tematik/541 Teori Konspirasi Pemerintah Menyembunyikan Ini",
+      "metadataPath": "gemini/tematik/541 Teori Konspirasi Pemerintah Menyembunyikan Ini/meta.json",
+      "totalFileCount": 1004,
+      "totalReadingTimeMinutes": 11283
+    },
+    {
+      "name": "542 Metode Ramalan Paling Aneh",
+      "path": "gemini/tematik/542 Metode Ramalan Paling Aneh",
+      "metadataPath": "gemini/tematik/542 Metode Ramalan Paling Aneh/meta.json",
+      "totalFileCount": 1007,
+      "totalReadingTimeMinutes": 10649
+    },
+    {
+      "name": "543 Olahraga Ekstrem Balapan Liar",
+      "path": "gemini/tematik/543 Olahraga Ekstrem Balapan Liar",
+      "metadataPath": "gemini/tematik/543 Olahraga Ekstrem Balapan Liar/meta.json",
+      "totalFileCount": 1006,
+      "totalReadingTimeMinutes": 10134
+    },
+    {
+      "name": "544 Superkomputer AI Menyimpulkan Solusi Masalah",
+      "path": "gemini/tematik/544 Superkomputer AI Menyimpulkan Solusi Masalah",
+      "metadataPath": "gemini/tematik/544 Superkomputer AI Menyimpulkan Solusi Masalah/meta.json",
+      "totalFileCount": 1013,
+      "totalReadingTimeMinutes": 10414
+    },
+    {
+      "name": "545 Sumber Inspirasi Terbesar Seniman Avant-garde",
+      "path": "gemini/tematik/545 Sumber Inspirasi Terbesar Seniman Avant-garde",
+      "metadataPath": "gemini/tematik/545 Sumber Inspirasi Terbesar Seniman Avant-garde/meta.json",
+      "totalFileCount": 1006,
+      "totalReadingTimeMinutes": 10309
+    },
+    {
+      "name": "546 Tren Diet Kontroversial",
+      "path": "gemini/tematik/546 Tren Diet Kontroversial",
+      "metadataPath": "gemini/tematik/546 Tren Diet Kontroversial/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 10231
+    },
+    {
+      "name": "547 Konflik Antar RT",
+      "path": "gemini/tematik/547 Konflik Antar RT",
+      "metadataPath": "gemini/tematik/547 Konflik Antar RT/meta.json",
+      "totalFileCount": 1008,
+      "totalReadingTimeMinutes": 10025
+    },
+    {
+      "name": "548 Buku Panduan Survival Man vs Wild",
+      "path": "gemini/tematik/548 Buku Panduan Survival Man vs Wild",
+      "metadataPath": "gemini/tematik/548 Buku Panduan Survival Man vs Wild/meta.json",
+      "totalFileCount": 1015,
+      "totalReadingTimeMinutes": 10809
+    },
+    {
+      "name": "549 Eksperimen Dunia Tanpa Uang",
+      "path": "gemini/tematik/549 Eksperimen Dunia Tanpa Uang",
+      "metadataPath": "gemini/tematik/549 Eksperimen Dunia Tanpa Uang/meta.json",
+      "totalFileCount": 1001,
+      "totalReadingTimeMinutes": 11460
+    },
+    {
+      "name": "550 Cerita Tahun 50-70an",
+      "path": "gemini/tematik/550 Cerita Tahun 50-70an",
+      "metadataPath": "gemini/tematik/550 Cerita Tahun 50-70an/meta.json",
+      "totalFileCount": 1002,
+      "totalReadingTimeMinutes": 9458
+    }
+  ],
+  "fileCount": 0,
+  "readingTimeMinutes": 0,
+  "totalFileCount": 543852,
+  "totalReadingTimeMinutes": 4729237,
+  "lastUpdated": "2025-05-09T04:05:46.592722+00:00"
+}
